@@ -207,3 +207,44 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What present freedoms are restricted in its name?
 - Does the protagonist believe in the scenario, exploit it, or help build it?
 - Is the scenario a warning about a future, an instrument that causes it, or both?
+
+## Opening and narrator execution
+
+- What immediate action, object, person, or danger drives the Berlin opening?
+- Why are people pursuing or obstructing the seventeen-year-old?
+- Which crossing anchors the sequence?
+- How long does the immediate action movement last before the future narrator returns?
+- What is the exact first retrospective capstone?
+- How visibly does the narrator’s language change as his 2048 understanding evolves?
+- What is the first place-and-date heading that violates the established rules?
+- Is the narrator consciously writing a counter-spell from the beginning, or does he discover the manuscript’s function while writing?
+- Who is the apparent recipient of the narration before the real reader-function is known?
+
+## Connection and convergence
+
+- What exact product or research path grows into the social interface?
+- How does it model social cues without claiming to read a person perfectly?
+- Which early users benefit most visibly?
+- What is the first undeniable sign that it receives information never transmitted through ordinary channels?
+- Why precisely can the protagonist not use it?
+- What forms of partial connection exist?
+- How can conceptual diversity be measured without reducing it to surface difference?
+- Which connected character first suspects convergence from within?
+- What event makes the danger immediate rather than merely cultural or philosophical?
+- What would happen if convergence completes?
+- Is far-future humanity one attractor or several competing futures?
+
+## Book as counter-spell
+
+- What emotional pattern must the reader carry, beyond the abstract idea of plurality?
+- What concrete physical outcome is the spell intended to bias in 2048?
+- How many readers or what quality of engagement is sufficient?
+- Does rereading, translation, adaptation, or disagreement strengthen the pattern differently?
+- Can hostile or superficial reading weaken or distort it?
+- What are the first observable side effects of the book’s spread?
+- Does the protagonist design the spell, discover it, or merely complete it?
+- How does the 2026 writer become aware that the book did not originate wholly with him?
+- How directly does the fictional writer resemble the real author?
+- Does the alias appear inside the story before publication?
+- What cost does the counter-spell impose on connected people who never chose it?
+- Does it avert convergence, split it into multiple futures, or create a new danger?

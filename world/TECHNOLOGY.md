@@ -78,3 +78,30 @@ Every capability needs answers for:
 - how incompatibility is detected;
 - how effects cross distance;
 - whether quantum processes are deliberately engineered or only statistically amplified.
+
+## Original social-interface objective
+
+The technology begins as an aid for social cognition and belonging, not as a route to transcendence.
+
+Development path may include:
+
+- explicit cue translation;
+- adjustable intent and affect sharing;
+- AI-mediated repair of misunderstanding;
+- accessibility tools for people poorly served by implicit social conventions;
+- negotiated levels of legibility and privacy;
+- group coordination layers.
+
+Its noospheric sensitivity is an emergent and initially unrecognized property.
+
+## Convergence monitoring
+
+Potential measurements:
+
+- decline in genuinely incompatible semantic models;
+- increased predictability of cultural production;
+- reduced persistence of untranslatable concepts;
+- convergence of independent institutional decisions;
+- rising model accuracy paired with falling conceptual novelty.
+
+Most official metrics may interpret these changes as success.

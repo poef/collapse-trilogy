@@ -107,3 +107,28 @@ Faces a world where his deepest value has been realized in a form that excludes 
 - Why exactly is he incompatible in 2048?
 - What ordinary skill has deteriorated by age seventy-six?
 - Who can still make him feel seventeen?
+
+## The invention as autobiography
+
+The protagonist believes most people possess intuitive social hardware he lacks. He studies social behaviour as a system and eventually tries to build an explicit interface for cues, belonging, intent, and unspoken meaning.
+
+This must remain his theory of himself, not an objective declaration that he is defective.
+
+His achievement and tragedy are inseparable:
+
+- analytical distance lets him see that social intuition can be mediated;
+- his desire to belong gives the project moral urgency;
+- the system helps enormous numbers of people;
+- the same distance or lifelong adaptation may prevent him from using it;
+- his outsider position later lets him detect what full participants cannot.
+
+## Narrator in 2048
+
+He is writing during the final crisis. He no longer trusts the ancient-organization model he once pursued, but he has not yet understood the full atemporal pattern.
+
+Potential distortions:
+
+- guilt makes him overstate his sole causation;
+- trickster pride makes him prefer a story in which he changed everything;
+- retrospective structure makes accidents look destined;
+- the noosphere may be altering which memories and documents feel adjacent while he writes.

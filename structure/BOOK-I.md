@@ -86,3 +86,19 @@ The saved person, exposed system, or restored connection produces evidence that 
 Book I's fragments should initially strengthen the appearance of historical fiction. Later 1990s fragments may contain one or two strange recurrences hidden among ordinary hacker traffic.
 
 The protagonist does not yet organize his life around them. The clues should be concrete enough to become meaningful later but weak enough that ignoring them is rational.
+
+## Opening execution
+
+1. Two-line 2048 frame only.
+2. Heading: **Berlin — 9 November 1989**.
+3. Immediate action with a clear personal objective or danger.
+4. Realtime confusion as the border’s authority collapses.
+5. First noospheric sensation presented without interpretation.
+6. Crossing or equivalent physical release.
+7. Brief return of the older narrator, who can explain later historical ordering but not cosmology.
+
+## Book I hidden danger
+
+The 2048 conflict should contain early evidence that the connected system is not merely producing magical ability. Something about novelty, disagreement, art, prediction, or childhood imagination is changing.
+
+The protagonist can see the symptom but need not yet name semantic convergence.

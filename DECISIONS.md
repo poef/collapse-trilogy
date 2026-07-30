@@ -69,3 +69,31 @@ Record decisions that materially affect the story. Preserve old entries when rev
 **Decision:** Reuse the strongest old future-world material as a disputed long-range scenario inside 2048.  
 **Reason:** Its ecological ethics and social contradictions support the new themes, while its literal timescale and extreme geography would overload 2048.  
 **Consequences:** The scenario may help justify human–AI integration and may itself act as a future attractor.
+
+### 2026-07-30 — Immediate opening and layered narrator
+
+**Status:** CANON  
+**Decision:** Open with the two 2048 lines, then cut directly to **Berlin — 9 November 1989** and remain inside a fast, stream-of-consciousness action movement until it reaches a natural capstone. The narrator is writing during the final 2048 arc and has not yet reached the trilogy’s final understanding.  
+**Reason:** This hooks the reader as action and apparent historical fiction while preserving conspiracy and cosmological tension.  
+**Consequences:** Retrospective commentary must respect the narrator’s current knowledge state. Place-and-date headings become a trusted convention that can later be violated sparingly.
+
+### 2026-07-30 — Social connection as the invention’s original purpose
+
+**Status:** CANON  
+**Decision:** The protagonist tries to build the intuitive social faculty he believes he lacks, allowing people to understand cues, belonging, and unspoken meaning more explicitly.  
+**Reason:** This grounds the world-changing technology in a personal and emotionally credible need.  
+**Consequences:** The system must deliver real humane benefits. His inability to use it is tragic but cannot imply that less-social minds are objectively defective.
+
+### 2026-07-30 — Semantic convergence as concealed danger
+
+**Status:** PROVISIONAL  
+**Decision:** Deep connection gradually erodes irreducible conceptual difference while preserving visible individuality and improving most social metrics.  
+**Reason:** The danger becomes hardest to perceive from inside the successful system and directly extends the themes of belonging, privacy, plurality, and noospheric crystallization.  
+**Consequences:** Outsiders and pattern-sensitive people can detect what insiders cannot. The future attractor may be created through this convergence.
+
+### 2026-07-30 — The novel as counter-spell
+
+**Status:** PROVISIONAL  
+**Decision:** The 2026 novel is a noospheric pattern required in 2048. Reading it strengthens an alternative form of shared belonging that preserves untranslatable difference.  
+**Reason:** This makes the metafiction causally necessary and turns the reader into a participant rather than the target of a final joke.  
+**Consequences:** The protagonist again acts without informed consent. Success may restore harmful friction and weaken collective action. Authorship is distributed among writer, protagonist, future pressure, and readers.

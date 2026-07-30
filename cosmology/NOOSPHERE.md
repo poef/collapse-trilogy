@@ -95,3 +95,13 @@ The horror is not necessarily hostility. A far-future collective may treat an in
 ## Conspiracy as recurrence
 
 An apparent secret order may be a pattern repeatedly crystallized by meaning-adjacent conditions. Real organizations can form around it, but no organization possesses the whole pattern. Attempts to discover or imitate it may strengthen its physical instantiation.
+
+## Stories as durable structures
+
+Stories can become unusually coherent noospheric forms because many different minds instantiate a recognizable pattern without holding identical internal representations.
+
+This makes narrative a possible counterweight to semantic convergence: a story can be shared while preserving disagreement, ambiguity, private imagery, and incompatible emotional meanings.
+
+A sufficiently widespread story may influence crystallization, especially when it organizes attention and action around a future possibility.
+
+The direction of physical authorship and noospheric causation need not match. A story written in 2026 may be partly caused by a need in 2048.

@@ -65,3 +65,19 @@ Apparent prophecy may combine:
 - Is the noosphere equivalent to an informational state space or something more?
 - Can noospheric causation be distinguished experimentally from sufficiently powerful prediction and coordination?
 - Is backwards influence real or a perspective produced by atemporal structure?
+
+## Semantic attractors and narrative amplification
+
+A distributed human–AI network may create a strong semantic attractor: many minds repeatedly translating experience into a mutually compatible model.
+
+The attractor can amplify tiny noospheric biases because it supplies:
+
+- repeated shared representation;
+- coordinated attention;
+- rapid behavioural feedback;
+- physical infrastructure that acts on predictions;
+- persistence across individual lifetimes.
+
+A widely read narrative may establish a competing attractor without requiring identical interpretation. Its measurable physical influence would still occur through attention, decisions, communication, probability amplification, and self-consistent reach-back rather than direct violation of conservation laws.
+
+OPEN: what empirical signal distinguishes a noospheric narrative effect from ordinary cultural influence?

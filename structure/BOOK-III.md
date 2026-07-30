@@ -31,3 +31,18 @@ The reader should be able to defend more than one interpretation of whether the 
 - freed the noosphere;
 - wounded Time;
 - completed an event that had always reached back to cause itself.
+
+## Counter-spell arc
+
+The protagonist learns that the dangerous transformation is semantic convergence toward an incomprehensible far-future humanity.
+
+The book being written is part of the attempted remedy. Its story must make many readers inhabit a shared emotional structure without forcing a single interpretation.
+
+The final conflict is not simply whether to activate the spell, but:
+
+- whether he has the right to recruit readers and connected people into it;
+- what valuable forms of connection will be lost;
+- whether unpredictable plurality is survivable under planetary pressure;
+- whether the counter-pattern prevents one future or creates several stranger ones.
+
+The writer’s 2026 role and distributed authorship become visible here.

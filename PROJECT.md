@@ -55,3 +55,19 @@ Each genre remains partly true after later reframing.
 ## Social field and documentary form
 
 The principal cast does not contain the world. Short signals and brief lives outside the main plot begin as historical documentary texture, become network traffic and conspiracy archive, and may eventually become direct noospheric expression. The reader should first mistake the work for historical fiction before realizing that its form is participating in the cosmology.
+
+## Central emotional contradiction
+
+The protagonist tries to solve the pain of social exclusion by building a missing channel of belonging. The invention works, but its deepest success threatens the capacity for irreducible difference.
+
+The trilogy’s emerging moral centre is:
+
+> To be understood is a profound human need. To remain partly unknowable may be a profound human right.
+
+The books should not settle this as an accepted maxim. They should make the reader experience both the suffering caused by distance and the danger of eliminating it.
+
+## Metafictional purpose
+
+The novel may itself be the protagonist’s countermeasure. Its power comes not from communicating one doctrine but from being held differently by many readers while remaining recognizably shared.
+
+The writer in 2026, the narrator in 2048, the far-future attractor, and the readers may all participate in causing the same artefact across noospheric rather than chronological time.

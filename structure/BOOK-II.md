@@ -40,3 +40,15 @@ Possible action sources:
 - betrayal by someone using his obsession for profit or power.
 
 His central error is to search for a continuous organization and original source. The book should contain genuine conspiracies, but none is the whole answer.
+
+## Narrator and conspiracy reframe
+
+The post-2001 investigation must remain compelling on its own terms. The narrator knows by 2048 that the ancient organization model failed, but should not pre-empt the evidence or ridicule his younger conclusions.
+
+Book II can reveal:
+
+- recurrence without transmission;
+- future artefacts or phrases appearing in older contexts;
+- human groups imitating a pattern they think they inherited;
+- early 2026 writer fragments that appear unrelated;
+- the possibility that the conspiracy is a semantic attractor rather than a command structure.

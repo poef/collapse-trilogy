@@ -39,3 +39,9 @@ Use these labels throughout the repository:
 - **OPEN** — unresolved.
 - **RESEARCH** — needs factual investigation.
 - **HIDDEN AUTHOR KNOWLEDGE** — may be true in the deep model but not stated in the books.
+
+## New central reference files
+
+- `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
+- `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
+- `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.

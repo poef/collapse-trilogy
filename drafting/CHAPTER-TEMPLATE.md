@@ -59,3 +59,12 @@ What must remain unexplained?
 - [ ] Continuity ledger updated.
 - [ ] Reader promises updated.
 - [ ] New canon or open questions recorded.
+
+## Temporal presentation
+
+**Printed heading:**  
+**Physical place/date:**  
+**Heading reliable:** yes / no  
+**Narrator knowledge at capstone:**  
+
+If the heading deviates, what story or noospheric function justifies it?

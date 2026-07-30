@@ -102,3 +102,19 @@ The conspiracy plot develops in stages:
 3. **Book III:** he learns that repeated manifestations need not share a historical transmission path. The “conspiracy” is a shape in noospheric time, possibly originating in far-future humanity and partly enabled by his own project.
 
 The personal mystery can close while the larger ontology remains open.
+
+## Narration across the trilogy
+
+The narrator’s act of reconstruction is itself part of the 2048 plot.
+
+### Book I
+
+He tells history with apparent confidence while signalling that his old conspiracy model has failed. The reader does not yet know why he is writing.
+
+### Book II
+
+His capstones become less stable as documents, memories, and repeated patterns refuse a single chronological account. The writer’s 2026 presence may first become detectable.
+
+### Book III
+
+Narrator and reader discover that the account is an intervention. The narrative’s plurality must become materially relevant to averting semantic convergence.

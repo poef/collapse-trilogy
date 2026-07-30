@@ -54,3 +54,27 @@ The experience may be true. The explanation belongs to the experiencer and can b
 ## Trickster rule
 
 Every opened boundary should free something and expose something.
+
+## Opening mode
+
+After the two-line frame and place/date heading:
+
+- stay immediate;
+- prefer perception and bodily reaction over composed description;
+- allow incomplete thoughts, corrections, and misread signals;
+- keep the physical objective legible;
+- use only knowledge and vocabulary available to the seventeen-year-old;
+- defer retrospective interpretation until the opening movement concludes.
+
+## Narrator knowledge rule
+
+The older voice is not the author’s omniscient mouthpiece. Before every retrospective statement, ask:
+
+- What does the narrator know at the moment of writing?
+- Which former explanation has he abandoned?
+- Which newer explanation has he not yet reached?
+- Is confidence coming from evidence, guilt, or the need to impose order?
+
+## Plural-story rule
+
+If the book becomes a counter-spell preserving irreducible difference, its form must permit materially different good-faith readings. Do not make the final moral interpretation collapse into one correct slogan.

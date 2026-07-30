@@ -76,3 +76,16 @@ Adaptation for this project:
 The modes evolve historically: archival texture in 1989, network traffic around 2001, conspiracy archive afterward, and possibly direct noospheric signal by 2048.
 
 Do not borrow Brunner's named divisions or reproduce his arrangement mechanically. The formal device must serve this trilogy's temporal and noospheric logic.
+
+## *Stand on Zanzibar* — further structural use
+
+The documentary collage can initially convince the reader that the book is historical fiction. Its function later changes:
+
+- historical record;
+- network traffic;
+- social sensorium;
+- traces of the 2026 writer;
+- evidence of the book spreading;
+- possible direct noospheric expression.
+
+The world, readership, and publication history become part of the cast without replacing the principal human story.

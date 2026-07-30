@@ -37,3 +37,21 @@ Drop fragments here without deciding where they belong.
 - The protagonist spends the 1990s hacking ordinary systems; only after the dot-com collapse does he have the means and emptiness to pursue the pattern seriously.
 - Social fragments begin as historical documentary evidence, mutate into network traffic, and may eventually become the noosphere speaking through the novel.
 - “2171” can be an in-world forecast that predicts, justifies, and perhaps helps cause a distant future.
+
+## Evening additions — opening, convergence, and counter-spell
+
+- The opening contains only the two world-ending lines before **Berlin — 9 November 1989**.
+- Berlin begins as fast action and stream of consciousness, with the young protagonist fully in the moment.
+- The future narrator returns only after the contained action movement.
+- Place/date headings start as documentary truth and later become subtly unreliable.
+- The narrator writes while the 2048 ending is happening and is still discovering the truth.
+- He has abandoned the conventional ancient-conspiracy explanation but not yet found the noospheric one.
+- He originally wants to add the intuitive social faculty he believes he lacks.
+- The invention works and becomes an antenna into the noosphere.
+- The danger is semantic convergence: surface individuality remains while truly different conceptual worlds disappear.
+- Outsiders and pattern-sensitive people see what successful insiders cannot.
+- The book is a counter-pattern made strong by many different readings.
+- It is physically written in 2026 because it is needed in 2048.
+- The fictional writer is a character, probably indirect and possibly pseudonymous.
+- Authorship is distributed across writer, protagonist, future humanity, and readers.
+- The protagonist preserves consent and plurality through an intervention that itself lacks consent.

@@ -100,3 +100,21 @@ By late Book III, the distinction between documentary fragment and noospheric tr
 - Do not label every fragment with an authoritative date and source; uncertainty should grow over time.
 - Do not let fragments replace scenes that need emotional consequence.
 - Do not copy the named formal divisions of *Stand on Zanzibar* mechanically.
+
+## The 2026 writer strand
+
+A sparse set of `Lives` or document fragments may follow the fictional writer who physically produces the novel.
+
+At first these can resemble peripheral contemporary material rather than a fourth principal era. Possible forms:
+
+- notes from an abandoned 2171 project;
+- a version-control entry;
+- correspondence about a pen name;
+- a discarded opening;
+- reader reactions;
+- publication metadata;
+- a phrase invented in 2048 appearing in a 2026 draft.
+
+Use very little. The reader should recognize the writer as structurally important only after enough evidence accumulates.
+
+Signals can also track the spell’s growth through reviews, quotations, adaptations, censorship, classroom use, private reading, and mistranslation. Different readings should strengthen plurality rather than uniform doctrine.

@@ -90,3 +90,17 @@ Dates are provisional unless marked canon.
 - **CANON:** A large incompatible population exists.
 - **OPEN:** What exactly ends.
 - **OPEN:** Whether the event is catastrophe, succession, liberation, crystallization, or several at once.
+
+## 2026: physical origin of the book
+
+- **PROVISIONAL:** A fictional writer begins or completes the novel under pressure he understands as creative inspiration.
+- **PROVISIONAL:** Earlier abandoned future material contains fragments of the same attractor.
+- **PROVISIONAL:** Publication begins accumulating readers and noospheric coherence decades before the 2048 crisis.
+- **OPEN:** Publication date, alias, early reception, and whether the protagonist encounters the book before understanding it.
+
+## 2048: narration and intervention
+
+- **CANON:** The protagonist is writing or assembling the account during the final arc.
+- **CANON:** He already knows his conventional conspiracy theory is inadequate.
+- **PROVISIONAL:** He discovers that the novel published in 2026 is the counter-pattern he now needs.
+- **OPEN:** Whether he edits, completes, redistributes, translates, or merely activates attention around it.

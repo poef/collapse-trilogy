@@ -47,3 +47,19 @@ Whenever a chapter uses an exact year, calculate ages for every recurring charac
 - Flashback transitions may accidentally imply knowledge travelling in ordinary memory rather than noospheric structure.
 - A character appearing across 1989 and 2048 needs plausible age, health, or succession.
 - Historical events must not be rearranged merely for thematic convenience without clear fictionalization.
+
+## Narrator knowledge ledger
+
+Track separately from the younger protagonist’s knowledge.
+
+| Point in narration | Knows | Suspects | Former model rejected | Still misunderstands |
+|---|---|---|---|---|
+| Opening | third ending underway; own causal role; old conspiracy model inadequate | larger pattern | single ancient organization | noospheric spell and distributed authorship |
+|  |  |  |  |  |
+
+## Heading integrity
+
+| Chapter | Printed place/date | Physical event place/date | Reliable? | Reason for deviation |
+|---|---|---|---|---|
+| Opening | Berlin — 9 November 1989 | same | yes | establishes rule |
+|  |  |  |  |  |

@@ -75,3 +75,21 @@ Historical events are not backdrop. They are examples of possibilities becoming 
 A story may be a noospheric structure capable of reproducing itself through readers.
 
 This theme should remain optional until the metafictional mechanism is chosen.
+
+## Belonging without complete understanding
+
+The protagonist’s project asks whether social suffering can be solved by making people more mutually legible.
+
+The counter-question is whether some remainder must resist translation for separate persons, cultures, and futures to continue existing.
+
+Neither side is morally safe:
+
+- distance produces loneliness, exclusion, cruelty, and preventable conflict;
+- perfect mediation may produce convergence, absorption, and loss of surprise;
+- restoring difference may also restore misunderstanding and collective failure.
+
+## Authorship and consent
+
+The protagonist tries to preserve the right to remain partly unknowable by using unsuspecting readers as components in a noospheric intervention.
+
+The contradiction should remain active rather than excused by necessity.

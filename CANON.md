@@ -77,3 +77,26 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The apparent ancient or eldritch influence may originate in far-future humanity transformed beyond present comprehension.
 - **PROVISIONAL:** Some clues that shape the protagonist's life may be effects of the 2048 project and its descendants reaching backward through noospheric nearness.
 - **PROVISIONAL:** The abandoned “2171” future survives inside the novel as a contested scenario, ideology, or model rather than the literal setting.
+
+## Opening, narration, and the book
+
+- **CANON:** The novel opens with exactly the two lines about the third world ending, followed immediately by the heading **Berlin — 9 November 1989**.
+- **CANON:** The opening Berlin movement is fast, immediate, and stream-of-consciousness, with no future reflection until the contained action sequence ends.
+- **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
+- **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
+- **CANON:** Early narration has three distinct knowledge levels: the young protagonist’s experience, the older narrator’s incomplete interpretation, and the understanding reached only during the final arc.
+- **CANON:** By the opening, the narrator knows his old conventional conspiracy model no longer fits but does not yet know the atemporal noospheric explanation.
+- **PROVISIONAL:** The physical novel written in 2026 is itself a noospheric intervention needed in 2048.
+- **PROVISIONAL:** Reading strengthens the story-pattern in the noosphere until it can influence physical crystallization.
+- **PROVISIONAL:** A fictional writer in 2026 is one participant in the distributed authorship of the book.
+
+## Connection and danger
+
+- **CANON:** The protagonist’s original aim is to create a technical equivalent of the intuitive social faculty he believes he lacks.
+- **CANON:** The invention genuinely improves belonging, mutual understanding, accessibility, and collective coordination.
+- **CANON:** It unexpectedly amplifies latent human coupling to the noosphere.
+- **CANON:** The protagonist cannot fully use the mature system, while a large and diverse population is likewise incompatible or refuses participation.
+- **PROVISIONAL:** The principal hidden danger is semantic convergence: people remain individually recognizable but lose fundamentally different conceptual worlds.
+- **PROVISIONAL:** The danger is difficult or impossible to perceive from fully inside the connected system because its visible social outcomes continue improving.
+- **PROVISIONAL:** The novel acts as a counter-pattern intended to preserve belonging without complete legibility or absorption.
+- **PROVISIONAL:** The countermeasure may restore uncertainty, loneliness, conflict, and reduced collective capacity, while recruiting readers without informed consent.
