@@ -1,0 +1,41 @@
+# Noosphere Trilogy
+
+A working repository for a science-fiction trilogy that initially reads as science fantasy, occult conspiracy, historical fiction, and technological thriller. Its apparent supernatural elements have plausible scientific roots, but the final explanation should deepen the mystery rather than close it.
+
+The trilogy follows one man through three world endings:
+
+- **1989:** the fall of the Berlin Wall;
+- **2001:** the collapse of the first imagined Web during the dot-com crash;
+- **2048:** a transformation he helped set in motion.
+
+The protagonist appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
+
+## Repository principles
+
+1. **The author remains the author.** These documents support invention, continuity, critique, and revision. They should not prescribe prose.
+2. **Canon must be explicit.** Confirmed decisions belong in `CANON.md` or the relevant reference file.
+3. **Unresolved ideas remain unresolved.** Put them in `OPEN-QUESTIONS.md`; do not quietly turn attractive speculation into fact.
+4. **The human story stays foregrounded.** The noosphere, emergent entities, and conscious Time are deep physics and thematic pressure, not a cosmology lecture.
+5. **Mystery survives explanation.** Scientific accounts should constrain the world and explain mechanisms without exhausting their meaning.
+6. **One chapter, one principal period.** Chapters may contain brief intrusions, but each should have a clear temporal home.
+7. **Structure is fractal, not mechanical.** Patterns recur at several scales while changing meaning.
+
+## Suggested working order
+
+1. Resolve the immediate 2048 conflict.
+2. Build the principal supporting cast.
+3. Define the protagonist’s hacker-to-founder venture.
+4. Give each book its own dramatic question and ending.
+5. Build a provisional chapter map.
+6. Draft Book I while maintaining the continuity and reader-promise files.
+
+## Status labels
+
+Use these labels throughout the repository:
+
+- **CANON** — accepted and stable unless deliberately revised.
+- **PROVISIONAL** — currently preferred, but open to change.
+- **OPTION** — one possibility among several.
+- **OPEN** — unresolved.
+- **RESEARCH** — needs factual investigation.
+- **HIDDEN AUTHOR KNOWLEDGE** — may be true in the deep model but not stated in the books.

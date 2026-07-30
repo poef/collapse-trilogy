@@ -1,0 +1,94 @@
+# Provisional trilogy architecture
+
+**Status: PROVISIONAL**
+
+## Macro movement
+
+The trilogy gradually changes the reader’s model:
+
+1. **Events:** a man is present when worlds end.
+2. **Pattern:** the endings, technologies, and mystical events are connected.
+3. **Agency:** the pattern may be using stories, people, and networks to crystallize itself.
+
+The exact titles and book-level plots remain open.
+
+## Book I — The apparent hero
+
+### Function
+
+Introduce the three periods, establish the protagonist’s guilt, make 2048 tangible, and present genuine science-fantasy phenomena without explaining them.
+
+### Reader question
+
+What did he do, and what is happening to connected people now?
+
+### Likely dominant genres
+
+- historical coming-of-age;
+- near-future science fiction;
+- hacker adventure.
+
+### Required outcomes
+
+- The Wall falls and establishes “belief changes first; matter follows.”
+- The young protagonist crosses a personal boundary.
+- The hacker period shows skill, belonging, risk, and first moral compromise.
+- 2048 presents a concrete conflict among connected and incompatible people.
+- At least one apparent magical event cannot be dismissed.
+- The protagonist wins or saves something in a conventionally heroic way.
+- The ending reveals that his victory advances a larger and less comprehensible process.
+
+## Book II — The pattern
+
+### Function
+
+Expose the deeper continuity among the three periods, intensify conspiracy and horror, and reveal that the protagonist’s recurring role is trickster-shaped.
+
+### Reader question
+
+Who or what has been steering these events, and why does the same pattern recur?
+
+### Likely dominant genres
+
+- cyber/crime thriller;
+- conspiracy fiction;
+- psychedelic mystery;
+- occult horror.
+
+### Required outcomes
+
+- The dot-com ending becomes emotionally and morally complete.
+- A person harmed by the protagonist’s earlier choices becomes central.
+- Human conspiracies prove real but partial.
+- Different mystical experiences overlap without agreeing.
+- The protagonist recognizes that his humane project has a non-human dimension.
+- He chooses to continue despite a credible warning.
+- The book’s temporal structure becomes visibly causal in both directions.
+
+## Book III — The opened boundary
+
+### Function
+
+Complete the 2048 transformation, provide hard-science roots for much of the apparent magic, and reveal without exhausting the noospheric stakes.
+
+### Reader question
+
+Can or should the third ending be prevented, and what would prevention destroy?
+
+### Likely dominant genres
+
+- science fantasy;
+- technological tragedy;
+- eldritch horror;
+- metafiction.
+
+### Required outcomes
+
+- The protagonist’s precise contribution becomes clear.
+- Incompatible people have agency and internal conflict rather than serving as victims.
+- Connected life is shown as genuinely valuable.
+- Scientific models explain constraints and some mechanisms.
+- Emergent entities and conscious Time remain partly beyond interpretation.
+- The hero’s journey resolves as a trickster’s return with a boon that cannot restore the old world.
+- The book itself may become causally visible.
+- The ending changes the meaning of “because of me” without simply acquitting or condemning him.

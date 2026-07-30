@@ -1,0 +1,83 @@
+# Timeline
+
+Dates are provisional unless marked canon.
+
+## Before 1989
+
+### c. 1972
+- **CANON:** Protagonist is born in Western Europe.
+
+### c. 1986
+- **PROVISIONAL:** At about fourteen, he visits divided Berlin.
+- **CANON SOURCE MATERIAL:** He takes home a small fragment of the Wall.
+- **OPEN:** How he acquires it and when he loses it.
+
+## 1989: first ending
+
+### 9 November 1989
+- **CANON:** At seventeen, he is in Berlin during the fall of the Wall.
+- **OPEN:** Reason for being there.
+- **OPEN:** Exact location and personal plot.
+- **PROVISIONAL:** He experiences a faint noospheric event that he interprets psychologically or aesthetically.
+- **STRUCTURAL MEANING:** The idea of the Wall collapses before the material structure disappears.
+
+## 1990–1994: hacker formation
+
+- **CANON:** He studies computing or is moving toward formal computer-science study.
+- **CANON:** Friends participate in early Dutch hacker culture.
+- **CANON:** New criminal law causes many to stop.
+- **CANON:** He continues.
+- **OPEN:** Activities, victims, associates, and financial mechanism.
+- **OPEN:** First serious moral compromise.
+
+## Mid-to-late 1990s: legitimacy and ascent
+
+- **CANON:** Hacker skill and illicit resources are converted into a legitimate venture.
+- **CANON:** He becomes wealthy but not famous.
+- **OPEN:** Product and company.
+- **OPEN:** Relationship to investors, intelligence services, activists, and criminals.
+- **PROVISIONAL:** He learns to describe the same boundary crossing differently depending on audience.
+
+## 2000–2002: second ending
+
+- **CANON:** Dot-com collapse is the second world ending.
+- **CANON:** The collapse destroys the first utopian image of the Web while enabling its later centralized and material form.
+- **OPEN:** Exact personal loss.
+- **OPEN:** Exact source of his post-crash advantage.
+- **OPEN:** Whether the book uses 2001 narrowly or a broader 2000–2002 span.
+
+## 2000s–2020s: infrastructure and influence
+
+- **CANON:** His wealth and credibility provide influence without public fame.
+- **OPEN:** Whether he becomes investor, founder, standards-maker, research patron, infrastructure owner, or quiet broker.
+- **OPEN:** Relationships that persist into 2048.
+
+## 2026
+
+- **REFERENCE:** He is about fifty-four.
+- **REFERENCE:** Present-day AI is still understood as an early phase from the perspective of 2048.
+- **OPEN:** Whether any chapters occur near the reader’s present.
+
+## 2030s: connection project
+
+- **PROVISIONAL:** AI becomes pervasive infrastructure.
+- **PROVISIONAL:** Neural or cognitive interfaces move from medical and professional uses into ordinary life.
+- **OPEN:** Protagonist’s intervention.
+- **OPEN:** First known incompatibility.
+- **OPEN:** First undeniable noospheric anomaly.
+
+## 2040s: phase transition
+
+- **CANON:** Connection allows some humans to perceive noospheric relationships.
+- **PROVISIONAL:** Exceptional users develop reliable effects interpreted as magic.
+- **PROVISIONAL:** Researchers explain these as properties of human–AI networks.
+- **HIDDEN AUTHOR KNOWLEDGE:** The network may be creating a channel through which older noospheric structures can perceive and influence matter.
+
+## 2048: third ending
+
+- **CANON:** Protagonist is approximately seventy-six.
+- **CANON:** He considers himself substantially responsible.
+- **CANON:** He cannot fully participate in the connected state.
+- **CANON:** A large incompatible population exists.
+- **OPEN:** What exactly ends.
+- **OPEN:** Whether the event is catastrophe, succession, liberation, crystallization, or several at once.
