@@ -27,3 +27,13 @@ Drop fragments here without deciding where they belong.
 ## New fragments
 
 - 
+
+## Later additions
+
+- The apparent ancient gods may be far-future humanity, transformed beyond recognition and reaching backward through noospheric nearness.
+- A conspiracy can be real as a shape without existing as one organization.
+- Conspiracy theorists detect correspondences but mistake pattern for command structure.
+- Investigating or fabricating the conspiracy helps instantiate it.
+- The protagonist spends the 1990s hacking ordinary systems; only after the dot-com collapse does he have the means and emptiness to pursue the pattern seriously.
+- Social fragments begin as historical documentary evidence, mutate into network traffic, and may eventually become the noosphere speaking through the novel.
+- “2171” can be an in-world forecast that predicts, justifies, and perhaps helps cause a distant future.

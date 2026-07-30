@@ -80,3 +80,9 @@ The saved person, exposed system, or restored connection produces evidence that 
 - Whether the trickster is conscious.
 - Exact nature of the third ending.
 - Whether the narrator is writing before, during, or after the event.
+
+## Signals and early anomalies
+
+Book I's fragments should initially strengthen the appearance of historical fiction. Later 1990s fragments may contain one or two strange recurrences hidden among ordinary hacker traffic.
+
+The protagonist does not yet organize his life around them. The clues should be concrete enough to become meaningful later but weak enough that ignoring them is rational.

@@ -24,3 +24,19 @@ Candidate form:
 The protagonist knowingly continues or protects the connection project after receiving a warning that would justify stopping it.
 
 His choice must be understandable, morally serious, and not reducible to ambition.
+
+## Conspiracy engine
+
+The dot-com collapse leaves the protagonist with resources, access, and an absence of purpose. He returns to anomalies collected during the 1990s and begins treating them as one problem.
+
+Possible action sources:
+
+- intrusion into old or abandoned systems;
+- pursuit of people behind handles and shell organizations;
+- travel to archives, former intelligence sites, religious communities, and failed companies;
+- break-ins or theft involving physical records that cannot be searched remotely;
+- surveillance by real organizations that believe he has discovered them;
+- deliberate fabrication of evidence to provoke a response;
+- betrayal by someone using his obsession for profit or power.
+
+His central error is to search for a continuous organization and original source. The book should contain genuine conspiracies, but none is the whole answer.

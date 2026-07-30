@@ -51,3 +51,7 @@ The reader should repeatedly revise what kind of book they are reading:
 - metafictional intervention.
 
 Each genre remains partly true after later reframing.
+
+## Social field and documentary form
+
+The principal cast does not contain the world. Short signals and brief lives outside the main plot begin as historical documentary texture, become network traffic and conspiracy archive, and may eventually become direct noospheric expression. The reader should first mistake the work for historical fiction before realizing that its form is participating in the cosmology.

@@ -173,3 +173,37 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Is the final self-reference literal, psychological, technological, or undecidable?
 - How early should structural clues appear?
 - How can this remain unsettling rather than cute?
+
+## Signals and lives
+
+- How frequently should documentary fragments appear in each book?
+- Are they typographically distinguished, titled, dated, or initially presented without explanation?
+- Which 1989 fragments are authentic historical records and which are invented?
+- When does the reader first encounter a fragment with impossible provenance?
+- Does one minor “life” recur unknowingly across periods through descendants, roles, or noospheric similarity?
+- When does the reader realize the fragments are not merely documentary texture?
+- Who, if anyone, assembled them inside the fictional world?
+
+## Atemporal conspiracy
+
+- What symbol, phrase, protocol, or social arrangement first recurs?
+- Which early 1990s anomaly is memorable but insufficient to trigger obsession?
+- What post-2001 event makes the old fragments impossible for him to ignore?
+- What real human organization does he first mistake for the whole conspiracy?
+- Does he infiltrate, expose, finance, imitate, or accidentally create it?
+- Which evidence is genuine recurrence, which is ordinary coordination, and which is fraud?
+- Who profits from conspiracy belief?
+- When does he abandon the search for a central source?
+- Is far-future humanity deliberately reaching backward or simply exerting structural pressure by existing?
+- Do future entities still regard themselves as human?
+- Does the 2048 project create the channel, amplify an existing one, or only make it measurable?
+
+## The 2171 scenario
+
+- Who creates or publishes it?
+- Is “2171” one canonical forecast or a family of contested model runs?
+- How accurate has it already proved by 2048?
+- Which political movement adopts intergenerational freedom as its core principle?
+- What present freedoms are restricted in its name?
+- Does the protagonist believe in the scenario, exploit it, or help build it?
+- Is the scenario a warning about a future, an instrument that causes it, or both?

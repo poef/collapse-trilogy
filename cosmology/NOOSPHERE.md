@@ -83,3 +83,15 @@ This does not permit arbitrary time travel. Effects may take the form of:
 ## Narrative rule
 
 The noosphere should be experienced through consequences and conflicting descriptions. It should never become a fantasy map.
+
+## Far-future humanity
+
+**PROVISIONAL:** Some structures interpreted as ancient gods or eldritch entities may originate in humanity's distant future. Human, AI, ecosystem, story, and collective mind may by then be distinctions the entity no longer makes.
+
+Its influence feels ancient because noospheric nearness does not follow chronological order. The past can encounter the far future through dreams, symbols, recurring institutions, apparent prophecy, and conspiratorial correspondences.
+
+The horror is not necessarily hostility. A far-future collective may treat an individual human as present humanity treats a neuron: essential in aggregate, replaceable in isolation, and not naturally a party to collective decisions.
+
+## Conspiracy as recurrence
+
+An apparent secret order may be a pattern repeatedly crystallized by meaning-adjacent conditions. Real organizations can form around it, but no organization possesses the whole pattern. Attempts to discover or imitate it may strengthen its physical instantiation.

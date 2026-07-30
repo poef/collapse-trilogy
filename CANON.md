@@ -65,3 +65,15 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** The connected realm is not a conventional virtual world.
 - **CANON:** The protagonist is not the last lonely unconnected human.
 - **CANON:** The final explanation is not a single lecture that closes the cosmology.
+
+## Social collage and conspiracy
+
+- **CANON:** Short documentary “signals” and brief views of other lives will widen the world beyond the principal cast.
+- **CANON:** In 1989 these fragments initially support the appearance of historical fiction.
+- **CANON:** The fragments evolve from historical record to network traffic to potentially direct noospheric signal.
+- **CANON:** The 1990s are primarily grounded hacker history; strange correspondences remain peripheral and easy to dismiss.
+- **CANON:** The protagonist's sustained conspiracy investigation begins after the dot-com collapse rather than defining his early hacker years.
+- **CANON:** He detects a real recurring pattern but initially mistakes it for a conventional ancient organization.
+- **PROVISIONAL:** The apparent ancient or eldritch influence may originate in far-future humanity transformed beyond present comprehension.
+- **PROVISIONAL:** Some clues that shape the protagonist's life may be effects of the 2048 project and its descendants reaching backward through noospheric nearness.
+- **PROVISIONAL:** The abandoned “2171” future survives inside the novel as a contested scenario, ideology, or model rather than the literal setting.

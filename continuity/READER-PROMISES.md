@@ -23,3 +23,9 @@ At the end of each act:
 3. Which question was answered emotionally even if not cosmologically?
 4. Has any mystery survived only because characters avoid an obvious conversation?
 5. Did the act create more questions than the reader can hold?
+
+| What connects the recurring symbols and phrases? | late Book I | Book II–III | organization hypothesis becomes atemporal pattern | OPEN |
+| Is the conspiracy ancient? | Book II | Book III | chronologically no; experientially yes | OPEN |
+| Why do unrelated groups instantiate the same form? | Book II | Book III | noospheric nearness / imitation / fraud mix | OPEN |
+| Are the documentary fragments being assembled by someone? | Book I | Book III | metafictional treatment open | OPEN |
+| Is 2171 a forecast or an attractor? | Book II or III | End | remain partly ambiguous | OPEN |

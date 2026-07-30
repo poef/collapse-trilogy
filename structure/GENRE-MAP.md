@@ -111,3 +111,11 @@ Risk:
 
 Requirement:
 - the book’s self-involvement must alter stakes, not merely acknowledge the audience.
+
+## Documentary social collage
+
+This is not a separate genre so much as a carrier between genres.
+
+In 1989 it resembles archival historical fiction. Around 2001 it becomes digital documentary and social noise. During the conspiracy period it becomes an unstable archive. In 2048 it may become direct perception or transmission.
+
+Its transformation is one of the quiet clues that the novel itself is crossing the boundary it describes.

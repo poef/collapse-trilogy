@@ -29,6 +29,7 @@ Dates are provisional unless marked canon.
 - **CANON:** He continues.
 - **OPEN:** Activities, victims, associates, and financial mechanism.
 - **OPEN:** First serious moral compromise.
+- **CANON:** He encounters a few strange correspondences visible only through unusual access, but treats them as curiosities, jokes, corruption, or unrelated secrets.
 
 ## Mid-to-late 1990s: legitimacy and ascent
 
@@ -45,6 +46,14 @@ Dates are provisional unless marked canon.
 - **OPEN:** Exact personal loss.
 - **OPEN:** Exact source of his post-crash advantage.
 - **OPEN:** Whether the book uses 2001 narrowly or a broader 2000–2002 span.
+
+## 2001 onward: conspiracy investigation
+
+- **CANON:** After the crash, old anomalies become a sustained investigation rather than background curiosity.
+- **CANON:** He has money, access, technical credibility, and enough distance from ordinary work to pursue them.
+- **PROVISIONAL:** He becomes convinced that an ancient organization is coordinating across systems and periods.
+- **PROVISIONAL:** His investigation brings him into contact with real intelligence networks, cults, criminals, researchers, hoaxers, and opportunists.
+- **HIDDEN AUTHOR KNOWLEDGE:** The repeated pattern may originate partly in far-future humanity and in the protagonist's own later work.
 
 ## 2000s–2020s: infrastructure and influence
 

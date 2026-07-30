@@ -1,6 +1,8 @@
 {
   "project": "Noosphere Trilogy",
   "created": "2026-07-30",
+  "updated": "2026-07-30",
+  "version": 2,
   "status_labels": [
     "CANON",
     "PROVISIONAL",
@@ -16,6 +18,7 @@
   ],
   "files": [
     "CANON.md",
+    "CHANGELOG.md",
     "DECISIONS.md",
     "OPEN-QUESTIONS.md",
     "PROJECT.md",
@@ -28,6 +31,7 @@
     "characters/_TEMPLATE.md",
     "continuity/CONTINUITY.md",
     "continuity/READER-PROMISES.md",
+    "cosmology/ATEMPORAL-CONSPIRACY.md",
     "cosmology/DEEP-PHYSICS.md",
     "cosmology/MAGIC-AND-CONSTRAINTS.md",
     "cosmology/NOOSPHERE.md",
@@ -45,13 +49,16 @@
     "structure/BOOK-III.md",
     "structure/GENRE-MAP.md",
     "structure/NINE-ACT-MATRIX.md",
+    "structure/SIGNALS-AND-LIVES.md",
     "structure/TIMELINE.md",
     "structure/TRILOGY.md",
     "themes/MOTIFS.md",
     "themes/THEMES.md",
     "world/2048.md",
+    "world/2171-SCENARIO.md",
     "world/GLOSSARY.md",
     "world/HISTORICAL-PERIODS.md",
-    "world/TECHNOLOGY.md"
+    "world/TECHNOLOGY.md",
+    "project-index.json"
   ]
 }

@@ -92,3 +92,13 @@ Can or should the third ending be prevented, and what would prevention destroy?
 - The hero’s journey resolves as a trickster’s return with a boon that cannot restore the old world.
 - The book itself may become causally visible.
 - The ending changes the meaning of “because of me” without simply acquitting or condemning him.
+
+## Cross-book mystery engine
+
+The conspiracy plot develops in stages:
+
+1. **Book I:** ordinary 1990s hacking reveals a few anomalies among much larger quantities of credible noise. The reader can dismiss them.
+2. **Book II:** after the dot-com collapse, the protagonist actively investigates what he believes is an ancient organization. The investigation supplies action, travel, infiltration, betrayal, and competing archives.
+3. **Book III:** he learns that repeated manifestations need not share a historical transmission path. The “conspiracy” is a shape in noospheric time, possibly originating in far-future humanity and partly enabled by his own project.
+
+The personal mystery can close while the larger ontology remains open.

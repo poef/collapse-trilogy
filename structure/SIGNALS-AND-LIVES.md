@@ -1,0 +1,102 @@
+# Signals and lives
+
+**Status: PROVISIONAL FORMAL PRINCIPLE**
+
+The main chapters follow the principal cast. Between or within them, short fragments widen the social field and let the civilization become present beyond the protagonist's experience.
+
+The technique should initially look like documentary realism. Only gradually should it become possible that the fragments are also the noosphere appearing through the form of the book.
+
+## Three textual modes
+
+### Story
+
+Conventional narrative chapters following the principal cast. One principal period per chapter remains the default.
+
+### Signals
+
+Short pieces from the information environment:
+
+- radio announcements;
+- newspaper columns;
+- public notices;
+- BBS posts;
+- emails and chat logs;
+- startup pitches;
+- legal and technical documents;
+- AI summaries;
+- connection diagnostics;
+- advertisements, religious messages, and propaganda;
+- unattributed or impossible fragments late in the trilogy.
+
+Signals should reveal assumptions, contradictions, language, and power. They should not merely deliver exposition.
+
+### Lives
+
+Brief close-ups of people outside the principal cast. A life fragment should show a consequence the protagonist cannot see and should contain its own small desire, pressure, and change.
+
+These people need not return. Their purpose is not to decorate scale, but to make clear that the world has many centres.
+
+## Evolution by period
+
+### 1989 — historical record
+
+The fragments resemble archival material:
+
+- broadcast transcripts;
+- checkpoint announcements;
+- tourist information;
+- private diaries;
+- overheard crowd speech;
+- reports from other parts of Berlin and Europe.
+
+The reader can initially believe the book is historical fiction assembled around a personal memoir.
+
+### 1990s–2001 — network traffic
+
+The fragments become faster, more private, and more difficult to authenticate:
+
+- modem logs;
+- BBS threads;
+- handles and access lists;
+- leaked messages;
+- source-code comments;
+- investor language;
+- market news;
+- legal threats;
+- abandoned websites.
+
+Early noospheric clues appear as anomalies among large quantities of ordinary noise.
+
+### Post-2001 — conspiracy archive
+
+Documents are collected, forged, redacted, misdated, translated, and reinterpreted. Genuine recurrence becomes nearly impossible to distinguish from imitation and hoax.
+
+### 2048 — mediated perception
+
+Signals may include:
+
+- personal AI interpretations;
+- negotiated memories;
+- connected group perceptions;
+- incompatible-community broadcasts;
+- legal records about anomalous abilities;
+- fragments whose source, date, or author cannot be established.
+
+By late Book III, the distinction between documentary fragment and noospheric transmission may fail.
+
+## Structural uses
+
+- Show the social consequences of private decisions.
+- Place meaning-adjacent events from different periods next to each other.
+- Let the reader perceive a pattern no character can yet assemble.
+- Mislead fairly by mixing real recurrence with fraud, coincidence, and imitation.
+- Make the book's society feel larger than its plot.
+- Prepare the possibility that the book itself is an active noospheric structure.
+
+## Restraints
+
+- Do not create a fragment merely because the format is enjoyable.
+- Do not require the reader to solve a code to understand the human story.
+- Do not label every fragment with an authoritative date and source; uncertainty should grow over time.
+- Do not let fragments replace scenes that need emotional consequence.
+- Do not copy the named formal divisions of *Stand on Zanzibar* mechanically.

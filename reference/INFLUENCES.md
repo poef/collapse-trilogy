@@ -57,3 +57,22 @@ Starting inversion:
 Use as visible scaffolding and reader expectation. The underlying arc belongs to the trickster.
 
 The reframe must not say that the protagonist was never brave or loving. It says those virtues were carried by an archetype that does not restore order after returning with the boon.
+
+## *Stand on Zanzibar*
+
+Useful elements:
+
+- society feeling larger than the central plot;
+- rapid collage of public language, private lives, media, commerce, and institutions;
+- a future inferred through fragments rather than explained from one authoritative viewpoint;
+- stylistic form carrying social scale.
+
+Adaptation for this project:
+
+- **Story:** principal narrative chapters;
+- **Signals:** fragments from the information environment;
+- **Lives:** brief views of people beyond the principal cast.
+
+The modes evolve historically: archival texture in 1989, network traffic around 2001, conspiracy archive afterward, and possibly direct noospheric signal by 2048.
+
+Do not borrow Brunner's named divisions or reproduce his arrangement mechanically. The formal device must serve this trilogy's temporal and noospheric logic.
