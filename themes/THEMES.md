@@ -117,3 +117,17 @@ This danger should remain distinct from censorship or uniform opinion. It is the
 possibility through successful assistance.
 
 See `themes/PREMATURE-CRYSTALLIZATION.md`.
+
+## Memory, intimacy, and the right to revise oneself
+
+Perfect memory creates truth and continuity, but also removes forgetting as a social and
+psychological resource.
+
+See `themes/INTIMACY-AND-PRIVACY.md`.
+
+## Phase change
+
+World endings are not simple destruction. A stable pattern loses its ability to reproduce
+itself, and another phase propagates through the same material.
+
+See `themes/PHASE-CHANGE.md`.

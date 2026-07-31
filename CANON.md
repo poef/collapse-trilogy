@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-07-31
+Last updated: 2026-08-01
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -126,3 +126,57 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Human novelty often begins as something vague, contradictory, private, or apparently wrong. Immediate successful interpretation can prevent it from developing into a genuinely new form.
 - **CANON:** This danger should be attractive from inside the system because users experience relief, clarity, productivity, and recognition.
 - **CANON:** The novel's own AI-assisted development is a real-world analogue for this lure and should inform the book's moral honesty.
+
+## Cognitive memory layer
+
+- **CANON:** The invention's first concrete form captures the user's inner monologue: the language-shaped surface of conscious thought.
+- **CANON:** Captured thoughts are stored as a searchable autobiographical archive and retrieved through an AI assistant.
+- **CANON:** Retrieval gradually becomes immediate and anticipatory enough to feel like a new cognitive faculty rather than an external database.
+- **CANON:** The mature system becomes a technological layer of the brain: culturally and developmentally integrated rather than merely worn as a tool.
+- **CANON:** The device does not capture the whole mind. It privileges narratable, explicit thought while underrepresenting embodied, emotional, spatial, musical, intuitive, contradictory, and pre-verbal cognition.
+- **CANON:** Over time, users and institutions adapt toward what the layer can capture, retrieve, validate, and share.
+- **CANON:** This narrowing supplies one scientific root for the apparent loss of humanity's “soul.”
+- **CANON:** The system must not be described through a simplistic left-brain/right-brain model.
+
+## Shared memory and intimacy
+
+- **CANON:** Continuous memory can be shared selectively and eventually nearly in real time.
+- **CANON:** Couples become an early and emotionally decisive adoption path.
+- **CANON:** Shared memory can create genuine intimacy, mutual understanding, and a partially unified autobiographical identity.
+- **CANON:** The benefits are real and must not be treated merely as surveillance or invasion.
+- **CANON:** The same capability creates conflicts around unprocessed thoughts, privacy, consent, identity, separation, memory ownership, and the possibility of personal change.
+
+## Pattern system and wealth
+
+- **PROVISIONAL:** Before and during the dot-com collapse, the protagonist builds a system that gathers weak signals from heterogeneous and unlikely sources and distills them into patterns he can interpret.
+- **PROVISIONAL:** He uses those patterns to anticipate market movements and gains wealth and influence.
+- **CANON:** His gift includes creating patterns that other people and systems then follow, not merely detecting them.
+- **PROVISIONAL:** His forecasts partly succeed because his interventions help create the outcomes he predicts.
+- **PROVISIONAL:** The same system reveals traces of other apparent pattern-makers and initiates the post-2001 conspiracy investigation.
+- **PROVISIONAL:** He later recognizes the system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
+
+## Phase change and nucleation
+
+- **CANON:** Noospheric and social change may behave like a phase transition in a metastable system.
+- **CANON:** A small, precisely placed perturbation can act as a nucleation site around which the surrounding system reorganizes.
+- **CANON:** The protagonist becomes skilled at identifying critical elements capable of triggering such transitions.
+- **CANON:** His limitation is that he can often identify where to seed change without reliably predicting the full state that follows.
+- **CANON:** The Berlin Wall, dot-com collapse, connection transition, and book-as-counter-pattern should echo this logic at different scales.
+
+## Moral arc and the existing novel
+
+- **CANON:** The protagonist's central moral arc is attempted redemption.
+- **CANON:** He eventually recognizes that his systems did not merely observe patterns; they helped crystallize them.
+- **CANON:** He accepts substantial responsibility for the third collapse and attempts to avert or redirect it.
+- **CANON:** His redemptive intervention remains morally compromised because it again recruits others without fully informed consent.
+- **CANON:** The 2026 novel already exists in his 2048 timeline and is not written by him.
+- **PROVISIONAL:** He discovers the novel while searching for a counter-pattern and initially believes it failed because it had limited cultural influence.
+- **PROVISIONAL:** Its underground following, hostile reviews, and incompatible readings may be exactly what prevented its meaning from collapsing into one accepted interpretation.
+- **CANON:** Reviews and reception may appear as Signals/Lives material, but they must affect the plot rather than function only as a joke.
+
+## Book escalation
+
+- **CANON:** Book I remains mostly realistic: historical coming-of-age, university life, hacking, market systems, and near-future hard science, with only faint anomalies.
+- **CANON:** Book II introduces the conspiracy investigation, apparent magic, impossible correspondences, and possible time-travel effects while preserving conventional explanations.
+- **CANON:** Book III reveals the noosphere, far-future humanity, atemporal causation, and eldritch-scale consequences.
+- **CANON:** The LPMud maze appears early in Book I and initially reads as a playful, ordinary student episode.

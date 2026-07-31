@@ -160,3 +160,28 @@ Important design questions:
 - Does the system preserve discarded possibilities?
 - Can a person remain socially legible while refusing mediation?
 - Can a thought remain intentionally unresolved?
+
+## Concrete origin: captured inner monologue
+
+The semantic prosthesis begins with recording the neural patterns associated with the user's
+inner verbal stream.
+
+Progression:
+
+1. thought capture;
+2. searchable autobiographical archive;
+3. conversational AI retrieval;
+4. anticipatory recall;
+5. social-context assistance;
+6. selective shared memory;
+7. continuous intimate sharing;
+8. integrated cognitive layer;
+9. shared semantic and noospheric coupling.
+
+See `world/MEMORY-LAYER.md`.
+
+## Captured thought is not the whole mind
+
+The system privileges what can become language. As the layer gains institutional authority,
+users may become better at narrating themselves while becoming less able to act from what
+remains unnarrated.

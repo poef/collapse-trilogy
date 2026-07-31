@@ -82,3 +82,20 @@ Touching the Wall, typing, stealing, connecting hardware, signing contracts, age
 ## Crowds
 
 Crowds can become temporary cognition without being romanticized. They may know something no individual knows and do things no individual intended.
+
+## Maze
+
+Forms:
+
+- the Underworld 8×8 maze;
+- the protagonist's life trajectory;
+- the trilogy's three-era braid;
+- the conspiracy's misleading historical map;
+- noospheric nearness;
+- the final detour away from optimized understanding.
+
+Do not repeat the maze as an explicit symbol too often. Its strongest recurrence is structural.
+
+## Seed / crystal / phase
+
+A small seed matters only when the surrounding system is ready to reorganize.

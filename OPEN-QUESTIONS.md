@@ -296,3 +296,65 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Can trust exist without uncertainty?
 - Can a society preserve untranslatable difference without romanticizing isolation, cruelty, or failed communication?
 - What does the counter-spell protect that cannot be stated as a slogan?
+
+## Inner-monologue capture
+
+- How much of inner speech can the first device capture, and at what error rate?
+- Does the user need calibration, deliberate subvocalization, or training?
+- How does it distinguish thought from imagined quotation, song, memory, rehearsal, and intrusive speech?
+- What happens to people without a strong verbal inner monologue?
+- Are nonverbal thinkers excluded, poorly represented, or eventually offered different capture modes?
+- Does the device preserve raw signals, interpreted text, confidence scores, or all three?
+- Can a user correct a stored thought without destroying the historical record?
+- What happens when the AI recalls a thought the user no longer endorses?
+- Does perfect retrieval strengthen or weaken ordinary biological memory?
+- Which institutions first demand access to the archive?
+
+## Shared memory and couples
+
+- Is sharing retrospective, continuous, or both?
+- Can partners share different depths or categories?
+- What counts as withholding?
+- Can consent be revoked after memories have already altered the other person's cognition?
+- Who owns a memory formed jointly?
+- What does separation feel like after years of shared recall?
+- Do couples develop a common narrative that overrides divergent biological memories?
+- Can one partner edit, annotate, or suppress a shared memory?
+- What happens to jealousy, intrusive thoughts, fantasy, private grief, and temporary resentment?
+- Which relationship demonstrates the technology's genuine beauty?
+- Which relationship exposes a danger invisible to public metrics?
+
+## Pattern engine and market influence
+
+- Which unlikely data sources are period-credible before and during the dot-com crash?
+- Does the system aggregate network traffic, job ads, shipping data, support tickets, leaked mail, code activity, media language, or social chatter?
+- What can the protagonist legally obtain, and what requires intrusion?
+- How are predictions expressed: visual shapes, directional tendencies, confidence fields, or suggested interventions?
+- Does he trade directly, advise others, or manipulate the systems producing the signal?
+- Which profitable prediction is actually self-fulfilling?
+- Who first accuses him of creating the pattern he claims to observe?
+- What market or company is harmed by his intervention?
+- What evidence suggests another actor sees the same pattern?
+- What makes a conventional conspiracy explanation initially more plausible than the noosphere?
+
+## Phase transition
+
+- What measurable signs indicate a system is metastable?
+- How does the protagonist distinguish a nucleation point from an ordinary anomaly?
+- Can competing seeds produce different phases?
+- What happens when several actors attempt incompatible phase changes?
+- Is the 2026 novel a seed, a defect, a catalyst, or a protected pocket of another phase?
+- Does the noosphere prefer states with greater internal coherence?
+- Can the protagonist avert convergence without knowing which alternative phase will emerge?
+
+## The existing novel and reception
+
+- How does the protagonist first encounter the 2026 novel?
+- Why does he recognize it as relevant rather than merely prophetic fiction?
+- What were its sales, translations, adaptations, and cultural afterlife?
+- Which hostile review understands an essential part of it?
+- Which favourable review collapses it into a misleading slogan?
+- How does the underground readership preserve incompatible interpretations?
+- Are quotations circulating among people who do not know their source?
+- What evidence shows that the book had influence despite apparent obscurity?
+- Does public rediscovery in 2048 strengthen the spell or dangerously collapse its meaning?

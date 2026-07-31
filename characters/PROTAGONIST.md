@@ -224,3 +224,26 @@ right concept or social response in time.
 He is therefore unusually slow to see that delay can also be fertile. A thought may need
 to remain unclear, private, contradictory, or socially useless before it can become
 something genuinely new.
+
+## Pattern creation
+
+His gift is not passive.
+
+He learns to create environments in which other people and systems follow the pattern he
+has designed:
+
+- a maze whose local randomness conceals a reliable global route;
+- a hacked network maintained as hidden infrastructure;
+- a market signal that becomes self-fulfilling;
+- a conspiracy model that recruits investigators and opponents;
+- a memory layer that defines which thoughts become retrievable;
+- a book used as a seed for another noospheric phase.
+
+## Attempted redemption
+
+His moral turn occurs when he accepts that he has never been a detached observer of patterns.
+
+In 2048 he tries to undo or redirect the third collapse. The attempt is heroic because he
+accepts responsibility and risks what he values. It remains trickster-like because he again
+changes the rules, recruits participants without full consent, and cannot know what phase
+will follow.

@@ -60,3 +60,17 @@ The counter-spell must preserve a human remainder without simply restoring the o
 world's loneliness, exclusion, and needless misunderstanding.
 
 Its target is not agreement. It is the speed with which uncertainty collapses.
+
+## Redemption as phase intervention
+
+The protagonist learns that he has spent his life acting as a nucleation agent.
+
+He can identify the point at which a metastable system changes phase, but has repeatedly
+mistaken the ability to trigger change for the ability to choose the result.
+
+His final attempt uses the already-existing 2026 novel as a competing seed. The novel's
+limited, underground reception may have preserved the variation necessary for it to resist
+semantic convergence.
+
+The final moral question is not whether he deserves forgiveness. It is whether his latest
+boundary crossing is meaningfully different from the interventions that caused the danger.

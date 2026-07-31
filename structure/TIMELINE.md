@@ -128,3 +128,29 @@ Dates are provisional unless marked canon.
 - **CANON:** Continuous mediation becomes ordinary social infrastructure.
 - **PROVISIONAL:** Experiences outside shared semantic models become increasingly difficult to sustain or communicate.
 - **PROVISIONAL:** Time between vague intuition and accepted interpretation becomes vanishingly short.
+
+## Provisional early scenes and invention path
+
+### Early 1990s — Underworld
+- **PROVISIONAL:** A university chapter opens on a fellow resident's failed paper maps of the
+  protagonist's 8×8 LPMud maze.
+
+### 1992–1994 — cleaning the boxes
+- **PROVISIONAL:** Hackers meet while one maintains compromised servers and monitors a Dutch
+  CERT mailbox.
+- **PROVISIONAL:** A fictionalized SunOS/SPARC multiply-emulation patch threatens their access.
+- **PROVISIONAL:** The protagonist notices that the corresponding divide handler retains the
+  same structural flaw.
+
+### Late 1990s–2001 — weak-signal engine
+- **PROVISIONAL:** He combines heterogeneous data to identify directional tendencies and
+  metastable systems.
+- **PROVISIONAL:** Predictions and interventions help produce wealth during the dot-com collapse.
+
+### 2020s–2030s — memory layer
+- **PROVISIONAL:** Person-specific inner-speech capture creates searchable autobiographical memory.
+- **PROVISIONAL:** AI retrieval becomes anticipatory and subjectively memory-like.
+- **PROVISIONAL:** Sharing among couples drives adoption.
+
+### 2048 — existing novel
+- **CANON:** The protagonist discovers or re-evaluates a novel published in 2026; he did not write it.

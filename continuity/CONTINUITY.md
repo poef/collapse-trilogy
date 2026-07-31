@@ -63,3 +63,11 @@ Track separately from the younger protagonist’s knowledge.
 |---|---|---|---|---|
 | Opening | Berlin — 9 November 1989 | same | yes | establishes rule |
 |  |  |  |  |  |
+
+## Early Book I scene anchors
+
+| Scene | Period | Protagonist state | Structural role | Status |
+|---|---|---|---|---|
+| Berlin opening | 9 Nov 1989 | socially delayed, crisis-sharp | first collapse | CANON FRAME |
+| Underworld maze | early university | first technical belonging | story in miniature | PROVISIONAL |
+| Cleaning the boxes | c. 1992–1994 | competent, amused, morally casual | play becomes power | PROVISIONAL |

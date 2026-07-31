@@ -111,3 +111,29 @@ to suppress imagination. It can narrow imagination by helping too quickly.
 
 This is not a reason to reject AI assistance. It is a reason to distinguish deliberately
 between **incubation**, **divergence**, and **crystallization**.
+
+## Hard-SF emotional engine
+
+The memory layer creates conflicts that do not exist without the invention:
+
+- whether an unshared thought is privacy, omission, or betrayal;
+- whether continuous sharing can remain consensual once two people share autobiographical identity;
+- who owns a jointly remembered event after separation;
+- whether intrusive thoughts can be forgiven when directly experienced;
+- whether love requires complete access or freely chosen revelation;
+- whether a person can change when earlier versions remain perfectly retrievable;
+- whether disconnection is a breakup, disability, withdrawal, or cognitive amputation.
+
+The cosmology gives the technology larger consequences, but these relationship conflicts
+should make the invention matter before the noosphere is revealed.
+
+## Pattern, phase, and responsibility
+
+The protagonist's core ability has three parts:
+
+1. perceive persistent direction inside unstable local information;
+2. introduce patterns that people and systems begin following;
+3. identify small leverage points capable of triggering phase transitions.
+
+His moral error is repeatedly mistaking leverage for control. He can often start a transition
+without understanding the form that will crystallize.

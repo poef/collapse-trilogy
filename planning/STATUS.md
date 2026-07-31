@@ -80,3 +80,16 @@ Exploration and structural foundation.
 5. Which experience or idea is first damaged by premature translation?
 6. How can the counter-spell preserve ambiguity without becoming arbitrary or obscure?
 7. Which parts of the project should now return from crystallization to incubation?
+
+## Decisions and provisional scenes added 2026-08-01
+
+- Inner-monologue capture is the first concrete form of the invention.
+- AI retrieval turns the archive into an apparent new memory faculty.
+- Shared memory among couples forms the emotional core and a major adoption path.
+- The protagonist's weak-signal engine supplies wealth, influence, and conspiracy.
+- Noospheric transitions use metastability and nucleation.
+- The protagonist's final arc is attempted redemption.
+- The 2026 novel already exists in his world and has an underground reception.
+- Book I stays largely normal, Book II grows conspiratorial and apparently magical, and Book III becomes noospheric and eldritch.
+- The Underworld maze and SunOS/SPARC hacking scenes are provisionally placed early in Book I.
+- Planning proceeds through chronological spine, book questions, era braid, then detailed Book I outline.

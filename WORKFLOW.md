@@ -108,3 +108,12 @@ After a major crystallization, record:
 2. What possibilities were foreclosed or made harder to feel?
 3. Is the new texture evidence, or merely persuasive detail?
 4. Should the choice become canon, remain provisional, or be returned to incubation?
+
+## Chronology and scene preservation
+
+Use `structure/CHRONOLOGICAL-SPINE.md` to preserve causality.
+
+Use `structure/ERA-BRAID.md` to assign material to books only after the book questions are
+clear.
+
+Use `reference/SCENE-BANK.md` for strong material that has not yet earned a place.

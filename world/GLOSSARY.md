@@ -14,3 +14,8 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | crisis state | planning term for protagonist's sharpened focus under danger; likely not final in-world language | planning | all | PLACEHOLDER |
 | semantic convergence | gradual narrowing of conceptual distance through successful shared mediation | critics/researchers? | 2048 | PROVISIONAL |
 | premature semantic collapse | an incomplete thought settling too quickly into a nearby legible interpretation | critics/researchers? | 2048 | PROVISIONAL |
+
+| memory layer | technological cognitive layer grown from inner-speech capture and AI retrieval | planning / public term TBD | 2020s–2048 | PROVISIONAL |
+| shared memory | selective or continuous exchange of interpreted autobiographical thought streams | public | 2030s–2048 | PROVISIONAL |
+| nucleation point | small intervention capable of triggering a phase transition in a metastable system | protagonist/researchers | various | PROVISIONAL |
+| Underworld | LPMud where the protagonist becomes a wizard and builds the 8×8 maze | students | early 1990s | PROVISIONAL NAME |

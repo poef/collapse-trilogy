@@ -153,3 +153,74 @@ possibilities have been explored.
 **Consequences:** The story must show why this feels liberating and productive. The
 counter-spell should preserve a shared space in which multiple interpretations remain alive
 long enough to produce genuinely different futures.
+
+### 2026-08-01 — Inner-monologue capture as technological origin
+
+**Status:** CANON  
+**Decision:** Begin the transformative technology with capture, storage, and AI retrieval of
+the user's language-shaped inner monologue.  
+**Reason:** It offers a simple, desirable first product and a credible path from external
+memory aid to integrated cognitive layer.  
+**Consequences:** The system initially captures only part of cognition and gradually grants
+that part disproportionate authority.
+
+### 2026-08-01 — Shared continuous memory as emotional core
+
+**Status:** CANON  
+**Decision:** Make intimate sharing of continuous memory, especially between couples, a
+central adoption path and emotional conflict.  
+**Reason:** It creates genuinely new relationship problems and benefits that cannot exist
+without the technology.  
+**Consequences:** Privacy, betrayal, consent, separation, forgiveness, memory ownership,
+and personal change become hard-SF conflicts rather than abstract themes.
+
+### 2026-08-01 — Pattern engine precedes conspiracy
+
+**Status:** PROVISIONAL  
+**Decision:** The protagonist builds a heterogeneous weak-signal system before and during
+the dot-com crash, uses it to predict or influence markets, and later discovers evidence
+of other apparent pattern-makers through it.  
+**Reason:** This provides a credible route to wealth, action, conspiracy, and later
+noospheric insight.  
+**Consequences:** His success must mix detection and intervention, creating moral
+responsibility and uncertainty about whether the system reveals or instantiates patterns.
+
+### 2026-08-01 — Nucleation model
+
+**Status:** CANON  
+**Decision:** Model large noospheric and social changes as metastable phase transitions
+triggered by small nucleation events.  
+**Reason:** It explains how small human actions can produce vast consequences without
+granting omnipotence.  
+**Consequences:** The protagonist searches for critical seeds and leverage points but
+cannot fully control the resulting phase.
+
+### 2026-08-01 — The protagonist discovers the 2026 novel
+
+**Status:** CANON  
+**Decision:** The protagonist does not write the counter-spell novel. It already exists in
+his history and he discovers it in 2048.  
+**Reason:** This keeps the author-character and protagonist distinct and strengthens the
+atemporal causal loop.  
+**Consequences:** Reception history, reviews, underground readers, and apparent cultural
+failure become evidence he must interpret.
+
+### 2026-08-01 — Maze and hacking scenes near the beginning
+
+**Status:** PROVISIONAL  
+**Decision:** Place the LPMud maze directly after or very soon after Berlin, followed by a
+university hacking scene.  
+**Reason:** Berlin establishes crisis focus and social distance; the maze demonstrates
+belonging, pattern creation, and approximate navigation; hacking moves those traits into
+real moral and technical consequence.  
+**Consequences:** University arrival can be skipped. The reader infers progress through
+action rather than exposition.
+
+### 2026-08-01 — Chronological spine before detailed braid
+
+**Status:** CANON WORKFLOW  
+**Decision:** Build a concise chronological causal spine before assigning all events to the
+three interleaved books. Then define book-level dramatic questions, create a nine-cell era
+braid, and outline only Book I in detail.  
+**Reason:** This preserves causality while reducing sunk cost and scene shoehorning.  
+**Consequences:** Favourite material remains in a scene bank until it earns a structural role.

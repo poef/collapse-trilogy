@@ -98,4 +98,26 @@ Do not treat one person as representative of a group.
 **Relevant claims:**  
 **Scene use:**  
 **Reliability / limitations:**  
-**Direct quotations to verify:**  
+**Direct quotations to verify:**
+
+## Priority: early network culture and fictionalized exploit
+
+Research enough to establish authentic texture for IRC, Dutch university computing, CERN
+SunOS/SPARC systems, logs, sniffers, tripwires, CERT-NL, and SPARC multiply/divide software
+emulation.
+
+The exact vulnerability may remain fictional.
+
+## Priority: inner speech and cognitive prostheses
+
+Separate established science from extrapolation:
+
+- neural correlates of inner speech;
+- individual variation and absence of verbal inner monologue;
+- decoding attempted speech versus imagined speech;
+- autobiographical memory;
+- cognitive offloading;
+- transactive memory in couples;
+- neuroplasticity under long-term prosthetic use.
+
+Avoid simplistic hemispheric claims.

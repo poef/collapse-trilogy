@@ -37,3 +37,9 @@ At the end of each act:
 | What is lost when AI understands too quickly? | Book I–II | Trilogy | personal benefit becomes civilizational danger | OPEN |
 | Why does creativity appear healthy while novelty declines? | Book II–III | Book III | distinguish surface diversity from semantic distance | OPEN |
 | Is the novel preserving ambiguity or merely manipulating readers? | Book III | End | morally unresolved counter-spell | OPEN |
+
+| Why does the maze matter beyond student play? | Early Book I | Book III | structural recurrence | OPEN |
+| Did he predict the market or help cause it? | Book I–II | Book II–III | detection and creation remain entangled | OPEN |
+| What parts of a person are absent from the memory archive? | Book I | Trilogy | emotional and cognitive consequences deepen | OPEN |
+| Can complete shared memory remain intimacy rather than absorption? | Book I | Trilogy | no single answer | OPEN |
+| Why did the 2026 novel appear to fail? | Book III | End | obscurity and incompatible reading may be functional | OPEN |

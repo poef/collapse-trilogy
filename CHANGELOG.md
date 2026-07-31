@@ -1,5 +1,33 @@
 # Changelog
 
+## 2026-08-01 — Memory layer, maze, hacking, and redemption spine
+
+### Added
+
+- `scenes/BOOK-I-MAZE.md`: provisional LPMud maze scene and its structural role.
+- `scenes/BOOK-I-HACKING.md`: provisional university hacking scene using a fictionalized SunOS/SPARC trap-handler flaw.
+- `structure/CHRONOLOGICAL-SPINE.md`: a causal chronology to build before detailed interleaving.
+- `structure/ERA-BRAID.md`: provisional method for dividing each era across the three books.
+- `world/MEMORY-LAYER.md`: technological progression from inner-monologue capture to shared cognitive layer.
+- `themes/INTIMACY-AND-PRIVACY.md`: emotional consequences of continuous memory sharing.
+- `themes/PHASE-CHANGE.md`: nucleation and metastability as the protagonist's intervention model.
+- `reference/SCENE-BANK.md`: a place for valuable scenes not yet assigned.
+
+### Changed
+
+- The first-generation invention now begins with capturing and retrieving the linguistic surface of inner monologue.
+- The memory archive develops into an AI-assisted autobiographical layer and eventually a technological layer of cognition.
+- Connected cognition privileges narratable thought and risks reducing the influence of embodied, affective, spatial, intuitive, and pre-verbal processes.
+- Continuous memory becomes shareable, especially among couples, creating unprecedented intimacy and new conflicts around privacy, consent, identity, and separation.
+- The protagonist's early pattern system now gathers weak signals from unlikely sources, predicts market movements, and helps him gain wealth during the dot-com collapse.
+- That system may both detect and create patterns, launching the later conspiracy investigation.
+- The noosphere is now provisionally understood as operating through phase transitions and nucleation points.
+- The protagonist's moral arc is clarified as attempted redemption after recognizing that his systems helped crystallize the third collapse.
+- The 2026 novel already exists in 2048; the protagonist discovers it rather than writing it.
+- Its underground following, hostile reviews, and incompatible interpretations may be precisely what preserves its noospheric force.
+- Book I remains mostly realistic, Book II introduces conspiracy and apparent temporal impossibility, and Book III reveals noosphere and eldritch-scale consequences.
+- The LPMud maze and university hacking scenes move near the beginning of Book I, after Berlin.
+
 ## 2026-07-31 — Collapse, crisis focus, and premature crystallization
 
 ### Added

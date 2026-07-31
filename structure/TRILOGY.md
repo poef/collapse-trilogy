@@ -132,3 +132,17 @@ The trilogy's scale should expand without abandoning the original wound:
    genuinely new possibilities can mature.
 7. The man who wanted to belong must defend a form of distance and uncertainty he once
    experienced only as pain.
+
+## Ontological escalation
+
+### Book I — patterns can be ordinary
+Historical action, student belonging, hacking, market systems, memory technology, and
+relationship consequences dominate. Anomalies remain dismissible.
+
+### Book II — patterns may cross impossible boundaries
+Conspiracies, repeated symbols, apparent foreknowledge, contradictory archives, and
+time-like effects accumulate. Human organizations are real but insufficient.
+
+### Book III — pattern is a layer of reality
+Noospheric nearness, far-future humanity, semantic phase change, and the novel's causal
+role become visible. Earlier ordinary explanations remain locally true.

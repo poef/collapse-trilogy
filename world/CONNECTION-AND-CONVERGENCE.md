@@ -149,3 +149,14 @@ representation of a person.
 
 What the model can express becomes easier to recognize, protect, fund, diagnose, love, and
 govern. What remains outside the model becomes harder to defend as real.
+
+## Shared autobiographical identity
+
+Continuous memory sharing provides a concrete route from individual prosthesis to collective
+semantic connection.
+
+Close partners may build a partially unified autobiography. This makes connection desirable
+before it becomes universal infrastructure.
+
+It also accelerates convergence: the AI increasingly mediates not only what one person meant,
+but which shared interpretation becomes the stable memory of both.

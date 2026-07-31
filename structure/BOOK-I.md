@@ -102,3 +102,31 @@ The protagonist does not yet organize his life around them. The clues should be 
 The 2048 conflict should contain early evidence that the connected system is not merely producing magical ability. Something about novelty, disagreement, art, prediction, or childhood imagination is changing.
 
 The protagonist can see the symptom but need not yet name semantic convergence.
+
+## Preferred early sequence
+
+1. Two-line 2048 frame.
+2. **Berlin — 9 November 1989:** immediate action, social delay, crisis focus, first collapse.
+3. Brief retrospective capstone from the older narrator.
+4. **Underworld maze:** university life inferred through dialogue and action; first strong
+   experience of technical belonging.
+5. **Cleaning the boxes:** underground hackers maintaining compromised systems; SunOS/SPARC
+   patch alarm; protagonist recognizes the unpatched divide analogue.
+6. Later hacking material moves toward criminalization, monetization, and the early
+   weak-signal system.
+
+This sequence should feel mostly normal and historically grounded. The maze's fractal role
+and the hacking scene's future echoes must not be explained yet.
+
+## Hard-SF future thread
+
+Book I's 2048 material can introduce the mature memory layer through intimate and ordinary
+uses before revealing its deepest danger.
+
+Show:
+
+- retrieval experienced as memory;
+- couples sharing selected or continuous thought archives;
+- nonverbal or incompatible people poorly represented by the linguistic layer;
+- the protagonist using older external forms but remaining unable to inhabit full connection;
+- a practical present conflict, not cosmological explanation.

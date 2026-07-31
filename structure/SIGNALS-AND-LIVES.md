@@ -118,3 +118,11 @@ At first these can resemble peripheral contemporary material rather than a fourt
 Use very little. The reader should recognize the writer as structurally important only after enough evidence accumulates.
 
 Signals can also track the spell’s growth through reviews, quotations, adaptations, censorship, classroom use, private reading, and mistranslation. Different readings should strengthen plurality rather than uniform doctrine.
+
+## Reception fragments from the 2026 novel
+
+Later Signals may include dismissive reviews, reductive praise, obscure forum arguments,
+detached quotations, limited sales data, and 2048 rediscovery.
+
+These fragments must advance the protagonist's investigation into why the counter-pattern
+appeared to fail and how cultural obscurity may have protected it.
