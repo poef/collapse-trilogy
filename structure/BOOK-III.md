@@ -46,3 +46,17 @@ The final conflict is not simply whether to activate the spell, but:
 - whether the counter-pattern prevents one future or creates several stranger ones.
 
 The writer’s 2026 role and distributed authorship become visible here.
+
+## Thematic priority
+
+The final conflict should not resolve as “AI bad” or “human soul good.”
+
+The connected system embodies many of the protagonist's best intentions and provides
+benefits that cannot be morally discarded. The danger is that successful mediation has
+become the route by which experience acquires social reality, making unfinished and
+untranslatable difference progressively harder to sustain.
+
+The counter-spell must preserve a human remainder without simply restoring the older
+world's loneliness, exclusion, and needless misunderstanding.
+
+Its target is not agreement. It is the speed with which uncertainty collapses.

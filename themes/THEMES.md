@@ -93,3 +93,27 @@ Neither side is morally safe:
 The protagonist tries to preserve the right to remain partly unknowable by using unsuspecting readers as components in a noospheric intervention.
 
 The contradiction should remain active rather than excused by necessity.
+
+## Belonging, mediation, and the human remainder
+
+The central social question is not whether connection is good or bad. It is whether a
+mediated society can make people mutually intelligible without making all meaningful
+experience pass through the same conceptual machinery.
+
+AI becomes dangerous not by replacing human thought outright, but by becoming the medium
+through which thought becomes socially legible.
+
+The “soul” of humanity can be treated as the capacity to generate something that cannot
+yet be translated by the individual, the culture, or the system around it.
+
+See `themes/BELONGING-AND-MEDIATION.md`.
+
+## Premature crystallization
+
+Clarity is not always neutral. An interpretation can arrive so early and so convincingly
+that an unfinished thought never develops its stranger alternatives.
+
+This danger should remain distinct from censorship or uniform opinion. It is the loss of
+possibility through successful assistance.
+
+See `themes/PREMATURE-CRYSTALLIZATION.md`.

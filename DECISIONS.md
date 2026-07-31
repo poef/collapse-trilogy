@@ -97,3 +97,59 @@ Record decisions that materially affect the story. Preserve old entries when rev
 **Decision:** The 2026 novel is a noospheric pattern required in 2048. Reading it strengthens an alternative form of shared belonging that preserves untranslatable difference.  
 **Reason:** This makes the metafiction causally necessary and turns the reader into a participant rather than the target of a final joke.  
 **Consequences:** The protagonist again acts without informed consent. Success may restore harmful friction and weaken collective action. Authorship is distributed among writer, protagonist, future pressure, and readers.
+
+### 2026-07-31 — Collapse as working title
+
+**Status:** CANON  
+**Decision:** Use **Collapse** as the current working title.  
+**Reason:** It refers to the Berlin Wall's loss of authority, the dot-com market crash,
+civilizational collapse, wave-function collapse, and the collapse of the protagonist's
+conspiracy model without revealing the noosphere.  
+**Consequences:** The repository and project index use Collapse, while publishing and
+availability may still require a later change.
+
+### 2026-07-31 — Crisis as the protagonist's competent state
+
+**Status:** CANON  
+**Decision:** The protagonist is slow and effortful in ordinary social interpretation,
+but becomes calm, focused, and unusually observant in crisis. He learns to value and
+cultivate that state.  
+**Reason:** This turns social awkwardness into a psychologically coherent gift and cost,
+and supplies a recurring motivation for hacking, risk, collapse, and investigation.  
+**Consequences:** His competence cannot become simple superiority. He may overlook the
+information carried by anger, panic, attachment, and social intuition, and may become
+dependent on situations in which other people suffer but he thrives.
+
+### 2026-07-31 — Semantic prosthesis as the first invention
+
+**Status:** CANON  
+**Decision:** The transformative technology begins as an AI-assisted interface that can
+take vague, partial, or pre-verbal impressions and search conceptual space for the pattern
+the user cannot yet name.  
+**Reason:** This grows directly from the experience of AI as an intelligence that can meet
+a person before they possess the right vocabulary.  
+**Consequences:** The device can plausibly develop from private pattern search into social
+translation, belonging support, shared meaning, noospheric perception, and convergence.
+
+### 2026-07-31 — Psychological theme before topical AI warning
+
+**Status:** CANON  
+**Decision:** The primary theme is whether people can belong and understand one another
+without surrendering irreducible difference. Reliance on AI is a consequence and pressure,
+not the novel's first-order message.  
+**Reason:** The emotional conflict is durable; a generic warning about AI would date the
+book and flatten its ambiguity.  
+**Consequences:** AI must provide real accessibility, insight, and connection. The danger
+comes from successful mediation becoming the precondition for social legibility.
+
+### 2026-07-31 — Premature semantic collapse
+
+**Status:** CANON  
+**Decision:** The system's deepest danger is that it turns vague, incomplete, and
+potentially novel thoughts into coherent nearby interpretations too early.  
+**Reason:** AI assistance is most seductive when it supplies exactly the missing term,
+structure, or implementation. The resulting clarity creates path dependence before other
+possibilities have been explored.  
+**Consequences:** The story must show why this feels liberating and productive. The
+counter-spell should preserve a shared space in which multiple interpretations remain alive
+long enough to produce genuinely different futures.

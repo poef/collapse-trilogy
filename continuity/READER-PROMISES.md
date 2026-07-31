@@ -33,3 +33,7 @@ At the end of each act:
 3. Which question was answered emotionally even if not cosmologically?
 4. Has any mystery survived only because characters avoid an obvious conversation?
 5. Did the act create more questions than the reader can hold?
+
+| What is lost when AI understands too quickly? | Book I–II | Trilogy | personal benefit becomes civilizational danger | OPEN |
+| Why does creativity appear healthy while novelty declines? | Book II–III | Book III | distinguish surface diversity from semantic distance | OPEN |
+| Is the novel preserving ambiguity or merely manipulating readers? | Book III | End | morally unresolved counter-spell | OPEN |

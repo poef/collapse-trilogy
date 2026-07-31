@@ -1,4 +1,4 @@
-# Project status
+# Collapse — project status
 
 ## Current phase
 
@@ -57,3 +57,26 @@ Exploration and structural foundation.
 4. The emotional pattern the counter-spell must carry.
 5. The material cost of successfully preserving plurality.
 6. How and when the 2026 writer first becomes visible.
+
+## Decisions added 2026-07-31
+
+- **Collapse** adopted as the working title and repository name.
+- The protagonist's ordinary social delay reverses into sharpened crisis focus.
+- He may cultivate and seek crisis because it is where he feels most capable.
+- Pattern recognition develops through conscious social modelling, hacking, failure, and AI-assisted semantic search.
+- The invention begins as a semantic prosthesis for finding concepts without exact language.
+- The system grows into interpersonal mediation and then continuous connection.
+- The durable heart of the story is belonging without absorption.
+- The topical AI warning remains secondary: helpful mediation can make whatever it cannot translate socially unreal.
+- The sharper danger is premature semantic collapse: AI can make one possible form vivid before unfinished thought has explored its alternatives.
+- The process of writing this novel with AI is itself treated as evidence of the lure.
+
+## New priority questions
+
+1. What first crisis teaches him that he is different?
+2. When does he first knowingly seek danger to regain that state?
+3. What is the earliest credible semantic-search product or research project?
+4. Which person is first profoundly helped by social mediation?
+5. Which experience or idea is first damaged by premature translation?
+6. How can the counter-spell preserve ambiguity without becoming arbitrary or obscure?
+7. Which parts of the project should now return from crystallization to incubation?

@@ -78,3 +78,30 @@ The older voice is not the author’s omniscient mouthpiece. Before every retros
 ## Plural-story rule
 
 If the book becomes a counter-spell preserving irreducible difference, its form must permit materially different good-faith readings. Do not make the final moral interpretation collapse into one correct slogan.
+
+## AI warning rule
+
+Do not write the trilogy as a topical argument that AI destroys the human soul.
+
+Show instead:
+
+- why semantic assistance is liberating;
+- how people become dependent on being represented by it;
+- how helpful interpretation can replace unfinished experience;
+- how different characters define the human remainder differently;
+- why rejecting mediation would also restore real suffering.
+
+The technology should remain morally attractive even after its danger becomes visible.
+
+## Preserve incompleteness
+
+Not every image, intuition, or repeated pattern should be explained immediately in the
+planning files or prose.
+
+When an idea is still generative:
+
+- record the tension before selecting a mechanism;
+- keep incompatible interpretations side by side;
+- avoid adding texture merely because texture is available;
+- distinguish a compelling implementation from a necessary one;
+- note what alternatives a decision makes harder to imagine.

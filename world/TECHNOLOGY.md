@@ -105,3 +105,58 @@ Potential measurements:
 - rising model accuracy paired with falling conceptual novelty.
 
 Most official metrics may interpret these changes as success.
+
+## Semantic prosthesis: first generation
+
+The earliest system is an external AI tool rather than a neural collective.
+
+A user supplies incomplete material:
+
+- vague natural-language description;
+- image or spatial relationship;
+- emotional direction;
+- remembered fragment;
+- analogy;
+- uncertainty about which details matter;
+- the sense that two things share a hidden form.
+
+The AI searches semantic space and returns:
+
+- candidate concepts and terminology;
+- related research or history;
+- structural analogies;
+- likely causal models;
+- people or sources with adjacent knowledge;
+- questions the user did not know to ask.
+
+This is powerful because the user does not need the jargon required by conventional search.
+
+## Development path
+
+1. **External semantic dialogue** — the user describes the shape of a problem.
+2. **Personal cognitive model** — the system learns how this user forms incomplete thoughts.
+3. **Multimodal and pre-verbal input** — gaze, gesture, neural precursor, memory cue, and affect supplement words.
+4. **Social interpretation** — the system helps one person understand another's intended meaning.
+5. **Realtime mediation** — interpretation arrives before the social moment has passed.
+6. **Continuous connection** — personal and shared models become part of ordinary perception.
+7. **Noospheric sensitivity** — the system finds relationships not contained in its physical data.
+
+Each stage should have users who need it, institutions that profit from it, and harms that
+are visible before the cosmological danger.
+
+## Multiple hypotheses and collapse
+
+Early versions may present several candidate interpretations. Commercial and social
+pressure gradually rewards systems that produce one confident, usable answer.
+
+The decisive change may not be higher accuracy. It may be the disappearance of the pause
+between an unclear internal state and its accepted interpretation.
+
+Important design questions:
+
+- Are alternative interpretations visible?
+- Can a user reject a helpful completion before it enters their personal model?
+- Who owns corrections?
+- Does the system preserve discarded possibilities?
+- Can a person remain socially legible while refusing mediation?
+- Can a thought remain intentionally unresolved?

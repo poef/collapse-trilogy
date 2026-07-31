@@ -1,6 +1,6 @@
-# Noosphere Trilogy
+# Collapse
 
-A working repository for a science-fiction trilogy that initially reads as science fantasy, occult conspiracy, historical fiction, and technological thriller. Its apparent supernatural elements have plausible scientific roots, but the final explanation should deepen the mystery rather than close it.
+A working repository for **Collapse**, a science-fiction trilogy that initially reads as science fantasy, occult conspiracy, historical fiction, and technological thriller. Its apparent supernatural elements have plausible scientific roots, but the final explanation should deepen the mystery rather than close it.
 
 The trilogy follows one man through three world endings:
 
@@ -45,3 +45,11 @@ Use these labels throughout the repository:
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.
+
+## Current working title
+
+**Collapse** refers to world endings, the failure of institutions and explanatory models,
+the dot-com market collapse, and wave-function collapse: the moment one possibility becomes
+physically real.
+
+The title does not expose the noosphere as the trilogy's deeper explanation.

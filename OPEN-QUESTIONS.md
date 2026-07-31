@@ -248,3 +248,51 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Does the alias appear inside the story before publication?
 - What cost does the counter-spell impose on connected people who never chose it?
 - Does it avert convergence, split it into multiple futures, or create a new danger?
+
+## Crisis state and risk-seeking
+
+- What name, if any, does the protagonist give his focused crisis state?
+- Does he induce it deliberately through danger, time pressure, physical stress, illegal action, or technical failure?
+- When does useful calm become an appetite for crisis?
+- Does he ever create or prolong a crisis because he is better inside it?
+- Which person first recognizes this tendency and objects to it?
+- What kinds of emotion arrive later, after the practical danger has passed?
+- Which crisis does he misread because panic or anger would have carried information he lacks?
+- Does age make the state harder to reach, easier to enter, or more physically costly?
+- Is his noospheric pattern sensitivity strongest in this state, or does he merely interpret it better then?
+
+## Semantic prosthesis
+
+- What is the first working form: headset, implant, behavioural model, conversational AI, or multimodal personal system?
+- Does it read neural precursors, infer from behaviour, or combine both?
+- What does a user experience when the system finds the concept they could not name?
+- How often does it return a plausible but wrong pattern?
+- Who besides the protagonist first finds it transformative?
+- Which user group turns a private thinking aid into social infrastructure?
+- At what point does suggestion become completion and completion become normalization?
+- Can users see competing semantic interpretations, or does the system optimize toward one?
+- Who owns the models through which people become legible?
+- What human experience becomes socially unreal because the system cannot classify it?
+- Which genuinely novel idea is damaged by being translated too early?
+
+## Premature crystallization
+
+- What does an incomplete thought feel like before the system interprets it?
+- Can the system preserve several incompatible candidate meanings without ranking them?
+- Do users become less tolerant of not knowing what they mean?
+- Does productivity rise while conceptual novelty falls?
+- How could novelty be measured without defining it through the same semantic system?
+- Which culture, person, or movement survives specifically because it refuses early interpretation?
+- Does the protagonist recognize that the book-writing process itself reproduces the system's danger?
+- Is the counter-spell designed to be deliberately ambiguous, or does ambiguity emerge despite its author?
+- What is lost when a thought becomes textured and emotionally convincing before the author has chosen it?
+- Which abandoned branch of the novel later turns out to have contained something essential?
+
+## Thematic balance
+
+- How explicitly should characters discuss the loss of a human “soul,” and who rejects that language?
+- Which benefits would be morally unacceptable to remove even after convergence becomes visible?
+- What forms of misunderstanding are valuable, and which are merely harmful?
+- Can trust exist without uncertainty?
+- Can a society preserve untranslatable difference without romanticizing isolation, cruelty, or failed communication?
+- What does the counter-spell protect that cannot be stated as a slogan?

@@ -98,3 +98,54 @@ These groups should disagree about causes and remedies.
 Semantic convergence may be humanity crystallizing toward the far-future form that has appeared throughout history as gods, monsters, archetypes, and conspiracy.
 
 The future entity is not necessarily invading. The network may be becoming it—and thereby creating the influence that helped cause the network.
+
+## Origin in semantic search
+
+Before it is a social link, the technology gives the protagonist an AI-like ability he
+finds transformative: searching for a pattern without knowing its exact form, name, or
+disciplinary language.
+
+It can work from the outline of an idea rather than a keyword.
+
+This is initially a thinking aid and crisis-focus prosthesis. Only later does the obvious
+extension emerge: if AI can translate an incomplete thought for its thinker, it can
+translate that thought for another person.
+
+## Premature translation
+
+The system's subtle danger begins before full connection.
+
+Human novelty often starts as:
+
+- an intuition without vocabulary;
+- an image whose relevance is unclear;
+- an awkward or contradictory identity;
+- a private mythology;
+- a thought that looks wrong under every existing category.
+
+A successful semantic system finds the nearest meaningful pattern. When it is very good,
+the nearest pattern may arrive before the new thought has developed enough to resist it.
+
+The system does not censor novelty. It helps novelty become intelligible so quickly that
+the unfinished difference disappears.
+
+## Closely linked states
+
+The end state is not that everyone holds identical opinions.
+
+Connected people may disagree vigorously while their minds repeatedly settle into nearby,
+mutually translatable semantic states. The space between interpretations becomes narrower,
+and the time spent in unresolved conceptual superposition becomes shorter.
+
+From inside, this feels like empathy, intelligence, and relief.
+
+From outside, it may look as though humanity is losing the capacity to become something
+its current models cannot anticipate.
+
+## Social reality
+
+As mediation becomes normal, people and institutions increasingly act on the AI's semantic
+representation of a person.
+
+What the model can express becomes easier to recognize, protect, fund, diagnose, love, and
+govern. What remains outside the model becomes harder to defend as real.

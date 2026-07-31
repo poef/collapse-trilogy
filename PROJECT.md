@@ -1,4 +1,4 @@
-# Project vision
+# Collapse — project vision
 
 ## Core promise
 
@@ -71,3 +71,43 @@ The books should not settle this as an accepted maxim. They should make the read
 The novel may itself be the protagonist’s countermeasure. Its power comes not from communicating one doctrine but from being held differently by many readers while remaining recognizably shared.
 
 The writer in 2026, the narrator in 2048, the far-future attractor, and the readers may all participate in causing the same artefact across noospheric rather than chronological time.
+
+## Emotional and thematic spine
+
+The protagonist experiences an asymmetry.
+
+In ordinary social life, other people seem to possess a fast, unconscious faculty for
+reading cues, belonging, danger, offence, and emotional alignment. He can reconstruct much
+of it consciously, but often only after the moment in which a response was expected.
+
+In crisis, the asymmetry reverses. Other people become flooded by panic, anger, status,
+blame, or the need to act. His attention becomes calm, narrow, and exact. In normal life
+he feels less than human; in crisis he feels more than human.
+
+He learns to cultivate this state and may begin seeking situations in which it becomes
+valuable. This drive leads toward hacking, failing systems, market collapse, conspiracy,
+pattern recognition, and eventually the invention at the centre of 2048.
+
+## Thematic hierarchy
+
+1. **Personal:** What does it mean to belong when belonging does not come instinctively?
+2. **Social:** Can people understand one another without absorbing or normalizing one another?
+3. **Technological:** What happens when AI becomes the medium through which human meaning must pass?
+4. **Cosmological:** What future does that shared semantic medium cause humanity to crystallize into?
+
+The AI theme should grow from the personal conflict. The trilogy is not primarily a generic
+warning that machines will steal the human soul. Its more precise concern is that an
+extremely helpful intermediary may translate unfinished, private, or genuinely new human
+experience into familiar forms before it has had time to become itself.
+
+## The project enacts its own danger
+
+This novel is being developed partly through dialogue with AI. A vague idea can be answered
+almost instantly with a coherent, textured implementation. That is useful and seductive:
+the idea begins to feel real before the author has wandered through its other possible forms.
+
+The creative process therefore mirrors the invention inside the story. AI does not need
+to suppress imagination. It can narrow imagination by helping too quickly.
+
+This is not a reason to reject AI assistance. It is a reason to distinguish deliberately
+between **incubation**, **divergence**, and **crystallization**.

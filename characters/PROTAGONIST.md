@@ -132,3 +132,95 @@ Potential distortions:
 - trickster pride makes him prefer a story in which he changed everything;
 - retrospective structure makes accidents look destined;
 - the noosphere may be altering which memories and documents feel adjacent while he writes.
+
+## Social processing asymmetry
+
+He believes other people possess a fast, unconscious social faculty he lacks or receives
+only weakly. They react to offence, attraction, alliance, embarrassment, danger, and
+belonging before he has consciously assembled the situation.
+
+He can mimic much of this through observation and modelling, but the answer often arrives
+after the social moment in which it was required.
+
+This should be shown through timing and behaviour rather than diagnosis.
+
+## Crisis focus
+
+In crisis, the asymmetry reverses.
+
+Other people become flooded by panic, anger, status, blame, or the need to appear decisive.
+His attention becomes narrower, sharper, and more materially present. He notices systems,
+routes, contradictions, causal bottlenecks, and the person who is waiting for someone else
+to decide.
+
+In ordinary life he feels left out or less than human. In crisis he can feel more than human.
+
+### Benefits
+
+- unusually calm action under pressure;
+- strong observation;
+- resistance to crowd panic;
+- ability to separate urgent constraints from social performance;
+- capacity to see opportunities inside collapse;
+- early detection of repeating structural patterns.
+
+### Costs
+
+- he may fail to share the emotional response other people need from him;
+- anger and panic sometimes contain information he misses;
+- he may treat violations as technical problems before recognizing their moral force;
+- delayed emotion may arrive after he has made irreversible decisions;
+- he may become attached to crisis as the only condition in which he feels complete;
+- he may take risks, resist stability, or prolong failure because broken systems make him valuable.
+
+## Cultivation
+
+**PROVISIONAL:** He learns to enter or approximate the crisis state deliberately. Hacking,
+high-stakes intrusion, failing companies, market collapse, and conspiracy investigation
+become both work and self-medication.
+
+He tells himself he seeks underlying causes and opportunities. The darker possibility is
+that he seeks worlds in the act of ending because that is where his mind feels most alive.
+
+## Pattern-search drive
+
+His skill is not supernatural pattern recognition from birth. It grows from:
+
+- consciously reconstructing social situations;
+- learning systems deeply enough to act without permission;
+- comparing weak signals while others react to the obvious event;
+- repeated exposure to failure and uncertainty;
+- later use of AI to search conceptual space from incomplete descriptions.
+
+This gives him both a real advantage and a recurring error: a pattern can be genuine while
+his explanation of its source is wrong.
+
+## Invention motivation
+
+The first device is not intended to merge humanity or reveal the noosphere.
+
+He wants a tool that can receive the shape of a thought before he knows its name: an image,
+pressure, analogy, emotional direction, memory fragment, or sense that two things belong
+together. AI proposes concepts, relationships, sources, and questions that make the
+unformulated thought usable.
+
+For him, this promises:
+
+- deliberate access to his crisis-like clarity;
+- help finding patterns without waiting for catastrophe;
+- social interpretation before the moment has passed;
+- a route into ordinary belonging.
+
+The tragedy is that he externalizes a compensatory process, scales it for everyone, and
+eventually creates a system whose deepest form requires the automatic social coupling he
+never possessed.
+
+## Personal blind spot about premature interpretation
+
+Because interpretation has always arrived late for him, faster interpretation initially
+looks like an uncomplicated good. He understands the suffering caused by not finding the
+right concept or social response in time.
+
+He is therefore unusually slow to see that delay can also be fertile. A thought may need
+to remain unclear, private, contradictory, or socially useless before it can become
+something genuinely new.

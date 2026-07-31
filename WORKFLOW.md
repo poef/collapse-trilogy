@@ -83,3 +83,28 @@ When asking for feedback, specify the mode:
 - **historical/technical verifier**
 - **character motivation stress test**
 - **line editor**
+
+## Protecting unfinished thought
+
+AI assistance can turn a vague idea into a polished mechanism very quickly. Use that power
+deliberately rather than continuously.
+
+Before asking for elaboration, choose a mode:
+
+- **Incubate** — reflect the tension, preserve ambiguity, and avoid implementation.
+- **Diverge** — produce several genuinely incompatible directions without selecting one.
+- **Crystallize** — make one direction concrete enough to test.
+- **Stress-test** — attack an existing choice without replacing it automatically.
+- **Cold read** — report the experience of the text without solving it.
+- **Style probe** — deliberately produce a sample in a chosen style so the author can react
+  against it.
+
+When no mode is stated and the idea is visibly early, default to **incubate** rather than
+crystallize.
+
+After a major crystallization, record:
+
+1. What became clearer?
+2. What possibilities were foreclosed or made harder to feel?
+3. Is the new texture evidence, or merely persuasive detail?
+4. Should the choice become canon, remain provisional, or be returned to incubation?

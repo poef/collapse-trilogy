@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-07-30
+Last updated: 2026-07-31
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -100,3 +100,29 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The danger is difficult or impossible to perceive from fully inside the connected system because its visible social outcomes continue improving.
 - **PROVISIONAL:** The novel acts as a counter-pattern intended to preserve belonging without complete legibility or absorption.
 - **PROVISIONAL:** The countermeasure may restore uncertainty, loneliness, conflict, and reduced collective capacity, while recruiting readers without informed consent.
+
+## Working title
+
+- **CANON:** The current working title is **Collapse**.
+- **CANON:** The title refers to the collapse of worlds and institutions, the dot-com market crash, wave-function collapse, and the possibility that collapse is also the moment something becomes real.
+- **CANON:** Public-facing titles should not disclose the noosphere as the trilogy's deep explanation.
+
+## Crisis focus and semantic prosthesis
+
+- **CANON:** The protagonist consciously reconstructs social cues that most people process automatically, making him delayed and uncertain in ordinary interaction.
+- **CANON:** During crisis, his attention sharpens rather than being overwhelmed by ordinary panic or anger.
+- **CANON:** He experiences this reversal as a state in which he feels unusually capable, valuable, and fully alive.
+- **PROVISIONAL:** He deliberately cultivates and sometimes seeks crises because they grant access to this state.
+- **CANON:** This trait contributes to his skill at seeing structural patterns, exploiting failing systems, and anticipating outcomes.
+- **CANON:** His invention begins as an AI-assisted semantic prosthesis: a way to give a system vague, pre-verbal impressions and have it search for the underlying concept or pattern rather than exact words or known terminology.
+- **CANON:** The prosthesis expands from individual pattern search into mediation between people, then into continuous human–AI semantic connection.
+- **CANON:** The primary thematic conflict is social and psychological: belonging without absorption, and understanding without erasing irreducible difference.
+- **CANON:** The AI warning is secondary but real: when AI becomes the medium through which people understand themselves and one another, experiences it cannot translate may struggle to remain socially real.
+- **CANON:** The danger does not require malicious AI. It follows from helpful interpretation, normalization, and semantic convergence working too well.
+
+## Premature semantic collapse
+
+- **CANON:** The invention's central danger is not merely convergence on the same opinions. It is the premature collapse of incomplete thought into nearby, already legible semantic forms.
+- **CANON:** Human novelty often begins as something vague, contradictory, private, or apparently wrong. Immediate successful interpretation can prevent it from developing into a genuinely new form.
+- **CANON:** This danger should be attractive from inside the system because users experience relief, clarity, productivity, and recognition.
+- **CANON:** The novel's own AI-assisted development is a real-world analogue for this lure and should inform the book's moral honesty.

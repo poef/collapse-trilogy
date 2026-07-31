@@ -104,3 +104,27 @@ Dates are provisional unless marked canon.
 - **CANON:** He already knows his conventional conspiracy theory is inadequate.
 - **PROVISIONAL:** He discovers that the novel published in 2026 is the counter-pattern he now needs.
 - **OPEN:** Whether he edits, completes, redistributes, translates, or merely activates attention around it.
+
+## Psychological and technological through-line
+
+### Late 1980s–early 1990s
+- **CANON:** Crisis reveals the protagonist's unusual calm and focused perception.
+- **PROVISIONAL:** He begins associating danger and system failure with competence and belonging.
+
+### 1990s
+- **PROVISIONAL:** Hacking becomes a repeatable way to enter the focused state.
+- **PROVISIONAL:** He learns to collect weak signals and infer system structure from incomplete evidence.
+
+### 2001–2010s
+- **PROVISIONAL:** The crash reinforces his belief that collapse exposes underlying truth.
+- **PROVISIONAL:** Conspiracy investigation drives development or adoption of semantic pattern-search tools.
+
+### 2020s–2030s
+- **PROVISIONAL:** External AI dialogue becomes a personal semantic prosthesis.
+- **PROVISIONAL:** Multimodal and neural input lets users submit thoughts before they have words.
+- **PROVISIONAL:** Social translation becomes the decisive mass-market use.
+
+### 2040s
+- **CANON:** Continuous mediation becomes ordinary social infrastructure.
+- **PROVISIONAL:** Experiences outside shared semantic models become increasingly difficult to sustain or communicate.
+- **PROVISIONAL:** Time between vague intuition and accepted interpretation becomes vanishingly short.

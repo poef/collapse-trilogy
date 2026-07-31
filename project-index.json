@@ -1,8 +1,8 @@
 {
-  "project": "Noosphere Trilogy",
+  "project": "Collapse",
+  "working_title": "Collapse",
   "created": "2026-07-30",
-  "updated": "2026-07-30",
-  "version": 3,
+  "updated": "2026-07-31",
   "status_labels": [
     "CANON",
     "PROVISIONAL",
@@ -42,8 +42,9 @@
     "locations/_TEMPLATE.md",
     "notes/INBOX.md",
     "planning/ACT-BOARD.md",
+    "planning/AI-COLLABORATION.md",
     "planning/STATUS.md",
-    "project-index.json",
+    "planning/TITLES.md",
     "reference/INFLUENCES.md",
     "research/RESEARCH-PLAN.md",
     "structure/BOOK-I.md",
@@ -55,13 +56,16 @@
     "structure/SIGNALS-AND-LIVES.md",
     "structure/TIMELINE.md",
     "structure/TRILOGY.md",
+    "themes/BELONGING-AND-MEDIATION.md",
     "themes/MOTIFS.md",
+    "themes/PREMATURE-CRYSTALLIZATION.md",
     "themes/THEMES.md",
     "world/2048.md",
     "world/2171-SCENARIO.md",
     "world/CONNECTION-AND-CONVERGENCE.md",
     "world/GLOSSARY.md",
     "world/HISTORICAL-PERIODS.md",
-    "world/TECHNOLOGY.md"
+    "world/TECHNOLOGY.md",
+    "project-index.json"
   ]
 }

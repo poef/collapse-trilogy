@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-07-31 — Collapse, crisis focus, and premature crystallization
+
+### Added
+
+- `planning/TITLES.md`: rationale and risks for the working title **Collapse**.
+- `themes/BELONGING-AND-MEDIATION.md`: the personal, social, technological, and cosmological progression of the central conflict.
+- `themes/PREMATURE-CRYSTALLIZATION.md`: the danger of AI making vague ideas coherent before they have explored their possible forms.
+- `planning/AI-COLLABORATION.md`: working modes intended to preserve incubation and authorial freedom.
+
+### Changed
+
+- Renamed the repository folder from `noosphere-trilogy` to `collapse-trilogy`.
+- The protagonist's ordinary social delay now reverses into sharpened crisis focus.
+- He may cultivate or seek crisis because it is the state in which he feels most capable.
+- Pattern recognition develops through conscious social modelling, hacking, failure, and AI-assisted semantic search.
+- The invention begins as a semantic prosthesis for finding concepts without exact language.
+- The system grows into interpersonal mediation and then continuous connection.
+- The central danger is refined from broad semantic convergence to **premature semantic collapse**: AI supplies the nearest coherent form before an unfinished thought can become something new.
+- The novel's AI-assisted creation is recognized as an instance of the same seductive mechanism.
+- The social and psychological conflict remains primary; the topical AI warning follows from AI becoming the medium through which meaning becomes socially real.
+
 ## 2026-07-30 — Opening, convergence, and the book as spell
 
 ### Added

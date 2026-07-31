@@ -52,3 +52,26 @@ Book II can reveal:
 - human groups imitating a pattern they think they inherited;
 - early 2026 writer fragments that appear unrelated;
 - the possibility that the conspiracy is a semantic attractor rather than a command structure.
+
+## Crisis and pattern-search progression
+
+The protagonist's post-2001 investigation should emerge from both freedom and dependency.
+
+The crash is an environment in which he becomes exceptionally effective. While others
+panic or retreat, he sees distressed assets, abandoned systems, exposed relationships,
+and anomalies that now connect.
+
+He develops or funds increasingly powerful semantic-search systems to investigate evidence
+for which he lacks the right vocabulary. These tools find real similarities across code,
+archives, finance, cults, intelligence records, and historical documents.
+
+The investigation demonstrates both sides of his gift:
+
+- he detects a genuine shape others miss;
+- he mistakes semantic recurrence for centralized coordination;
+- the system supplies convincing interpretations faster than he can test alternative
+  ontologies;
+- using and publishing the pattern may strengthen it.
+
+The invention's personal and commercial future should begin here, not arrive suddenly in
+the 2030s.

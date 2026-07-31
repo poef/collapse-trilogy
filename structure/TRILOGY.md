@@ -118,3 +118,17 @@ His capstones become less stable as documents, memories, and repeated patterns r
 ### Book III
 
 Narrator and reader discover that the account is an intervention. The narrative’s plurality must become materially relevant to averting semantic convergence.
+
+## Personal-to-cosmological spine
+
+The trilogy's scale should expand without abandoning the original wound:
+
+1. A boy who reacts too slowly to ordinary people discovers that crisis makes him clear.
+2. A hacker learns to seek failing systems because collapse is where he becomes useful.
+3. An investigator builds tools that find patterns he cannot name.
+4. An entrepreneur turns semantic search into social mediation and belonging.
+5. Humanity gains extraordinary mutual understanding and noospheric power.
+6. The system begins collapsing unfinished thought into nearby shared forms before
+   genuinely new possibilities can mature.
+7. The man who wanted to belong must defend a form of distance and uncertainty he once
+   experienced only as pain.

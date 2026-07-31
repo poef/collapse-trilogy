@@ -1,0 +1,42 @@
+# Titles
+
+## Current working title: Collapse
+
+**Status: CANON WORKING TITLE**
+
+### Meanings
+
+- the authority of the Berlin Wall collapses before the structure is demolished;
+- the dot-com market and its first imagined Web collapse;
+- civilizations are retrospectively named through collapses, including the Bronze Age collapse;
+- the protagonist's conventional conspiracy explanation collapses;
+- the distinction between individual, AI, story, and noosphere may collapse;
+- wave-function collapse is the novel's model for a possibility becoming physical reality;
+- incomplete thought may collapse prematurely into a legible semantic form.
+
+The final meanings create the useful contradiction:
+
+> Collapse is not only destruction. It is the moment something becomes real.
+
+### Advantages
+
+- short and memorable;
+- works as historical fiction, thriller, science fiction, and science fantasy;
+- does not disclose the noosphere;
+- accumulates meaning across all three eras;
+- connects personal, financial, institutional, cognitive, physical, and cosmological scales.
+
+### Risks
+
+- broad and potentially common in publishing;
+- initially suggests catastrophe more than belonging or wonder;
+- may have title collisions requiring a subtitle or replacement later;
+- should not tempt the story into making every event a literal collapse.
+
+### Previous candidates
+
+- The Third Ending
+- A Shape in Time
+- The Necessary Distance
+- The Pattern Between Us
+- The Future Behind Us

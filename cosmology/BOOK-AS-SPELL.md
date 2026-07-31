@@ -88,3 +88,28 @@ The metafiction works only if:
 3. participation changes the plot’s stakes;
 4. the intervention implicates the protagonist morally;
 5. the final turn deepens earlier human conflicts rather than replacing them with cleverness.
+
+## Literature as protected ambiguity
+
+The counter-spell may work because a novel creates a shared pattern without fixing one
+semantic state.
+
+Readers encounter the same scenes, characters, images, and contradictions, but complete
+them differently. The pattern becomes strong in the noosphere while retaining internal
+variation.
+
+This makes literary ambiguity functional rather than decorative.
+
+The book must therefore resist becoming a perfectly optimized message. If every reader
+extracts the same proposition, it reproduces the convergence it is meant to oppose.
+
+## Creation paradox
+
+AI assistance helps the 2026 writer discover and articulate the book that 2048 requires.
+At the same time, each convincing suggestion risks collapsing the book into a form too
+early.
+
+The process that enables the counter-spell may also undermine it.
+
+That contradiction should remain alive rather than being solved through a claim of pure
+human authorship.
