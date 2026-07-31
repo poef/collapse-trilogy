@@ -180,3 +180,47 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Book II introduces the conspiracy investigation, apparent magic, impossible correspondences, and possible time-travel effects while preserving conventional explanations.
 - **CANON:** Book III reveals the noosphere, far-future humanity, atemporal causation, and eldritch-scale consequences.
 - **CANON:** The LPMud maze appears early in Book I and initially reads as a playful, ordinary student episode.
+
+## Timeless possibility and physical collapse
+
+- **CANON:** The noosphere has no intrinsic causal direction equivalent to physical time.
+- **CANON:** It contains unresolved possibilities and non-singular meanings rather than explicit, fully formed information.
+- **CANON:** Physical reality is produced when one possibility survives collapse and becomes part of irreversible history.
+- **CANON:** Collapse removes incompatible alternatives from physical reality; the survivor becomes fixed “like a fly in amber.”
+- **CANON:** The past is crystallized. The future remains plural but constrained by everything already fixed.
+- **CANON:** A future attractor may constrain broad outcomes without fixing their exact physical incarnation.
+- **CANON:** Prophecy perceives attractor shapes, roles, and constraints rather than a completed future record.
+- **CANON:** Far-future humanity does not send ordinary messages backward in time; its possible form can bias meaning-adjacent unresolved events.
+
+## Magic
+
+- **CANON:** Magic works by biasing which physically possible outcome survives collapse.
+- **CANON:** Magic cannot alter the fixed past, violate physical law, create energy, or force a physically impossible event.
+- **CANON:** The noosphere is not an information space, and computation does not generate magical power.
+- **CANON:** Information and interpretation are already forms of partial semantic collapse.
+- **CANON:** Explicit belief is not a binary prerequisite. Intent, recognition, repetition, social participation, and irreversible commitment can strengthen a pattern.
+- **CANON:** Dark magic is the deliberate foreclosure of possible meanings, identities, or futures.
+- **CANON:** Sacrifice gains force through irreversible commitment, not through released life, information, or computational energy.
+- **CANON:** Real historical atrocities will not be reframed as occult operations or magical fuel.
+- **CANON:** Gods, possession, and hauntings may be local incarnations or recurrences of distributed patterns rather than entities crossing between realms.
+
+## Babel, prophecy, and literature
+
+- **CANON:** Babel is treated as a powerful noospheric myth-pattern, not necessarily as literal ancient history.
+- **PROVISIONAL:** Babel may be an early cultural shadow of far-future connected humanity.
+- **CANON:** Babel can recur in different eras as universal language, collective ascent, civilization-scale coordination, and protective fragmentation.
+- **CANON:** Science fiction can function inside the cosmology as prophecy, warning, blueprint, attractor, inoculation, or nucleation seed.
+- **CANON:** Embedded uncanny case stories collected by P can appear through Signals and Lives.
+- **CANON:** P's act of selecting and linking those cases may strengthen or instantiate the pattern he believes he is merely documenting.
+- **CANON:** Inclusion of the cases in the physical novel makes them part of the counter-spell.
+
+## Antagonism, wizard motif, and ending
+
+- **CANON:** The trilogy does not require one continuous villain; each book needs active human opposition, systemic incentives, and a deeper misunderstood pattern.
+- **CANON:** Far-future humanity should function primarily as an attractor or emergent pressure rather than a conventionally malicious antagonist.
+- **CANON:** The hero-shaped journey is gradually revealed as a trickster's journey.
+- **PROVISIONAL:** P's wizard identity forms a three-book sequence: LPMud wizard, financial or market “wizard,” and finally a genuine noospheric wizard.
+- **CANON:** The final action may resolve, but the moral and philosophical judgment must remain open.
+- **CANON:** Readers should be able to form incompatible defensible conclusions about P's intervention.
+- **CANON:** Discussion and disagreement after reading are part of the novel's noospheric function.
+- **CANON:** Present-day conversational AI's influence on thought is an author-level precursor, not an argument the novel must state explicitly.

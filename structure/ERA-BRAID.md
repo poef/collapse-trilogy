@@ -43,3 +43,11 @@ A scene belongs in a book only if it:
 - gains meaning from its position beside another era.
 
 A scene that is merely vivid belongs in `reference/SCENE-BANK.md` until needed.
+
+## Additional braid principle
+
+Babel, prophecy, and wizardry can provide cross-era rhyme without requiring direct causal
+continuity.
+
+A Book III recognition should make at least one earlier segment from every era acquire a new
+meaning, while preserving its original local explanation.

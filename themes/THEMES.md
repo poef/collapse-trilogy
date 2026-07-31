@@ -131,3 +131,30 @@ World endings are not simple destruction. A stable pattern loses its ability to 
 itself, and another phase propagates through the same material.
 
 See `themes/PHASE-CHANGE.md`.
+
+## Understanding as cure and catastrophe
+
+The memory layer solves real human problems by making minds more legible.
+
+The same process can destroy the private interval in which thoughts remain contradictory,
+unfinished, revisable, and capable of becoming genuinely new.
+
+The trilogy should not decide whether this interval is a defect or a human right.
+
+See `themes/CONVERGENCE-AND-POSSIBILITY.md`.
+
+## Babel
+
+The curse of fragmentation may also be a protection against total semantic coordination.
+
+The recurring myth gives the trilogy a form older than its technology while remaining
+self-contradictory enough to support multiple readings.
+
+See `cosmology/BABEL.md`.
+
+## Wizard
+
+P's progress from MUD wizard to financial “wizard” to noospheric wizard is a concealed
+three-book rhyme.
+
+See `themes/WIZARD-MOTIF.md`.

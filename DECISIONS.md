@@ -224,3 +224,91 @@ three interleaved books. Then define book-level dramatic questions, create a nin
 braid, and outline only Book I in detail.  
 **Reason:** This preserves causality while reducing sunk cost and scene shoehorning.  
 **Consequences:** Favourite material remains in a scene bank until it earns a structural role.
+
+### 2026-08-01 — Noosphere as unresolved possibility
+
+**Status:** CANON  
+**Decision:** Define the noosphere as pre-temporal and pre-informational: a field of unresolved
+possibilities and non-singular meanings. Physical reality consists of the single survivors
+of collapse.  
+**Reason:** This unifies the title, time, prophecy, magic, memory mediation, and the moral cost
+of making one interpretation real.  
+**Consequences:** The past is fixed; the future is constrained but plural; meaning-adjacent
+future forms can bias earlier unresolved events without ordinary time travel.
+
+### 2026-08-01 — Magic as constrained collapse bias
+
+**Status:** CANON  
+**Decision:** Magic biases which physically possible outcome survives collapse. It does not
+use mana, computational power, portals, information energy, or sacrificed life as fuel.  
+**Reason:** This keeps apparent magic close to hard SF once the noosphere is accepted and
+clearly distinguishes the trilogy from computational-demonology cosmologies.  
+**Consequences:** Most effects resemble coincidence, expectation, ritual coordination,
+narrative pressure, and improbable but possible survival.
+
+### 2026-08-01 — Semantic participation
+
+**Status:** CANON  
+**Decision:** Replace binary belief with a four-part author model: intent, recognition,
+repetition, and irreversible commitment.  
+**Reason:** This is more respectful of diverse ritual traditions and creates a stronger
+fictional mechanism.  
+**Consequences:** Disbelief does not grant automatic immunity; resistance, institutions,
+fear, inherited symbolism, and community practice may all recruit someone into a pattern.
+
+### 2026-08-01 — Dark magic as foreclosure
+
+**Status:** CANON  
+**Decision:** Dark magic is the intentional destruction of possible meanings, identities, and
+futures.  
+**Reason:** It follows directly from collapse and avoids treating destruction as a source of
+power.  
+**Consequences:** Curses remove exits; propaganda, diagnosis, naming, reputational destruction,
+and continuous interpretation can all have magical analogues.
+
+### 2026-08-01 — Babel as recurrent attractor
+
+**Status:** PROVISIONAL CENTRAL MOTIF  
+**Decision:** Use Babel as a noospheric form recurring across eras and possibly standing in for
+far-future humanity.  
+**Reason:** Its contradictory meanings—unity and danger, scattering and protection—fit the
+central conflict and preserve ambiguity.  
+**Consequences:** Early recurrences look like imagery, Book II treats them as transmission or
+conspiracy, and late Book III reveals recurrence without ordinary historical continuity.
+
+### 2026-08-01 — Science fiction as prophecy
+
+**Status:** CANON  
+**Decision:** Treat science fiction as one way unresolved futures acquire language, emotional
+weight, and causal influence before becoming physical.  
+**Reason:** It supplies a plausible mechanism for prophecy and makes the novel formally part of
+its own cosmology.  
+**Consequences:** Earlier literature may appear as transformed patterns, evidence, warnings,
+blueprints, and competing future seeds.
+
+### 2026-08-01 — Embedded magical cases
+
+**Status:** CANON FORM  
+**Decision:** Include short uncanny cases uncovered by P through Signals and Lives.  
+**Reason:** They increase mystery and scale without overloading the main plot.  
+**Consequences:** The cases must retain several explanations, vary culturally and
+institutionally, and directly affect P's theory and the book's spell.
+
+### 2026-08-01 — Open judgment
+
+**Status:** CANON  
+**Decision:** Resolve the final physical action without resolving whether P was right.  
+**Reason:** The counter-spell requires incompatible interpretations rather than one optimized
+message.  
+**Consequences:** Reader argument and rereading continue the narrative mechanism after the final
+page.
+
+### 2026-08-01 — Three wizard reveals
+
+**Status:** PROVISIONAL  
+**Decision:** Repeat P's identity as wizard in increasingly literal forms: LPMud title,
+financial reputation, and noospheric understanding.  
+**Reason:** It supplies a hidden trilogy-scale rhyme between world creation, self-fulfilling
+prediction, and deliberate influence over collapse.  
+**Consequences:** The motif should remain natural and unannounced until retrospective
+recognition becomes possible.

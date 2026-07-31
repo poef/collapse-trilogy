@@ -96,3 +96,20 @@ Keep each event concise. Record:
 - Realizes the conspiracy may be far-future humanity reaching backward through noospheric nearness.
 - Attempts to use the novel as a competing nucleation seed.
 - Moral problem: saving plurality repeats his habit of using people as material for a phase change.
+
+### Post-2001 — magical case archive
+
+- Collects stories of curses, healings, possession, synchronicity, prophecy, and impossible
+  literary anticipation.
+- Treats recurring structure as evidence of an operator or transmission path.
+- Names and links the cases.
+- False conclusion: classification reveals the pre-existing conspiracy.
+- Later consequence: the archive helps give the pattern a coherent physical incarnation.
+
+### 2048 — Babel recognition
+
+- Understands that universal language, the Web, shared memory, and far-future humanity occupy
+  the same noospheric region.
+- Recognizes that prophecy describes attractor shape rather than fixed detail.
+- Learns that the broad future may be unavoidable while its incarnation remains open.
+- Becomes capable of deliberate noospheric intervention.

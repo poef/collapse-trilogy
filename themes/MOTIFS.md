@@ -99,3 +99,48 @@ Do not repeat the maze as an explicit symbol too often. Its strongest recurrence
 ## Seed / crystal / phase
 
 A small seed matters only when the surrounding system is ready to reorganize.
+
+## Babel
+
+Forms:
+
+- confused communication that produces a shared political reality;
+- code and technical language crossing borders;
+- CERN and the universal Web;
+- invented universal languages;
+- catalogues of all knowledge;
+- platforms coordinating civilization;
+- the memory layer translating inner experience;
+- protective fragmentation;
+- one story producing many meanings.
+
+Reveal order:
+
+1. imagery;
+2. conspiracy evidence;
+3. ontology.
+
+## Wizard
+
+Forms:
+
+- formal LPMud rank;
+- journalistic cliché;
+- world-building through markets and explanations;
+- deliberate influence over noospheric collapse.
+
+Do not announce the trilogy pattern.
+
+## Amber
+
+The fixed past may recur through images of:
+
+- insects in amber;
+- sealed archives;
+- preserved log entries;
+- photographs;
+- fossils;
+- a Wall fragment;
+- memory records that claim to preserve what actually happened.
+
+The image should emphasize that preservation is also the death of alternatives.

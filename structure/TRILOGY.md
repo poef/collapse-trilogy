@@ -146,3 +146,24 @@ time-like effects accumulate. Human organizations are real but insufficient.
 ### Book III — pattern is a layer of reality
 Noospheric nearness, far-future humanity, semantic phase change, and the novel's causal
 role become visible. Earlier ordinary explanations remain locally true.
+
+## Opposition across genres
+
+The trilogy should use different local story engines rather than forcing one hero's-journey
+template across all three books.
+
+- **Book I:** coming-of-age and hacker adventure; the hero-shaped journey is most visible.
+- **Book II:** conspiracy thriller and detective structure; P seeks the hidden controller.
+- **Book III:** hard-SF crisis, cosmic horror, and morally unresolved redemption.
+
+The three books together reveal that the apparent hero has always operated as a trickster and
+world-maker.
+
+See `structure/ANTAGONISM-AND-HERO-JOURNEY.md`.
+
+## Literary resolution
+
+The final book should answer what physically happened while leaving the value of that outcome
+open.
+
+The trilogy's argument continues in the interpretations readers carry away.

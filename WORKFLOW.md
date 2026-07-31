@@ -117,3 +117,19 @@ Use `structure/ERA-BRAID.md` to assign material to books only after the book que
 clear.
 
 Use `reference/SCENE-BANK.md` for strong material that has not yet earned a place.
+
+## Metaphysical consistency check
+
+Before accepting a magical or prophetic event, verify:
+
+1. Was the outcome physically possible?
+2. What alternatives remained open?
+3. Which meanings made this outcome noospherically adjacent?
+4. Who supplied intent, recognition, repetition, or commitment?
+5. What ordinary causal mechanisms carried the effect?
+6. Which possibilities were closed by the result?
+7. Does the event remain compatible with at least one non-magical explanation at its first
+   appearance?
+
+Before accepting a final thematic explanation, verify that a defensible opposing reading
+survives.

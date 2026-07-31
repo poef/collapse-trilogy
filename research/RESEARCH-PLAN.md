@@ -121,3 +121,43 @@ Separate established science from extrapolation:
 - neuroplasticity under long-term prosthetic use.
 
 Avoid simplistic hemispheric claims.
+
+## Priority: ritual, belief, and semantic participation
+
+Research specific traditions on their own terms rather than assuming one universal rule.
+
+Relevant comparative questions:
+
+- how belief, fear, habit, obligation, witnesses, symbols, and embodied practice interact;
+- nocebo and placebo effects without reducing ritual to psychology;
+- social and legal performatives;
+- possession traditions and culturally shaped expression;
+- healing rites as reopening social and behavioural possibility;
+- prophecy as role and constraint rather than exact forecast.
+
+The fictional model may find a common noospheric mechanism without claiming that distinct
+traditions are interchangeable.
+
+## Priority: Babel and universal language
+
+Research:
+
+- major interpretations of Babel across Jewish, Christian, Islamic, literary, artistic, and
+  political traditions;
+- invented universal languages;
+- translation movements;
+- encyclopedic and total-knowledge projects;
+- the Web as distributed universal medium;
+- cultural works that treat fragmentation as protection rather than punishment.
+
+## Priority: science fiction as prophecy
+
+Build a source map of works that:
+
+- anticipated technologies in shape but not detail;
+- inspired later engineers or institutions;
+- warned against systems that later adopted their imagery;
+- became cultural shorthand that altered the implementation of a technology;
+- contain mutually contradictory future visions sharing one deeper attractor.
+
+Use transformed patterns rather than unnecessary quotation.

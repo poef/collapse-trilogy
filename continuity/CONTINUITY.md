@@ -71,3 +71,23 @@ Track separately from the younger protagonist’s knowledge.
 | Berlin opening | 9 Nov 1989 | socially delayed, crisis-sharp | first collapse | CANON FRAME |
 | Underworld maze | early university | first technical belonging | story in miniature | PROVISIONAL |
 | Cleaning the boxes | c. 1992–1994 | competent, amused, morally casual | play becomes power | PROVISIONAL |
+
+## Cosmology invariants
+
+| Rule | Consequence |
+|---|---|
+| The noosphere has no intrinsic time direction | similarity and meaning can connect distant eras |
+| The noosphere contains unresolved possibilities | exact future facts do not yet exist |
+| Physical collapse selects one survivor | the past is irreversible |
+| Magic biases only physically possible outcomes | no arbitrary miracles or broken laws |
+| Information is partial semantic collapse | computation models possibility but does not generate magical energy |
+| Commitment removes alternatives | sacrifice is irreversible choice, not released power |
+| Literature can preserve several meanings | the counter-spell must resist one final interpretation |
+
+## Wizard continuity
+
+| Book | Public meaning | Deeper meaning |
+|---|---|---|
+| I | LPMud creator rank | authors a world others inhabit |
+| II | exceptional investor / predictor | recruits systems into self-fulfilling patterns |
+| III | noospheric practitioner | understands and biases collapse |

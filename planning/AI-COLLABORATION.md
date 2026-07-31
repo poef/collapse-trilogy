@@ -79,3 +79,19 @@ It should not become manuscript text by inertia.
 No AI-generated implementation becomes canon merely because it is articulate.
 
 Promotion to canon requires an explicit author decision.
+
+## Present-day AI analogue
+
+The real collaboration process demonstrates a small version of the novel's danger: an AI can
+turn vague possibilities into convincing coherent forms quickly.
+
+Use this as private authorial pressure, not as a reason to insert explicit contemporary
+commentary.
+
+When developing prophecy, Babel, magic, or the ending:
+
+- preserve incompatible models;
+- avoid treating the most articulate synthesis as canon automatically;
+- leave some relations unexplained;
+- distinguish author model from what characters can prove;
+- test whether a new explanation reduces productive ambiguity.

@@ -358,3 +358,74 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Are quotations circulating among people who do not know their source?
 - What evidence shows that the book had influence despite apparent obscurity?
 - Does public rediscovery in 2048 strengthen the spell or dangerously collapse its meaning?
+
+## Antagonism and hero-shaped structure
+
+- Who gives Book I's institutional or personal opposition a recurring face?
+- Which former friend most clearly embodies a boundary P should not cross?
+- Who is the apparent central antagonist in Book II?
+- Is that person exploiting, resisting, or helping instantiate the pattern?
+- Who gives the connected future its emotionally persuasive human defence in Book III?
+- What would that person lose if P's intervention succeeds?
+- Which apparently heroic Book I victory becomes morally disturbing in retrospect?
+
+## Babel
+
+- Which early Berlin detail creates the first deniable Babel echo?
+- How does CERN connect the hacker scene to universal language without becoming heavy-handed?
+- Which invented or historical universal-language projects appear in Book II?
+- What is the first Babel recurrence P treats as evidence of an organization?
+- Which Book III discovery proves recurrence without transmission?
+- Does P conclude that Babel is a warning, a blueprint, or a self-conflicting seed?
+- Is the final counter-spell another scattering or a way to preserve plurality inside connection?
+
+## Prophecy and science fiction
+
+- What is the first prophecy that becomes accurate in shape but wrong in detail?
+- Which character interprets vagueness as fraud and which recognizes it as structurally necessary?
+- Which fictional science-fiction work appears to predict the memory layer?
+- Which work warns against convergence but also inspires an engineer?
+- How does P distinguish literary influence from ordinary cultural borrowing?
+- Which “failed” prophecy later proves to have had several valid incarnations?
+- Can a published prediction close possibilities merely by becoming widely believed?
+
+## Magic and semantic participation
+
+- What is the weakest magical event the reader encounters?
+- Which case demonstrates intent, recognition, repetition, and commitment most cleanly?
+- Which magical case works despite the target's disbelief?
+- Which healing expands possibilities rather than selecting one enforced identity?
+- Which curse is almost entirely social except for one impossible-seeming coincidence?
+- Which modern institution unknowingly performs the strongest ritual collapse?
+- How do competing attractors interfere?
+- What does a failed magical act look like?
+- Can P measure any statistical residue without making the effect disappear or change?
+
+## Embedded cases
+
+- How many full case stories can each book carry without becoming episodic?
+- Which belong in Signals and which require a Lives viewpoint?
+- Which cases are fraud, ordinary conspiracy, or pure coincidence?
+- Which case is frightening precisely because no supernatural event occurs?
+- Which cultures and institutions can be represented without flattening them into one theory?
+- Which case is reclassified twice as P's model changes?
+- Which case becomes part of the apparent conspiracy because P publishes it?
+- Does one person recognize themselves inside P's archive and begin acting the assigned role?
+
+## Final ambiguity
+
+- What physical event clearly resolves at the end?
+- Which consequences remain unknowable?
+- What evidence supports the interpretation that P saved plurality?
+- What equally strong evidence supports the interpretation that he sabotaged a better humanity?
+- Did he change the attractor, its incarnation, or only fulfil it?
+- Which final image invites discussion without announcing that discussion is the spell?
+
+## Wizard motif
+
+- Who first calls P a financial or market wizard?
+- Is the phrase admiring, mocking, hostile, or journalistic?
+- Which self-fulfilling market event makes the label accidentally literal?
+- Does P ever willingly call himself a wizard?
+- Which earlier “wizard” headline returns in Book III?
+- What does he sacrifice before his final act can count as commitment rather than manipulation?

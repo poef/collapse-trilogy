@@ -119,3 +119,29 @@ This is not a separate genre so much as a carrier between genres.
 In 1989 it resembles archival historical fiction. Around 2001 it becomes digital documentary and social noise. During the conspiracy period it becomes an unstable archive. In 2048 it may become direct perception or transmission.
 
 Its transformation is one of the quiet clues that the novel itself is crossing the boundary it describes.
+
+## Philosophical and magical escalation
+
+### Book I
+
+The book should still feel like grounded historical and technical fiction.
+
+Magic appears as coincidence, intuition, social phase change, folklore, and stories whose
+ordinary explanations remain sufficient.
+
+### Book II
+
+The mode becomes conspiracy thriller.
+
+Rituals, prophecies, curses, repeated myths, impossible literary precedents, and meaningful
+coincidences seem to reveal a hidden occult organization.
+
+### Book III
+
+The mode becomes hard-SF cosmic horror.
+
+The noospheric mechanism explains why traditional magic, modern institutions, prophecy,
+science fiction, and the memory network can all influence collapse without violating physical
+law.
+
+The explanation should enlarge the earlier genres rather than expose them as fake.

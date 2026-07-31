@@ -89,3 +89,31 @@ The documentary collage can initially convince the reader that the book is histo
 - possible direct noospheric expression.
 
 The world, readership, and publication history become part of the cast without replacing the principal human story.
+
+## Illuminati / Discordian resonance
+
+The convergence-versus-possibility conflict may recall order-versus-disorder structures in
+*The Illuminatus! Trilogy*.
+
+Keep the distinction:
+
+- connection has genuine benefits rather than merely authoritarian order;
+- plurality preserves loneliness, error, and violence as well as freedom;
+- P begins as a trickster who unknowingly builds convergence;
+- the final intervention does not prove the Discordian side morally correct.
+
+## Computational demonology boundary
+
+The closest unwanted overlap is with *The Laundry Files*, where computation and destroyed
+information-processing capacity can enable supernatural effects and historical atrocity is
+connected to occult operation.
+
+Explicit distinction for *Collapse*:
+
+- the noosphere is pre-informational possibility, not an information realm;
+- computation consumes or fixes possibility rather than producing magical energy;
+- sacrifice is commitment through removed alternatives, not released power;
+- no portals or computational summoning;
+- real atrocities are never occult batteries or secret spells.
+
+This is a design boundary, not material the novel needs to discuss.

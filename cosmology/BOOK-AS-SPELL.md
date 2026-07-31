@@ -113,3 +113,33 @@ The process that enables the counter-spell may also undermine it.
 
 That contradiction should remain alive rather than being solved through a claim of pure
 human authorship.
+
+## The case stories as spell components
+
+The embedded magical cases are not illustrations outside the main mechanism.
+
+P selects them, names their similarities, and binds them into one archive. The fictional
+writer then includes variants in the physical novel. Readers imagine, compare, reject, and
+reinterpret them.
+
+Each retelling adds semantic mass while preserving disagreement.
+
+The archive and novel may therefore help instantiate the pattern they claim to investigate.
+
+## Resolution without verdict
+
+The novel must resolve enough physical action to avoid evasiveness.
+
+It must not resolve:
+
+- whether P saved humanity;
+- whether he sabotaged a better form of life;
+- whether the counter-spell changed the future or completed it;
+- whether plurality justifies renewed loneliness and conflict;
+- whether the readers were liberated or recruited.
+
+Post-reading discussion continues the counter-spell by producing new incompatible variants of
+the story.
+
+The final pages should enable this inference without explaining it as an instruction to the
+reader.

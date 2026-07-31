@@ -160,3 +160,30 @@ before it becomes universal infrastructure.
 
 It also accelerates convergence: the AI increasingly mediates not only what one person meant,
 but which shared interpretation becomes the stable memory of both.
+
+## Reversal of Babel
+
+The memory layer is the most complete universal language humanity has created.
+
+It does not merely translate words. It translates:
+
+- intention;
+- memory;
+- emotion;
+- social context;
+- half-formed thought;
+- autobiographical identity.
+
+Its success makes the Babel question physical: whether ending misunderstanding also ends the
+conditions under which irreducible difference can develop.
+
+## Current AI as precursor
+
+The pre-memory-layer world already contains weaker semantic mediation through conversational
+AI.
+
+The system's tendency to clarify, normalize, balance, mirror, and render thoughts socially
+legible foreshadows the later technology.
+
+This should inform scene design and product history without becoming explicit authorial
+commentary in dialogue.

@@ -74,3 +74,39 @@ semantic convergence.
 
 The final moral question is not whether he deserves forgiveness. It is whether his latest
 boundary crossing is meaningfully different from the interventions that caused the danger.
+
+## Human face of convergence
+
+Book III's strongest opponent should be someone whose mind, love, family, disability access,
+or identity is genuinely sustained by connection.
+
+They can argue that P's intervention will:
+
+- amputate shared memory;
+- restore preventable loneliness;
+- harm children formed through the new layer;
+- destroy social coordination;
+- privilege an older model of individuality;
+- sacrifice connected people for a freedom they did not request.
+
+They should remain partly right.
+
+## Third wizard
+
+P finally understands the nuances of actual noospheric magic.
+
+He cannot command reality. He can identify attractors, strengthen semantic participation,
+remove or preserve alternatives, and choose where to make an irreversible commitment.
+
+His final act establishes that he has become a wizard. It does not establish that he has
+become a hero.
+
+## Babel revelation
+
+Only late in the book does P see that Babel was not a code left by one organization.
+
+It was a recurrent noospheric form and perhaps the oldest cultural shadow of the future trying
+to become possible.
+
+The counter-spell may be another scattering, a plural form of connection, or an intervention
+whose exact effect remains unknowable.

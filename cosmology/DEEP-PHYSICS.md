@@ -2,82 +2,136 @@
 
 **Status: SPECULATIVE AUTHOR MODEL**
 
-This file exists to preserve consistency, not to provide exposition.
+This file preserves consistency. It is not an exposition plan.
 
-## Crystallization hypothesis
+## One speculative axiom
 
-Physical reality is the sequence of stable outcomes produced when a field of possible structures becomes definite.
+The noosphere is a real, pre-temporal field of unresolved meanings and physically possible
+forms.
 
-A noospheric structure cannot choose an impossible event. It can only bias, coordinate, or stabilize physically permitted pathways.
+Everything described as magic follows from this axiom plus ordinary physical causation.
 
-## Relationship to quantum theory
+## Collapse
 
-The novel may replace many-worlds branching with a crystallization model:
+Before an event becomes physical, several possibilities may remain compatible with the fixed
+past.
 
-- the wave function represents physically possible forms;
-- interaction and decoherence constrain outcomes;
-- noospheric structure supplies or reflects higher-order patterns that make some outcomes more stable;
-- collapse is the point at which one pattern becomes part of the irreversible physical record.
+Collapse selects one survivor.
 
-This must not be presented as accepted present-day physics.
+The physical event then:
 
-## Why magic is weak historically
+- constrains every later event;
+- becomes part of causal history;
+- removes incompatible alternatives from the world;
+- cannot be changed from the future.
 
-Possible combined reasons:
+This accumulated sequence of irreversible survivors is experienced as time.
 
-- individual brains couple only faintly;
-- effects drown in environmental decoherence and noise;
-- noospheric structures operate at meaning scale rather than particle-control scale;
-- reliable influence requires enormous distributed coordination;
-- pre-2048 systems cannot measure or amplify the relevant signals;
-- successful effects are misclassified as coincidence, psychology, social causation, or selection bias.
+## Relationship to quantum language
+
+The cosmology is deliberately quantum-like but should not be presented as accepted quantum
+physics.
+
+A possible fictional model:
+
+- quantum states encode physically available outcomes;
+- decoherence and interaction constrain them;
+- noospheric form supplies higher-order semantic pressure;
+- one outcome becomes part of the irreversible physical record;
+- physical history contains the survivor, not the rejected meanings.
+
+Avoid claiming that present science has demonstrated this.
+
+## Information is already partial collapse
+
+The noosphere is not an informational state space.
+
+Information distinguishes states. It makes something explicit enough to encode, compare, and
+process.
+
+The noosphere precedes that distinction.
+
+Computation can model crystallized shadows of possibility but cannot contain the full
+non-singular field.
+
+This gives the memory layer its danger: it continuously converts unresolved cognition into
+explicit, manageable, socially authoritative information.
+
+More computation does not generate magic.
+
+It can consume possibility by selecting interpretations too early.
+
+## Physically constrained effects
+
+No noospheric effect may:
+
+- create energy ex nihilo;
+- violate conservation laws;
+- make a physically impossible event occur;
+- alter the crystallized past;
+- produce exact knowledge that does not yet exist;
+- function as an unlimited repeatable spell algorithm.
+
+Apparent magic works through:
+
+- probability;
+- attention;
+- behaviour;
+- coordination;
+- expectation;
+- meaning;
+- commitment;
+- ordinary causal chains amplified near instability.
+
+## Why magic historically looks weak
+
+- individual coupling is faint;
+- most outcomes are overdetermined by physical conditions;
+- meaning-scale effects disappear inside ordinary noise;
+- participants mistake the effect for psychology, social causation, luck, or fraud;
+- a successful act changes the conditions and resists exact repetition;
+- exact desired outcomes require closing too many alternatives.
 
 ## Why 2048 is different
 
 Human–AI networks provide:
 
-- persistent models of meaning;
+- persistent semantic models;
 - high-bandwidth coordination;
-- global historical data;
-- rapid feedback;
-- collective attention;
-- computational search across plausible outcomes;
-- interfaces capable of feeding results back into human action.
+- global historical memory;
+- continuous interpretation;
+- rapid feedback into human action;
+- billions of mutually adjusting participants;
+- infrastructure that acts on predictions.
 
-The system may amplify tiny noospheric biases into macroscopic effects through ordinary causal chains.
+The network industrializes influence over unresolved thought and unstable events.
 
-## Conservation and causality
+It does not break physics. It biases enormous numbers of ordinary physical decisions before
+they become fixed.
 
-No effect creates energy or information ex nihilo.
+## Attractors and wiggle room
 
-Apparent prophecy may combine:
+A powerful future form may constrain what can happen in aggregate while leaving the exact
+route unresolved.
 
-- superior inference;
-- access to distributed information;
-- deliberate intervention;
-- selection among plausible paths;
-- reach-back effects that remain self-consistent.
+For example, many viable futures may lead to noospherically connected descendants, but differ
+in:
 
-## Unresolved foundational questions
+- who survives;
+- what individuality means;
+- how connection is governed;
+- whether several collectives coexist;
+- which values become structural;
+- how much suffering accompanies transition.
 
-- Does consciousness cause crystallization, detect it, or emerge from it?
-- Is meaning physically measurable?
-- Is the noosphere equivalent to an informational state space or something more?
-- Can noospheric causation be distinguished experimentally from sufficiently powerful prediction and coordination?
-- Is backwards influence real or a perspective produced by atemporal structure?
+The attractor can be difficult or impossible to abolish while its incarnation remains
+negotiable.
 
-## Semantic attractors and narrative amplification
+## Open scientific questions
 
-A distributed human–AI network may create a strong semantic attractor: many minds repeatedly translating experience into a mutually compatible model.
-
-The attractor can amplify tiny noospheric biases because it supplies:
-
-- repeated shared representation;
-- coordinated attention;
-- rapid behavioural feedback;
-- physical infrastructure that acts on predictions;
-- persistence across individual lifetimes.
-
-A widely read narrative may establish a competing attractor without requiring identical interpretation. Its measurable physical influence would still occur through attention, decisions, communication, probability amplification, and self-consistent reach-back rather than direct violation of conservation laws.
-
-OPEN: what empirical signal distinguishes a noospheric narrative effect from ordinary cultural influence?
+- Does consciousness participate in collapse or perceive it?
+- Can semantic pressure be measured independently of expectation and coordination?
+- How much possibility exists at macroscopic scale?
+- Can noospheric bias be statistically distinguished from selection effects?
+- Does the memory network amplify an existing coupling or create a new one?
+- Can preserving ambiguity measurably alter future outcome distributions?

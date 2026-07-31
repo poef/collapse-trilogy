@@ -19,3 +19,10 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | shared memory | selective or continuous exchange of interpreted autobiographical thought streams | public | 2030s–2048 | PROVISIONAL |
 | nucleation point | small intervention capable of triggering a phase transition in a metastable system | protagonist/researchers | various | PROVISIONAL |
 | Underworld | LPMud where the protagonist becomes a wizard and builds the 8×8 maze | students | early 1990s | PROVISIONAL NAME |
+
+| semantic participation | intent, recognition, repetition, and commitment aligning people and events around a noospheric form | author model / later theory | historical–2048 | CANON MODEL |
+| dark magic | deliberate foreclosure of possible meanings, identities, and futures | later theory | various | CANON MODEL |
+| Babel form | recurrent pattern of universal language, collective ascent, and protective fragmentation | P / author model | all eras | PROVISIONAL |
+| attractor | broad noospheric form shared by many possible physical futures | scientific / later theory | Book III | CANON MODEL |
+| crystallized past | the irreversible sequence of physical survivors after alternatives collapse | scientific / narrator | Book III | CANON MODEL |
+| noospheric wizard | person who understands how meaning, participation, and commitment bias collapse | private / late | Book III | PROVISIONAL TERM |

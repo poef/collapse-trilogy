@@ -80,3 +80,24 @@ This closes his personal mystery without closing the cosmology:
 - his investigation helped instantiate the pattern;
 - his future work helped produce his past evidence;
 - the loop may still have no identifiable first cause.
+
+## Babel hypothesis
+
+Babel may be one of the oldest and strongest forms through which the far-future attractor
+appears in human culture.
+
+P may initially treat repeated towers, universal languages, translation projects, scatterings,
+and civilization-scale coordination as evidence of an ancient organization's continuity.
+
+The later model is stranger: the myth and the future are meaning-adjacent. Repeated
+instantiations need no single origin or uninterrupted transmission.
+
+## Future pressure without fixed detail
+
+Far-future humanity is not a fully completed later civilization sending instructions into the
+past.
+
+It is an unresolved but powerful possibility.
+
+Its broad conditions may bias history while its exact incarnation remains open. This permits
+real wiggle room without allowing the fixed past to be rewritten.

@@ -43,3 +43,10 @@ At the end of each act:
 | What parts of a person are absent from the memory archive? | Book I | Trilogy | emotional and cognitive consequences deepen | OPEN |
 | Can complete shared memory remain intimacy rather than absorption? | Book I | Trilogy | no single answer | OPEN |
 | Why did the 2026 novel appear to fail? | Book III | End | obscurity and incompatible reading may be functional | OPEN |
+
+| Why does Babel recur without traceable transmission? | Book I–II | late Book III | recurrent noospheric form / future attractor | OPEN |
+| Are the magical cases evidence, coincidence, or creations of P's archive? | Book I–II | never fully singular | several explanations remain true | OPEN |
+| Is prophecy vague because it is false or because exact detail does not yet exist? | Book II | Book III | attractor rather than completed event | OPEN |
+| Is far-future humanity preventable? | Book II–III | End | broad emergence may be fixed; incarnation remains open | OPEN |
+| Does P save plurality or sabotage connection? | Book III | deliberately unresolved | reader judgment continues the spell | OPEN |
+| Why is P repeatedly called a wizard? | Book I–II | Book III | world creation, self-fulfilling prediction, collapse influence | OPEN |

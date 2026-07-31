@@ -126,3 +126,37 @@ detached quotations, limited sales data, and 2048 rediscovery.
 
 These fragments must advance the protagonist's investigation into why the counter-pattern
 appeared to fail and how cultural obscurity may have protected it.
+
+## Magical case stories
+
+Signals and Lives can carry compact cases discovered by P.
+
+Possible source progression:
+
+### Book I
+
+- local newspaper;
+- family anecdote;
+- IRC legend;
+- medical coincidence;
+- archival curiosity.
+
+### Book II
+
+- field notes;
+- court or police documents;
+- declassified files;
+- disputed translations;
+- science-fiction publication history;
+- P's annotated case database.
+
+### Book III
+
+- 2048 reinterpretations;
+- direct noospheric fragments whose documentary status is unclear;
+- several incompatible versions presented without a privileged original.
+
+The fragments should not all be genuine. Fraud, error, ordinary causation, and noospheric
+influence must coexist.
+
+Their inclusion in the trilogy makes the reader another carrier of the pattern.

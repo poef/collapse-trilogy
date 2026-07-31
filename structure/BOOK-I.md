@@ -130,3 +130,21 @@ Show:
 - nonverbal or incompatible people poorly represented by the linguistic layer;
 - the protagonist using older external forms but remaining unable to inhabit full connection;
 - a practical present conflict, not cosmological explanation.
+
+## Antagonism
+
+Book I should give boundaries a human face.
+
+The opponent need not be a villain. A friend, investigator, administrator, or mentor may
+correctly perceive that P treats demonstrated contingency as moral permission.
+
+The book's victories should still feel exhilarating.
+
+Only later should the reader see that they trained P to interpret every protected boundary as
+a puzzle.
+
+## First wizard
+
+The Underworld rank is literal and ordinary.
+
+Do not foreshadow “real magic.” Let the word belong completely to student computing culture.

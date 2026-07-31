@@ -1,0 +1,74 @@
+# The three wizard reveals
+
+**Status: PROVISIONAL HIDDEN STRUCTURE**
+
+The word **wizard** should appear naturally in all three books without announcing a formal
+motif.
+
+## Book I — wizard by title
+
+In Underworld, P is literally a wizard: a player permitted to create rooms, objects, rules,
+and local realities.
+
+The title is playful and technical.
+
+It establishes a private definition:
+
+> A wizard understands the rules well enough to create the world others experience.
+
+The maze is his first constructed reality.
+
+## Book II — wizard by reputation
+
+Journalists, investors, rivals, or colleagues call P a **financial wizard** or **market
+wizard**.
+
+The phrase is initially a cliché.
+
+Its accidental truth emerges because P:
+
+- detects a possibility;
+- names it;
+- gains recognition for it;
+- attracts repeated attention;
+- commits money and infrastructure;
+- helps eliminate competing outcomes.
+
+He believes he predicts markets. He increasingly makes predictions come true.
+
+A headline such as **THE WIZARD WHO SAW THE CRASH COMING** can return in Book III with a
+different meaning.
+
+The deeper Book II revelation is not the label. It is that P's conspiracy archive, market
+models, and interventions create worlds other people begin inhabiting.
+
+## Book III — wizard by understanding
+
+P finally understands magic as influence over collapse:
+
+- meaning creates adjacency;
+- attention gives patterns weight;
+- recognition recruits participants;
+- repetition stabilizes a form;
+- commitment removes alternatives;
+- stories can preserve or foreclose possibility.
+
+He has become a noospheric wizard in a literal sense accepted by the trilogy's deep model.
+
+## Escalating worlds
+
+| Book | Constructed world | Apparent activity | Deeper effect |
+|---|---|---|---|
+| I | LPMud maze | entertainment | directs players through a reality he authored |
+| II | markets and conspiracy | prediction and investigation | directs institutions through shared expectations |
+| III | noosphere and counter-spell | attempted redemption | biases which possible future becomes physical |
+
+## Governing restraint
+
+Do not explain the motif early.
+
+The satisfying recognition is:
+
+> Book I: he creates worlds.  
+> Book II: he makes predictions come true.  
+> Book III: he understands that these were always the same act.

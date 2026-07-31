@@ -105,3 +105,20 @@ When an idea is still generative:
 - avoid adding texture merely because texture is available;
 - distinguish a compelling implementation from a necessary one;
 - note what alternatives a decision makes harder to imagine.
+
+## Philosophy through fiction
+
+- Do not let characters summarize the novel's final argument correctly.
+- Give every major position a human cost and a human benefit.
+- Prefer irreversible situations to explanatory speeches.
+- Allow metaphysical models to remain partly incompatible.
+- Resolve action more clearly than judgment.
+- A recognized literary reference should deepen a passage, never become a prerequisite for it.
+
+## Magic
+
+- Describe physically observable events before giving metaphysical interpretations.
+- Prefer meaningful coincidence, social consequence, and improbable timing over spectacle.
+- Do not use fantasy vocabulary as explanation.
+- Let ordinary causation remain valid inside a magical event.
+- Avoid flattening distinct cultural traditions into one generic occult aesthetic.

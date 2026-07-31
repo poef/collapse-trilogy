@@ -1,5 +1,33 @@
 # Changelog
 
+
+## 2026-08-01 — Timeless possibility, Babel, magic, and the wizard arc
+
+### Added
+
+- `themes/CONVERGENCE-AND-POSSIBILITY.md`: the trilogy's unresolved philosophical engine.
+- `structure/ANTAGONISM-AND-HERO-JOURNEY.md`: book-specific opposition and the inversion of the hero-shaped arc.
+- `cosmology/BABEL.md`: Babel as a recurrent noospheric form and possible shadow of far-future humanity.
+- `cosmology/PROPHECY-AND-SCIENCE-FICTION.md`: prophecy as perception of unresolved attractors and science fiction as an active future possibility.
+- `structure/EMBEDDED-CASES.md`: short uncanny case stories collected by P and included in the novel's spell.
+- `themes/WIZARD-MOTIF.md`: wizard by title, reputation, and actual noospheric understanding.
+
+### Reworked
+
+- The noosphere is now explicitly pre-temporal and pre-informational: a field of unresolved possibilities and non-singular meanings.
+- Physical reality is the surviving result of collapse. Alternatives are removed from history and the survivor becomes fixed, “like a fly in amber.”
+- The future is present as unresolved possibility rather than as a fixed later history. Broad attractor conditions may be unavoidable while their exact incarnation remains open.
+- Prophecy perceives the shape of constrained possibilities, not a recording of a completed future.
+- Magic now works by biasing which physically possible outcome survives collapse.
+- The magical model explicitly rejects mana, information-as-energy, computational summoning, portals, and sacrifice as released power.
+- Semantic participation replaces binary belief as the basis for ritual influence: intent, recognition, repetition, and irreversible commitment.
+- Dark magic is the deliberate foreclosure of possible identities, meanings, and futures.
+- Babel becomes a recurrent noospheric pattern rather than a literal ancient event.
+- Science fiction becomes a modern form of prophecy, warning, blueprint, attractor, inoculation, or nucleation seed.
+- The trilogy should end with resolved action but unresolved judgment; disagreement among readers becomes part of the counter-spell.
+- P's recurring wizard identity becomes a hidden three-book structure.
+
+
 ## 2026-08-01 — Memory layer, maze, hacking, and redemption spine
 
 ### Added
