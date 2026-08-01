@@ -303,6 +303,10 @@ responsibility and act without certainty.
 
 P finds real belonging in technical communities, friendship, and attempted love. HIP'97 may become the moment when he briefly believes outsiders like him can constitute a durable society.
 
+At HIP he witnesses the PGP 5.0i international-release effort from outside the working group. Cryptographic mathematics is not his strength or interest. What arrests him is the shape of the move: printed knowledge crosses a boundary, distributed volunteers reconstruct it, and replication makes the intended restriction practically irreversible. He understands the immediate victory but not its descendants.
+
+This establishes an important limit on his gift. P can recognize the direction and leverage point of a local system without knowing what the resulting world will become. He must not be rewritten as someone who foresaw Bitcoin, autonomous agents, or the final noospheric use of discarded keys in 1997.
+
 That belonging fractures under law, adulthood, divergent ethics, and his attempts to control what other people choose.
 
 The dot-com collapse and 9/11 complete his acceptance that he is apart. He converts separation into wealth and role.

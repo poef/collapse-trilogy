@@ -65,7 +65,9 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - How is it converted into legitimate capital?
 - Does the startup begin as camouflage and become real, or begin sincerely and absorb the criminal infrastructure?
 - What does it build: security, identity, hosting, payments, routing, communication, reputation, prediction, or something else?
-- What is his relationship to cypherpunk ideas?
+- Which crypto-anarchist or cypherpunk ideas does P encounter directly, and which does he reconstruct only years later?
+- Who at HIP'97 explains the PGP 5.0i action to P in language he understands without giving him implausible access to the inner circle?
+- Should **The Unspent Fortune** be a standalone Signal, part of Nadia's archive, or only a short recurring comparison?
 - What does the crash destroy personally?
 - What asset does he acquire from the wreckage?
 - Why is 2001 an ending rather than merely a financial setback?
@@ -453,6 +455,9 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ### Hacker culture and logs
 
 - Which HIP'97 experiences derive directly from memory and which require fictionalization?
+- What exactly could an ordinary attendee see or hear of the final PGP 5.0i reconstruction work?
+- Which details of the printed-source, scanning, OCR, correction, and European release are historically secure?
+- Which period terms would attendees use for the crypto wars, PGP export restrictions, cypherpunks, and the international release?
 - Which later CCC, camp, EMF, hackerspace, or makerspace scenes carry recurring characters?
 - Can a full IRC-log chapter remain comprehensible to nontechnical readers?
 - Which parts of the CERT or Sun alert appear as quoted mail, paraphrase, or fictionalized advisory?

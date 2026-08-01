@@ -1,5 +1,16 @@
 # Changelog
 
+
+## 2026-08-01 — HIP'97, PGP, and crypto-anarchist lineage
+
+- Added a focused design note on crypto-anarchism and irreversible publication.
+- P now witnesses the completion of the international PGP 5.0i effort at HIP'97 from outside its inner circle.
+- His interest is the structural and political move, not the cryptographic mathematics.
+- He understands the local act in 1997 but does not foresee Bitcoin, smart-contract entities, or his own autonomous production agency.
+- Book II may trace PGP, cypherpunk ideas, digital-cash proposals, Satoshi's absence, and systems that survive their creators as possible conspiracy evidence.
+- Book III recognizes the noospheric rhyme without confirming that historical participants were conscious spellweavers.
+- The thread remains deliberately subordinate to the trilogy; it will not become a cryptocurrency subplot.
+
 ## 2026-08-01 — Definitive autonomous-production epilogue
 
 - The main narrative now appears to end when P destroys the operational spellweaving research and acquires the film rights.

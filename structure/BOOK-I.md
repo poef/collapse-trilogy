@@ -14,7 +14,8 @@ P's ability to see direction inside unstable detail gives him belonging, technic
 - Underworld makes him a literal wizard and gives him technical status.
 - The CERN/Sun hacking episode moves pattern skill into moral ambiguity.
 - HIP'97 becomes the emotional summit of a real hacker community and an attempted love or lasting connection.
-- Apparent magic remains deniable: prophecy, coincidence, an IRC story, or a pattern that is wrong in detail but exact in shape.
+- At HIP, P witnesses the completion of the international PGP 5.0i reconstruction from the edge of the inner circle. He admires the irreversible publication pattern without understanding its long-term descendants or the underlying cryptographic mathematics.
+- Apparent magic remains deniable through other material: coincidence, an IRC story, fiction improving a market model, or a pattern that is wrong in detail but exact in shape.
 
 ## Middle-era movement: power gained
 

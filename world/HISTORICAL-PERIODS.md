@@ -12,7 +12,8 @@ Belonging found, fractured, and abandoned.
 - Dutch university life and *Underworld*;
 - early Internet and IRC;
 - compromised SunOS/SPARC systems and CERN;
-- HIP'97;
+- HIP'97, including the widely discussed completion of the international PGP 5.0i reconstruction;
+- cypherpunk and crypto-anarchist culture as a hacker-adjacent current rather than P's own technical specialty;
 - later hacker meetings and the beginnings of legal and professional divergence;
 - dot-com offices, markets, telecom infrastructure, and the 2000–2001 crash;
 - 9/11 and its immediate European media and political aftermath.

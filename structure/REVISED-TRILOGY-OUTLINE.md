@@ -57,11 +57,11 @@ A chapter presented largely as IRC and terminal logs follows Rik cleaning compro
 
 ## 5. Early era — HIP'97 — Flevoland — August 1997
 
-P arrives at a temporary city of tents, cables, terminals, improvised power, talks, rumours, and people who have crossed borders to build a community for a few days. He meets Saskia, whose social confidence and practical organizing make the camp work in ways P's technical brilliance does not. One late-night IRC story predicts that “the next network will remember us better than we remember ourselves”; the details are absurd, but one image later proves disturbingly exact. **[NEW: Saskia and the prophecy fragment]**
+P arrives at a temporary city of tents, cables, terminals, improvised power, talks, rumours, and people who have crossed borders to build a community for a few days. He meets Saskia, whose social confidence and practical organizing make the camp work in ways P's technical brilliance does not. Throughout the camp, people discuss the effort to reconstruct an internationally legal PGP 5.0 release from source printed in books and carried out of the United States. P is not part of the working group and freely admits that the cryptographic mathematics is beyond his interests. He watches people disappear into a tent to correct the final damaged pages, hears several mutually inconsistent accounts of what they are doing, and is present when the completed release becomes a fact that cannot practically be recalled. What affects him is not the cipher but the move: a legal boundary has been turned into a route, and distributed publication has removed the world's option to contain the code. **[RESEARCH: exact visibility, participants, terminology, and timing; NEW: Saskia's role in the scene]**
 
-- **Book role:** Creates the emotional high point of P's coming of age and introduces deniable magic.
-- **Strand role:** P briefly believes technical outsiders can build a durable society and intimate life.
-- **Trilogy role:** Seeds memory, prophecy, and the difference between infrastructure and community.
+- **Book role:** Creates the emotional high point of P's coming of age through a real collective achievement rather than retrospective prophecy.
+- **Strand role:** P briefly believes technical outsiders can build a durable society and make decisions institutions must adapt to.
+- **Trilogy role:** Seeds irreversible publication and the danger of mistaking a brilliant local intervention for knowledge of the world it will eventually create.
 
 ## 6. Middle era — Amsterdam financial press interview — 2003
 
@@ -226,6 +226,14 @@ A chapter consists of an old IRC log with annotations by P and Nadia. One partic
 - **Book role:** Turns an old formal device into mystery evidence.
 - **Strand role:** The investigation moves from ordinary transmission toward impossible recurrence.
 - **Trilogy role:** Prepares the ambiguous collective transcript of Book III.
+
+## 7a. Middle era Signal — The Unspent Fortune — 2012 or later
+
+P and Nadia follow the PGP reconstruction backward into crypto-war and cypherpunk archives, then forward through anonymous remailers, digital-cash proposals, smart-contract arguments, and Bitcoin's pseudonymous creation. A short documentary Signal presents the competing attempts to identify Satoshi Nakamoto and the apparently dormant early fortune without resolving either. P initially assumes that a creator who surrendered public identity while leaving an autonomous economic system behind must have understood the power of absence. Nadia points out that death, lost keys, mistaken attribution, deliberate restraint, and myth-making all produce the same surviving pattern. **[RESEARCH: exact historical claims and safe wording; PROVISIONAL: standalone Signal]**
+
+- **Book role:** Adds a historically grounded possible lineage of pattern-makers without turning the investigation into a cryptocurrency story.
+- **Strand role:** P begins distinguishing systems that survive their creators from conspiracies governed by hidden leaders.
+- **Trilogy role:** Seeds creator absence, dormant wealth, discarded keys, and autonomous economic action as precedents for the final production entity.
 
 ## 8. Middle era — Utrecht medical archive and family home — 2014
 
@@ -409,7 +417,7 @@ The apparent future voices return, but contradictions reveal they are not one ci
 
 ## 13. Late era — CERN archives and Berlin — 2048
 
-P, Nadia, and Marten trace Babel forms through universal languages, networks, archives, myths, and future fiction. CERN becomes a hinge between the hacked machines of youth and the Web's distributed universal medium. In Berlin, P understands the Wall opening as an inverted Babel event: failed communication producing unity. **[NEW journey and companion combination]**
+P, Nadia, and Marten trace Babel forms through universal languages, networks, archives, myths, future fiction, and systems deliberately released beyond their creators' control. CERN becomes a hinge between the hacked machines of youth and the Web's distributed universal medium. The HIP'97 PGP release returns as an example of irreversible publication; Satoshi's unresolved absence returns as an example of a creator-shaped space that accumulates meaning because it remains unsettled. P does not conclude that either was a deliberate spell. He recognizes that people had repeatedly discovered noospherically potent forms for ordinary technical and political reasons. In Berlin, he understands the Wall opening as an inverted Babel event: failed communication producing unity. **[NEW journey and companion combination]**
 
 - **Book role:** Gives metaphysical discovery physical places, history, and dialogue.
 - **Strand role:** P abandons transmission as the explanation for recurrence.

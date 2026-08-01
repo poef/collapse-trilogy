@@ -42,9 +42,10 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 1. Test the revised outline's pacing and number of movements.
 2. Decide which provisional cast roles should combine or separate.
 3. Research the dot-com financial mechanism and the emotional/material history of 2000–2001.
-4. Draft one HIP'97 social scene.
-5. Draft one direct IRC-log chapter.
-6. Draft one late-era scene using the visible music device and motif grammar.
-7. Define three to five recurring examples that make convergence legible without exposition.
-8. Research the legal, financial, and technical mechanics of the autonomous production entity.
-9. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.
+4. Draft the HIP'97 scene around P witnessing the PGP 5.0i completion from outside the inner circle.
+5. Research how the PGP work was discussed and visible to ordinary HIP attendees.
+6. Draft one direct IRC-log chapter.
+7. Draft one late-era scene using the visible music device and motif grammar.
+8. Define three to five recurring examples that make convergence legible without exposition.
+9. Research the legal, financial, and technical mechanics of the autonomous production entity.
+10. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.

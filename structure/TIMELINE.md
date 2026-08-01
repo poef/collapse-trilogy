@@ -26,7 +26,9 @@ Dates remain provisional unless marked canon.
 ### 1997 — HIP'97
 - **PROVISIONAL:** HIP'97 becomes an emotional summit of the hacker-community strand.
 - **PROVISIONAL:** P forms or deepens a friendship and attempted love relationship there.
-- **PROVISIONAL:** A deniable prophecy, coincidence, or IRC story later acquires new meaning.
+- **CANON:** P witnesses the final PGP 5.0i international-reconstruction effort from outside its inner circle.
+- **CANON:** He understands the immediate structure—printed source, distributed reconstruction, replication, and irreversible publication—but does not foresee its later technical or noospheric descendants.
+- **RESEARCH:** Exact participants, visibility, timing, terminology, and working mechanics require historical verification.
 
 ### 1998–2000 — fracture
 - **CANON:** Law, professional life, and divergent ethics break apart the hacker world.

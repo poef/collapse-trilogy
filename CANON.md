@@ -255,6 +255,10 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Family and recurring personal relationships must appear on the page; absence alone will not be used as shorthand for isolation.
 - **CANON:** P needs companions, critics, friends, attempted love, and opponents through whom the investigation and philosophical conflict can be dramatized in dialogue.
 - **PROVISIONAL:** HIP'97 is the emotional high point of P's early experience of belonging.
+- **CANON:** At HIP'97 P witnesses the completion and celebration of the international PGP 5.0i effort from outside its inner circle. He understands the immediate pattern of legal circumvention, replication, and irreversible publication, but does not foresee Bitcoin, autonomous agents, or the noospheric significance of the act.
+- **CANON:** P is hacker-adjacent to cryptographers and crypto-anarchists but is not himself a cryptographer. His strength is recognizing the social and structural consequences of technical primitives, not designing their mathematics.
+- **CANON:** Crypto-anarchism may recur as a minor historical current involving pseudonymity, privacy, digital cash, smart contracts, discarded keys, and systems that survive their creators. The trilogy must not become a cryptocurrency story.
+- **CANON:** Satoshi Nakamoto may appear in a short Signal or investigative thread as an unresolved creator-shaped absence, but the story never confirms that Satoshi or the cypherpunks understood the noosphere or deliberately practised targeted spellweaving.
 - **PROVISIONAL:** Later hacker camps, CCC events, EMF, hackerspaces, and makerspaces show both continuity and alternative lives P might have chosen.
 
 ## Technology chronology

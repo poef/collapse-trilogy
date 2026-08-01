@@ -35,10 +35,12 @@ For each event, preserve:
 
 ### HIP'97
 - **Desire:** turn temporary technical belonging into a durable life.
-- **Action:** commits to people, culture, and perhaps love.
-- **Change:** sees a possible society made from outsiders like him.
-- **False conclusion:** the community can be preserved if its technical freedom is preserved.
-- **Later consequence:** he tries to control its response to law and adulthood.
+- **Action:** commits to people, culture, and perhaps love while witnessing the final PGP 5.0i reconstruction and release from outside its inner circle.
+- **Change:** sees a possible society made from outsiders like him and a technical-political act that law cannot easily reverse once replicated.
+- **Immediate understanding:** printed knowledge, distributed labour, and publication have changed what authorities can practically contain.
+- **Knowledge limit:** he neither understands the cryptographic mathematics deeply nor foresees digital currencies, autonomous agents, or noospheric spellweaving.
+- **False conclusion:** the community can be preserved if its technical freedom is preserved, and sufficiently elegant technical moves can route around social and political conflict.
+- **Later consequence:** he tries to control the community's response to law and adulthood; decades later he traces irreversible publication and creator absence into his own final intervention.
 
 ### Fracture, 1998–2000
 - **Desire:** stop the community and relationships from dissolving.

@@ -30,7 +30,8 @@ The early era reveals the moral turn by which P stopped trying to belong and cho
 ## Late-era movement: noosphere and sacrifice
 
 - Musical motifs begin recurring across events rather than only conversations.
-- Archived cases, Babel, science fiction, finance, prophecy, and connection are recognized as physically mediated effects of noospheric possibility.
+- Archived cases, Babel, science fiction, finance, prophecy, connection, irreversible publication, and unresolved creator absence are recognized as physically mediated effects of noospheric possibility.
+- P reinterprets the HIP PGP effort and the Satoshi pattern as ordinary historical actors discovering structurally potent practices without necessarily understanding the noosphere.
 - Far-future humanity is not a conventional enemy but a strong attractor whose broad emergence may be inevitable.
 - Timing, plurality, inclusion, and exact incarnation remain open.
 - P discovers that the 2026 novel already carries a divergent counter-pattern.

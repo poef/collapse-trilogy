@@ -379,3 +379,11 @@ recognition becomes possible.
 **Decision:** P destroys every usable model of targeted noospheric influence, including notes, backups, calibration data, and relevant parts of his own recoverable memory if necessary.  
 **Reason:** The final sacrifice must prevent successors from turning the noosphere into an instrument of control.  
 **Consequences:** Readers receive a broad fictional insight but not a reproducible method. The book is a grimoire without recipes.
+
+### 2026-08-01 — Crypto-anarchism as historical pattern, not cryptocurrency plot
+
+**Status:** CANON  
+**Decision:** P witnesses the PGP 5.0i international-release effort at HIP'97 from outside its inner circle. He recognizes the immediate structural move—using printed source, distributed reconstruction, and replication to make containment impractical—but does not predict its later descendants. Crypto-anarchism, cypherpunk culture, Satoshi's unresolved absence, smart contracts, and discarded keys may recur as a minor lineage that P only understands retrospectively.  
+**Reason:** The current was historically present in P's hacker-adjacent world and directly rhymes with irreversible publication, persistent pseudonymous identity, creator absence, and the final autonomous production agency. P's limited understanding protects him from becoming retrospectively omniscient.  
+**Consequences:** HIP'97 should dramatize community and a widely admired action rather than make P a cryptographer or prophet. Book II can trace the lineage as possible conspiracy evidence. Book III can recognize the noospheric form without declaring Bitcoin or PGP to be deliberate spells. Cryptocurrency markets and ideology remain peripheral.
+

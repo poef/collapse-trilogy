@@ -158,3 +158,15 @@ P's progress from MUD wizard to financial “wizard” to noospheric wizard is a
 three-book rhyme.
 
 See `themes/WIZARD-MOTIF.md`.
+## Irreversible publication and absent creators
+
+Some technical and cultural systems gain force because publication, replication, or discarded
+keys remove the possibility of recalling them. Crypto-anarchist history provides an early
+non-magical example of this pattern without becoming the subject of the trilogy.
+
+P can witness and admire such a move long before he understands its wider consequences. His
+final intervention deliberately repeats the form while preserving the moral ambiguity between
+liberation from authority and escape from accountability.
+
+See `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md`.
+

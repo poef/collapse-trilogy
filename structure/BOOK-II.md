@@ -20,6 +20,8 @@ P believes the future can still be rescued through sufficiently precise interven
 
 - P and one or more companions build an archive of markets, prophecies, curses, healings, literary anticipations, and institutional rituals.
 - Direct IRC or mailing-list logs become evidence rather than nostalgia.
+- P and Nadia trace the HIP PGP action into crypto-war, cypherpunk, crypto-anarchist, digital-cash, smart-contract, and pseudonymous-creator history. P initially treats the lineage as evidence of deliberate pattern-makers.
+- A short Satoshi Signal may focus on creator absence, handed-off authority, and apparently dormant wealth without becoming a Bitcoin or cryptocurrency subplot.
 - Hacker camps, CCC events, EMF, hackerspaces, and makerspaces allow old people and unresolved choices to recur.
 - Science fiction appears to anticipate structures before the relevant technologies exist.
 - Babel motifs look like deliberate signalling by an ancient or future faction.

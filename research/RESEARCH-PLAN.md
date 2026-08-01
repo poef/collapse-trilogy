@@ -191,11 +191,24 @@ Research and dramatize separately:
 Research:
 
 - HIP'97 layout, atmosphere, talks, network, camping, media, and underground presence;
+- the PGP 5.0i international reconstruction: printed source volumes, scanning/OCR, correction work, European volunteers, completion at HIP, release timing, and period terminology;
+- what an attendee outside the working group could realistically see, hear, misunderstand, and later remember;
+- the crypto wars, cypherpunk and crypto-anarchist currents, anonymous remailers, digital-cash proposals, and early smart-contract language;
+- historically careful treatment of Satoshi Nakamoto's pseudonymity, withdrawal, and attributed dormant holdings without presenting disputed estimates as fact;
 - later Dutch and European hacker camps;
 - CCC Congress and camp culture;
 - EMF;
 - hackerspaces and makerspaces;
 - the transition from intrusion culture toward activism, community infrastructure, fabrication, education, and professional security.
+
+
+Starting sources for the HIP/PGP thread:
+
+- HIP'97 programme archive: https://www.nettime.org/Lists-Archives/nettime-l-9708/msg00006.html
+- historical PGP 5.0i account: https://financialcryptography.com/mt/archives/001064.html
+- Phil Zimmermann's source-code book preface: https://philzimmermann.com/EN/essays/BookPreface.html
+
+The user's firsthand position is a primary character anchor: present at HIP, aware that the work was widely discussed and admired, but not part of the inner circle and not personally interested in cryptographic mathematics.
 
 ## Priority: latent semantic representations
 

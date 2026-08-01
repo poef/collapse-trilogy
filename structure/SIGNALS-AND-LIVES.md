@@ -166,13 +166,17 @@ Their inclusion in the trilogy makes the reader another carrier of the pattern.
 Signals and Lives can follow the social history from:
 
 - IRC and university systems;
-- HIP'97;
+- HIP'97, including fragmentary reports of the PGP 5.0i reconstruction and release;
+- crypto-war, cypherpunk, and crypto-anarchist mailing-list fragments;
+- a possible **The Unspent Fortune** Signal about Satoshi's unresolved identity, handed-off authority, and dormant attributed wealth;
 - later CCC events and hacker camps;
 - hackerspaces and makerspaces;
 - EMF;
 - civic technology, open hardware, security work, activism, and professionalization.
 
 This prevents early hacker culture from appearing only as criminal backstory and shows communities P could have remained part of.
+
+The crypto-anarchist material must remain structural rather than doctrinal. It should show privacy, pseudonymity, irreversible publication, discarded keys, and systems that survive their creators without turning the trilogy into a debate about cryptocurrency markets or confirming that historical participants understood the noosphere.
 
 ## Convergence through examples
 
