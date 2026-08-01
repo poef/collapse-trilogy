@@ -108,3 +108,21 @@ Important complications:
 - failure and false memory;
 - medical risks;
 - legal admissibility.
+
+## Chronological separation from the music device
+
+The music device comes first but targets a different function.
+
+It accesses P's own latent social-emotional timing and remains transient and nonverbal.
+
+The memory layer begins later with detection of language-shaped thought, then storage and AI-assisted retrieval.
+
+The tragedy belongs to the scalable memory and semantic infrastructure, not to the existence of the personal music instrument.
+
+## Machine-native representation
+
+The mature system stores and relates memory through a high-dimensional semantic geometry rather than one spoken language.
+
+This enables cross-language retrieval and sharing while making the internal common language inaccessible to unaided humans.
+
+The topology determines what counts as similar, compatible, contradictory, or irrelevant, giving the model quiet authority over human meaning.

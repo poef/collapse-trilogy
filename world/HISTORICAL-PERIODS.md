@@ -1,82 +1,85 @@
 # Historical periods
 
-## 1989 Berlin
+## Early era — 1989–2001
+
+### Emotional arc
+
+Belonging found, fractured, and abandoned.
+
+### Principal settings
+
+- Berlin, 1989;
+- Dutch university life and *Underworld*;
+- early Internet and IRC;
+- compromised SunOS/SPARC systems and CERN;
+- HIP'97;
+- later hacker meetings and the beginnings of legal and professional divergence;
+- dot-com offices, markets, telecom infrastructure, and the 2000–2001 crash;
+- 9/11 and its immediate European media and political aftermath.
 
 ### Narrative function
 
-- First world ending.
-- Coming-of-age threshold.
-- Demonstration that an idea can lose authority faster than matter can respond.
-- A historical crowd behaves like a temporary distributed mind without becoming a supernatural spectacle.
+This era begins with P discovering that collapse makes him unusually capable. It gives him his first real community and attempted intimate connections, then shows those connections becoming incompatible with adulthood, law, ethics, and P's own need for control.
 
-### Texture to research
+### Second world ending
 
-- Travel into and within divided Berlin.
-- Youth hostels, trains, border procedures, currency, telephones, television, radio, clothing, music, smells, lighting, police presence, military presence, and language.
-- Exact sequence of 9 November announcements and crossing openings.
-- Differences among checkpoints.
-- What a seventeen-year-old foreign visitor could plausibly know at each hour.
-- How quickly rumours moved.
-- How celebration coexisted with fear and confusion.
+The dot-com crash and 9/11 are separate events within one transition:
 
-### Fictional requirement
+- the crash destroys the 1990s dream of the Web as automatic freedom and limitless growth;
+- 9/11 destroys the post-1989 expectation of increasing openness and declining ideological conflict.
 
-The protagonist needs a personal objective and danger. Merely witnessing the crowd is not enough for a full act.
+P foresees and profits from the market crash. He does not cause or predict 9/11.
 
-## 1990–1994 Dutch hacker culture
+## Middle era — 2002–2028
 
-### Narrative function
+### Emotional arc
 
-- Belonging through shared technical trespass.
-- Rules become visibly constructed.
-- The trickster acquires skills and a community.
-- Criminalization forces a moral and identity choice.
+Isolation becomes power; power becomes investigation; investigation leads toward the neural project.
 
-### Texture to research
+### Principal settings
 
-- BBS culture;
-- modem access;
-- university and commercial networks;
-- phreaking;
-- software piracy;
-- handles and trust;
-- meeting places;
-- Dutch and European computer-crime law;
-- policing and prosecutions;
-- media portrayal;
-- early Internet access;
-- costs, hardware, and practical limitations.
-
-### Avoid
-
-- importing later “dark web” terminology;
-- modern cybersecurity capabilities;
-- making all hackers libertarian or politically coherent;
-- portraying harmless exploration when real consequences occur.
-
-## 1995–2002 Web and dot-com period
+- post-crash investment, distressed infrastructure, and corporate consolidation;
+- Amsterdam, London, Frankfurt, Brussels, and other centres of finance and technology;
+- archives, universities, intelligence and security contacts;
+- CCC events, hacker camps, EMF, hackerspaces, and makerspaces;
+- the rise of contemporary AI systems;
+- the publication and obscure afterlife of the 2026 novel;
+- the neural startup P eventually acquires.
 
 ### Narrative function
 
-- Transgression becomes business.
-- The open Web becomes speculative infrastructure.
-- The protagonist launders money, identity, or reputation.
-- The second world ending kills one imagined Web and produces another.
+P appears as the financial wizard created by the second collapse. He uses money, time, access, and semantic tools to investigate patterns. The era ends when real AI and neural prototypes make his late-era project possible.
 
-### Texture to research
+### Technology rule
 
-- European startup finance;
-- hosting and telecom markets;
-- payment systems;
-- browser wars;
-- encryption policy;
-- open-source communities;
-- office culture;
-- stock options;
-- acquisition structures;
-- bankruptcy and distressed asset sales;
-- the emotional atmosphere of the crash.
+Everything before 2026 must exist in recognizable real-world form. Avoid retroactively importing mature neural decoding, pervasive agents, or later memory technology.
 
-### Central metaphor
+## Late era — 2028–2048
 
-Birth is accompanied by excitement, bodily risk, pain, mess, and the destruction of a prior stable state.
+### Emotional arc
+
+Connection created, fought over, and surrendered.
+
+### Principal settings
+
+- the acquired neural-interface company;
+- P's private music device;
+- clinics, homes, relationships, and institutions built around memory sharing;
+- the machine-native semantic network;
+- public inquiries, disconnected communities, and connected civic systems;
+- CERN and Berlin revisited;
+- P's archive, the 2026 novel, and the film-production structure.
+
+### Narrative function
+
+The late era contains the complete speculative technology arc and the direct cause of the third collapse. It then becomes the setting for P's struggle, metaphysical discovery, and final sacrifice.
+
+## Uneven time
+
+The uneven period lengths are intentional:
+
+- youth feels dense because identity and possibility change rapidly;
+- established adulthood passes in larger jumps;
+- the final crisis compresses time into urgent days and hours.
+
+This may rhyme with crystallization and the noosphere, but should not be explained as a literal law of subjective time unless later evidence earns it.

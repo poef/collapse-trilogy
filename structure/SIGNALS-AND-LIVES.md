@@ -160,3 +160,31 @@ The fragments should not all be genuine. Fraud, error, ordinary causation, and n
 influence must coexist.
 
 Their inclusion in the trilogy makes the reader another carrier of the pattern.
+
+## Hacker-culture progression
+
+Signals and Lives can follow the social history from:
+
+- IRC and university systems;
+- HIP'97;
+- later CCC events and hacker camps;
+- hackerspaces and makerspaces;
+- EMF;
+- civic technology, open hardware, security work, activism, and professionalization.
+
+This prevents early hacker culture from appearing only as criminal backstory and shows communities P could have remained part of.
+
+## Convergence through examples
+
+Late-era fragments should repeatedly show both benefit and narrowing:
+
+- disability access;
+- shared couple memory;
+- children raised with mediation;
+- conflict resolved before disagreement fully forms;
+- machine-legible testimony overriding uncertain recollection;
+- art praised as novel while occupying familiar semantic structure;
+- disconnected people becoming difficult to interpret institutionally;
+- dissent converted into balanced synthesis rather than censored.
+
+The reader should understand the danger through accumulated ordinary life before P explains it.

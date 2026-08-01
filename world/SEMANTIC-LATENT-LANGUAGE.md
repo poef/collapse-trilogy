@@ -1,0 +1,74 @@
+# Machine-native semantic language
+
+**Status: CANON TECHNOLOGICAL DIRECTION, DETAILS PROVISIONAL**
+
+## Core idea
+
+The mature memory network does not use one human language as its common internal representation.
+
+It maps thoughts, memories, intentions, images, context, and linguistic expressions into a very high-dimensional learned semantic space.
+
+Natural languages become input and output interfaces.
+
+Unaided humans cannot inspect the underlying representation directly.
+
+## Cross-language translation
+
+Expressions with related meaning can occupy nearby regions even when their words and grammar differ.
+
+This supports:
+
+- translation;
+- semantic search;
+- retrieval from partial cues;
+- comparison of memories across people;
+- mediation before exact words exist;
+- shared concepts that no single language encodes neatly.
+
+## Noospheric rhyme
+
+The model resembles the noosphere without being identical to it:
+
+- nearness is semantic rather than geographical or chronological;
+- several expressions can inhabit adjacent regions;
+- one concept can connect distant events and cultures;
+- exact wording becomes secondary to pattern.
+
+P initially treats this resemblance as engineering elegance.
+
+Later he recognizes the system as a crude, rigid technological imitation of noospheric adjacency.
+
+## Hidden danger
+
+A learned semantic topology is not neutral.
+
+It determines:
+
+- which distinctions are considered close;
+- which contradictions are reconciled;
+- which concepts become outliers;
+- which experiences can be translated;
+- which meanings receive stable identity;
+- which alternatives disappear during compression and retrieval.
+
+Convergence therefore need not make everyone speak or believe the same thing.
+
+It can make every thought travel through the same machine-defined geometry before becoming socially legible.
+
+## Development path
+
+1. embeddings and semantic search over public data;
+2. personal memory retrieval;
+3. cross-language autobiographical representation;
+4. shared relational memory;
+5. negotiated links between personal spaces;
+6. common latent substrate for institutions and communication;
+7. anticipatory completion inside the cognitive loop;
+8. noospheric sensitivity and phase transition.
+
+## Hard-SF cautions
+
+- Do not describe current AI vectors as literal complete storage of meaning.
+- Treat the mature space as a fictional development from learned representations, not a solved scientific fact.
+- Preserve uncertainty, compression loss, model drift, cultural bias, adversarial manipulation, and version incompatibility.
+- The system's very success should make its omissions harder to perceive.

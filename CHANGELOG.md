@@ -1,6 +1,68 @@
 # Changelog
 
 
+## 2026-08-01 — Revised era architecture, social spine, technology chronology, and final sacrifice
+
+### Structural corrections
+
+- The three strands are now bounded by the world endings rather than by evenly spaced life stages:
+  - early era: 1989–2001;
+  - middle era: 2002–2028;
+  - late era: 2028–2048 and the immediate 2048 crisis.
+- Each strand now has its own trilogy progression:
+  - belonging found, fractured, and abandoned;
+  - power gained, investigated, and reinterpreted;
+  - connection created, fought over, and surrendered.
+- All three books consciously use 2048 as the narrative present. Book I contains only a two-line 2048 frame before Berlin, then returns to 2048 throughout; Books II and III open directly in the continuing 2048 crisis.
+- Earlier scenes must work as complete stories before later books reveal their deeper significance.
+
+### Second world ending
+
+- The second ending is now the combined historical passage from the dot-com collapse to 9/11: the death of the 1990s technological and political world.
+- P foresees and profits from the dot-com crash.
+- P neither causes nor predicts 9/11. The attacks remain real historical tragedy, not a magical operation or plot mechanism caused by him.
+- P becomes a public “financial wizard” only after the crash.
+- The defining moral progression is now:
+  - the first collapse he lived through;
+  - the second he foresaw and profited from;
+  - the third he caused.
+
+### Character and social spine
+
+- P retains genuine emotion and empathy but lacks fast instinctive access to social cues.
+- Family, friendship, love, rivalry, and long-term collaborators are now required rather than omitted as shorthand for isolation.
+- HIP'97 becomes a provisional emotional summit of P's early belonging.
+- Later CCC events, EMF, hacker camps, hackerspaces, and makerspaces provide a recurring social history and paths P might have taken.
+- A provisional recurring cast has been added for structural testing.
+
+### Technology chronology
+
+- No fictional technology appears before it is plausible for its date; everything before 2026 must already exist in some recognizable real-world form.
+- P does not found the neural-interface company. He acquires a major stake or control after promising prototypes appear.
+- The late-era technology arc now owns the complete progression:
+  - neural signal extraction;
+  - P's visible personal music device;
+  - language-shaped thought detection;
+  - persistent memory storage;
+  - AI-assisted retrieval;
+  - machine-native high-dimensional semantic representation;
+  - sharing and translation across languages;
+  - AI entering the cognitive processing loop;
+  - semantic convergence and the third collapse.
+- The music device remains personal, ambiguous, nonverbal, and humane; the tragedy comes from P universalizing its engineering lesson into standardized infrastructure.
+
+### Form and ending
+
+- Direct IRC-log chapters are now a provisional recurring formal device, evolving from hacker conversation to evidence archive to ambiguous collective transcript.
+- Book I must contain deniable apparent magic.
+- Far-future humanity is revealed as the apparent antagonist at the end of Book II, then reinterpreted in Book III as a strong noospheric attractor rather than a conventional enemy.
+- The obscure 2026 novel should be introduced with dry acknowledgement of its absurdity, not reverent solemnity.
+- P's final intervention is to acquire the film rights, commit his remaining wealth, and leave internally inconsistent creative instructions that force further interpretations.
+- P destroys his operational notes, models, calibration data, and theories of targeted spellweaving so the method cannot be repeated.
+- The novel preserves broad dangerous insight but not a reproducible targeting method: a grimoire without recipes.
+- P removes himself as authoritative interpreter and disappears. There is no epilogue confirming whether the spell worked.
+
+
 ## 2026-08-01 — Timeless possibility, Babel, magic, and the wizard arc
 
 ### Added

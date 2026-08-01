@@ -161,10 +161,9 @@ Important design questions:
 - Can a person remain socially legible while refusing mediation?
 - Can a thought remain intentionally unresolved?
 
-## Concrete origin: captured inner monologue
+## Concrete origin of the scalable memory layer
 
-The semantic prosthesis begins with recording the neural patterns associated with the user's
-inner verbal stream.
+After the personal music device, the separate memory project begins with recording neural patterns associated with the user's inner verbal stream.
 
 Progression:
 
@@ -185,3 +184,34 @@ See `world/MEMORY-LAYER.md`.
 The system privileges what can become language. As the layer gains institutional authority,
 users may become better at narrating themselves while becoming less able to act from what
 remains unnarrated.
+
+## Revised chronological constraint
+
+All pre-2026 technology must be historically real or a conservative application of available systems.
+
+The speculative neural chain belongs to 2028–2048.
+
+P does not found the neural company; he acquires a major stake or control after prototypes demonstrate signal extraction.
+
+## Late-era chain
+
+1. limited neural signal extraction;
+2. personal closed-loop music device;
+3. language-shaped thought detection;
+4. persistent autobiographical storage;
+5. AI-assisted retrieval;
+6. machine-native latent semantic representation;
+7. cross-language and interpersonal sharing;
+8. anticipatory AI participation in cognition;
+9. noospheric phase transition.
+
+See:
+
+- `world/MUSIC-DEVICE.md`
+- `world/SEMANTIC-LATENT-LANGUAGE.md`
+
+## Ownership and hubris
+
+P's role is financier, pattern recognizer, strategic owner, demanding test subject, and later architect of direction.
+
+Independent founders and researchers must retain technical agency and moral responsibility. P should not become implausibly responsible for every scientific breakthrough.

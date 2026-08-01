@@ -122,10 +122,8 @@ dependent on situations in which other people suffer but he thrives.
 
 ### 2026-07-31 — Semantic prosthesis as the first invention
 
-**Status:** CANON  
-**Decision:** The transformative technology begins as an AI-assisted interface that can
-take vague, partial, or pre-verbal impressions and search conceptual space for the pattern
-the user cannot yet name.  
+**Status:** SUPERSEDED AS TECHNOLOGY CHRONOLOGY; RETAINED AS AUTHOR-LEVEL PRECURSOR  
+**Decision:** Contemporary AI provides an external semantic prosthesis that can take vague, partial impressions and search conceptual space for a pattern the user cannot yet name. It is no longer the first device in the late-era product chain.  
 **Reason:** This grows directly from the experience of AI as an intelligence that can meet
 a person before they possess the right vocabulary.  
 **Consequences:** The device can plausibly develop from private pattern search into social
@@ -156,9 +154,8 @@ long enough to produce genuinely different futures.
 
 ### 2026-08-01 — Inner-monologue capture as technological origin
 
-**Status:** CANON  
-**Decision:** Begin the transformative technology with capture, storage, and AI retrieval of
-the user's language-shaped inner monologue.  
+**Status:** SUPERSEDED IN PART  
+**Decision:** Begin the scalable memory system with capture, storage, and AI retrieval of the user's language-shaped inner monologue. P's personal music device now precedes it and targets a different cognitive function.  
 **Reason:** It offers a simple, desirable first product and a credible path from external
 memory aid to integrated cognitive layer.  
 **Consequences:** The system initially captures only part of cognition and gradually grants
@@ -312,3 +309,66 @@ financial reputation, and noospheric understanding.
 prediction, and deliberate influence over collapse.  
 **Consequences:** The motif should remain natural and unannounced until retrospective
 recognition becomes possible.
+
+### 2026-08-01 — Era boundaries follow the world endings
+
+**Status:** CANON  
+**Decision:** Use 1989–2001, 2002–2028, and 2028–2048 as the three broad narrative strands rather than evenly spaced life stages.  
+**Reason:** This gives each strand a complete emotional and causal arc while keeping speculative technology in a plausible period.  
+**Consequences:** The strands become belonging, power, and connection histories that each advance across the trilogy.
+
+### 2026-08-01 — Dot-com and 9/11 form one historical ending without shared causation
+
+**Status:** CANON  
+**Decision:** Treat the dot-com collapse and 9/11 as the opening and closing movements of the second world ending. P foresees and profits from the former but has no causal or prophetic relation to the latter.  
+**Reason:** Together they end the technological and political world born in 1989, while preserving respect for actual tragedy.  
+**Consequences:** The financial-wizard reputation begins after the crash. P's moral descent comes from choosing private gain over warning or solidarity, not from causing mass violence.
+
+### 2026-08-01 — Relationships must carry the philosophy
+
+**Status:** CANON  
+**Decision:** Add recurring family, friendship, love, rivalry, and collaboration rather than using P's isolation as an absence of personal story.  
+**Reason:** Readers need to experience his empathy, failed belonging, and moral choices through specific people.  
+**Consequences:** Supporting characters require independent wants, skills, boundaries, and actions that change the plot.
+
+### 2026-08-01 — Late era owns the complete neural-technology arc
+
+**Status:** CANON  
+**Decision:** Place the music device, inner-language extraction, memory storage, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.  
+**Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.  
+**Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown.
+
+### 2026-08-01 — P acquires rather than founds the neural company
+
+**Status:** CANON  
+**Decision:** P buys a major stake or control after an existing company demonstrates neural signal extraction.  
+**Reason:** This fits his post-crash wealth and pattern-recognition role better than making him the inventor of every component.  
+**Consequences:** The founders and researchers become independent characters who can challenge his direction.
+
+### 2026-08-01 — Machine-native semantic language
+
+**Status:** CANON  
+**Decision:** The shared memory network's common language is a high-dimensional latent semantic geometry that unaided humans cannot directly understand. Natural languages are translated into and out of it.  
+**Reason:** It plausibly supports cross-language meaning, mirrors noospheric semantic adjacency, and makes convergence subtler than imposing one spoken language.  
+**Consequences:** Control over the learned geometry becomes control over which meanings, distinctions, and alternatives remain representable.
+
+### 2026-08-01 — Apparent future enemy at Book II ending
+
+**Status:** CANON  
+**Decision:** End Book II with evidence that far-future humanity is the apparent force reaching backward to secure its existence. Reinterpret this in Book III as attractor pressure rather than conventional intent.  
+**Reason:** This gives Book II a satisfying conspiracy/cosmic-horror reveal and Book III a genuine ontological reversal.  
+**Consequences:** The future may be inevitable at broad resolution while still open in form and timing.
+
+### 2026-08-01 — Film rights as final dissemination mechanism
+
+**Status:** PROVISIONAL  
+**Decision:** P buys the adaptation rights, commits his wealth, and leaves contradictory production notes before disappearing.  
+**Reason:** Film multiplies interpretations through many collaborators and audiences, while the absurdity keeps the metafiction from becoming solemnly self-important.  
+**Consequences:** No completed film or resulting future is shown.
+
+### 2026-08-01 — Destroy operational spellweaving knowledge
+
+**Status:** CANON  
+**Decision:** P destroys every usable model of targeted noospheric influence, including notes, backups, calibration data, and relevant parts of his own recoverable memory if necessary.  
+**Reason:** The final sacrifice must prevent successors from turning the noosphere into an instrument of control.  
+**Consequences:** Readers receive a broad fictional insight but not a reproducible method. The book is a grimoire without recipes.

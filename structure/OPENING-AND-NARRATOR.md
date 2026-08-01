@@ -1,76 +1,36 @@
 # Opening and narrator
 
-**Status: CANON FRAME, PROVISIONAL EXECUTION**
-
-## Opening form
-
-The novel begins with only:
+## Fixed opening
 
 > This is the third time I’ve seen the world end.  
 > This time, it was because of me.
 
 Then:
 
-> **Berlin — 9 November 1989**
+# Berlin — 9 November 1989
 
-No additional 2048 scene precedes Berlin.
+The Berlin movement remains immediate and contains no future reflection until its action is complete.
 
-## Berlin opening sequence
+## 2048 as recurring present
 
-The first Berlin section should read like a fast action novel before opening into historical coming-of-age.
+Book I technically opens in 2048 through the two-line frame, then enters Berlin. Later Book I sections return to the late era and catch up to the third collapse.
 
-Required qualities:
+Book II opens directly in the ongoing 2048 crisis with P attempting to intervene.
 
-- begin in motion, with a concrete immediate objective or danger;
-- stay inside the seventeen-year-old’s sensory and emotional present;
-- use compressed, stream-of-consciousness prose without sacrificing spatial clarity;
-- avoid retrospective interpretation while the action is underway;
-- let history be confused, contradictory, physical, and only partly understood;
-- make the crowd’s noospheric quality register as pressure, synchrony, or wrongness, not as an explained concept;
-- cover a contained movement culminating in crossing or witnessing the border cease to function.
+Book III opens after the apparent discovery of far-future humanity as antagonist.
 
-After that action movement ends, the older narrator may briefly return to reflect on how history later became orderly and inevitable in retelling. He still must not explain the noosphere.
+This creates a deliberate progression:
 
-## Place-and-date headings
+1. I caused it.
+2. I can still control it.
+3. I misunderstood what it is.
 
-Every main chapter opens with a place and date. At first the headings are reliable, exact, and documentary. This allows rapid movement among periods and helps the early book resemble historical fiction.
+## Epistemic fairness
 
-Possible later violations, used rarely:
+P narrates from the understanding available during the current 2048 stage.
 
-- the same timestamp in different periods;
-- a chapter whose action appears to continue another date;
-- a missing or impossible year;
-- an event or system state replacing a physical place;
-- a heading that belongs to the act of reading rather than the narrated event.
+Later books may reveal consequences and relations he did not yet understand. They must not depend on P withholding a decisive fact he consciously knew while narrating earlier material.
 
-The first violation should occur only after the reader has stopped consciously noticing the convention.
+## Final absence
 
-## Narrator position
-
-The first-person narrator is writing while undergoing the final 2048 arc. He is not speaking after the trilogy’s events have been fully resolved.
-
-At the opening he believes:
-
-- a third world is ending;
-- his work substantially caused it;
-- the conventional conspiracy theory that guided his later life no longer explains the evidence.
-
-He does not yet understand the noospheric, atemporal, or metafictional mechanism.
-
-## Three knowledge layers
-
-### The seventeen-year-old
-
-Experiences events directly and lacks later vocabulary.
-
-### The 2048 narrator
-
-Understands historical consequences, his own biography, and the failure of his former conspiracy model. His reflections can be confident but incomplete or wrong.
-
-### The eventual revelation
-
-Emerges through the final arc while narrator and reader are both present. It may expose the narrator’s assumptions without making his earlier account dishonest.
-
-## Narration rule
-
-Retrospective capstones may identify patterns and consequences, but must not settle mysteries the narrator has not yet solved. The second-era conspiracy must remain genuinely persuasive when first encountered.
+P's disappearance removes the narrator before any retrospective verdict can be delivered. The surviving book, production notes, documents, and other voices continue without an authoritative closing interpretation.

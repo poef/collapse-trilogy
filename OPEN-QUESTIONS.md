@@ -429,3 +429,69 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Does P ever willingly call himself a wizard?
 - Which earlier “wizard” headline returns in Book III?
 - What does he sacrifice before his final act can count as commitment rather than manipulation?
+
+## Revised outline questions
+
+### Early-era relationships
+
+- What exact personal objective brings P to Berlin in 1989?
+- Who is the working equivalent of Marten, Rik, Saskia, and Els after names and biographies are tested?
+- What makes HIP'97 the emotional high point rather than only historical colour?
+- What concrete action by P fractures the hacker group or harms someone trying to leave?
+- How does the early relationship fail through timing and choice rather than diagnosis?
+- Which family scene most clearly proves P's underlying empathy?
+
+### Second world ending
+
+- What exact signals let P foresee the dot-com collapse?
+- Which historically plausible positions or acquisitions produce his post-crash wealth?
+- Did he ever consider warning anyone, and why does he decide it is futile?
+- How are the crash and 9/11 linked thematically while remaining causally separate?
+- What visual, social, and material scenes make the ending feel global rather than merely financial?
+- What is the final choice through which P accepts separation as identity?
+
+### Hacker culture and logs
+
+- Which HIP'97 experiences derive directly from memory and which require fictionalization?
+- Which later CCC, camp, EMF, hackerspace, or makerspace scenes carry recurring characters?
+- Can a full IRC-log chapter remain comprehensible to nontechnical readers?
+- Which parts of the CERT or Sun alert appear as quoted mail, paraphrase, or fictionalized advisory?
+- How does the transcript form change by Book III without becoming a gimmick?
+
+### Neural company and music device
+
+- What real 2026–2028 prototype convinces P to invest?
+- Who founded the company, and what do they want independently of him?
+- What makes P's music hardware unmistakably visible?
+- Does anyone else hear part of its output?
+- Which motif appears first, and what early error proves it is not truth?
+- Does the music stylistic device survive an actual sample chapter?
+
+### Latent semantic language
+
+- How is a person's private semantic space aligned with the shared space?
+- What is lost in translation between individual and common geometries?
+- Who controls model updates and semantic standards?
+- How do users contest a representation they cannot directly inspect?
+- Which unaided-human distinction becomes impossible to express inside the common space?
+- What everyday benefit makes standardization irresistible?
+
+### Convergence exposition through life
+
+- Which recurring couple or family demonstrates beauty and danger?
+- Which child has never existed without mediation?
+- Which artist or thinker reveals the loss of radical novelty?
+- Which disconnected character becomes institutionally illegible?
+- Which political disagreement is resolved so successfully that the missing conflict becomes frightening?
+- How much explicit explanation remains necessary after these examples?
+
+### Final book and sacrifice
+
+- How funny or absurd should P's discovery of the obscure novel feel?
+- Who helps him secure the adaptation rights and production structure?
+- What contradictory instructions are given to director, writer, composer, cast, and financiers?
+- How does P ensure no single set of notes becomes canonical?
+- What exact operational material must be destroyed?
+- Must P erase parts of his augmented memory to prevent reconstruction?
+- What physical or social form does his disappearance take?
+- What is the final image before the book stops?

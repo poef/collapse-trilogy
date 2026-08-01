@@ -72,3 +72,13 @@ The satisfying recognition is:
 > Book I: he creates worlds.  
 > Book II: he makes predictions come true.  
 > Book III: he understands that these were always the same act.
+
+## Revised timing of the financial wizard
+
+The public financial-wizard label appears only after the dot-com collapse.
+
+Book I may introduce P already carrying the reputation.
+
+Book III's early-era strand later reveals how he earned it: he recognized the crash, positioned himself to profit, and emerged from the wider 2000–2001 ending with wealth and influence.
+
+Do not imply that he caused the dot-com crash. His morally compromising act is choosing gain over attempted warning or solidarity.

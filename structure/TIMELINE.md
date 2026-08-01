@@ -1,156 +1,96 @@
 # Timeline
 
-Dates are provisional unless marked canon.
+Dates remain provisional unless marked canon.
 
-## Before 1989
+## 1970s–1988
 
 ### c. 1972
-- **CANON:** Protagonist is born in Western Europe.
+- **CANON:** P is born in Western Europe.
 
 ### c. 1986
-- **PROVISIONAL:** At about fourteen, he visits divided Berlin.
-- **CANON SOURCE MATERIAL:** He takes home a small fragment of the Wall.
-- **OPEN:** How he acquires it and when he loses it.
+- **CANON SOURCE MATERIAL:** P visits divided Berlin as a young teenager and obtains a small fragment of the Wall, later lost.
 
-## 1989: first ending
+## Early era — 1989–2001
 
-### 9 November 1989
-- **CANON:** At seventeen, he is in Berlin during the fall of the Wall.
-- **OPEN:** Reason for being there.
-- **OPEN:** Exact location and personal plot.
-- **PROVISIONAL:** He experiences a faint noospheric event that he interprets psychologically or aesthetically.
-- **STRUCTURAL MEANING:** The idea of the Wall collapses before the material structure disappears.
+### 9 November 1989 — Berlin
+- **CANON:** First world ending.
+- **CANON:** P is seventeen.
+- **CANON:** Authority collapses as shared belief changes faster than physical enforcement.
 
-## 1990–1994: hacker formation
+### 1990–1994 — university and early hacking
+- **CANON:** P becomes a wizard on the LPMud *Underworld*.
+- **PROVISIONAL:** The maze scene follows soon after Berlin.
+- **PROVISIONAL:** The CERN/SunOS/SPARC cleaning scene occurs around 1992–1994.
+- **CANON:** P finds belonging in technical outsider culture.
 
-- **CANON:** He studies computing or is moving toward formal computer-science study.
-- **CANON:** Friends participate in early Dutch hacker culture.
-- **CANON:** New criminal law causes many to stop.
-- **CANON:** He continues.
-- **OPEN:** Activities, victims, associates, and financial mechanism.
-- **OPEN:** First serious moral compromise.
-- **CANON:** He encounters a few strange correspondences visible only through unusual access, but treats them as curiosities, jokes, corruption, or unrelated secrets.
+### 1997 — HIP'97
+- **PROVISIONAL:** HIP'97 becomes an emotional summit of the hacker-community strand.
+- **PROVISIONAL:** P forms or deepens a friendship and attempted love relationship there.
+- **PROVISIONAL:** A deniable prophecy, coincidence, or IRC story later acquires new meaning.
 
-## Mid-to-late 1990s: legitimacy and ascent
+### 1998–2000 — fracture
+- **CANON:** Law, professional life, and divergent ethics break apart the hacker world.
+- **PROVISIONAL:** P attempts to preserve or control the group and harms someone by preventing a clean exit.
+- **PROVISIONAL:** A relationship fails through mistimed empathy and P's increasing instrumentalism.
 
-- **CANON:** Hacker skill and illicit resources are converted into a legitimate venture.
-- **CANON:** He becomes wealthy but not famous.
-- **OPEN:** Product and company.
-- **OPEN:** Relationship to investors, intelligence services, activists, and criminals.
-- **PROVISIONAL:** He learns to describe the same boundary crossing differently depending on audience.
+### 2000–2001 — second ending
+- **CANON:** P detects the dot-com collapse early and positions himself to profit.
+- **CANON:** The crash visibly destroys companies, careers, telecom dreams, and the first utopian Web.
+- **CANON:** P neither predicts nor causes 9/11.
+- **CANON:** 9/11 completes the ending of the post-1989 political world.
+- **CANON:** P emerges from the combined transition wealthy, influential, and more committed to separation than belonging.
 
-## 2000–2002: second ending
+## Middle era — 2002–2028
 
-- **CANON:** Dot-com collapse is the second world ending.
-- **CANON:** The collapse destroys the first utopian image of the Web while enabling its later centralized and material form.
-- **OPEN:** Exact personal loss.
-- **OPEN:** Exact source of his post-crash advantage.
-- **OPEN:** Whether the book uses 2001 narrowly or a broader 2000–2002 span.
+### 2002–2006 — financial wizard
+- **CANON:** P's reputation as a financial or market wizard arises after the crash.
+- **RESEARCH:** Exact trades, instruments, distressed acquisitions, and market jargon require historical research.
+- **PROVISIONAL:** He acquires infrastructure and influence that later support investigation and neural investment.
 
-## 2001 onward: conspiracy investigation
+### 2006–2018 — conspiracy and cases
+- **CANON:** Sustained investigation begins after the crash.
+- **PROVISIONAL:** P and companions collect markets, prophecies, curses, healings, literary precedents, and institutional rituals.
+- **PROVISIONAL:** CCC events, camps, hackerspaces, makerspaces, and EMF allow old relationships and alternative life paths to recur.
 
-- **CANON:** After the crash, old anomalies become a sustained investigation rather than background curiosity.
-- **CANON:** He has money, access, technical credibility, and enough distance from ordinary work to pursue them.
-- **PROVISIONAL:** He becomes convinced that an ancient organization is coordinating across systems and periods.
-- **PROVISIONAL:** His investigation brings him into contact with real intelligence networks, cults, criminals, researchers, hoaxers, and opportunists.
-- **HIDDEN AUTHOR KNOWLEDGE:** The repeated pattern may originate partly in far-future humanity and in the protagonist's own later work.
+### 2018–2026 — contemporary AI mediation
+- **CANON:** Only real or conservative near-term technology is used.
+- **PROVISIONAL:** P uses increasingly capable AI to search semantic relations across his archive.
+- **CANON:** The 2026 novel is published and receives contradictory reception.
 
-## 2000s–2020s: infrastructure and influence
+### 2026–2028 — neural opportunity
+- **PROVISIONAL:** An existing neural company demonstrates limited signal extraction and translation.
+- **CANON:** P buys a major stake or control rather than founding it.
+- **PROVISIONAL:** His motive combines personal social access, pattern research, and recognition of a major technology transition.
 
-- **CANON:** His wealth and credibility provide influence without public fame.
-- **OPEN:** Whether he becomes investor, founder, standards-maker, research patron, infrastructure owner, or quiet broker.
-- **OPEN:** Relationships that persist into 2048.
+## Late era — 2028–2048
 
-## 2026
+### 2028–2033 — music device
+- **PROVISIONAL:** Person-specific neural and physiological feedback is sonified into P's private motif grammar.
+- **PROVISIONAL:** The hardware is visible and publicly recognizable as part of P's identity.
+- **CANON:** It accesses P's own latent processing rather than interpreting other people for him.
 
-- **REFERENCE:** He is about fifty-four.
-- **REFERENCE:** Present-day AI is still understood as an early phase from the perspective of 2048.
-- **OPEN:** Whether any chapters occur near the reader’s present.
+### 2032–2038 — language-shaped thought
+- **PROVISIONAL:** The company detects and records increasingly reliable inner-language signals.
+- **CANON:** This is a different cognitive target and use case from the music device.
 
-## 2030s: connection project
+### 2036–2042 — autobiographical memory
+- **PROVISIONAL:** Thoughts are stored, contextualized, and retrieved through AI.
+- **PROVISIONAL:** Medical and accessibility uses establish genuine value.
 
-- **PROVISIONAL:** AI becomes pervasive infrastructure.
-- **PROVISIONAL:** Neural or cognitive interfaces move from medical and professional uses into ordinary life.
-- **OPEN:** Protagonist’s intervention.
-- **OPEN:** First known incompatibility.
-- **OPEN:** First undeniable noospheric anomaly.
+### 2040–2045 — latent semantic sharing
+- **CANON:** Meaning is represented in high-dimensional machine-native semantic space.
+- **CANON:** Similar meanings can be related across natural languages.
+- **PROVISIONAL:** Couples, families, care networks, and institutions drive adoption.
 
-## 2040s: phase transition
+### 2044–2048 — cognitive loop and convergence
+- **PROVISIONAL:** AI retrieval becomes anticipatory and participates before thought has fully formed.
+- **CANON:** The resulting system amplifies noospheric coupling and narrows viable semantic difference.
 
-- **CANON:** Connection allows some humans to perceive noospheric relationships.
-- **PROVISIONAL:** Exceptional users develop reliable effects interpreted as magic.
-- **PROVISIONAL:** Researchers explain these as properties of human–AI networks.
-- **HIDDEN AUTHOR KNOWLEDGE:** The network may be creating a channel through which older noospheric structures can perceive and influence matter.
-
-## 2048: third ending
-
-- **CANON:** Protagonist is approximately seventy-six.
-- **CANON:** He considers himself substantially responsible.
-- **CANON:** He cannot fully participate in the connected state.
-- **CANON:** A large incompatible population exists.
-- **OPEN:** What exactly ends.
-- **OPEN:** Whether the event is catastrophe, succession, liberation, crystallization, or several at once.
-
-## 2026: physical origin of the book
-
-- **PROVISIONAL:** A fictional writer begins or completes the novel under pressure he understands as creative inspiration.
-- **PROVISIONAL:** Earlier abandoned future material contains fragments of the same attractor.
-- **PROVISIONAL:** Publication begins accumulating readers and noospheric coherence decades before the 2048 crisis.
-- **OPEN:** Publication date, alias, early reception, and whether the protagonist encounters the book before understanding it.
-
-## 2048: narration and intervention
-
-- **CANON:** The protagonist is writing or assembling the account during the final arc.
-- **CANON:** He already knows his conventional conspiracy theory is inadequate.
-- **PROVISIONAL:** He discovers that the novel published in 2026 is the counter-pattern he now needs.
-- **OPEN:** Whether he edits, completes, redistributes, translates, or merely activates attention around it.
-
-## Psychological and technological through-line
-
-### Late 1980s–early 1990s
-- **CANON:** Crisis reveals the protagonist's unusual calm and focused perception.
-- **PROVISIONAL:** He begins associating danger and system failure with competence and belonging.
-
-### 1990s
-- **PROVISIONAL:** Hacking becomes a repeatable way to enter the focused state.
-- **PROVISIONAL:** He learns to collect weak signals and infer system structure from incomplete evidence.
-
-### 2001–2010s
-- **PROVISIONAL:** The crash reinforces his belief that collapse exposes underlying truth.
-- **PROVISIONAL:** Conspiracy investigation drives development or adoption of semantic pattern-search tools.
-
-### 2020s–2030s
-- **PROVISIONAL:** External AI dialogue becomes a personal semantic prosthesis.
-- **PROVISIONAL:** Multimodal and neural input lets users submit thoughts before they have words.
-- **PROVISIONAL:** Social translation becomes the decisive mass-market use.
-
-### 2040s
-- **CANON:** Continuous mediation becomes ordinary social infrastructure.
-- **PROVISIONAL:** Experiences outside shared semantic models become increasingly difficult to sustain or communicate.
-- **PROVISIONAL:** Time between vague intuition and accepted interpretation becomes vanishingly short.
-
-## Provisional early scenes and invention path
-
-### Early 1990s — Underworld
-- **PROVISIONAL:** A university chapter opens on a fellow resident's failed paper maps of the
-  protagonist's 8×8 LPMud maze.
-
-### 1992–1994 — cleaning the boxes
-- **PROVISIONAL:** Hackers meet while one maintains compromised servers and monitors a Dutch
-  CERT mailbox.
-- **PROVISIONAL:** A fictionalized SunOS/SPARC multiply-emulation patch threatens their access.
-- **PROVISIONAL:** The protagonist notices that the corresponding divide handler retains the
-  same structural flaw.
-
-### Late 1990s–2001 — weak-signal engine
-- **PROVISIONAL:** He combines heterogeneous data to identify directional tendencies and
-  metastable systems.
-- **PROVISIONAL:** Predictions and interventions help produce wealth during the dot-com collapse.
-
-### 2020s–2030s — memory layer
-- **PROVISIONAL:** Person-specific inner-speech capture creates searchable autobiographical memory.
-- **PROVISIONAL:** AI retrieval becomes anticipatory and subjectively memory-like.
-- **PROVISIONAL:** Sharing among couples drives adoption.
-
-### 2048 — existing novel
-- **CANON:** The protagonist discovers or re-evaluates a novel published in 2026; he did not write it.
+### 2048 — third ending
+- **CANON:** P believes he caused the transformation.
+- **BOOK I END:** responsibility accepted.
+- **BOOK II:** attempts at control fail; far-future humanity appears to be the antagonist.
+- **BOOK III:** future humanity is reinterpreted as attractor; the novel and film become counter-pattern.
+- **CANON:** P destroys operational spellweaving knowledge and removes himself as authority.
+- **PROVISIONAL:** P disappears.
+- **CANON:** No outcome epilogue follows.

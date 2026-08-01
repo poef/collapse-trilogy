@@ -1,93 +1,48 @@
 # Continuity ledger
 
-Update after every drafted chapter.
+## Era progression
 
-## Protagonist facts
-
-| Fact | Value | Source chapter | Confidence |
+| Strand | Book I | Book II | Book III |
 |---|---|---|---|
-| Birth year | c. 1972 | planning | CANON |
-| Age in 1989 | 17 | planning | CANON |
-| Age in 2048 | c. 76 | planning | CANON |
-| Divided-Berlin visit | c. 1986 | planning | PROVISIONAL |
-| Wall fragment | once possessed, later lost | planning | CANON SOURCE MATERIAL |
+| Early, 1989–2001 | belonging found | belonging fractures | belonging abandoned |
+| Middle, 2002–2028 | power gained | pattern investigated | AI/neural origins reinterpreted |
+| Late, 2028–2048 | connection created | transformation contested | control surrendered |
 
-## Physical objects
+## World endings
 
-| Object | First appearance | Location by period | Symbolic use | Status |
-|---|---|---|---|---|
-| Wall fragment | OPEN | Lost before present? | crystallized ideology | PROVISIONAL |
-|  |  |  |  |  |
-
-## Knowledge states
-
-Track what each character knows, believes, suspects, and has been told.
-
-| Character | Date | Knows | Believes wrongly | Conceals |
-|---|---|---|---|---|
-| Protagonist | 1989 |  |  |  |
-| Protagonist | 2001 |  |  |  |
-| Protagonist | 2048 |  |  |  |
-
-## Technology availability
-
-| Technology | 1989 | 1990s | 2001 | 2048 |
-|---|---|---|---|---|
-| Consumer network access | research | research | research | ubiquitous |
-| Human–AI connection | none | none | none | common but uneven |
-| Noospheric perception | mystical/unrecognized | rare/unrecognized | disputed | newly measurable |
-
-## Age and date calculator
-
-Whenever a chapter uses an exact year, calculate ages for every recurring character and record them here.
-
-## Open continuity risks
-
-- Retrospective narrator may reveal vocabulary not available to younger self.
-- Flashback transitions may accidentally imply knowledge travelling in ordinary memory rather than noospheric structure.
-- A character appearing across 1989 and 2048 needs plausible age, health, or succession.
-- Historical events must not be rearranged merely for thematic convenience without clear fictionalization.
-
-## Narrator knowledge ledger
-
-Track separately from the younger protagonist’s knowledge.
-
-| Point in narration | Knows | Suspects | Former model rejected | Still misunderstands |
-|---|---|---|---|---|
-| Opening | third ending underway; own causal role; old conspiracy model inadequate | larger pattern | single ancient organization | noospheric spell and distributed authorship |
-|  |  |  |  |  |
-
-## Heading integrity
-
-| Chapter | Printed place/date | Physical event place/date | Reliable? | Reason for deviation |
-|---|---|---|---|---|
-| Opening | Berlin — 9 November 1989 | same | yes | establishes rule |
-|  |  |  |  |  |
-
-## Early Book I scene anchors
-
-| Scene | Period | Protagonist state | Structural role | Status |
-|---|---|---|---|---|
-| Berlin opening | 9 Nov 1989 | socially delayed, crisis-sharp | first collapse | CANON FRAME |
-| Underworld maze | early university | first technical belonging | story in miniature | PROVISIONAL |
-| Cleaning the boxes | c. 1992–1994 | competent, amused, morally casual | play becomes power | PROVISIONAL |
-
-## Cosmology invariants
-
-| Rule | Consequence |
-|---|---|
-| The noosphere has no intrinsic time direction | similarity and meaning can connect distant eras |
-| The noosphere contains unresolved possibilities | exact future facts do not yet exist |
-| Physical collapse selects one survivor | the past is irreversible |
-| Magic biases only physically possible outcomes | no arbitrary miracles or broken laws |
-| Information is partial semantic collapse | computation models possibility but does not generate magical energy |
-| Commitment removes alternatives | sacrifice is irreversible choice, not released power |
-| Literature can preserve several meanings | the counter-spell must resist one final interpretation |
-
-## Wizard continuity
-
-| Book | Public meaning | Deeper meaning |
+| Ending | P's relationship | Causation rule |
 |---|---|---|
-| I | LPMud creator rank | authors a world others inhabit |
-| II | exceptional investor / predictor | recruits systems into self-fulfilling patterns |
-| III | noospheric practitioner | understands and biases collapse |
+| Berlin, 1989 | lives through and feels it | no causation |
+| dot-com to 9/11, 2000–2001 | foresees and profits from market collapse | no causation of crash; no prediction or causation of 9/11 |
+| connection, 2048 | builds the chain that causes it | substantial responsibility |
+
+## Technology chronology
+
+| Date | Capability | Constraint |
+|---|---|---|
+| before 2026 | real-world computing, networks, AI, semantic search | no invented mature neural or memory tech |
+| 2026–2028 | real/near-term neural prototypes | limited signal extraction only |
+| 2028–2033 | P's personal music device | private, ambiguous, visible, closed-loop |
+| 2032–2038 | inner-language extraction | distinct cognitive target from music |
+| 2036–2042 | persistent autobiographical memory | AI retrieval, error, governance |
+| 2040–2045 | latent semantic sharing | cross-language, machine-native geometry |
+| 2044–2048 | AI inside cognitive loop | convergence and noospheric coupling |
+
+## Knowledge ledger
+
+| Concept | Book I P | Book II P | Book III P |
+|---|---|---|---|
+| Convergence | dangerous effect of his system | pattern contested by factions | semantic narrowing linked to collapse |
+| Magic | deniable coincidence and anomaly | possible technique used by conspiracies | physically constrained noospheric bias |
+| Babel | recurring imagery | apparent code or lineage | attractor form / warning and blueprint |
+| Future humanity | unknown | apparent enemy revealed at ending | strong attractor, not conventional antagonist |
+| 2026 novel | obscure background object or unknown | evidence may surface | counter-pattern and film-rights mechanism |
+| Spellweaving | no model | partial strategic manipulation | operational theory learned, then destroyed |
+
+## Final-state invariants
+
+- P destroys usable targeting theory.
+- P cannot remain canonical interpreter.
+- No later epilogue confirms success or failure.
+- The film is not shown completed.
+- Readers know broad principles but not operational recipes.

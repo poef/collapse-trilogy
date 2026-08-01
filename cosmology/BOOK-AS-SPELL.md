@@ -143,3 +143,53 @@ the story.
 
 The final pages should enable this inference without explaining it as an instruction to the
 reader.
+
+## Film adaptation as divergent amplification
+
+P may use a film adaptation because production necessarily distributes interpretation among:
+
+- screenwriters;
+- director;
+- actors;
+- production designers;
+- editors;
+- composer;
+- financiers;
+- marketers;
+- critics;
+- audiences.
+
+He buys the rights and commits his remaining wealth, but leaves incompatible instructions that cannot all be followed.
+
+The contradictions are functional. They prevent the adaptation from becoming a canonical explanation of the book.
+
+The narrative may acknowledge the absurdity of P finding the answer in an obscure science-fiction novel and then trying to save possibility through a movie deal. The consequences remain serious.
+
+## Destroying the recipes
+
+The broad noospheric insight remains in the novel:
+
+- meaning creates adjacency;
+- semantic participation biases collapse;
+- irreversible commitment closes alternatives;
+- literature can preserve multiple incarnations.
+
+P's private archive contains the dangerous operational layer:
+
+- attractor targeting;
+- audience calibration;
+- threshold estimates;
+- symbol and timing selection;
+- records of successful and failed interventions;
+- ways to distinguish observation from nucleation;
+- methods for forcing a chosen interpretation through institutions or individuals.
+
+He destroys this archive, its backups, and any recoverable copy within his personal memory systems.
+
+The result is a grimoire without recipes: enough knowledge to implicate and unsettle readers, not enough to reproduce P's control apparatus.
+
+## Final page rule
+
+The book ends after the intervention becomes irreversible and P removes himself.
+
+There is no later confirmation, montage, review of the completed film, or account of the resulting society.

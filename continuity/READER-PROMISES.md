@@ -50,3 +50,10 @@ At the end of each act:
 | Is far-future humanity preventable? | Book II–III | End | broad emergence may be fixed; incarnation remains open | OPEN |
 | Does P save plurality or sabotage connection? | Book III | deliberately unresolved | reader judgment continues the spell | OPEN |
 | Why is P repeatedly called a wizard? | Book I–II | Book III | world creation, self-fulfilling prediction, collapse influence | OPEN |
+
+| What ended between 1989 and 2001? | Book I | Book III early strand | technological and political world shown through crash and 9/11 | OPEN |
+| How did P become the financial wizard? | Book I middle | Book III early | foresight and profit from dot-com collapse, not causation | OPEN |
+| Why is the music device different from the memory layer? | Book I late | Book III | private ambiguity versus standardized semantic infrastructure | OPEN |
+| Who is far-future humanity? | Book II ending | Book III | apparent antagonist becomes attractor | OPEN |
+| What knowledge does P destroy? | Book III | ending | operational targeting method, not broad cosmology | OPEN |
+| Does the film spell work? | Book III ending | never confirmed | reader interpretation | DELIBERATELY UNRESOLVED |

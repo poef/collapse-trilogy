@@ -1,11 +1,8 @@
-
 # Chronological causal spine
 
-**Status: WORKING METHOD AND PROVISIONAL CONTENT**
+**Status: REVISED PROVISIONAL**
 
-Build the protagonist's life in chronological order before fixing the published chapter order.
-
-Keep each event concise. Record:
+For each event, preserve:
 
 - desire;
 - action;
@@ -13,103 +10,126 @@ Keep each event concise. Record:
 - false conclusion;
 - later consequence.
 
-## Provisional spine
+## Early era — belonging
 
-### 1986 — divided Berlin visit
-- Encounters the Wall as both physical object and unquestioned reality.
-- Takes or acquires a small fragment.
-- Later loses the fragment while retaining its meaning.
+### Berlin, 1989
+- **Desire:** survive and understand what is happening.
+- **Action:** follows uncertainty rather than official rules.
+- **Change:** experiences crisis as clarity.
+- **False conclusion:** emotional distance makes him more objective.
+- **Later consequence:** he learns to trust himself most during collapse.
 
-### 9 November 1989 — first collapse
-- Is caught in fast-moving events around the Wall.
-- Crisis sharpens his attention while collective emotion leaves him partly outside.
-- Observes authority becoming uncertain before he understands the historical event.
-- False conclusion: clarity under pressure means he sees events objectively.
-- Later consequence: he learns to trust himself most when systems fail.
+### Underworld, early 1990s
+- **Desire:** belong through technical creation.
+- **Action:** builds the variable maze and becomes a wizard.
+- **Change:** usefulness becomes a route into community.
+- **False conclusion:** broad direction always matters more than local human detail.
+- **Later consequence:** he repeatedly designs realities other people inhabit.
 
-### Early university — Underworld maze
-- Finds temporary belonging among technically minded outsiders.
-- Builds an 8×8 variable maze governed by a broad south-west heuristic and one local exception.
-- Defeats a mathematically rigorous exact-map approach.
-- False conclusion: the broad pattern is always more useful than detailed local models.
-- Later consequence: the maze becomes the structural model of his life and the trilogy.
+### Hacker circle and CERN scene
+- **Desire:** remain inside the underground world.
+- **Action:** helps maintain and defend compromised infrastructure.
+- **Change:** trespass becomes routine power.
+- **False conclusion:** overlooked defences justify crossing boundaries.
+- **Later consequence:** moral limits look like engineering defects.
 
-### University hacking
-- Joins an underground distributed hacker group.
-- Learns to maintain compromised systems as persistent assets.
-- Spots that a SunOS/SPARC divide-emulation path retains the structure of a patched multiply flaw.
-- False conclusion: rules and defences are puzzles whose oversights justify crossing them.
-- Later consequence: technical pattern recognition becomes moral and operational power.
+### HIP'97
+- **Desire:** turn temporary technical belonging into a durable life.
+- **Action:** commits to people, culture, and perhaps love.
+- **Change:** sees a possible society made from outsiders like him.
+- **False conclusion:** the community can be preserved if its technical freedom is preserved.
+- **Later consequence:** he tries to control its response to law and adulthood.
 
-### Criminalization
-- Friends leave hacking after legal risk becomes severe.
-- He continues because the community and competence are central to identity.
-- Irreversible change: curiosity becomes deliberate criminality and monetizable access.
-- False conclusion: caution is merely social conformity.
-- Later consequence: skill, money, and compromised infrastructure become startup capital.
+### Fracture, 1998–2000
+- **Desire:** stop the community and relationships from dissolving.
+- **Action:** manipulates information, access, or risk.
+- **Change:** someone else pays for his attempt to keep options open.
+- **False conclusion:** better pattern control would have saved them.
+- **Later consequence:** he begins treating belonging as something infrastructure can provide.
 
-### Dot-com rise
-- Builds a weak-signal system from heterogeneous data.
-- Uses it to detect directional tendencies rather than exact outcomes.
-- Begins creating patterns through rumour, trading, standards, or coordinated intervention.
-- False conclusion: success proves he understands causality.
-- Later consequence: predictions become partly self-fulfilling.
+### Dot-com and 9/11, 2000–2001
+- **Desire:** avoid helplessness and preserve his future.
+- **Action:** profits from the market collapse instead of trying to warn people he believes will not listen.
+- **Change:** accepts separation as identity.
+- **False conclusion:** detachment is the price of seeing clearly.
+- **Later consequence:** wealth and influence replace belonging.
+- **Boundary:** P does not cause or foresee 9/11.
 
-### 2000–2002 — second collapse
-- Thrives in crisis while others lose status, work, wealth, or identity.
-- Gains capital, distressed assets, and independence.
-- Detects evidence suggesting other actors see and shape the same patterns.
-- False conclusion: a hidden organization is coordinating events.
-- Later consequence: sustained conspiracy investigation.
+## Middle era — power
 
-### Post-2001 conspiracy investigation
-- Builds stronger semantic search across archives, code, finance, intelligence, and history.
-- Finds recurring patterns without plausible transmission.
-- Encounters real conspiracies, cults, agencies, frauds, and historical echoes.
-- False conclusion: all recurrence must reduce to an operator, archive, or source.
-- Later consequence: the investigation helps instantiate the pattern it studies.
+### Financial wizard, 2002 onward
+- **Desire:** turn foresight into durable autonomy.
+- **Action:** acquires distressed assets, influence, and reputation.
+- **Change:** gains the resources to shape patterns at scale.
+- **False conclusion:** successful outcomes validate his understanding of causality.
+- **Later consequence:** he becomes the kind of hidden pattern-maker he later hunts.
 
-### Memory prosthesis
-- Develops inner-monologue capture and AI retrieval.
-- Uses it to preserve delayed thoughts and reproduce crisis-like pattern clarity.
-- Real users gain memory, accessibility, and social benefit.
-- False conclusion: faster interpretation only corrects a personal and human deficit.
-- Later consequence: narratable cognition gains authority over the unrecorded mind.
+### Case archive and conspiracy
+- **Desire:** identify who else is shaping history.
+- **Action:** links markets, myths, prophecy, institutions, and fiction.
+- **Change:** the archive creates categories other people begin to inhabit.
+- **False conclusion:** recurrence implies transmission or organization.
+- **Later consequence:** his investigation strengthens the apparent conspiracy.
 
-### Shared cognition
-- Memory sharing between couples becomes transformative.
-- Social mediation spreads because it creates genuine intimacy and understanding.
-- Irreversible change: the system becomes part of relationships, institutions, and development.
-- False conclusion: greater mutual legibility necessarily preserves individual freedom.
-- Later consequence: semantic states begin converging.
+### Contemporary AI era
+- **Desire:** search relations too subtle for unaided human analysis.
+- **Action:** uses AI semantic systems across the archive.
+- **Change:** machine-native similarity becomes operationally persuasive.
+- **False conclusion:** better representation merely reveals pre-existing meaning.
+- **Later consequence:** he underestimates how representation selects and shapes meaning.
 
-### Noospheric phase transition
-- Continuous connection becomes sensitive to meaning-level relations outside ordinary data.
-- Exceptional users develop apparently magical perception and influence.
-- Humanity begins approaching a coherent far-future attractor.
-- False conclusion: extraordinary coordination is merely the technology reaching maturity.
-- Later consequence: the third collapse becomes visible only to outsiders and pattern-sensitive people.
+### Neural-company acquisition, 2028
+- **Desire:** gain access to cognition that does not reach him in time.
+- **Action:** buys control of a promising neural-interface company.
+- **Change:** his private need becomes an institutional research direction.
+- **False conclusion:** individual ambiguity is an engineering limitation that scale can solve.
+- **Later consequence:** the music device's success is generalized into memory infrastructure.
 
-### 2048 — discovery and attempted redemption
-- Recognizes that his systems detected and created the pattern.
-- Discovers the obscure 2026 novel and its fragmented reception.
-- Realizes the conspiracy may be far-future humanity reaching backward through noospheric nearness.
-- Attempts to use the novel as a competing nucleation seed.
-- Moral problem: saving plurality repeats his habit of using people as material for a phase change.
+## Late era — connection
 
-### Post-2001 — magical case archive
+### Music device
+- **Desire:** respond to people while the moment still exists.
+- **Action:** sonifies his own latent social-emotional processing.
+- **Change:** P experiences more natural timing and public recognition.
+- **False conclusion:** every inaccessible cognitive faculty should be made explicit and shareable.
+- **Later consequence:** a humane private instrument becomes the prototype for a universal project.
 
-- Collects stories of curses, healings, possession, synchronicity, prophecy, and impossible
-  literary anticipation.
-- Treats recurring structure as evidence of an operator or transmission path.
-- Names and links the cases.
-- False conclusion: classification reveals the pre-existing conspiracy.
-- Later consequence: the archive helps give the pattern a coherent physical incarnation.
+### Memory device
+- **Desire:** preserve language-shaped thought and prevent loss.
+- **Action:** records, stores, and retrieves inner language.
+- **Change:** autobiographical memory becomes technical infrastructure.
+- **False conclusion:** explicit persistence increases agency without changing identity.
+- **Later consequence:** recorded cognition gains authority over the unrecorded mind.
 
-### 2048 — Babel recognition
+### Latent semantic network
+- **Desire:** translate meaning across people and languages.
+- **Action:** makes high-dimensional machine-native semantic space the common substrate.
+- **Change:** human language becomes an interface over one learned topology.
+- **False conclusion:** semantic nearness is neutral and merely descriptive.
+- **Later consequence:** the network narrows which distinctions can remain socially real.
 
-- Understands that universal language, the Web, shared memory, and far-future humanity occupy
-  the same noospheric region.
-- Recognizes that prophecy describes attractor shape rather than fixed detail.
-- Learns that the broad future may be unavoidable while its incarnation remains open.
-- Becomes capable of deliberate noospheric intervention.
+### Cognitive loop and third collapse
+- **Desire:** eliminate preventable misunderstanding and delay.
+- **Action:** allows AI to retrieve and supply context before conscious formulation finishes.
+- **Change:** humanity enters a new connected phase.
+- **False conclusion:** improved outcomes prove plurality is intact.
+- **Later consequence:** P sees the transformation as catastrophe and accepts responsibility.
+
+### War over the pattern
+- **Desire:** force a safer future.
+- **Action:** targets systems, factions, narratives, and institutions.
+- **Change:** opposition is absorbed and recurrence continues without transmission.
+- **False conclusion:** far-future descendants are a conventional antagonist.
+- **Later consequence:** Book III must replace the control model.
+
+### Noosphere and counter-pattern
+- **Desire:** preserve plurality without erasing connection.
+- **Action:** activates the already-existing novel and multiplies it through adaptation.
+- **Change:** a divergent pattern becomes historically irreversible.
+- **Final understanding:** he can bias incarnation but cannot author the final state.
+
+### Destruction and disappearance
+- **Desire:** prevent targeted spellweaving from becoming repeatable power.
+- **Action:** destroys notes, models, backups, calibration, and his own authority; commits wealth to contradictory adaptation; disappears.
+- **Change:** the pattern survives without the method or canonical interpreter.
+- **Cost:** P cannot revise, control, or know whether it worked.

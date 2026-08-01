@@ -1,29 +1,29 @@
 # Nine-act matrix
 
-**Status: SCAFFOLD**
+**Status: REVISED SCAFFOLD**
 
-This matrix tracks dramatic function, not a fixed order of historical periods.
+The acts are dramatic movements braided across all three chronological strands. They are not nine consecutive historical blocks.
 
-| Book | Act | Apparent hero movement | Underlying trickster movement | Principal structural task |
-|---|---:|---|---|---|
-| I | 1 | Call and first threshold | Encounters a boundary already failing | Establish 2048 crisis and Berlin frame |
-| I | 2 | Trials and acquisition of skill | Learns that rules are contingent | Hacker belonging and moral trespass |
-| I | 3 | First victory | Carries something across realms | Save a person/system while worsening larger stakes |
-| II | 1 | Consequences and renewed mission | Reinvents identity after transgression | Dot-com death and profitable rebirth |
-| II | 2 | Descent toward hidden truth | Discovers patterns acting through conspirators | Noosphere becomes a live hypothesis |
-| II | 3 | Sacrifice and commitment | Opens a boundary despite warning | Choose the project that leads to 2048 |
-| III | 1 | Return to confront failure | Finds the gift has created a new outside | Incompatible community enters full agency |
-| III | 2 | Ordeal and revelation | Learns he is neither sole author nor innocent tool | Explain mechanisms; preserve ontological uncertainty |
-| III | 3 | Boon / victory | Completes an irreversible crossing | Third ending and possible metafictional recursion |
+| Book | Act | Dominant action | Early-era contribution | Middle-era contribution | Late-era contribution |
+|---|---:|---|---|---|---|
+| I | 1 | Discover pattern | Berlin and Underworld establish crisis clarity and belonging | — | 2048 frame establishes responsibility mystery |
+| I | 2 | Turn pattern into power | hacking and HIP'97 deepen community and moral trespass | financial-wizard status and first anomalies | neural acquisition, music, memory, and semantic space |
+| I | 3 | Creation becomes catastrophe | early prophecy remains deniable | investigation begins | cognitive loop produces third collapse; P accepts responsibility |
+| II | 1 | Preserve and redirect | hacker community fractures under P's control | archive and conspiracy acquire form | first countermeasures fail |
+| II | 2 | Fight rival pattern-makers | invented organization becomes real | cases, literature, Babel, and camps widen investigation | factions and public conflict |
+| II | 3 | Apparent enemy revealed | personal harm cannot be repaired | neural opportunity appears in real technology | far-future humanity appears to be antagonist |
+| III | 1 | Moral history exposed | dot-com foresight, profit, failed love, and 9/11 end belonging | current AI and the 2026 novel prepare the acquisition | attack on future proves impossible |
+| III | 2 | Pattern beneath reality | — | neural acquisition is reinterpreted | Babel, magic, prophecy, and attractor model emerge |
+| III | 3 | Surrender control | — | — | film rights, destruction of notes, disappearance, no verdict |
 
 ## Act design questions
 
 For every act, answer:
 
-1. What does the protagonist want in the act’s present-time spine?
-2. Which earlier period changes the meaning of that desire?
-3. What boundary appears fixed?
-4. Who benefits from crossing it?
-5. Who becomes newly excluded?
-6. What irreversible choice ends the act?
-7. Which genre is dominant before and after the turn?
+1. What immediate story question is resolved?
+2. Which relationship changes irreversibly?
+3. Which strand advances in chronological order?
+4. What pattern becomes visible without being explained?
+5. What later book will change the scene's meaning?
+6. Which possibility closes at the act ending?
+7. Does the act work if the reader never decodes the cosmology?

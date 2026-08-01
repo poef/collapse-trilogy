@@ -2,124 +2,47 @@
 
 ## Current phase
 
-Exploration and structural foundation.
+Rebuilding the trilogy outline around corrected era boundaries, personal relationships, historically plausible technology, and the final sacrifice.
 
-## Established
+## Current structural spine
 
-- three periods;
-- trilogy and nine-act triptych;
-- hero-to-trickster reframe;
-- noosphere as deep reality;
-- mystical perception;
-- 2048 connection and incompatible population;
-- genre movement;
-- fractal form;
-- opening line;
-- documentary signals and lives;
-- post-2001 conspiracy plot engine;
-- atemporal recurrence and possible far-future human source.
+### Book I — Creation
 
-## Next decisions
+P finds belonging, appears after the second collapse as a financial wizard, acquires the neural company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-1. Book I’s immediate 2048 conflict.
-2. Principal supporting cast.
-3. The protagonist’s 1990s venture and crime.
-4. The first recurring anomaly and the event that revives it after 2001.
-5. Book-level dramatic questions and endings.
-6. Exact degree and mechanism of first-person narration.
-7. How the signals and lives are presented typographically and fictionally.
+### Book II — Control
 
-## Not ready for
+P's early belonging fractures, his middle-era conspiracy archive expands, and his late-era interventions fail. Far-future humanity appears to be the antagonist.
 
-- fixed chapter count;
-- detailed scene outline for all three books;
-- polished cosmological exposition;
-- final titles;
-- final answer to the metaphysics.
+### Book III — Surrender
 
-## Decisions added this evening
+The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural acquisition; the far future becomes an attractor; P activates the novel through film, destroys targeted spellweaving knowledge, and disappears.
 
-- exact two-line opening followed by **Berlin — 9 November 1989**;
-- fast, immediate Berlin action before historical reflection;
-- recurring reliable place/date headings with rare later violations;
-- narrator writing during, not after, the final 2048 arc;
-- social-cue and belonging interface as the protagonist’s original invention;
-- unexpected noospheric amplification;
-- semantic convergence as the likely hidden danger;
-- the 2026 novel as a possible noospheric counter-spell;
-- fictional writer and readers as participants in distributed authorship.
+## Established corrections
 
-## Most urgent next decisions
+- early era: 1989–2001;
+- middle era: 2002–2028;
+- late era: 2028–2048;
+- P does not cause or predict 9/11;
+- financial-wizard status follows the crash;
+- pre-2026 technology must be real or conservative;
+- P acquires rather than founds the neural company;
+- music and memory devices remain distinct;
+- latent semantic space becomes the network's machine-native common language;
+- Book I includes deniable magic;
+- far-future humanity is Book II's apparent antagonist and Book III's attractor;
+- relationships and companions are structurally required;
+- final dissemination uses adaptation rights and contradictory production notes;
+- operational noosphere theory is destroyed;
+- no epilogue reveals the result.
 
-1. The concrete Berlin action plot.
-2. The concrete 2048 danger event that forces narration.
-3. The protagonist’s exact social-interface venture and development history.
-4. The emotional pattern the counter-spell must carry.
-5. The material cost of successfully preserving plurality.
-6. How and when the 2026 writer first becomes visible.
+## Most urgent next work
 
-## Decisions added 2026-07-31
-
-- **Collapse** adopted as the working title and repository name.
-- The protagonist's ordinary social delay reverses into sharpened crisis focus.
-- He may cultivate and seek crisis because it is where he feels most capable.
-- Pattern recognition develops through conscious social modelling, hacking, failure, and AI-assisted semantic search.
-- The invention begins as a semantic prosthesis for finding concepts without exact language.
-- The system grows into interpersonal mediation and then continuous connection.
-- The durable heart of the story is belonging without absorption.
-- The topical AI warning remains secondary: helpful mediation can make whatever it cannot translate socially unreal.
-- The sharper danger is premature semantic collapse: AI can make one possible form vivid before unfinished thought has explored its alternatives.
-- The process of writing this novel with AI is itself treated as evidence of the lure.
-
-## New priority questions
-
-1. What first crisis teaches him that he is different?
-2. When does he first knowingly seek danger to regain that state?
-3. What is the earliest credible semantic-search product or research project?
-4. Which person is first profoundly helped by social mediation?
-5. Which experience or idea is first damaged by premature translation?
-6. How can the counter-spell preserve ambiguity without becoming arbitrary or obscure?
-7. Which parts of the project should now return from crystallization to incubation?
-
-## Decisions and provisional scenes added 2026-08-01
-
-- Inner-monologue capture is the first concrete form of the invention.
-- AI retrieval turns the archive into an apparent new memory faculty.
-- Shared memory among couples forms the emotional core and a major adoption path.
-- The protagonist's weak-signal engine supplies wealth, influence, and conspiracy.
-- Noospheric transitions use metastability and nucleation.
-- The protagonist's final arc is attempted redemption.
-- The 2026 novel already exists in his world and has an underground reception.
-- Book I stays largely normal, Book II grows conspiratorial and apparently magical, and Book III becomes noospheric and eldritch.
-- The Underworld maze and SunOS/SPARC hacking scenes are provisionally placed early in Book I.
-- Planning proceeds through chronological spine, book questions, era braid, then detailed Book I outline.
-
-## Decisions added after the hacking-scene update
-
-- The noosphere is explicitly timeless, pre-informational, and composed of unresolved
-  possibilities rather than singular meanings.
-- Physical collapse creates one fixed survivor and removes alternatives from history.
-- Prophecy perceives broad attractors and roles; exact future detail does not yet exist.
-- Far-future humanity may be structurally inevitable while its incarnation remains open.
-- Magic biases physically possible collapse through semantic participation.
-- Dark magic forecloses futures; sacrifice is irreversible commitment rather than released
-  power.
-- Babel becomes a recurrent noospheric form and possible shadow of far-future humanity.
-- Science fiction functions inside the cosmology as prophecy, warning, blueprint, and seed.
-- Embedded magical case stories will increase mystery and become components of the book's
-  spell.
-- The trilogy uses book-specific antagonists and genres rather than one continuous villain or
-  one strict hero's-journey template.
-- P's hero-shaped arc is revealed as trickster world-making.
-- The ending resolves action but leaves moral judgment open.
-- P's wizard identity may recur as MUD title, financial reputation, and actual noospheric
-  understanding.
-
-## Next structural work
-
-1. Choose the three book-level human antagonists or opposing relationships.
-2. Select the first six to ten embedded magical cases and assign provisional sources.
-3. Map Babel recurrences across the nine book-era cells.
-4. Decide the Book II event that earns P the “financial wizard” label.
-5. Define the physical action resolved in the final chapter without deciding its moral meaning.
-6. Identify the Book III character who can defend convergence most persuasively.
+1. Test the revised outline's pacing and number of movements.
+2. Decide which provisional cast roles should combine or separate.
+3. Research the dot-com financial mechanism and the emotional/material history of 2000–2001.
+4. Draft one HIP'97 social scene.
+5. Draft one direct IRC-log chapter.
+6. Draft one late-era scene using the visible music device and motif grammar.
+7. Define three to five recurring examples that make convergence legible without exposition.
+8. Decide the exact mechanics of destroying P's operational knowledge and self-continuity.

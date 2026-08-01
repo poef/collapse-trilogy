@@ -1,53 +1,43 @@
+# Era braid
 
-# Era braid method
+**Status: REVISED METHOD**
 
-**Status: WORKING METHOD**
+## The three independent strands
 
-## Sequence
+### Early era: 1989–2001 — belonging
 
-1. Build and maintain the chronological causal spine.
-2. Define one dramatic question for each book.
-3. Divide each chronological era into three portions according to what each book's question requires.
-4. Create a nine-cell book-by-era matrix.
-5. Outline Book I in detail only.
-6. Leave Books II and III at act level until Book I has been drafted.
+- **Book I:** P finds a tribe in university, LPMud culture, hackers, camps, and an attempted relationship.
+- **Book II:** law, adulthood, divergent ethics, and P's attempts at control fracture that belonging.
+- **Book III:** the dot-com collapse and 9/11 complete the ending of the 1989–2001 world; P chooses detachment and profit.
 
-## Provisional book questions
+### Middle era: 2002–2028 — power
 
-### Book I
-How does a socially out-of-step boy discover that collapse is where he becomes capable,
-find belonging through technical creation, and gain the tools to alter systems?
+- **Book I:** P appears after the crash as a financial wizard with wealth and influence.
+- **Book II:** he uses that power to investigate patterns, cases, literature, and apparent conspiracies.
+- **Book III:** the contemporary AI era and neural prototypes show how his pattern research leads him to acquire the company that begins the late-era project.
 
-### Book II
-Who or what has been producing the recurring patterns he believed he was merely detecting?
+### Late era: 2028–2048 — connection
 
-### Book III
-Can he redirect the phase change he helped create without destroying the intimacy,
-accessibility, and collective power humanity gained?
+- **Book I:** P acquires the neural company; the music device, memory device, latent semantic network, and cognitive loop culminate in the third collapse.
+- **Book II:** P attempts to control the transformation and fights apparent factions.
+- **Book III:** he understands the noosphere, redirects an unavoidable attractor, destroys the method, and relinquishes authority.
 
-## Provisional matrix
+## Section test
 
-| | 1989 / university | dot-com / conspiracy | 2048 |
-|---|---|---|---|
-| **Book I** | Berlin, crisis focus, maze, hacker belonging | early pattern engine and ascent | immediate hard-SF conflict around memory and connection |
-| **Book II** | early anomalies and choices reinterpreted | conspiracy investigation, pattern creation, memory invention | evidence that conventional conspiracy and ordinary prediction fail |
-| **Book III** | backwards pressure and maze logic revealed | systems shown as crude noospheric mimicry | convergence, far-future humanity, novel-as-seed, attempted redemption |
+Every section must work in three ways:
 
-## Scene assignment test
+1. **Immediate:** it satisfies its current genre, relationship, and local conflict.
+2. **Strand:** it advances belonging, power, or connection in chronological order.
+3. **Trilogy:** it acquires a deeper meaning when another book reveals the hidden pattern.
 
-A scene belongs in a book only if it:
+A later revelation must deepen an earlier scene, never rescue a scene that was pointless on first reading.
 
-- advances that book's dramatic question;
-- changes a character or causal state;
-- creates, advances, or transforms a reader promise;
-- gains meaning from its position beside another era.
+## 2048 openings
 
-A scene that is merely vivid belongs in `reference/SCENE-BANK.md` until needed.
+Using 2048 at the start of all three books is a conscious anchor:
 
-## Additional braid principle
+- responsibility;
+- intervention;
+- ontological reversal.
 
-Babel, prophecy, and wizardry can provide cross-era rhyme without requiring direct causal
-continuity.
-
-A Book III recognition should make at least one earlier segment from every era acquire a new
-meaning, while preserving its original local explanation.
+The emotional and epistemic state changes even when the date is close.

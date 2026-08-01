@@ -1,120 +1,40 @@
-# Book II working file
+# Book II — Control / The War over the Pattern
 
-**Status: SCAFFOLD**
+## Dramatic question
 
-## Book-level dramatic question
+Who is shaping the pattern, and can P force it toward a safer future?
 
-OPEN.
+## Arc
 
-Candidate form:
+P believes the future can still be rescued through sufficiently precise intervention. In all three eras he tries to preserve, direct, or defeat a pattern and learns that naming and fighting it may strengthen it. Real conspiracies exist, but no single organization explains the recurrence.
 
-> Are the hidden actors steering the connection project, or are all of them components of a pattern none can see?
+## Early-era movement: belonging fractures
 
-## Core material
+- The post-HIP hacker community divides under law, work, relationships, and incompatible ethics.
+- P tries to preserve the world that gave him belonging.
+- His interventions prevent some people from leaving cleanly and cause real harm.
+- An attempted relationship fails not because P lacks emotion, but because he repeatedly arrives after the moment when care could still change events.
+- An invented cover story or false organization begins acquiring real adherents.
 
-- Dot-com boom, compromise, collapse, and reinvention.
-- A human conspiracy that is real, dangerous, and incomplete.
-- The protagonist’s old victims and allies.
-- Psychedelic or mystical access that crosses periods.
-- The realization that the project’s humane purpose is opening a deeper boundary.
-- Explicit recognition of the trickster pattern.
+## Middle-era movement: pattern investigated
 
-## Book ending requirement
+- P and one or more companions build an archive of markets, prophecies, curses, healings, literary anticipations, and institutional rituals.
+- Direct IRC or mailing-list logs become evidence rather than nostalgia.
+- Hacker camps, CCC events, EMF, hackerspaces, and makerspaces allow old people and unresolved choices to recur.
+- Science fiction appears to anticipate structures before the relevant technologies exist.
+- Babel motifs look like deliberate signalling by an ancient or future faction.
+- P's archive increasingly gives the supposed conspiracy a coherent public form.
 
-The protagonist knowingly continues or protects the connection project after receiving a warning that would justify stopping it.
+## Late-era movement: transformation contested
 
-His choice must be understandable, morally serious, and not reducible to ambition.
+- P tests technical, political, legal, and narrative countermeasures.
+- A recurring neural-company founder or collaborator gives the connected future its strongest defence.
+- Incompatible users, refusers, artists, activists, and opportunists form no unified heroic resistance.
+- Public opposition is repeatedly absorbed into more balanced and effective convergence.
+- Apparent factions and infrastructures can be defeated, but the pattern reappears without transmission.
 
-## Conspiracy engine
+## Ending
 
-The dot-com collapse leaves the protagonist with resources, access, and an absence of purpose. He returns to anomalies collected during the 1990s and begins treating them as one problem.
+Evidence seems to show that far-future human descendants are reaching backward through time to guarantee their own existence. P believes he has finally identified the antagonist.
 
-Possible action sources:
-
-- intrusion into old or abandoned systems;
-- pursuit of people behind handles and shell organizations;
-- travel to archives, former intelligence sites, religious communities, and failed companies;
-- break-ins or theft involving physical records that cannot be searched remotely;
-- surveillance by real organizations that believe he has discovered them;
-- deliberate fabrication of evidence to provoke a response;
-- betrayal by someone using his obsession for profit or power.
-
-His central error is to search for a continuous organization and original source. The book should contain genuine conspiracies, but none is the whole answer.
-
-## Narrator and conspiracy reframe
-
-The post-2001 investigation must remain compelling on its own terms. The narrator knows by 2048 that the ancient organization model failed, but should not pre-empt the evidence or ridicule his younger conclusions.
-
-Book II can reveal:
-
-- recurrence without transmission;
-- future artefacts or phrases appearing in older contexts;
-- human groups imitating a pattern they think they inherited;
-- early 2026 writer fragments that appear unrelated;
-- the possibility that the conspiracy is a semantic attractor rather than a command structure.
-
-## Crisis and pattern-search progression
-
-The protagonist's post-2001 investigation should emerge from both freedom and dependency.
-
-The crash is an environment in which he becomes exceptionally effective. While others
-panic or retreat, he sees distressed assets, abandoned systems, exposed relationships,
-and anomalies that now connect.
-
-He develops or funds increasingly powerful semantic-search systems to investigate evidence
-for which he lacks the right vocabulary. These tools find real similarities across code,
-archives, finance, cults, intelligence records, and historical documents.
-
-The investigation demonstrates both sides of his gift:
-
-- he detects a genuine shape others miss;
-- he mistakes semantic recurrence for centralized coordination;
-- the system supplies convincing interpretations faster than he can test alternative
-  ontologies;
-- using and publishing the pattern may strengthen it.
-
-The invention's personal and commercial future should begin here, not arrive suddenly in
-the 2030s.
-
-## Conspiracy and pattern engine
-
-The post-2001 plot now has a stronger material origin.
-
-The protagonist's market system gathers weak signals from unlikely sources and exposes
-directional patterns. His wealth comes from both prediction and intervention.
-
-Book II should introduce apparent magic and time travel through evidence generated by the
-conspiracy investigation, not by a sudden cosmological lecture.
-
-## Apparent antagonist
-
-Book II needs a person or network P can plausibly mistake for the centre of the pattern.
-
-They must be capable of real manipulation and harm. They may also have detected genuine
-noospheric effects.
-
-The thriller can successively support several models:
-
-- they lead the conspiracy;
-- they are fighting it;
-- they believe they lead it;
-- P's pursuit helps create their organization;
-- both sides are local expressions of the same attractor.
-
-## Second wizard
-
-P is called a financial or market wizard after a prediction, rescue, acquisition, or trade.
-
-The label initially reads as journalistic cliché.
-
-Its deeper meaning becomes visible when the named prediction recruits enough attention and
-capital to help make itself true.
-
-His magical-case archive performs a related act: classification becomes world creation.
-
-## Babel investigation
-
-Repeated universal-language projects, towers, scatterings, archives, and translation systems
-become a major apparent evidentiary chain.
-
-P first looks for ordinary historical transmission.
+The reader should enter Book III believing this explanation is plausible and terrifying.

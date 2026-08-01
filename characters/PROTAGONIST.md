@@ -296,3 +296,58 @@ His remaining freedom may concern:
 
 His final act must not prove that he was right. It proves only that he was willing to accept
 responsibility and act without certainty.
+
+## Revised belonging arc
+
+### Early era
+
+P finds real belonging in technical communities, friendship, and attempted love. HIP'97 may become the moment when he briefly believes outsiders like him can constitute a durable society.
+
+That belonging fractures under law, adulthood, divergent ethics, and his attempts to control what other people choose.
+
+The dot-com collapse and 9/11 complete his acceptance that he is apart. He converts separation into wealth and role.
+
+### Middle era
+
+P's financial-wizard identity is a chrysalis formed from the second collapse.
+
+He no longer asks ordinary communities to admit him. He creates value, infrastructure, access, and explanation that make others come to him.
+
+### Late era
+
+The music device lets him participate in social timing without erasing ambiguity. It is the first technology through which he finds a more natural place among people.
+
+His tragedy is not that the device is corrupt. It is that its success convinces him that every inaccessible human process should be extracted, standardized, shared, and made universally useful.
+
+## Empathy rule
+
+P's emotions may arrive late, indirectly, or through action.
+
+Show that he:
+
+- remembers individual harm;
+- keeps costly promises;
+- sometimes refuses useful leverage over someone he loves;
+- repairs damage after understanding it;
+- is changed by other people's anger and grief;
+- can act irrationally from attachment.
+
+Do not repeatedly vindicate his emotional distance as superior insight.
+
+## Final sacrifice
+
+P's final reversal is not simply death.
+
+He gives up:
+
+- wealth;
+- authorship;
+- explanatory authority;
+- access to the connected layer;
+- the ability to revise or retract the intervention;
+- the operational theory of targeted noospheric influence;
+- the chance to know whether he succeeded.
+
+If necessary, he destroys parts of his own augmented memory or cognitive continuity so he cannot reconstruct the method.
+
+He leaves a pattern others can reinterpret and destroys the machinery by which anyone could impose a chosen result.

@@ -161,3 +161,53 @@ Build a source map of works that:
 - contain mutually contradictory future visions sharing one deeper attractor.
 
 Use transformed patterns rather than unnecessary quotation.
+
+## Priority: dot-com crash and financial wizard history
+
+Research before fixing P's trades:
+
+- European technology and telecom valuations;
+- short selling and options accessible to his position;
+- venture and private-equity structures;
+- convertible debt;
+- distressed asset acquisition;
+- fibre, hosting, data-centre, and telecom bankruptcies;
+- post-crash consolidation;
+- actual language used by traders, founders, analysts, and financial journalists.
+
+P's profit must feel historically specific without implying that he caused the market collapse.
+
+## Priority: the 1989–2001 world ending
+
+Research and dramatize separately:
+
+- emotional and material impact of the dot-com crash;
+- layoffs, empty offices, worthless options, abandoned networks, and ruined expectations;
+- the European experience of 9/11 and the immediate shift toward security, surveillance, war, and closed borders;
+- the distinction between P's profitable market foresight and his complete non-involvement in the attacks.
+
+## Priority: hacker gatherings and spaces
+
+Research:
+
+- HIP'97 layout, atmosphere, talks, network, camping, media, and underground presence;
+- later Dutch and European hacker camps;
+- CCC Congress and camp culture;
+- EMF;
+- hackerspaces and makerspaces;
+- the transition from intrusion culture toward activism, community infrastructure, fabrication, education, and professional security.
+
+## Priority: latent semantic representations
+
+Research and distinguish:
+
+- embeddings;
+- model hidden states;
+- multimodal representation;
+- cross-lingual semantic alignment;
+- retrieval systems;
+- lossy compression and bias;
+- model-specific geometry;
+- the limits of claiming that a vector “stores meaning.”
+
+The fictional mature system may extend these ideas without misrepresenting current technology as complete mind representation.

@@ -114,8 +114,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** He experiences this reversal as a state in which he feels unusually capable, valuable, and fully alive.
 - **PROVISIONAL:** He deliberately cultivates and sometimes seeks crises because they grant access to this state.
 - **CANON:** This trait contributes to his skill at seeing structural patterns, exploiting failing systems, and anticipating outcomes.
-- **CANON:** His invention begins as an AI-assisted semantic prosthesis: a way to give a system vague, pre-verbal impressions and have it search for the underlying concept or pattern rather than exact words or known terminology.
-- **CANON:** The prosthesis expands from individual pattern search into mediation between people, then into continuous human–AI semantic connection.
+- **CANON:** Before the neural project, P uses contemporary AI as an external semantic prosthesis: a way to give a system vague impressions and search for concepts or patterns he cannot yet name.
+- **CANON:** The later memory system combines that semantic-search experience with engineering lessons from the personal music device; neither precursor alone is the transformative infrastructure.
 - **CANON:** The primary thematic conflict is social and psychological: belonging without absorption, and understanding without erasing irreducible difference.
 - **CANON:** The AI warning is secondary but real: when AI becomes the medium through which people understand themselves and one another, experiences it cannot translate may struggle to remain socially real.
 - **CANON:** The danger does not require malicious AI. It follows from helpful interpretation, normalization, and semantic convergence working too well.
@@ -129,7 +129,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Cognitive memory layer
 
-- **CANON:** The invention's first concrete form captures the user's inner monologue: the language-shaped surface of conscious thought.
+- **CANON:** The memory system's first concrete form captures the user's inner monologue: the language-shaped surface of conscious thought. It follows, but is distinct from, P's earlier music device.
 - **CANON:** Captured thoughts are stored as a searchable autobiographical archive and retrieved through an AI assistant.
 - **CANON:** Retrieval gradually becomes immediate and anticipatory enough to feel like a new cognitive faculty rather than an external database.
 - **CANON:** The mature system becomes a technological layer of the brain: culturally and developmentally integrated rather than merely worn as a tool.
@@ -151,7 +151,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** Before and during the dot-com collapse, the protagonist builds a system that gathers weak signals from heterogeneous and unlikely sources and distills them into patterns he can interpret.
 - **PROVISIONAL:** He uses those patterns to anticipate market movements and gains wealth and influence.
 - **CANON:** His gift includes creating patterns that other people and systems then follow, not merely detecting them.
-- **PROVISIONAL:** His forecasts partly succeed because his interventions help create the outcomes he predicts.
+- **PROVISIONAL:** Some local predictions and market interventions become partly self-fulfilling; P does not cause the dot-com collapse itself.
 - **PROVISIONAL:** The same system reveals traces of other apparent pattern-makers and initiates the post-2001 conspiracy investigation.
 - **PROVISIONAL:** He later recognizes the system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
 
@@ -176,8 +176,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Book escalation
 
-- **CANON:** Book I remains mostly realistic: historical coming-of-age, university life, hacking, market systems, and near-future hard science, with only faint anomalies.
-- **CANON:** Book II introduces the conspiracy investigation, apparent magic, impossible correspondences, and possible time-travel effects while preserving conventional explanations.
+- **CANON:** Book I combines grounded historical coming-of-age and hacking with the full late-era technology arc; faint apparent magic remains deniable.
+- **CANON:** Book II foregrounds the conspiracy investigation, apparent magic, impossible correspondences, and possible reach-back effects while preserving conventional explanations.
 - **CANON:** Book III reveals the noosphere, far-future humanity, atemporal causation, and eldritch-scale consequences.
 - **CANON:** The LPMud maze appears early in Book I and initially reads as a playful, ordinary student episode.
 
@@ -224,3 +224,69 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Readers should be able to form incompatible defensible conclusions about P's intervention.
 - **CANON:** Discussion and disagreement after reading are part of the novel's noospheric function.
 - **CANON:** Present-day conversational AI's influence on thought is an author-level precursor, not an argument the novel must state explicitly.
+
+## Revised era boundaries and strand progression
+
+- **CANON:** The early era spans 1989 through the end of the 1989–2001 world.
+- **CANON:** The middle era spans the post-2001 world through the threshold of the neural-company acquisition around 2028.
+- **CANON:** The late era spans the neural-interface project, the growth of the memory layer, and the 2048 crisis.
+- **CANON:** The uneven temporal spacing is intentional. Youth is narrated through dense change; established adulthood through larger jumps; the final crisis compresses again.
+- **CANON:** Each era has an independent trilogy arc:
+  - early: belonging found, fractured, abandoned;
+  - middle: power gained, investigated, reinterpreted;
+  - late: connection created, fought over, surrendered.
+- **CANON:** All three books return to 2048 as narrative present. Book I begins with the fixed two-line 2048 frame and immediately enters Berlin; Books II and III open in the continuing 2048 crisis.
+- **CANON:** Later books may deepen or overturn the meaning of an earlier scene, but may not reveal that viewpoint-P silently possessed a decisive fact the earlier narration unfairly concealed.
+
+## The second world ending
+
+- **CANON:** The second world ending spans the dot-com collapse and the destruction of the World Trade Center on 11 September 2001 as separate events within one historical transition.
+- **CANON:** The dot-com crash ends the 1990s technological dream of an open, borderless, automatically liberating Web.
+- **CANON:** 9/11 ends the post-1989 political dream of steadily increasing openness, stability, and the disappearance of ideological history.
+- **CANON:** P foresees and profits from the dot-com collapse.
+- **CANON:** P does not cause, predict, enable, or knowingly profit from 9/11.
+- **CANON:** 9/11 will not be reframed as an occult act, noospheric spell, or event secretly caused by the protagonist.
+- **CANON:** P's public reputation as a financial or market wizard arises after the dot-com collapse.
+- **CANON:** The three endings form a moral progression: the first he lived through; the second he foresaw and profited from; the third he caused.
+
+## Personal relationships
+
+- **CANON:** P has genuine emotion and empathy. His difficulty is timely conscious access to implicit social cues, not absence of concern.
+- **CANON:** Family and recurring personal relationships must appear on the page; absence alone will not be used as shorthand for isolation.
+- **CANON:** P needs companions, critics, friends, attempted love, and opponents through whom the investigation and philosophical conflict can be dramatized in dialogue.
+- **PROVISIONAL:** HIP'97 is the emotional high point of P's early experience of belonging.
+- **PROVISIONAL:** Later hacker camps, CCC events, EMF, hackerspaces, and makerspaces show both continuity and alternative lives P might have chosen.
+
+## Technology chronology
+
+- **CANON:** Before 2026, all depicted technology must already exist in recognizable real-world form or be a conservative use of then-existing systems.
+- **CANON:** The speculative neural and cognitive technology belongs to the late era.
+- **CANON:** P does not found the neural-interface company. He acquires a major stake or control after its founders demonstrate promising signal-extraction prototypes.
+- **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies P's own latent social-emotional processing.
+- **CANON:** The music device and memory device use related engineering methods but address different cognitive functions.
+- **CANON:** The music device is personal, transient, nonverbal, ambiguous, and not itself the source of the tragedy.
+- **CANON:** The memory system detects language-shaped thought, stores it, and enables AI-assisted retrieval.
+- **CANON:** The mature system represents meaning in a machine-native high-dimensional semantic space rather than in one human language.
+- **CANON:** Similar meanings may occupy nearby regions across natural languages; language becomes an input/output layer over an unaided-human-incomprehensible latent representation.
+- **CANON:** The shared semantic geometry is not neutral. Its learned topology increasingly determines which differences remain legible.
+- **CANON:** The late-era arc may progress through signal extraction, music, inner-language detection, memory, retrieval, latent semantic sharing, and AI participation inside cognition.
+
+## Formal devices and apparent magic
+
+- **PROVISIONAL:** One or more chapters may consist entirely of IRC or mailing-list logs.
+- **PROVISIONAL:** The form can evolve across the trilogy from hacker conversation to archived evidence to a transcript whose speakers may be people, AIs, factions, or transient collectives.
+- **CANON:** Book I must contain deniable apparent magic or prophecy in addition to ordinary pattern recognition.
+- **CANON:** The danger of convergence must be shown repeatedly through ordinary benefits and ordinary losses rather than explained primarily through abstract exposition.
+
+## Far future, book, film, and sacrifice
+
+- **CANON:** Far-future humanity is presented at the end of Book II as the apparent antagonist.
+- **CANON:** Book III reinterprets it as a powerful noospheric attractor rather than a conventional centralized enemy.
+- **CANON:** Its broad emergence may be unavoidable while its exact incarnation, timing, plurality, inclusion, and violence remain malleable.
+- **PROVISIONAL:** P buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to production.
+- **PROVISIONAL:** He leaves internally inconsistent creative instructions so that no canonical adaptation or single intended meaning can dominate.
+- **CANON:** P destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
+- **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
+- **CANON:** P removes himself as authoritative interpreter and loses the ability to revise, explain, reclaim, or verify the result.
+- **PROVISIONAL:** He disappears at the end; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
+- **CANON:** There is no post-sacrifice epilogue confirming whether the intervention worked.
