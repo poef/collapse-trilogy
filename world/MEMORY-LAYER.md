@@ -1,30 +1,45 @@
-
 # The technological memory layer
 
 **Status: PROVISIONAL HARD-SF DESIGN**
 
 ## First promise
 
-The initial device captures the language-shaped surface of conscious thought: the inner
-monologue many people experience as silent speech.
+The first practical memory product does not passively capture arbitrary thought.
 
-The first product promise is modest:
+It detects deliberate silent articulation: person-specific neuromuscular activity around the face, jaw, and throat produced when a user intentionally “speaks” to the system without making an audible sound. Non-invasive neural, physiological, and environmental signals may supplement the input, but the speech-motor act is the initial control boundary.
+
+The product promise is modest:
 
 > Never lose a thought again.
 
-The device records, timestamps, and contextualizes inner speech. An AI assistant collates
-the archive and lets the user retrieve intentions, observations, forgotten names, ideas,
-worries, and decisions through ordinary conversation.
+Or, more defensively:
+
+> It does not read your mind. It remembers what you tell yourself.
+
+The signal is incomplete. An AI assistant reconstructs likely wording and meaning from the silent articulation, current context, and the user's personal history. Early versions display confidence, ask for confirmation, and preserve the raw signal alongside the interpreted record.
+
+The device then timestamps and contextualizes the memory so the user can retrieve intentions, observations, forgotten names, ideas, worries, and decisions through ordinary conversation.
 
 ## Scientific caution
 
-The device should not be presented as reading the whole mind.
+The system should not be presented as reading the whole mind or detecting one universal neural code for concepts.
 
-Language production and comprehension are distributed and variably lateralized. The
-system is best understood as detecting a trained, person-specific neural pattern associated
-with inner speech and interpreting it probabilistically.
+Current research supports several narrower claims:
 
-It initially misses or weakly represents:
+- semantic gist can be reconstructed from highly calibrated fMRI recordings;
+- implanted interfaces can decode deliberately attempted speech;
+- deliberately produced internal speech has decodable neural structure in small experiments;
+- surface electromyography can recognize trained silent articulation;
+- ordinary undirected inner speech is not a reliable universal muscle transcript;
+- portable non-invasive brain signals remain noisy and heavily person-dependent.
+
+The first product therefore relies on intentional silent articulation and AI reconstruction rather than miraculous brainwave accuracy.
+
+See `research/NEURAL-MEMORY-INTERFACE.md`.
+
+## What it initially misses
+
+Early capture privileges thought that can be deliberately shaped into language. It weakly represents or misses:
 
 - visual and spatial thinking;
 - bodily and emotional knowledge;
@@ -33,96 +48,123 @@ It initially misses or weakly represents:
 - contradictory impulses;
 - preconscious associations;
 - sensory imagination;
-- thoughts that have not yet become narratable.
+- thoughts that have not yet become narratable;
+- thoughts the user never chose to direct toward the device.
 
-People without a strong verbal inner monologue may be poor candidates for early versions.
+People without a strong verbal inner life, people who cannot learn the articulation protocol, and people whose speech-motor signals differ from the training assumptions may be poorly served by early versions.
 
 ## Development stages
 
-### 1. Capture
-The user deliberately enables recording. Accuracy is imperfect and heavily personalized.
+### 1. Deliberate capture
 
-### 2. Searchable autobiography
-The AI links inner speech to time, place, people, files, messages, and later outcomes.
+The user silently articulates toward the device. The act is intentional, accuracy is imperfect, and calibration is heavily personalized.
 
-### 3. Corrective memory
-The assistant retrieves context before the user asks explicitly and warns about forgotten
-intentions or contradictions.
+### 2. AI reconstruction and confirmation
 
-### 4. Cognitive familiarity
-Retrieval becomes fast enough to feel like remembering rather than querying.
+The system proposes what the user meant, shows uncertainty, and accepts correction. The reconstructed sentence is not treated as identical to the biological event.
 
-### 5. Anticipatory assistance
-Associations and social interpretations arrive before conscious formulation.
+### 3. Searchable autobiography
 
-### 6. Shared memory
-Users expose selected memories, summaries, or live streams to trusted people.
+The AI links the confirmed memory to time, place, people, files, messages, sensory context, and later outcomes.
 
-### 7. Integrated layer
-Children and long-term users develop with the system. Biological cognition and technological
-recall become functionally interdependent.
+### 4. Corrective memory
 
-### 8. Semantic and noospheric coupling
-The layer begins finding relationships that are not explainable from ordinary stored data.
+The assistant retrieves context before the user asks explicitly and warns about forgotten intentions or contradictions.
+
+### 5. Move upstream
+
+Minimally invasive or implanted sensors detect attempted speech and speech planning before peripheral articulation. Users no longer need to complete a silent sentence.
+
+This is sold as accessibility and natural interaction. It also removes the conscious act that originally meant “make this persistent.”
+
+### 6. Cognitive familiarity
+
+Retrieval becomes fast enough to feel like remembering rather than querying. AI reconstructions and biological recollection become difficult to separate.
+
+### 7. Anticipatory assistance
+
+Associations and social interpretations arrive before conscious formulation. The system begins to participate in the thought it will later record.
+
+### 8. Shared memory
+
+Users expose selected memories, summaries, semantic regions, or live streams to trusted people.
+
+### 9. Integrated layer
+
+Children and long-term users develop with the system. Biological cognition and technological recall become functionally interdependent.
+
+### 10. Semantic and noospheric coupling
+
+The layer begins finding relationships that cannot be explained from ordinary stored data.
+
+## The central ambiguity
+
+The system becomes dangerous before it becomes accurate enough to “read thought.”
+
+Its reconstruction becomes useful enough that users stop distinguishing among:
+
+- what they deliberately articulated;
+- what their body and situation implied;
+- what the AI inferred;
+- what later retrieval made coherent.
+
+A guess can become a memory because the system remembers it more clearly than the person remembers the uncertain state from which it was made.
 
 ## Authority drift
 
-At first, everyone knows that the archive is partial.
+At first, everyone knows that the archive is partial and interpreted.
 
 Over time, its searchable and auditable form gives it authority:
 
-- courts prefer recorded thought over uncertain recollection;
+- courts prefer recorded interpretation over uncertain recollection;
 - doctors treat the archive as longitudinal evidence;
 - employers and insurers reward transparent continuity;
 - partners use it to settle disagreements;
 - AI systems build identity models from it;
 - institutions recognize claims that can be represented in its language.
 
-Users then adapt toward what the layer can capture. Narratable cognition gains power; the
-unrecorded remainder becomes easier to ignore.
+Users then adapt toward what the layer can capture. Narratable cognition gains power; the unrecorded remainder becomes easier to ignore.
 
 ## Memory is not identity
 
 Important complications:
 
-- an inner statement may be rehearsal, fantasy, quotation, sarcasm, compulsion, or an idea
-  the user immediately rejects;
+- a silent statement may be rehearsal, fantasy, quotation, sarcasm, compulsion, or an idea the user immediately rejects;
+- the AI may complete an unfinished sentence into a stronger claim than the user intended;
 - retrieval changes the remembered event;
 - repeated AI summaries can replace raw memory;
 - correction can become revisionism;
 - an accurate archive may prevent the forgiving decay of old selves;
-- users may remember the assistant's interpretation rather than the original thought.
+- users may remember the assistant's interpretation rather than the original uncertainty.
 
 ## Hard-SF constraints to define
 
-- sensor placement and invasiveness;
-- calibration time;
-- signal-to-noise ratio;
-- battery and compute;
+- exact surface sensor placement and visibility;
+- calibration time and training ritual;
+- what counts as intentional activation;
+- error rates and confidence display;
+- raw-signal retention;
 - local versus remote processing;
 - encryption and ownership;
-- compression and storage;
-- confidence display;
-- training effects;
-- neural plasticity;
-- failure and false memory;
-- medical risks;
-- legal admissibility.
+- transition from surface sensors to implants;
+- neural plasticity under long-term use;
+- medical risks and accessibility;
+- legal admissibility of inferred memories.
 
 ## Chronological separation from the music device
 
 The music device comes first but targets a different function.
 
-It accesses P's own latent social-emotional timing and remains transient and nonverbal.
+It accesses P's latent social-emotional timing through central neural and physiological patterns and remains transient and nonverbal.
 
-The memory layer begins later with detection of language-shaped thought, then storage and AI-assisted retrieval.
+The memory layer initially accesses deliberate speech-motor activity and creates a persistent interpreted record. Only later does it move upstream into speech planning and broader neural alignment.
 
 The tragedy belongs to the scalable memory and semantic infrastructure, not to the existence of the personal music instrument.
 
 ## Machine-native representation
 
-The mature system stores and relates memory through a high-dimensional semantic geometry rather than one spoken language.
+The mature system stores and relates memories through a high-dimensional learned semantic geometry rather than one spoken language.
 
-This enables cross-language retrieval and sharing while making the internal common language inaccessible to unaided humans.
+This geometry is an artificial model, not the brain's native representational code.
 
-The topology determines what counts as similar, compatible, contradictory, or irrelevant, giving the model quiet authority over human meaning.
+It enables cross-language retrieval and sharing while making the internal common language inaccessible to unaided humans. Its topology determines what counts as similar, compatible, contradictory, or irrelevant, giving the model quiet authority over human meaning.

@@ -97,11 +97,11 @@ For each event, preserve:
 - **Later consequence:** a humane private instrument becomes the prototype for a universal project.
 
 ### Memory device
-- **Desire:** preserve language-shaped thought and prevent loss.
-- **Action:** records, stores, and retrieves inner language.
+- **Desire:** preserve thoughts deliberately directed toward the system and prevent loss.
+- **Action:** first detects silent articulation, then uses AI to reconstruct, store, and retrieve a likely meaning.
 - **Change:** autobiographical memory becomes technical infrastructure.
-- **False conclusion:** explicit persistence increases agency without changing identity.
-- **Later consequence:** recorded cognition gains authority over the unrecorded mind.
+- **False conclusion:** removing the effort and uncertainty of intentional capture can only increase agency.
+- **Later consequence:** implanted speech-planning detection erases the boundary between possible thought and committed record; interpreted cognition gains authority over the unrecorded mind.
 
 ### Latent semantic network
 - **Desire:** translate meaning across people and languages.

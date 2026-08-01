@@ -71,13 +71,15 @@ Dates remain provisional unless marked canon.
 - **PROVISIONAL:** The hardware is visible and publicly recognizable as part of P's identity.
 - **CANON:** It accesses P's own latent processing rather than interpreting other people for him.
 
-### 2032–2038 — language-shaped thought
-- **PROVISIONAL:** The company detects and records increasingly reliable inner-language signals.
-- **CANON:** This is a different cognitive target and use case from the music device.
+### 2032–2038 — deliberate silent articulation
+- **CANON:** The first memory interface detects trained person-specific speech-motor activity around the face, jaw, and throat rather than passively reading arbitrary thought.
+- **PROVISIONAL:** AI reconstructs likely wording and meaning, displays uncertainty, and requires confirmation before persistence.
+- **CANON:** This is a different cognitive target and initial signal route from the music device.
 
-### 2036–2042 — autobiographical memory
-- **PROVISIONAL:** Thoughts are stored, contextualized, and retrieved through AI.
+### 2036–2042 — autobiographical memory and move upstream
+- **PROVISIONAL:** Confirmed memories are stored, contextualized, and retrieved through AI.
 - **PROVISIONAL:** Medical and accessibility uses establish genuine value.
+- **CANON:** Later generations move from peripheral silent articulation toward implanted attempted-speech and speech-planning detection.
 
 ### 2040–2045 — latent semantic sharing
 - **CANON:** Meaning is represented in high-dimensional machine-native semantic space.

@@ -10,6 +10,8 @@ It maps thoughts, memories, intentions, images, context, and linguistic expressi
 
 Natural languages become input and output interfaces.
 
+The semantic space is an artificial learned model, not the brain's native language and not a literal complete storage of meaning.
+
 Unaided humans cannot inspect the underlying representation directly.
 
 ## Cross-language translation
@@ -58,13 +60,14 @@ It can make every thought travel through the same machine-defined geometry befor
 ## Development path
 
 1. embeddings and semantic search over public data;
-2. personal memory retrieval;
-3. cross-language autobiographical representation;
-4. shared relational memory;
-5. negotiated links between personal spaces;
-6. common latent substrate for institutions and communication;
-7. anticipatory completion inside the cognitive loop;
-8. noospheric sensitivity and phase transition.
+2. AI reconstruction of deliberately silent-articulated memories;
+3. personal memory retrieval;
+4. cross-language autobiographical representation;
+5. shared relational memory;
+6. negotiated links between personal spaces;
+7. common latent substrate for institutions and communication;
+8. anticipatory completion inside the cognitive loop;
+9. noospheric sensitivity and phase transition.
 
 ## Hard-SF cautions
 

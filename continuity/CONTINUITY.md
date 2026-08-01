@@ -23,8 +23,8 @@
 | before 2026 | real-world computing, networks, AI, semantic search | no invented mature neural or memory tech |
 | 2026–2028 | real/near-term neural prototypes | limited signal extraction only |
 | 2028–2033 | P's personal music device | private, ambiguous, visible, closed-loop |
-| 2032–2038 | inner-language extraction | distinct cognitive target from music |
-| 2036–2042 | persistent autobiographical memory | AI retrieval, error, governance |
+| 2032–2038 | deliberate silent-articulation capture | speech-motor input; explicit confirmation; distinct from music |
+| 2036–2042 | persistent autobiographical memory and implanted speech planning | AI inference, retrieval, eroding commitment boundary |
 | 2040–2045 | latent semantic sharing | cross-language, machine-native geometry |
 | 2044–2048 | AI inside cognitive loop | convergence and noospheric coupling |
 

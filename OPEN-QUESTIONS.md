@@ -299,17 +299,19 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Can a society preserve untranslatable difference without romanticizing isolation, cruelty, or failed communication?
 - What does the counter-spell protect that cannot be stated as a slogan?
 
-## Inner-monologue capture
+## Silent articulation and memory capture
 
-- How much of inner speech can the first device capture, and at what error rate?
-- Does the user need calibration, deliberate subvocalization, or training?
-- How does it distinguish thought from imagined quotation, song, memory, rehearsal, and intrusive speech?
-- What happens to people without a strong verbal inner monologue?
-- Are nonverbal thinkers excluded, poorly represented, or eventually offered different capture modes?
-- Does the device preserve raw signals, interpreted text, confidence scores, or all three?
-- Can a user correct a stored thought without destroying the historical record?
-- What happens when the AI recalls a thought the user no longer endorses?
-- Does perfect retrieval strengthen or weaken ordinary biological memory?
+- What exact visible face, jaw, or throat hardware detects the first deliberate silent articulation?
+- How long does person-specific calibration take, and what training ritual makes the input feel like “thinking to the device” rather than mouthing words?
+- What error rate is acceptable for the first clinical product?
+- What combination of raw signal, reconstructed text, context, confidence, and correction history is preserved?
+- What explicit gesture or neural state initially means “store this,” and when is that boundary removed?
+- At what point does the system move from peripheral speech-motor signals to implanted attempted-speech or speech-planning detection?
+- How does it distinguish intended memory capture from quotation, rehearsal, sarcasm, compulsion, and immediately rejected thoughts?
+- What happens to people without a strong verbal inner life or usable speech-motor signals?
+- Can a user correct a stored interpretation without destroying the historical uncertainty?
+- What happens when the AI recalls an inference the user no longer endorses?
+- Does near-perfect retrieval strengthen or weaken ordinary biological memory?
 - Which institutions first demand access to the archive?
 
 ## Shared memory and couples

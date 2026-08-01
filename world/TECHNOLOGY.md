@@ -163,21 +163,29 @@ Important design questions:
 
 ## Concrete origin of the scalable memory layer
 
-After the personal music device, the separate memory project begins with recording neural patterns associated with the user's inner verbal stream.
+After the personal music device, the separate memory project begins with deliberate silent articulation rather than passive thought reading.
+
+Surface sensors around the face, jaw, and throat detect person-specific speech-motor activity. AI reconstructs likely wording and meaning from incomplete signals, context, and a personal model. Early users explicitly confirm what becomes a memory.
 
 Progression:
 
-1. thought capture;
-2. searchable autobiographical archive;
-3. conversational AI retrieval;
-4. anticipatory recall;
-5. social-context assistance;
-6. selective shared memory;
-7. continuous intimate sharing;
-8. integrated cognitive layer;
-9. shared semantic and noospheric coupling.
+1. deliberate silent articulation;
+2. AI reconstruction and confirmation;
+3. searchable autobiographical archive;
+4. conversational AI retrieval;
+5. implanted detection of attempted speech and speech planning;
+6. anticipatory recall and social-context assistance;
+7. selective and continuous shared memory;
+8. machine-native semantic alignment across people and languages;
+9. integrated cognitive layer;
+10. shared semantic and noospheric coupling.
 
-See `world/MEMORY-LAYER.md`.
+The decisive erosion is the removal of the user's original act of commitment: later versions record and interpret cognition before the person has consciously chosen to make it persistent.
+
+See:
+
+- `world/MEMORY-LAYER.md`
+- `research/NEURAL-MEMORY-INTERFACE.md`
 
 ## Captured thought is not the whole mind
 
@@ -195,11 +203,11 @@ P does not found the neural company; he acquires a major stake or control after 
 
 ## Late-era chain
 
-1. limited neural signal extraction;
+1. limited person-specific neural and physiological signal extraction;
 2. personal closed-loop music device;
-3. language-shaped thought detection;
-4. persistent autobiographical storage;
-5. AI-assisted retrieval;
+3. deliberate silent-articulation capture through speech-motor signals;
+4. AI reconstruction, confirmation, and persistent autobiographical storage;
+5. implanted attempted-speech and speech-planning detection;
 6. machine-native latent semantic representation;
 7. cross-language and interpersonal sharing;
 8. anticipatory AI participation in cognition;

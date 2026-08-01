@@ -129,8 +129,10 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Cognitive memory layer
 
-- **CANON:** The memory system's first concrete form captures the user's inner monologue: the language-shaped surface of conscious thought. It follows, but is distinct from, P's earlier music device.
-- **CANON:** Captured thoughts are stored as a searchable autobiographical archive and retrieved through an AI assistant.
+- **CANON:** The memory system's first concrete form does not passively read arbitrary thought. Users deliberately articulate inward, producing person-specific speech-motor signals that a wearable detects without audible speech.
+- **CANON:** AI reconstructs likely wording and meaning from incomplete silent-articulation signals, context, and a personal model. Early users confirm or correct what becomes a memory.
+- **CANON:** Captured and reconstructed thoughts are stored as a searchable autobiographical archive and retrieved through an AI assistant.
+- **CANON:** Later versions move upstream from peripheral articulation to attempted speech and speech planning, eventually removing the conscious act by which the user once chose to make a thought persistent.
 - **CANON:** Retrieval gradually becomes immediate and anticipatory enough to feel like a new cognitive faculty rather than an external database.
 - **CANON:** The mature system becomes a technological layer of the brain: culturally and developmentally integrated rather than merely worn as a tool.
 - **CANON:** The device does not capture the whole mind. It privileges narratable, explicit thought while underrepresenting embodied, emotional, spatial, musical, intuitive, contradictory, and pre-verbal cognition.
@@ -269,11 +271,12 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies P's own latent social-emotional processing.
 - **CANON:** The music device and memory device use related engineering methods but address different cognitive functions.
 - **CANON:** The music device is personal, transient, nonverbal, ambiguous, and not itself the source of the tragedy.
-- **CANON:** The memory system detects language-shaped thought, stores it, and enables AI-assisted retrieval.
+- **CANON:** The memory system begins with deliberate silent articulation and speech-motor sensing, then advances toward implanted speech-planning detection, storage, and AI-assisted retrieval.
 - **CANON:** The mature system represents meaning in a machine-native high-dimensional semantic space rather than in one human language.
 - **CANON:** Similar meanings may occupy nearby regions across natural languages; language becomes an input/output layer over an unaided-human-incomprehensible latent representation.
+- **CANON:** The latent representation is an artificial learned topology, not the brain's native language or a complete objective encoding of meaning.
 - **CANON:** The shared semantic geometry is not neutral. Its learned topology increasingly determines which differences remain legible.
-- **CANON:** The late-era arc may progress through signal extraction, music, inner-language detection, memory, retrieval, latent semantic sharing, and AI participation inside cognition.
+- **CANON:** The late-era arc progresses through signal extraction, music, deliberate silent articulation, reconstructed memory, implanted speech-planning detection, latent semantic sharing, and AI participation inside cognition.
 
 ## Formal devices and apparent magic
 

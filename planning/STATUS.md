@@ -28,7 +28,9 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 - pre-2026 technology must be real or conservative;
 - P acquires rather than founds the neural company;
 - music and memory devices remain distinct;
-- latent semantic space becomes the network's machine-native common language;
+- the memory system begins with deliberate silent articulation and AI reconstruction, not passive mind reading;
+- later implants move upstream into speech planning and erase the original act of choosing what becomes persistent;
+- latent semantic space is an artificial machine-native common language, not the brain's native code;
 - Book I includes deniable magic;
 - far-future humanity is Book II's apparent antagonist and Book III's attractor;
 - relationships and companions are structurally required;
@@ -46,6 +48,7 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 5. Research how the PGP work was discussed and visible to ordinary HIP attendees.
 6. Draft one direct IRC-log chapter.
 7. Draft one late-era scene using the visible music device and motif grammar.
-8. Define three to five recurring examples that make convergence legible without exposition.
-9. Research the legal, financial, and technical mechanics of the autonomous production entity.
-10. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.
+8. Draft the first silent-articulation memory trial, including uncertainty and explicit confirmation.
+9. Define three to five recurring examples that make convergence legible without exposition.
+10. Research the legal, financial, and technical mechanics of the autonomous production entity.
+11. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.

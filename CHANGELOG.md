@@ -1,6 +1,18 @@
 # Changelog
 
 
+## 2026-08-01 — Subvocal pathway to the memory layer
+
+- Added `research/NEURAL-MEMORY-INTERFACE.md` as the scientific basis for the plot device.
+- The first memory product no longer passively captures a free inner monologue from brainwaves.
+- It begins with trained, deliberate silent articulation detected through person-specific face, jaw, and throat speech-motor signals.
+- AI reconstructs likely wording and meaning from incomplete signals and context; early users confirm what becomes persistent.
+- Later generations move upstream through attempted speech and speech planning, eventually removing the conscious act that once meant “store this.”
+- The system becomes dangerous because useful AI inference acquires the authority of memory, not because sensors achieve perfect mind reading.
+- The machine-native latent semantic space remains an artificial learned topology, not the brain's natural language.
+- The music device remains a separate central/physiological social-emotional instrument and is not made responsible for the tragedy.
+
+
 ## 2026-08-01 — HIP'97, PGP, and crypto-anarchist lineage
 
 - Added a focused design note on crypto-anarchism and irreversible publication.

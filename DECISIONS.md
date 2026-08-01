@@ -154,12 +154,19 @@ long enough to produce genuinely different futures.
 
 ### 2026-08-01 — Inner-monologue capture as technological origin
 
-**Status:** SUPERSEDED IN PART  
+**Status:** SUPERSEDED  
 **Decision:** Begin the scalable memory system with capture, storage, and AI retrieval of the user's language-shaped inner monologue. P's personal music device now precedes it and targets a different cognitive function.  
 **Reason:** It offers a simple, desirable first product and a credible path from external
 memory aid to integrated cognitive layer.  
 **Consequences:** The system initially captures only part of cognition and gradually grants
 that part disproportionate authority.
+
+### 2026-08-01 — Deliberate silent articulation as first memory input
+
+**Status:** CANON  
+**Decision:** The first practical memory interface uses trained, deliberate silent articulation detected through person-specific face, jaw, and throat speech-motor signals, optionally supplemented by neural, physiological, and contextual input. AI reconstructs likely wording and meaning, and early users confirm what becomes persistent. Later generations move upstream into attempted speech and speech planning.  
+**Reason:** This is more plausible than passive consumer brainwave mind reading and creates a clear agency boundary: at first, a thought becomes a record only when the user intentionally directs it to the device.  
+**Consequences:** Each later usability improvement removes part of that commitment. The tragedy can emerge from AI inference becoming trusted memory rather than from impossible sensor accuracy. The semantic latent space remains an artificial interpretive layer, not the brain's native code.
 
 ### 2026-08-01 — Shared continuous memory as emotional core
 
@@ -334,7 +341,7 @@ recognition becomes possible.
 ### 2026-08-01 — Late era owns the complete neural-technology arc
 
 **Status:** CANON  
-**Decision:** Place the music device, inner-language extraction, memory storage, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.  
+**Decision:** Place the music device, deliberate silent-articulation capture, reconstructed memory, implanted speech-planning detection, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.  
 **Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.  
 **Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown.
 
@@ -386,4 +393,3 @@ recognition becomes possible.
 **Decision:** P witnesses the PGP 5.0i international-release effort at HIP'97 from outside its inner circle. He recognizes the immediate structural move—using printed source, distributed reconstruction, and replication to make containment impractical—but does not predict its later descendants. Crypto-anarchism, cypherpunk culture, Satoshi's unresolved absence, smart contracts, and discarded keys may recur as a minor lineage that P only understands retrospectively.  
 **Reason:** The current was historically present in P's hacker-adjacent world and directly rhymes with irreversible publication, persistent pseudonymous identity, creator absence, and the final autonomous production agency. P's limited understanding protects him from becoming retrospectively omniscient.  
 **Consequences:** HIP'97 should dramatize community and a widely admired action rather than make P a cryptographer or prophet. Book II can trace the lineage as possible conspiracy evidence. Book III can recognize the noospheric form without declaring Bitcoin or PGP to be deliberate spells. Cryptocurrency markets and ideology remain peripheral.
-

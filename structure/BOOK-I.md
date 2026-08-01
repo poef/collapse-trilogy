@@ -29,8 +29,9 @@ P's ability to see direction inside unstable detail gives him belonging, technic
 
 - P acquires a major stake in an existing neural-interface company.
 - The visible music device gives conscious access to his own latent social-emotional processing.
-- Language-shaped thought extraction becomes a separate product direction.
-- Persistent storage and AI retrieval create autobiographical memory.
+- A separate product uses deliberate silent articulation and speech-motor sensing to preserve intentionally directed thoughts.
+- AI reconstruction, explicit confirmation, persistent storage, and retrieval create autobiographical memory.
+- Later implants move upstream into attempted speech and speech planning, removing the original act of choosing what becomes a record.
 - Meaning is translated into a machine-native high-dimensional latent space.
 - Shared memory, cross-language translation, and anticipatory AI become ordinary and genuinely beneficial.
 - AI enters the cognitive loop before unfinished thought fully forms.

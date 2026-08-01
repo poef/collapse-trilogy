@@ -108,17 +108,30 @@ emulation.
 
 The exact vulnerability may remain fictional.
 
-## Priority: inner speech and cognitive prostheses
+## Plot-device baseline established: neural and subvocal memory interface
 
-Separate established science from extrapolation:
+The initial plausibility question has been resolved well enough for outlining.
 
-- neural correlates of inner speech;
-- individual variation and absence of verbal inner monologue;
-- decoding attempted speech versus imagined speech;
-- autobiographical memory;
-- cognitive offloading;
+Use the progression documented in `research/NEURAL-MEMORY-INTERFACE.md`:
+
+- deliberate silent articulation through person-specific face and neck speech-motor signals;
+- AI reconstruction, visible uncertainty, and explicit confirmation;
+- persistent autobiographical storage and retrieval;
+- later implanted detection of attempted speech and speech planning;
+- eventual alignment of broader states with an artificial semantic space;
+- anticipatory AI participation inside cognition.
+
+Do not depict the first product as passively decoding arbitrary concepts from consumer EEG. Do not describe model vectors as the brain's native language.
+
+Further research is only necessary when drafting requires concrete answers about:
+
+- exact hardware and sensor placement;
+- clinical trial populations;
+- calibration and error rates;
+- autobiographical memory and cognitive offloading;
 - transactive memory in couples;
-- neuroplasticity under long-term prosthetic use.
+- neuroplasticity under long-term prosthetic use;
+- legal treatment of AI-inferred memories.
 
 Avoid simplistic hemispheric claims.
 

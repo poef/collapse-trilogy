@@ -62,15 +62,18 @@ Shared engineering:
 - long-term adaptation;
 - making inaccessible cognition consciously usable.
 
-Different cognitive target:
+Different cognitive target and initial signal route:
 
 | Music device | Memory system |
 |---|---|
-| latent social-emotional timing | language-shaped thought |
-| transient perception | persistent record |
+| central and physiological social-emotional timing | initially peripheral speech-motor activity |
+| P's latent relational awareness | deliberately directed silent language |
+| transient perception | persistent interpreted record |
 | private motif grammar | scalable semantic representation |
-| ambiguity preserved | meaning increasingly interpreted |
-| instrument | infrastructure |
+| ambiguity preserved | ambiguity increasingly treated as error |
+| instrument | archive, then infrastructure |
+
+The memory system only later moves upstream into attempted speech, speech planning, and broader neural alignment. Its early plausibility does not depend on passively decoding concepts from brainwaves.
 
 ## Why it is not the tragedy
 

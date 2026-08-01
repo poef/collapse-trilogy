@@ -121,7 +121,7 @@ A distinctive sensor and resonator system translates P's own latent social-emoti
 
 ## 13. Late era — Neural laboratory and clinical trial — 2034
 
-A separate research team detects language-shaped internal signals from users rehearsing or silently forming words. The first use is modest: preserving thoughts for people whose speech is intermittent or deteriorating. P insists that this is not the music system; it captures a different process and creates a record. **[NEW: trial population and exact capability]**
+A separate research team fits users with a personalized face-and-neck interface that detects deliberate silent articulation through speech-motor activity. The first use is modest: people with intermittent or deteriorating speech intentionally “tell themselves” a sentence they do not want to lose. AI reconstructs the incomplete signal, shows its confidence, and asks for confirmation before storing it. P insists that this is not the music system: it captures a directed linguistic act and creates a persistent interpreted record. **[NEW: trial population, hardware, and error rate]**
 
 - **Book role:** Starts the memory technology with a compelling human need.
 - **Strand role:** Moves from transient private awareness to persistent language-shaped data.
@@ -129,7 +129,7 @@ A separate research team detects language-shaped internal signals from users reh
 
 ## 14. Late era — Multilingual memory service — 2037
 
-The company stops storing only transcribed words and builds a high-dimensional semantic representation connecting memories, images, contexts, and intentions across languages. Users retrieve experiences through partial cues, even when the original thought occurred in another language. The internal representation is powerful and entirely unintelligible without AI mediation.
+The company stops treating the confirmed reconstruction as only a transcript. It maps silent-articulated memories, sensory context, images, corrections, and intentions into a high-dimensional semantic representation across languages. Users retrieve experiences through partial cues even when the original thought occurred in another language. The internal representation is powerful and entirely unintelligible without AI mediation; it is a learned model of meaning, not a discovered language of the brain.
 
 - **Book role:** Introduces the network's real universal language through useful technology.
 - **Strand role:** Makes memory portable, searchable, and increasingly scalable.
@@ -153,7 +153,7 @@ A sequence of Lives and Signals shows the system becoming ordinary: children rec
 
 ## 17. Late era — Global semantic network — 2046
 
-AI retrieval becomes anticipatory. It supplies context, likely intention, and social meaning before users have finished forming thoughts. A dispute among several institutions resolves into a shared synthesis so quickly that nobody can reconstruct the incompatible positions that existed minutes earlier. P calls it the system's greatest achievement while Amira asks what was lost. **[NEW: exact dispute]**
+Implanted systems now detect attempted speech and speech planning before users complete the silent articulation that once marked a deliberate memory. AI retrieval becomes anticipatory, supplying context, likely intention, and social meaning while thoughts are still forming. A dispute among several institutions resolves into a shared synthesis so quickly that nobody can reconstruct the incompatible positions that existed minutes earlier. P calls it the system's greatest achievement while Amira asks when the participants actually chose what the network remembers them as meaning. **[NEW: exact dispute]**
 
 - **Book role:** Shows the threshold where assistance enters the cognitive loop.
 - **Strand role:** Connection becomes an active participant in thought.
