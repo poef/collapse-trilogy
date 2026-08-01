@@ -26,3 +26,5 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | attractor | broad noospheric form shared by many possible physical futures | scientific / later theory | Book III | CANON MODEL |
 | crystallized past | the irreversible sequence of physical survivors after alternatives collapse | scientific / narrator | Book III | CANON MODEL |
 | noospheric wizard | person who understands how meaning, participation, and commitment bias collapse | private / late | Book III | PROVISIONAL TERM |
+
+| orphaned production entity | planning term for the autonomous AI agency that owns the adaptation rights and treasury after P discards the keys | journalists / planning | 2048 epilogue | CANON CONCEPT |

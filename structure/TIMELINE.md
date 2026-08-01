@@ -91,6 +91,7 @@ Dates remain provisional unless marked canon.
 - **BOOK I END:** responsibility accepted.
 - **BOOK II:** attempts at control fail; far-future humanity appears to be the antagonist.
 - **BOOK III:** future humanity is reinterpreted as attractor; the novel and film become counter-pattern.
-- **CANON:** P destroys operational spellweaving knowledge and removes himself as authority.
-- **PROVISIONAL:** P disappears.
-- **CANON:** No outcome epilogue follows.
+- **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
+- **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.
+- **CANON:** P has destroyed the administrative keys and disappeared.
+- **CANON:** The epilogue reveals no completed film or outcome.

@@ -35,18 +35,29 @@ The early era reveals the moral turn by which P stopped trying to belong and cho
 - Timing, plurality, inclusion, and exact incarnation remain open.
 - P discovers that the 2026 novel already carries a divergent counter-pattern.
 - The absurdity of finding his answer in an obscure science-fiction book should be acknowledged dryly.
-- He buys the adaptation rights, commits his wealth, and creates a production structure full of incompatible instructions and interpretations.
-- He destroys every operational spellweaving model and removes himself as canonical authority.
+- He destroys every operational spellweaving model, backup, and recoverable calibration trace.
+- He buys the adaptation rights and commits his remaining wealth, creating an apparent ending in which the reader assumes he will personally turn the book into a stronger spell.
+- A short documentary epilogue reveals that the rights and treasury instead belong to an economically autonomous AI production entity commissioned to generate one or more incompatible adaptations.
+- P has destroyed the administrative keys, removed himself as canonical authority, and disappeared.
 
-## Ending
+## Apparent ending
 
-P disappears after making the intervention irreversible.
+The principal narrative ends with P destroying the targeting knowledge and buying the adaptation rights. The reader can reasonably assume he intends to direct or organize a more potent version of the novel's spell through film.
+
+## Epilogue
+
+A newspaper or entertainment-trade investigation, published after P has been missing for months, asks who is actually making the film. It discovers an agency with no employees, no conventional board, no human beneficiary, and no surviving administrative key. An autonomous AI entity owns the rights and treasury, incorporates temporary production companies, hires people, and commissions multiple mutually incompatible treatments.
+
+The tone begins as industry absurdity and becomes quietly unsettling. The entity does nothing overtly sinister. It simply continues.
 
 Do not show:
 
-- whether the film is completed;
+- whether any film is completed;
 - whether the future changes;
 - a later happy or ruined society;
-- confirmation that P saved or sabotaged humanity.
+- confirmation that P saved or sabotaged humanity;
+- an explicit declaration that the entity is a new AI apocalypse.
 
-The book ends with the spell released, the targeting knowledge destroyed, and the reader holding broad knowledge that no surviving in-world character possesses in usable form.
+The final factual beat may be administratively banal: while the article was being prepared, the agency commissioned another adaptation.
+
+The trilogy ends with the spell released, the targeting knowledge destroyed, P absent, and a wealthy autonomous pattern-maker continuing an objective no human can revoke.

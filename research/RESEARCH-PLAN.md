@@ -211,3 +211,18 @@ Research and distinguish:
 - the limits of claiming that a vector “stores meaning.”
 
 The fictional mature system may extend these ideas without misrepresenting current technology as complete mind representation.
+
+## Priority: autonomous economic agents and film rights
+
+Research enough to make the epilogue administratively convincing without turning it into a blockchain lecture:
+
+- smart contracts and the limits of autonomous on-chain execution;
+- off-chain AI agents, oracles, custody, and transaction initiation;
+- DAOs, foundations, trusts, corporations, and other legal wrappers able to own intellectual property;
+- succession, beneficial ownership, taxation, sanctions, bankruptcy, and rights enforcement;
+- film option and adaptation-rights contracts;
+- escrow, milestone payments, completion bonds, guild rules, and production finance;
+- how an autonomous entity could commission several incompatible adaptations without one human controller;
+- which technical and legal safeguards P must deliberately destroy or make irrevocable.
+
+The final mechanism should be plausible for 2048, but the article should focus on the humanly legible mystery: the agency has money, rights, lawyers, and active productions, yet nobody is in charge.

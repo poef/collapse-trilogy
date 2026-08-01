@@ -283,10 +283,12 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Far-future humanity is presented at the end of Book II as the apparent antagonist.
 - **CANON:** Book III reinterprets it as a powerful noospheric attractor rather than a conventional centralized enemy.
 - **CANON:** Its broad emergence may be unavoidable while its exact incarnation, timing, plurality, inclusion, and violence remain malleable.
-- **PROVISIONAL:** P buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to production.
-- **PROVISIONAL:** He leaves internally inconsistent creative instructions so that no canonical adaptation or single intended meaning can dominate.
+- **CANON:** P buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
+- **CANON:** The main narrative appears to end with that purchase, leaving the reader to assume P will personally attempt a stronger spell through film.
 - **CANON:** P destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
 - **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
-- **CANON:** P removes himself as authoritative interpreter and loses the ability to revise, explain, reclaim, or verify the result.
-- **PROVISIONAL:** He disappears at the end; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
-- **CANON:** There is no post-sacrifice epilogue confirming whether the intervention worked.
+- **CANON:** An epilogue in the form of a newspaper or trade-press investigation reveals that P created an economically autonomous AI production entity with its own treasury, adaptation rights, and an irreversible mandate to commission one or more incompatible versions of the work.
+- **CANON:** The production entity has no living human controller, beneficiary, administrative key, or authoritative interpretation capable of terminating or settling its mandate.
+- **CANON:** P discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
+- **CANON:** The epilogue reveals only the mechanism continuing the intervention. It never confirms whether a film is completed, whether the spell works, or what humanity becomes.
+- **CANON:** The autonomous entity carries a quiet final irony: in trying to prevent one AI-mediated collapse, P may have created the seed of a more conventional autonomous-agent catastrophe.

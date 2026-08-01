@@ -2,7 +2,7 @@
 
 ## Current phase
 
-Rebuilding the trilogy outline around corrected era boundaries, personal relationships, historically plausible technology, and the final sacrifice.
+Rebuilding the trilogy outline around corrected era boundaries, personal relationships, historically plausible technology, the final sacrifice, and the autonomous-production epilogue.
 
 ## Current structural spine
 
@@ -16,7 +16,7 @@ P's early belonging fractures, his middle-era conspiracy archive expands, and hi
 
 ### Book III — Surrender
 
-The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural acquisition; the far future becomes an attractor; P activates the novel through film, destroys targeted spellweaving knowledge, and disappears.
+The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural acquisition; the far future becomes an attractor; P activates the novel through film, destroys targeted spellweaving knowledge, and leaves an autonomous production entity running after he disappears.
 
 ## Established corrections
 
@@ -32,9 +32,10 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 - Book I includes deniable magic;
 - far-future humanity is Book II's apparent antagonist and Book III's attractor;
 - relationships and companions are structurally required;
-- final dissemination uses adaptation rights and contradictory production notes;
+- the main narrative appears to end with the adaptation-rights purchase;
 - operational noosphere theory is destroyed;
-- no epilogue reveals the result.
+- a newspaper/trade epilogue reveals an autonomous production entity with no living controller or override key;
+- the epilogue reveals the mechanism but not the result.
 
 ## Most urgent next work
 
@@ -45,4 +46,5 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 5. Draft one direct IRC-log chapter.
 6. Draft one late-era scene using the visible music device and motif grammar.
 7. Define three to five recurring examples that make convergence legible without exposition.
-8. Decide the exact mechanics of destroying P's operational knowledge and self-continuity.
+8. Research the legal, financial, and technical mechanics of the autonomous production entity.
+9. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.

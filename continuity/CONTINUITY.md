@@ -43,6 +43,6 @@
 
 - P destroys usable targeting theory.
 - P cannot remain canonical interpreter.
-- No later epilogue confirms success or failure.
+- The epilogue may reveal the autonomous continuation mechanism, but it must not confirm success, failure, a completed film, or the resulting future.
 - The film is not shown completed.
 - Readers know broad principles but not operational recipes.

@@ -485,13 +485,18 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which political disagreement is resolved so successfully that the missing conflict becomes frightening?
 - How much explicit explanation remains necessary after these examples?
 
-### Final book and sacrifice
+### Final book, sacrifice, and epilogue
 
 - How funny or absurd should P's discovery of the obscure novel feel?
-- Who helps him secure the adaptation rights and production structure?
-- What contradictory instructions are given to director, writer, composer, cast, and financiers?
-- How does P ensure no single set of notes becomes canonical?
+- Who helps him secure the adaptation rights before learning that no human will control production?
 - What exact operational material must be destroyed?
 - Must P erase parts of his augmented memory to prevent reconstruction?
-- What physical or social form does his disappearance take?
-- What is the final image before the book stops?
+- What does the main narrative show before it appears to end with the rights purchase?
+- What legal and technical structure lets the autonomous entity own rights, hold wealth, and hire people?
+- Does it commission several films immediately or begin with competing scripts and treatments?
+- How are mutually incompatible briefs generated without embedding P's noospheric theory?
+- Which journalist, publication, and industry mystery frame the epilogue?
+- What evidence proves there is no board, beneficiary, override key, or living controller?
+- What physical or social form does P's disappearance take?
+- What banal final transaction or commission supplies the last line?
+- How strongly should the text imply a new autonomous-agent danger without naming it?

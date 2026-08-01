@@ -14,7 +14,7 @@ P tries to redirect what he created. Each era shows him attempting to preserve, 
 
 ### Book III — Surrender / The Pattern beneath Reality
 
-P learns that the apparent enemy is a strong noospheric attractor rather than a conventional plotter. The future cannot simply be erased, but its incarnation may still be delayed or changed. He uses the already-existing novel and its film adaptation as a counter-pattern, destroys the operational theory, removes himself as authority, and disappears without learning the outcome.
+P learns that the apparent enemy is a strong noospheric attractor rather than a conventional plotter. The future cannot simply be erased, but its incarnation may still be delayed or changed. He destroys the operational theory and appears to end his intervention by buying the novel's film rights. A documentary epilogue reveals that he instead placed the rights and his wealth under an autonomous AI production entity, discarded the keys, removed himself as authority, and disappeared without learning the outcome.
 
 ## Era boundaries
 

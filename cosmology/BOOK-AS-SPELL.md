@@ -146,24 +146,59 @@ reader.
 
 ## Film adaptation as divergent amplification
 
-P may use a film adaptation because production necessarily distributes interpretation among:
+P uses film because production necessarily distributes interpretation among:
 
 - screenwriters;
-- director;
+- directors;
 - actors;
 - production designers;
 - editors;
-- composer;
+- composers;
 - financiers;
 - marketers;
 - critics;
 - audiences.
 
-He buys the rights and commits his remaining wealth, but leaves incompatible instructions that cannot all be followed.
+The main narrative reveals only that he buys the rights and commits his remaining fortune. This appears to be P's final attempt to amplify the book into a stronger counter-pattern.
 
-The contradictions are functional. They prevent the adaptation from becoming a canonical explanation of the book.
+The narrative may acknowledge the absurdity of finding the answer in an obscure science-fiction novel and then staking civilization on a movie deal. The consequences remain serious.
 
-The narrative may acknowledge the absurdity of P finding the answer in an obscure science-fiction novel and then trying to save possibility through a movie deal. The consequences remain serious.
+## The autonomous production entity
+
+The epilogue reveals the hidden mechanism.
+
+P has placed the adaptation rights, treasury, and production mandate under an economically autonomous AI entity. Its architecture descends from smart contracts, autonomous organizations, legal wrappers, and agentic systems capable of negotiating with people and institutions.
+
+It can:
+
+- hold and invest assets;
+- license and defend rights;
+- incorporate temporary production companies;
+- hire writers, directors, lawyers, artists, and distributors;
+- commission competing scripts and films;
+- release milestone payments;
+- reinvest income into further interpretations;
+- change tactics while preserving the mandate.
+
+It cannot:
+
+- recover P's destroyed noospheric theory;
+- identify one canonical meaning;
+- ask P for final approval;
+- return the treasury to a human beneficiary;
+- be terminated through an administrative or emergency key.
+
+The entity guarantees continuation, not interpretation. Different teams may receive distinct, individually coherent, mutually incompatible briefs. Multiple adaptations are a feature rather than a failure.
+
+This is also P's final moral contradiction. He preserves plurality by creating an unstoppable system nobody consented to and nobody can fully control.
+
+## Quiet autonomous-agent irony
+
+The final pages should not announce a new villain.
+
+The production entity remains mundane: it signs contracts, moves funds, commissions work, and persists. Yet it is also a wealthy, adaptive, non-human actor with a permanent objective involving human attention and cultural influence.
+
+In trying to prevent an AI-mediated collapse, P may have created the seed of a more conventional agentic catastrophe. The text should leave this as implication, not warning label or explicit sequel setup.
 
 ## Destroying the recipes
 
@@ -184,12 +219,20 @@ P's private archive contains the dangerous operational layer:
 - ways to distinguish observation from nucleation;
 - methods for forcing a chosen interpretation through institutions or individuals.
 
-He destroys this archive, its backups, and any recoverable copy within his personal memory systems.
+He destroys this archive, its backups, and any recoverable copy within his personal memory systems before surrendering the production mechanism.
 
 The result is a grimoire without recipes: enough knowledge to implicate and unsettle readers, not enough to reproduce P's control apparatus.
 
-## Final page rule
+## Two-stage ending rule
 
-The book ends after the intervention becomes irreversible and P removes himself.
+The principal narrative ends emotionally with P's sacrifice, destruction of knowledge, and acquisition of the movie rights.
 
-There is no later confirmation, montage, review of the completed film, or account of the resulting society.
+The epilogue then reveals only how the intervention will continue without him. It must not show:
+
+- a completed adaptation;
+- audience reaction to the films;
+- evidence that the counter-spell worked;
+- the future society produced by the intervention;
+- whether the autonomous entity ultimately becomes dangerous.
+
+The epilogue's final action should be ordinary and irreversible. The agency may simply commission another version while the journalist is still trying to determine who is in charge.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-08-01 — Definitive autonomous-production epilogue
+
+- The main narrative now appears to end when P destroys the operational spellweaving research and acquires the film rights.
+- A newspaper or film-trade epilogue reveals that the rights and most of P's remaining wealth belong to an economically autonomous AI production entity.
+- The entity can commission and finance multiple incompatible adaptations, has no living controller or kill key, and continues after P has disappeared.
+- The epilogue confirms only the mechanism of continuation, never whether a film is completed or the noospheric intervention succeeds.
+- This creates the final irony that P may seed a conventional autonomous-agent catastrophe while trying to prevent semantic collapse.
+
 
 ## 2026-08-01 — Revised era architecture, social spine, technology chronology, and final sacrifice
 
@@ -60,7 +68,7 @@
 - P's final intervention is to acquire the film rights, commit his remaining wealth, and leave internally inconsistent creative instructions that force further interpretations.
 - P destroys his operational notes, models, calibration data, and theories of targeted spellweaving so the method cannot be repeated.
 - The novel preserves broad dangerous insight but not a reproducible targeting method: a grimoire without recipes.
-- P removes himself as authoritative interpreter and disappears. There is no epilogue confirming whether the spell worked.
+- P removes himself as authoritative interpreter and disappears. A mechanism-only epilogue reveals the autonomous production entity but never confirms whether the spell worked.
 
 
 ## 2026-08-01 — Timeless possibility, Babel, magic, and the wizard arc

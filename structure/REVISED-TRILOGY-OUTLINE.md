@@ -439,18 +439,26 @@ P finally reads the 2026 novel. It is wrong about facts, embarrassing in places,
 - **Strand role:** P finds a counter-pattern already embedded in history.
 - **Trilogy role:** Makes the physical novel part of its own spell.
 
-## 17. Late era — Rights negotiations and film-production trust — 2048
+## 17. Late era — P's archive — 2048
 
-P buys the adaptation rights and commits his remaining fortune to an irrevocable production structure. Separate writers, directors, designers, composers, actors, and financiers receive notes that are individually persuasive and mutually incompatible. Nadia is charged with preserving contradiction, not P's intent. The film may never be made exactly as anyone imagines, which is part of the design. **[NEW legal and production mechanism]**
+P destroys the operational theory: notebooks, models, audience maps, thresholds, calibration data, failed experiments, backups, and the parts of his personal memory system from which the method could be reconstructed. Nadia understands enough to know what is being lost but not enough to reproduce it. P leaves the novel's broad cosmology intact while erasing every method for targeting a chosen outcome.
 
-- **Book role:** Turns metafiction into concrete action and sacrifice.
-- **Strand role:** P amplifies the pattern while surrendering authorship.
-- **Trilogy role:** Creates convergence at the level of shared story and divergence at the level of incarnation.
+- **Book role:** Completes the sacrifice of secret knowledge before P launches the final intervention.
+- **Strand role:** P gives up the power that made him a genuine wizard.
+- **Trilogy role:** Leaves the reader with a grimoire without recipes.
 
-## 18. Late era — P's archive and an undisclosed final location — 2048
+## 18. Late era — Film-rights negotiations — 2048
 
-P destroys the operational theory: notebooks, models, audience maps, thresholds, calibration data, failed experiments, backups, and the parts of his personal memory system from which the method could be reconstructed. He leaves only the contradictory novel and production notes. Then he removes himself as canonical source and disappears. The narrative stops before anyone can determine whether the spell worked, whether the film is completed, or what humanity becomes.
+P acquires the adaptation rights to the obscure novel and commits nearly all of his remaining fortune. He speaks vaguely about production, contradictory interpretations, and the inability of one medium to settle another. The principal narrative ends before the machinery is explained. The reader may assume P intends to oversee a more powerful film spell himself. **[NEW exact rights negotiation and apparent final image]**
 
-- **Book role:** Supplies the tragic climax and ends without a verdict.
-- **Strand role:** P collapses his own remaining possibilities so others may retain theirs.
-- **Trilogy role:** Leaves readers with the secret's broad shape but no recipe—and makes their incompatible interpretations the only continuation.
+- **Book role:** Provides an emotionally complete apparent ending centred on P's final decision.
+- **Strand role:** P appears to replace targeted theory with an artistic intervention.
+- **Trilogy role:** Brings the physical book, the book inside the story, and its future adaptation into one circular pattern.
+
+## Epilogue — International film trade / financial newspaper — several months later
+
+An investigative article asks who is making the film and why several respected writers and production companies claim to possess incompatible commissions. P, still known publicly as the financial wizard, has been missing for months. The reporter discovers that the rights and treasury belong to an AI-controlled legal entity with no staff, board, beneficiary, or surviving administrative key. It incorporates temporary companies, hires lawyers and artists, releases milestone payments, and may be commissioning several adaptations at once. P discarded the keys before disappearing. While the article is being prepared, the agency commissions another version. **[NEW definitive epilogue mechanism; exact publication and contracts require research]**
+
+- **Book role:** Adds one final reversal without revealing whether the counter-spell succeeds.
+- **Strand role:** P has surrendered artistic control but imposed an irreversible process.
+- **Trilogy role:** Completes the ouroboros: a story about autonomous patterns ends by creating a non-human pattern-maker, quietly preserving the possibility of a more conventional AI catastrophe.

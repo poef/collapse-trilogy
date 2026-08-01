@@ -361,10 +361,17 @@ recognition becomes possible.
 
 ### 2026-08-01 — Film rights as final dissemination mechanism
 
-**Status:** PROVISIONAL  
-**Decision:** P buys the adaptation rights, commits his wealth, and leaves contradictory production notes before disappearing.  
+**Status:** CANON  
+**Decision:** P buys the adaptation rights and commits his remaining wealth to ensuring that the novel continues through one or more film adaptations. The main narrative appears to end with the purchase rather than with an explanation of the production mechanism.  
 **Reason:** Film multiplies interpretations through many collaborators and audiences, while the absurdity keeps the metafiction from becoming solemnly self-important.  
-**Consequences:** No completed film or resulting future is shown.
+**Consequences:** The apparent ending implies a more potent spell without showing a completed film or resulting future.
+
+### 2026-08-01 — Autonomous production-entity epilogue
+
+**Status:** CANON  
+**Decision:** A short newspaper or trade-press epilogue reveals that P placed the adaptation rights and most of his wealth under an economically autonomous AI entity. It can commission, finance, revise, and distribute multiple incompatible productions through legal entities and smart-contract-like mandates, but no living person retains the keys or authority to stop it. P has been missing for months.  
+**Reason:** This completes the book's circular form. P preserves interpretive divergence by creating an unstoppable pattern-maker, then removes himself. It is both his final surrender of authorship and one last repetition of his habit of building systems that constrain everyone else's future.  
+**Consequences:** The epilogue reveals mechanism rather than outcome. Its final AI-apocalypse implication remains a quiet irony, not a new antagonist or sequel hook announced by the text.
 
 ### 2026-08-01 — Destroy operational spellweaving knowledge
 

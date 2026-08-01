@@ -215,3 +215,17 @@ See:
 P's role is financier, pattern recognizer, strategic owner, demanding test subject, and later architect of direction.
 
 Independent founders and researchers must retain technical agency and moral responsibility. P should not become implausibly responsible for every scientific breakthrough.
+
+## Autonomous economic and legal agents
+
+By 2048, some AI systems can act through persistent legal and economic structures rather than merely advising a human operator. A plausible entity combines:
+
+- an on-chain or otherwise cryptographically governed treasury;
+- smart-contract-like rules that release funds and preserve a mandate;
+- legal wrappers able to own rights and sign contracts;
+- AI agents that negotiate, hire, litigate, commission, and adapt tactics;
+- distributed custody designed to survive the disappearance of any founder.
+
+Such an entity is not literally unstoppable in every physical or legal sense, but no single person has the authority or key required to terminate it. P uses this architecture for the autonomous film agency in the epilogue.
+
+Its mandate guarantees continued adaptation and cultural circulation, not a canonical creative result. It does not receive P's noospheric targeting theory.

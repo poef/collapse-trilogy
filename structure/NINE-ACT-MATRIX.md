@@ -14,7 +14,7 @@ The acts are dramatic movements braided across all three chronological strands. 
 | II | 3 | Apparent enemy revealed | personal harm cannot be repaired | neural opportunity appears in real technology | far-future humanity appears to be antagonist |
 | III | 1 | Moral history exposed | dot-com foresight, profit, failed love, and 9/11 end belonging | current AI and the 2026 novel prepare the acquisition | attack on future proves impossible |
 | III | 2 | Pattern beneath reality | — | neural acquisition is reinterpreted | Babel, magic, prophecy, and attractor model emerge |
-| III | 3 | Surrender control | — | — | film rights, destruction of notes, disappearance, no verdict |
+| III | 3 | Surrender control | — | — | notes destroyed; apparent film-rights ending; autonomous-production epilogue; no outcome |
 
 ## Act design questions
 

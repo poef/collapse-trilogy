@@ -56,4 +56,6 @@ At the end of each act:
 | Why is the music device different from the memory layer? | Book I late | Book III | private ambiguity versus standardized semantic infrastructure | OPEN |
 | Who is far-future humanity? | Book II ending | Book III | apparent antagonist becomes attractor | OPEN |
 | What knowledge does P destroy? | Book III | ending | operational targeting method, not broad cosmology | OPEN |
+| Who is actually making the film? | apparent Book III ending | epilogue | autonomous production entity with no human controller | CANON REVEAL |
 | Does the film spell work? | Book III ending | never confirmed | reader interpretation | DELIBERATELY UNRESOLVED |
+| Is the autonomous entity merely a production mechanism or another apocalypse seed? | epilogue | never confirmed | quiet final irony | DELIBERATELY UNRESOLVED |
