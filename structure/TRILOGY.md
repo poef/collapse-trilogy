@@ -16,6 +16,13 @@ P tries to redirect what he created. Each era shows him attempting to preserve, 
 
 P learns that the apparent enemy is a strong noospheric attractor rather than a conventional plotter. The future cannot simply be erased, but its incarnation may still be delayed or changed. He destroys the operational theory and appears to end his intervention by buying the novel's film rights. A documentary epilogue reveals that he instead placed the rights and his wealth under an autonomous AI production entity, discarded the keys, removed himself as authority, and disappeared without learning the outcome.
 
+
+The final movement also carries an understated messianic shape: dangerous knowledge, warning,
+divided companions, sacrifice, disappearance, a surviving text, and a posthumous institution.
+This is structural resonance rather than a chosen-one reveal. P's sacrifice proves commitment,
+not correctness, and the trilogy never decides whether he is using the inherited pattern or being
+recruited by it.
+
 ## Era boundaries
 
 | Strand | Dates | Book I | Book II | Book III |

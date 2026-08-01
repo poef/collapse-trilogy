@@ -40,6 +40,9 @@ The early era reveals the moral turn by which P stopped trying to belong and cho
 - He buys the adaptation rights and commits his remaining wealth, creating an apparent ending in which the reader assumes he will personally turn the book into a stronger spell.
 - A short documentary epilogue reveals that the rights and treasury instead belong to an economically autonomous AI production entity commissioned to generate one or more incompatible adaptations.
 - P has destroyed the administrative keys, removed himself as canonical authority, and disappeared.
+- The sequence carries a messianic undertow without naming it: hidden knowledge, warning, divided companions, sacrifice, disappearance, disputed instructions, and a posthumous mechanism acting in his name.
+- P must remain uncertain whether he is using an ancient human pattern, being used by it, or turning his guilt into a redemptive story.
+- His sacrifice demonstrates commitment but does not validate his judgment.
 
 ## Apparent ending
 

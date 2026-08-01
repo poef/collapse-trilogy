@@ -454,6 +454,7 @@ P destroys the operational theory: notebooks, models, audience maps, thresholds,
 - **Book role:** Completes the sacrifice of secret knowledge before P launches the final intervention.
 - **Strand role:** P gives up the power that made him a genuine wizard.
 - **Trilogy role:** Leaves the reader with a grimoire without recipes.
+- **Messianic undertow:** P destroys the secret doctrine before becoming unavailable to later followers; the action must remain equally legible as responsibility, self-erasure, and preparation for martyrdom.
 
 ## 18. Late era — Film-rights negotiations — 2048
 
@@ -470,3 +471,4 @@ An investigative article asks who is making the film and why several respected w
 - **Book role:** Adds one final reversal without revealing whether the counter-spell succeeds.
 - **Strand role:** P has surrendered artistic control but imposed an irreversible process.
 - **Trilogy role:** Completes the ouroboros: a story about autonomous patterns ends by creating a non-human pattern-maker, quietly preserving the possibility of a more conventional AI catastrophe.
+- **Messianic undertow:** The article occupies the space after an absent founder: contradictory instructions become disputed teachings and the agency continues his purpose without anyone able to ask what he meant. The article itself must not explain this analogy.

@@ -23,6 +23,9 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | What does reading the book do? | subtle formal clues | End | strengthens counter-pattern | PROVISIONAL |
 | Who wrote the book? | publication form / writer traces | End | distributed authorship | PROVISIONAL |
 | Is the narrator reliable? | Opening | End | sincere but knowledge-limited | OPEN |
+| Is P becoming a saviour, a martyr, a fraud, or merely an absent founder? | Book II–III | never singularly answered | structural messiah pattern with secular and noospheric readings | DELIBERATELY UNRESOLVED |
+| Does sacrifice make P's intervention true or only irreversible? | Book III | End | commitment is proven; correctness is not | DELIBERATELY UNRESOLVED |
+| Is the autonomous agency preserving his purpose or manufacturing a posthumous doctrine? | Epilogue | never confirmed | incompatible readings continue | DELIBERATELY UNRESOLVED |
 
 ## Promise audit
 

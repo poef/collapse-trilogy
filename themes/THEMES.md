@@ -170,3 +170,16 @@ liberation from authority and escape from accountability.
 
 See `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md`.
 
+## Messiah, sacrifice, and the absent creator
+
+P's final arc quietly repeats a culturally ancient form: dangerous knowledge, warning, divided
+companions, irreversible sacrifice, disappearance, a surviving text, and an institution acting in
+the absent founder's name.
+
+The pattern must not become a chosen-one story or a one-to-one Christian allegory. Its force lies
+in the uncertainty over whether P is deliberately using a powerful inherited form, being recruited
+by the noosphere into it, or converting guilt into redemption.
+
+Sacrifice proves commitment, not correctness.
+
+See `themes/MESSIAH-AND-SACRIFICE.md`.

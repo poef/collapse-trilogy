@@ -355,3 +355,23 @@ He gives up:
 If necessary, he destroys parts of his own augmented memory or cognitive continuity so he cannot reconstruct the method.
 
 He leaves a pattern others can reinterpret and destroys the machinery by which anyone could impose a chosen result.
+
+
+### Messianic ambiguity
+
+P must not understand himself as a chosen saviour.
+
+His final shape can nevertheless be read as messianic because he:
+
+- sees a danger others cannot yet perceive;
+- gathers a divided circle around the problem;
+- possesses dangerous knowledge;
+- accepts an irreversible sacrifice;
+- disappears;
+- leaves a text and contradictory instructions;
+- becomes more available to interpretation once he can no longer speak.
+
+He cannot know whether the sacrifice is demanded by the physics of the noosphere, made potent by
+humanity's inherited stories, or attractive because it converts his guilt into a redemptive role.
+
+His sacrifice proves that he is committed. It does not prove that he is right.

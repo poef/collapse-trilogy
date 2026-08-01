@@ -45,6 +45,7 @@ Use these labels throughout the repository:
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.
+- `themes/MESSIAH-AND-SACRIFICE.md` — the understated sacrificial pattern, its noospheric ambiguity, and the rule against explicit allegory.
 
 ## Current working title
 

@@ -299,3 +299,13 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** P discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
 - **CANON:** The epilogue reveals only the mechanism continuing the intervention. It never confirms whether a film is completed, whether the spell works, or what humanity becomes.
 - **CANON:** The autonomous entity carries a quiet final irony: in trying to prevent one AI-mediated collapse, P may have created the seed of a more conventional autonomous-agent catastrophe.
+
+## Messiah pattern and sacrificial undertow
+
+- **CANON:** P's final arc carries an understated messianic and sacrificial pattern, but he is not a divinely chosen figure and the trilogy is not a direct Christian allegory.
+- **CANON:** The pattern should work like a deep literary undertow: readers may recognize hidden knowledge, warning, followers, betrayal, sacrifice, disappearance, disputed teachings, and a posthumous institution without the narrative explicitly identifying the scheme.
+- **CANON:** P does not consciously announce or perform the role of Messiah. Other people, institutions, and later interpretations create much of the role around his absence.
+- **CANON:** The sacrifice proves irreversible commitment, not moral correctness. It must not absolve P or confirm that his diagnosis and intervention were right.
+- **CANON:** P cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
+- **CANON:** The autonomous production entity may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
+- **CANON:** Secular, psychological, technological, religious, and noospheric readings of the pattern must remain simultaneously available.

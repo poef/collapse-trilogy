@@ -122,3 +122,16 @@ When an idea is still generative:
 - Do not use fantasy vocabulary as explanation.
 - Let ordinary causation remain valid inside a magical event.
 - Avoid flattening distinct cultural traditions into one generic occult aesthetic.
+
+## Messianic-undertow rule
+
+Use the messiah and sacrifice pattern as structural resonance, not an allegorical puzzle.
+
+- Do not give P a chosen-one revelation.
+- Do not construct a checklist of Christian correspondences.
+- Do not let a character correctly explain the whole pattern.
+- Do not use sacrifice as evidence that P is morally right.
+- Let secular, psychological, technological, religious, and noospheric interpretations coexist.
+- Let other people turn P into prophet, martyr, fraud, or saviour after he can no longer correct them.
+- Prefer recurring human images and consequences to explicit religious vocabulary.
+- The pattern should deepen the story for readers who notice it and remain invisible as scaffolding to readers who do not.

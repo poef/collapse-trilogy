@@ -507,3 +507,15 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What physical or social form does P's disappearance take?
 - What banal final transaction or commission supplies the last line?
 - How strongly should the text imply a new autonomous-agent danger without naming it?
+
+### Messiah pattern and noospheric contamination
+
+- At what point does P notice the sacrificial shape forming around him, if he notices at all?
+- Does he distrust the pattern, exploit it, or only recognize it after committing himself?
+- What evidence could make him suspect that his theory of sacrifice is contaminated by inherited stories?
+- Which companion most strongly accuses him of converting guilt into a grand redemptive role?
+- What does P refuse to do because it would make the messianic parallel too convenient for him?
+- Which post-disappearance interpretations turn him into saviour, fraud, martyr, coward, or founder?
+- How can the epilogue show a posthumous institution without naming the church-like rhyme?
+- Which recurring images arise organically enough to support the pattern without creating a one-to-one allegory?
+- Does the title of a book, part, chapter, or in-world adaptation lightly point toward sacrifice without revealing the structure?

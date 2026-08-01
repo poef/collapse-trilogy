@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-08-01 — Understated messiah and sacrifice pattern
+
+- Added `themes/MESSIAH-AND-SACRIFICE.md` as the thematic reference for P's final arc.
+- P's hidden knowledge, warning, divided companions, irreversible sacrifice, disappearance, surviving text, contradictory instructions, and posthumous production entity now form a deliberate but unannounced messianic pattern.
+- The approach is structural rather than allegorical, closer to a biblical undertow than a one-to-one correspondence.
+- P is not chosen, does not identify himself as Messiah, and is not morally vindicated by sacrifice.
+- The noospheric theory remains contaminated by uncertainty: sacrifice may be intrinsically potent, culturally recruited through millennia of recognition, psychologically attractive to P, or all three.
+- The autonomous production agency may rhyme with a church or succession mechanism only at the authorial level; the epilogue remains a technical and financial investigation.
+- New reader promises preserve incompatible religious, secular, psychological, technological, and noospheric interpretations.
+
 
 ## 2026-08-01 — Subvocal pathway to the memory layer
 

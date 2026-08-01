@@ -238,6 +238,23 @@ Mass death is never an occult battery.
 Real atrocities remain products of human ideology, institutions, choices, and culpability.
 They must not be reframed as secret supernatural operations.
 
+
+### Sacrifice and cultural recognition
+
+Sacrifice may be unusually potent because it combines irreversible commitment with one of
+humanity's most heavily repeated meaning-patterns.
+
+The noospheric model cannot cleanly distinguish between:
+
+- sacrifice having intrinsic structural force;
+- observers and participants recognizing sacrifice and thereby giving it semantic weight;
+- a spellweaver selecting sacrifice because inherited stories have shaped the theory itself.
+
+This uncertainty applies directly to P. His final act may be necessary, culturally recruited,
+psychologically self-serving, or all three.
+
+Sacrifice never establishes moral truth. It only makes retreat and later revision impossible.
+
 ## Art and literature
 
 Most ritual narrows possibility.

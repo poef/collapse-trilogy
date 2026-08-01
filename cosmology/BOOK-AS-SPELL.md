@@ -223,6 +223,24 @@ He destroys this archive, its backups, and any recoverable copy within his perso
 
 The result is a grimoire without recipes: enough knowledge to implicate and unsettle readers, not enough to reproduce P's control apparatus.
 
+
+## Sacrificial pattern and contamination
+
+P's final method resembles an ancient sacrificial and messianic form: the bearer of dangerous
+knowledge removes himself, leaves a text, and permits a community or institution to continue the
+work without authoritative access to him.
+
+The noospheric model cannot establish whether this form is powerful because:
+
+- irreversible self-sacrifice has intrinsic structural force;
+- millennia of retelling have given the form exceptional semantic mass;
+- observers recognize the form and participate in it;
+- P's own theory has been shaped by the stories he studies.
+
+The book must not settle the distinction. The physical novel itself becomes part of the
+contamination by teaching readers to recognize the pattern while withholding the operational
+method.
+
 ## Two-stage ending rule
 
 The principal narrative ends emotionally with P's sacrifice, destruction of knowledge, and acquisition of the movie rights.

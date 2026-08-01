@@ -144,3 +144,30 @@ The fixed past may recur through images of:
 - memory records that claim to preserve what actually happened.
 
 The image should emphasize that preservation is also the death of alternatives.
+
+## Absent creator / missing body
+
+Forms:
+
+- Satoshi's unresolved identity and dormant authority;
+- abandoned pseudonyms and code whose authors cannot be consulted;
+- P's destroyed notes;
+- P's disappearance;
+- the autonomous agency acting without a living founder;
+- conflicting claims that a surviving fragment expresses the creator's real intention.
+
+Absence should create interpretive pressure rather than supply proof of death, survival, or
+transcendence.
+
+## Table / distribution
+
+Forms:
+
+- camp tables and communal meals;
+- the hacker group gathered around terminals;
+- family meals where P is present but out of rhythm;
+- shared memories distributed among intimate partners;
+- one text or film divided among many interpreters.
+
+The table can signify belonging, exclusion, shared substance, and disagreement without becoming
+an announced religious symbol.

@@ -108,3 +108,23 @@ P believes the world is controlled by hidden pattern-makers he can expose.
 
 P realizes he is one of the pattern-makers, and there is no position outside the pattern
 from which he can repair it cleanly.
+
+## Messiah pattern without chosen-one resolution
+
+A second deep shape becomes visible near the end:
+
+- hidden knowledge;
+- warning;
+- divided followers and opponents;
+- sacrifice;
+- disappearance;
+- disputed teachings;
+- an institution continuing after the founder.
+
+This does not replace the trickster structure or restore a conventional hero's journey.
+
+P may believe he is accepting responsibility, may be seduced by the possibility of redemption,
+may deliberately use a culturally powerful pattern, or may be carried into the role by the
+noosphere. The story must retain all of these readings.
+
+The sacrifice cannot prove that he saved anyone. It only closes his own routes of retreat.

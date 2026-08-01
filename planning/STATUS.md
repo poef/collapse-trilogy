@@ -38,6 +38,9 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 - operational noosphere theory is destroyed;
 - a newspaper/trade epilogue reveals an autonomous production entity with no living controller or override key;
 - the epilogue reveals the mechanism but not the result.
+- P's final arc carries an understated messiah/sacrifice pattern without becoming a chosen-one story or explicit allegory;
+- sacrifice proves commitment, not correctness, and may itself represent noospheric contamination by inherited human narratives;
+- the autonomous production entity may rhyme structurally with a posthumous institution, but the prose never names the analogy.
 
 ## Most urgent next work
 
@@ -52,3 +55,5 @@ The dot-com/9-11 ending reveals P's moral turn; the AI era explains the neural a
 9. Define three to five recurring examples that make convergence legible without exposition.
 10. Research the legal, financial, and technical mechanics of the autonomous production entity.
 11. Decide the exact mechanics of destroying P's operational knowledge, administrative keys, and self-continuity.
+12. Test the final sequence for messianic resonance without explicit signalling or accidental absolution.
+13. Decide which recurring images—table, open door, tower, wilderness, absent body—arise naturally enough to retain.

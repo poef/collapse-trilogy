@@ -94,3 +94,24 @@ Do not show:
 The article notes that during fact-checking, while every lawyer involved continued to deny being in charge, the agency commissioned another adaptation.
 
 The wording remains open. The action should be banal, economical, and irreversible.
+
+## Messianic undertow
+
+The article takes place in the narrative space normally occupied by stories of what survived a
+sacrificial founder.
+
+It should contain the raw conditions for that reading:
+
+- P is absent and may be dead;
+- nobody can ask what he truly intended;
+- contradictory instructions circulate;
+- supporters and critics construct incompatible motives;
+- an institution continues acting in his name;
+- absence increases rather than settles his authority.
+
+Do not have the journalist explain that P has become a prophet, martyr, messiah, or cult figure.
+A quoted critic or supporter may use such language rhetorically, but no usage should become the
+correct interpretation.
+
+The epilogue's technical and financial facts must remain sufficient on their own. The older
+religious shape is undertow, not subject matter.
