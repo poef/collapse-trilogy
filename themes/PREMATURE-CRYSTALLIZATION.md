@@ -95,3 +95,12 @@ contradiction, emotional tension, or image that different minds complete differe
 
 The aim is not permanent vagueness. It is preserving plurality long enough for genuinely
 new forms to crystallize.
+
+
+## From interpretation to action
+
+The mature layer does not merely explain a person's thought. It can select, prepare, negotiate, and act before explicit instruction.
+
+The loss is often invisible because the user sees the excellent final option rather than the alternatives removed upstream.
+
+This is one bridge to the Appocalypse interpretation, but the novel should keep the broader focus on open possibility rather than current product politics.

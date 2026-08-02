@@ -192,3 +192,55 @@ Late-era fragments should repeatedly show both benefit and narrowing:
 - dissent converted into balanced synthesis rather than censored.
 
 The reader should understand the danger through accumulated ordinary life before P explains it.
+
+
+## Source versus classification
+
+The test novellas exposed a false uniformity: source documents and Pieter's annotations often used the same polished template.
+
+The full trilogy must separate them.
+
+### Source layer
+
+Sources retain their own form, noise, prejudice, and damage:
+
+- irrelevant procedural detail;
+- missing pages;
+- transcription errors;
+- crossed-out captions;
+- contradictory witnesses;
+- stale links;
+- false memories;
+- jokes mistaken for claims;
+- copied stories mistaken for independent evidence;
+- later corrections;
+- fraud and ordinary coincidence.
+
+### Pieter's layer
+
+Pieter may repeatedly impose fields such as:
+
+- classification;
+- confidence;
+- ordinary mechanism;
+- unresolved residue;
+- provenance;
+- cross-reference;
+- revision history.
+
+That repetition characterizes him and anticipates the memory system's common semantic space.
+
+Preserve amendments and marginal objections. An older note may be more sensible than Pieter's later interpretation.
+
+## Mystery use in Book II
+
+Signals should give the reader evidence needed to solve **The Prophecy Conspiracy**:
+
+- independently dated forecasts;
+- prediction failures;
+- disputed provenance;
+- repeated limits on what can be predicted;
+- incompatible interpretations by suspects;
+- material that seems to support a future source while quietly failing to contain arbitrary future facts.
+
+Do not hide decisive clues inside a source the reader cannot evaluate.

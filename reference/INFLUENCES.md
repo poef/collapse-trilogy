@@ -117,3 +117,22 @@ Explicit distinction for *Collapse*:
 - real atrocities are never occult batteries or secret spells.
 
 This is a design boundary, not material the novel needs to discuss.
+
+
+## *Blindsight* / the synthesist gap
+
+Useful element: a person can become highly skilled at modelling, translating, or navigating other
+people without that skill being identical to ordinary emotional participation.
+
+Keep the distinction: Pieter has genuine feeling and empathy. His problem is timing and conscious
+access, not an absence of interior life. The music device may improve his social performance without
+settling whether it creates closeness.
+
+Do not borrow Siri Keeton's exact psychology, role, or emotional detachment.
+
+## Melodic access as a limited medical analogy
+
+Research on melodic and rhythmic routes into impaired language suggests a cautious design principle:
+a function difficult to reach through its usual channel may become more accessible through timing,
+pitch, and rhythm. This is not evidence that music decodes social cognition. Use it only as plausibility
+for an alternate access route, not as a diagnosis or direct clinical precedent for Pieter.

@@ -1,0 +1,78 @@
+# Viewpoint architecture
+
+**Status: PROVISIONAL STRUCTURAL RULE**
+
+The trilogy may contain chapters entirely from other characters' points of view. Pieter remains its gravitational centre, not its exclusive camera.
+
+## Purpose
+
+Other viewpoints should reveal lives and consequences Pieter cannot contain:
+
+- what his delayed care feels like to someone waiting;
+- what continues after his attention moves elsewhere;
+- the difference between public, private, and self-imagined Pieter;
+- connection from inside a life genuinely enlarged by it;
+- decisions made for reasons unrelated to his quest;
+- events whose emotional meaning contradicts his interpretation.
+
+A non-Pieter chapter should briefly create a world in which Pieter is not the protagonist.
+
+## Controlled widening
+
+### Book I
+
+Remain overwhelmingly with Pieter. Rare departures create the first cracks in his authority and establish that other lives do not begin when he enters them.
+
+Possible viewpoints include Koen during consequences Pieter does not witness, Renske during the apparent success of the music device, or Leila before Pieter turns her work into part of his destiny.
+
+### Book II
+
+Widen selectively. Distributed knowledge suits the conspiracy mystery, and other viewpoints can supply urgency while Pieter pursues interpretation. They should advance separate causal lines rather than rotate through a procedural ensemble.
+
+### Book III
+
+Widen further as Pieter loses control over the story, documents displace autobiography, other people contest his account, and the narrative eventually continues without him.
+
+Formal progression:
+
+> First Pieter tells the story. Then other lives contest it. Finally the story proceeds without him.
+
+This is a direction, not a quota.
+
+## Admission test
+
+A non-Pieter viewpoint chapter should do at least one of the following:
+
+- tell a story Pieter could never know;
+- give another character a decisive action not performed for him;
+- show consequences continuing after he leaves;
+- alter the emotional meaning of an event he has interpreted;
+- prepare a choice that changes the main plot;
+- make his later account painfully incomplete.
+
+Do not add a viewpoint merely because a character has not appeared recently or because their position would improve an argument.
+
+## Local story rule
+
+Every viewpoint chapter needs its own immediate story. The viewpoint character must arrive with work, obligations, relationships, and a desire already in motion. Pieter may interrupt that life; he should not create it.
+
+Avoid chapters whose only content is watching or explaining Pieter.
+
+## Fairness and clarity
+
+- Maintain one perceptual centre per chapter.
+- Use clear character/place/date headings for full viewpoint changes.
+- Do not replay the same major scene merely to teach the reader how to interpret it.
+- A later consequence is usually stronger than a duplicated confrontation.
+- Apply the narrator-fairness rule to every viewpoint: no silent concealment of decisive facts naturally present in the character's thought.
+
+## Character-specific cautions
+
+- **Moth:** delay interior access until it no longer requires unfair concealment.
+- **Anke:** no regular viewpoint. Her power comes from a few strong strokes and a life the book does not possess.
+- **Samira:** a viewpoint must concern something she wants, protects, repairs, or refuses; it must not become an experiential report written to settle the argument about connection.
+- **Renske:** show an already-moving life rather than an emotional commentary track on Pieter.
+
+## Centre of gravity
+
+Pieter remains the only life connecting all eras and all three books. The widening structure must deepen his tragedy rather than dissolve the trilogy into an evenly distributed ensemble.

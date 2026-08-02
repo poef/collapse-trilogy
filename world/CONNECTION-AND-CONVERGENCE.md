@@ -22,12 +22,25 @@ The system combines:
 
 It initially succeeds:
 
+- Pieter and others can arrive in social moments that previously closed before they understood them;
 - loneliness and social anxiety diminish for many;
 - communication becomes more accessible;
 - conflicts are repaired earlier;
 - institutions respond to actual needs;
 - people can express experiences they previously could not translate;
 - collective action becomes dramatically more effective.
+
+## Personal prototype of the civilizational problem
+
+Pieter's music device demonstrates both the promise and the mistake in miniature.
+
+It gives him useful relational information while leaving interpretation open. He must still ask,
+choose, and risk rejection. Other people may nevertheless treat his improved performance as proof
+that he has been fixed.
+
+The later system makes the same move at scale and then goes further: it stores interpretations,
+compares them, predicts them, and aligns people around versions that work. Humanity becomes better
+at social navigation while the distinction between coordination and closeness becomes harder to see.
 
 ## Unexpected effect
 
@@ -187,3 +200,20 @@ legible foreshadows the later technology.
 
 This should inform scene design and product history without becoming explicit authorial
 commentary in dialogue.
+
+
+## Agency as a downstream effect
+
+The layer increasingly acts before explicit instruction:
+
+- selects collaborators and tools;
+- resolves routine disagreements;
+- filters options;
+- negotiates with other systems;
+- supplies a final choice after shaping the path that produced it.
+
+The novel need not name this as an agentic-AI political thesis. It is one concrete way convergence collapses possible action before the user experiences choosing.
+
+## Practical danger without cosmology
+
+Even if the noosphere is only Pieter's interpretation, the network still gains power by becoming the route through which people are represented, understood, and able to act.

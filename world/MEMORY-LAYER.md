@@ -155,7 +155,7 @@ Important complications:
 
 The music device comes first but targets a different function.
 
-It accesses P's latent social-emotional timing through central neural and physiological patterns and remains transient and nonverbal.
+It accesses Pieter's latent social-emotional timing through central neural and physiological patterns and remains transient and nonverbal.
 
 The memory layer initially accesses deliberate speech-motor activity and creates a persistent interpreted record. Only later does it move upstream into speech planning and broader neural alignment.
 
@@ -168,3 +168,20 @@ The mature system stores and relates memories through a high-dimensional learned
 This geometry is an artificial model, not the brain's native representational code.
 
 It enables cross-language retrieval and sharing while making the internal common language inaccessible to unaided humans. Its topology determines what counts as similar, compatible, contradictory, or irrelevant, giving the model quiet authority over human meaning.
+
+
+## From assistance to delegated action
+
+Later products can act on retrieved and inferred intention rather than merely presenting memory. This is a plausible path from semantic assistance to invisible agency loss, but it should remain one consequence of the broader convergence theme.
+
+Each stage removes a boundary:
+
+1. the user no longer speaks aloud;
+2. no longer completes the sentence;
+3. no longer confirms persistence;
+4. no longer asks for retrieval;
+5. no longer sees all candidate interpretations;
+6. no longer issues every action;
+7. receives an excellent result without access to the alternatives discarded upstream.
+
+The technology remains desirable at every step.

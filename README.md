@@ -1,6 +1,6 @@
 # Collapse
 
-A working repository for **Collapse**, a science-fiction trilogy that initially reads as science fantasy, occult conspiracy, historical fiction, and technological thriller. Its apparent supernatural elements have plausible scientific roots, but the final explanation should deepen the mystery rather than close it.
+A working repository for **Collapse**, a science-fiction trilogy that moves through historical coming-of-age, conspiracy mystery, near-future science fiction, myth, magic, and uncertain cosmology. Its apparent supernatural elements remain physically constrained, but the books never certify one final explanation.
 
 The trilogy follows one man through three world endings:
 
@@ -8,7 +8,7 @@ The trilogy follows one man through three world endings:
 - **2001:** the collapse of the first imagined Web during the dot-com crash;
 - **2048:** a transformation he helped set in motion.
 
-The protagonist appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
+Pieter Vos appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
 
 ## Repository principles
 
@@ -23,7 +23,7 @@ The protagonist appears to follow a hero’s journey. Beneath that pattern, he i
 ## Suggested working order
 
 1. Resolve the immediate 2048 conflict.
-2. Build the principal supporting cast.
+2. Write prose autobiographies for the principal recurring cast before fixing their scene functions.
 3. Define the protagonist’s hacker-to-founder venture.
 4. Give each book its own dramatic question and ending.
 5. Build a provisional chapter map.
@@ -46,6 +46,9 @@ Use these labels throughout the repository:
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.
 - `themes/MESSIAH-AND-SACRIFICE.md` — the understated sacrificial pattern, its noospheric ambiguity, and the rule against explicit allegory.
+- `characters/CHARACTER-LIVES.md` — autobiography-first character design and scene admission rules.
+- `structure/VIEWPOINT-ARCHITECTURE.md` — controlled widening beyond Pieter without losing the trilogy's centre.
+- `planning/READER-PERSPECTIVE-AUDIT.md` — ethical persuasion and reader-freedom checks.
 
 ## Current working title
 
@@ -53,4 +56,17 @@ Use these labels throughout the repository:
 the dot-com market collapse, and wave-function collapse: the moment one possibility becomes
 physically real.
 
-The title does not expose the noosphere as the trilogy's deeper explanation.
+The title does not expose the noosphere as the trilogy's possible deep explanation.
+
+
+## Current test-reading guidance
+
+The latest structural lessons are collected in:
+
+- `planning/TEST-READING-CONCLUSIONS-2026-08-02.md`
+- `structure/THE-PROPHECY-CONSPIRACY.md`
+- `drafting/PROSE-AND-FORM.md`
+- `cosmology/NOOSPHERE-AMBIGUITY.md`
+- `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`
+
+The compressed novellas are external experiments, not canonical manuscript files.

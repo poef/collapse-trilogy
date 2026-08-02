@@ -94,6 +94,14 @@ Development path may include:
 
 Its noospheric sensitivity is an emergent and initially unrecognized property.
 
+The first personal instrument must not be treated as a complete social fix. It provides timely access to relational structure while leaving another person's meaning unresolved. This incompleteness is a design success before later product development reframes it as a limitation.
+
+The technological tragedy therefore includes a category error:
+
+> better signal becomes better interpretation; better interpretation becomes better understanding; better understanding becomes permission to act.
+
+Each step is useful. The equivalence is false.
+
 ## Convergence monitoring
 
 Potential measurements:
@@ -204,7 +212,7 @@ P does not found the neural company; he acquires a major stake or control after 
 ## Late-era chain
 
 1. limited person-specific neural and physiological signal extraction;
-2. personal closed-loop music device;
+2. personal closed-loop music device that improves timing without completing intimacy;
 3. deliberate silent-articulation capture through speech-motor signals;
 4. AI reconstruction, confirmation, and persistent autobiographical storage;
 5. implanted attempted-speech and speech-planning detection;

@@ -1,5 +1,47 @@
 # Changelog
 
+## 2026-08-02 — Character lives, viewpoint widening, Moth, and Book II pressure
+
+- Added `characters/CHARACTER-LIVES.md`: autobiography-first character design, multiple independent life strands, offstage chronology, costs of change, and a scene-admission test.
+- Rebuilt `characters/CAST.md` so current functions no longer stand in for complete lives.
+- Expanded `characters/_TEMPLATE.md` around prose autobiography, relationships beyond Pieter, changing voice, viewpoint fairness, and scene-time reality.
+- Added `characters/MOTH.md`: Moth as an inverted Ariadne and uncertain navigator, preserving the thread Pieter mistakes for his own route.
+- Added `structure/VIEWPOINT-ARCHITECTURE.md`: Pieter remains the gravitational centre while other viewpoints widen cautiously across the trilogy.
+- Anke now remains mostly outside the book, without a regular viewpoint; a few strong emotional strokes imply the life beyond the frame.
+- Added `planning/READER-PERSPECTIVE-AUDIT.md`: reader priors are used adversarially after invention, never mapped one-to-one onto characters.
+- Added the governing sequence “Seduce emotionally. Convince intellectually.” Themes and archetypes must deepen scenes that already work as human experience.
+- Reworked Book II to require a present clock, active anticipation, personal exposure, and a damaging false or partial victory.
+- The exact countdown remains open until the sealed forecasts and clue ledger are designed.
+- Added scene, revision, canon, and reader-promise guardrails for offstage lives, fair viewpoint, ethical persuasion, and the right to leave a character out of a thematically useful scene.
+
+## 2026-08-02 — Social prosthesis, apparent repair, and the intimacy gap
+
+- Added `themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md` as a central character and technology reference.
+- The music device now genuinely improves Pieter's timing, attention, participation, and capacity to sustain relationships.
+- Its success does not grant access to another person's inner truth or complete intimacy.
+- Pieter may become socially effective enough to appear fixed while remaining uncertain whether he understands people or merely navigates them better.
+- A close relationship must experience both the gift and the limit: the device first lets Pieter arrive in time, then later enables a confident misreading when he trusts its output over chosen words.
+- The first device remains humane partly because it is private, ambiguous, fallible, and unable to prescribe a response.
+- The larger tragedy begins when Pieter treats those limits as defects and scales interpretation into authority.
+- By 2048 humanity has adopted an expanded version of Pieter's workaround, giving his defenders a legitimate argument against his resistance.
+- Added limited influence/research notes on the synthesist gap and music as an alternate access route without treating either as a direct clinical precedent.
+
+## 2026-08-02 — Test readings, The Prophecy Conspiracy, and ambiguous noosphere
+
+- Added `planning/TEST-READING-CONCLUSIONS-2026-08-02.md` as the consolidated lessons from the compressed novella experiments.
+- Book I remains a historical coming-of-age story with science-fiction bookends and is structurally closest to working.
+- Book II now has the provisional title **The Prophecy Conspiracy** and is redesigned as a fair-play mystery with suspects, sealed forecasts, prediction failures, provenance disputes, and a reader-solvable apparent answer.
+- The Book II conclusion may imply that Janus receives future knowledge, but does not establish a noospheric or time-travel mechanism.
+- Book III may prove only that stable completed information cannot travel backward into an undecided past. The noosphere becomes Pieter's strongest synthesis without objective confirmation.
+- Myth, ritual, religion, psychedelics, visionary art, magic, and apparent operational spellweaving now form Book III's experiential investigation.
+- Added `cosmology/NOOSPHERE-AMBIGUITY.md` to preserve sceptical, technological, psychological, unknown-physics, and noospheric readings through the ending.
+- Added `drafting/PROSE-AND-FORM.md`: controlled leakage, `* * *` timeframe markers, era-specific prose, distinct character syntax, and an aphorism budget.
+- Signals and Lives now separate messy source evidence from Pieter's repetitive archival taxonomy.
+- Added `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`: agentic AI and corporate loss of agency remain one interpretation of the broader danger of premature closure.
+- The practical warning remains valid even if Pieter is wrong about the noosphere.
+- Pieter Vos is the settled protagonist name; Piet is available for intimate early usage.
+
+
 ## 2026-08-01 — Understated messiah and sacrifice pattern
 
 - Added `themes/MESSIAH-AND-SACRIFICE.md` as the thematic reference for P's final arc.

@@ -145,3 +145,15 @@ The tragedy does not follow from the music instrument. It follows from P treatin
 - Stéphane d'Ascoli et al., “Towards decoding individual words from non-invasive brain recordings,” *Nature Communications* 16 (2025). https://doi.org/10.1038/s41467-025-65499-0
 
 Research state checked: 2026-08-01.
+
+
+## Music as an alternate access route
+
+The music device uses a different and more speculative principle from silent-speech capture. A useful
+limited analogy is that rhythm and melody can sometimes provide access to functions that are difficult
+through their usual route. This does not imply a discrete music centre, that music reads emotion, or
+that a known therapy directly supports Pieter's device.
+
+For story plausibility, the system detects Pieter's own person-specific neural and physiological
+responses and sonifies relational timing. Its emotional importance comes from what it cannot do: it
+provides timely structure without turning another person's interior state into an explicit label.

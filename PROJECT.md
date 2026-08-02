@@ -36,6 +36,12 @@ The people remain small relative to the systems acting through them. Their choic
 
 The protagonist must not become a chosen one, secret god, or uniquely important survivor. He is one incompatible human among a substantial and diverse population. His unusual importance comes from decisions, access, insight, and timing.
 
+## Character lives beyond the project
+
+The trilogy's emotional core depends on recurring characters whose lives exceed its cosmology. Major characters receive author-side prose autobiographies, offstage histories, relationships beyond Pieter, and several arcs that do not align neatly. Their ordinary obligations may make them miss a decisive scene or care less about Pieter's crisis than he expects.
+
+Archetypes and reader-perspective models are diagnostic tools only. The book seduces emotionally before it convinces intellectually; no character is assigned to carry one clean position.
+
 ## Desired reading experience
 
 The reader should repeatedly revise what kind of book they are reading:
@@ -65,6 +71,8 @@ The trilogy’s emerging moral centre is:
 > To be understood is a profound human need. To remain partly unknowable may be a profound human right.
 
 The books should not settle this as an accepted maxim. They should make the reader experience both the suffering caused by distance and the danger of eliminating it.
+
+Pieter's music device makes this conflict personal before it becomes civilizational. It can give him timely access to a social moment without giving him another person's meaning. The trilogy should repeatedly distinguish accurate information, fluent response, mutual understanding, and intimacy. The device's success is real; its incompleteness is what later engineering tries to remove.
 
 ## Metafictional purpose
 
@@ -182,3 +190,10 @@ See:
 - `cosmology/MAGIC-AND-CONSTRAINTS.md`
 - `cosmology/PROPHECY-AND-SCIENCE-FICTION.md`
 - `cosmology/BABEL.md`
+
+
+## Literary warning
+
+The trilogy aims to make a possible post-AI loss of open human possibility vivid in the way durable dystopian fiction gives cultures forms through which to recognize emerging danger.
+
+It does not announce a narrow argument about current agentic AI products. Semantic convergence stands in for a wider family of unknown consequences. Loss of agency, corporate mediation, and invisible action are valid readings within that larger pattern.

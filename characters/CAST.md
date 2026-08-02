@@ -2,59 +2,68 @@
 
 **Status: WORKING CAST. Names marked [NEW] are placeholders.**
 
-No supporting character should exist only to confirm, diagnose, or forgive P.
+No supporting character should exist only to confirm, diagnose, forgive, oppose, or explain Pieter.
 
-## P's sister — **Els** [NEW working name]
+Every major recurring character needs a prose autobiography and several overlapping arcs. See `CHARACTER-LIVES.md`. The notes below describe current story contact, not the full extent of anyone's life.
 
-A recurring family anchor from youth into old age.
+## Pieter's sister — **Anke** [PROVISIONAL test name]
 
-Functions:
+A family anchor seen in a few strong emotional strokes from youth into old age.
 
-- proves that P can love and remain loyal despite mistimed expression;
-- marks decades through family obligations, aging, illness, and memory;
-- understands some of his silences without romanticizing them;
-- challenges his habit of converting personal failures into system problems.
+Anke should exist mostly outside the book. Her limited appearances imply a profession, relationships, obligations, history, and changing life that neither Pieter nor the narration possesses. She does not require a viewpoint chapter or a complete on-page arc.
 
-She needs an independent profession, family, and political view of connection.
+Possible effects:
 
-## Mathematical friend — **Marten** [NEW working name]
+- she remembers Pieter before exceptionalism and mythology;
+- marks decades through family responsibility, aging, illness, and memory;
+- understands some silences without romanticizing them;
+- punctures his conversion of personal failure into system theory;
+- sometimes preserves an old image of him that is itself unfair or incomplete.
+
+Do not make her the infallible representative of ordinary life. Her honesty comes from not organizing herself around the trilogy's argument.
+
+## Mathematical friend — **Eva** [PROVISIONAL test name]
 
 The student who tries to map the Underworld maze exactly.
 
-Functions:
+Current story contact:
 
 - intellectual friendship without easy emotional fluency;
-- recurring counterpoint between exact local models and directional heuristics;
-- possible later life in mathematics, science, risk, or formal verification;
-- one of the few people who can challenge P without being overawed by him.
+- counterpoint between exact local models and directional heuristics;
+- possible later work in mathematics, science, risk, or formal verification;
+- participation in the negative theorem without becoming the personification of Reason.
 
-He should be right about important things P dismisses.
+Her autobiography must establish work, attachments, mistakes, caretaking, ambition, and private habits outside Pieter. She may become more open to anomaly while becoming more severe about unjustified ontology. Her changes should cost her something.
 
-## Hacker peer — **Rik** [NEW working name]
+Eva should be right about important things Pieter dismisses and wrong in ways that arise from her own life rather than thematic balance.
+
+## Hacker peer — **Koen** [PROVISIONAL test name]
 
 Operationally skilled friend from the CERN/Sun episode.
 
-Functions:
+Current story contact:
 
-- embodies the maintenance, loyalty, and danger of underground access;
-- either leaves hacking when law and adulthood change the stakes or suffers because P tries to preserve the group;
-- demonstrates that leaving can require courage rather than conformity;
-- returns later through hacker camps, a makerspace, security work, or deliberate refusal of P's world.
+- maintenance, loyalty, humour, and danger in underground access;
+- the human cost of Pieter trying to preserve a world whose stakes have changed;
+- departure from hacking as courage, compromise, injury, or several at once;
+- possible later life through security work, family, a trade, hackerspaces, or deliberate refusal of Pieter's world.
 
-Do not reduce him to P's guilt object.
+Do not reduce him to Pieter's guilt object or a betrayal role. His life after the hacker period must contain things he values and things he misses. A viewpoint chapter may be useful when consequences continue after Pieter leaves.
 
-## Early love and community connection — **Saskia** [NEW working name]
+## Early love and community connection — **Renske** [PROVISIONAL test name]
 
 Met provisionally through HIP'97 or its preparation.
 
-Functions:
+Current story contact:
 
-- makes P's wish for lasting belonging concrete;
+- makes Pieter's desire for lasting belonging concrete;
 - is attracted to his clarity and oddness but hurt by the timing of his care;
-- chooses a community-oriented path through activism, infrastructure, hackerspaces, or civic technology;
-- demonstrates an alternative way technical outsiders can remain connected without becoming P.
+- follows a community-oriented life through activism, infrastructure, hackerspaces, civic work, or another path not selected merely as contrast;
+- experiences the music device first as a genuine gift and later as a confident intimate misreading.
 
-The relationship should fail through accumulated choices, not a diagnosis or one melodramatic betrayal.
+The relationship fails through accumulated choices and two independently changing lives, not a diagnosis or one betrayal. Renske must have work, family, friendships, later attachments, compromises, and desires the trilogy cannot reduce to Pieter.
+
+Her arc is not simply translator to boundary-setter. That may be one strand inside a larger life.
 
 ## Investigator / archivist / filmmaker — **Nadia** [NEW working name]
 
@@ -68,61 +77,101 @@ Possible background:
 - archivist of network culture;
 - scholar of folklore and media transmission.
 
-Functions:
+Current story contact:
 
-- gives P a companion for cases, literature, Babel, and archives;
-- distinguishes evidence from a pattern P wants to see;
+- companion for cases, literature, Babel, and archives;
+- distinguishes evidence from the pattern Pieter wants to see;
 - understands narrative and reception better than he does;
-- becomes essential to the film-rights and contradictory-production plan;
+- may become essential to the film-rights and contradictory-production plan;
 - may refuse to know or preserve the operational spellweaving method.
 
-## Neural-company founder and connected advocate — **Amira** [NEW working name]
+She must not exist only to make Pieter legible to the public. Her own career, ethics, aesthetic commitments, relationships, failures, and changing appetite for the project need independent weight.
 
-Founder or scientific leader of the neural-interface company P acquires.
+## Neural-company founder and connected advocate — **Leila** [PROVISIONAL test name]
 
-Functions:
+Founder or scientific leader of the neural-interface company Pieter acquires.
 
-- is technically better than P at neural science;
+Current story contact:
+
+- technically better than Pieter at neural science;
 - co-creates the music and memory systems without becoming his employee-shaped conscience;
-- sees genuine medical, relational, and social value in connection;
-- becomes P's strongest late-era ally, intimate companion, opponent, or some combination;
-- defends connected people whose identities and relationships depend on the layer;
-- can reasonably regard P's countermeasure as exclusionary destruction.
+- has seen genuine medical, relational, and social value in connection;
+- may move from cautious builder to institutional custodian as millions become dependent on the layer;
+- can reasonably regard Pieter's countermeasure as exclusionary destruction.
+
+Her private doubts and public commitments may move in opposite directions. Her work, status, patients, family, ambition, aging, and institutional responsibilities must matter independently of the metaphysical dispute.
 
 Do not make her secretly responsible for convergence or merely the voice of the system.
 
-## Connected family or couple [NEW]
+## Connected user and family — **Samira** and others [PROVISIONAL]
 
-At least one recurring household must demonstrate:
+At least one recurring household should make connected life ordinary, valuable, conflictual, and difficult to reverse.
+
+Possible story contact:
 
 - shared memory as genuine intimacy;
-- disability access or recovery;
+- disability access, recovery, or enlarged participation;
 - a child who has never developed without mediation;
-- the cost of separation or enforced pluralization.
+- conflict over interpretation, consent, inheritance, and separation;
+- resistance to both compulsory convergence and romanticized disconnection.
 
-They must remain people rather than a thought experiment.
+Samira must want, protect, repair, and refuse things not arranged as evidence for either side. She may become a constitutional dissident within connection rather than convert to Pieter's position.
 
-## Apparent faction leader [NEW]
+## Moth — pseudonymous keeper of Janus continuity [PROVISIONAL]
 
-Book II needs a human face for the conspiracy struggle.
+Moth is Pieter's strongest human mirror in the prophecy conspiracy. See `MOTH.md`.
+
+Current story contact:
+
+- peripheral recorder around HIP'97 or its aftermath;
+- keeper and arranger of routes through fragmented forecasts, names, keys, and institutions;
+- guide, suspect, recruiter, dissident, and possible opponent in Book II;
+- appears to preserve a thread from a future source;
+- must confront the collapse of that source model in Book III.
+
+Her hidden Ariadne/moth resonance should pressure choices without becoming visible allegory. She needs an independent life and must not receive an unfair Book II viewpoint that conceals facts naturally present in her thoughts.
+
+## Apparent faction leader or operational antagonist [OPEN]
+
+Book II may still need a present-day human face for immediate danger distinct from Moth.
 
 The character or network may:
 
-- exploit attractors;
-- believe they control them;
+- exploit forecasts;
+- believe it controls them;
 - resist convergence by coercive means;
-- be partly instantiated by P's archive;
-- supply genuine danger without being the ultimate explanation.
+- protect a technical or institutional dependency;
+- be partly instantiated by Pieter's archive;
+- supply genuine danger without becoming the ultimate explanation.
 
-## Cast test
+Do not add this role until the urgency and clue ledger demonstrate a need for it.
 
-For every recurring character, record:
+## Cast tests
 
-- what they want when P is absent;
-- what they are better at than P;
-- what they correctly see that he misses;
-- what they misunderstand;
-- what boundary they refuse to cross;
+For every major recurring character, record:
+
+- their prose autobiography and offstage chronology;
+- what they want when Pieter is absent;
+- what they are better at than Pieter;
+- what they correctly see and what they misunderstand;
+- who matters to them besides Pieter;
+- what ordinary thing they still want near the end;
+- the personal, relational, and world-facing arcs that do not align neatly;
+- what changing belief costs them;
 - which action of theirs changes the plot;
-- whether they gain or lose through connection;
-- what P sacrifices or refuses to sacrifice for them.
+- whether they would enter a proposed scene if Pieter were not the protagonist.
+
+A character should be capable of surprising their younger self and disappointing a reader who initially mistakes them for a stable ideological ally.
+
+## Dialogue differentiation
+
+Private motive and immediate life pressure must alter surface language. The test novellas established useful provisional tendencies, not permanent voices:
+
+- Eva qualifies, defines, and returns to unresolved assumptions.
+- Koen hides loyalty and fear behind humour and practical work.
+- Renske carries conflict through maintenance, obligations, and concrete questions.
+- Leila uses evidence and institutional responsibility, becoming more formal when threatened.
+- Samira refuses abstraction that turns her life into evidence.
+- Anke insists on ordinary responsibility but need not always be correct.
+
+Speech changes with age, work, class, intimacy, fatigue, and connection. Late convergence may make people more mutually legible without erasing personality.

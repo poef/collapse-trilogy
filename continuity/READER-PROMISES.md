@@ -57,8 +57,43 @@ At the end of each act:
 | What ended between 1989 and 2001? | Book I | Book III early strand | technological and political world shown through crash and 9/11 | OPEN |
 | How did P become the financial wizard? | Book I middle | Book III early | foresight and profit from dot-com collapse, not causation | OPEN |
 | Why is the music device different from the memory layer? | Book I late | Book III | private ambiguity versus standardized semantic infrastructure | OPEN |
+| Did the music device truly help Pieter, or only make him perform understanding? | Book I late | Book III | it genuinely improves access and timing but cannot complete intimacy | DELIBERATELY COMPLEX |
+| Is accurate information about another person the same as closeness? | Book I late | Trilogy | relationships keep the distinction open | DELIBERATELY UNRESOLVED |
 | Who is far-future humanity? | Book II ending | Book III | apparent antagonist becomes attractor | OPEN |
 | What knowledge does P destroy? | Book III | ending | operational targeting method, not broad cosmology | OPEN |
 | Who is actually making the film? | apparent Book III ending | epilogue | autonomous production entity with no human controller | CANON REVEAL |
 | Does the film spell work? | Book III ending | never confirmed | reader interpretation | DELIBERATELY UNRESOLVED |
 | Is the autonomous entity merely a production mechanism or another apocalypse seed? | epilogue | never confirmed | quiet final irony | DELIBERATELY UNRESOLVED |
+
+
+## Mystery and cosmology promises
+
+- Book II gives the reader a fair chance to solve the prophecy conspiracy.
+- The apparent future-knowledge solution is earned from visible clues rather than withheld information.
+- Book III may invalidate the mechanism but does not declare the evidence meaningless.
+- The noosphere remains a serious explanatory possibility, not a certified fact.
+- A sceptical, psychological, political, technological, or unknown-physics reading remains available through the ending.
+
+## Prose and form promises
+
+- Hard timeframe changes are visibly marked.
+- Different eras and characters do not all speak in one polished aphoristic register.
+- Late unnatural fluency is an effect of convergence, not the default prose voice.
+- Documentary sources remain messier than Pieter’s classification of them.
+- The reader is asked to interpret, not to decode an arbitrary puzzle or accept one final doctrine.
+
+## Warning promise
+
+- The novel does not reduce itself to a topical argument about present-day agent products.
+- Loss of agency remains legible as one consequence of a broader collapse of open possibility.
+- The practical danger remains real even if Pieter is wrong about the noosphere.
+
+
+## Character and viewpoint promises
+
+- Other viewpoint chapters will reveal lives and consequences Pieter cannot know, not merely explain him from outside.
+- A viewpoint will never conceal decisive knowledge that the character would naturally think about.
+- Major characters will change across decades in more than their relation to the trilogy's themes.
+- Anke's limited appearances promise a substantial life beyond the frame rather than a later explanatory dossier.
+- Book II's mystery will create a present clock, active resistance, personal exposure, and consequences for wrong interpretation.
+- The reader may reject the noosphere without being excluded from the emotional or political warning.

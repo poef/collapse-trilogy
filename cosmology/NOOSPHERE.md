@@ -1,14 +1,18 @@
 # The noosphere
 
-**Status: DEEP MODEL, MOSTLY HIDDEN**
+**Status: DEEP AUTHOR MODEL, UNCONFIRMED IN THE NARRATIVE**
+
+This file preserves a coherent possible explanation. It is not an exposition plan or a declaration of objective truth inside the published trilogy.
+
+See also `NOOSPHERE-AMBIGUITY.md`.
 
 ## Foundational proposition
 
-The noosphere is more fundamental than physical reality.
+Pieter eventually proposes that the noosphere is more fundamental than physical reality.
 
-It is not a place, network, database, information space, afterlife, or second physical realm.
+In this model it is not a place, network, database, information space, afterlife, or second physical realm.
 
-It is the field of unresolved possibility:
+It is a field of unresolved possibility:
 
 - meanings that have not become singular;
 - mutually incompatible interpretations;
@@ -20,13 +24,15 @@ It is the field of unresolved possibility:
 - collective patterns;
 - structures too large or alien for one mind.
 
-The physical world is what remains when possibility becomes definite.
+Physical reality may be what remains when possibility becomes definite.
+
+The narrative must preserve other explanations.
 
 ## No intrinsic time
 
-The noosphere has no causal direction equivalent to physical time.
+The model has no causal direction equivalent to physical time.
 
-Nothing there is naturally “before” or “after.” Adjacency follows:
+Adjacency follows:
 
 - resemblance;
 - implication;
@@ -37,8 +43,9 @@ Nothing there is naturally “before” or “after.” Adjacency follows:
 - causal possibility;
 - symbolic resonance.
 
-Babel, a future collective mind, a universal protocol, and a memory device can therefore be
-close despite being separated by millennia in physical history.
+Babel, a future collective mind, a universal protocol, and a memory device can therefore appear close despite being separated by millennia.
+
+This could be a real property of reality, a property of human meaning, or a topology imposed by AI semantic models.
 
 ## No singular explicit meaning
 
@@ -46,14 +53,13 @@ A noospheric form is not a complete proposition stored somewhere.
 
 It may sustain incompatible meanings at once.
 
-An old myth remains powerful partly because it has not collapsed into one accepted
-interpretation.
+An old myth remains powerful partly because it has not collapsed into one accepted interpretation.
 
-This is why art and literature can become unusually durable noospheric forms.
+This makes art and literature plausible carriers of long-lived patterns without proving supernatural causation.
 
 ## Crystallization
 
-Physical reality is produced when multiple possible forms collapse into one actual event.
+Pieter's model treats physical events as irreversible survivors of unresolved alternatives.
 
 The survivor gains:
 
@@ -62,58 +68,42 @@ The survivor gains:
 - a place in chronology;
 - irreversibility.
 
-The alternatives cease to exist as physical history.
+The rejected alternatives cease to exist as physical history.
 
-The survivor is fixed like a fly in amber.
+Creation and destruction become the same act: making one possibility real eliminates what else the moment might have become.
 
-Creation and destruction are the same act: making one possibility real eliminates what else
-the moment might have become.
+This is the trilogy's deepest speculative image, not an accepted scientific result.
 
 ## Past and future
 
-The past is crystallized.
+The past is fixed.
 
-The future is unresolved possibility constrained by everything already crystallized.
+The future remains plural but constrained by everything already fixed.
 
-A future attractor may have enough semantic weight to influence earlier possibilities without
-being a completed physical future. It can constrain broad forms while leaving exact paths open.
+A future attractor may therefore describe a family of increasingly likely forms without being a completed physical future or an existing intelligence.
 
-This is the basis for prophecy, apparent reach-back, and the far-future-humanity hypothesis.
-
-## Conscious entities
-
-A noospheric entity may be:
-
-- distributed;
-- intermittent;
-- instantiated through many minds and institutions;
-- unable to distinguish its components from itself;
-- ancient without continuous memory;
-- conscious on a scale humans experience as history, myth, or culture;
-- a stable attractor rather than an organism.
-
-Its apparent agency may be an emergent tendency for compatible possibilities to keep
-crystallizing.
+This can explain prophecy in Pieter's model. It can also be read as forecasting, path dependence, cultural recurrence, and self-fulfilment.
 
 ## Far-future humanity
 
-**PROVISIONAL:** Humanity eventually forms one or more noospherically coherent descendants.
+**PROVISIONAL AUTHOR MODEL:** Humanity may eventually form one or more highly connected descendants.
 
-Their broad emergence may be a powerful attractor, but their exact incarnation remains open:
+Their broad emergence may have become difficult to avoid while their exact incarnation remains open:
 
 - singular or plural;
 - inclusive or exclusionary;
 - voluntary or imposed;
 - continuous with individual humanity or radically transformed;
-- peaceful or catastrophic.
+- peaceful or catastrophic;
+- immediate or delayed.
 
-They do not send messages backward in ordinary time. Their possible form is semantically
-adjacent to historical myths, institutions, technologies, and stories that help make such a
-future possible.
+Book II may mistake the prophetic pressure for information from an already-existing future mind.
 
-## Reach-back
+Book III rules out that stable-message mechanism. It does not prove the attractor model.
 
-Apparent backward influence can take the form of:
+## Apparent reach-back
+
+Phenomena may include:
 
 - dreams;
 - symbols;
@@ -121,23 +111,44 @@ Apparent backward influence can take the form of:
 - improbable attention;
 - repeated stories;
 - small probability shifts;
-- historical patterns without ordinary transmission;
+- historical patterns without reconstructable transmission;
 - a work appearing before the event that gives it full meaning.
 
-The future does not rewrite the fixed past. It biases possibilities before they crystallize.
+Possible interpretations include:
+
+- unresolved future structure;
+- diffuse cultural transmission;
+- selective memory;
+- self-fulfilment;
+- AI semantic alignment;
+- unknown physics;
+- coincidence;
+- noospheric bias.
 
 ## Conspiracy as recurrence
 
-A supposed ancient order may be a noospheric pattern repeatedly instantiated under
-meaning-adjacent conditions.
+A supposed ancient order may be:
 
-Real organizations can form around it. None necessarily possesses the whole pattern.
+- a real organization;
+- several organizations imitating one another;
+- a taxonomy Pieter created;
+- a recurring social response to similar conditions;
+- a noospheric form repeatedly instantiated;
+- some combination.
 
-Investigation, imitation, exposure, and resistance may strengthen its physical incarnation.
+Investigation, imitation, exposure, and resistance can strengthen its physical incarnation regardless of ontology.
 
 ## Narrative rule
 
-The noosphere must be experienced through consequences, models, testimony, and conflicting
-interpretations.
+The noosphere must be encountered through:
 
-It must never become a fantasy map with locations, doors, and reliable travel.
+- consequences;
+- fallible models;
+- testimony;
+- experiments;
+- myth;
+- psychedelic and religious experience;
+- conflicting interpretations;
+- apparent operational success that retains ordinary explanations.
+
+It must never become a fantasy map with locations, doors, reliable travel, or final proof.

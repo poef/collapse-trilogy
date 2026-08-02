@@ -1,0 +1,72 @@
+# Moth — keeper of the thread
+
+**Status: PROVISIONAL CHARACTER CONSTRUCTION**
+
+Moth is a pseudonymous figure rooted in the hacker, crypto-anarchist, and prophecy line. She should become Pieter's strongest human mirror in *The Prophecy Conspiracy* without becoming a simple counterpart or an omniscient guide.
+
+## Hidden archetypal pressure
+
+The principal inherited form is **Ariadne**, inverted.
+
+Moth preserves the thread through a labyrinth of names, keys, archives, forecasts, institutions, and generations. Pieter believes he is solving her maze. He gradually realizes that she supplied the route and may have ordered the clues so that his rebellion carries him where the pattern requires.
+
+The surface image is the moth as navigator. She is exceptionally good at orienting herself toward a distant pattern, but may be trapped by a powerful nearer light: Janus doctrine, Cassandra's interpretation, a self-fulfilling forecast, or the attractor itself.
+
+Do not explain either archetype in the prose.
+
+## Contrast with Pieter
+
+Pieter:
+
+- distrusts the map;
+- reads direction through unstable local detail;
+- finds leverage and creates exits;
+- believes intervention can redirect the pattern.
+
+Moth:
+
+- preserves the record of every turn;
+- trusts recurrence and continuity;
+- keeps a line alive across changing carriers;
+- believes the destination gives meaning to the route.
+
+Pieter overestimates intervention. Moth overestimates inevitability.
+
+He sees patterns and changes them. She sees patterns and keeps faith with them.
+
+## Human centre
+
+Moth needs a full autobiography independent of Janus. Possible foundations include inherited custodianship, an early ignored warning with personal consequences, or a life spent separating genuine forecasts from fraud. Her deepest fear may be not that a prophecy fails, but that decades of secrecy and sacrifice prove meaningless.
+
+She must want things unrelated to Pieter and the conspiracy. The pseudonym may outlive identities, but the person carrying it still has work, attachments, fatigue, shame, and limits.
+
+## Book progression
+
+### Book I
+
+A peripheral presence around HIP'97 or its aftermath. Interested in preservation, cryptographic continuity, discarded authority, and what remains after publication. Pieter remembers someone keeping records while others celebrate.
+
+### Book II
+
+Guide, suspect, recruiter, dissident, and possible opponent. She provides a usable path through Janus but never a complete explanation. She may tell Pieter the truth because she knows he will interpret it as manipulation.
+
+She should not defeat the trickster through greater tactical cleverness. She understands that Pieter's characteristic refusals are predictable at a deeper level and can be built into the route.
+
+### Book III
+
+The future-sender model fails. Moth must decide what remains of her life when the source she served cannot be demonstrated. Her arc should move from faith in the source toward responsibility for the effects—or toward a costly refusal of that responsibility.
+
+She may accept more of the failure than Pieter, or become more dangerous by doubling down. Do not decide this before her autobiography exists.
+
+## Viewpoint restriction
+
+A Moth viewpoint during the central Book II mystery is hazardous. Do not enter her mind while withholding facts she would naturally think about.
+
+Safe possibilities:
+
+- an early chapter before the later conspiracy exists for her;
+- no Moth viewpoint until after Book II's apparent solution;
+- a Book III chapter after the future-message theory fails;
+- a personal episode in which the concealed mystery genuinely is not her immediate concern.
+
+Viewpoint characters may be mistaken, evasive, or self-deceiving. They may not silently avoid decisive knowledge for the reader's convenience.

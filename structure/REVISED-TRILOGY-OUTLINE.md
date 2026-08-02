@@ -1,5 +1,7 @@
 # Collapse — Revised Rough Trilogy Section Outline
 
+> **Revision notice — 2026-08-02:** This outline predates the test-novella conclusions. Its Book I spine remains useful. Book II must be rebuilt around `THE-PROPHECY-CONSPIRACY.md`; Book III must preserve `cosmology/NOOSPHERE-AMBIGUITY.md`. Treat scene details as a bank, not current sequence canon.
+
 **Status:** Provisional structural experiment, version 2  
 **Scope:** Large movements, not final chapters  
 **Target length:** Each movement may expand into one to three narrative chapters plus Signals, Lives, logs, documents, or case fragments. A finished volume may contain roughly 24–36 narrative chapters and 6–12 shorter interstitials.
@@ -113,11 +115,11 @@ P buys a controlling stake in a small company led by Amira after it demonstrates
 
 ## 12. Late era — P's visible music-device prototype — 2031
 
-A distinctive sensor and resonator system translates P's own latent social-emotional timing into recurring musical structures. In a meeting, the missing step makes him realize that Amira expected concern rather than another technical argument. He responds in time, imperfectly but genuinely. The device becomes visibly associated with him in public photographs and interviews. **[NEW: physical design remains open]**
+A distinctive sensor and resonator system translates P's own latent social-emotional timing into recurring musical structures. Its first important success should be personal rather than professional: the missing step or held door lets him stop preparing an answer and remain in a difficult conversation while the other person is still waiting. He responds in time, imperfectly but genuinely. Later, measurable improvement makes colleagues and the public treat him as fixed, and the device becomes visibly associated with him in photographs and interviews. **[NEW: physical design and exact relationship scene remain open]**
 
 - **Book role:** Gives P a humane technological success and a recognizable trait.
 - **Strand role:** P finds a new way to participate socially without explicit interpretation.
-- **Trilogy role:** Establishes the alternative principle he later abandons: mediation can preserve ambiguity.
+- **Trilogy role:** Establishes the alternative principle he later abandons: mediation can provide access while preserving ambiguity, and successful social navigation is not identical to closeness.
 
 ## 13. Late era — Neural laboratory and clinical trial — 2034
 
@@ -433,7 +435,7 @@ The embedded cases finally align. Curses, healings, markets, legal declarations,
 
 ## 15. Late era — Connected household and confrontation with Amira — 2048
 
-Amira shows P the people his intervention would endanger: shared couples, children formed with mediation, disabled users, and communities whose identities exist partly in the network. P sees that far-future humanity is not an invader but the noospheric weight of innumerable possible descendants. Their emergence may be unavoidable; singularity, timing, compulsion, and retained plurality are not.
+Amira shows P the people his intervention would endanger: shared couples, children formed with mediation, disabled users, and communities whose identities exist partly in the network. She also turns his own history against him: mediation gave him access to social life, and he now calls deeper mediation catastrophe partly because he cannot inhabit what it gives others. P cannot dismiss this. He sees that far-future humanity is not an invader but the possible noospheric weight of innumerable descendants. Their emergence may be unavoidable; singularity, timing, compulsion, and retained plurality are not.
 
 - **Book role:** Converts prevention into the narrower problem of incarnation.
 - **Strand role:** P relinquishes the goal of restoring the old world.
@@ -472,3 +474,22 @@ An investigative article asks who is making the film and why several respected w
 - **Strand role:** P has surrendered artistic control but imposed an irreversible process.
 - **Trilogy role:** Completes the ouroboros: a story about autonomous patterns ends by creating a non-human pattern-maker, quietly preserving the possibility of a more conventional AI catastrophe.
 - **Messianic undertow:** The article occupies the space after an absent founder: contradictory instructions become disputed teachings and the agency continues his purpose without anyone able to ask what he meant. The article itself must not explain this analogy.
+
+# Cross-cutting execution rules added after test reading
+
+## Character lives
+
+Before expanding these sections into chapters, write prose autobiographies for the major recurring characters. The outline records intersections with Pieter, not their complete lives. A planned appearance may be removed when the person's offstage circumstances give them no emotional reason to attend.
+
+## Viewpoint
+
+Pieter remains the centre, but selected chapters may belong fully to Renske, Koen, Eva, Leila, Samira, Nadia, or eventually Moth. Book I uses rare departures; Book II widens to distributed consequences and urgency; Book III increasingly lets the story escape Pieter. Anke remains mostly outside the camera.
+
+## Book II pressure
+
+The Book II section sequence must be rebuilt around one unresolved forecast and an approaching settlement in 2048. Historical and middle-era evidence should alter what Pieter can do in the present, not pause the clock. His strongest intervention must produce a real cost and reveal that his response was anticipated.
+
+## Emotional priority
+
+Every section must contain a human story that survives rejection of its theme and cosmology. Archetypes and reader-perspective analysis remain author-side diagnostics. They may deepen the work but may not assign characters to positions or force the reader toward one interpretation.
+

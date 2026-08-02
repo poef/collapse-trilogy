@@ -5,7 +5,7 @@
 | Strand | Book I | Book II | Book III |
 |---|---|---|---|
 | Early, 1989–2001 | belonging found | belonging fractures | belonging abandoned |
-| Middle, 2002–2028 | power gained | pattern investigated | AI/neural origins reinterpreted |
+| Middle, 2002–2028 | power gained | prophecy conspiracy investigated | AI/neural origins and archive reinterpreted |
 | Late, 2028–2048 | connection created | transformation contested | control surrendered |
 
 ## World endings
@@ -33,11 +33,11 @@
 | Concept | Book I P | Book II P | Book III P |
 |---|---|---|---|
 | Convergence | dangerous effect of his system | pattern contested by factions | semantic narrowing linked to collapse |
-| Magic | deniable coincidence and anomaly | possible technique used by conspiracies | physically constrained noospheric bias |
+| Magic | deniable coincidence and anomaly | possible technique or prophecy mechanism | operational effects with unresolved ontology |
 | Babel | recurring imagery | apparent code or lineage | attractor form / warning and blueprint |
-| Future humanity | unknown | apparent enemy revealed at ending | strong attractor, not conventional antagonist |
+| Future humanity | unknown | apparent source of future knowledge | unborn attractor or path-dependent family of futures |
 | 2026 novel | obscure background object or unknown | evidence may surface | counter-pattern and film-rights mechanism |
-| Spellweaving | no model | partial strategic manipulation | operational theory learned, then destroyed |
+| Spellweaving | no model | partial strategic manipulation | operational method learned and destroyed without proving cosmology |
 
 ## Final-state invariants
 
@@ -46,3 +46,11 @@
 - The epilogue may reveal the autonomous continuation mechanism, but it must not confirm success, failure, a completed film, or the resulting future.
 - The film is not shown completed.
 - Readers know broad principles but not operational recipes.
+
+
+## Epistemic continuity
+
+- Book II may establish future-shaped knowledge, not a proven future sender.
+- Book III's negative theorem rules out stable completed backward messages.
+- No later scene may retroactively make Book II's noosphere ignorance dishonest.
+- The noosphere remains a model Pieter adopts under pressure, not a fact the continuity ledger treats as reader-confirmed.

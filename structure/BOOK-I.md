@@ -28,7 +28,10 @@ P's ability to see direction inside unstable detail gives him belonging, technic
 ## Late-era movement: connection created
 
 - P acquires a major stake in an existing neural-interface company.
+- Before the device is designed, an ordinary relationship scene shows that music already helps Pieter with timing while leaving meaning unresolved.
 - The visible music device gives conscious access to his own latent social-emotional processing.
+- Its first emotionally important success lets Pieter arrive before a close relationship has stopped waiting; later public success makes him appear socially fixed.
+- A later intimate misreading shows the limit: he trusts the musical model over what the other person chooses to say.
 - A separate product uses deliberate silent articulation and speech-motor sensing to preserve intentionally directed thoughts.
 - AI reconstruction, explicit confirmation, persistent storage, and retrieval create autobiographical memory.
 - Later implants move upstream into attempted speech and speech planning, removing the original act of choosing what becomes a record.
@@ -48,4 +51,5 @@ P can trace the transformation to systems descended from his decisions. He does 
 - HIP'97 and hacker culture as lived community;
 - at least one direct IRC-log chapter;
 - at least one deniable magical case;
-- several ordinary examples of connection's beauty and convergence's subtle cost.
+- several ordinary examples of connection's beauty and convergence's subtle cost;
+- a clear distinction between social information, successful response, and actual closeness.

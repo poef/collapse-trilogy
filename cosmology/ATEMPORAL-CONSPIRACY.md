@@ -1,16 +1,16 @@
 # Atemporal conspiracy
 
-**Status: PROVISIONAL DEEP MODEL**
+**Status: BOOK-II HYPOTHESIS AND BOOK-III REINTERPRETATION**
 
 ## Central idea
 
-The apparent conspiracy is not necessarily one organization transmitted continuously through history. It is a noospheric shape repeatedly instantiated in moments that are near by meaning even when they are distant in physical time and geography.
+Book II initially treats the apparent conspiracy as a real intergenerational network preserving future knowledge. Book III considers a stranger possibility: the network may be only one physical incarnation of a recurring shape that does not require one continuous source.
 
 A mystery cult, heresy, intelligence network, hacker group, investment circle, AI laboratory, and far-future collective may resemble one another without possessing an ordinary chain of command or transmission.
 
 ## Why it looks ancient
 
-Later manifestations can influence meaning-adjacent earlier moments through the noosphere. A pattern originating in humanity's distant future may therefore appear throughout recorded history.
+Pieter eventually proposes that meaning-adjacent possibilities can recur without a stable message travelling backward. This is his interpretation, not confirmed fact.
 
 People in the past interpret the pressure through available cultural forms:
 
@@ -46,7 +46,7 @@ Every apparent connection may be:
 3. fraud or planted evidence;
 4. ordinary secret coordination;
 5. genuine noospheric recurrence;
-6. an effect of the future reaching backward;
+6. apparent future-shaped pressure without a completed sender;
 7. several of these at once.
 
 The story should preserve cases from each category.
@@ -71,15 +71,14 @@ There may be no such centre. He is looking for an organization when he should be
 
 ## Personal causal loop
 
-**PROVISIONAL:** The protagonist's later work helps create the human–AI–Web substrate through which far-future structures can reach backward. Some clues that lead him into the conspiracy may therefore be consequences of the project he has not yet begun.
+**REJECTED AS CONFIRMED MECHANISM:** The trilogy should not establish that Pieter's future project literally sends the clues that create its own past.
 
-This closes his personal mystery without closing the cosmology:
+Possible weaker forms remain:
 
-- the pattern did follow him;
-- he was not chosen in a conventional sense;
-- his investigation helped instantiate the pattern;
-- his future work helped produce his past evidence;
-- the loop may still have no identifiable first cause.
+- his archive creates later versions of the conspiracy;
+- his work makes old material newly legible;
+- later interpreters retroactively select the evidence that appears to lead to him;
+- a noospheric reading may suggest self-consistency without proving a causal loop.
 
 ## Babel hypothesis
 

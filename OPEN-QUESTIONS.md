@@ -19,6 +19,8 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Why is he in Berlin on 9 November 1989?
 - What does he actively do during the Wall’s fall?
 - What form does his social awkwardness take in behaviour rather than diagnosis?
+- What does Pieter experience as different between responding through the music device and feeling genuinely close to someone?
+- When does he first realize that social success and intimacy are not the same thing?
 - Does he want affection, recognition, usefulness, admiration, certainty, or membership most?
 - Which moral line does he first believe inviolable?
 - Who pays the price for his early crimes?
@@ -32,6 +34,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 
 - Who knows him in two or three periods?
 - Who loves him without sharing his worldview?
+- Who first experiences the music device as a gift, and who first sees Pieter trusting it too much?
 - Who understands people better than systems?
 - Who shares the early hacker culture but makes a different moral choice?
 - Who is harmed by the protagonist and returns later?
@@ -519,3 +522,92 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - How can the epilogue show a posthumous institution without naming the church-like rhyme?
 - Which recurring images arise organically enough to support the pattern without creating a one-to-one allegory?
 - Does the title of a book, part, chapter, or in-world adaptation lightly point toward sacrifice without revealing the structure?
+
+
+## The Prophecy Conspiracy
+
+- What is the finite suspect list presented to the reader?
+- Which three to five sealed forecasts form the fair-play clue spine?
+- Which prediction fails, and why is that failure more informative than a success?
+- What arbitrary future fact does Cassandra conspicuously fail to provide?
+- Which clues implicate Janus, Recall, finance, religion, and Pieter himself?
+- What exact evidence makes the future-information solution persuasive at the end of Book II?
+- Which counter-clues become obvious only after Book III rules out stable backward messages?
+- Who is the human face of the conspiracy, and what do they personally want?
+
+## Noosphere ambiguity
+
+- What exactly does the negative theorem prove, and what does it leave untouched?
+- Which sceptical explanation remains strongest at the end?
+- Can Eva accept the mathematics and predictive topology while rejecting Pieter’s ontology?
+- Which apparent spell effect is most convincing, and what ordinary mechanism can still explain it?
+- Does Recall’s latent geometry reveal a pattern or impose one?
+- What evidence would Pieter regard as disproof, and does he ever encounter it?
+- How does the narrative prevent destruction of the research from becoming proof that it was real?
+
+## Myth, religion, and psychedelics
+
+- Who guides or supervises Pieter’s LSD experience, and what safeguards prevent it from becoming a mystical shortcut?
+- Which parts of the experience are obviously personal or culturally borrowed?
+- What relational structure survives later scrutiny?
+- Which religious traditions appear, and how are their differences protected?
+- Which ritual produces a result that remains compatible with ordinary social causation?
+- How do music and the personal device record structure without translating it into doctrine?
+
+## Prose and archive form
+
+- Which recurring characters receive distinct syntactic and conversational profiles?
+- Which scenes deliberately retain a thesis-like closer, and which should end open?
+- How rapidly does late dialogue become unnaturally fluent?
+- Which source documents are raw, damaged, fraudulent, corrected, or never verified?
+- Which archive entry retains a marginal correction showing Pieter was wrong?
+- Which case remains only because of its human cost rather than its evidentiary value?
+
+## Character autobiographies and offstage lives
+
+- What did each recurring character believe their adult life would become before meeting Pieter?
+- Which relationships, achievements, losses, and compromises matter to them but never become part of Pieter's plot?
+- Which event does Pieter consider foundational that they barely remember?
+- Which event defined them that Pieter never noticed?
+- How do personal, relational, and world-facing arcs move in different directions?
+- What does changing belief cost each person?
+- Which character disappears from a planned scene because their real life makes attendance implausible?
+- Which pair of supporting characters has a consequential relationship that excludes Pieter?
+- What ordinary thing does each person still want near the end?
+
+## Viewpoint architecture
+
+- Which one or two Book I departures most strongly reveal the first limits of Pieter's account?
+- Which Book II viewpoint supplies urgency without leaking the mystery?
+- At what point in Book III does the story begin to escape Pieter formally?
+- Which events are better shown through later consequences than replayed from another angle?
+- Can Moth receive any interior chapter before the apparent solution without unfair concealment?
+- Which full viewpoint candidates fail the admission test because the character would not actually be present?
+
+## Book II pressure
+
+- What unresolved sealed forecast creates the immediate clock?
+- What technical, institutional, or social settlement becomes irreversible if Pieter waits?
+- Which actions has Janus prepared for before Pieter decides to take them?
+- What personally important life depends on each available intervention?
+- What defensible theory produces Pieter's false or partial victory?
+- Who pays its cost, and why does that person not exist merely as Pieter's lesson?
+- How does the failure reveal that Pieter's resistance was incorporated into the forecast?
+
+## Moth
+
+- Who was Moth before the pseudonym and before Janus became central to her life?
+- What did she preserve that mattered for reasons unrelated to prophecy?
+- Which ignored warning or inherited duty made continuity feel morally necessary?
+- Does she believe she is maintaining the thread, testing it, or trying to break it?
+- What remains of her identity if the future sender never existed?
+- Does she accept responsibility for the effects of the pattern, double down, or find a third response?
+
+## Reader freedom
+
+- Which strongest ordinary explanation survives every apparent noospheric success?
+- Where does the book show a benefit so powerfully that resistance becomes morally costly?
+- Which legitimate objection remains unanswered at the end?
+- Does any scene use emotion to prevent reflection rather than open it?
+- Can a reader reject the noosphere without being treated as less perceptive or less humane?
+

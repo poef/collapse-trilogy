@@ -36,9 +36,9 @@ The model resembles the noosphere without being identical to it:
 - one concept can connect distant events and cultures;
 - exact wording becomes secondary to pattern.
 
-P initially treats this resemblance as engineering elegance.
+Pieter initially treats this resemblance as engineering elegance.
 
-Later he recognizes the system as a crude, rigid technological imitation of noospheric adjacency.
+Later he interprets the system as a crude, rigid technological imitation of noospheric adjacency. This resemblance may reveal a deeper substrate or may tempt him to project the machine topology onto reality.
 
 ## Hidden danger
 
@@ -75,3 +75,15 @@ It can make every thought travel through the same machine-defined geometry befor
 - Treat the mature space as a fictional development from learned representations, not a solved scientific fact.
 - Preserve uncertainty, compression loss, model drift, cultural bias, adversarial manipulation, and version incompatibility.
 - The system's very success should make its omissions harder to perceive.
+
+
+## Epistemic ambiguity
+
+The common latent geometry may:
+
+- discover real cross-cultural semantic structure;
+- encode the training history and institutional incentives of its builders;
+- create the convergence later measured as an external phenomenon;
+- do all three at once.
+
+Book III must not treat semantic vectors as direct measurement of a noosphere.

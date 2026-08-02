@@ -1,112 +1,112 @@
 # Prophecy and science fiction
 
-**Status: DEEP MODEL AND FORMAL GUIDE**
+**Status: MYSTERY GUIDE AND PROVISIONAL DEEP MODEL**
 
-## Prophecy does not observe a completed future
+## Book II: prophecy as evidence
 
-The noosphere has no intrinsic causal direction and contains no singular explicit future.
+Book II treats prophecy as a practical mystery.
 
-A prophecy perceives a strong unresolved form:
+A real network repeatedly acts on forecasts that appear too accurate for their date and provenance.
 
-- an attractor;
-- a role;
-- a constraint;
-- a recurring relation;
-- a broad outcome shared by many possible histories.
+Predictions are strongest about:
 
-Exact details do not yet exist.
+- direction;
+- constraint;
+- role;
+- instability;
+- technologies that will become necessary;
+- actions that favour a broad outcome.
 
-This is why prophecy is often:
+They are weakest about:
+
+- arbitrary facts;
+- exact dates;
+- precise identities;
+- completed future institutions;
+- details unrelated to the apparent destination.
+
+Pieter and the reader may reasonably conclude that the conspirators have access to future knowledge.
+
+## Book III: the sender disappears
+
+A negative theorem rules out stable completed information being transmitted into an undecided past.
+
+The forecasts remain.
+
+Possible explanations include:
+
+- self-fulfilment;
+- selective preservation;
+- diffuse cultural transmission;
+- unknown physical correlations;
+- AI-imposed semantic topology;
+- a strong unresolved attractor;
+- a real noospheric substrate.
+
+Pieter's model says prophecy perceives a shape rather than a completed record. The trilogy does not certify that model.
+
+## Why prophecy is imprecise
+
+Under the attractor model, exact details do not yet exist.
+
+Prophecy therefore tends to be:
 
 - metaphorical;
 - imprecise;
 - apparently contradictory;
 - fulfilled more than once;
-- recognizable only afterward;
-- partly caused by attempts to avoid it.
+- recognizable mainly afterward;
+- partly caused by attempts to avoid or enact it.
 
-The stronger the attractor, the clearer the broad shape. The more precise the claim, the less
-stable it becomes.
-
-## Past and future
-
-The past has collapsed into one survivor and is fixed.
-
-The future remains a field of physically and semantically possible outcomes.
-
-Far-future humanity can therefore be inevitable only at a chosen resolution:
-
-- some form of noospherically connected humanity may emerge;
-- its exact date, structure, values, membership, violence, and degree of plurality remain open.
-
-P cannot necessarily abolish the attractor. He may still change its incarnation.
+The same pattern also follows from ordinary interpretation and self-fulfilment, preserving ambiguity.
 
 ## Science fiction as modern prophecy
 
 Science fiction gives a possible future:
 
 - images;
-- language;
+- vocabulary;
 - emotional weight;
 - causal structure;
 - characters through whom readers can inhabit it.
 
-A work can function simultaneously as:
+A work can function as:
 
 - **blueprint:** making a future easier to build;
 - **warning:** making it easier to recognize and resist;
-- **attractor:** giving a possibility semantic mass;
-- **inoculation:** letting humanity encounter a future before it becomes physical;
-- **prophecy:** perceiving a broad shape before exact events exist;
-- **nucleation seed:** giving scattered intuitions a form around which action crystallizes.
+- **attractor:** gathering attention around a possibility;
+- **inoculation:** letting a culture experience a future before implementation;
+- **prophecy:** appearing to anticipate a broad form;
+- **nucleation seed:** giving scattered intuitions a shared structure.
 
-A warning can inspire the system it warns against. A utopia can reveal hidden horror only
-when implemented. A misunderstood work may be more noospherically effective than one reduced
-to an accepted message.
+These functions do not require supernatural causation.
 
 ## Literature as evidence
 
-During the conspiracy investigation, P finds ideas appearing in fiction before the social or
-technical conditions that supposedly produced them.
+Pieter finds structures appearing in fiction before the social or technical conditions that supposedly produced them.
 
-He first assumes:
+He first tests:
 
 - privileged information;
 - deliberate seeding;
 - covert transmission;
 - later imitation;
-- retrospective fabrication.
+- retrospective fabrication;
+- selective quotation.
 
-Eventually there are too many correspondences and too many mutually incompatible sources.
+Enough cases fail those explanations to sustain the mystery, but none becomes final proof.
 
-The works are not coded messages from one organization. Different writers touched the same
-region of unresolved possibility using the language of their own time.
+## The warning as spell
 
-## Transform rather than quote
+Works such as dystopian novels can become culturally powerful by giving readers forms through which to recognize a developing future.
 
-The trilogy should converse with earlier literature mainly through:
+*Collapse* aims for that effect without claiming that literature literally prevents one fixed outcome.
 
-- recurring structures;
-- transformed images;
-- invented analogues;
-- arguments between works;
-- public-domain fragments;
-- fictional reviews;
-- distorted recollections;
-- lost or disputed sources.
-
-Recognition should deepen a passage, not be required to understand it.
-
-The exact wording of an older text is one crystallized survivor. The pattern can reincarnate
-in many forms.
-
-## Self-implication
-
-*Collapse* is itself:
+The book may be:
 
 - warning and blueprint;
 - prophecy and intervention;
-- an attempt to preserve possibility;
-- another pattern that may help create what it describes.
+- a defence of open possibility;
+- another pattern helping create what it describes.
 
-The novel cannot know whether it prevents, redirects, or strengthens the future it imagines.
+It cannot know which role it finally plays.

@@ -28,3 +28,5 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | noospheric wizard | person who understands how meaning, participation, and commitment bias collapse | private / late | Book III | PROVISIONAL TERM |
 
 | orphaned production entity | planning term for the autonomous AI agency that owns the adaptation rights and treasury after P discards the keys | journalists / planning | 2048 epilogue | CANON CONCEPT |
+
+| social prosthesis | planning term for the music device as an aid to timely social access that does not itself create intimacy | planning / researchers? | late era | PROVISIONAL |

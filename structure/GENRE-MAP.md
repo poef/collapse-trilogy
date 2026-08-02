@@ -36,7 +36,9 @@ What it sees:
 What it cannot yet see:
 - that failure and concentration are preparing a planetary cognitive substrate.
 
-## Conspiracy thriller
+## Fair-play conspiracy mystery
+
+Book II, provisionally titled **The Prophecy Conspiracy**, must let the reader test suspects and evidence rather than merely follow Pieter through revelations.
 
 What it sees:
 - hidden coordination;
@@ -47,7 +49,8 @@ What it sees:
 - recurring actors near pivotal events.
 
 What it cannot yet see:
-- no human group contains the entire conspiracy.
+- the conspiracy is real, but its theory of where prophecy comes from may be wrong;
+- future-shaped knowledge does not require an already-existing future knower.
 
 ## Psychedelic and occult mystery
 
@@ -131,17 +134,14 @@ ordinary explanations remain sufficient.
 
 ### Book II
 
-The mode becomes conspiracy thriller.
+The mode becomes a fair-play prophecy conspiracy mystery.
 
-Rituals, prophecies, curses, repeated myths, impossible literary precedents, and meaningful
-coincidences seem to reveal a hidden occult organization.
+Sealed forecasts, failed predictions, disputed sources, Janus, Cassandra, finance, religion, and fiction provide a finite puzzle. The apparent solution is access to future knowledge.
 
 ### Book III
 
-The mode becomes hard-SF cosmic horror.
+The mode becomes occult investigation, hard-SF negative discovery, and cosmic uncertainty.
 
-The noospheric mechanism explains why traditional magic, modern institutions, prophecy,
-science fiction, and the memory network can all influence collapse without violating physical
-law.
+Stable backward messages are ruled out. Myth, ritual, religious experience, psychedelics, and apparent magic become necessary because the evidence survives the failed mechanism.
 
-The explanation should enlarge the earlier genres rather than expose them as fake.
+The noosphere is the most powerful synthesis Pieter reaches, not a final authorial answer. The explanation should enlarge the earlier genres without exposing them as fake or forcing one ontology.

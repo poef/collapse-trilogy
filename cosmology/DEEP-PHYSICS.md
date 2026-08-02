@@ -1,78 +1,68 @@
 # Deep physics
 
-**Status: SPECULATIVE AUTHOR MODEL**
+**Status: SPECULATIVE AUTHOR MODEL, NOT NARRATIVE PROOF**
 
-This file preserves consistency. It is not an exposition plan.
+This file preserves one internally coherent account. The trilogy should never require the reader to accept it as fact.
 
-## One speculative axiom
+## Possible axiom
 
-The noosphere is a real, pre-temporal field of unresolved meanings and physically possible
-forms.
+The noosphere may be a pre-temporal field of unresolved meanings and physically possible forms.
 
-Everything described as magic follows from this axiom plus ordinary physical causation.
+Everything described as magic can be made consistent with this axiom plus ordinary physical causation.
 
-## Collapse
+The same events must retain non-noospheric explanations.
 
-Before an event becomes physical, several possibilities may remain compatible with the fixed
-past.
+## Negative theorem for Book III
+
+Future science may establish:
+
+> No stable, completed information can travel into a causal past in which that information was not already fixed.
+
+A completed fact cannot be transmitted to a point where it remains undecided without contradiction, redundancy, or a self-consistent loop containing no genuinely new information.
+
+This result invalidates Book II's apparent mechanism of messages from an existing future intelligence.
+
+It does not establish what produces the prophecy evidence.
+
+## Collapse model
+
+Pieter proposes that before an event becomes physical, several possibilities may remain compatible with the fixed past.
 
 Collapse selects one survivor.
 
 The physical event then:
 
-- constrains every later event;
+- constrains later events;
 - becomes part of causal history;
-- removes incompatible alternatives from the world;
+- removes incompatible alternatives;
 - cannot be changed from the future.
 
-This accumulated sequence of irreversible survivors is experienced as time.
+The accumulated sequence of irreversible survivors is experienced as time.
 
-## Relationship to quantum language
+This is quantum-like fiction, not a claim about accepted quantum mechanics.
 
-The cosmology is deliberately quantum-like but should not be presented as accepted quantum
-physics.
+## Information as partial closure
 
-A possible fictional model:
+In Pieter's model, the noosphere is not an informational state space.
 
-- quantum states encode physically available outcomes;
-- decoherence and interaction constrain them;
-- noospheric form supplies higher-order semantic pressure;
-- one outcome becomes part of the irreversible physical record;
-- physical history contains the survivor, not the rejected meanings.
+Information distinguishes and encodes states. It is already explicit enough to compare and process.
 
-Avoid claiming that present science has demonstrated this.
+The noosphere would precede that distinction.
 
-## Information is already partial collapse
-
-The noosphere is not an informational state space.
-
-Information distinguishes states. It makes something explicit enough to encode, compare, and
-process.
-
-The noosphere precedes that distinction.
-
-Computation can model crystallized shadows of possibility but cannot contain the full
-non-singular field.
-
-This gives the memory layer its danger: it continuously converts unresolved cognition into
-explicit, manageable, socially authoritative information.
-
-More computation does not generate magic.
-
-It can consume possibility by selecting interpretations too early.
+The memory layer's danger does not depend on this model being true. It already converts uncertain cognition into explicit, manageable, socially authoritative representations.
 
 ## Physically constrained effects
 
-No noospheric effect may:
+No alleged noospheric effect may:
 
 - create energy ex nihilo;
 - violate conservation laws;
 - make a physically impossible event occur;
-- alter the crystallized past;
-- produce exact knowledge that does not yet exist;
+- alter the fixed past;
+- provide arbitrary completed future facts;
 - function as an unlimited repeatable spell algorithm.
 
-Apparent magic works through:
+Apparent effects work through:
 
 - probability;
 - attention;
@@ -81,18 +71,20 @@ Apparent magic works through:
 - expectation;
 - meaning;
 - commitment;
-- ordinary causal chains amplified near instability.
+- ordinary causal chains near instability.
 
-## Why magic historically looks weak
+These mechanisms remain sufficient sceptical explanations.
 
-- individual coupling is faint;
-- most outcomes are overdetermined by physical conditions;
-- meaning-scale effects disappear inside ordinary noise;
-- participants mistake the effect for psychology, social causation, luck, or fraud;
-- a successful act changes the conditions and resists exact repetition;
-- exact desired outcomes require closing too many alternatives.
+## Why apparent magic looks weak
 
-## Why 2048 is different
+- most outcomes are physically overdetermined;
+- meaning-scale effects disappear in ordinary noise;
+- psychology, social causation, luck, and fraud explain many cases;
+- a successful intervention changes the conditions and resists exact repetition;
+- exact outcomes require closing too many alternatives;
+- Pieter selects and classifies the cases after the fact.
+
+## Why 2048 appears different
 
 Human–AI networks provide:
 
@@ -104,34 +96,29 @@ Human–AI networks provide:
 - billions of mutually adjusting participants;
 - infrastructure that acts on predictions.
 
-The network industrializes influence over unresolved thought and unstable events.
+This is enough to industrialize social and cognitive influence without any new physics.
 
-It does not break physics. It biases enormous numbers of ordinary physical decisions before
-they become fixed.
+If the noosphere exists, the same infrastructure may also amplify coupling to unresolved possibility.
 
 ## Attractors and wiggle room
 
-A powerful future form may constrain what can happen in aggregate while leaving the exact
-route unresolved.
+Path dependence alone can make some broad futures difficult to avoid.
 
-For example, many viable futures may lead to noospherically connected descendants, but differ
-in:
+Pieter's stronger model treats them as semantic attractors.
 
-- who survives;
+In either case, the exact route may remain open:
+
+- who participates;
 - what individuality means;
-- how connection is governed;
+- whether connection is voluntary;
 - whether several collectives coexist;
-- which values become structural;
-- how much suffering accompanies transition.
-
-The attractor can be difficult or impossible to abolish while its incarnation remains
-negotiable.
+- how dissent survives;
+- how quickly the transition occurs.
 
 ## Open scientific questions
 
-- Does consciousness participate in collapse or perceive it?
-- Can semantic pressure be measured independently of expectation and coordination?
-- How much possibility exists at macroscopic scale?
-- Can noospheric bias be statistically distinguished from selection effects?
-- Does the memory network amplify an existing coupling or create a new one?
-- Can preserving ambiguity measurably alter future outcome distributions?
+- Can the negative theorem be stated without overclaiming real physics?
+- Can prophetic accuracy be distinguished from selection and intervention effects?
+- Does Recall reveal semantic structure or impose it?
+- Can operational spell results be separated from persuasion and institutional leverage?
+- Does the memory network amplify an existing field, create a new collective dynamic, or only make ordinary coordination look metaphysical?

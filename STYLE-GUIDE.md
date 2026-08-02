@@ -57,7 +57,7 @@ Every opened boundary should free something and expose something.
 
 ## Opening mode
 
-After the two-line frame and place/date heading:
+After the two-line frame, use `* * *` before the immediate 2048 crisis. Use another hard break and place/date heading when entering Berlin:
 
 - stay immediate;
 - prefer perception and bodily reaction over composed description;
@@ -127,11 +127,72 @@ When an idea is still generative:
 
 Use the messiah and sacrifice pattern as structural resonance, not an allegorical puzzle.
 
-- Do not give P a chosen-one revelation.
+- Do not give Pieter a chosen-one revelation.
 - Do not construct a checklist of Christian correspondences.
 - Do not let a character correctly explain the whole pattern.
-- Do not use sacrifice as evidence that P is morally right.
+- Do not use sacrifice as evidence that Pieter is morally right.
 - Let secular, psychological, technological, religious, and noospheric interpretations coexist.
-- Let other people turn P into prophet, martyr, fraud, or saviour after he can no longer correct them.
+- Let other people turn Pieter into prophet, martyr, fraud, or saviour after he can no longer correct them.
 - Prefer recurring human images and consequences to explicit religious vocabulary.
 - The pattern should deepen the story for readers who notice it and remain invisible as scaffolding to readers who do not.
+
+
+## Controlled-leakage rule
+
+Immediate experience comes first. Older Pieter may add brief retrospective pressure inside a scene, but should not continuously convert details into thesis.
+
+The final books should distinguish:
+
+- early sensory and socially incomplete prose;
+- middle-era professional control;
+- late pre-convergence timing aided by music;
+- late connected dialogue that becomes almost too precise.
+
+See `drafting/PROSE-AND-FORM.md`.
+
+## Aphorism and scene-ending rule
+
+Do not ban short declarative reversals, fragments, or scene-ending insights. Budget them.
+
+Watch especially for repeated:
+
+- `X. Not Y.` constructions;
+- three-beat declarations;
+- `That was...` reversals;
+- every scene ending with its interpretation;
+- every character producing a polished correction.
+
+In compressed structural tests, explicit closers can label the role of a section. In final prose, let objects, behaviour, failure, and recurrence carry more of that work.
+
+## Archive-source rule
+
+Pieter may classify evidence consistently. The evidence itself must not arrive in one consistent literary template. Preserve damaged, contradictory, irrelevant, fraudulent, and incomplete material.
+
+## Noosphere-ambiguity rule
+
+No explanation, theorem, mystical experience, or apparent spell result may grant final authorial confirmation that the noosphere exists. The narrative can make Pieter’s model powerful without making it compulsory.
+
+
+## Emotional-first rule
+
+Seduce emotionally. Convince intellectually.
+
+A scene should first matter because something happens to someone the reader cares about. Character choice changes a relationship or closes a possibility; only afterward should the larger pattern become visible. A scene that works only when its theme or archetype is decoded is scaffolding, not finished fiction.
+
+## Character-excess rule
+
+Major characters need substantial offstage lives and several independent arcs. Do not make every love, career, illness, family duty, grief, habit, or change serve the trilogy's argument. Consult the character autobiography before drafting and let the person's current life refuse the outline when necessary.
+
+A character may be left out of a thematically useful scene because they have no emotional reason to enter it.
+
+## Archetype-restraint rule
+
+Archetypes are author-side pressure, not reader assignments. Do not cast one character as Science, Faith, Disability, Intimacy, Technology, or any reader constituency. Characters may resonate with several inherited forms, violate them, exchange positions over time, and disappoint readers who initially mistake them for allies.
+
+## Viewpoint rule
+
+Pieter is the trilogy's gravitational centre, not its exclusive camera. Other viewpoint chapters must contain their own immediate story and reveal action, consequence, or life he cannot know. Do not duplicate scenes to explain their meaning. Do not enter a viewpoint whose decisive knowledge would have to be hidden unfairly. See `structure/VIEWPOINT-ARCHITECTURE.md`.
+
+## Reader-freedom rule
+
+The trilogy may persuade but must not corner the reader. Show benefits at full strength, preserve credible objections, let Pieter be wrong, and never use sacrifice as proof. The noosphere can become the most powerful model without becoming compulsory belief. See `planning/READER-PERSPECTIVE-AUDIT.md`.

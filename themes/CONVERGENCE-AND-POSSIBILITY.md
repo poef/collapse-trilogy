@@ -105,3 +105,16 @@ meaning.
 ## Formal principle
 
 > The novel must be coherent enough to share, but not reducible enough to settle.
+
+
+## Agency as one interpretation
+
+Agentic AI and corporate mediation are one present-day route into this conflict, not the declared subject of the trilogy.
+
+The larger threat is premature closure of possible thought, action, identity, culture, and future. This allows the warning to remain relevant when post-AI effects differ from current expectations.
+
+See `AGENCY-CONVERGENCE-AND-POSSIBILITY.md`.
+
+## Noosphere independence
+
+The moral danger must remain legible if Pieter's cosmology is wrong. Helpful systems can still narrow alternatives, standardize meaning, and mediate action without any supernatural substrate.

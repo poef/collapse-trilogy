@@ -88,13 +88,13 @@ Dates remain provisional unless marked canon.
 
 ### 2044–2048 — cognitive loop and convergence
 - **PROVISIONAL:** AI retrieval becomes anticipatory and participates before thought has fully formed.
-- **CANON:** The resulting system amplifies noospheric coupling and narrows viable semantic difference.
+- **PROVISIONAL:** The resulting system appears to amplify semantic coupling and narrows viable difference. Pieter later interprets this noospherically.
 
 ### 2048 — third ending
 - **CANON:** P believes he caused the transformation.
 - **BOOK I END:** responsibility accepted.
-- **BOOK II:** attempts at control fail; far-future humanity appears to be the antagonist.
-- **BOOK III:** future humanity is reinterpreted as attractor; the novel and film become counter-pattern.
+- **BOOK II:** attempts at control fail; a real prophecy conspiracy appears to receive knowledge from beyond the present.
+- **BOOK III:** stable future messages are ruled out; future humanity becomes an unborn attractor in Pieter's unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
 - **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.
 - **CANON:** P has destroyed the administrative keys and disappeared.

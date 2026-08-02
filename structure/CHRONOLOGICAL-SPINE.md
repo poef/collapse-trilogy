@@ -121,14 +121,14 @@ For each event, preserve:
 - **Desire:** force a safer future.
 - **Action:** targets systems, factions, narratives, and institutions.
 - **Change:** opposition is absorbed and recurrence continues without transmission.
-- **False conclusion:** far-future descendants are a conventional antagonist.
-- **Later consequence:** Book III must replace the control model.
+- **False conclusion:** an already-existing future intelligence is transmitting guidance to Janus.
+- **Later consequence:** Book III rules out the message mechanism while preserving the prophecy evidence.
 
-### Noosphere and counter-pattern
+### Ambiguous noosphere and counter-pattern
 - **Desire:** preserve plurality without erasing connection.
 - **Action:** activates the already-existing novel and multiplies it through adaptation.
 - **Change:** a divergent pattern becomes historically irreversible.
-- **Final understanding:** he can bias incarnation but cannot author the final state.
+- **Working conclusion:** he may be able to bias incarnation but cannot prove the substrate or author the final state.
 
 ### Destruction and disappearance
 - **Desire:** prevent targeted spellweaving from becoming repeatable power.

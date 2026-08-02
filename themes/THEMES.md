@@ -183,3 +183,10 @@ by the noosphere into it, or converting guilt into redemption.
 Sacrifice proves commitment, not correctness.
 
 See `themes/MESSIAH-AND-SACRIFICE.md`.
+
+
+## Social prosthesis and closeness
+
+The music device gives Pieter access to social timing without proving that information, fluent response, and intimacy are the same thing. Its genuine success and incompleteness prefigure the larger convergence tragedy.
+
+See `themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md`.

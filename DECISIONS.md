@@ -400,3 +400,62 @@ recognition becomes possible.
 **Decision:** Weave a messianic and sacrificial pattern through P's final arc as structural resonance rather than explicit allegory. The approach should resemble the biblical undertow of *East of Eden*: visible to readers who notice it, but never turned into a self-conscious interpretive key inside the novel.  
 **Reason:** P's hidden knowledge, warning, divided companions, irreversible sacrifice, disappearance, surviving text, contradictory instructions, and posthumous institution already form a powerful recurrent pattern. Treating that recurrence as possible noospheric contamination deepens the cosmology while preserving a complete secular tragedy.  
 **Consequences:** P is not chosen, sacrifice does not prove he is right, and no character delivers the correct allegorical interpretation. Avoid one-to-one Gospel reenactment. Let other people create the prophet, martyr, or saviour figure after his disappearance. The autonomous agency may rhyme with a church or succession crisis only at the structural level.
+
+
+## 2026-08-02 — Test-reading conclusions and epistemic redesign
+
+- Pieter Vos is the protagonist’s settled name; Piet is available as an intimate shorthand.
+- Book I remains primarily a historical coming-of-age story and is structurally closest to working.
+- Book II takes the provisional title **The Prophecy Conspiracy** and must be rebuilt as a fair-play mystery with suspects, clue limits, failed forecasts, and a reader-solvable apparent answer.
+- Book II may persuade Pieter and the reader that conspirators receive future knowledge, but it must not introduce the noosphere as an accepted mechanism.
+- Book III may prove only that stable completed information cannot travel backward into an undecided past. The noosphere remains Pieter’s strongest model, never an objectively confirmed substrate.
+- Myth, ritual, religion, psychedelics, visionary art, and magic become necessary investigative modes in Book III because conventional causal investigation has failed.
+- The Appocalypse argument remains an underlying interpretation. The broader warning is premature closure of possibility through helpful semantic mediation and convergence.
+- Use controlled leakage, visible `* * *` timeframe markers, distinct character syntax, and an intentional gradient from messy early dialogue to unnaturally efficient connected dialogue.
+- Signals and Lives must separate messy source evidence from Pieter’s repetitive taxonomy. The archive should preserve corrections, failed cases, provenance disputes, and marginal objections.
+- Test-novella section closers may remain explicit as structural labels, but the full trilogy should generally let scenes and recurrence carry their meaning.
+
+
+## 2026-08-02 — Social prosthesis does not complete intimacy
+
+**Status:** CANON  
+**Decision:** The music device genuinely gives Pieter timely access to latent social-emotional structure, but it does not tell him what another person means, create closeness, or remove the need for trust and risk. Pieter may appear socially fixed while remaining privately uncertain whether he is understanding people or navigating them more successfully.  
+**Reason:** This gives the device an emotional success and a meaningful limit. It embeds the trilogy's central distinction between useful interpretation and premature closure inside Pieter's relationships before it becomes a civilizational problem.  
+**Consequences:** A close relationship must show the device first allowing Pieter to arrive in time, then enabling a confident misreading when he trusts the model over the other person's chosen words. The first device remains humane because it preserves ambiguity; the later system becomes dangerous by treating every remaining gap as another interpretation problem. The novel must not imply that assistive or mediated communication is fake.
+
+
+### 2026-08-02 — Book II needs pressure as well as fair clues
+
+**Status:** CANON GUARDRAIL  
+**Decision:** *The Prophecy Conspiracy* must combine its fair-play intellectual mystery with a present clock, active anticipation by opponents, personal exposure, and consequences when Pieter acts on the wrong interpretation. His investigation may itself be a forecast event.  
+**Reason:** The test novella's mystery remains interesting even to a reader who knows the answer, but the archive investigation lacks drama when waiting has no cost.  
+**Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. At least one sealed forecast remains unresolved. Pieter reaches a defensible false or partial victory that harms or accelerates something important. The exact countdown and event remain provisional until the clue ledger is built.
+
+### 2026-08-02 — Moth as keeper of the thread
+
+**Status:** PROVISIONAL  
+**Decision:** Build Moth under hidden Ariadne and nocturnal-navigation pressure: she preserves and orders a thread through Janus while Pieter navigates by direction and disruption. She may guide his rebellion along the route the pattern requires.  
+**Reason:** This creates a historically compatible hacker/crypto-archive mirror for Pieter without making her merely another clever trickster.  
+**Consequences:** Moth overestimates inevitability as Pieter overestimates intervention. Her life must exist beyond Janus. Do not use a Book II interior viewpoint that would require unfair concealment. Book III forces her to confront responsibility when the presumed future source cannot be demonstrated.
+
+### 2026-08-02 — Character autobiographies before scene functions
+
+**Status:** CANON METHOD  
+**Decision:** Write prose autobiographies for major recurring characters before detailed scene assignment. Their personal, relational, and world-facing arcs must include substantial material unrelated to the trilogy's themes.  
+**Reason:** A cast designed as positions, archetypes, or responses to Pieter will feel mechanically intelligent rather than emotionally alive.  
+**Consequences:** Character lives may obstruct the outline. A thematically ideal character can be absent because their current life gives them no reason to attend. Beliefs migrate, change at different speeds, and carry personal costs. Archetypes remain hidden author-side pressure rather than casting assignments.
+
+### 2026-08-02 — Controlled widening of viewpoint
+
+**Status:** CANON STRUCTURAL RULE  
+**Decision:** The trilogy may contain full chapters from other characters' viewpoints. Pieter remains the gravitational centre while the camera widens from rare Book I departures to greater contestation in Books II and III.  
+**Reason:** Other lives must exist formally, not only in planning notes, and they can supply consequences and urgency Pieter cannot perceive.  
+**Consequences:** Every non-Pieter chapter requires its own local story and must advance time or a separate causal line rather than replay a scene to explain it. All viewpoints obey the fairness rule. Anke remains mostly outside the book and receives no regular viewpoint; her few strong emotional strokes imply a larger life the novel does not own.
+
+### 2026-08-02 — Reader perspectives are an audit, not a cast map
+
+**Status:** CANON METHOD  
+**Decision:** Use reader priors only to test whether scenes and evidence remain fair to intelligent disagreement. Do not assign one character to embody each reader type or philosophical position.  
+**Reason:** One-to-one representation would turn the cast into a debate diagram and repeat the semantic closure the trilogy warns against.  
+**Consequences:** Characters may contain contradictory positions and change over time. The book may persuade through lived consequences while preserving alternatives. A reader may reject the noosphere and still fully receive the emotional and political warning.
+

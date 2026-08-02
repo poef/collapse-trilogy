@@ -6,70 +6,83 @@
 
 ### Book I — Creation / The Pattern-Maker
 
-P learns that hidden patterns can be perceived, named, and made consequential. The early era gives him belonging, the middle era shows the power and reputation produced by the second collapse, and the late era follows the complete technological chain that culminates in the third collapse. He ends the book accepting responsibility.
+A historical coming-of-age story with science-fiction bookends. Pieter finds belonging, discovers that he can perceive and influence patterns, emerges wealthy from the second collapse, acquires the neural company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-### Book II — Control / The War over the Pattern
+Reader experience:
 
-P tries to redirect what he created. Each era shows him attempting to preserve, control, or defeat a pattern and discovering that other people inhabit it differently. Conspiracies, factions, magical cases, and historical recurrences become active opposition. The book ends with far-future humanity as the apparent antagonist.
+> How did Pieter become capable of causing this?
+
+### Book II — The Prophecy Conspiracy
+
+A fair-play conspiracy mystery. Pieter and the reader investigate a real network whose eerily accurate forecasts appear to come from the future. The book supplies suspects, clues, failures, red herrings, and an apparent solution.
+
+Reader experience:
+
+> Who are the conspirators, how do they know the future, and can Pieter solve the pattern before his response completes it?
 
 ### Book III — Surrender / The Pattern beneath Reality
 
-P learns that the apparent enemy is a strong noospheric attractor rather than a conventional plotter. The future cannot simply be erased, but its incarnation may still be delayed or changed. He destroys the operational theory and appears to end his intervention by buying the novel's film rights. A documentary epilogue reveals that he instead placed the rights and his wealth under an autonomous AI production entity, discarded the keys, removed himself as authority, and disappeared without learning the outcome.
+An occult, scientific, and metaphysical investigation. A negative theorem destroys the future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena. He adopts the noosphere as his strongest model without proving it true, destroys the targeting knowledge, and releases the novel through an autonomous production entity.
 
+Reader experience:
 
-The final movement also carries an understated messianic shape: dangerous knowledge, warning,
-divided companions, sacrifice, disappearance, a surviving text, and a posthumous institution.
-This is structural resonance rather than a chosen-one reveal. P's sacrifice proves commitment,
-not correctness, and the trilogy never decides whether he is using the inherited pattern or being
-recruited by it.
+> What can look like intention before an intending future exists, and what can still be changed?
 
-## Era boundaries
+## Epistemic progression
+
+- **Book I:** patterns can be perceived and influenced.
+- **Book II:** a real conspiracy appears to possess future knowledge.
+- **Book III:** the future knowledge came from no demonstrated future knower.
+
+The noosphere is a working explanation, not a confirmed answer.
+
+## Era progression
 
 | Strand | Dates | Book I | Book II | Book III |
 |---|---|---|---|---|
 | Early | 1989–2001 | belonging found | belonging fractures | belonging abandoned |
-| Middle | 2002–2028 | power and wizard reputation | investigation and struggle | AI-era origins reinterpreted |
-| Late | 2028–2048 | connection created and collapse caused | transformation contested | noosphere understood and control surrendered |
+| Middle | 2002–2028 | power and wizard reputation | prophecy investigated | origins and archive reinterpreted |
+| Late | 2028–2048 | connection created and collapse caused | transformation contested | explanation destabilized and control surrendered |
 
-The boundaries are intentionally uneven. Young life is dense with events; established adulthood moves in larger jumps; the final crisis compresses time again.
+## Formal progression
 
-## World-ending progression
+- Geography and chronology begin broad and contract toward Amsterdam and 2048.
+- Documentary material increases as Pieter loses exclusive authority over the story.
+- Early dialogue is socially incomplete; late connected dialogue becomes unnaturally efficient.
+- Signals and Lives place unruly source material beside Pieter's increasingly standardized taxonomy.
+- The epilogue removes the narrative from Pieter's voice completely.
 
-1. **Berlin, 1989:** P lives through the collapse of an apparently permanent order.
-2. **Dot-com to 9/11, 2000–2001:** P foresees and profits from one part of a world ending, then watches a larger political world close around him.
-3. **Connection, 2048:** P causes the transformation and believes it may be catastrophic.
+## Moral progression
 
-P has no causal or prophetic role in 9/11.
+- **Creation:** Pieter discovers that he can make patterns consequential.
+- **Control:** he tries to determine which pattern wins.
+- **Surrender:** he acts while relinquishing control over the final meaning.
 
-## 2048 as narrative present
+His final movement carries an understated messianic shape: dangerous knowledge, warning, divided companions, sacrifice, disappearance, a surviving text, and a posthumous mechanism.
 
-- Book I opens with the fixed two-line 2048 frame, then immediately enters Berlin.
-- Book I repeatedly returns to the late-era technological chain and ends in 2048.
-- Book II opens in the continuing 2048 crisis with P attempting intervention.
-- Book III opens after the apparent far-future-antagonist reveal.
+This is structural resonance rather than proof of election or righteousness.
 
-This is a conscious formal rhythm, not accidental repetition.
+## Central warning
 
-## Fair revelation rule
+Loss of agency under agentic AI is one contemporary reading of a broader danger: premature closure of human possibility through systems that interpret and act too successfully.
 
-Later books may reveal that:
+The trilogy should remain relevant even if the next post-AI catastrophe looks unlike current products.
 
-- an event had effects P could not yet understand;
-- a familiar pattern belonged to a larger class;
-- P's interpretation was incomplete or wrong;
-- another character acted from motives he did not know.
+The noosphere enlarges this warning but is not required for it.
 
-They may not reveal that first-person P already knew the decisive answer while narrating earlier books and simply avoided thinking it.
 
-## Scale and chapter density
+## Character architecture
 
-The revised section outline uses large movements, not final chapters.
+The emotional plot is not a delivery mechanism for the cosmology. Major characters have prose autobiographies, offstage chronologies, multiple independent arcs, and relationships beyond Pieter. Their lives may obstruct thematically elegant scenes or cause them to miss decisive events.
 
-Each book may ultimately contain:
+Ideas migrate between characters as experience changes them. No person permanently owns scepticism, faith, technological optimism, privacy, access, or resistance.
 
-- 24–36 substantial narrative chapters;
-- 6–12 Signals, Lives, IRC logs, documents, reviews, or embedded cases;
-- repeated ordinary-life scenes that make relationships and institutions tangible;
-- 90,000–150,000 words, depending on final pacing and form.
+## Viewpoint widening
 
-The added length must come from people, consequences, daily life, investigation, and failed attempts—not additional cosmological concepts.
+Pieter remains the gravitational centre while the camera widens:
+
+- Book I is overwhelmingly Pieter, with rare departures that reveal the first limits of his account.
+- Book II uses selective other viewpoints to show distributed knowledge, present consequences, and urgency.
+- Book III increasingly allows the story to escape him until the epilogue proceeds without his voice.
+
+Anke remains a deliberate exception: mostly offstage, without a regular viewpoint, she suggests a whole life through a few strong emotional strokes.

@@ -21,6 +21,19 @@ terms, analogies, and patterns that let him continue thinking.
 
 This experience is emotionally important before it becomes technologically important.
 
+The personal device can improve access without completing intimacy. It may let Pieter arrive in a
+conversation while the other person is still waiting, but it cannot determine what that person means
+or whether Pieter is willing to take the risk closeness requires.
+
+The trilogy should distinguish:
+
+- accurate social information;
+- timely and socially successful response;
+- mutual understanding;
+- intimacy freely created across a boundary.
+
+They overlap, but they are not identical.
+
 ## Social level
 
 The invention promises to let people communicate intentions, needs, and half-formed
@@ -85,6 +98,10 @@ It should be:
 The counter-spell is not a rejection of understanding. It is an attempt to make room inside
 understanding for what cannot yet be understood.
 
+Pieter's personal history should prefigure this. The music device works because it helps him attend
+without finishing the other person. The mature network becomes dangerous when it treats every
+remaining uncertainty as a failure of representation.
+
 ## Guardrails
 
 - Do not romanticize avoidable misunderstanding.
@@ -92,4 +109,6 @@ understanding for what cannot yet be understood.
 - Do not treat less-social people as purer outsiders.
 - Do not make connected people shallow or uniform.
 - Do not make AI malicious merely to simplify the conflict.
+- Do not imply that assistive or mediated communication is counterfeit intimacy.
+- Do not equate social fluency with closeness or unmediated confusion with authenticity.
 - Preserve benefits that make destroying the system morally unacceptable.

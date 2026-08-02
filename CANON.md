@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-01
+Last updated: 2026-08-02
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -25,6 +25,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Protagonist
 
+- **CANON:** The protagonist’s full name is **Pieter Vos**. Family and close early friends may call him **Piet**; public records and journalism may use **Vos**.
 - **CANON:** Loosely based on the author’s experience: Western European, grew up during the Cold War, studied computer science, intellectual, socially awkward, and strongly motivated by a desire to fit in.
 - **CANON:** He participates in hacker culture in the early 1990s.
 - **CANON:** He continues after Dutch law makes hacking a serious criminal offence, while many friends stop.
@@ -43,21 +44,20 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** The world does not enter a Matrix-like fictional simulation.
 - **CANON:** Connection allows privileged or compatible humans to perceive more of the existing world, including noospheric structures.
 - **CANON:** Some connected people gain abilities that appear magical in physical reality.
-- **CANON:** The connection may become an organ through which the noosphere can perceive physical reality and reach back across ordinary time.
+- **PROVISIONAL:** The connection may appear to reveal patterns that behave as though a deeper semantic substrate reaches across ordinary chronology. The narrative must not confirm this interpretation.
 - **CANON:** The future should often feel comfortable, cared-for, and functional rather than visibly dystopian.
 - **CANON:** The magical is embedded in everyday systems, inequalities, etiquette, failures, regulation, commerce, and maintenance.
 
 ## Cosmology
 
-- **CANON:** The noosphere is treated as more fundamental than physical reality, at least in the trilogy’s deep model.
-- **CANON:** Mystical experiences are faint or distorted perception of the noosphere.
-- **CANON:** Interpretations of mystical experience remain fallible.
-- **CANON:** Noospheric adjacency is organized by meaning rather than ordinary chronology.
-- **CANON:** Time itself may be a conscious noospheric phenomenon.
-- **CANON:** Physical reality’s single entropic arrow may damage, consume, constrain, or transform Time.
-- **CANON:** Conscious Time and emergent godlike entities remain background depth rather than the foreground plot.
+- **CANON:** The project uses a coherent noospheric model for internal consistency, but the published trilogy must not prove that model objectively true.
+- **PROVISIONAL AUTHOR MODEL:** The noosphere may be more fundamental than physical reality, with physical history as a crystallized survivor of unresolved possibility.
+- **CANON:** Mystical and psychedelic experiences can suggest semantic relations outside ordinary chronology, but their interpretation remains culturally, psychologically, and pharmacologically fallible.
+- **CANON:** Book III may mathematically rule out stable completed information travelling backward into an undecided past. This negative result does not prove the noosphere.
+- **CANON:** Prophecy, ritual, apparent magic, and operational spellweaving must remain compatible with unknown physics, psychology, rhetoric, self-fulfilment, institutional leverage, selection effects, AI-imposed semantic geometry, or several mechanisms at once.
+- **CANON:** Conscious Time and emergent godlike entities remain background depth rather than settled foreground facts.
 - **CANON:** The story will not neatly solve every mystery.
-- **CANON:** Apparent magic must remain physically constrained and eventually receive plausible scientific roots.
+- **CANON:** Apparent magic must remain physically constrained and retain ordinary causal explanations.
 
 ## Explicit exclusions
 
@@ -74,38 +74,54 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** The 1990s are primarily grounded hacker history; strange correspondences remain peripheral and easy to dismiss.
 - **CANON:** The protagonist's sustained conspiracy investigation begins after the dot-com collapse rather than defining his early hacker years.
 - **CANON:** He detects a real recurring pattern but initially mistakes it for a conventional ancient organization.
-- **PROVISIONAL:** The apparent ancient or eldritch influence may originate in far-future humanity transformed beyond present comprehension.
-- **PROVISIONAL:** Some clues that shape the protagonist's life may be effects of the 2048 project and its descendants reaching backward through noospheric nearness.
+- **PROVISIONAL:** Apparent ancient or eldritch influence may be interpreted as a cultural shadow of a possible far-future connected humanity, without proving such a future already acts.
+- **PROVISIONAL:** Some clues may be future-shaped without containing stable information from an already-existing future. The narrative never confirms a causal loop.
 - **PROVISIONAL:** The abandoned “2171” future survives inside the novel as a contested scenario, ideology, or model rather than the literal setting.
 
 ## Opening, narration, and the book
 
-- **CANON:** The novel opens with exactly the two lines about the third world ending, followed immediately by the heading **Berlin — 9 November 1989**.
-- **CANON:** The opening Berlin movement is fast, immediate, and stream-of-consciousness, with no future reflection until the contained action sequence ends.
+- **CANON:** The novel opens with exactly the two lines about the third world ending. They form a separate frame, followed by `* * *` before the immediate 2048 crisis; a later hard break and place/date heading lead into Berlin.
+- **CANON:** The opening Berlin movement is fast, immediate, and close to stream-of-consciousness. Use controlled retrospective leakage sparingly rather than continuous memoir explanation.
 - **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
 - **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
 - **CANON:** Early narration has three distinct knowledge levels: the young protagonist’s experience, the older narrator’s incomplete interpretation, and the understanding reached only during the final arc.
-- **CANON:** By the opening, the narrator knows his old conventional conspiracy model no longer fits but does not yet know the atemporal noospheric explanation.
+- **CANON:** By the opening, the narrator knows his old conventional conspiracy model no longer fits but has not yet formed the atemporal noospheric explanation.
 - **PROVISIONAL:** The physical novel written in 2026 is itself a noospheric intervention needed in 2048.
-- **PROVISIONAL:** Reading strengthens the story-pattern in the noosphere until it can influence physical crystallization.
+- **PROVISIONAL:** Pieter believes reading may strengthen the story-pattern enough to influence events; the trilogy never confirms the mechanism or outcome.
 - **PROVISIONAL:** A fictional writer in 2026 is one participant in the distributed authorship of the book.
 
 ## Connection and danger
 
 - **CANON:** The protagonist’s original aim is to create a technical equivalent of the intuitive social faculty he believes he lacks.
 - **CANON:** The invention genuinely improves belonging, mutual understanding, accessibility, and collective coordination.
-- **CANON:** It unexpectedly amplifies latent human coupling to the noosphere.
+- **CANON:** It unexpectedly amplifies semantic coordination and produces anomalies Pieter later interprets as coupling to a noosphere.
 - **CANON:** The protagonist cannot fully use the mature system, while a large and diverse population is likewise incompatible or refuses participation.
 - **PROVISIONAL:** The principal hidden danger is semantic convergence: people remain individually recognizable but lose fundamentally different conceptual worlds.
 - **PROVISIONAL:** The danger is difficult or impossible to perceive from fully inside the connected system because its visible social outcomes continue improving.
 - **PROVISIONAL:** The novel acts as a counter-pattern intended to preserve belonging without complete legibility or absorption.
 - **PROVISIONAL:** The countermeasure may restore uncertainty, loneliness, conflict, and reduced collective capacity, while recruiting readers without informed consent.
 
+## Test-reading form and prose
+
+- **CANON:** Hard changes of era, date, place, document type, or narrative frame use a centered `* * *` marker plus a place-and-date heading where appropriate.
+- **CANON:** The final prose uses controlled leakage: concrete lived experience first, selective older-Pieter interpretation second.
+- **CANON:** Early dialogue remains incomplete and socially mistimed; middle-era speech becomes strategic; late connected dialogue may become unnaturally efficient.
+- **CANON:** Recurring characters require distinct goals, flaws, independent lives, and syntactic habits. They must not share one aphoristic argumentative voice.
+- **CANON:** Signals and Lives preserve messy, incomplete, contradictory source material. Repetition belongs mainly to Pieter’s archival taxonomy, not to every source document.
+- **CANON:** The compressed test novellas are structural diagnostics, not prose templates or canon.
+
+## Underlying warning
+
+- **CANON:** Loss of agency under agentic AI and corporate mediation is one valid interpretation, not the novel’s explicit political thesis.
+- **CANON:** The broader danger is premature closure of human possibility through systems that interpret, coordinate, and act too successfully.
+- **CANON:** This warning must remain legible even if the noosphere does not exist.
+- **CANON:** The connection system stands in for unknown second-, third-, and later-order effects of a post-AI world, not only current product trajectories.
+
 ## Working title
 
 - **CANON:** The current working title is **Collapse**.
 - **CANON:** The title refers to the collapse of worlds and institutions, the dot-com market crash, wave-function collapse, and the possibility that collapse is also the moment something becomes real.
-- **CANON:** Public-facing titles should not disclose the noosphere as the trilogy's deep explanation.
+- **CANON:** Public-facing titles should not disclose the noosphere as the trilogy's possible deep explanation.
 
 ## Crisis focus and semantic prosthesis
 
@@ -114,9 +130,10 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** He experiences this reversal as a state in which he feels unusually capable, valuable, and fully alive.
 - **PROVISIONAL:** He deliberately cultivates and sometimes seeks crises because they grant access to this state.
 - **CANON:** This trait contributes to his skill at seeing structural patterns, exploiting failing systems, and anticipating outcomes.
-- **CANON:** Before the neural project, P uses contemporary AI as an external semantic prosthesis: a way to give a system vague impressions and search for concepts or patterns he cannot yet name.
+- **CANON:** Before the neural project, Pieter uses contemporary AI as an external semantic prosthesis: a way to give a system vague impressions and search for concepts or patterns he cannot yet name.
 - **CANON:** The later memory system combines that semantic-search experience with engineering lessons from the personal music device; neither precursor alone is the transformative infrastructure.
 - **CANON:** The primary thematic conflict is social and psychological: belonging without absorption, and understanding without erasing irreducible difference.
+- **CANON:** Accurate information, timely response, and successful coordination are not automatically equivalent to intimacy or understanding.
 - **CANON:** The AI warning is secondary but real: when AI becomes the medium through which people understand themselves and one another, experiences it cannot translate may struggle to remain socially real.
 - **CANON:** The danger does not require malicious AI. It follows from helpful interpretation, normalization, and semantic convergence working too well.
 
@@ -153,9 +170,9 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** Before and during the dot-com collapse, the protagonist builds a system that gathers weak signals from heterogeneous and unlikely sources and distills them into patterns he can interpret.
 - **PROVISIONAL:** He uses those patterns to anticipate market movements and gains wealth and influence.
 - **CANON:** His gift includes creating patterns that other people and systems then follow, not merely detecting them.
-- **PROVISIONAL:** Some local predictions and market interventions become partly self-fulfilling; P does not cause the dot-com collapse itself.
+- **PROVISIONAL:** Some local predictions and market interventions become partly self-fulfilling; Pieter does not cause the dot-com collapse itself.
 - **PROVISIONAL:** The same system reveals traces of other apparent pattern-makers and initiates the post-2001 conspiracy investigation.
-- **PROVISIONAL:** He later recognizes the system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
+- **PROVISIONAL:** He later interprets the system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
 
 ## Phase change and nucleation
 
@@ -178,29 +195,29 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Book escalation
 
-- **CANON:** Book I combines grounded historical coming-of-age and hacking with the full late-era technology arc; faint apparent magic remains deniable.
-- **CANON:** Book II foregrounds the conspiracy investigation, apparent magic, impossible correspondences, and possible reach-back effects while preserving conventional explanations.
-- **CANON:** Book III reveals the noosphere, far-future humanity, atemporal causation, and eldritch-scale consequences.
+- **CANON:** Book I is primarily a lived historical coming-of-age story with science-fiction bookends. It contains the full late-era technology arc and only deniable uncanny material.
+- **CANON:** Book II has the provisional title **The Prophecy Conspiracy** and must function as a fair-play mystery. The reader investigates who possesses future knowledge and what future they are trying to create.
+- **CANON:** Book II ends with a persuasive apparent solution: a real conspiracy has access to information originating beyond the present. The mechanism remains unexplained.
+- **CANON:** Book III rules out ordinary stable messages from an existing future intelligence, then turns to myth, ritual, religious experience, psychedelics, magic, and uncertain semantic phenomena.
+- **CANON:** Book III presents the noosphere as Pieter’s strongest synthesis, not as a mathematically proven substrate.
 - **CANON:** The LPMud maze appears early in Book I and initially reads as a playful, ordinary student episode.
 
 ## Timeless possibility and physical collapse
 
-- **CANON:** The noosphere has no intrinsic causal direction equivalent to physical time.
-- **CANON:** It contains unresolved possibilities and non-singular meanings rather than explicit, fully formed information.
-- **CANON:** Physical reality is produced when one possibility survives collapse and becomes part of irreversible history.
-- **CANON:** Collapse removes incompatible alternatives from physical reality; the survivor becomes fixed “like a fly in amber.”
-- **CANON:** The past is crystallized. The future remains plural but constrained by everything already fixed.
-- **CANON:** A future attractor may constrain broad outcomes without fixing their exact physical incarnation.
-- **CANON:** Prophecy perceives attractor shapes, roles, and constraints rather than a completed future record.
-- **CANON:** Far-future humanity does not send ordinary messages backward in time; its possible form can bias meaning-adjacent unresolved events.
+- **PROVISIONAL AUTHOR MODEL:** The noosphere has no intrinsic causal direction equivalent to physical time and may contain unresolved possibilities rather than explicit future information.
+- **PROVISIONAL AUTHOR MODEL:** Physical reality may be understood as the irreversible survivor of a collapse from several compatible possibilities.
+- **CANON:** The narrative must preserve alternative interpretations of the same evidence.
+- **CANON:** The fixed past constrains future possibility; some broad connected future may have become an attractor without already existing as an intentional agent.
+- **CANON:** Prophecy is strongest about direction, role, and constraint and weak about arbitrary exact details.
+- **CANON:** Far-future humanity does not demonstrably send ordinary messages backward. Book II may make that hypothesis persuasive before Book III invalidates its mechanism.
 
 ## Magic
 
-- **CANON:** Magic works by biasing which physically possible outcome survives collapse.
+- **PROVISIONAL AUTHOR MODEL:** Magic may work by biasing which physically possible outcome survives collapse.
 - **CANON:** Magic cannot alter the fixed past, violate physical law, create energy, or force a physically impossible event.
-- **CANON:** The noosphere is not an information space, and computation does not generate magical power.
-- **CANON:** Information and interpretation are already forms of partial semantic collapse.
-- **CANON:** Explicit belief is not a binary prerequisite. Intent, recognition, repetition, social participation, and irreversible commitment can strengthen a pattern.
+- **CANON:** Pieter’s model treats the noosphere as prior to explicit information; computation does not generate magical power in that model.
+- **PROVISIONAL AUTHOR MODEL:** Information and interpretation can be treated as partial semantic collapse.
+- **CANON:** Pieter’s operational method uses intent, recognition, repetition, social participation, and irreversible commitment. Its effectiveness does not prove his cosmology.
 - **CANON:** Dark magic is the deliberate foreclosure of possible meanings, identities, or futures.
 - **CANON:** Sacrifice gains force through irreversible commitment, not through released life, information, or computational energy.
 - **CANON:** Real historical atrocities will not be reframed as occult operations or magical fuel.
@@ -212,18 +229,18 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** Babel may be an early cultural shadow of far-future connected humanity.
 - **CANON:** Babel can recur in different eras as universal language, collective ascent, civilization-scale coordination, and protective fragmentation.
 - **CANON:** Science fiction can function inside the cosmology as prophecy, warning, blueprint, attractor, inoculation, or nucleation seed.
-- **CANON:** Embedded uncanny case stories collected by P can appear through Signals and Lives.
-- **CANON:** P's act of selecting and linking those cases may strengthen or instantiate the pattern he believes he is merely documenting.
+- **CANON:** Embedded uncanny case stories collected by Pieter can appear through Signals and Lives.
+- **CANON:** Pieter's act of selecting and linking those cases may strengthen or instantiate the pattern he believes he is merely documenting.
 - **CANON:** Inclusion of the cases in the physical novel makes them part of the counter-spell.
 
 ## Antagonism, wizard motif, and ending
 
 - **CANON:** The trilogy does not require one continuous villain; each book needs active human opposition, systemic incentives, and a deeper misunderstood pattern.
-- **CANON:** Far-future humanity should function primarily as an attractor or emergent pressure rather than a conventionally malicious antagonist.
+- **CANON:** In Pieter’s Book III model, far-future humanity functions as an unborn attractor or emergent pressure rather than a conventionally malicious antagonist.
 - **CANON:** The hero-shaped journey is gradually revealed as a trickster's journey.
-- **PROVISIONAL:** P's wizard identity forms a three-book sequence: LPMud wizard, financial or market “wizard,” and finally a genuine noospheric wizard.
+- **PROVISIONAL:** Pieter's wizard identity forms a three-book sequence: LPMud wizard, financial or market “wizard,” and finally a person acting as a noospheric wizard without objective confirmation that his model is true.
 - **CANON:** The final action may resolve, but the moral and philosophical judgment must remain open.
-- **CANON:** Readers should be able to form incompatible defensible conclusions about P's intervention.
+- **CANON:** Readers should be able to form incompatible defensible conclusions about Pieter's intervention.
 - **CANON:** Discussion and disagreement after reading are part of the novel's noospheric function.
 - **CANON:** Present-day conversational AI's influence on thought is an author-level precursor, not an argument the novel must state explicitly.
 
@@ -237,40 +254,55 @@ This file contains decisions already accepted in discussion. It should remain sh
   - early: belonging found, fractured, abandoned;
   - middle: power gained, investigated, reinterpreted;
   - late: connection created, fought over, surrendered.
-- **CANON:** All three books return to 2048 as narrative present. Book I begins with the fixed two-line 2048 frame and immediately enters Berlin; Books II and III open in the continuing 2048 crisis.
-- **CANON:** Later books may deepen or overturn the meaning of an earlier scene, but may not reveal that viewpoint-P silently possessed a decisive fact the earlier narration unfairly concealed.
+- **CANON:** All three books return to 2048 as narrative present. Book I begins with the fixed two-line frame, a marked break, and an immediate Amsterdam crisis scene before later entering Berlin; Books II and III open in the continuing 2048 crisis.
+- **CANON:** Later books may deepen or overturn the meaning of an earlier scene, but may not reveal that viewpoint Pieter silently possessed a decisive fact the earlier narration unfairly concealed.
 
 ## The second world ending
 
 - **CANON:** The second world ending spans the dot-com collapse and the destruction of the World Trade Center on 11 September 2001 as separate events within one historical transition.
 - **CANON:** The dot-com crash ends the 1990s technological dream of an open, borderless, automatically liberating Web.
 - **CANON:** 9/11 ends the post-1989 political dream of steadily increasing openness, stability, and the disappearance of ideological history.
-- **CANON:** P foresees and profits from the dot-com collapse.
-- **CANON:** P does not cause, predict, enable, or knowingly profit from 9/11.
+- **CANON:** Pieter foresees and profits from the dot-com collapse.
+- **CANON:** Pieter does not cause, predict, enable, or knowingly profit from 9/11.
 - **CANON:** 9/11 will not be reframed as an occult act, noospheric spell, or event secretly caused by the protagonist.
-- **CANON:** P's public reputation as a financial or market wizard arises after the dot-com collapse.
+- **CANON:** Pieter's public reputation as a financial or market wizard arises after the dot-com collapse.
 - **CANON:** The three endings form a moral progression: the first he lived through; the second he foresaw and profited from; the third he caused.
 
 ## Personal relationships
 
-- **CANON:** P has genuine emotion and empathy. His difficulty is timely conscious access to implicit social cues, not absence of concern.
+- **CANON:** Pieter has genuine emotion and empathy. His difficulty is timely conscious access to implicit social cues, not absence of concern.
 - **CANON:** Family and recurring personal relationships must appear on the page; absence alone will not be used as shorthand for isolation.
-- **CANON:** P needs companions, critics, friends, attempted love, and opponents through whom the investigation and philosophical conflict can be dramatized in dialogue.
-- **PROVISIONAL:** HIP'97 is the emotional high point of P's early experience of belonging.
-- **CANON:** At HIP'97 P witnesses the completion and celebration of the international PGP 5.0i effort from outside its inner circle. He understands the immediate pattern of legal circumvention, replication, and irreversible publication, but does not foresee Bitcoin, autonomous agents, or the noospheric significance of the act.
-- **CANON:** P is hacker-adjacent to cryptographers and crypto-anarchists but is not himself a cryptographer. His strength is recognizing the social and structural consequences of technical primitives, not designing their mathematics.
+- **CANON:** Pieter needs companions, critics, friends, attempted love, and opponents through whom the investigation and philosophical conflict can be dramatized in dialogue.
+- **PROVISIONAL:** HIP'97 is the emotional high point of Pieter's early experience of belonging.
+- **CANON:** At HIP'97 Pieter witnesses the completion and celebration of the international PGP 5.0i effort from outside its inner circle. He understands the immediate pattern of legal circumvention, replication, and irreversible publication, but does not foresee Bitcoin, autonomous agents, or the noospheric significance of the act.
+- **CANON:** Pieter is hacker-adjacent to cryptographers and crypto-anarchists but is not himself a cryptographer. His strength is recognizing the social and structural consequences of technical primitives, not designing their mathematics.
 - **CANON:** Crypto-anarchism may recur as a minor historical current involving pseudonymity, privacy, digital cash, smart contracts, discarded keys, and systems that survive their creators. The trilogy must not become a cryptocurrency story.
 - **CANON:** Satoshi Nakamoto may appear in a short Signal or investigative thread as an unresolved creator-shaped absence, but the story never confirms that Satoshi or the cypherpunks understood the noosphere or deliberately practised targeted spellweaving.
-- **PROVISIONAL:** Later hacker camps, CCC events, EMF, hackerspaces, and makerspaces show both continuity and alternative lives P might have chosen.
+- **PROVISIONAL:** Later hacker camps, CCC events, EMF, hackerspaces, and makerspaces show both continuity and alternative lives Pieter might have chosen.
+
+## Character lives, archetypes, and viewpoint
+
+- **CANON:** Major recurring characters must have lives and changing arcs that exceed their thematic function. Love, work, family, health, aging, friendship, shame, ambition, grief, habit, and ordinary responsibility may matter without serving the noosphere argument.
+- **CANON:** Author-side prose autobiographies will be written for major characters before detailed scene drafting. These include long periods without Pieter, relationships beyond him, offstage change, self-deception, and events the main plot never uses.
+- **CANON:** A planned thematic beat does not justify a character's presence. Characters may be absent from scenes when their current emotional reality gives them no reason to attend.
+- **CANON:** Archetypes remain hidden design pressure. Characters are not assigned as embodiments of reader types, philosophical positions, or mythic roles, and each major character may contradict or outgrow an apparent role.
+- **CANON:** Major characters may receive full viewpoint chapters. Viewpoint widens cautiously across the trilogy while Pieter remains its gravitational centre.
+- **CANON:** Every viewpoint obeys the same fairness rule: a character may be mistaken or self-deceiving but may not silently conceal a decisive fact that would naturally occupy their thought.
+- **CANON:** Anke remains mostly outside the book. A few strong emotional strokes imply a substantial life beyond Pieter and beyond the trilogy; she is not a regular viewpoint or thematic spokesperson.
+- **CANON:** Emotional action comes before thematic interpretation. A scene must matter as human experience even when the reader misses its archetypal or cosmological resonance.
 
 ## Technology chronology
 
 - **CANON:** Before 2026, all depicted technology must already exist in recognizable real-world form or be a conservative use of then-existing systems.
 - **CANON:** The speculative neural and cognitive technology belongs to the late era.
-- **CANON:** P does not found the neural-interface company. He acquires a major stake or control after its founders demonstrate promising signal-extraction prototypes.
-- **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies P's own latent social-emotional processing.
+- **CANON:** Pieter does not found the neural-interface company. He acquires a major stake or control after its founders demonstrate promising signal-extraction prototypes.
+- **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies Pieter's own latent social-emotional processing.
 - **CANON:** The music device and memory device use related engineering methods but address different cognitive functions.
 - **CANON:** The music device is personal, transient, nonverbal, ambiguous, and not itself the source of the tragedy.
+- **CANON:** It genuinely improves Pieter's timing, attention, social participation, and capacity for intimacy, but it does not provide another person's meaning or create closeness by itself.
+- **CANON:** Pieter may become socially effective enough to appear “fixed” while remaining unsure whether navigation, performance, and accurate information amount to mutual understanding.
+- **CANON:** A close relationship must experience both the gift and the limit: the device lets Pieter arrive in time, then later tempts him to trust his mediated model over what the other person actually chooses to say.
+- **CANON:** The larger tragedy begins when Pieter generalizes from assistance that preserves ambiguity to infrastructure that completes interpretation.
 - **CANON:** The memory system begins with deliberate silent articulation and speech-motor sensing, then advances toward implanted speech-planning detection, storage, and AI-assisted retrieval.
 - **CANON:** The mature system represents meaning in a machine-native high-dimensional semantic space rather than in one human language.
 - **CANON:** Similar meanings may occupy nearby regions across natural languages; language becomes an input/output layer over an unaided-human-incomprehensible latent representation.
@@ -287,25 +319,25 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Far future, book, film, and sacrifice
 
-- **CANON:** Far-future humanity is presented at the end of Book II as the apparent antagonist.
-- **CANON:** Book III reinterprets it as a powerful noospheric attractor rather than a conventional centralized enemy.
+- **CANON:** Book II ends with the apparent discovery that a real conspiracy receives knowledge originating beyond the present.
+- **CANON:** Book III rules out stable messages from an existing future intelligence and allows Pieter to reinterpret the evidence as an unborn attractor, without proving that model.
 - **CANON:** Its broad emergence may be unavoidable while its exact incarnation, timing, plurality, inclusion, and violence remain malleable.
-- **CANON:** P buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
-- **CANON:** The main narrative appears to end with that purchase, leaving the reader to assume P will personally attempt a stronger spell through film.
-- **CANON:** P destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
+- **CANON:** Pieter buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
+- **CANON:** The main narrative appears to end with that purchase, leaving the reader to assume Pieter will personally attempt a stronger spell through film.
+- **CANON:** Pieter destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
 - **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
-- **CANON:** An epilogue in the form of a newspaper or trade-press investigation reveals that P created an economically autonomous AI production entity with its own treasury, adaptation rights, and an irreversible mandate to commission one or more incompatible versions of the work.
+- **CANON:** An epilogue in the form of a newspaper or trade-press investigation reveals that Pieter created an economically autonomous AI production entity with its own treasury, adaptation rights, and an irreversible mandate to commission one or more incompatible versions of the work.
 - **CANON:** The production entity has no living human controller, beneficiary, administrative key, or authoritative interpretation capable of terminating or settling its mandate.
-- **CANON:** P discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
+- **CANON:** Pieter discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
 - **CANON:** The epilogue reveals only the mechanism continuing the intervention. It never confirms whether a film is completed, whether the spell works, or what humanity becomes.
-- **CANON:** The autonomous entity carries a quiet final irony: in trying to prevent one AI-mediated collapse, P may have created the seed of a more conventional autonomous-agent catastrophe.
+- **CANON:** The autonomous entity carries a quiet final irony: in trying to prevent one AI-mediated collapse, Pieter may have created the seed of a more conventional autonomous-agent catastrophe.
 
 ## Messiah pattern and sacrificial undertow
 
-- **CANON:** P's final arc carries an understated messianic and sacrificial pattern, but he is not a divinely chosen figure and the trilogy is not a direct Christian allegory.
+- **CANON:** Pieter's final arc carries an understated messianic and sacrificial pattern, but he is not a divinely chosen figure and the trilogy is not a direct Christian allegory.
 - **CANON:** The pattern should work like a deep literary undertow: readers may recognize hidden knowledge, warning, followers, betrayal, sacrifice, disappearance, disputed teachings, and a posthumous institution without the narrative explicitly identifying the scheme.
-- **CANON:** P does not consciously announce or perform the role of Messiah. Other people, institutions, and later interpretations create much of the role around his absence.
-- **CANON:** The sacrifice proves irreversible commitment, not moral correctness. It must not absolve P or confirm that his diagnosis and intervention were right.
-- **CANON:** P cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
+- **CANON:** Pieter does not consciously announce or perform the role of Messiah. Other people, institutions, and later interpretations create much of the role around his absence.
+- **CANON:** The sacrifice proves irreversible commitment, not moral correctness. It must not absolve Pieter or confirm that his diagnosis and intervention were right.
+- **CANON:** Pieter cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
 - **CANON:** The autonomous production entity may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
 - **CANON:** Secular, psychological, technological, religious, and noospheric readings of the pattern must remain simultaneously available.

@@ -1,9 +1,11 @@
-# Protagonist
+# Pieter Vos
 
 **Status: PARTLY CANON**
 
 ## Fixed frame
 
+- Full name: **Pieter Vos**.
+- **Piet** is used by close early friends and family; **Vos** appears in public and documentary contexts.
 - Born around 1972 in Western Europe.
 - Seventeen during the fall of the Berlin Wall.
 - Studies computer science.
@@ -95,7 +97,7 @@ Faces a world where his deepest value has been realized in a form that excludes 
 
 ## Questions
 
-- Name and nationality?
+- Nationality and exact family geography?
 - Family and class background?
 - Why Berlin in 1989?
 - Sexual and romantic history?
@@ -215,6 +217,30 @@ The tragedy is that he externalizes a compensatory process, scales it for everyo
 eventually creates a system whose deepest form requires the automatic social coupling he
 never possessed.
 
+## Social competence versus closeness
+
+The music device can make Pieter markedly better at social timing without resolving his deeper
+uncertainty about intimacy.
+
+He may become able to:
+
+- stop an explanation before it becomes cruel;
+- notice an invitation while it is still open;
+- respond to discomfort before the other person withdraws;
+- perform unusually well in meetings and public life;
+- sustain relationships that would otherwise fail through mistiming.
+
+These gains are real. They also tempt him to treat social life as another navigable system. He can
+know that a moment has changed without knowing why, and he can make the expected response without
+knowing whether it is the response he freely chooses.
+
+A close partner should initially experience the device as a gift, then later object when Pieter
+uses its output to overrule her spoken account of herself. He must learn that information about a
+relationship is not the same as a relationship.
+
+This repeats the maze: he can find the route without possessing the map, and he can mistake
+successful passage for understanding the place.
+
 ## Personal blind spot about premature interpretation
 
 Because interpretation has always arrived late for him, faster interpretation initially
@@ -321,7 +347,9 @@ He no longer asks ordinary communities to admit him. He creates value, infrastru
 
 The music device lets him participate in social timing without erasing ambiguity. It is the first technology through which he finds a more natural place among people.
 
-His tragedy is not that the device is corrupt. It is that its success convinces him that every inaccessible human process should be extracted, standardized, shared, and made universally useful.
+It may make him appear fixed: colleagues find him perceptive, public encounters become easier, and an intimate relationship can finally remain open long enough to deepen. Yet the device gives him relational structure rather than another person's meaning. He can become better at navigating people while remaining unsure whether he has become closer to them.
+
+His tragedy is not that the device is corrupt. It is that its success convinces him that every inaccessible human process should be extracted, standardized, shared, and made universally useful. He treats the ambiguity and incompleteness that kept him involved as defects awaiting a better model.
 
 ## Empathy rule
 
@@ -375,3 +403,16 @@ He cannot know whether the sacrifice is demanded by the physics of the noosphere
 humanity's inherited stories, or attractive because it converts his guilt into a redemptive role.
 
 His sacrifice proves that he is committed. It does not prove that he is right.
+
+
+## Test-reading lesson: language
+
+Pieter's narrative intelligence must not leak uniformly into every age and every character.
+
+Young Piet notices concrete patterns before he can formulate their meaning. Middle-era Pieter develops polished professional language. Older Pieter can produce aphoristic retrospective compression, but controlled leakage prevents him from explaining every scene while it happens.
+
+## Noosphere uncertainty
+
+Pieter's final model may be brilliant, dangerous, grandiose, wrong, or several of these.
+
+His willingness to destroy the method must not become proof that the ontology was true. He may be containing a real physical discovery, an exceptionally effective manipulation system, or the most consequential expression of his lifelong need to turn patterns into agency.

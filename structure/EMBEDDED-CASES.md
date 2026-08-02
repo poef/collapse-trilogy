@@ -113,3 +113,26 @@ Every reader:
 - carries a variant into later discussion.
 
 Their plurality helps the book maintain semantic mass without one fixed meaning.
+
+
+## Archive realism
+
+Not every case should follow ordinary causes, one anomaly, and a tidy category.
+
+Include:
+
+- cases that collapse completely under investigation;
+- controls where nothing anomalous occurs;
+- fragments too damaged to classify;
+- a human story retained despite no evidentiary value;
+- entries Pieter removes and later restores;
+- competing versions without a privileged original;
+- marginal corrections from companions;
+- a case in which Pieter combined two people or dates;
+- a supposed prophecy written after the event.
+
+The reader should see both the human disorder and Pieter's desire to make it comparable.
+
+## Book III ambiguity
+
+Cases may support the noosphere model without proving it. Every important apparent magical effect retains at least one plausible route through psychology, rhetoric, expectation, institutions, coincidence, or unknown ordinary physics.

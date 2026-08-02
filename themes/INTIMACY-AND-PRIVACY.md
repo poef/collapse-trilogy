@@ -18,6 +18,22 @@ They can:
 
 This must sometimes be beautiful.
 
+## Information is not intimacy
+
+The music device and memory layer can provide increasingly accurate information about another
+person's state, history, and likely meaning. That can remove genuine barriers to closeness.
+
+But intimacy also requires acts that no model can complete on someone's behalf:
+
+- choosing to disclose;
+- risking misunderstanding;
+- trusting that the other person may respond badly;
+- accepting that neither person yet knows what a feeling means;
+- allowing the other to remain partly unknown.
+
+The novel should not choose between mediated and unmediated intimacy. It should show that access can
+be necessary without being sufficient.
+
 ## The protected interval
 
 Ordinary thought has a private interval between occurrence and disclosure.

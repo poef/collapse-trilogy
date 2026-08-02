@@ -49,3 +49,44 @@
 - What is the simplest wrong explanation?
 - Has the text fairly supplied clues for later reframing?
 - Is unresolved mystery creating depth or merely withholding information?
+
+
+## Test-reading checks
+
+- [ ] Does the scene contain lived action before retrospective interpretation?
+- [ ] Does a hard change of timeframe or document use `* * *`?
+- [ ] Could the dialogue be reassigned to another character without changing its syntax? If yes, differentiate it.
+- [ ] Is a polished aphorism earning emphasis, or merely closing the scene on schedule?
+- [ ] Does the source material look like its actual source, rather than Pieter’s later summary?
+- [ ] Are Pieter’s corrections, uncertainty, and classification history visible?
+- [ ] In Book II, can the reader identify suspects and test the prophecy theory from available clues?
+- [ ] In Book III, does the scene increase evidence without authoritatively proving the noosphere?
+- [ ] Does the convergence danger remain concrete without being reduced to an explicit political lecture?
+- [ ] Would the scene still matter if the reader rejected Pieter’s cosmology?
+
+
+## Character-life pass
+
+- Does the character have something at stake that is unrelated to Pieter and the central argument?
+- Has their offstage life changed since the previous appearance?
+- Are personal, relational, and world-facing arcs moving too neatly together?
+- Does changing belief cost them anything?
+- Could they surprise their younger self without becoming a different person?
+- Would they actually attend this scene?
+- Is absence emotionally stronger than convenient presence?
+- Has an archetypal resonance become an allegorical instruction?
+
+## Viewpoint pass
+
+- Does a non-Pieter chapter tell its own story?
+- Does it reveal action or consequence Pieter could not contain?
+- Is the chapter merely explaining how to read a previous scene?
+- Is any knowledge hidden unfairly from inside the viewpoint?
+- Does widening the camera deepen Pieter's tragedy without dissolving the trilogy's centre?
+
+## Reader-freedom pass
+
+- Does the scene permit an intelligent reader to reject Pieter's interpretation?
+- Are benefits and harms both represented through lived consequences?
+- Is emotion opening reflection, or being used to prevent it?
+- Would the scene still matter to a reader who rejects the noosphere?
