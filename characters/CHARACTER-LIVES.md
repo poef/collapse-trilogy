@@ -88,3 +88,27 @@ When a character reappears after years, they must not return merely updated on t
 A useful final test:
 
 > By the last book, can this person do something that would surprise their younger self while remaining unmistakably the same person?
+
+## Distinct cognitive engines
+
+Pieter cannot be the only major character whose mind has a distinctive shape. His hacker, mathematical, technical, artistic, founder, activist, and archival milieus plausibly contain many eccentric or psychologically divergent people.
+
+Do not distribute diagnostic labels as cast functions. Instead, each autobiography should establish what living inside this mind is like:
+
+- what captures attention and what disappears from it;
+- where the person becomes unusually capable;
+- which ordinary demands they handle badly;
+- sensory, emotional, social, or temporal sensitivities;
+- rituals, compulsions, rehearsals, avoidance, or self-regulation;
+- how shame, anger, affection, fear, and overload transform into behaviour;
+- characteristic memory strengths and absences;
+- a defence that once protected them and later becomes costly;
+- aspects they regard as normal that others find eccentric or difficult.
+
+Pieter may feel at home in hacker culture not because everyone is tolerant, but because many participants are conventionally awkward in different ways and exceptionally capable in narrow conditions.
+
+The test is not whether each person has a named condition. It is:
+
+> Apart from their opinions and biography, what makes living inside this person unlike living inside anyone else?
+
+These cognitive engines must change in expression with age, stress, health, status, and environment. They should create affinity and conflict independently of the trilogy's themes.

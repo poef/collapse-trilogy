@@ -42,6 +42,11 @@ Dates remain provisional unless marked canon.
 - **CANON:** 9/11 completes the ending of the post-1989 political world.
 - **CANON:** P emerges from the combined transition wealthy, influential, and more committed to separation than belonging.
 
+### Early-era communication ecology
+- **CANON DESIGN RULE:** The early era remains materially heterogeneous. Pieter owns poor or obsolete equipment while universities, companies, and hacker circles give him temporary access to advanced systems.
+- **RESEARCH:** Verify devices, prices, Dutch networks, access rules, and social normality for every dated scene.
+- **CANON DESIGN RULE:** Fixed places, paper, advance planning, memory, and genuine absence shape action before mobile and online presence become ordinary.
+
 ## Middle era — 2002–2028
 
 ### 2002–2006 — financial wizard
@@ -63,6 +68,11 @@ Dates remain provisional unless marked canon.
 - **PROVISIONAL:** An existing neural company demonstrates limited signal extraction and translation.
 - **CANON:** P buys a major stake or control rather than founding it.
 - **PROVISIONAL:** His motive combines personal social access, pattern research, and recognition of a major technology transition.
+
+### Middle-era interface transition
+- **CANON DESIGN RULE:** Physical tools migrate into computers, smartphones, cloud accounts, social platforms, and separate applications at different rates.
+- **CANON DESIGN RULE:** Social media's opportunities, harms, validation systems, and political coordination belong visibly to this era.
+- **PROVISIONAL:** From 2026 onward, AI begins selecting, summarizing, translating, and acting across applications before applications disappear from ordinary attention.
 
 ## Late era — 2028–2048
 
@@ -99,3 +109,12 @@ Dates remain provisional unless marked canon.
 - **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.
 - **CANON:** P has destroyed the administrative keys and disappeared.
 - **CANON:** The epilogue reveals no completed film or outcome.
+
+## Communication-layer progression
+
+- **2026–2031 — PROVISIONAL:** AI enters the communication loop while phones and applications remain visible.
+- **2031–2037 — PROVISIONAL:** personal mediation increasingly chooses services and channels; the phone becomes a fallback or legal object.
+- **2037–2043 — PROVISIONAL:** memory and intention become addressable through the separate neural chain.
+- **2043–2048 — CANON DIRECTION:** intent infrastructure becomes ordinary in highly integrated settings; manual zones and legacy layers remain.
+
+See `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.

@@ -611,3 +611,26 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Does any scene use emotion to prevent reflection rather than open it?
 - Can a reader reject the noosphere without being treated as less perceptive or less humane?
 
+## Communication ecology and uneven futures
+
+- Which communication devices, networks, prices, and habits are historically accurate for each dated Dutch scene?
+- What advanced university and hacker infrastructure can poor student Pieter access without owning?
+- Which locations in 2048 remain weakly integrated, and for what economic, technical, political, religious, geographic, or deliberate reason?
+- Which scenes require privacy or uncertainty strongly enough to be set in a manual zone?
+- What visible devices remain ordinary among older, poor, medical, specialist, resistant, and disconnected populations?
+- What does a cheap or outdated personal mediation layer fail to do?
+- Which commercial institutions shape agent recommendations, and how visible is that influence?
+- What replaces feeds, follower counts, public posting, and platform virality as everyday status and validation?
+- How does news travel when human-facing advertising and browsing have declined?
+- Which characters deliberately perform manual acts, and what do those acts mean to them?
+- What exact chain of custody makes each important Janus paper forecast evidentially difficult to fake?
+- Which part of the paper-archive protocol prevents digitization without making security implausibly perfect?
+
+## Psychological diversity
+
+- What is the distinctive cognitive engine of each major recurring character?
+- Which characters receive or reject diagnoses during their lives, and does that matter historically or personally?
+- Which forms of eccentricity belong to hacker, mathematical, founder, artistic, religious, or archival subcultures rather than individual pathology?
+- Which affinities with Pieter arise because their minds differ in compatible ways?
+- Which conflicts arise because similar surface behaviour has different internal causes?
+- How do age, health, status, trauma, intimacy, and technology change each person's regulation strategies?

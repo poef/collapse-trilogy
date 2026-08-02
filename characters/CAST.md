@@ -175,3 +175,18 @@ Private motive and immediate life pressure must alter surface language. The test
 - Anke insists on ordinary responsibility but need not always be correct.
 
 Speech changes with age, work, class, intimacy, fatigue, and connection. Late convergence may make people more mutually legible without erasing personality.
+
+## Psychological-diversity test
+
+The principal cast must not consist of one distinctively neurodivergent protagonist surrounded by psychologically generic people.
+
+For every recurring character, establish:
+
+- a distinctive attention and memory pattern;
+- conditions of unusual competence and ordinary difficulty;
+- private regulation strategies;
+- eccentricities that arise from life rather than decorative quirks;
+- ways their mind fits or clashes with the milieu;
+- changes in these patterns over decades.
+
+Avoid one-to-one diagnostic casting. Similar behaviours can arise from different lives, and named conditions do not determine a complete personality.

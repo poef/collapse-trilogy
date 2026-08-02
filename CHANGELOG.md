@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-08-02 — Communication ecology, uneven futures, and psychological diversity
+
+- Added `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md` with the objects → apps → intent progression, historical working bands, provisional 2026–2048 development, uneven access, manual zones, and scene-level audit.
+- The future is now explicitly distributed by time, place, personal means, and institutional access. Student Pieter can own obsolete equipment while using advanced university and hacker infrastructure.
+- By 2048, most visible applications and gadgets have disappeared behind AI-mediated intent. Visible devices and poorly integrated locations carry social and plot meaning.
+- Added second- and third-order effects for advertising, commerce, social validation, invisible exclusion, privacy, status, poverty, and deliberate manual action.
+- Established the Janus paper archive as a physical-provenance and anti-premature-interpretation mechanism, with controlled unmediated access rather than magical paper security.
+- Added psychological-diversity rules so Pieter is not the only character with a distinctive cognitive engine; autobiographies must develop attention, competence, difficulty, and regulation without diagnostic casting.
+- Added era, communication, cognitive-specificity, and conceptual-accessibility passes to drafting guidance.
+- Integrated `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` into the repository baseline.
+- Added the compact operating `context.md` to the repository and linked the new communication ecology from its resource map.
+
 ## 2026-08-02 — Character lives, viewpoint widening, Moth, and Book II pressure
 
 - Added `characters/CHARACTER-LIVES.md`: autobiography-first character design, multiple independent life strands, offstage chronology, costs of change, and a scene-admission test.

@@ -90,3 +90,29 @@
 - Are benefits and harms both represented through lived consequences?
 - Is emotion opening reflection, or being used to prevent it?
 - Would the scene still matter to a reader who rejects the noosphere?
+
+## Communication-ecology pass
+
+- What communication and coordination options actually exist in this place at this date?
+- What can this character afford, own, borrow, access institutionally, repair, or tolerate?
+- Which older technology or habit remains, and why?
+- Which action requires advance planning, waiting, memory, or physical presence?
+- Which action has disappeared into an app or AI-mediated intention?
+- What failure would force the characters to perform it manually?
+- Is the setting chosen partly because its integration level changes the scene?
+- Could the date be changed and the devices renamed without rewriting the action? If yes, the era is too generic.
+- Does a visible device in 2048 carry a social or practical reason?
+- Does paper preserve provenance or ambiguity that digitization would erase?
+
+## Cognitive-specificity pass
+
+- Apart from opinions and backstory, what makes living inside this character's mind distinctive?
+- Where are they unusually capable?
+- Which ordinary demand do they handle badly?
+- What regulates them under stress?
+- Could another character notice, remember, misunderstand, and recover in the same way?
+- Has the text confused a diagnosis with a personality?
+
+## Conceptual-accessibility pass
+
+Apply `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` whenever a scene depends on philosophical, technical, or cosmological distinctions. The reader should feel and explain the distinction in ordinary language before needing its specialist name.

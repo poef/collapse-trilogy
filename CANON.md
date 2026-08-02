@@ -341,3 +341,14 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Pieter cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
 - **CANON:** The autonomous production entity may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
 - **CANON:** Secular, psychological, technological, religious, and noospheric readings of the pattern must remain simultaneously available.
+
+## Era texture, uneven futures, and cognitive diversity
+
+- **CANON DESIGN RULE:** Technology is unevenly distributed. Scene reality depends on time, place, personal means, and institutional access, not date alone.
+- **CANON DESIGN RULE:** The broad material progression is objects and places in the early era, applications and devices in the middle era, and AI-mediated intention in the late era. Old layers persist inside new ones.
+- **CANON:** By 2048, AI is the ordinary interface across most services. The apparent lack of gadgets and applications is deliberate; infrastructure acts before a visible interface is required.
+- **CANON DESIGN RULE:** Weakly integrated locations require manual planning, verification, navigation, context, and recording. This friction may motivate why a scene occurs there.
+- **CANON DESIGN RULE:** Conventional human-facing advertising largely disappears by 2048; commercial influence shifts into agent selection, trust, interoperability, and definitions of user intent.
+- **CANON DESIGN RULE:** Social media does not simply vanish. Its needs and functions become continuous mediated social presence, including new forms of validation, status, inclusion, and invisible exclusion.
+- **CANON:** The Janus archive appears as physical paper in 2048 because physical originals preserve provenance, order, gaps, and ambiguity outside live semantic indexing. Paper is not inherently secure; controlled unmediated access is required.
+- **CANON METHOD:** Pieter is not the only psychologically distinctive major character. Character autobiographies must develop different cognitive engines without assigning diagnostic labels as thematic functions.

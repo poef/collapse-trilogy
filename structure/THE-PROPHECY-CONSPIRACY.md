@@ -144,3 +144,20 @@ Pieter must then consider whether the forecasts arise from:
 - or a real noospheric substrate.
 
 The future knower disappears from the explanation. The future-shaped pattern does not.
+
+## The Janus paper archive
+
+The archive's physical box in 2048 is a plot mechanism, evidence system, and era marker.
+
+It is not paper because paper is unhackable. It is paper because digital material is automatically indexable, reconstructable, remotely inspectable, reorderable, and interpretable by the universal mediation layer.
+
+The physical originals preserve provenance and ambiguity:
+
+- paper, ink, postmarks, print processes, envelopes, folds, damage, marginalia, crossed-out text, original order, and chain of custody;
+- contradictory documents remain adjacent;
+- gaps remain gaps;
+- an alleged old forecast cannot be dismissed as a newly generated digital artefact merely because its content is convincing.
+
+The scene requires controlled access: no active lenses, recording, live memory layer, or searchable copy; pages remain in order and violation ends access. The procedure is imperfect but creates meaningful friction.
+
+Moth may be controlling not only who sees the archive but how Pieter encounters it. He must read sequentially and decide what matters before an AI supplies a coherent theory. This reinforces her thread-keeper role without making the archive itself supernatural.

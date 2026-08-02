@@ -60,6 +60,9 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter t
 12. Preserve the autonomous-production epilogue and final sacrifice without allowing either to confirm that Pieter was right.
 13. Build Book II's pressure system: unresolved forecast, irreversible deadline, active anticipation, personal cost, and a damaging false victory.
 14. Test candidate non-Pieter chapters against the viewpoint admission and fairness rules.
+15. Build scene-specific communication and device research for the early and middle eras from `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
+16. Define two or three contrasting 2048 integration zones and trace their second- and third-order social effects.
+17. Add cognitive-texture sections to the major character autobiographies before assigning more scenes.
 
 ## Accepted test-reading conclusions
 
@@ -74,3 +77,7 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter t
 - convergence stands in for the broader post-AI collapse of open possibility;
 - the music device genuinely improves access but does not complete intimacy; its personal limit prefigures the larger tragedy;
 - test novellas remain diagnostic rather than canonical prose.
+- technology and communication must be embodied through uneven access, era-specific everyday action, and the objects → apps → intent progression;
+- by 2048 most applications and gadgets have disappeared behind AI-mediated intent, while manual zones and visible devices remain socially meaningful;
+- the Janus paper archive preserves provenance and ambiguity outside live semantic mediation;
+- supporting characters require distinctive cognitive engines rather than appearing psychologically generic beside Pieter.

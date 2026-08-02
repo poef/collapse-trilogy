@@ -62,6 +62,20 @@ What would surprise their younger self while remaining recognizably them?
 
 What do they experience? How do they interpret it? Where are they wrong? Which parts do they simply not care about?
 
+## Cognitive texture and regulation
+
+- What reliably captures their attention?
+- What do they fail to notice or remember?
+- In which conditions do they become exceptionally capable?
+- Which ordinary situations exhaust, confuse, or dysregulate them?
+- What sensory, emotional, social, or temporal sensitivities shape their day?
+- What rituals, rehearsals, jokes, disappearances, substances, routines, or physical actions regulate them?
+- Which defence once helped them and later causes harm?
+- What do they regard as normal that others experience as eccentric?
+- How does this pattern change with age, status, illness, intimacy, and stress?
+
+Do not begin with a diagnosis. Use one only when historically, personally, or medically relevant to the character's life.
+
 ## Voice and behaviour
 
 - vocabulary and syntax;

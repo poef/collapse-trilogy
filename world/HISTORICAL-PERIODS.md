@@ -84,3 +84,17 @@ The uneven period lengths are intentional:
 - the final crisis compresses time into urgent days and hours.
 
 This may rhyme with crystallization and the noosphere, but should not be explained as a literal law of subjective time unless later evidence earns it.
+
+## Material and communication texture
+
+The eras must differ through ordinary action, not only headings, technology names, or historical events.
+
+Use the progression:
+
+- **early:** the room contains the task—objects, places, paper, fixed machines, advance planning, and genuine absence;
+- **middle:** the device contains the task—applications, accounts, notifications, platforms, persistent records, and continuous renegotiation;
+- **late:** the infrastructure contains the task—AI mediates intention across services, while visible devices and manual action become socially meaningful.
+
+This progression is unevenly distributed. Every scene combines time, place, personal means, and institutional access. Student Pieter can own obsolete equipment while using advanced university systems; a 2048 clinic can feel nearly post-interface while a rural, poor, damaged, regulated, or deliberately disconnected location requires explicit planning and manual verification.
+
+See `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md` for the working timeline, adoption distinctions, and scene audit.

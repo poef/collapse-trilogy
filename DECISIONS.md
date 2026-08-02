@@ -459,3 +459,30 @@ recognition becomes possible.
 **Reason:** One-to-one representation would turn the cast into a debate diagram and repeat the semantic closure the trilogy warns against.  
 **Consequences:** Characters may contain contradictory positions and change over time. The book may persuade through lived consequences while preserving alternatives. A reader may reject the noosphere and still fully receive the emotional and political warning.
 
+### 2026-08-02 — Communication ecology and unevenly distributed futures
+
+**Status:** CANON DESIGN RULE  
+**Decision:** Build every era and location through its communication ecology: what exists, who can access it, what must be planned or remembered, what infrastructure performs silently, and what happens when integration fails. Use the broad progression from physical objects and places, through devices and applications, to AI-mediated intention.  
+**Reason:** Date labels and gadget substitutions do not make worlds historically or futuristically distinct. The future is always mixed with older systems and distributed by class, place, institution, age, subculture, and choice.  
+**Consequences:** Student Pieter may use advanced university systems while owning obsolete equipment. 2048 contains seamless districts and manual zones. Locations can be selected because poor integration creates privacy, delay, uncertainty, or mistakes. Drafting uses `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
+
+### 2026-08-02 — Applications disappear behind intent
+
+**Status:** CANON LATE-WORLD RULE  
+**Decision:** By 2048, AI is the apparent universal interface to communication, commerce, navigation, administration, identity, and most services. People usually express an intention rather than selecting an application or gadget.  
+**Reason:** This creates a legible material progression from the early physical world through the app-saturated middle era into a future where technology has disappeared from attention.  
+**Consequences:** Visible devices carry meaning. Advertising to humans largely disappears while commercial influence moves upstream into agent trust and candidate selection. Social validation persists through mediated presence rather than a discrete feed.
+
+### 2026-08-02 — Janus paper archive preserves provenance and ambiguity
+
+**Status:** CANON STORY ELEMENT  
+**Decision:** The Janus archive in 2048 is a controlled box of physical originals. Paper is used because the evidence's order, material provenance, gaps, contradictions, and chain of custody matter, and because live digital mediation would index and interpret it before Pieter encounters it.  
+**Reason:** A paper archive in an interface-free future needs a practical evidentiary purpose rather than nostalgia. It also makes the past physically intrude into 2048 and forces Pieter to read without instant semantic collapse.  
+**Consequences:** Paper is not treated as unhackable. The scene requires isolation from lenses, recording, remote access, and the memory layer. Moth controls both access and sequence.
+
+### 2026-08-02 — Psychological diversity beyond Pieter
+
+**Status:** CANON CHARACTER METHOD  
+**Decision:** Major recurring characters require distinctive cognitive engines as well as biographies and beliefs. Pieter's technical and outsider milieus should contain multiple forms of eccentricity, unusual attention, competence, difficulty, and self-regulation.  
+**Reason:** One psychologically specific protagonist surrounded by “normal” supporting characters would make the cast feel artificial and weaken the credibility of Pieter's belonging.  
+**Consequences:** Autobiographies describe lived cognitive texture before labels. Do not assign diagnoses as cast roles. These patterns change with age, stress, relationships, health, and status.

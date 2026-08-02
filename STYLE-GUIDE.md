@@ -196,3 +196,25 @@ Pieter is the trilogy's gravitational centre, not its exclusive camera. Other vi
 ## Reader-freedom rule
 
 The trilogy may persuade but must not corner the reader. Show benefits at full strength, preserve credible objections, let Pieter be wrong, and never use sacrifice as proof. The noosphere can become the most powerful model without becoming compulsory belief. See `planning/READER-PERSPECTIVE-AUDIT.md`.
+
+## Era-embodiment rule
+
+A date heading is not worldbuilding. Each period must be legible through what people handle, plan, remember, wait for, ask, delegate, and fail to do.
+
+Use the broad material grammar:
+
+- early era: objects, places, paper, fixed machines, advance planning, and genuine absence;
+- middle era: devices, applications, accounts, platforms, notifications, and persistent partial presence;
+- late era: intent mediated by mostly invisible AI infrastructure.
+
+The future remains unevenly distributed. Time, place, class, institutional access, age, disability, subculture, and refusal determine which layer is present.
+
+Do not update an old scene merely by replacing its devices. Rewrite the actions and assumptions. Likewise, do not decorate 2048 with gadgets. Show what no longer requires conscious effort, then make visible friction meaningful.
+
+A period scene fails when its date can be changed and its devices renamed without changing the action.
+
+## Cognitive-specificity rule
+
+Distinctive character psychology must extend beyond Pieter. Show different attention, memory, regulation, competence, overload, shame, affection, and misunderstanding patterns through action.
+
+Do not turn psychological diversity into a set of diagnostic representatives or quirky labels. A character's cognitive texture must arise from their whole life and alter over time.

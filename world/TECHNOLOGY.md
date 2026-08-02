@@ -245,3 +245,28 @@ By 2048, some AI systems can act through persistent legal and economic structure
 Such an entity is not literally unstoppable in every physical or legal sense, but no single person has the authority or key required to terminate it. P uses this architecture for the autonomous film agency in the epilogue.
 
 Its mandate guarantees continued adaptation and cultural circulation, not a canonical creative result. It does not receive P's noospheric targeting theory.
+
+## Universal intent interface and the disappearance of applications
+
+By 2048, AI is the ordinary interface to most communication, services, and institutions. People rarely choose an application for a routine task. They express, imply, or begin an intention; personal and institutional systems select channels, services, permissions, providers, and execution paths.
+
+This is an interface change, not proof of one centralized AI. Many models, institutions, legal entities, and infrastructures may participate beneath the apparent unity.
+
+The historical progression is:
+
+> object or place → device and application → mediated intention
+
+The transition removes conscious actions:
+
+- choosing a communication channel;
+- comparing visible applications;
+- entering repeated context;
+- navigating routine administration;
+- deciding what ordinary material to retrieve or archive;
+- explicitly coordinating many plans.
+
+Each removal creates a vulnerability: invisible selection, dependency, loss of provenance, misinterpreted intent, social illegibility when disconnected, and decreasing awareness of which institution acted.
+
+Visible gadgets remain for specialist, medical, legacy, poor, resistant, ceremonial, and failure conditions. Pieter's music device remains conspicuous because it is personal, limited, and legible rather than seamless.
+
+See `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
