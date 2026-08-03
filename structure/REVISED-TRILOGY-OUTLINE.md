@@ -69,7 +69,7 @@ P arrives at a temporary city of tents, cables, terminals, improvised power, tal
 
 ## 6. Middle era — Amsterdam financial press interview — 2003
 
-P is introduced as “the wizard who saw the crash coming.” He is wealthy, controlled, and irritated by the phrase, but he keeps the article. The interview discusses distressed infrastructure, failed companies, and his apparently impossible timing without yet showing how he made the money. **[RESEARCH: exact transactions and jargon]**
+P is introduced as “the wizard who saw the crash coming.” He is increasingly wealthy, controlled, and irritated by the phrase, but he keeps the article. The public story compresses one narrow, uncertain first position and several later decisions into impossible foresight. The exact financial history now follows `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`; this scene should reveal the persona, not turn the book into finance exposition. **[RESEARCH: exact transactions and jargon]**
 
 - **Book role:** Jumps from hopeful youth to achieved power and creates a withheld moral question.
 - **Strand role:** Begins the middle era with the result of the second collapse.
@@ -77,7 +77,7 @@ P is introduced as “the wizard who saw the crash coming.” He is wealthy, con
 
 ## 7. Middle era — Amsterdam data centre and community hackerspace — 2004
 
-P tours infrastructure acquired from bankrupt firms, then visits a hackerspace where Rik and Saskia have taken different paths: one toward professional security, the other toward civic and community technology. They accept his equipment donation but refuse his attempt to set their direction. Els later asks why he can buy rooms for communities but cannot remain inside them. **[NEW: exact later paths]**
+P visits infrastructure and the secure-hosting company founded by old friends, then visits a hackerspace where Rik and Saskia have taken different paths: one toward professional security, the other toward civic and community technology. They accept his equipment donation but refuse his attempt to set their direction. Els later asks why he can buy rooms for communities but cannot remain inside them. **[NEW: exact later paths]**
 
 - **Book role:** Shows the personal emptiness behind financial success.
 - **Strand role:** Power gives P access without restoring belonging.
@@ -329,7 +329,7 @@ P begins from the belief that humanity's descendants are manipulating history to
 
 ## 2. Early era — European technology markets — late 1999 to early 2000
 
-P's weak-signal methods show a broad collapse in confidence, capital, telecom demand, and startup viability. He tells Saskia and Marten that the system cannot sustain itself, but his warning sounds like another grand pattern nobody can verify. When they do not reorganize their lives around his judgment, he stops trying to persuade them and begins positioning himself. **[RESEARCH: exact signals]**
+Through lunches, customer knowledge, and proximity to real hosting machines, P sees a mismatch between announced telecom demand and actual use, payment, and solvency. He explains part of the contradiction to friends, but not as an oracle and not through a mature prediction engine. He retains a disclosed personal reserve and takes one narrow asymmetric position. **[RESEARCH: exact observations, instrument, timing, and loss risk; supersedes the earlier pre-crash weak-signal-engine version]**
 
 - **Book role:** Reveals the moral choice hidden behind the financial-wizard reputation.
 - **Strand role:** Belonging begins turning into deliberate separation.
@@ -337,15 +337,15 @@ P's weak-signal methods show a broad collapse in confidence, capital, telecom de
 
 ## 3. Early era — Amsterdam, London, Frankfurt, and network Signals — 2000–2001
 
-The dot-com crash is shown at world scale: empty offices, abandoned fibre projects, worthless options, failed suppliers, layoffs, suicides, bankrupt ideals, and an open Web suddenly dependent on whoever can buy the wreckage. P profits through historically plausible positions and distressed acquisitions. **[RESEARCH: finance and specific companies]**
+The dot-com crash is shown at world scale: empty offices, abandoned fibre projects, worthless options, failed suppliers, layoffs, suicides, bankrupt ideals, and an open Web suddenly dependent on whoever can buy the wreckage. P's first limited position pays enough to create independence and early credibility; later decisions, not this one trade alone, build the full financial-wizard reputation. **[RESEARCH: finance and specific companies]**
 
 - **Book role:** Makes the second collapse vivid and material rather than a line in P's biography.
 - **Strand role:** P's unique skill becomes wealth while other people's futures disappear.
 - **Trilogy role:** Shows the moral difference between surviving a collapse and converting it into power.
 
-## 4. Early era — Amsterdam — spring and summer 2001
+## 4. Early/middle transition — Netherlands — date open
 
-Saskia learns how fully P positioned himself and asks why he did not use his credibility, contacts, or money to warn and protect more people. P says nobody would have listened and that intervention would only have made him another casualty. She hears the deeper answer: he has stopped believing connection can change outcomes. Their relationship ends without either ceasing to care. **[NEW final relationship scene]**
+The first market gain changes the group's social geometry after shared scarcity, but the relationship does not need to end immediately in 2001. Current Book I planning places Pieter's eventual company exit after additional platform and investor history, with Renske's later departure mirroring the form rather than the exact cause of his withdrawal. **[SUPERSEDED SEQUENCE: use `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`; exact date and relationship causality remain open]**
 
 - **Book role:** Completes the coming-of-age tragedy through a personal choice.
 - **Strand role:** P abandons belonging before the wider political world ends.

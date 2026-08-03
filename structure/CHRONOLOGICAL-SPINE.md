@@ -49,29 +49,36 @@ For each event, preserve:
 - **False conclusion:** the community can be preserved if its technical freedom is preserved, and sufficiently elegant technical moves can route around social and political conflict.
 - **Later consequence:** he tries to control the community's response to law and adulthood; decades later he traces irreversible publication and creator absence into his own final intervention.
 
-### Fracture, 1998–2000
-- **Desire:** stop the community and relationships from dissolving.
-- **Action:** manipulates information, access, or risk.
-- **Change:** someone else pays for his attempt to keep options open.
-- **False conclusion:** better pattern control would have saved them.
-- **Later consequence:** he begins treating belonging as something infrastructure can provide.
+### Community becomes company, 1998–2000
+- **Desire:** carry technical belonging into adult life without asking institutional permission.
+- **Action:** protects an open core, creates a company when administration fails, invites friends and colleagues into ownership, and makes his home common infrastructure.
+- **Change:** friendship acquires clients, money, architectural authority, and obligations.
+- **False conclusion:** a technically coherent, openly governed system can preserve the community that built it.
+- **Later consequence:** shared scarcity makes later private wealth morally and emotionally asymmetrical.
 
-### Dot-com and 9/11, 2000–2001
-- **Desire:** avoid helplessness and preserve his future.
-- **Action:** profits from the market collapse instead of trying to warn people he believes will not listen.
-- **Change:** accepts separation as identity.
-- **False conclusion:** detachment is the price of seeing clearly.
-- **Later consequence:** wealth and influence replace belonging.
+### Infrastructure under pressure, 1999–2000
+- **Desire:** keep systems and people reachable.
+- **Action:** prepares for Y2K, discloses public-terminal failures, allocates scarce salaries by need, and uses informal IRC ties during an unexpected disaster.
+- **Change:** the hacker network proves its practical social value.
+- **False conclusion:** resilient communication and competent peers are enough to preserve the group.
+- **Later consequence:** Pieter spends decades trying to reproduce the effect through increasingly powerful networks.
+
+### Dot-com and 9/11, 2000–2002
+- **Desire:** preserve autonomy and act on a contradiction he believes he sees.
+- **Action:** uses a disclosed personal reserve for one narrow asymmetric position informed by actual hosting use.
+- **Change:** the imperfect payoff gives him disproportionate freedom after shared scarcity; the crash destroys the first Web dream; 9/11 ends a separate political dream.
+- **False conclusion:** successful pattern recognition justifies emotional distance and private control of capital.
+- **Later consequence:** public legend, jealousy, and exit begin replacing membership with influence.
 - **Boundary:** P does not cause or foresee 9/11.
 
 ## Middle era — power
 
-### Financial wizard, 2002 onward
-- **Desire:** turn foresight into durable autonomy.
-- **Action:** acquires distressed assets, influence, and reputation.
-- **Change:** gains the resources to shape patterns at scale.
-- **False conclusion:** successful outcomes validate his understanding of causality.
-- **Later consequence:** he becomes the kind of hidden pattern-maker he later hunts.
+### Financial wizard, platform, and departure, 2002 onward
+- **Desire:** turn foresight into autonomy while preserving the useful world his friends tried to build.
+- **Action:** permits a public wizard persona, applies role-play to institutions, continues a closed website platform, accepts investment, and later withdraws from the company when conflict becomes emotionally costly.
+- **Change:** technical openness, legal protection, and commercial success all prove unable to preserve equality or trust by themselves.
+- **False conclusion:** clearer architecture, ownership, and responsibility can remove the ambiguity that damages relationships.
+- **Later consequence:** Renske's departure returns the wound; Pieter tries to purchase or build a new communications community and discovers that status prevents peer membership.
 
 ### Case archive and conspiracy
 - **Desire:** identify who else is shaping history.

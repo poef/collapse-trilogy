@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-08-03 — Book I lived-history corridor and chapter architecture
+
+- Expanded the Book I planning route from a general board into a provisional chapter architecture covering community, first company, open-source continuity, shared scarcity, infrastructure, the dot-com insight, platform closure, investor conflict, departure, communications networks, and the late connection arc.
+- Added `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` with source tags, 59 provisional cards, full late-era ancestry, balance rules, and cut priorities.
+- Added `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` to distinguish personal source, friend source, composite material, and deliberate fictional divergence while protecting real identities.
+- Established that HIP'97 precedes any business idea; Pieter's software company begins around 1999 and remains distinct from the secure-hosting company run by friends in the same old bank building.
+- Replaced the mature pre-crash pattern engine with a narrow first asymmetric position based on real infrastructure knowledge and limited personal capital; moved the weak-signal laboratory later.
+- Added living-room company texture, open-core client continuity, recruitment differences, shared cash allocation, the versioned-workspace dispute, Y2K, unexpected-disaster IRC resilience, and public-terminal security testing.
+- Corrected the website-builder, BV, investor, hardware, court, and lawyer corridor to 2004 or later.
+- Added Pieter's communications-company attempt, motorway belonging, acceptance of partial social outsiderness, and Renske departure mirror as provisional character directions.
+- Updated Book I structure, protagonist and cast planning, timeline, chronological spine, canon, decisions, open questions, scene bank, project status, context, and index.
+
+## 2026-08-03 — Book I full-length expansion plan and biographical seeds
+
+- Added `planning/BOOK-I-EXPANSION-BOARD.md` as the working bridge from the compressed seventeen-beat outline to roughly thirty-five scene sequences and a later 30–40 chapter map.
+- Set a working Book I target of approximately 95,000–110,000 words while treating 300–500 pages as format-dependent.
+- Defined locked, provisional, optional-biographical, open-invention, and research statuses so later invention remains possible without silently becoming canon.
+- Added movement budgets, missing connective corridors, supporting-character prerequisites, research blockers, repetition rules, diagnostic probes, and readiness gates before full drafting.
+- Added Canterbury Cathedral, Dans der Dageraad, and a later living cathedral in Spain to Pieter's provisional biography and the scene bank.
+- The LARP thread now includes social navigation through roles and aligned goals, plus the hidden cost of persona, authenticity loss, and uncertainty about where the role ends.
+- The cathedral thread now progresses from music altering attention to communal meaning embodied in ritual, architecture, ordinary lives, and generational continuity.
+- Updated Book I structure, protagonist guidance, project status, open questions, decisions, context navigation, and repository index.
+
 ## 2026-08-03 — Completed artifact reading and book integration
 
 - Added `planning/TEST-READING-CONCLUSIONS-2026-08-03.md`: the large revisions worked; remaining work is concentrated in density, transitions, and several explicit structural corrections.

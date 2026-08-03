@@ -64,10 +64,11 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What legal change frightens his friends into stopping?
 - Does he hack for curiosity, status, ideology, money, access, or revenge?
 - How does he first cross from harmless trespass to consequential crime?
-- What is the source of the illicit money?
-- How is it converted into legitimate capital?
-- Does the startup begin as camouflage and become real, or begin sincerely and absorb the criminal infrastructure?
-- What does it build: security, identity, hosting, payments, routing, communication, reputation, prediction, or something else?
+- Which hacker friends and predecessor colleagues become the early software-company owners?
+- Which fictional location preserves the campus-network and living-room texture without creating a one-to-one map to the source biography?
+- Does the Saturday disaster remain the real historical event, place Pieter there circumstantially, or become a researched composite?
+- What exact software product replaces the source CMS while preserving the open-core / proprietary-layer dynamic?
+- Which roles remain separate characters: social mediator, brilliant systems colleague, numbers-oriented partner, communications mentor, security specialist, network specialist?
 - Which crypto-anarchist or cypherpunk ideas does P encounter directly, and which does he reconstruct only years later?
 - Who at HIP'97 explains the PGP 5.0i action to P in language he understands without giving him implausible access to the inner circle?
 - Should **The Unspent Fortune** be a standalone Signal, part of Nadia's archive, or only a short recurring comparison?
@@ -331,18 +332,19 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which relationship demonstrates the technology's genuine beauty?
 - Which relationship exposes a danger invisible to public metrics?
 
-## Pattern engine and market influence
+## First market success and later pattern engine
 
-- Which unlikely data sources are period-credible before and during the dot-com crash?
-- Does the system aggregate network traffic, job ads, shipping data, support tickets, leaked mail, code activity, media language, or social chatter?
-- What can the protagonist legally obtain, and what requires intrusion?
-- How are predictions expressed: visual shapes, directional tendencies, confidence fields, or suggested interventions?
-- Does he trade directly, advise others, or manipulate the systems producing the signal?
-- Which profitable prediction is actually self-fulfilling?
+- What exact hosting or telecom mismatch does Pieter observe through his friends' infrastructure company?
+- Which historically plausible Dutch-accessible instrument gives limited downside and asymmetric upside?
+- How much personal reserve remains after Pieter supports the company, and what loss would materially hurt him?
+- How early is he, which part of the position fails, and why does he exit imperfectly?
+- How large is the payoff: enough for independence and credibility, but not yet the final financial-wizard fortune?
+- Does a 2004 Google investment remain as a second beat, and who refuses his advice after losing money in a prior telecom collapse?
+- Which later successes, acquisitions, or investments create the full public legend without turning the book into finance fiction?
+- When does Pieter build the actual weak-signal laboratory, and which heterogeneous sources belong to that later institution?
+- Which later profitable prediction is partly self-fulfilling?
 - Who first accuses him of creating the pattern he claims to observe?
-- What market or company is harmed by his intervention?
 - What evidence suggests another actor sees the same pattern?
-- What makes a conventional conspiracy explanation initially more plausible than the noosphere?
 
 ## Phase transition
 
@@ -450,12 +452,13 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 
 ### Second world ending
 
-- What exact signals let P foresee the dot-com collapse?
-- Which historically plausible positions or acquisitions produce his post-crash wealth?
-- Did he ever consider warning anyone, and why does he decide it is futile?
+- Which exact observations of real server use, customer solvency, and announced demand let Pieter identify the bubble's infrastructure contradiction?
+- Which narrow position produces the first payoff, and what later steps create the larger reputation?
+- How do shared scarcity and private gain alter each early-company friendship differently?
+- Does Pieter leave the company soon after the crash or only after the later platform, investor, and court corridor?
 - How are the crash and 9/11 linked thematically while remaining causally separate?
 - What visual, social, and material scenes make the ending feel global rather than merely financial?
-- What is the final choice through which P accepts separation as identity?
+- What is the final choice through which Pieter begins accepting separation as identity?
 
 ### Hacker culture and logs
 
@@ -467,6 +470,21 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Can a full IRC-log chapter remain comprehensible to nontechnical readers?
 - Which parts of the CERT or Sun alert appear as quoted mail, paraphrase, or fictionalized advisory?
 - How does the transcript form change by Book III without becoming a gimmick?
+
+### Book I company and relationship corridor
+
+- Which source-derived company scenes survive the balance pass, and which merge into shorter chapters?
+- What fictional product and city replace the most identifying source details?
+- How is Pieter's substantial architecture payment divided between company runway and disclosed private reserve?
+- What makes the early cash-flow crisis precede the market opportunity plausibly?
+- Which colleague performs social maintenance, and what independent life makes that work costly?
+- Does the versioned-workspace feature appear twice on page or only recur in retrospective reference?
+- What exact event causes Pieter to leave the first company?
+- What does Renske want, build, and protect when she leaves, independently of Pieter's mirror?
+- Does the communications company come through the mentor, an acquisition, or a new venture?
+- Which network experts later help, oppose, or reinterpret Janus?
+- Are Canterbury, Spain, LARP, and motorway all retained, or does one carry the work of two?
+- Does the post-2004 platform/investor/court corridor fit Book I's balance, or should parts become compressed background?
 
 ### Neural company and music device
 
@@ -687,6 +705,27 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Where are adaptation quality and infrastructure reliability visible as class differences?
 - Which temporary settlement has become a mature community with its own political history?
 - What recognizable 2026 place has changed function so completely that a younger character misunderstands its past?
+
+## Book I full-length expansion
+
+See `planning/BOOK-I-EXPANSION-BOARD.md`.
+
+- Which expansion-board slots become chapters, which merge, and which disappear?
+- What is the final working word range once chapter density and page format are known?
+- Which ordinary student and hacker scenes make the early community feel inhabited rather than summarized?
+- Which supporting-character biographies alter or veto currently attractive scenes?
+- Do Canterbury, Dans der Dageraad, and the Spanish cathedral survive as full scenes, embedded memories, brief echoes, or cuts?
+- Who brings Pieter to Dans der Dageraad, and what does that person want from the experience?
+- What exact LARP action tests Pieter's moral distinction between the player and the role?
+- Which professional success first proves that the adopted-persona method works outside the game?
+- Who first tells Pieter that he is managing a conversation rather than participating in it?
+- Where does the successful persona become easier to inhabit than an unperformed self?
+- What concrete worship, maintenance, family, or community details make the Spanish cathedral living rather than picturesque?
+- Which recurring household or user carries the late technology through several generations?
+- Which early refuser, incompatible person, or unrepresentable demand prepares Amsterdam Centraal without announcing the ending?
+- How much dot-com aftermath can Book I show without stealing Book III's full moral and historical reveal?
+- Which three corridor probes should be written first, and what result would cause a scene family to be cut?
+- When are the older outline aliases normalized to the current cast names?
 
 ## Book I emergence scene
 

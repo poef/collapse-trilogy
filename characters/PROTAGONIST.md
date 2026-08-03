@@ -95,6 +95,49 @@ Faces a world where his deepest value has been realized in a form that excludes 
 - creates a new outside;
 - opens the final boundary and cannot restore the previous world.
 
+
+## Early company, money, and shared survival
+
+**PROVISIONAL BIOGRAPHICAL DIRECTION:** Pieter's first company grows from a community rather than a founder myth. He is willing to initiate legal and technical structures, but much of the group's social cohesion is maintained by other people. He recognizes brilliance, invites people into ownership, and can leave an offer open without managing the answer. He also retains final architectural authority over the open core and may underestimate the invisible labour required to keep disagreement human.
+
+During scarcity, money is not personal wealth to him. It is “funny money”: numbers that can be shifted to keep the group alive but cannot buy groceries until clients pay. The owners allocate cash by immediate need and track what the company owes each of them.
+
+Pieter's first private market position is a deliberate divergence from that communal habit. He keeps a disclosed reserve, spends some supporting the group, and risks the remainder on a structure he thinks he sees. The payoff is the first moment capital becomes a tool he alone can direct. That change matters more than the trading mechanics.
+
+## Openness, closure, and architectural authority
+
+Pieter's early open-source system survives the company that funded it. This validates his belief that a durable public foundation can outlive institutions and proprietary layers.
+
+A later closed website platform teaches the opposite lesson. It lets nontechnical people build, but every extension returns to the central owner. Shared features erase local differentiation, and outside innovation cannot enter cleanly. Pieter learns that accessibility without extensibility creates dependency.
+
+He carries both lessons forward. He later builds systems that are technically open to new capabilities while underestimating a deeper closure: new meanings must still become legible inside a shared representation.
+
+## Motorway belonging
+
+**OPTIONAL RECURRING MOTIF:** Pieter likes motorway driving because he can join the distributed behaviour of anonymous motorists. He anticipates hesitation, aggression, lane changes, and rule-breaking without needing to understand anyone personally. His mind routes around irregularity.
+
+Driving gives him belonging through coordinated motion rather than conversation. It also occupies conscious language just enough for nonverbal or subconscious thought to surface. The effect must remain ordinary and embodied in fatigue, weather, roadworks, and risk rather than suggesting supernatural driving skill.
+
+## Acceptance of partial social outsiderness
+
+**PROVISIONAL MIDDLE-ERA CONCLUSION:** After friendship, company, romance, role-play, wealth, and attempted institutional reconstruction, Pieter comes to believe he will never fully inhabit “social society”: the emotional network of tacit cues and unwritten rules.
+
+This is his conclusion about his own experience, not an objective diagnosis and not proof that he can never belong. He stops waiting to become someone else and does not become bitter. Instead, he redirects the desire: if the tacit network remains partly inaccessible to him, perhaps mutual understanding can be made less dependent on tacit access for everyone.
+
+That motivation is humane and dangerous. The later tragedy grows from extending a reasonable accessibility project until representation acquires authority over the represented person.
+
+## Recreating a group through ownership
+
+**PROVISIONAL DIRECTION:** After leaving the first company, Pieter tries to reproduce the old experience through a small communications business. He can recreate difficult work, technical interdependence, shared outages, and a mission. He cannot recreate equality because everyone knows he is owner, investor, or legend.
+
+The failed reconstruction teaches him that a network can be purchased or built more easily than membership. It also introduces people who understand distributed-system failure and later divide over Janus rather than becoming Pieter's loyal team.
+
+## Departure mirror
+
+**PROVISIONAL RELATIONSHIP DIRECTION:** Pieter leaves the first company believing withdrawal is the least damaging solution to tension. Renske later leaves him for reasons belonging to her own life. He understands why and still experiences abandonment.
+
+The parallel should not be exact or punitive. Its function is to make Pieter feel that a rational, necessary departure can wound the person left behind, and to expose his habit of treating exit as cleaner than vulnerability.
+
 ## Questions
 
 - Nationality and exact family geography?
@@ -196,6 +239,34 @@ His skill is not supernatural pattern recognition from birth. It grows from:
 
 This gives him both a real advantage and a recurring error: a pattern can be genuine while
 his explanation of its source is wrong.
+
+## Role-play as social navigation
+
+**PROVISIONAL BIOGRAPHICAL DIRECTION:** During an early-2000s LARP, currently imagined as **Dans der Dageraad**, Pieter discovers that difficult social situations become navigable when he treats them as a world of roles, goals, alliances, and possible continuations. A spelleider helps him enter the game by telling him to use his real frustration and anger as part of the trader character rather than suppressing them.
+
+The discovery gives him a transferable method:
+
+- identify what each participant wants;
+- choose which persona can function in the situation;
+- represent his own goals in a form that appears aligned with theirs;
+- create a continuation in which other people's chosen actions also advance his agenda.
+
+The method can produce genuine cooperation, not only deception. Its hidden cost is authenticity. Pieter begins solving social difficulty by presenting an effective version of himself and may lose track of where the role ends, especially when other people respond better to the persona than to his uncertain unperformed self.
+
+He remains capable of recognizing moral borders. The LARP should include at least one moment when he sees that exploiting a player's out-of-game vulnerability would work and refuses to cross that line. Later life makes the distinction between player, role, private vulnerability, and shared stakes increasingly difficult to preserve.
+
+## Cathedrals, music, and durable participation
+
+**PROVISIONAL BIOGRAPHICAL DIRECTION:** On an earlier visit to Canterbury Cathedral, Pieter uses a cassette-and-headphone tour that relies heavily on Gregorian chant and relatively little explanation. Music, movement, acoustics, and architecture change what he can perceive. The experience is not yet explicitly religious or mystical; it teaches him that attention can be tuned until an existing structure becomes newly available.
+
+Years later, in a cathedral in Spain, he deliberately tries to reproduce the Canterbury effect. Instead he encounters a living religious place inhabited by local people whose habits, relationships, rituals, and ordinary obligations extend through it. He glimpses why people might want to belong to something larger than themselves that has material consequences, existed before them, and will continue after them.
+
+The two experiences should not make him suddenly religious or confident that he understands believers. They seed two later ambitions:
+
+- change attention so hidden structure becomes perceptible;
+- build a durable structure people can inhabit together.
+
+His later mistake may be believing he can preserve the shared structure while removing the ambiguity that kept it human.
 
 ## Invention motivation
 

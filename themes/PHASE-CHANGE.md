@@ -29,9 +29,8 @@ old phase.
 Confidence, capital, and network narratives are near transition. Small changes propagate
 through interdependent expectations.
 
-### Market pattern system
-The protagonist searches for weak signals that reveal a system near transition and for the
-smallest intervention capable of tipping it.
+### First market insight and later pattern system
+The protagonist first recognizes a market near transition through direct technical knowledge of real infrastructure and makes one limited asymmetric intervention. Only later does wealth let him institutionalize weak-signal search and look deliberately for leverage points capable of tipping systems.
 
 ### Conspiracy
 Repeated historical groups may be nucleation attempts by the same noospheric structure,

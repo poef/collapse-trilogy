@@ -198,12 +198,14 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Pattern system and wealth
 
-- **PROVISIONAL:** Before and during the dot-com collapse, the protagonist builds a system that gathers weak signals from heterogeneous and unlikely sources and distills them into patterns he can interpret.
-- **PROVISIONAL:** He uses those patterns to anticipate market movements and gains wealth and influence.
+- **CANON DIRECTION:** Pieter's first market success is not produced by a mature weak-signal engine. It comes from a narrow, limited-risk asymmetric position informed by technical proximity to actual internet and hosting infrastructure.
+- **PROVISIONAL:** He retains a disclosed personal reserve from an earlier architecture payment, spends part supporting the company, and risks the remainder when the market contradiction becomes visible.
+- **PROVISIONAL:** The first payoff gives independence and early credibility, not instant great wealth or hedge-fund identity.
+- **OPTION:** A later investment in a genuinely useful Web company provides a second beat showing that Pieter distinguishes durable utility from speculative ownership claims.
 - **CANON:** His gift includes creating patterns that other people and systems then follow, not merely detecting them.
-- **PROVISIONAL:** Some local predictions and market interventions become partly self-fulfilling; Pieter does not cause the dot-com collapse itself.
-- **PROVISIONAL:** The same system reveals traces of other apparent pattern-makers and initiates the post-2001 conspiracy investigation.
-- **PROVISIONAL:** He later interprets the system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
+- **PROVISIONAL:** Some later local predictions and market interventions become partly self-fulfilling; Pieter does not cause the dot-com collapse itself.
+- **PROVISIONAL:** Wealth later funds a weak-signal laboratory that reveals traces of other apparent pattern-makers and helps initiate the sustained post-2001 conspiracy investigation.
+- **PROVISIONAL:** He later interprets that system as a crude technological mimic of the noosphere: it organizes by semantic nearness and leverage rather than ordinary source, distance, or chronology.
 
 ## Phase change and nucleation
 

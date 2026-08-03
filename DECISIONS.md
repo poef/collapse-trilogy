@@ -180,14 +180,14 @@ and personal change become hard-SF conflicts rather than abstract themes.
 
 ### 2026-08-01 — Pattern engine precedes conspiracy
 
-**Status:** PROVISIONAL  
+**Status:** SUPERSEDED IN PART 2026-08-03  
 **Decision:** The protagonist builds a heterogeneous weak-signal system before and during
 the dot-com crash, uses it to predict or influence markets, and later discovers evidence
 of other apparent pattern-makers through it.  
 **Reason:** This provides a credible route to wealth, action, conspiracy, and later
 noospheric insight.  
 **Consequences:** His success must mix detection and intervention, creating moral
-responsibility and uncertainty about whether the system reveals or instantiates patterns.
+responsibility and uncertainty about whether the system reveals or instantiates patterns. **Revision:** the mature weak-signal engine now follows the first market success rather than causing it; see the 2026-08-03 decision below.
 
 ### 2026-08-01 — Nucleation model
 
@@ -585,3 +585,52 @@ recognition becomes possible.
 **Reason:** The rabbit-hole experience is essential, but even the author needed mental gymnastics to follow some compressed transitions. First-time readers would lose the chain rather than experience productive disorientation.  
 **Consequences:** Let explanatory frameworks remain useful long enough for their failure to register. Expand transitions and consequences instead of repeating polished summaries.
 
+### 2026-08-03 — Book I expansion board before full drafting
+
+**Status:** ACCEPTED PLANNING DECISION  
+**Decision:** Develop Book I through `planning/BOOK-I-EXPANSION-BOARD.md` before attempting an uninterrupted full-length manuscript. The board expands the compressed seventeen structural beats into roughly thirty-five scene-sequence slots, with movement word budgets, character prerequisites, research blockers, motif repetition, and readiness gates.  
+**Reason:** Book I already contains enough conceptual and biographical material for a 300–500-page novel. What it lacks is dramatized connective tissue: ordinary life, relationship history, repeated encounters, aftermath, and human continuity through the technological stages. Drafting directly from the compressed outline would risk long explanatory chapters and emotionally unsupported jumps.  
+**Consequences:** Fixed story choices remain locked. Provisional anchors may change in execution. Open slots permit new inventions, but substantial invented material must be labelled provisional and cannot become canon merely by appearing in a detailed outline. Supporting-character autobiographies and three corridor probes precede the final chapter map.
+
+### 2026-08-03 — Optional cathedral and LARP biography seeds
+
+**Status:** PROVISIONAL BIOGRAPHICAL DIRECTION  
+**Decision:** Preserve Canterbury Cathedral, Dans der Dageraad, and a later living cathedral in Spain as optional Book I scene families while testing their structural value. Canterbury links music to altered attention; the LARP links social navigation to adopted persona and authenticity loss; Spain links collective meaning to living ritual and durable institutions.  
+**Reason:** Together they provide personal origins for Pieter's later mediation work without requiring a new subplot. They also repeat core themes through experience rather than explanation.  
+**Consequences:** None is mandatory until the expansion board and character lives prove its place. If used, Canterbury must not interrupt the direct Berlin opening; the LARP must not become a single master-key explanation for Pieter's success; the Spanish cathedral must respect the lives of worshippers and must not imply that Pieter now understands religion completely.
+
+
+### 2026-08-03 — Book I's first market success remains small, technical, and human
+
+**Status:** ACCEPTED STRUCTURAL DIRECTION  
+**Decision:** Pieter's first profit from the dot-com collapse comes from one narrow asymmetric position based on proximity to real hosting use and infrastructure demand. He has only a disclosed personal reserve from an earlier architecture payment, not institutional capital or a mature predictive engine. The payoff creates independence and early credibility but does not make him the complete financial wizard. A later investment in a genuinely useful Web company may supply a second beat.  
+**Reason:** The mechanism must be plausible without turning Book I into finance fiction or breaking reader identification. Pieter's edge comes from the Web he knows, not from suddenly becoming a hedge-fund manager.  
+**Consequences:** Move the weak-signal laboratory later, after wealth. Research the exact instrument, dates, amount, and imperfect outcome. Keep finance mechanics compact and preserve the crash's human and infrastructural consequences.
+
+### 2026-08-03 — The first software company is distinct from the secure-hosting company
+
+**Status:** ACCEPTED STRUCTURAL DIRECTION  
+**Decision:** Pieter starts a software/CMS company around 1999 after HIP'97. Long-time hacker friends independently operate secure hosting in an old bank building. Pieter's company rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.  
+**Reason:** This is truer to the source ecology, preserves peer competence, and prevents Pieter from absorbing the entire early Web into his biography.  
+**Consequences:** HIP'97 remains commercially innocent. The hosting friends require independent biographies. The dot-com insight may arise from proximity, but the later private bet remains Pieter's fictional choice.
+
+### 2026-08-03 — Book I may use lived source material only through a fiction firewall
+
+**Status:** ACCEPTED PROCESS DECISION  
+**Decision:** Preserve experiential, technical, and emotional truth while changing or redistributing names, companies, products, geography, chronology, ownership, legal facts, and moral choices. Track material as personal source, friend source, composite, or fictional divergence in `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`.  
+**Reason:** The source material gives Book I the texture needed for full length, but a one-to-one transplant would identify the author and real friends and could falsely attribute Pieter's flaws to them.  
+**Consequences:** No real person maps cleanly to one fictional character. Pieter's manipulation, withdrawal, concentration of power, and responsibility for collapse remain invented. Source-derived scenes must pass a publication-firewall check before drafting.
+
+### 2026-08-03 — The post-2004 platform and investor arc remains chronologically separate
+
+**Status:** ACCEPTED CHRONOLOGY CORRECTION  
+**Decision:** The nontechnical website-builder, BV conversion, dynamic-share proposal, investor-funded hardware detour, court settlement, lawyer dispute, and closed-platform lesson occur after the dot-com crash, around 2004 or later. They do not finance or motivate Pieter's first market success.  
+**Reason:** Moving this real source arc before 2001 would be anachronistic. Its thematic value is stronger as a later lesson about closure, responsibility, legal form, and institutional trust.  
+**Consequences:** The early company corridor and dot-com capital need their own plausible timeline. The later platform arc may be compressed if it unbalances Book I.
+
+### 2026-08-03 — Pieter accepts partial social outsiderness but keeps building access
+
+**Status:** PROVISIONAL CHARACTER DIRECTION  
+**Decision:** After losing equality in the first company, experiencing Renske's departure, and failing to recreate peers through a communications company, Pieter comes to believe he will never fully inhabit the tacit emotional network of ordinary society. He accepts this without bitterness and redirects the desire toward making mutual understanding easier for others.  
+**Reason:** This gives his technology a humane autobiographical motive while preserving the tragedy: a reasonable accessibility project grows until representation acquires authority.  
+**Consequences:** Renske's departure must belong to her independent life. The communications-company cast must not become a support team. The novel should not certify Pieter's belief that full belonging was impossible.

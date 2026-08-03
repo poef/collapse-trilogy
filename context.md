@@ -87,7 +87,7 @@ The project is translating the results of two compressed test novellas into guid
 
 ### Book I — Creation
 
-The historical coming-of-age spine is largely sound. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
+The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
 The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
@@ -243,9 +243,13 @@ Read:
 Read:
 
 - `structure/BOOK-I.md`
+- `planning/BOOK-I-EXPANSION-BOARD.md` for full-length Book I planning
+- `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` for the provisional Book I sequence
+- `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` for provenance and fictionalization rules
 - `structure/BOOK-II.md`
 - `structure/BOOK-III.md`
 - the corresponding section of `structure/REVISED-TRILOGY-OUTLINE.md`
+
 
 For Book II also read `structure/THE-PROPHECY-CONSPIRACY.md`.
 

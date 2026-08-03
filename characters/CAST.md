@@ -117,6 +117,58 @@ Possible story contact:
 
 Samira must want, protect, repair, and refuse things not arranged as evidence for either side. She may become a constitutional dissident within connection rather than convert to Pieter's position.
 
+
+## Book I company and network ecosystem [PROVISIONAL ROLES]
+
+These are role requirements, not settled characters. Biography work may merge some roles, but no one person should exist merely to supply Pieter with a skill.
+
+### Socially attuned early-company colleague [OPEN NAME]
+
+- comes from the pre-company technical community;
+- is more fluent than Pieter in mood, pride, status, and face-saving;
+- quietly prevents technical disagreement becoming personal rupture;
+- allows Pieter to initiate structures without serving as frontman;
+- has traits and forms of conventional masculinity Pieter may dislike or fail to understand;
+- later responds to Pieter's wealth and departure from a life of his own, not as designated mediator.
+
+### Brilliant systems colleague [OPEN NAME]
+
+- first encountered through a predecessor institution that underestimated him;
+- is invited into ownership because Pieter wants to continue working with him;
+- initially undervalues himself and must accept a new identity as co-owner;
+- proposes the versioned-workspace architecture that Pieter vetoes;
+- is right about its power and Pieter may be right about its cost;
+- must have practical constraints, attachments, ambition, humour, and anger beyond brilliance.
+
+### Numbers-oriented partner [OPEN NAME]
+
+- joins despite disliking the company's main technical medium;
+- begins with finance because everyone else avoids it and he remembers numbers unusually well;
+- later becomes technically central in an unexpected way;
+- demonstrates that people should not be reduced to the role through which they first become useful.
+
+### Communications mentor [OPEN NAME]
+
+- already runs a successful mobile/VoIP or related infrastructure business;
+- understands investors, banks, sales, marketing, and corporate forms;
+- receives a small symbolic stake without control;
+- knows tacit commercial rules Pieter experiences as almost magical;
+- is not infallible and has independent commercial and personal risks.
+
+### Security and network circle [OPEN NAMES]
+
+- includes operating-system, network, routing, fraud, billing, and resilience expertise;
+- participates in responsible disclosure and later formal testing;
+- understands that a secure component can remain vulnerable through composition;
+- later divides over Janus according to independent diagnoses and values.
+
+### Secure-hosting friends [OPEN NAMES]
+
+- found a separate company in an old bank building;
+- host Pieter's servers and rent his team leftover office space;
+- provide practical knowledge of actual infrastructure demand without becoming his employees or assets;
+- remain capable of success, resentment, refusal, and life outside Pieter's trajectory.
+
 ## Moth — pseudonymous keeper of Janus continuity [PROVISIONAL]
 
 Moth is Pieter's strongest human mirror in the prophecy conspiracy. See `MOTH.md`.

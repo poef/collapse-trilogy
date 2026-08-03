@@ -36,17 +36,29 @@ Dates remain provisional unless marked canon.
 - **CANON:** He understands the immediate structure—printed source, distributed reconstruction, replication, and irreversible publication—but does not foresee its later technical or noospheric descendants.
 - **RESEARCH:** Exact participants, visibility, timing, terminology, and working mechanics require historical verification.
 
-### 1998–2000 — fracture
-- **CANON:** Law, professional life, and divergent ethics break apart the hacker world.
-- **PROVISIONAL:** P attempts to preserve or control the group and harms someone by preventing a clean exit.
-- **PROVISIONAL:** A relationship fails through mistimed empathy and P's increasing instrumentalism.
+### 1998–1999 — community becomes company
+- **PROVISIONAL:** Pieter works as chief architect of an open-source core at a small predecessor company.
+- **PROVISIONAL:** A substantial staged architecture payment gives him runway; unlike the source history, he retains a disclosed private reserve.
+- **PROVISIONAL:** Administrative delay prompts him to create a company and invoice rather than wait.
+- **PROVISIONAL:** When the predecessor fails, clients follow technical trust and the open core; friends and colleagues join as co-owners.
+- **PROVISIONAL:** The living-room phase precedes the move into leftover office space inside an old bank building used by secure-hosting friends.
+- **CANON DIRECTION:** HIP'97 remains entirely before this business idea.
 
-### 2000–2001 — second ending
+### 1999–2000 — infrastructure and shared scarcity
+- **PROVISIONAL:** Public terminals expose a compositional security failure and produce responsible disclosure.
+- **PROVISIONAL:** Y2K is prepared for and largely uneventful.
+- **PROVISIONAL:** A Saturday disaster demonstrates that informal IRC connections can remain useful when ordinary communication fails.
+- **PROVISIONAL:** Owners openly allocate scarce cash by rent and grocery need while tracking unpaid salary as company debt.
+- **PROVISIONAL:** Pieter gains proximity to actual hosting utilization without founding or owning the secure-hosting company.
+
+### 2000–2002 — second ending and first market success
 - **CANON:** P detects the dot-com collapse early and positions himself to profit.
+- **PROVISIONAL:** The first position is a narrow, limited-loss asymmetric bet based on technical insight into actual infrastructure demand, not a large predictive engine.
+- **PROVISIONAL:** It yields independence and early credibility rather than instant great wealth.
 - **CANON:** The crash visibly destroys companies, careers, telecom dreams, and the first utopian Web.
 - **CANON:** P neither predicts nor causes 9/11.
 - **CANON:** 9/11 completes the ending of the post-1989 political world.
-- **CANON:** P emerges from the combined transition wealthy, influential, and more committed to separation than belonging.
+- **CANON:** P emerges from the combined transition more independent, increasingly public, and separated from the communal economics that preceded the gain.
 
 ### Early-era communication ecology
 - **CANON DESIGN RULE:** The early era remains materially heterogeneous. Pieter owns poor or obsolete equipment while universities, companies, and hacker circles give him temporary access to advanced systems.
@@ -55,10 +67,21 @@ Dates remain provisional unless marked canon.
 
 ## Middle era — 2002–2028
 
-### 2002–2006 — financial wizard
+### 2002–2006 — persona, platform, and financial reputation
 - **CANON:** P's reputation as a financial or market wizard arises after the crash.
-- **RESEARCH:** Exact trades, instruments, distressed acquisitions, and market jargon require historical research.
-- **PROVISIONAL:** He acquires infrastructure and influence that later support investigation and neural investment.
+- **PROVISIONAL:** A public profile simplifies one uncertain first success into a clean legend.
+- **OPTION:** A 2004 investment in a genuinely useful Web company becomes a second validating beat.
+- **PROVISIONAL:** An early-2000s LARP gives Pieter a conscious role-based method for navigating social situations and seeds authenticity loss.
+- **PROVISIONAL:** Around 2004, the original company develops a working browser-based website platform, incorporates, and considers investment.
+- **PROVISIONAL:** A rational investor-funded hardware detour later produces attribution conflict, litigation, and lasting distrust of legal intermediaries.
+- **RESEARCH:** Exact trades, instruments, corporate form, legal chronology, and product technology require verification.
+
+### 2005–2018 — exit, communications, and failed reconstruction
+- **PROVISIONAL:** Wealth asymmetry and accumulated tension contribute to Pieter leaving the first company.
+- **PROVISIONAL:** Renske leaves after Pieter's exit, making him experience a rational departure as abandonment.
+- **PROVISIONAL:** Pieter starts, buys, or capitalizes a communications company partly to recreate his earlier group; status prevents equality.
+- **PROVISIONAL:** Network specialists introduced here later divide over Janus.
+- **OPTION:** A living cathedral in Spain and recurring motorway drives deepen his attraction to durable participation and distributed coordination.
 
 ### 2006–2018 — conspiracy and cases
 - **CANON:** Sustained investigation begins after the crash.

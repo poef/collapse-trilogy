@@ -2,73 +2,116 @@
 
 ## Dramatic question
 
-How did P become capable of causing the third world ending?
+Can Pieter turn the structures that once let him belong into systems that help people understand one another without making the representation more authoritative than the person?
 
 ## Arc
 
-P's ability to see direction inside unstable detail gives him belonging, technical power, wealth, and eventually a way to connect to other people. The late-era technology that begins as a personal aid grows into a universal semantic infrastructure. P ends the book at Amsterdam Centraal, recognizing that his greatest success has initiated—or first made visible—a transformation he considers potentially catastrophic.
+Book I moves from belonging found, through systems built with friends, to power gained after shared scarcity, and finally to connection created at planetary scale. The technology is not born from generic ambition. It grows from a life in which Pieter repeatedly finds that systems are easier to enter than “social society,” and repeatedly tries to make those systems more humane and accessible.
 
 ## Opening frame
 
-The fixed two-line confession appears alone on its own page:
+The two fixed lines appear alone on a page:
 
 > This is the third time I’ve seen the world end.  
 > This time, it was because of me.
 
-A page turn or hard cut goes directly to **Berlin — 9 November 1989**. Do not insert an immediate 2048 crisis scene between the confession and Berlin. The loss of immediate explanatory clarity is intentional: the lines remain a promise and a question until the book's ending begins to decode them.
+The next page cuts directly to **Berlin — 9 November 1989**. No immediate 2048 crisis scene intervenes.
 
-## Early-era movement: belonging found
+## Early movement — belonging found
 
-- Berlin establishes crisis clarity and social delay.
-- Underworld makes him a literal wizard and gives him technical status.
-- A university or hacker-world encounter with Conway's Game of Life gives the reader a concrete model of emergence: simple local rules produce a persistent moving pattern no cell contains. Pieter takes the partly wrong lesson that understanding rules and leverage points gives him control over the whole.
-- The CERN/Sun hacking episode moves pattern skill into moral ambiguity.
-- HIP'97 becomes the emotional summit of a real hacker community and an attempted love or lasting connection.
-- At HIP, P witnesses the completion of the international PGP 5.0i reconstruction from the edge of the inner circle. He admires the irreversible publication pattern without understanding its long-term descendants or the underlying cryptographic mathematics.
-- Apparent magic remains deniable through other material: coincidence, an IRC story, fiction improving a market model, or a pattern that is wrong in detail but exact in shape.
+Berlin establishes Pieter's crisis clarity and delayed emotional access. Student and hacker life then becomes a lived community rather than a chain of emblematic technical feats. Underworld, the maze, Game of Life, ordinary IRC life, shared trespass, law, intimacy, and HIP'97 show Pieter discovering that usefulness and shared systems can provide a place.
 
-## Middle-era movement: power gained
+HIP'97 remains entirely pre-commercial. It is a temporary city Pieter wants to inhabit, not an incubator he already views as a future business network. Its dismantling ends the innocent belonging phase.
 
-- P is introduced after the dot-com crash as a financial wizard rather than before it.
-- The exact financial mechanism remains research-dependent.
-- His wealth comes partly from seeing the collapse and positioning himself to profit.
-- He owns infrastructure, influence, and time to investigate anomalies.
-- Family and former hacker friends reveal the personal cost behind the public success.
+## Company corridor — community becomes infrastructure
 
-## Late-era movement: connection created
+Around 1999, Pieter's first company grows from an existing technical community and a failed predecessor:
 
-- P acquires a major stake in an existing neural-interface company.
-- Before the device is designed, an ordinary relationship scene shows that music already helps Pieter with timing while leaving meaning unresolved.
-- The visible music device gives conscious access to his own latent social-emotional processing.
-- Its first emotionally important success lets Pieter arrive before a close relationship has stopped waiting; later public success makes him appear socially fixed.
-- A later intimate misreading shows the limit: he trusts the musical model over what the other person chooses to say.
-- A separate product uses deliberate silent articulation and speech-motor sensing to preserve intentionally directed thoughts.
-- AI reconstruction, explicit confirmation, persistent storage, and retrieval create autobiographical memory.
-- Later implants move upstream into attempted speech and speech planning, removing the original act of choosing what becomes a record.
-- Meaning is translated into a machine-native high-dimensional latent space.
-- Shared memory, cross-language translation, and anticipatory AI become ordinary and genuinely beneficial.
-- AI enters the cognitive loop before unfinished thought fully forms.
-- The third collapse appears as extraordinarily successful coordination and narrowing possibility.
+- he is known as chief architect of an open-source core;
+- clients follow technical trust and continuity after the predecessor collapses;
+- friends and colleagues become co-owners through different routes;
+- the living room functions as office, archive, kitchen, and social centre;
+- architectural authority, distributed brilliance, and quiet social mediation coexist;
+- growth moves the team into leftover office space inside an old bank building occupied by secure-hosting friends;
+- Y2K, an unexpected disaster, public-terminal security, shared scarcity, and survival work demonstrate the practical value of the community.
+
+Pieter does **not** found or join the secure-hosting company. Proximity to its founders and machines gives him credible knowledge of actual infrastructure demand.
+
+## Second ending and first financial beat
+
+Pieter retains a disclosed personal reserve from a substantial architecture payment, spends part supporting the company, and uses what remains for one limited asymmetric market position based on technical insight into the bubble's infrastructure claims.
+
+The trade is brief, uncertain, and only partly successful. It gives him independence and the first reputation beat, not instant financial-guru identity. A later investment in a genuinely useful Web company may serve as a second beat showing that he distinguishes the real Web from the speculative story built around it.
+
+The dot-com collapse and 9/11 remain separate causes within the second world ending. Pieter foresees and profits from the former; he neither predicts nor causes the latter.
+
+## Middle movement — power, persona, and failed reconstruction
+
+After the crash:
+
+- public narration turns Pieter's messy first success into the “financial wizard” persona;
+- the optional Dans der Dageraad sequence gives him a conscious method for navigating roles, goals, alliances, and possible continuations;
+- the method succeeds professionally and costs authenticity in close relationships;
+- the original company later builds a working but closed website platform, formalizes ownership, accepts investment, follows a rational hardware detour, and learns that legal and commercial structures do not align responsibility with control;
+- the closed platform teaches Pieter that removing technical barriers can still create dependence on a central owner;
+- wealth, architectural authority, institutional exhaustion, and jealousy contribute to his eventual departure;
+- Renske's later departure mirrors the emotional form of his own exit without reducing her motives to a lesson for him;
+- Pieter tries to recreate his old group through a communications company, but ownership and reputation prevent equality;
+- network specialists introduced there later possess independent reasons to help or oppose him around Janus;
+- the Spanish cathedral, motorway motif, weak-signal laboratory, and Nadia's archive turn belonging, distributed coordination, and durable meaning into adult institutions.
+
+Pieter comes to believe he will never fully inhabit the tacit emotional network of ordinary society. He accepts that as his own limit rather than a grievance and continues trying to make mutual understanding easier for others.
+
+## Late movement — connection created
+
+Pieter acquires rather than founds the neural-interface company. The founders remain more knowledgeable about the science and retain independent motives.
+
+The late movement must receive the most sustained dramatic space:
+
+- ordinary music already changes Pieter's timing and attention;
+- the first prototype fails embarrassingly;
+- a genuine personal success lets him arrive in time while leaving meaning unresolved;
+- public success makes the mediated Pieter appear fixed;
+- a confident intimate misreading proves that navigation is not closeness;
+- deliberate silent articulation begins as a separate assistive memory product requiring confirmation;
+- a recurring household carries the boon, multilingual access, dependence, correction, ownership, and conflict;
+- institutional adoption makes rejection morally difficult;
+- a refuser, incompatible person, or unrepresentable demand makes the edge concrete;
+- anticipatory cognition moves upstream into unfinished intention.
 
 ## Ending — Amsterdam Centraal
 
-Book I ends with the Amsterdam Centraal disruption. Connected strangers coordinate with astonishing speed, reroute travellers, distribute care, anticipate needs, and solve a civic crisis without visible command. The scene must preserve the technology's beauty and practical value.
+Connected strangers resolve a civic and transport disruption with astonishing humanity and speed. They reroute, shelter, translate, redistribute, and anticipate needs. The system visibly delivers what Pieter has spent his life wanting.
 
-At the same time, people and demands the shared semantic system cannot represent are compassionately simplified, routed around, or left at the edge of otherwise humane decisions. Pieter sees that the system has changed more than communication: it has begun deciding what can become collectively legible and actionable.
+People and demands the shared representation cannot contain are not attacked. They are compassionately simplified, mistranslated, or routed around. Pieter sees that the system is beginning to decide what can become collectively legible and actionable.
 
-The ending echoes the opening without fully decoding it. Amsterdam Centraal may be the start of the third world ending, or only the place where Pieter first sees that it has begun. He does not yet understand the noosphere or far-future attractor. He understands that the benefit is real, the cost may be structural, and the system descends from his decisions.
+Amsterdam Centraal is where the third ending begins or where it first becomes visible. The book does not settle which. The technology's boon remains real, so “turn it off” is not a morally sufficient answer.
 
-The closing dilemma is not whether to destroy an obviously evil machine. It is what humanity would have to give up to retain what the machine has genuinely given it.
+## Full-length planning references
+
+- `planning/BOOK-I-EXPANSION-BOARD.md` — governing expansion plan and readiness gates.
+- `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — provisional chapter sequence.
+- `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` — source provenance and fiction firewall.
+
+## Optional biographical motifs
+
+- **Canterbury Cathedral:** music, movement, and architecture tune attention.
+- **Dans der Dageraad:** social role-play creates usable participation and authenticity risk.
+- **Spanish cathedral:** durable collective meaning is embodied across generations.
+- **Motorway driving:** distributed belonging without conversation; non-language thought surfaces.
+
+These remain optional or provisional until the full balance pass.
 
 ## Required texture
 
 - recurring family contact;
-- friendship and attempted love;
+- friendship, attempted love, and departures with independent motives;
 - HIP'97 and hacker culture as lived community;
+- ordinary company life before business legend;
+- shared scarcity before private wealth;
+- distributed competence rather than solitary genius;
 - at least one direct IRC-log chapter;
 - at least one deniable magical case;
-- several ordinary examples of connection's beauty and convergence's subtle cost;
+- ordinary examples of connection's beauty and convergence's subtle cost;
 - a clear distinction between social information, successful response, and actual closeness;
-- one concrete, emotionally and historically plausible introduction to emergence before the later conspiracy uses it.
-
-See `scenes/BOOK-I-EMERGENCE.md`.
+- one emotionally and historically plausible introduction to emergence before the later conspiracy uses it.
