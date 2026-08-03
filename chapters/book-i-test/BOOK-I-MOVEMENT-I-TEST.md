@@ -11,151 +11,280 @@ This time, it was because of me.
 
 # Berlin — 9 November 1989
 
-The man on the television said the border was open.
+The crowd turned and took me with it.
 
-Then another man said it wasn’t.
+One moment I was facing the lights, the next a shoulder pushed across my chest and I was looking back at faces I had already passed. I tried to turn around. There was nowhere to put the movement. My arms were pinned at my sides and my coat pulled tight across my back.
 
-The first man had a desk, a microphone and the serious face of someone who had already been told what had happened. The second was standing in front of the Wall with a telephone pressed against one ear and his other hand pressed against the other, because people behind him were shouting. The words I understood were *sofort* and *Grenze*. Immediately. Border. The words I didn’t understand appeared to be more important.
+Someone laughed into my ear.
 
-In the common room of the youth hostel, nobody moved.
+Someone else shouted, “Weiter!”
 
-A boy from Hamburg laughed once, without humour. A woman in a red jumper asked the receptionist whether the announcement meant Checkpoint Charlie. The receptionist told her that it meant new travel rules, not that the border was open. The man on the television repeated that East German citizens could travel. The reporter at the Wall said the guards had no orders. Someone changed the channel. On the other channel, a newsreader was saying the same thing with different certainty.
+We didn’t go forward. We moved sideways, all of us together, half a step and then another, though nobody near me seemed to know why. A woman reached across me for someone I couldn’t see. Her sleeve covered my mouth. It smelled of rain and cigarettes.
 
-I had spent the day in East Berlin and had returned through Friedrichstraße before dinner. I had changed the compulsory amount of West German money into East German marks and failed to spend most of it. I had walked past shops containing things nobody wanted, then found a bookshop where the shelves were full and the queue was longer than at any shop I had seen in the west. I had looked at the Wall from the wrong side and understood, in the technical sense, why it worked.
+Then the crowd changed its mind.
 
-Concrete. Patrol road. Fence. Open ground. Another wall. Guards with overlapping fields of view. It was not one barrier. It was a system designed so that failure of one part did not matter.
+The pressure vanished from my left side and arrived on my right. Heads turned first, then shoulders, then hips and feet. The movement passed through us faster than any instruction could have.
 
-Now a man behind a desk had said something, and the system did not know whether it was still a system.
+Like a flock.
 
-My room-mate for the trip, Jeroen, was at a concert in Kreuzberg. We had come to Berlin because the train was cheap, the hostel was cheaper, and seventeen was old enough to travel without parents if you did not ask too many people whether it was allowed. We had planned to see the Wall, buy records, and go home on Sunday with the satisfaction of having visited history while it remained safely immobile.
+Not the birds themselves. The turn. Every one of them separate and all of them changing direction at once.
 
-I went upstairs for my coat.
+I looked for the person who had started it.
 
-The receptionist called after me when I crossed the lobby.
+There wasn’t one.
 
-“Where are you going?”
+A man in a brown leather coat stumbled backward against me. I caught him beneath the arms. He regained his feet without looking around, raised both hands and began shouting with everyone else.
 
-“Bornholmer Straße.”
+“Tor auf! Tor auf!”
 
-“Why?”
+The words gathered above us. At first only a few voices, then the whole crowd found the rhythm.
 
-It was a reasonable question. I had no answer that would survive being spoken aloud.
+“Tor auf!”
 
-“To see.”
+The man’s elbow rose beneath my chin.
 
-“Nothing is happening there.”
+“Tor auf!”
 
-Behind her, the television showed people running.
+A bottle passed overhead from hand to hand, upright at first, then tipping. Foam fell into someone’s hair. The woman beneath it screamed and laughed and shook her head, spraying everyone around her.
 
-Outside, West Berlin was cold in a wet way. Not rain, exactly. Moisture caught in the yellow light and made the pavements shine. I unfolded the tourist map under a streetlamp. The Wall was printed as a thick line that made the city look simple. Bornholmer Straße was in the north-east. I knew which direction north-east was. The street names were less cooperative.
+“Tor auf!”
 
-At the nearest U-Bahn station, people were arguing on the platform. Some said Invalidenstraße. Some said Checkpoint Charlie. One man said the whole thing was a misunderstanding and the army would close the crossings within the hour. A woman wearing a fur hat said her sister had just called from the east and was already on her way through. Nobody asked how her sister had managed to call.
+The guards were somewhere ahead. I saw caps between the raised arms. A white face. A hand held outward. Another hand pulling it down.
 
-The train came. Everyone got on.
+One of them climbed onto the step beside the booth and shouted something that disappeared beneath the chant. He pointed back the way we had come.
 
-I had intended to change lines twice. The crowd made one change for me by leaving the carriage all at once. I followed, climbed stairs, crossed a road, found another entrance and descended with people who had either received better information or were repeating the same mistake together. I stopped looking at the map. Maps were useful when the world remained where it had been printed.
+Nobody moved back.
 
-At Gesundbrunnen, the platform was full. People pressed toward the exits but did not run. Running would have admitted that something was happening before anyone had confirmed it. Above ground, the movement acquired direction. Cars had stopped along the kerb. Bicycles passed on the pavement. A man leaned from a window and shouted that the crossing was open. Another shouted back that he was an idiot.
+There was no back. The people behind us were still arriving. I could feel them before I could see them, another weight entering the crowd, travelling forward through shoulders and ribs until the man in the leather coat leaned into me again.
 
-The closer we came to the bridge, the less anyone pretended to know.
+My heel lifted from the pavement.
 
-There were police on the western side, but not enough of them to control the street. They were directing traffic away from the crowd and telling people not to block the road. The crowd blocked the road. Beyond the bridge, lights made the checkpoint look like a railway yard. The eastern side was packed with people. Their noise came across as one pressure, then separated into whistles, chants, names, laughter, and a repeated demand I could not make out.
+I put it down and found someone else’s shoe.
 
-I pushed until pushing stopped working.
+For two steps I wasn’t walking. The crowd carried me, my toes touching now and then, enough to keep me upright but not enough to choose where I went. I tried to laugh and heard a noise that might have been mine among all the others.
 
-A man beside me had brought champagne. He held the bottle by the neck, unopened, as if he had been waiting years for an instruction he still had not received. A woman stood on the base of a lamp post and tried to see over the people in front. Someone had a portable radio against his ear and was relaying fragments.
+The man in front turned his head.
 
-“They are stamping them out.”
+“Alles gut?”
 
-“What does that mean?”
+I nodded because it was easier than answering.
 
-“They stamp the passport and they can’t go back.”
+The crowd put me down.
 
-“That’s not open.”
+My shoe slipped. I caught it before it came off, hopping once on the other foot, and a hand appeared beneath my elbow. I never saw whose. By the time I had my balance, the hand was gone.
 
-“They are coming through.”
+Ahead, the guard on the step turned toward the booth.
 
-“They are not.”
+The crowd quietened.
 
-On the eastern side, a barrier lifted and then dropped again. The crowd surged forward and stopped. A guard climbed onto something and shouted. Nobody became quieter. Other guards stood behind him, turning their heads toward one another. Their uniforms made them appear like parts of one machine, but they were waiting for instructions from the adjacent parts.
+Not all at once. The chant broke apart near the front and the silence passed backward through us. People continued saying the words because they hadn’t noticed that everyone else had stopped. One voice. Three. A final *Tor auf* from somewhere far behind.
 
-That was what I noticed. Not courage, not history. Delay.
+The guard disappeared inside.
 
-One guard spoke into a telephone. Another pushed people back. A third opened a side gate and admitted a few at a time. Those who came through moved quickly, their passports still in their hands. West Berliners cheered. The man with the champagne pulled the cork. Foam went over my sleeve.
+Every face around me tilted toward the empty step.
 
-Then the side gate closed.
+A woman had climbed onto something to see. Her hand rested on my shoulder as though we knew each other. She was crying, though nothing had happened. She wiped her face with her sleeve and leaned farther forward.
 
-People booed. The guards shouted. The eastern crowd did not retreat.
+The crowd waited.
 
-The pressure did not come from violence. It came from the absence of any path back to the old arrangement. Every person who had heard the announcement had become evidence for everyone else that the announcement was real. Every person arriving at the checkpoint made it harder for the guards to behave as though nothing had changed. The border was still made of steel, concrete, guns, orders, telephones, lights and trained men. The uncertainty was only in the orders.
+It didn’t become still. It couldn’t. People adjusted their feet, turned their heads, raised cameras, lowered them, called names that went unanswered. But beneath those movements there was something else, a held direction. Thousands of bodies ready to become one movement again.
 
-It was enough.
+The guard came out.
 
-There was another movement near the barrier. A guard raised both hands. For a second I thought he was ordering the crowd to stop.
+He spoke to another guard.
 
-The barrier went up.
+The other guard shook his head.
 
-The sound changed first. The eastern crowd had been producing noise in separate waves. Now it became a single roar, and the roar moved. People came through at walking speed because there were too many of them to run. Some held children. Some carried bags. One woman had curlers under a scarf. An old man crossed with his passport open in front of him, still expecting someone to inspect it. A young man climbed onto the barrier and was pulled down by his friends. The guards moved aside.
+The crowd leaned forward.
 
-The western crowd moved forward to meet them.
+Nobody had told it to.
 
-I was between the two movements and lost the ground under my feet without falling. Someone hugged me. I saw his face only after his arms were around me. He was crying and laughing. He said something into my shoulder. I answered in Dutch because no language I knew contained the correct response.
+The guards looked up as if they had felt the change.
 
-He released me and embraced the champagne man instead.
+One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned toward the booth, then toward the barrier, then back toward the crowd.
 
-People were handing out cigarettes, flowers, cans of beer, coins. Drivers leaned on their horns until the horns became part of the celebration. A woman asked me where the nearest S-Bahn station was. I pointed back toward Gesundbrunnen. She asked how far. I gave her a distance in minutes, then realized I had no idea how fast she would walk, whether the trains were running, or what she intended to do when she got there.
+For a moment nobody moved.
 
-“Just follow everyone,” I said.
+The barrier lifted.
 
-She smiled as though this were good advice.
+The people nearest it walked.
 
-I found myself moving east across the bridge against the main flow. I did not decide to do it. A gap opened, I stepped into it, and then I was walking between people coming west, close enough to see the fear underneath their joy. Several looked back after crossing. A woman argued with a guard while her husband pulled her onward. A boy my age stared at the western streetlights as if their brightness was a political claim.
+They didn’t run. That was the strange part. They stepped forward cautiously, still waiting for the shout that would send them back. One man passed the guard and turned around, walking backward, watching him. A woman followed with both hands over her mouth.
 
-At the checkpoint, nobody stopped me. I held up my Dutch passport. A guard glanced at its colour and waved me through with an angry movement that might have meant *go*, *leave me alone*, or *none of this matters anymore*.
+The guard let them go.
 
-On the eastern side, the crowd was still arriving.
+Someone near the front screamed.
 
-I turned around almost immediately. I had wanted to know whether the opening was real. The question had been answered, but the answer did not tell me what to do next. I crossed back with the flow.
+The crowd answered.
 
-A woman pressed a small bunch of yellow flowers into my hand. Perhaps she thought I had come from the east. Perhaps she had run out of people she knew how to welcome. I carried them all the way to the hostel.
+The sound struck the buildings and came back larger. Arms went up. The woman’s hand vanished from my shoulder. The man in the leather coat threw his head back and shouted a word I couldn’t hear.
 
-The people coming west had nowhere in particular to go. That was another thing the maps had failed to include.
+Then the crowd moved.
 
-A family stopped beside a parked car and unfolded a street map under the interior light. The father wanted Kurfürstendamm. The mother wanted a telephone. Their daughter wanted to know whether they could return before morning. Three West Berliners answered at once and contradicted one another. The family laughed, not because it was funny but because every answer implied they were genuinely free to choose.
+It didn’t surge. It unfolded.
 
-A taxi driver refused payment from an elderly couple and then argued with another driver about who would take them. A bakery opened after midnight. People formed a queue and discovered that East German marks did not solve the immediate problem of buying West German bread. Someone paid for everyone near the front. Someone else began collecting coins in a hat.
+The first people passed through the opening and those behind them filled the space, and those behind them filled the space they left. The motion travelled backward until it reached us.
 
-The opening had removed one rule and exposed a thousand smaller ones: tickets, money, opening hours, directions, where to sleep, whom to call. None of them mattered as much as the Wall. All of them mattered to the people who had just crossed it.
+I took a step.
 
-I helped a young couple find a telephone. Every booth had a queue. They knew one number in West Germany and did not know the area code. A stranger supplied it. Another supplied coins. The woman held the receiver while the man stood close enough to hear. When someone answered, neither of them spoke for several seconds.
+The crowd took another through me.
 
-I left before they finished. Their conversation was not mine, though I carried the sound of the first word back toward the station.
+The booth approached on my right. Its window reflected faces and lights and raised hands, all sliding across the glass. A telephone hung inside. Papers covered the desk. One of the guards stood with his back against the wall, no longer stopping anyone, watching the people pass as though he had become part of the audience.
 
-The journey back took much longer. Trains stopped between stations. People sang songs I did not know. Two East German men sat opposite me with shopping bags someone had given them. One contained bananas. They kept looking inside it, then at each other, then laughing. A West Berlin woman tried to explain the night bus system and failed because the buses had stopped following it.
+Someone slapped the window.
 
-At the hostel, the common room was full. The receptionist who had said nothing was happening looked at my wet coat and the flowers.
+The guard flinched.
 
-“You went.”
+The same person pressed his palm flat against the glass. After a moment the guard raised his own hand on the other side.
 
-“Yes.”
+The crowd saw.
 
-“Was it open?”
+A cheer broke loose, smaller than the first but sharper. People twisted to look. The movement spread outward and backward. Those who hadn’t seen the hands saw everyone else turning and turned too.
 
-I looked at the television. People were standing on top of the Wall at the Brandenburg Gate.
+Again, the flock.
 
-“Yes.”
+Again, no signal I could find.
 
-The answer felt inadequate, but at least it was correct.
+I was inside something that could see with eyes that weren’t mine.
 
-Jeroen returned after two in the morning, furious that he had missed it and delighted that he now knew someone who had not. He wanted the entire story. I told him where I had changed trains, which streets were blocked, how the guards had moved, when the barrier had lifted, and that people from the east did not know where the stations were.
+It knew where the opening was. It knew when the guard had surrendered. It knew that two hands had met against the glass. Most of the people around me knew none of those things, but the crowd knew and carried the knowledge through us.
 
-“Were you scared?” he asked.
+I tried to keep sight of the booth.
 
-“No.”
+A camera flashed.
 
-It was true when I said it.
+For an instant there was only white. When I could see again, the booth was behind me.
 
-I put the flowers in a drinking glass beside the bed. My hands had begun to shake, which was inconvenient because I still had to remove my contact lenses.
+“Pieter!”
+
+I turned toward the voice.
+
+Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No one I knew.
+
+“Pieter!”
+
+I called back, but the crowd had already taken the name and broken it apart. Someone beside me shouted something similar. Someone else answered. I couldn’t tell whether they had heard me or were calling for somebody of their own.
+
+The road narrowed between a fence and a line of parked cars.
+
+The crowd compressed without becoming violent. Elbows came close. Hands rose instinctively to protect glasses and cameras. People turned sideways. A woman tucked her handbag against her stomach. A man lifted a child onto his shoulders, and the child immediately began waving at someone beyond the fence.
+
+My coat caught on a button behind me.
+
+I felt the pull and stopped.
+
+The crowd did not.
+
+The fabric stretched. I reached back, found a fistful of someone else’s sleeve, let go, twisted my shoulder and heard the button snap free.
+
+The person behind me said, “Entschuldigung.”
+
+I said, “Doesn’t matter,” though he couldn’t have understood me.
+
+He grinned anyway.
+
+The pressure shifted again.
+
+Everyone leaned left.
+
+I leaned with them before I knew why.
+
+On the right, a bottle had fallen without breaking. It rolled through the narrow space between our feet, and the crowd flowed around it. No one pointed. No one gave way. Each person saw the person ahead adjust and made the same adjustment in turn.
+
+The bottle travelled untouched among hundreds of shoes.
+
+A hand reached down at last and lifted it.
+
+The gap closed.
+
+We went on.
+
+There were people beyond the fence running alongside us, fingers hooked through the wire. They shouted and reached through. Those nearest them touched their hands as they passed. A line of contact formed and continued, person after person taking the place of the one before.
+
+I reached out.
+
+My fingers struck somebody’s palm.
+
+The hand closed around mine for less than a second. A man’s face appeared between the links, eyes wide, laughing or crying. Then the crowd pulled me onward and another hand replaced mine.
+
+The fence ended.
+
+The road widened.
+
+The crowd did not notice immediately. It continued to hold its shape, bodies close together although there was open pavement on either side. Then the outer edge began to fray. One person stepped away. Another followed. Small groups peeled off toward cars, lights, voices, people waiting with bottles.
+
+The space reached me.
+
+A shoulder moved away from mine.
+
+The man in the leather coat was suddenly three steps ahead.
+
+Someone who had been pressed against my back turned toward a parked car without looking at me. The crowd opened around his absence and didn’t close again.
+
+I took another step because everyone was still moving.
+
+Then nobody touched me.
+
+My body continued leaning into the pressure. I had to move one foot sideways to keep from falling.
+
+The crowd flowed on without me.
+
+For the first time, nothing held me up.
+
+I stood where it had left me, one arm half out of my coat, the broken button still caught in the lining. The pavement seemed unreliable after so long without needing it. I put both feet flat and waited until it stopped moving.
+
+A car horn sounded beside me.
+
+The driver had one hand pressed against it and a bottle in the other. He was laughing too hard to lift his head. A woman sat on the bonnet, beating time against the metal with both palms.
+
+She saw me looking and held out the bottle.
+
+I took it.
+
+Sparkling wine, warm and much too sweet. I swallowed too quickly and coughed. She laughed, not unkindly, took the bottle back and passed it to someone else without asking who it belonged to.
+
+People were still coming through the checkpoint.
+
+They emerged in clusters, many of them turning around after a few steps as though surprised to find that no one had followed to arrest them. Some walked carefully. Others began to run only after they were safely through. One man stopped in the middle of the road and bent forward with his hands on his knees. His shoulders shook. Three strangers gathered around him, uncertain whether he was laughing.
+
+The crowd had lost its shape now. It broke into embraces, arguments, photographs, people searching for friends. Its voice separated into thousands of voices again.
+
+I looked for the man in the leather coat.
+
+Gone.
+
+The woman with the wet hair.
+
+Gone.
+
+The child in the red hat.
+
+I thought I saw it once above the crowd and then it became someone else’s scarf.
+
+My button lay somewhere behind me. For some reason that felt important. I put my hand into the torn lining, found the loose thread and wound it around one finger.
+
+“Pieter!”
+
+This time the voice came from my left.
+
+I turned and saw an arm waving from the roof of a car. Then the face beneath it, flushed and furious and laughing.
+
+I raised both hands.
+
+“I’m here!”
+
+The words came out too loud. Nobody cared.
+
+Behind me, another cheer began at the checkpoint. I looked back in time to see the barrier rising higher, although it was already high enough. Perhaps someone had touched it. Perhaps nothing had happened at all.
+
+The cheer spread anyway.
+
+The crowd gathered itself and answered.
+
+I felt the movement pass through the people around me, no longer strong enough to carry my body, only enough to turn every face in the same direction.
+
+Then it released them again.
+
 
 * * *
 
@@ -259,7 +388,9 @@ The network was made from things the university had thrown away and things it ha
 
 This distinction mattered to the committee and to nobody who did the work.
 
-The student association occupied three rooms in the lower part of a residence block. The first contained tables, coffee, chairs from five unrelated institutions and a noticeboard layered so thickly with obsolete announcements that drawing pins no longer reached the cork. The second contained machines. The third was technically storage, which meant it contained machines nobody had admitted wanting.
+The association did not have rooms of its own. It existed wherever enough of us had gathered around a computer.
+
+Some rooms became more important than others. We had acquired a supply of old text terminals, and with enough serial ports one computer could support three of them. A student room with one computer, three terminals and enough borrowed chairs became a meeting place without anyone deciding that it was one. People came to use the machine, stayed for coffee, and discovered that somebody had begun cooking.
 
 There was no Internet connection. Not in the sense people later used the word, as though the Internet were weather. The university had networks, gateways and people with offices who were allowed to know where they led. We had serial lines.
 
@@ -277,9 +408,9 @@ There were limits everywhere. A long connection occupied capacity other people c
 
 These limits made etiquette technical. You disconnected when finished because another person might be waiting. You labelled cables because ambiguity consumed evenings. You repaired what you broke because the network did not belong to an office that would send someone else.
 
-Underworld grew inside those habits. Players entered from residence rooms, association terminals and, later, modems. When the machine failed, they knew who carried it upstairs. When disk space ran out, someone deleted old logs or contributed a drive. The world was imaginary. Its continued existence depended on people moving real equipment through corridors.
+Underworld grew inside those habits. Players entered from student rooms, old terminals and, later, modems. When the machine failed, they knew who carried it upstairs. When disk space ran out, someone deleted old logs or contributed a drive. The world was imaginary. Its continued existence depended on people moving real equipment through corridors.
 
-On the evening Eva declared my maze impossible, Koen was under the table with a soldering iron and the campus-network organizer, Marit, was on the telephone explaining to someone from buildings management that a cable did not become a fire hazard merely because students had installed it.
+On the evening Eva declared my maze impossible, Koen’s room had become the centre because his computer had three old terminals attached to it. Koen was under the table with a soldering iron. Marit was on the telephone explaining to someone from buildings management that a cable did not become a fire hazard merely because students had installed it.
 
 “It becomes a fire hazard because it crosses a fire door,” she said.
 
@@ -516,7 +647,7 @@ I added one in its path. The glider broke apart.
 
 “It is a simulation.”
 
-“I know. I was speaking to your personality.”
+“I’m not worried about the simulation. I’m worried about what you’re going to try to make it do.”
 
 I reset the grid and tried again. A cell placed in one position destroyed the pattern. A cell placed one square away diverted it into a different collision. The rules were fixed, but the future was not obvious from the initial arrangement.
 
@@ -538,7 +669,9 @@ The mistake came more quietly. I also learned that if you found the right cell, 
 
 # Canterbury — 1992
 
-The cassette player was included only if you paid extra.
+It was the last holiday we took as a family. A week travelling through southern England, all four of us still following the same route and sleeping under the same roof. Anke and I had already begun building lives elsewhere. After that summer, our parents could still gather us for meals and birthdays, but never again for a whole week.
+
+Canterbury Cathedral was one of the places my mother had decided we should see. At the entrance, the cassette player was included only if you paid extra.
 
 My father objected on principle. We had already bought tickets to enter a church, which he considered evidence that the English had understood capitalism more deeply than religion. My mother paid for two players anyway and handed one to me.
 
@@ -594,7 +727,9 @@ Koen arrived first and put a plastic bag of onions on the floor.
 
 Eva came later with bread, a mathematics exercise she had promised to mark, and a woman named Saskia who was studying something involving municipal policy and disliked all computers on sight. Saskia and Marit spent twenty minutes discussing a rent protest in another building. They did not pause to give the rest of us context.
 
-I sat at the terminal because it provided a reason not to look at everyone continuously.
+Saskia was new to me. Until I understood how she fitted with the others, I listened more than I spoke. With Marit, Koen and Eva I knew how far a joke could travel before it became an insult. With Saskia I was still learning what she expected people to notice.
+
+I sat at the terminal because it gave me something to do while I watched.
 
 Crosslink was misbehaving. Connections to the MUD machine dropped whenever someone in the neighbouring block used a particular terminal. Koen suspected a damaged port. Marit suspected that Koen had numbered the ports incorrectly. I suspected the switch cabinet was doing exactly what it had been built to do and we had misunderstood what that was.
 
@@ -670,25 +805,31 @@ The snack bar had fluorescent light, steamed windows and a man behind the counte
 
 “That is different,” Eva said.
 
-“Because the positions are true?”
+Saskia folded the newspaper in half. “Because your positions are true?”
 
 “Because somebody proves them.”
 
-“They are not going to let me bring a proof to the rent committee.”
+“They’re not going to let me bring a proof to the rent committee.”
 
-“You should.”
+Eva looked up from the exercise she was marking.
 
-They began designing one.
+“You could try.”
 
-Koen stole one of my chips. I moved the tray out of reach.
+Saskia stared at her for a moment, then pulled one of the protest posters closer and began writing something in the margin.
+
+Koen reached across me and took a chip.
 
 “You never take food from anyone else,” I said.
 
-“They defend it emotionally.”
+He was already chewing. “They complain.”
 
-“I am defending it physically.”
+“I am complaining.”
 
-“That is why yours tastes better.”
+“No. You moved the tray.”
+
+I moved it farther away.
+
+Koen reached for it again, failed, and took one from Marit instead.
 
 Marit asked whether I was coming to a concert on Saturday. I knew the band only by name and the venue not at all. My first instinct was to ask what kind of music. My second was to calculate the cost. By the time I had formed an answer, the conversation had moved to transport.
 
@@ -736,11 +877,11 @@ Koen called it cleaning because maintenance sounded legitimate and hiding sounde
 
 The work began after midnight, when transatlantic lines were cheaper, university offices were empty, and system administrators were statistically more likely to be asleep. We met on IRC because the machines were in several countries and the people were too.
 
-Koen was **Kain**. I was **Pvos**, because I had not understood that handles were supposed to conceal anything. Eva, who disapproved of the entire activity but liked knowing what we were doing, had chosen **Lemma**. The Windows specialist called himself **Spook** despite the fact that everyone knew his real name and where his mother lived.
+Koen was **Kain**. I was **Pvos**, because I had not understood that handles were supposed to conceal anything. Eva, who disapproved of the entire activity but liked knowing what we were doing, had chosen **Lemma**. Spook had chosen a handle that sounded secretive despite the fact that everyone knew his real name and where his mother lived.
 
 The channel was called `#nightshift`.
 
-I was in the association room with two terminals, one telephone line and coffee that had become a different substance through reheating. Koen was three residences away. The physical distance mattered less than the lag to California.
+I was in Marit’s room with two old terminals, one telephone line and coffee that had become a different substance through reheating. Eva had claimed the end of the table nearest the radiator. Koen was three residences away. The physical distance mattered less than the lag to California.
 
 ```
 [00:43] *** Kain has joined #nightshift
@@ -758,13 +899,13 @@ The CERT mail had reached us through a route that did not belong to us. One of t
 
 Koen pasted the useful lines.
 
-The flaw affected a privileged trap handler in older SPARC systems. Certain arithmetic operations were emulated by the kernel. A crafted state could corrupt memory in the multiply path and turn an ordinary account into root.
+The flaw affected a privileged trap handler in older SPARC systems. Certain arithmetic operations were emulated by the kernel. A crafted state could corrupt memory in the multiply path and turn an ordinary account into root—unrestricted control of the machine.
 
 We did not need to reproduce the exploit. We already had it.
 
 The problem was the patch.
 
-Koen maintained more than forty machines he did not own. Several belonged to universities. Two belonged to companies whose names appeared in newspapers. One was at CERN, although saying *at CERN* made it sound more deliberate than it was; the machine had simply been reached from another machine, then kept because the name was impressive.
+Koen maintained more than forty machines he did not own. Several belonged to universities. Two belonged to companies whose names appeared in newspapers. One was at CERN, which sounded impressive only to outsiders. CERN was crowded territory. Keeping a machine there often meant defending it from other hackers as much as hiding from its administrators. The machines that carried real status were generally the ones nobody sensible named.
 
 Maintaining access required work. Password captures filled disks. Other intruders changed files. Administrators upgraded software without warning. Logs recorded things they should not. Koen checked the machines the way other people checked pets left with neighbours.
 
@@ -788,7 +929,7 @@ The patch modified one handler.
 
 I asked Koen for the old and new binaries. He sent checksums first, then a compressed file through a route that took long enough for us to discuss whether the transfer had died.
 
-The association room was quiet except for the disk and the relay cabinet. Each time someone elsewhere requested a line, Crosslink clicked. The sound was reassuring. A connection existed because a physical thing had moved.
+Marit’s room was quiet except for the disk, the radiator and the occasional knock of a pipe in the wall. Crosslink connected us to Koen without making the network itself visible. I still pictured the route physically: room, riser, basement, cabinet, another room.
 
 The patched code differed in several places. Most changes were noise: version strings, alignment, a defensive check copied into adjacent functions. The important change sat in the multiply-emulation path.
 
@@ -855,42 +996,46 @@ Koen reappeared.
 
 Relief moved through me physically. My shoulders dropped. We would not have to find new access to every patched machine. Koen would not have to update tools across three time zones. Our routes would remain.
 
-Only after that did I consider the administrators. They would install the patch, read the vendor note, and believe the problem solved. The new binary would make them more confident while leaving the equivalent route open.
+Nobody suggested telling CERT. CERT was where the warning had come from and where routes went to die. The administrators were opponents too, although most of them were less capable and therefore easier to ignore.
 
-I typed that into the channel.
+The important thing was not to damage anything.
+
+Breaking a machine proved only that you had reached it and lacked the skill to remain there. Anyone could fill a disk, destroy a file or leave a system unable to start. That put you beneath the people who entered noiselessly, understood what they had found and left the machine doing exactly what its owners expected.
 
 ```
-[01:37] <Pvos> should tell cert divide is still vulnerable
-[01:37] <Kain> after we move
-[01:37] <Spook> after public patch
-[01:38] <Lemma> after you preserve your access
-[01:38] <Kain> we need the machines to check the machines
-[01:38] <Lemma> of course
+[01:37] <Pvos> divide still opens
+[01:37] <Kain> keep it quiet
+[01:38] <Spook> checking
+[01:38] <Lemma> on whose machines
+[01:38] <Kain> the usual ones
+[01:39] <Lemma> of course
 ```
 
-Koen’s sentence made sense to me. Access allowed us to verify the larger pattern. If we disclosed immediately, administrators would close the systems before we understood which versions remained exposed. We needed time.
+Koen began checking the remaining systems. The patch would close one route and leave another. Administrators would install it, see the reported problem disappear and stop looking.
 
-Time was always the argument. Time to inspect. Time to prove. Time to clean up. Time to notify the right person rather than the wrong one. Time to ensure that losing one route did not remove every route.
+That was useful.
 
-The people who owned the machines had not granted us any of it.
+Eva turned another page, then closed the book again.
+
+“You call this cleaning.”
+
+“It is cleaning.”
+
+“You remove other people’s files.”
+
+“Other hackers’ files. Bad ones.”
+
+“And leave yours.”
+
+“We know what ours do.”
+
+She looked toward the terminals.
+
+“So does everyone, according to themselves.”
+
+Koen asked me for another checksum before I could answer.
 
 At two, Spook left. At half past, Eva packed her books.
-
-“You are going to send the information?” she asked.
-
-“Yes.”
-
-“When?”
-
-“When it is useful.”
-
-“To whom?”
-
-“The people who can fix it.”
-
-“That is not what I asked.”
-
-She put on her coat and waited. I knew there was an answer she wanted that was not a hostname or an institution. I could not locate it.
 
 “Good night,” I said.
 
@@ -898,11 +1043,13 @@ She put on her coat and waited. I knew there was an answer she wanted that was n
 
 She did not say it affectionately.
 
-Koen and I stayed until dawn, checking machines and removing evidence of the checks. By six, the university heating came on. Pipes knocked in the wall. The first buses began outside.
+Koen and I stayed until dawn, checking which machines remained open and which other intruders had been careless. Where we found damage, we repaired enough of it to keep the machine useful. Where we found tools likely to expose everyone, we removed them.
 
-We had found a serious flaw in a patch meant to close a serious flaw. We had preserved our access and gathered enough evidence to report it later.
+By six, the university heating came on. Pipes knocked in the wall. The first buses began outside.
 
-At the time, these seemed like the same accomplishment.
+We had found a flaw in a patch meant to close another flaw. The machines still worked. Our access remained. Nobody who owned them knew we had been there.
+
+At the time, that was what responsible behaviour looked like to us.
 
 * * *
 
@@ -914,7 +1061,7 @@ The page contained part of a password file, three command lines and the name of 
 
 He told us this after his meeting.
 
-We waited in the association room because waiting outside the administrator’s office would have made us visible as a group. Marit tried to conduct normal business. She answered mail, approved expenses and told two first-year students how to request a Crosslink port. Eva sat with a book open and did not turn a page.
+We waited in Marit’s room because waiting outside the administrator’s office would have made us visible as a group. Marit tried to make the afternoon ordinary. She made coffee, retaped a damaged cable and found a terminal for two first-year students who had come looking for help. Eva sat with a book open and did not turn a page.
 
 Koen arrived shortly after four.
 
@@ -974,7 +1121,7 @@ It took me a moment to understand that I had said the wrong thing, and longer to
 
 “It is about me being done.”
 
-The room remained quiet. Through the wall came the clicks of Crosslink assigning a path.
+The room remained quiet. One of the terminals refreshed its login prompt and waited.
 
 “You don’t have to do anything,” I said. “We can keep the rest separate.”
 
@@ -986,15 +1133,21 @@ The room remained quiet. Through the wall came the clicks of Crosslink assigning
 
 He gave the list to Marit, not to me.
 
-We spent the evening dismantling what we had built. Accounts were deleted. Capture files vanished. Forwarding addresses were removed. A machine at CERN went back to being a name we could no longer reach. Koen watched each step. When I suggested retaining one route long enough to report the divide flaw, he said Spook could handle the disclosure from outside the university.
+We spent the evening dismantling what we had built. Accounts were deleted. Capture files vanished. Forwarding addresses were removed. A machine at CERN went back to being a name we could no longer reach. Koen watched each step.
 
-“You trust him?” I asked.
+When I suggested keeping one route because the divide path still worked, he said no.
 
-“I trust that he is not me.”
+“It doesn’t touch the university directly.”
+
+“It touches me directly.”
+
+“We can move it.”
+
+“You are still solving the wrong problem.”
 
 Near midnight, Marit fed the paper list into the small shredder used for financial records. It jammed halfway. Koen pulled the strips out and tore them by hand.
 
-Two weeks later, a newspaper article appeared on the association table. The new computer-crime law had entered into force. Unauthorized access had acquired an official name and possible prison sentences. Someone circled the relevant paragraphs in red.
+Two weeks later, a newspaper article appeared on Marit’s table. The new computer-crime law had entered into force. Unauthorized access had acquired an official name and possible prison sentences. Someone circled the relevant paragraphs in red.
 
 The law did not arrive as police at the door. It arrived as changed jokes.
 
@@ -1006,7 +1159,7 @@ Crosslink traffic became cleaner. The common channels became safer and less aliv
 
 The group argued for one evening and changed over the next month.
 
-Marit stopped allowing questionable traffic across Crosslink. Eva said the law was badly written and that this did not make ignoring it a strategy. Spook moved toward paid security work, where the same curiosity came with written permission and worse coffee. Several people continued quietly, but they stopped speaking in the common channels. Handles disappeared.
+The people keeping Crosslink alive stopped helping questionable traffic cross it. Eva said the law was badly written and that this did not make ignoring it a strategy. Spook began accepting paid security work, where the same curiosity came with written permission and worse coffee. Several people continued quietly, but they stopped speaking in the common channels. Handles disappeared.
 
 Koen did not leave us. He still came on Thursdays. He repaired cables, played Underworld, and insulted my code. But when conversations turned toward a new system or an unguarded route, he went still.
 
@@ -1020,15 +1173,167 @@ I did not understand that he was also mourning the version of us who had believe
 
 * * *
 
+# The second association — 1994
+
+The university announced the residence network in a letter none of us had helped write.
+
+A national infrastructure grant would pay for new cabling, switches and a fast connection to every student room. Contractors would install it. The computing centre would operate it. A student body would handle membership, explain the rules and serve as the point of contact when several thousand residents wanted something the university had not anticipated.
+
+The student body did not exist.
+
+There was supposed to be a committee assembled from residence councils and faculty representatives. Half the seats remained empty. The first meeting failed because too few people came. The second failed because nobody had authority to call it. By the time the cables were being pulled through the buildings, the university had a network and no one willing to represent its users.
+
+They asked us.
+
+The meeting took place in a room with a carpet thick enough to hide cables and a jug of water nobody touched. Three university employees sat on one side of the table. Marit, Koen and I sat on the other. I had expected a technical discussion and spent the first ten minutes trying to locate it.
+
+The network manager described registration forms, acceptable-use rules, complaints, disconnected rooms and the need for a recognizable student organization.
+
+“We would not operate the network?” I asked.
+
+“No. The computing centre remains responsible for the infrastructure.”
+
+“We would not have access to traffic?”
+
+“No.”
+
+“Or switches?”
+
+“No.”
+
+“Then what are we administering?”
+
+The woman from student affairs answered.
+
+“Membership. Communication. The relationship with residents.”
+
+Those were three different things. I wrote them down separately.
+
+Marit asked who would answer when a student’s connection failed at two in the morning.
+
+“The computing centre has office hours,” the network manager said.
+
+Marit tapped the table with her pencil. “I mean who picks up the telephone.”
+
+Nobody answered immediately.
+
+Koen looked at me. I looked at the list I had made. The university wanted a boundary with a name and a postal address. It wanted complaints to arrive already sorted into technical failures, rule disputes and ordinary confusion. It wanted students to feel represented without having to negotiate with thousands of them individually.
+
+The request was reasonable.
+
+It would also destroy us.
+
+We were an association because paperwork had once been useful, but the group itself existed in bedrooms, kitchens and terminal windows. People arrived because someone was awake. Nobody checked membership before handing over a screwdriver. If we accepted responsibility for every connected room, our evenings would become office hours and every argument would acquire a procedure.
+
+“We’ll discuss it,” Marit said.
+
+Back in her room, the discussion began before anyone had removed a coat.
+
+“It comes with money,” Koen said.
+
+“It comes with obligations,” Marit said.
+
+“Money can purchase obligation-removal equipment.”
+
+“It can purchase a telephone that rings.”
+
+“We already have one.”
+
+“Mine.”
+
+The telephone rang.
+
+Nobody answered it.
+
+Eva arrived halfway through the argument, learned what the university wanted and said no before sitting down.
+
+“They are building the thing you wanted,” I said.
+
+“They are building a network.”
+
+“That is the thing.”
+
+“No. You wanted people to connect machines because they chose to. They want us to make people administratively legible.”
+
+“They need some way to know who is connected.”
+
+“They have rooms.”
+
+“Rooms change occupants.”
+
+“So make a list.”
+
+“That is what they asked us to do.”
+
+Eva took the bread knife from Koen, who was using it to open an envelope.
+
+“Then make another association.”
+
+The room went quiet for less than a second.
+
+Marit turned toward her. “Only for the residence network?”
+
+“Membership, complaints, rules, all the things you don’t want here. Give them a chair and minutes and a telephone they can own.”
+
+Koen put down the envelope.
+
+“Can it have the money?”
+
+“Yes,” Marit said. “That is the point.”
+
+We spent the next week designing something none of us wanted to join.
+
+The new association would represent users of the residence network. It would manage membership and explain rules, but it would not operate infrastructure, inspect traffic or become responsible for every private machine. The computing centre would remain responsible for the network. The university would remain responsible for discipline. Students would have one organization through which they could challenge either.
+
+Every clause was an attempt to stop one side’s obligations leaking into another.
+
+I liked writing them.
+
+In the next meeting, the university lawyer objected to the sentence stating that the association did not guarantee service.
+
+“Students will expect service,” he said.
+
+“Then they’ll call us when the network fails.”
+
+“Yes.”
+
+“And we call the computing centre.”
+
+“That is the intention.”
+
+“So we are a telephone with membership forms.”
+
+He began explaining why that was an unfair description. Marit kicked my shoe beneath the table, not hard enough to hurt, and took over.
+
+She described what would happen when a corridor full of students lost its connection during an examination week. The lawyer listened to her and accepted wording only slightly different from mine.
+
+On the train back, I asked why.
+
+“You gave him a definition,” she said. “I gave him an angry corridor full of students.”
+
+“The definition was accurate.”
+
+“It helped me explain the corridor.”
+
+The new association acquired a name, a bank account and, eventually, a small office the original group had never possessed. Marit became its first chair because everyone already treated her as the person who knew which problem belonged to whom. I helped write the charter and refused a board position before anyone offered me one.
+
+When the residence network opened, every room acquired a connection faster than anything Crosslink could provide. The old serial routes did not vanish immediately. They became unnecessary one use at a time.
+
+The first Thursday after the rollout, six people sat in Marit’s room using the new network. The separate users’ association held its first formal meeting elsewhere.
+
+Nobody suggested moving our table.
+
+* * *
+
 # The wider net — 1994–1997
 
 The underground did not end. It lost its centre.
 
-After Koen’s warning and the new law, Thursday evenings continued, but fewer people arrived with fresh routes or passwords. Crosslink remained. Underworld remained. The association still repaired cables and argued with the university about rooms, insurance and electricity. What disappeared was the assumption that every interesting machine was part of one shared territory.
+After Koen’s warning and the new law, Thursday evenings continued, but fewer people arrived with fresh routes or passwords. Underworld remained. Crosslink faded as the residence network reached more rooms. What disappeared was the assumption that every interesting machine was part of one shared territory.
 
 The change happened unevenly.
 
-Spook began accepting paid security work and returned with stories he was legally allowed to tell only in outline. Koen took system-administration shifts and became the person who received calls when other people’s experiments broke production machines. Marit negotiated formal access to equipment the association had previously used because nobody had stopped it. Eva finished one degree and began another, which she described as changing the category of questions for which she was underpaid.
+Spook returned from paid security work with stories he was legally allowed to tell only in outline. Koen took system-administration shifts and became the person who received calls when other people’s experiments broke production machines. Marit divided her time between the old group and the users’ association she had helped create. Eva finished one degree and began another, which she described as changing the category of questions for which she was underpaid.
 
 I continued entering systems for a while, but the work became solitary.
 
@@ -1038,7 +1343,7 @@ At the same time, the Internet became easier to reach.
 
 Not easy. Easier.
 
-The university installed gateways, then restricted them, then installed newer ones. Modems became faster. Providers appeared. Mailing lists connected people who would never share a room. IRC channels remained open after the local association rooms closed. Underworld acquired players from outside the campus. A question asked at night might receive an answer from another country before morning.
+The new residence network made the Internet ordinary inside student rooms long before it became ordinary elsewhere. Modems also became faster. Providers appeared. Mailing lists connected people who would never share a room. IRC channels remained open after the people in any one room had gone to sleep. Underworld acquired players from outside the campus. A question asked at night might receive an answer from another country before morning.
 
 The first time someone from Canada entered an area I had built, I watched his character move through the maze as if distance had become a property of billing rather than geography.
 
@@ -1058,9 +1363,9 @@ He followed her instructions and found the exit.
 
 The local group became part of something larger before I understood that this had happened. Handles arrived with reputations from magazines, bulletin boards, code archives and arguments elsewhere. People referred to gatherings in Germany, Britain and the United States as though the network had physical seasons. A Dutch channel might contain a Finnish cryptographer, an American civil-liberties lawyer, a Belgian phone phreak, three students in the same residence block and someone who never said where they were.
 
-I preferred this form of social life.
+I preferred this form of social life, especially with people I did not yet know.
 
-A channel displayed who had entered and who had left. Silence was ambiguous, but it was visible. Conversations could be reviewed by scrolling upward. If I missed the moment in which a joke became an argument, the evidence remained. People chose names that said something deliberate. Roles came with permissions. Technical usefulness travelled farther than posture, clothing or the speed at which someone recognized an insult.
+A channel displayed who had entered and who had left. Silence was ambiguous, but it was visible. Conversations could be reviewed by scrolling upward. If I missed the moment in which a joke became an argument, the evidence remained. I could observe a group until I understood what people expected from one another, then join without guessing quite so much. People chose names that said something deliberate. Roles came with permissions. Technical usefulness travelled farther than posture, clothing or the speed at which someone recognized an insult.
 
 It was not an equal world. People with faster lines spoke more. Native English travelled farther. Those who already knew one another formed invisible rooms inside public channels. Women were treated as exceptions, targets or proof of enlightenment depending on who was speaking. The same people who distrusted state surveillance collected logs of every argument. But I could enter it without first learning what to do with my hands.
 
@@ -1120,9 +1425,9 @@ Marit volunteered early. Spook said he would come if nobody used the phrase *cyb
 
 I signed up for setup.
 
-At the association, the old Crosslink cabinet still clicked when students requested connections. It had never become an Internet. It remained local, physical and limited. Yet many of the people in the room were now speaking to friends and colleagues elsewhere through systems none of us could map completely.
+One of the old Crosslink multiplexers sat beneath Marit’s table, no longer connected to anything. It had never become an Internet. It remained local, physical and limited even in memory. Around it, people now spoke to friends and colleagues elsewhere through systems none of us could map completely.
 
-One Thursday, Marit pinned a printed HIP site plan to the noticeboard over years of obsolete announcements.
+One Thursday, Marit unfolded a printed HIP site plan across the table, covering the plates.
 
 The plan showed fields, tents, talk spaces, power routes, food, registration and a network that did not yet exist.
 
@@ -1645,27 +1950,6 @@ She left along the path, greeting three people before the darkness hid her.
 
 I stayed beside the lake until the wet towel around my knee became warm.
 
-Sunday morning began with a queue for coffee and a dispute about whether coffee was infrastructure.
-
-The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
-
-I joined the queue with the bucket. A man behind me recognized the handle on my badge and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee.
-
-At the front of the queue, he noticed my knee.
-
-“Horsefly?”
-
-“Yes.”
-
-“In Spain they are worse.”
-
-This appeared to be offered as comfort.
-
-Later, a woman from Prague asked me to look at a routing problem. The fault belonged to her machine, but the solution came from a French participant who spoke little English and communicated through commands typed directly at the keyboard. The three of us solved it without learning one another’s legal names.
-
-When the route came up, the Prague machine downloaded mail. She read one message, covered her mouth, and left the tent without explanation. The French participant looked at me. I looked at him. Neither of us knew whether we had delivered good news or bad.
-
-The network moved meaning faster than it moved context. HIP made that visible too.
 
 On Saturday morning, thunder moved across the polder before the rain arrived.
 
@@ -1725,6 +2009,28 @@ By Saturday night, the field was more alive than before the storm.
 
 I moved through it slowly with my bucket. Every few metres someone called a name I knew from a screen. Conversations began in the middle. References crossed countries. A person I had never met handed me a disk containing code I had discussed with him for months. Someone from New York described a gathering happening there at the same time and the fragile links intended to connect the two events. The distance between places had not disappeared. It had become traversable through people who remembered one another.
 
+Sunday morning began with a queue for coffee and a dispute about whether coffee was infrastructure.
+
+The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
+
+I joined the queue with the bucket. A man behind me recognized the handle on my badge and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee.
+
+At the front of the queue, he noticed my knee.
+
+“Horsefly?”
+
+“Yes.”
+
+“In Spain they are worse.”
+
+This appeared to be offered as comfort.
+
+Later, a woman from Prague asked me to look at a routing problem. The fault belonged to her machine, but the solution came from a French participant who spoke little English and communicated through commands typed directly at the keyboard. The three of us solved it without learning one another’s legal names.
+
+When the route came up, the Prague machine downloaded mail. She read one message, covered her mouth, and left the tent without explanation. The French participant looked at me. I looked at him. Neither of us knew whether we had delivered good news or bad.
+
+The network moved meaning faster than it moved context. HIP made that visible too.
+
 The local group I had thought of as *the community* was everywhere and nowhere. Marit was in the information tent. Koen was drinking with system administrators. Eva had spent an hour arguing with a cryptographer and another hour helping the German woman carry her sleeping baby through the mud. Spook had vanished into a cluster of security people. Renske belonged to six overlapping circles I could not name.
 
 I belonged too.
@@ -1732,6 +2038,7 @@ I belonged too.
 Not centrally. Not completely. Nobody did.
 
 For those three days, that felt less like failure than design.
+
 
 * * *
 

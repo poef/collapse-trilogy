@@ -2,7 +2,7 @@
 
 ## Current phase
 
-The completed compressed test artifact has been integrated into the full-trilogy design. The large structural revisions worked; most remaining corrections are local. The main cross-book task is density: expansion must provide interpretive space without repeating the argument. Book I has now entered movement-level diagnostic prose. `planning/BOOK-I-EXPANSION-BOARD.md` integrates the interview-derived corridors, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` provides the provisional sequence, `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` preserves provenance and fictional distance, and `drafting/BOOK-I-DRAFTING-CONTROL.md` governs the process. The reviewed `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` incorporates Crosslink, the 1993 legal rupture, peg-dhcp, the HIP horsefly incident, and HIP's local-to-distributed community function. The approximately 18,000-word first prose test is `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, with review and provenance notes beside it. Do not begin Movement II until the required cold read, structural audit, and continuity/source review are complete. Book II's Gdańsk false climax and Moth/Janus revisions and Book III's local-orientation and communication contrast remain established and queued for later detailed design.
+The completed compressed test artifact has been integrated into the full-trilogy design. The large structural revisions worked; most remaining corrections are local. The main cross-book task is density: expansion must provide interpretive space without repeating the argument. Book I has now entered movement-level diagnostic prose. `planning/BOOK-I-EXPANSION-BOARD.md` integrates the interview-derived corridors, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` provides the provisional sequence, `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` preserves provenance and fictional distance, and `drafting/BOOK-I-DRAFTING-CONTROL.md` governs the process. The reviewed `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` now incorporates the distributed student-room community, the 1993 legal rupture, the heavily fictionalized 1994 residence-network/users'-association bridge, peg-dhcp, the HIP horsefly incident, and HIP's local-to-distributed community function. The current approximately 19,100-word diagnostic revision is `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, with accepted feedback and provenance notes beside it. Author line and historical review are in progress. Do not begin Movement II until the structural, dialogue, continuity, and source/firewall reviews are complete. Book II's Gdańsk false climax and Moth/Janus revisions and Book III's local-orientation and communication contrast remain established and queued for later detailed design.
 
 ## Current structural spine
 
@@ -46,23 +46,23 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter m
 
 ## Most urgent next work
 
-1. Cold-read `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` without consulting the brief. Record attention, attachment, confusion, motive, drag, and where the prose feels over-composed.
-2. Structurally audit Movement I against the irreversible change of every unit.
-3. Review `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` and resolve or preserve the local inventions, provenance risks, and historical cautions.
-4. Decide whether Canterbury, “The wider net,” and the horsefly/bucket detail remain, move, change, or disappear.
-5. Verify the Berlin route and the exact HIP/PGP staging before any scene is promoted beyond diagnostic prose.
-6. Give Eva, Koen, Renske, Marit, and the security/network specialists enough independent biography to judge recurrence into Movement II and later books.
-7. Only after the three Movement I reviews, revise the Book I architecture and create the Movement II brief.
-8. Continue the fuller early-company biographies before Movement II: socially attuned colleague, brilliant systems colleague, numbers-oriented partner, communications mentor, secure-hosting founders, and security/network specialists.
+1. Continue the author's line and historical read of `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, recording where prose, technology, culture, and dialogue still feel false.
+2. Structurally audit Movement I against the irreversible change of every unit, including the new “second association” bridge.
+3. Audit early and middle-era dialogue for over-efficient setup/response rhythm; preserve the revised rent-committee/chip exchange as the style reference.
+4. Verify the Berlin route and unidentified recognized person, Crosslink/terminal chronology, and exact HIP/PGP staging before any scene is promoted beyond diagnostic prose.
+5. Review `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` and resolve or preserve local inventions, provenance risks, and historical cautions.
+6. Give Eva, Koen, Renske, Marit, and the early hacker peers enough independent biography to judge recurrence into Movement II and later books. Do not impose later professional specialist labels on the early community.
+7. Decide whether the horsefly/bucket detail remains worth its identification risk and whether the journey-home chapter ends too many times.
+8. Only after the Movement I structural, dialogue, continuity, and source/firewall reviews, revise the Book I architecture and create the Movement II brief.
 9. Choose the fictional geography for the software company, old bank building, and Saturday disaster without creating a one-to-one map to the source biography.
 10. Research Pieter's narrow first market position: exact instrument, companies, dates, reserve, loss risk, and plausible imperfect payoff.
 11. Decide whether the optional 2004 Google beat remains.
 12. Decide how much of the post-2004 website-builder, investor, hardware, court, and lawyer corridor belongs on page without turning Book I into a business memoir.
 13. Define the exact timing and emotional causality of Pieter's exit from the first company and Renske's later departure.
 14. Build the communications-company cast and outage corridor from independent network lives; determine who later helps, opposes, or reinterprets Janus.
-15. Test Canterbury, Spain, LARP, and motorway against one another so optional motifs do not overdetermine Pieter.
+15. Keep Canterbury; test Spain, LARP, and motorway against it so later motifs do not overdetermine Pieter.
 16. Split the late ancestry beneath Amsterdam Centraal into full household, institutional, incompatibility, and anticipatory-cognition cards before those movements are drafted.
-17. Resolve or deliberately defer the cast-name conflicts: Els/Anke, Marten/Eva, Rik/Koen, Saskia/Renske, and Amira/Leila.
+17. Resolve or deliberately defer the cast-name conflicts: Els/Anke, Marten/Eva, Rik/Koen, and Amira/Leila. Saskia and Renske are currently distinct provisional characters.
 18. Rebuild the Book II late-era sequence around the Gdańsk false climax and immediate sealed-forecast reversal.
 19. Build the post-Gdańsk clue route through Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity.
 20. Expand Book III's transitions between failed explanatory models and design connected/refuser/incompatible conversations with concrete consequences.
@@ -71,7 +71,11 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter m
 
 - controlled leakage replaces uniform retrospective explanation;
 - `* * *` marks hard timeframe and frame changes;
-- early dialogue is messy, middle dialogue strategic, connected dialogue unnaturally efficient;
+- early and ordinary middle-era dialogue is messy, interrupted, partially explicit, and carried through action; Pieter's music-aided speech can become cleaner before fully connected dialogue becomes unnaturally efficient;
+- Pieter's social silence is situational calibration in unfamiliar groups or situations, not a uniform personality;
+- the original hacker association lives in distributed student rooms rather than dedicated premises;
+- early expertise is fluid and performed rather than expressed through professional specialist labels;
+- the early hacker ethic treats CERT and administrators as opposition and values non-destructive invisible access as craft, without making that access consensual or objectively responsible;
 - characters need independent motives and distinct syntax;
 - source evidence is heterogeneous while Pieter’s taxonomy may repeat;
 - Book II must be reader-solvable;

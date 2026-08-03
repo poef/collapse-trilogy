@@ -34,8 +34,8 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 ## 3. The campus network
 
 - **Status:** SOURCE-DERIVED / COMPOSITE / OPEN CAST.
-- **Turn:** practical work inside a student association gives Pieter a place before anyone calls it a career.
-- **Texture:** shared equipment, food, jokes, maintenance, minor obligations, status earned through usefulness.
+- **Turn:** practical work across a distributed association of student rooms gives Pieter a place before anyone calls it a career.
+- **Texture:** old text terminals, shared computers, food, jokes, maintenance, private rooms becoming temporary hubs, status earned through usefulness.
 
 ## 4. Underworld
 
@@ -49,9 +49,9 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 ## 6. Canterbury
 
-- **Status:** OPTIONAL.
-- **Turn:** sparse audio, chant, movement, and architecture alter attention without explaining meaning.
-- **Cut test:** remove if it delays early community or becomes too explicit a seed.
+- **Status:** RETAINED / PROVISIONAL IMPLEMENTATION.
+- **Turn:** the final family holiday quietly ends one shared household phase; sparse audio, chant, movement, and architecture alter attention without explaining meaning.
+- **Revision test:** keep the present family function and avoid making the later music-device ancestry too explicit.
 
 ## 7. Ordinary underground life
 
@@ -68,6 +68,22 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 - **Status:** OPEN INVENTION / RESEARCH.
 - **Turn:** law, work, or personal risk causes the first consequential disagreement about whether to continue.
 - **Guardrail:** do not make Pieter's friends cowards or Pieter clairvoyant.
+
+## 9A. The second association
+
+- **Status:** SOURCE-DERIVED FUNCTION / HEAVILY FICTIONALIZED / FIREWALL-SENSITIVE.
+- **Period:** 1994.
+- **Turn:** a high-speed residence-network rollout needs a student-facing administrative body. The original group refuses absorption and creates a separate users' association.
+- **Role division:** Marit becomes chair; Pieter helps design the charter and responsibility boundary without taking the identifying source-history founding role.
+- **Function:** formal interface protects informal community while teaching Pieter that a designed boundary can mediate institutions.
+- **Guardrail:** change plan origin, governance failure, institution, chronology details, and public roles. Do not reproduce the traceable real sequence.
+
+## 9B. The wider net
+
+- **Status:** CONNECTIVE BRIDGE / OPEN INVENTION.
+- **Period:** 1994–1997.
+- **Turn:** Crosslink fades as fast Internet reaches student rooms; the local group disperses into paid work, study, and wider online community.
+- **End:** HIP offers to make distant handles physical without turning the camp into a business origin.
 
 ## 10. Building HIP
 
@@ -99,7 +115,7 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 ## 14. The public terminal
 
 - **Status:** SOURCE-DERIVED / COMPOSITE / RESEARCH.
-- **Turn:** ordinary content exposes a crack in a locked-down kiosk. Pieter brings in operating-system and security specialists; the group discloses responsibly and becomes visible to a larger institution.
+- **Turn:** ordinary content exposes a crack in a locked-down kiosk. Pieter brings in friends who know different parts of the operating system and network; the group discloses responsibly and becomes visible to a larger institution.
 
 ## 15. Company by invoice
 

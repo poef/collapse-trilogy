@@ -222,3 +222,43 @@ A period scene fails when its date can be changed and its devices renamed withou
 Distinctive character psychology must extend beyond Pieter. Show different attention, memory, regulation, competence, overload, shame, affection, and misunderstanding patterns through action.
 
 Do not turn psychological diversity into a set of diagnostic representatives or quirky labels. A character's cognitive texture must arise from their whole life and alter over time.
+
+## Era dialogue gradient
+
+Dialogue rhythm is part of the trilogy's technology chronology.
+
+### Early and ordinary middle-era speech
+
+Prefer conversation that is socially complete but locally inefficient:
+
+- speakers answer only part of a question;
+- action, facial response, silence, and interruption carry meaning;
+- jokes may need a beat or fail;
+- people miss transitions and ask for context;
+- different characters repair misunderstanding differently;
+- no group should sound as though every premise is already shared.
+
+Avoid repeated polished correction patterns such as every character saying “That is not what
+I asked.” Preserve the underlying mismatch while varying how people react: silence, irritation,
+a practical example, abandoning the question, or answering around Pieter.
+
+The revised rent-committee and stolen-chip exchange in
+`chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is the current early-era rhythm example.
+
+### Music-aided and connected speech
+
+Pieter's own timing may become cleaner as he learns the music device. Fully connected late-era
+dialogue may become unnaturally succinct and precise because shared recall and mediated context
+carry omitted premises.
+
+Restore messier, more explicit speech when:
+
+- someone is unconnected;
+- participants do not share context;
+- a person refuses the system;
+- someone is incompatible with it;
+- recall is unavailable, blocked, or wrong;
+- the shared ontology cannot represent the claim being made.
+
+The contrast should first feel impressive, then increasingly reveal forgotten communicative
+labour.

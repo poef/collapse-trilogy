@@ -68,7 +68,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which fictional location preserves the campus-network and living-room texture without creating a one-to-one map to the source biography?
 - Does the Saturday disaster remain the real historical event, place Pieter there circumstantially, or become a researched composite?
 - What exact software product replaces the source CMS while preserving the open-core / proprietary-layer dynamic?
-- Which roles remain separate characters: social mediator, brilliant systems colleague, numbers-oriented partner, communications mentor, security specialist, network specialist?
+- Which later professional roles remain separate characters: social mediator, brilliant systems colleague, numbers-oriented partner, communications mentor, and communications/network peers? Do not project these labels backward onto the fluid early hacker group.
 - Which crypto-anarchist or cypherpunk ideas does P encounter directly, and which does he reconstruct only years later?
 - Who at HIP'97 explains the PGP 5.0i action to P in language he understands without giving him implausible access to the inner circle?
 - Should **The Unspent Fortune** be a standalone Signal, part of Nadia's archive, or only a short recurring comparison?
@@ -381,7 +381,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ## Babel
 
 - Which early Berlin detail creates the first deniable Babel echo?
-- How does CERN connect the hacker scene to universal language without becoming heavy-handed?
+- **RESOLVED FOR MOVEMENT I:** CERN does not function as a status symbol or universal-language bridge. It is crowded ordinary territory that sounds impressive mainly to outsiders.
 - Which invented or historical universal-language projects appear in Book II?
 - What is the first Babel recurrence P treats as evidence of an organization?
 - Which Book III discovery proves recurrence without transmission?
@@ -444,7 +444,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ### Early-era relationships
 
 - What exact personal objective brings P to Berlin in 1989?
-- Who is the working equivalent of Marten, Rik, Saskia, and Els after names and biographies are tested?
+- Who is the working equivalent of Marten, Rik, and Els after names and biographies are tested? Saskia and Renske are currently distinct provisional characters.
 - What makes HIP'97 the emotional high point rather than only historical colour?
 - What concrete action by P fractures the hacker group or harms someone trying to leave?
 - How does the early relationship fail through timing and choice rather than diagnosis?
@@ -468,7 +468,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which period terms would attendees use for the crypto wars, PGP export restrictions, cypherpunks, and the international release?
 - Which later CCC, camp, EMF, hackerspace, or makerspace scenes carry recurring characters?
 - Can a full IRC-log chapter remain comprehensible to nontechnical readers?
-- Which parts of the CERT or Sun alert appear as quoted mail, paraphrase, or fictionalized advisory?
+- Which parts of the vendor/CERT alert appear as quoted mail, paraphrase, or fictionalized advisory? Preserve that CERT is opposition and no disclosure is contemplated.
 - How does the transcript form change by Book III without becoming a gimmick?
 
 ### Book I company and relationship corridor
@@ -480,10 +480,10 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which colleague performs social maintenance, and what independent life makes that work costly?
 - Does the versioned-workspace feature appear twice on page or only recur in retrospective reference?
 - What exact event causes Pieter to leave the first company?
-- What does Renske want, build, and protect when she leaves, independently of Pieter's mirror?
+- What does Renske want, build, misunderstand, and protect independently of Pieter, beginning before her later departure?
 - Does the communications company come through the mentor, an acquisition, or a new venture?
 - Which network experts later help, oppose, or reinterpret Janus?
-- Are Canterbury, Spain, LARP, and motorway all retained, or does one carry the work of two?
+- **PARTLY RESOLVED:** Canterbury is retained. Do Spain, LARP, and motorway all remain, or does one carry the work of two?
 - Does the post-2004 platform/investor/court corridor fit Book I's balance, or should parts become compressed background?
 
 ### Neural company and music device
@@ -714,7 +714,7 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - What is the final working word range once chapter density and page format are known?
 - Which ordinary student and hacker scenes make the early community feel inhabited rather than summarized?
 - Which supporting-character biographies alter or veto currently attractive scenes?
-- Do Canterbury, Dans der Dageraad, and the Spanish cathedral survive as full scenes, embedded memories, brief echoes, or cuts?
+- **PARTLY RESOLVED:** Canterbury survives as a full short scene. What final forms do Dans der Dageraad and the Spanish cathedral take?
 - Who brings Pieter to Dans der Dageraad, and what does that person want from the experience?
 - What exact LARP action tests Pieter's moral distinction between the player and the role?
 - Which professional success first proves that the adopted-persona method works outside the game?

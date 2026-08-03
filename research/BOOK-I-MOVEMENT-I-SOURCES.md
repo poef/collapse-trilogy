@@ -104,3 +104,22 @@ The RFC was published on 1 April 1998 and is humorous, but documents a real prac
 ### Remaining caution
 
 The draft compresses reconstruction, successful compilation, announcement, mirrors, and participant understanding into one camp scene. Verify whether the exact public compilation/release staging occurred at HIP before retaining it as a historical scene. The underlying printed-source legal route is sound; the local dramaturgy is provisional.
+
+## Author-supplied cultural and technical corrections
+
+These are primary-source recollections from the author and should be treated as period texture
+for the fictional community, not as universal claims about every early-1990s hacker group.
+
+- The original association had no dedicated premises. Friends gathered in student rooms around
+  computers; old text terminals allowed several people to use one machine, creating natural hubs.
+- In 1994 a high-speed residence network reached each dorm room. The exact real institutional
+  sequence is identification-sensitive and must be heavily fictionalized.
+- Early expertise was fluid and competitive. Avoid professional labels such as “Windows
+  specialist,” “Unix specialist,” or “security specialist.”
+- Windows was not a meaningful online-system specialization in the 1993 milieu. Relevant systems
+  were Unix variants, VMS, and other workstation or institutional operating systems.
+- CERT and administrators were opponents. Zero-days were not disclosed to them.
+- The internal restraint ethic valued non-destructive, invisible access. Bricking a system was
+  low-status behaviour demonstrating incompetence.
+- CERN was crowded, ordinary territory inside the community rather than a trophy. Systems that
+  conferred real status were generally not named openly.

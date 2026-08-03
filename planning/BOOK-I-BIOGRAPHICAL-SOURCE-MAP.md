@@ -20,18 +20,33 @@ No real names are retained here. Company names, universities, vendors, clients, 
 
 Transferable truths:
 
-- a local student association attempted to build a practical campus computer network;
-- the later company group already had friendship, shared work, and technical trust before money entered;
-- one socially attuned member quietly maintained cohesion and could speak privately to either side of a disagreement;
-- technical brilliance was distributed across the group rather than concentrated in the founder;
+- the original student association has no dedicated rooms; it exists in friends' rooms around shared computers, food, old text terminals, and hospitality;
+- some computers support several terminals, making their owners' rooms natural technical and social hubs;
+- a student-built serial network precedes general Internet access;
+- expertise is fluid, competitive, and situational rather than organized into professional roles;
+- the later company group already has friendship, shared work, and technical trust before money enters;
+- one socially attuned member quietly maintains cohesion and can speak privately to either side of a disagreement;
+- technical brilliance is distributed across the group rather than concentrated in the founder;
+- a later high-speed residence network creates pressure to institutionalize membership, support, and student representation;
+- the original group protects its culture by moving those obligations into a separate organization;
 - Pieter already works for the predecessor company during HIP'97, but the idea of his own company does not yet exist and HIP must remain free of entrepreneurial hindsight;
 - the source chronology is deliberately spaced: predecessor employment in 1997, one-person invoicing company in 1998, predecessor bankruptcy and recruitment into a shared venture in 1999.
 
+High-risk source fingerprint:
+
+The real 1994 sequence is publicly traceable: a previously rejected student network idea later
+returns through university management, a formal governance body fails, a separate student
+association is created, and the author holds a distinctive founding-chair role. Very few
+alternative candidates fit the time and institutional record.
+
 Fictionalization rules:
 
-- change institution and geography unless historical accuracy requires otherwise;
+- do not reproduce the rejected-proposal / management-retreat / Executive Board / founding-chair sequence;
+- change institution, geography, plan origin, governance mechanism, year details, remit, and formal roles;
+- make Marit or another character chair while Pieter helps define the charter and boundary;
 - distribute the author's experiences across Pieter and several peers;
-- do not make every later expert originate in the same room.
+- do not make every later expert originate in the same room;
+- preserve the distinction between the informal original group and the formal users' organization.
 
 ## Source cluster B — predecessor company and open core
 
@@ -277,3 +292,27 @@ Before a source-derived scene becomes manuscript prose:
 - ensure the scene changes the novel rather than merely recording an interesting memory;
 - mark legal and security claims fictional or research-verified;
 - ask whether the author would be comfortable if a real participant recognized the source but not themselves as a complete character.
+
+## Source cluster O — early hacker status and restraint
+
+**Provenance:** PERSONAL SOURCE / CULTURAL MEMORY
+
+Transferable truths:
+
+- hacking is a competitive hobby and test of whether someone can outwit systems, administrators, and other hackers;
+- access is normally intended to remain non-destructive;
+- bricking or carelessly disrupting a system places someone at the bottom of the status hierarchy because it demonstrates incompetence and spoils shared territory;
+- maintaining access includes cleaning obvious damage and defending machines from less careful intruders;
+- CERT and administrators are opposition, not responsible-disclosure partners;
+- CERN machines are common and comparatively low-status inside the community, despite sounding impressive to outsiders;
+- IBM may sound prestigious but is often less interesting where Unix access is scarce;
+- government-agency access carries real status, but naming it openly is reckless;
+- expertise has no stable professional taxonomy; people continually demonstrate specific knowledge to one another.
+
+Fictionalization and safety rules:
+
+- do not identify real targets, routes, credentials, or operational methods;
+- do not provide reproducible intrusion instructions;
+- use unnamed high-status systems rather than traceable government targets;
+- show the ethic accurately without treating it as consent or modern responsibility;
+- preserve the retrospective line that non-destruction genuinely looked responsible from inside the culture.

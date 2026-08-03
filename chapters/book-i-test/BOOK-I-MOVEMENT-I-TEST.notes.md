@@ -1,77 +1,153 @@
 # Book I — Movement I test notes
 
-**Status:** FIRST DIAGNOSTIC PROSE COMPLETE / AWAITING COLD READ
+**Status:** AUTHOR REVIEW AND HISTORICAL-CORRECTION PASS IN PROGRESS
 
 **Prose file:** `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`  
-**Approximate words:** 18,000  
+**Approximate words:** 19,100  
 **Span:** Berlin, 9 November 1989, through return from HIP'97 in August 1997
 
 This is a diagnostic artifact governed by `drafting/BOOK-I-DRAFTING-CONTROL.md` and `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. No sentence, local biography, route, character name, or historical implementation becomes canon because it appears in prose.
 
-## Reading units in the draft
+The author has completed a first full read through much of the movement and supplied line-level, cultural, biographical-firewall, and structural corrections. The current prose incorporates those accepted corrections. It should now be read as the **second diagnostic revision**, not the untouched first draft.
+
+## Reading units in the current draft
 
 1. two-line confession;
-2. Berlin and delayed call home;
-3. Crosslink and the Underworld maze;
+2. revised Berlin crowd opening and delayed call home;
+3. Crosslink, distributed student rooms, and the Underworld maze;
 4. Game of Life glider;
-5. Canterbury;
+5. final family holiday and Canterbury;
 6. ordinary Thursday community life;
 7. hybrid IRC / terminal security chapter;
 8. friend caught, university warning, and legal chilling effect;
-9. 1994–1997 widening from local group to Internet community and predecessor-company job;
-10. HIP setup and peg-dhcp;
-11. temporary-city life, horsefly reaction, storm, network failure, Renske, and wider community;
-12. PGP 5.0i publication, teardown, journey home, renewed online contact, and return to work.
+9. fictionalized 1994 residence-network rollout and separate users' association;
+10. widening from local group to Internet community and predecessor-company job;
+11. HIP setup and peg-dhcp;
+12. temporary-city life, horsefly reaction, storm, network failure, Renske, and wider community;
+13. PGP 5.0i publication, teardown, journey home, renewed online contact, and return to work.
+
+## Accepted revision findings
+
+### Movement shape
+
+The movement's immediate story is now:
+
+> Pieter finds a local community whose rules he can learn, becomes useful enough to belong, helps cross a line that endangers it, watches its original form contract, helps separate community from institution, and discovers at HIP that the culture has become geographically distributed without becoming emotionally remote.
+
+HIP remains the bookend. It turns Pieter's attention from a local group of friends toward a much wider network of people who are far away physically but still close through the Internet.
+
+### Berlin
+
+The current Berlin opening is the author-directed crowd version. The crowd behaves as an emergent character through physical pressure, transferred attention, and collective turning. Do not replace it with the earlier setup-led scene.
+
+The person who calls Pieter's name from the car remains unidentified in the diagnostic prose and still needs a continuity decision.
+
+### Pieter's social presence
+
+Pieter is not generally silent. In unfamiliar groups or situations, he observes while building a model of what people expect from one another. Once he trusts the people or the model, he can be active, argumentative, funny, and socially forceful. Technical settings often provide explicit roles that let him participate sooner.
+
+The prose should show this contrast rather than diagnose it. It is important to keeping him relatable and likeable.
+
+### Dialogue gradient
+
+Early- and middle-era conversation should remain inefficient in ordinary human ways:
+
+- people answer only part of what was said;
+- action carries meaning;
+- jokes misfire or land late;
+- interruptions and partial attention change rhythm;
+- speakers explain missing premises when necessary.
+
+The clean, unusually compressed rhythm belongs increasingly to Pieter after adaptation to the music device and to connected late-era conversation. Ordinary speech returns with unconnected people, incompatibles, refusers, or where shared recall is unavailable.
+
+The revised rent-committee/chip exchange is the current style example for early dialogue.
+
+### Canterbury
+
+Canterbury stays. Its revised opening makes the family holiday itself locally meaningful: it is the final week in which Pieter, Anke, and their parents still travel as one household. The cathedral then introduces music and architecture as a way of changing attention without yet advertising later importance.
+
+### Early hacker culture
+
+The community is pre-professional and fluid. Do not label people as Windows, Unix, VMS, network, or security “specialists” in the early 1990s. Knowledge is situational and performed; people show off by knowing or doing something useful before someone else does.
+
+There is no responsible-disclosure mindset in “Cleaning the boxes.” CERT and administrators are opponents. The group's internal ethic prizes access, skill, invisibility, and non-destruction. Bricking a machine is low status because it demonstrates incompetence and spoils shared territory. The accepted retrospective line is:
+
+> At the time, that was what responsible behaviour looked like to us.
+
+CERN is not a status target inside the group. It is crowded, comparatively ordinary territory that sounds impressive mainly to outsiders. High-status systems are generally the ones nobody sensible names.
+
+### Student rooms and institutional transition
+
+The original association has no dedicated rooms. It exists in whichever student room contains a useful computer, old text terminals, food, and people willing to let others stay.
+
+In 1994 a high-speed residence network creates a distinct institutional layer. The exact source history is highly identifying and must not be reproduced. The diagnostic revision uses a fictional national grant, an unformed representative committee, and a separate users' association chaired by Marit. Pieter helps design its charter and boundary but does not occupy the source-history founding-chair role.
+
+This bridge should make the progression less episodic:
+
+- informal distributed rooms;
+- legal fracture;
+- formal network and separate interface organization;
+- wider Internet community;
+- HIP as physical convergence.
 
 ## Local inventions requiring review
 
 ### Berlin
 
 - Pieter travels cheaply to West Berlin with a school friend named Jeroen.
-- He stays in a youth hostel, follows television and crowd reports, travels through Gesundbrunnen, and reaches Bornholmer Straße.
-- He briefly crosses east and returns west during the opening.
-- He receives flowers from a stranger and helps people locate telephones and transit.
-
-These details are plausible first-test implementation, not settled biography. The exact route, crossing permissions, hostel, companion, and physical actions need a historical plausibility review.
+- He stays in a youth hostel, reaches Bornholmer Straße, crosses east and returns west.
+- The exact route, companion, crossing permissions, and recognized person on the car remain provisional.
 
 ### Family
 
 - Anke is Pieter's sister and the call-home voice.
-- Background child and work/family obligations are invented to imply an offstage life.
-- Jeroen is disposable local invention unless later biography gives him a function.
+- The final-family-holiday framing is now accepted for Canterbury.
+- Background family obligations remain invented texture.
 
 ### Crosslink
 
 - **Crosslink** is an invented replacement for the identifying real name **Multilink**.
-- The serial ring, switching cabinet, direct device-to-device paths, salvaged university equipment, and absence of general campus Internet access derive from author source material.
-- Exact topology, room layout, switching commands, and ownership ambiguities are invented.
+- The serial ring, switching equipment, direct device-to-device paths, discarded equipment, old text terminals, and lack of general campus Internet derive from author source material.
+- The original group has no clubhouse; rooms become hubs because their owners connect several terminals to one machine.
+- Exact topology, commands, room ownership, and Linux/terminal implementation still need period-level tuning.
 
 ### Early cast
 
 - Marit, Eva, Koen, Saskia, Spook, Joris, and Renske remain provisional or local inventions.
-- The draft gives them more local biography than the brief, but not enough to authorize long-term recurrence without review.
-- Saskia and Marit's possible attraction is local texture and can be removed or changed without structural consequence.
+- Saskia is currently a distinct character from Renske. Preserve that distinction unless a later cast pass deliberately merges them.
+- Renske is compelling but must acquire an independent limitation, desire, or misreading before she becomes too perfectly fitted to Pieter.
 
 ### Security and first boundary
 
 - The SunOS/SPARC exploit is deliberately fictionalized and non-reproducible.
+- Root is glossed as unrestricted machine control; other technical terms still require a legibility pass.
 - The printer trace that exposes Koen is invented.
-- The university warning immediately preceding the March 1993 law is a chosen fictional composite based on uncertain source chronology.
-- Koen's exact response, route shutdown, and later professional direction remain provisional.
+- The university warning immediately preceding the March 1993 law is a fictional composite.
+- The revised hacker ethic is author-source culture, not externally verified universal history.
+- No disclosure to CERT or administrators is contemplated.
+- Koen's exact response and later professional direction remain provisional.
 
-### 1994–1997 bridge
+### 1994 residence network and second association
 
-- The chapter is an admitted invention created to avoid a four-year blank and make HIP's scale change legible.
-- The predecessor-company job, open-core insistence, demonstrations, and social translator derive from later source material but are used lightly here.
-- Do not let this chapter become an entrepreneurial origin story.
+- The real source history is unusually traceable and must remain behind the firewall.
+- Do not use the exact rejected-proposal / management-retreat / Executive Board / founding-chair sequence.
+- Current prose deliberately changes the plan's origin, governance failure, formal roles, and Pieter's public position.
+- Preserve the dramatic truth: the group protects its culture by moving institutional obligations into a separate interface organization.
+- Marit as founding chair and Pieter as charter designer are fictional allocations.
+
+### 1994–1997 wider net
+
+- The predecessor-company job, open-core insistence, demonstrations, and social translator derive from later source material but remain lightly used here.
+- The residence network makes high-speed Internet ordinary inside student rooms before it is ordinary elsewhere.
+- Do not let the bridge become an entrepreneurial origin story.
 
 ### HIP
 
 - Peg-dhcp and its HIP'97 origin are historically documented.
-- The horsefly bite, swollen knee, bucket of water, and towel derive directly from the author's experience and are **potentially identifying**. Retain only provisionally.
-- Renske's volunteer role, conversations, and relationship initiation are invented.
-- The power/network failure and storm are composites informed by period reports; exact incidents are not asserted as history.
-- The Danish participant, Prague user, German cryptographer with baby, red boot, and most camp interactions are fictional texture.
+- The horsefly bite, swollen knee, bucket of water, and towel derive directly from the author's experience and remain **potentially identifying**.
+- Renske's volunteer role and relationship initiation are invented.
+- The power/network failure and storm are composites.
+- The Saturday/Sunday sequence has been corrected in the current prose.
 - The release scene compresses the PGP 5.0i reconstruction and availability into one public camp moment for dramatic testing.
 
 ## Source-status summary
@@ -79,16 +155,20 @@ These details are plausible first-test implementation, not settled biography. Th
 | Material | Status |
 |---|---|
 | Berlin Wall opening and Bornholmer first crossing | historical / researched |
+| revised crowd experience | author-directed fiction using historical event |
 | Pieter's presence, route, companion, and actions | invention |
 | delayed call-home emotion | fixed function / invented dialogue |
 | serial ring network built from discarded equipment | author source |
+| distributed student rooms and multiple text terminals per computer | author source |
 | Crosslink name | invention protecting source identity |
 | Underworld maze | project-provisional |
 | Game of Life glider | project-provisional |
-| Canterbury cassette/chant effect | author source, fictionalized travel details |
+| final family holiday and Canterbury cassette/chant effect | author source, fictionalized travel details |
 | ordinary student-community texture | composite / invention |
-| cleaning compromised machines | author/project source, exploit fictionalized |
+| non-destructive competitive hacker ethic | author source / cultural correction |
 | caught friend and legal rupture | author source plus fictional chronology |
+| 1994 residence-network transition | author source, heavily fictionalized |
+| separate users' association chaired by Marit | fictional divergence / firewall |
 | HIP as local-to-distributed community transition | author decision |
 | peg-dhcp | historical / researched |
 | horsefly incident | author source / identification risk |
@@ -96,29 +176,30 @@ These details are plausible first-test implementation, not settled biography. Th
 | PGP 5.0i printed-source route | historical / researched |
 | teardown and journey-home details | invention informed by event texture |
 
-## Immediate cold-read questions
+## Remaining review questions
 
-1. Does Berlin feel immediate, or does it already sound too retrospective and conceptually composed?
-2. Is Pieter emotionally accessible before the technical material begins?
-3. Do Crosslink, the maze, and the glider produce distinct discoveries?
-4. Does Canterbury feel lived or inserted as visible setup?
-5. Does “The Thursday table” provide enough ordinary affection to make the legal fracture hurt?
-6. Is “Cleaning the boxes” exciting and legible, or too technically dense?
-7. Does Koen's warning feel like a legitimate human boundary rather than a plot mechanism?
-8. Does “The wider net” earn its place, or delay HIP?
-9. Does Renske appear as a person with independent work, or as a pre-designed partner?
-10. Is the horsefly/bucket detail worth its identification risk?
-11. Does HIP feel messy and plural enough, or too neatly aligned with the later trilogy?
-12. Does the PGP scene overstate one release moment?
-13. Does the movement truly end on expanded belonging rather than hidden business foreshadowing?
-14. Which provisional names or relationships feel too convenient?
-15. Where does the older narrator explain a lesson the scene already demonstrates?
+1. Does the new second-association chapter create enough causal continuity, or does it add another essay-like institutional example?
+2. Does Pieter's situational observation now read as calibration rather than generic withdrawal?
+3. Which remaining early conversations still sound too neat or late-era efficient?
+4. Does “Cleaning the boxes” now communicate the historical moral frame without excusing it?
+5. Are technical terms beyond *root* still too dense for a general reader?
+6. Does Renske retain enough friction and independent life?
+7. Is the unidentified person calling Pieter in Berlin a continuity error?
+8. Is the horsefly/bucket detail worth its identification risk?
+9. Does the PGP scene overstate one release moment?
+10. Where does the older narrator still explain a lesson the scene already demonstrates?
+11. Should the final journey-home reflection end earlier, after the call or Renske's message, rather than summarizing the movement?
+12. Is the new Movement I length and rhythm still within the intended diagnostic range?
 
 ## Required next workflow
 
 Do not draft Movement II before completing:
 
-1. a cold read of the prose without consulting the brief;
+1. the remainder of the author's line and historical read;
 2. a structural audit against each unit's irreversible change;
-3. chronology, character-state, source-provenance, and identification-risk updates;
-4. a keep / revise / remove decision for Canterbury, the wider-net bridge, and the horsefly detail.
+3. technical and historical tuning of Berlin, Crosslink, hacker culture, HIP, and PGP;
+4. a dialogue-efficiency audit;
+5. chronology, character-state, source-provenance, and identification-risk updates;
+6. a keep / revise / remove decision for the horsefly detail and the final journey-home close.
+
+Canterbury is now retained rather than placed in the cut-first category.

@@ -601,3 +601,27 @@ After the author reviews and approves or revises `drafting/BOOK-I-MOVEMENT-I-BRI
 
 Do not treat approval of the movement brief as approval of all proposed test biography. Local cast and scene details remain provisional until prose and cold reading provide evidence.
 
+
+
+### Early-community historical texture
+
+For Movement I, the original student association has no dedicated premises. It exists in
+friends' rooms around whichever computer supports several old text terminals. Expertise is
+fluid and performed rather than assigned through professional labels. Do not introduce
+characters as Windows, Unix, VMS, network, or security specialists in this period.
+
+The 1994 residence-network organization is a separate institutional layer. Its real source
+history is highly identifying. Fictionalize the plan's origin, governance failure, formal
+roles, and Pieter's public position. Preserve only the transferable function: an informal
+community protects itself by placing membership, support, and representation obligations in
+a separate organization.
+
+### Conversation chronology
+
+Early and ordinary middle-era dialogue must include ordinary communicative friction. People
+interrupt, explain, misread, arrive late, and use action in place of perfect verbal response.
+Pieter's silence is situational model-building, not a uniform trait.
+
+Pieter's dialogue may become cleaner as the music device improves timing. Fully connected
+late-era speech may omit premises because mediation and recall supply them. Conversations
+with unconnected people or where recall fails must recover slower, explicit human speech.

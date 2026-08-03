@@ -1,11 +1,11 @@
 # Book I full-length test — Movement I prose brief
 
-**Status: APPROVED FOR MOVEMENT I DIAGNOSTIC DRAFT / PROVISIONAL IMPLEMENTATION**
+**Status: SECOND DIAGNOSTIC REVISION / AUTHOR REVIEW IN PROGRESS**
 
 **Movement:** I — Belonging  
 **Architecture cards:** opening page, 1–12  
 **Working span:** 9 November 1989 to August 1997  
-**Working length:** 18,000–21,000 words (first diagnostic draft: approximately 18,000 words)  
+**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 19,100 words)  
 **Default viewpoint:** Pieter, narrated retrospectively from the limited understanding available during Book I's 2048 stage
 
 This brief governs the first bounded movement of the full-length diagnostic Book I. The author reviewed and approved it for a first prose test, with the specific decisions and corrections recorded below. The resulting prose remains provisional and does not settle biography, historical route, or scene content merely because an implementation reads convincingly.
@@ -78,8 +78,8 @@ Berlin is involuntary historical participation. HIP is intentional social constr
 - Renske entering through HIP preparation or the camp.
 - The SunOS/SPARC-style security episode.
 - The PGP publication as the irreversible technical act witnessed at HIP.
-- A short Canterbury interlude, retained in the first diagnostic draft and still cut-first.
-- A 1994–1997 bridge showing the local group dispersing into a wider Internet community and Pieter beginning work for the predecessor company.
+- A short Canterbury interlude, now retained with the final-family-holiday framing.
+- A fictionalized 1994 residence-network and users'-association bridge, followed by the local group dispersing into a wider Internet community and Pieter beginning work for the predecessor company.
 
 ### Not admitted yet
 
@@ -101,11 +101,12 @@ The cards should produce approximately ten reading units after the opening page.
 | 2 | The call home | 700–1,000 | REQUIRED FUNCTION / may merge with 1 | merge before cut |
 | 3 | Crosslink and Underworld maze | 2,200–2,700 | PROVISIONAL ANCHOR / SOURCE-DERIVED NETWORK | none |
 | 4 | The glider | 900–1,300 | PROVISIONAL / RESEARCH | merge with 3 only if both remain clear |
-| 5 | Canterbury | 700–1,000 | OPTIONAL / CUT-FIRST / RETAINED IN TEST | cut before compressing community scenes |
+| 5 | Canterbury | 700–1,000 | RETAINED / SOURCE-DERIVED | preserve local family function |
 | 6 | Ordinary underground life | 1,500–2,000 | REQUIRED OPEN INVENTION | none |
 | 7 | Cleaning the boxes | 1,900–2,400 | PROVISIONAL / FORMAL EXPERIMENT | shorten technical detail before cutting |
 | 8 | The first boundary | 1,300–1,900 | REQUIRED FUNCTION / SELECTED FICTIONAL COMPOSITE | none |
-| 9 | The wider net, 1994–1997 | 1,000–1,500 | OPEN INVENTION / CONNECTIVE BRIDGE | cut or compress if pace drags |
+| 9A | The second association, 1994 | 900–1,300 | FICTIONALIZED BRIDGE / FIREWALL-SENSITIVE | merge only if institutional plot becomes essay-like |
+| 9B | The wider net, 1994–1997 | 1,000–1,500 | OPEN INVENTION / CONNECTIVE BRIDGE | compress summary before cutting function |
 | 10 | Building HIP | 1,300–1,800 | REQUIRED OPEN INVENTION / RESEARCH | may merge into 11 |
 | 11 | The temporary city | 2,700–3,500 | REQUIRED ANCHOR / RESEARCH | none |
 | 12 | Publication, teardown, and return | 1,800–2,700 | REQUIRED ANCHOR / RESEARCH | none |
@@ -273,12 +274,15 @@ Eva has mapped the rooms carefully and can demonstrate that local descriptions a
 
 The chapter moves through ordinary work on **Crosslink**, the fictionalized name for a student-built local network assembled from discarded university equipment. It is not packet-switched. Serial connections are combined over a ring, and the switching equipment can connect any two attached devices directly. Networking is therefore physical, scarce, local, and actively maintained by the students.
 
+The original association has no dedicated rooms. It exists in whichever student room contains a useful computer, several old text terminals, food, and an owner willing to let people remain. Some computers can support up to three terminals, turning their rooms into temporary hubs without a formal headquarters.
+
 The scene includes:
 
 - tracing serial lines, relays, and borrowed equipment;
 - maintaining shared machines or cabling;
 - limits that make etiquette technical because one held route can block another user;
 - food, interruptions, and other students;
+- rooms becoming social centres through hardware and hospitality;
 - Underworld as part of life rather than a separate virtual realm.
 
 Pieter demonstrates that exact location is unnecessary if the large-scale direction remains usable. At the exceptional room, his heuristic fails until he notices the missing directions and moves apparently away from the exit.
@@ -365,13 +369,13 @@ If a reader cannot describe these as different discoveries, separate the scenes 
 
 ### Status
 
-OPTIONAL / ADMITTED FOR FIRST TEST / CUT-FIRST.
+RETAINED / SOURCE-DERIVED / PROVISIONAL IMPLEMENTATION.
 
 ### Placement decision
 
-Use as a short standalone interlude between early university scenes, or as an earlier memory entered through travel. Do not expand it into a tourism chapter.
+Keep as a short standalone interlude after the glider and before the underground community deepens. Do not expand it into a tourism chapter.
 
-Preferred diagnostic placement: after the glider and before the underground community deepens. This breaks the run of technical pattern scenes and introduces a nonverbal form of attention.
+Open with the final family holiday: Pieter, Anke, and their parents still travel together for one week, but the siblings have already begun building separate lives. This gives the scene an immediate biographical function before the cathedral introduces a nonverbal form of attention.
 
 ### Immediate desire
 
@@ -401,9 +405,9 @@ A medium can change perception without supplying an interpretation.
 - no full explanation of the later music device;
 - exact companion remains open unless a character relationship benefits from inclusion.
 
-### Cut test
+### Revision test
 
-Remove the scene if it feels like inserted foreshadowing, delays community attachment, or repeats the glider's sense of hidden structure. Its later Spanish-cathedral counterpart can carry more of the work.
+Keep the scene while it performs both present-tense functions: the quiet ending of the childhood family unit and the discovery that music, movement, acoustics, and architecture can change attention without supplying an explanation. Revise rather than cut if the transition feels inserted or the later importance becomes too visible.
 
 ## 6. Ordinary underground life
 
@@ -423,15 +427,15 @@ A small act of care should reach him without being earned by current usefulness:
 
 ### Immediate desire
 
-Remain present without having to perform conversational fluency.
+Remain present while learning the shape of a room that contains at least one person he does not yet know.
 
 ### Obstacle
 
-The conversation changes registers rapidly—technical detail, gossip, attraction, jokes, practical plans. Pieter repeatedly arrives a beat late.
+Pieter becomes watchful when either the people or the social situation are unfamiliar. He is building a working model of what is expected, what each person expects in return, and how far a remark can travel. With trusted people he can be active and funny; with a new person present he may temporarily become quieter.
 
 ### Action
 
-He contributes where he can, misses something, is included anyway, and eventually participates without needing to control the room.
+He observes, contributes where he can, misses something, and is included anyway. The scene must also show him speaking more freely with Marit, Koen, and Eva so that silence reads as situational calibration rather than a fixed personality.
 
 ### Irreversible change
 
@@ -470,11 +474,11 @@ Preferred first-test form: a hybrid chapter dominated by IRC logs, terminal outp
 
 ### Immediate desire
 
-Koen wants to preserve control of a large set of compromised machines without losing access to an emergency patch. Pieter wants to understand the patch quickly enough to protect the shared infrastructure.
+Koen wants to preserve access to a large set of compromised machines after an emergency patch. Pieter wants to understand the patch quickly enough to find whether the same opening remains elsewhere.
 
 ### Obstacle
 
-An urgent vendor/CERT alert threatens the exploit on many systems. Time, patching, and partial information create pressure.
+A vendor/CERT alert threatens access on many systems. CERT and administrators are opponents, not disclosure partners. Time, patching, rival hackers, and partial information create pressure.
 
 ### Action
 
@@ -499,7 +503,16 @@ Local repair can leave the same structural vulnerability elsewhere.
 
 ### Research and fictionalization
 
-Use the authentic-feeling fictional exploit in `scenes/BOOK-I-HACKING.md`. Verify period terminology, CERT culture, SunOS/SPARC administration, IRC form, and responsible limits on technical detail.
+Use the authentic-feeling fictional exploit in `scenes/BOOK-I-HACKING.md`. Verify period terminology, CERT culture, SunOS/SPARC administration, and IRC form while preserving the author-supplied cultural correction:
+
+- no responsible-disclosure mindset;
+- CERT and administrators are opposition;
+- competence is situational rather than expressed through professional specialist roles;
+- non-destruction is a craft and status ethic;
+- damaging or bricking a system demonstrates low skill and spoils shared territory;
+- CERN sounds impressive mainly to outsiders and should not function as an internal trophy.
+
+Keep the exploit non-reproducible.
 
 ### Failure modes
 
@@ -554,7 +567,62 @@ Do not state that sentence in the scene.
 - the caught friend is not Pieter;
 - the scene emphasizes the communal chilling effect rather than presenting one law as the only historical cause.
 
-## 9. The wider net — 1994–1997
+## 9A. The second association — 1994
+
+### Status
+
+FICTIONALIZED BRIDGE / SOURCE-DERIVED FUNCTION / HIGH FIREWALL SENSITIVITY.
+
+### Purpose
+
+Give the movement a concrete causal bridge between the legal fracture and the wider Internet. Distinguish the original distributed friendship culture from the institution needed to mediate a high-speed residence network.
+
+### Source and firewall
+
+The real history is publicly traceable through a rare combination of year, institution, rejected idea, governance failure, association formation, and founding role. Do not reproduce that sequence.
+
+The diagnostic version changes:
+
+- the network plan's origin to an infrastructure grant and existing university rollout;
+- the failed governance mechanism;
+- the division of formal roles;
+- Pieter's public position;
+- the association's exact remit and history.
+
+Marit or another socially capable character becomes chair. Pieter helps define the charter and division of responsibilities but does not receive the identifying founding-chair role.
+
+### Immediate desire
+
+Protect the informal group's culture while allowing students to have representation, membership administration, and a usable interface to the university network.
+
+### Obstacle
+
+The university reasonably wants one accountable student body. Accepting the role would turn bedrooms, kitchens, and open-ended visits into office hours, procedures, complaints, and obligations.
+
+### Action
+
+The group attends an institutional meeting, initially treats the request as technical, realizes it is social and administrative, refuses absorption, and creates a separate users' association. Pieter is watchful until the boundary problem becomes clear, then helps formulate the charter. Marit translates the same boundary into concrete human consequences and becomes chair.
+
+### Irreversible change
+
+Pieter learns that an interface can preserve one community by moving obligations into another structure. The solution is real and useful; it also begins his lifelong confidence that well-designed boundaries can prevent systems from consuming one another.
+
+Do not state the later lesson in the scene.
+
+### Primary conceptual load
+
+A formal interface can protect an informal core, but the interface becomes an institution with its own life.
+
+### Guardrails
+
+- no exact source chronology;
+- no Pieter founding-chair role;
+- no claim that the university stole the group's idea;
+- no caricature of university administrators;
+- no polished constitutional dialogue in the early-era register;
+- preserve the original group's lack of dedicated rooms.
+
+## 9B. The wider net — 1994–1997
 
 ### Status
 
@@ -566,9 +634,10 @@ Prevent a four-year blank between the legal rupture and HIP while preserving HIP
 
 ### Required movement
 
-- Crosslink and Underworld remain local and physical.
+- Crosslink fades as a fast residence network reaches student rooms; Underworld survives and becomes reachable from farther away.
+- The separate users' association handles formal obligations without becoming identical to the original group.
 - Friends redirect into system administration, authorized security, study, and other adult obligations.
-- The Internet becomes increasingly reachable but is not presented as instantly ubiquitous.
+- The Internet becomes ordinary in this unusual campus pocket before it becomes ordinary elsewhere; do not generalize that access to society at large.
 - Pieter begins work for the predecessor company in 1997 as architect of an open core. He does not imagine founding his own company.
 - HIP arrives as the prospect of making the geographically distributed community physical.
 
@@ -921,7 +990,7 @@ These may later merge with Book II/III characters only if biography supports the
 | Pattern without stable object | crowd behaviour only implicitly | Game of Life glider | persistent form may be distributed, but Pieter overestimates leverage |
 | Wizard | absent in Berlin | ordinary LPMud title and affection | creation grants social status before myth attaches to it |
 | Communication | rumour and telephone | MUD, IRC, advisories, camp network, PGP | communication can create coordination and irreversibility without guaranteeing understanding |
-| Maintenance | guards improvising; family worry | campus network, compromised systems, camp labour | worlds continue because someone performs work others do not see |
+| Maintenance | guards improvising; family worry | Crosslink rooms, compromised systems, residence-network interface, camp labour | worlds continue because someone performs work others do not see |
 | Music / architecture | optional Canterbury seed | no explicit recurrence required in Movement I | perception can be altered without interpretation; cut if too programmatic |
 
 ### Motif restraint
@@ -979,7 +1048,7 @@ Required before drafting Unit 1:
 
 Required before Units 3–8:
 
-- university network and terminal access;
+- student-room hubs, old text terminals, serial ports, Crosslink, and the later 1994 residence-network rollout;
 - LPMud and IRC chronology and interfaces;
 - student housing and equipment;
 - SunOS/SPARC/CERT terminology for the fictionalized exploit;
@@ -1013,7 +1082,7 @@ Maintain this outside the prose during drafting.
 | 1 | 9 Nov 1989 | 17 | Berlin | open crossing |
 | 2 | 10 Nov 1989 | 17 | Berlin | open call location |
 | 3–8 | 1991–1993 | 18–21 | Netherlands | Crosslink and legal sequence reviewed |
-| 9 | 1994–1997 | 21–25 | Netherlands / online | connective bridge provisional |
+| 9A–9B | 1994–1997 | 21–25 | Netherlands / online | residence-network bridge heavily fictionalized |
 | 10–12 | Aug 1997 | 25 | HIP'97 | researched first-test implementation |
 
 ### Relationships
@@ -1037,7 +1106,7 @@ Maintain this outside the prose during drafting.
 | Underworld maze | Unit 3 | wizard, direction, exception | later structural echo |
 | glider | Unit 4 | pattern without stable component | later emergence without repeated explanation |
 | cassette/headphones | Unit 5 | mediated attention | music-device ancestry if retained |
-| Crosslink cabinet / serial route | Unit 3 | local connection is physical and scarce | contrast with later Internet scale |
+| Crosslink serial routes / old terminals | Unit 3 | local connection and meeting space are physical and scarce | fade as the residence network reaches every room; contrast with later Internet scale |
 | IRC handles/log form | Units 6–9 | community and documentary form | later evidentiary instability |
 | access credentials / shared route | Units 7–8 | shared risk and ability to leave | exact carry-forward depends on rupture |
 | peg-dhcp clothes-pegs | Units 10–12 | visible, low-tech distributed coordination | return to box at teardown; later contrast with opaque mediation |
@@ -1061,24 +1130,32 @@ The author approved the movement brief after the following choices and correctio
 
 1. **Berlin premise:** retain the provisional cheap West Berlin stay and independent pursuit of the rumour for the diagnostic draft. The exact companion and route remain fictional implementation, not canon.
 2. **Call home:** use Anke as the named voice and preserve her offstage life.
-3. **Canterbury:** retain the short interlude in the first test; it remains cut-first.
+3. **Canterbury:** retain the interlude and give it a local function through the final family holiday.
 4. **IRC form:** use the hybrid transcript form for “Cleaning the boxes.”
-5. **First boundary:** use the caught-friend warning followed by the 1993 law as the stronger fictionalized rupture.
-6. **Renske entry:** introduce her during HIP preparation through volunteer coordination.
-7. **Movement ending:** end through teardown, journey home, renewed online contact, and return to the existing predecessor-company job.
-8. **Early network:** replace any 1990–1992 Internet assumption with Crosslink, a fictionalized serial ring network built from discarded university equipment.
-9. **HIP texture:** include real peg-dhcp; retain Pieter's horsefly reaction for the first test with an explicit identification-risk marker.
-10. **HIP function:** treat the camp as the bookend where Pieter's community expands from a local circle into a geographically distributed but experientially close Internet community.
+5. **Hacker ethic:** remove modern responsible-disclosure assumptions; CERT and administrators are opposition, while non-destruction is an internal craft/status ethic.
+6. **First boundary:** use the caught-friend warning followed by the 1993 law as the stronger fictionalized rupture.
+7. **Original association:** place it in distributed student rooms rather than dedicated premises; show old text terminals turning some rooms into natural hubs.
+8. **1994 bridge:** add a heavily fictionalized residence-network rollout and separate users' association. Marit chairs it; Pieter helps design the boundary without reproducing the identifying founding-chair history.
+9. **Pieter's silence:** make it situational model-building, contrasted with fuller presence among trusted people.
+10. **Dialogue:** use interrupted, partially explicit early/middle conversation; reserve unusually clean compression for music-aided and connected late-era speech.
+11. **Renske entry:** introduce her during HIP preparation through volunteer coordination.
+12. **Movement ending:** end through teardown, journey home, renewed online contact, and return to the existing predecessor-company job.
+13. **Early network:** replace any 1990–1992 Internet assumption with Crosslink, a fictionalized serial ring network built from discarded university equipment.
+14. **HIP texture:** include real peg-dhcp; retain Pieter's horsefly reaction for the test with an explicit identification-risk marker.
+15. **HIP function:** treat the camp as the bookend where Pieter's community expands from a local circle into a geographically distributed but experientially close Internet community.
 
 ## 11. Cut priorities after the cold read
 
-Cut in this order if Movement I exceeds its range or delays attachment:
+Cut or compress in this order if Movement I exceeds its range or delays attachment:
 
-1. Canterbury as a standalone unit;
-2. redundant technical explanation inside the glider or security chapter;
+1. redundant technical explanation inside the glider or security chapter;
+2. summary inside “The wider net” after preserving the 1994 institutional turn;
 3. a separate call-home chapter while preserving its emotional function;
 4. historical spectacle or talk-summary at HIP;
-5. repeated hacker banter that does not alter relationship state.
+5. repeated hacker banter that does not alter relationship state;
+6. institutional explanation in “The second association” that can be carried by action.
+
+Canterbury is retained. Revise its transition or compress its explanation before considering removal.
 
 Do **not** cut first:
 
@@ -1098,4 +1175,4 @@ The next step is the three-part review required by `drafting/BOOK-I-DRAFTING-CON
 2. structural audit;
 3. continuity, provenance, and fiction-firewall update.
 
-The main review risks are Berlin plausibility, whether the wider-net bridge delays HIP, whether Canterbury reads as inserted setup, the technical density of “Cleaning the boxes,” Renske's provisional biography, and the identifying horsefly detail.
+The main review risks are Berlin continuity, whether the second-association and wider-net bridge creates causality without becoming institutional exposition, remaining over-efficient early dialogue, technical density in “Cleaning the boxes,” Renske's provisional biography, the final journey-home over-explanation, and the identifying horsefly detail.

@@ -117,3 +117,15 @@ These remain optional or provisional until the full balance pass.
 - ordinary examples of connection's beauty and convergence's subtle cost;
 - a clear distinction between social information, successful response, and actual closeness;
 - one emotionally and historically plausible introduction to emergence before the later conspiracy uses it.
+
+## Early institutional bridge
+
+Movement I now includes a heavily fictionalized 1994 residence-network transition. The
+original hacker association remains distributed across student rooms. When a fast residence
+network needs membership administration and student representation, the group refuses to
+become the university's interface and creates a separate users' association. Marit chairs it;
+Pieter helps design the responsibility boundary.
+
+This is not a reproduction of the author's traceable founding history. Its structural purpose
+is to connect legal fracture to wider networked belonging and to establish Pieter's recurring
+belief that a formal interface can protect an informal core.

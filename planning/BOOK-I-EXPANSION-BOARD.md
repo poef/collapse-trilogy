@@ -140,12 +140,14 @@ The card count is not a required chapter count. Short cards may merge; long corr
 ## Required corridor
 
 1. Berlin and delayed emotion.
-2. Ordinary student and hacker life before the emblematic scenes.
+2. Ordinary student and hacker life across a distributed network of private rooms.
 3. Underworld and Game of Life as playful, social discoveries.
-4. Canterbury as an optional early seed for tuned attention.
+4. Canterbury as a retained family and tuned-attention scene.
 5. Friendship, attempted intimacy, and shared technical trespass.
 6. Consequence, law, and diverging ethical choices.
-7. HIP preparation, lived community, PGP, intimacy, teardown, and loss.
+7. A heavily fictionalized 1994 residence-network transition: the original group refuses institutional absorption and creates a separate users' association.
+8. The local centre widens into a geographically distributed Internet community.
+9. HIP preparation, lived community, PGP, intimacy, teardown, and loss.
 
 ## Guardrail
 
@@ -172,7 +174,7 @@ HIP'97 must remain a world Pieter wants to inhabit, not a pre-incubator for late
 
 **Status: PROVISIONAL ANCHOR; SOURCE-DERIVED / FRIEND-DERIVED / RESEARCH**
 
-- Public internet kiosks expose a compositional security failure; Pieter notices the first crack and convenes specialists who understand Windows and networks.
+- Public internet kiosks expose a compositional security failure; Pieter notices the first crack and calls friends who know different parts of Windows and the network.
 - Responsible disclosure earns the wider group recognition.
 - Y2K is the expected catastrophe that mostly does not happen because people prepared.
 - A Saturday industrial disaster is the unexpected catastrophe; ordinary communications fail while IRC still carries proof of life and practical warnings.

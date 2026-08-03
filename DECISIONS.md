@@ -634,3 +634,80 @@ recognition becomes possible.
 **Decision:** After losing equality in the first company, experiencing Renske's departure, and failing to recreate peers through a communications company, Pieter comes to believe he will never fully inhabit the tacit emotional network of ordinary society. He accepts this without bitterness and redirects the desire toward making mutual understanding easier for others.  
 **Reason:** This gives his technology a humane autobiographical motive while preserving the tragedy: a reasonable accessibility project grows until representation acquires authority.  
 **Consequences:** Renske's departure must belong to her independent life. The communications-company cast must not become a support team. The novel should not certify Pieter's belief that full belonging was impossible.
+
+### 2026-08-03 — Movement I early-community correction
+
+**Status:** PROVISIONAL DIAGNOSTIC DIRECTION  
+**Decision:** The original student hacker association has no dedicated premises. It exists in
+friends' rooms around shared computers and old text terminals. Expertise is fluid, competitive,
+and demonstrated through action rather than professional labels. A later 1994 high-speed
+residence-network rollout creates a separate users' association for membership, representation,
+and institutional interface work. Marit chairs the fictional organization; Pieter helps design
+the charter and responsibility boundary.
+
+**Reason:** The earlier clubhouse and specialist-role implementation was historically false and
+made the community prematurely institutional. The later real association history is publicly
+traceable and cannot be reproduced safely.
+
+**Consequences:** Rewrite Crosslink, Cleaning the Boxes, the first boundary, and the wider-net
+bridge around distributed rooms. Change the network plan's origin, governance mechanism,
+formal roles, and public history. Preserve only the dramatic truth that a separate formal
+interface protects an informal culture.
+
+### 2026-08-03 — Early hacker ethic is non-destructive competition, not disclosure
+
+**Status:** PROVISIONAL CULTURAL BASELINE  
+**Decision:** In Movement I, CERT and administrators are opposition. Pieter and his peers do not
+consider reporting zero-days. Their internal ethic values skill, invisibility, persistence, and
+leaving machines operational; careless damage or bricking a system destroys status. CERN is
+crowded ordinary territory inside the community and sounds impressive mainly to outsiders.
+
+**Reason:** The first draft projected later responsible-disclosure culture backward into 1993 and
+misrepresented the community's status system.
+
+**Consequences:** Remove plans to notify CERT or administrators. Keep the moral tension inside
+their sincere but incomplete definition of responsibility: non-destruction matters, while
+consent and ownership remain outside the frame.
+
+### 2026-08-03 — Pieter's silence is situational calibration
+
+**Status:** PROVISIONAL CHARACTER RULE  
+**Decision:** Pieter becomes watchful when either the social situation or the people are
+unfamiliar. He observes to model expectations and possible responses. Once he trusts the people
+or the model, he can be active, funny, argumentative, and socially forceful.
+
+**Reason:** Writing him as uniformly silent makes him flatter, less relatable, and less faithful
+to the mechanism that later motivates his technology.
+
+**Consequences:** Show contrast rather than diagnosis. Technical roles and trusted companions can
+let him enter new situations sooner. Keep his warmth, humour, loyalty, practical care, and
+enjoyment visible.
+
+### 2026-08-03 — Conversation rhythm follows mediation
+
+**Status:** CANON FORMAL GRADIENT  
+**Decision:** Early and ordinary middle-era conversation includes interruption, partial attention,
+misunderstanding, repair, action, and missing context that people must explicitly restore.
+Pieter's speech may become cleaner as he adapts to the music device. Fully connected late-era
+dialogue returns to unusually succinct precision, except with unconnected people, refusers,
+incompatibles, or where shared recall fails.
+
+**Reason:** Perfectly efficient early dialogue accidentally anticipates the transformed
+communication style and removes the contrast needed for the late era.
+
+**Consequences:** Use the revised rent-committee/chip passage as the current early-era model.
+Avoid making every character deliver polished corrective lines.
+
+### 2026-08-03 — Canterbury retained through family transition
+
+**Status:** PROVISIONAL SCENE DECISION  
+**Decision:** Keep Canterbury in Movement I. Open it as the final family holiday: Pieter, Anke,
+and their parents still share one route and roof for a week, but the siblings' independent lives
+are already beginning.
+
+**Reason:** The framing gives the scene immediate biographical work and makes the switch from the
+student milieu deliberate. The cathedral can then introduce altered attention through music and
+architecture without advertising its later importance.
+
+**Consequences:** Canterbury is no longer cut-first. Revise its transition or explanatory weight
+before considering removal.

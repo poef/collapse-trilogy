@@ -9,7 +9,7 @@
 - Born around 1972 in Western Europe.
 - Seventeen during the fall of the Berlin Wall.
 - Studies computer science.
-- Intellectual and socially awkward.
+- Intellectual, observant, and slower to orient in unfamiliar social situations.
 - Participates in early hacker culture.
 - Continues after legal risk drives friends away.
 - Converts transgressive skill and illicit or grey-market resources into a legitimate venture.
@@ -188,6 +188,27 @@ He can mimic much of this through observation and modelling, but the answer ofte
 after the social moment in which it was required.
 
 This should be shown through timing and behaviour rather than diagnosis.
+
+### Situational calibration
+
+Pieter is not uniformly quiet. Silence is strongest when either the people or the situation
+are unfamiliar. He observes in order to build a working model:
+
+- what kind of situation this is;
+- what behaviour is expected;
+- what each person expects in return;
+- which remarks are invitations, jokes, tests, or boundaries;
+- what consequences may remain invisible to him.
+
+Once he trusts the model, he becomes more present. Once he trusts the people, he can enter
+an unfamiliar situation by using their reactions as provisional orientation. With familiar
+friends he may be argumentative, funny, impulsive, and socially forceful. Technical settings
+often help because roles, permissions, and success conditions are explicit.
+
+Use contrast rather than explanation. A new person may make him watchful at an otherwise
+familiar Thursday table; the same Pieter may speak freely later that evening among trusted
+friends. This distinction is necessary to keep him from reading as cold, superior, or
+generically withdrawn.
 
 ## Crisis focus
 
@@ -487,3 +508,15 @@ Young Piet notices concrete patterns before he can formulate their meaning. Midd
 Pieter's final model may be brilliant, dangerous, grandiose, wrong, or several of these.
 
 His willingness to destroy the method must not become proof that the ontology was true. He may be containing a real physical discovery, an exceptionally effective manipulation system, or the most consequential expression of his lifelong need to turn patterns into agency.
+
+## Dialogue adaptation through the music device
+
+**PROVISIONAL FORMAL DIRECTION:** As Pieter adapts to the music device, his own conversation
+can become more timely, concise, and apparently natural. At first this should look like
+confidence and improved social access. The late-era clean rhythm later reveals that mediation
+and shared recall are carrying premises that ordinary speech once had to negotiate.
+
+Preserve counterexamples. With unconnected people, refusers, incompatible participants, or in
+places where recall fails, Pieter must restore context and speak more slowly. His discomfort
+in those conversations helps expose how much communicative work the connected world has
+forgotten.

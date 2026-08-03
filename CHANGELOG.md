@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-08-03 — Movement I author-feedback revision
+
+- Replaced the uploaded Movement I prose with the author's revised full test and applied the subsequent line, historical, cultural, and fiction-firewall feedback.
+- Kept the author-directed Berlin crowd opening as the current version.
+- Retained Canterbury and added the approved final-family-holiday transition.
+- Reworked Pieter's social quietness as situational observation and model-building rather than a fixed trait.
+- Replaced the overly efficient rent-committee/chip exchange and established interrupted ordinary conversation as the early/middle-era baseline; music-aided and connected speech may later become increasingly compressed.
+- Rebuilt the early association as a distributed network of student rooms around shared computers and old text terminals, not dedicated premises.
+- Removed the anachronistic “Windows specialist” label and added the rule that early expertise is fluid, competitive, and demonstrated in action.
+- Corrected “Cleaning the boxes”: CERT and administrators are opposition, no responsible disclosure is contemplated, non-destruction is an internal skill/status ethic, and CERN is ordinary crowded territory rather than a trophy.
+- Added a heavily fictionalized 1994 residence-network and separate users'-association chapter. Marit chairs it; Pieter helps design the charter and boundary without reproducing the author's publicly traceable founding-chair history.
+- Corrected the Saturday/Sunday order inside the HIP material.
+- Updated the Movement I brief, drafting control, notes, chapter architecture, expansion board, source map, protagonist, style guide, Book I structure, research notes, status, decisions, chapter navigation, and index metadata.
+- Movement II remains blocked pending the rest of the author read, structural audit, dialogue audit, historical tuning, and source/firewall review.
+
 ## 2026-08-03 — Book I Movement I diagnostic prose
 
 - Added `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, an approximately 18,000-word first prose test from the two-line confession through return from HIP'97.
