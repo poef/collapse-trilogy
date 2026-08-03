@@ -2,7 +2,7 @@
 
 ## Current phase
 
-The completed compressed test artifact has been integrated into the full-trilogy design. The large structural revisions worked; most remaining corrections are local. The main cross-book task is density: expansion must provide interpretive space without repeating the argument. The immediate focus is now Book I's path from compressed artifact to a full-length novel. `planning/BOOK-I-EXPANSION-BOARD.md` now integrates the interview-derived company, infrastructure, market, platform, relationship, and communications corridors. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` provides a provisional sequence, while `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` preserves provenance and fictional distance. Book II's Gdańsk false climax and Moth/Janus revisions and Book III's local-orientation and communication contrast remain established and queued for later detailed design.
+The completed compressed test artifact has been integrated into the full-trilogy design. The large structural revisions worked; most remaining corrections are local. The main cross-book task is density: expansion must provide interpretive space without repeating the argument. The immediate focus is now Book I's path from compressed artifact to a full-length diagnostic novel. `planning/BOOK-I-EXPANSION-BOARD.md` integrates the interview-derived company, infrastructure, market, platform, relationship, and communications corridors. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` provides a provisional sequence, `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` preserves provenance and fictional distance, and `drafting/BOOK-I-DRAFTING-CONTROL.md` now governs narrator limits, invention, movement budgets, state tracking, knowledge boundaries, density, and review before prose begins. Book II's Gdańsk false climax and Moth/Janus revisions and Book III's local-orientation and communication contrast remain established and queued for later detailed design.
 
 ## Current structural spine
 
@@ -46,22 +46,25 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter m
 
 ## Most urgent next work
 
-1. Review `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` and mark each card keep, merge, replace, or remove.
-2. Write the early-company biographies: socially attuned colleague, brilliant systems colleague, numbers-oriented partner, communications mentor, secure-hosting founders, and security/network specialists.
-3. Choose the fictional geography for the software company, old bank building, and Saturday disaster without creating a one-to-one map to the source biography.
-4. Research Pieter's narrow first market position: exact instrument, companies, dates, reserve, loss risk, and plausible imperfect payoff.
-5. Decide whether the optional 2004 Google beat remains.
-6. Decide how much of the post-2004 website-builder, investor, hardware, court, and lawyer corridor belongs on page without turning Book I into a business memoir.
-7. Define the exact timing and emotional causality of Pieter's exit from the first company and Renske's later departure.
-8. Build the communications-company cast and outage corridor from independent network lives; determine who later helps, opposes, or reinterprets Janus.
-9. Test Canterbury, Spain, LARP, and motorway against one another so optional motifs do not overdetermine Pieter.
-10. Draft corridor probes for living-room company life, Y2K/disaster, first market success, LARP/persona, and the music-device relationship.
-11. Split the late ancestry beneath Amsterdam Centraal into full household, institutional, incompatibility, and anticipatory-cognition cards before prose drafting.
-12. Resolve or deliberately defer the cast-name conflicts: Els/Anke, Marten/Eva, Rik/Koen, Saskia/Renske, and Amira/Leila.
-13. Rebuild the Book II late-era sequence around the Gdańsk false climax and immediate sealed-forecast reversal.
-14. Design the exact Common Deliberative Layer ratification, crisis-driven acceleration, personal veto, and concrete incompatible collective demand.
-15. Build the post-Gdańsk clue route through Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity.
-16. Expand Book III's transitions between failed explanatory models and design connected/refuser/incompatible conversations with concrete consequences.
+1. Review and approve or revise `drafting/BOOK-I-DRAFTING-CONTROL.md`.
+2. Prepare the detailed brief for Movement I — Belonging, including admitted cards, viewpoint, chronology, character state, research blockers, motif use, and withheld information.
+3. Write compact provisional biographies for the Movement I cast before prose; continue the fuller early-company biographies before Movement II.
+4. Review `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` movement by movement and mark cards keep, merge, replace, or remove rather than attempting one whole-book decision pass.
+5. Write the early-company biographies: socially attuned colleague, brilliant systems colleague, numbers-oriented partner, communications mentor, secure-hosting founders, and security/network specialists.
+6. Choose the fictional geography for the software company, old bank building, and Saturday disaster without creating a one-to-one map to the source biography.
+7. Research Pieter's narrow first market position: exact instrument, companies, dates, reserve, loss risk, and plausible imperfect payoff.
+8. Decide whether the optional 2004 Google beat remains.
+9. Decide how much of the post-2004 website-builder, investor, hardware, court, and lawyer corridor belongs on page without turning Book I into a business memoir.
+10. Define the exact timing and emotional causality of Pieter's exit from the first company and Renske's later departure.
+11. Build the communications-company cast and outage corridor from independent network lives; determine who later helps, opposes, or reinterprets Janus.
+12. Test Canterbury, Spain, LARP, and motorway against one another so optional motifs do not overdetermine Pieter.
+13. Draft corridor probes for living-room company life, Y2K/disaster, first market success, LARP/persona, and the music-device relationship.
+14. Split the late ancestry beneath Amsterdam Centraal into full household, institutional, incompatibility, and anticipatory-cognition cards before prose drafting.
+15. Resolve or deliberately defer the cast-name conflicts: Els/Anke, Marten/Eva, Rik/Koen, Saskia/Renske, and Amira/Leila.
+16. Rebuild the Book II late-era sequence around the Gdańsk false climax and immediate sealed-forecast reversal.
+17. Design the exact Common Deliberative Layer ratification, crisis-driven acceleration, personal veto, and concrete incompatible collective demand.
+18. Build the post-Gdańsk clue route through Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity.
+19. Expand Book III's transitions between failed explanatory models and design connected/refuser/incompatible conversations with concrete consequences.
 
 ## Accepted test-reading conclusions
 

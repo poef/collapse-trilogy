@@ -361,6 +361,7 @@ Read:
 - `drafting/REVISION-CHECKLIST.md`
 - `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md`
 - `drafting/PROSE-AND-FORM.md`
+- `drafting/BOOK-I-DRAFTING-CONTROL.md` when constructing or reviewing the full-length Book I test
 - `chapters/README.md`
 - relevant continuity, character, timeline, and reader-promise files
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-08-03 — Book I full-length test drafting control
+
+- Added `drafting/BOOK-I-DRAFTING-CONTROL.md` as the governing document for a 100,000–115,000-word diagnostic Book I artifact.
+- Divided construction into five reviewable movements with separate word budgets and success tests rather than permitting one uninterrupted generation pass.
+- Defined narrator and viewpoint limits, scene-status rules, chronology, character prerequisites, knowledge and withholding boundaries, motif progression, density controls, research boundaries, and a required live state ledger.
+- Preserved freedom to invent local scenes and connective material while preventing fluent provisional prose from silently settling canon, biography, cosmology, or unresolved structure.
+- Added a biographical firewall and whole-book identification tests so experiential truth can be used without mapping Pieter or supporting characters directly onto the author and real people.
+- Updated Book I references, project status, collaboration context, and repository index.
+
 ## 2026-08-03 — Book I lived-history corridor and chapter architecture
 
 - Expanded the Book I planning route from a general board into a provisional chapter architecture covering community, first company, open-source continuity, shared scarcity, infrastructure, the dot-com insight, platform closure, investor conflict, departure, communications networks, and the late connection arc.
