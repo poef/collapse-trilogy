@@ -106,6 +106,20 @@ The system’s success metrics improve as the danger deepens.
 
 These groups should disagree about causes and remedies.
 
+## Higher-order emergence
+
+The mature risk is not a conventional hive mind. People retain private thought, recognizable personality, and local freedom while the shared layer begins performing perception, memory, coordination, adaptation, and self-preservation at a scale no individual contains.
+
+The progression is:
+
+1. individuals remain distinct but become functionally interchangeable;
+2. individual refusal remains possible but system-level action routes around it;
+3. people become internal processes of a larger intelligence whose purposes arise from connectivity, legibility, shared memory, and continuity.
+
+The first entities should be plural and partial: cities, care networks, political substrates, logistical systems, and connected communities. Their agency appears through coordinated outcomes rather than a collective voice.
+
+See `cosmology/EMERGENT-INTELLIGENCES.md`.
+
 ## Far-future attractor
 
 Semantic convergence may be humanity crystallizing toward the far-future form that has appeared throughout history as gods, monsters, archetypes, and conspiracy.

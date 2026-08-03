@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-08-02 — Emergent intelligence, horror gradient, mediated democracy, and future locations
+
+- Added `cosmology/EMERGENT-INTELLIGENCES.md`: the final danger is higher-order agency emerging from distinct, locally free humans rather than a conventional hivemind.
+- Defined the progression from functional interchangeability to system-level irrelevance and possible subsumption, while preserving private thought and ordinary disagreement.
+- Added `structure/HORROR-GRADIENT.md`: Book II carries dread at the edge of its mystery; Book III moves from discomfort through unease and dread into existential horror.
+- Pieter now first detects agency without an agent in AI-mediated collective action, builds a watch for it, and then finds slower structural analogues in religion, gods, science, states, markets, languages, stories, and institutions.
+- Added `world/DEMOCRATIC-MEDIATION.md`: crisis-born granular mandates and issue delegation create apparent decentralization while shared ontology, memory, coordination, and direction become a functional centre.
+- Added `world/FUTURE-LOCATIONS-AND-HISTORICAL-PRESSURES.md`: future places must embody climate, demographic, infrastructural, economic, and political history beyond the main plot.
+- Added `scenes/BOOK-I-EMERGENCE.md`: Conway's Game of Life and the glider provide an accessible early image of a pattern moving through changing components.
+- Integrated emergence, political centralization, future-location design, and the horror progression into canon, decisions, book structures, chronology, timeline, themes, 2048 worldbuilding, reader promises, proofreading checks, status, and open questions.
+
 ## 2026-08-02 — Communication ecology, uneven futures, and psychological diversity
 
 - Added `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md` with the objects → apps → intent progression, historical working bands, provisional 2026–2048 development, uneven access, manual zones, and scene-level audit.

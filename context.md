@@ -105,11 +105,11 @@ Book II needs the largest structural redesign. Pieter investigates a real networ
 - personal exposure and cost;
 - a damaging false victory.
 
-The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention may complete part of a forecast.
+The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention may complete part of a forecast. Early evidence should also suggest agency without an agent, but the book must contain that dread inside the fair-play mystery.
 
 ### Book III — Surrender
 
-Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact.
+Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter detects strategic higher-order behaviour in AI-mediated collective action, builds a watch for it, and finds slower historical analogues in religion, gods, science, states, markets, languages, and institutions. The book then moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact. The emotional progression must move from discomfort through unease and dread into existential horror.
 
 Pieter destroys the operational method for targeted spellweaving, acquires the adaptation rights to the obscure 2026 novel, creates an economically autonomous production entity with no living controller or override key, and disappears. The epilogue reveals that the mechanism continues, not whether it succeeds or what humanity becomes.
 
@@ -119,15 +119,18 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Design Book II’s suspect field, forecasts, clue ledger, pressure system, and false victory.
+1. Design Book II’s suspect field, forecasts, clue ledger, pressure system, false victory, and limited signs of agency without an agent.
 2. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-3. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
-4. Expand hacker-community fracture, HIP’97, the dot-com collapse, and technology-development corridors.
-5. Write the complete personal music-device relationship sequence, including genuine success and a later confident intimate misreading.
-6. Write prose autobiographies, cognitive textures, and offstage chronologies for the major recurring cast before assigning detailed scene functions.
-7. Build scene-specific historical communication research and define contrasting 2048 integration zones from `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
-8. Redesign Signals/Lives material using radically heterogeneous sources plus Pieter’s separate taxonomy.
-9. Test selective non-Pieter viewpoints against fairness and admission rules.
+3. Build Book III’s horror gradient and Pieter’s investigation of modern and historical emergent systems.
+4. Design the provisional crisis-born democratic mediation substrate.
+5. Build future locations from climate, demographic, infrastructural, and political history.
+6. Place and research the Book I Game of Life emergence scene.
+7. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
+8. Expand hacker-community fracture, HIP’97, the dot-com collapse, and technology-development corridors.
+9. Write the complete personal music-device relationship sequence, including genuine success and a later confident intimate misreading.
+10. Write prose autobiographies, cognitive textures, and offstage chronologies for the major recurring cast before assigning detailed scene functions.
+11. Redesign Signals/Lives material using radically heterogeneous sources plus Pieter’s separate taxonomy.
+12. Test selective non-Pieter viewpoints against fairness and admission rules.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 
@@ -160,6 +163,10 @@ Preserve these unless the author explicitly revises them:
 - Book I contains deniable apparent magic.
 - Book II appears to reveal future-derived prophecy.
 - Book III rules out stable future messages but does not prove the noosphere.
+- The final danger is not a conventional hivemind: individual minds and local choice persist while higher-order emergent intelligence becomes possible.
+- Book II shows only the shadow of agency without an agent; Book III develops a deliberate horror gradient.
+- Apparent decentralization may create functional centralization in shared ontology, memory, coordination, and direction.
+- Future locations must embody climate, demographic, infrastructural, and political history beyond the main plot.
 - Operational spellweaving knowledge is destroyed.
 - The final autonomous production entity has no living controller, beneficiary, administrative key, or authoritative interpretation.
 - The epilogue reveals the continuing mechanism but not the result.
@@ -282,6 +289,20 @@ Read:
 - `research/NEURAL-MEMORY-INTERFACE.md`
 
 Separate established research, conservative extrapolation, and fictional invention. Current scientific or historical claims require fresh source verification.
+
+### Emergent intelligence, horror, politics, and future locations
+
+Read:
+
+- `cosmology/EMERGENT-INTELLIGENCES.md`
+- `structure/HORROR-GRADIENT.md`
+- `world/DEMOCRATIC-MEDIATION.md`
+- `world/FUTURE-LOCATIONS-AND-HISTORICAL-PRESSURES.md`
+- `scenes/BOOK-I-EMERGENCE.md`
+- `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`
+- `structure/THE-PROPHECY-CONSPIRACY.md`
+
+Use these files to distinguish conventional hiveminds from higher-order agency, keep Book II's dread inside the mystery, develop Book III's horror progressively, and place future scenes in locations changed by independent history.
 
 ### Noosphere, prophecy, and magic
 

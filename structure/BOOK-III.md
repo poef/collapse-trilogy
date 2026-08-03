@@ -16,6 +16,8 @@ The early era reveals the moral turn by which Pieter stopped trying to belong an
 
 Pieter adopts the noosphere as his strongest working model. The trilogy never objectively confirms that he is right.
 
+The emotional genre movement must become a genuine horror progression. The future begins as competent and humane, then reveals agency without an agent, historical recurrence without a stable sender, and the possibility that free individual humans are becoming replaceable components of higher-order intelligences.
+
 ## Early-era movement: belonging abandoned
 
 - The dot-com bubble visibly destroys companies, careers, communities, and the optimistic culture of the 1990s.
@@ -43,7 +45,17 @@ Pieter adopts the noosphere as his strongest working model. The trilogy never ob
 
 The theorem must not prove the noosphere.
 
-## Late-era movement II: strange evidence
+## Late-era movement II: agency without an agent
+
+Pieter notices contemporary AI-mediated systems behaving strategically without a complete human intention. He creates a search or watch for similar signatures: persistent memory, recruitment and replacement of participants, coordinated adaptation, self-protection, and direction that survives its carriers.
+
+The search returns older structures—religions and gods, scientific traditions, states, markets, languages, stories, and institutions. Each admits ordinary explanation and none proves a common ontology. The unsettling difference is speed: older emergent systems acted through slow social pressure, texts, ritual, bureaucracy, and generational replacement; the new systems can notice, model, and respond while dissent is still forming.
+
+A decentralized democratic mediation layer may provide the clearest political embodiment. Citizens remain free and authority appears distributed, while one shared semantic and coordination substrate becomes the functional centre through which collective action occurs.
+
+See `cosmology/EMERGENT-INTELLIGENCES.md` and `world/DEMOCRATIC-MEDIATION.md`.
+
+## Late-era movement III: strange evidence
 
 Pieter turns to modes of knowledge he previously distrusted:
 
@@ -61,7 +73,7 @@ Each route contains its own mundane explanation. None provides a neutral view.
 
 A psychedelic experience may let Pieter experience semantic nearness without ordinary chronology, but it is shaped by pharmacology, expectation, memory, and culture. Science disciplines the experience; it does not certify it.
 
-## Late-era movement III: the noosphere model
+## Late-era movement IV: the noosphere model
 
 Pieter constructs a model in which:
 
@@ -84,6 +96,20 @@ Alternative explanations remain live:
 Far-future connected humanity therefore ceases to be a conventional antagonist. It does not yet exist as an intentional actor. Some family of such futures may nevertheless have become difficult or impossible to avoid because of what history has already fixed.
 
 Its timing, plurality, voluntariness, and exact incarnation remain open.
+
+## Existential horror
+
+The mature danger is not loss of private thought. People remain distinct and may become happier, safer, more capable, and more politically represented. The larger systems become able to perceive, remember, coordinate, and survive without depending on any particular person.
+
+The progression should become visible through lives before it is explained:
+
+1. people remain unique but become functionally interchangeable;
+2. refusal remains possible but the larger action routes around it;
+3. the system treats people as transient processes through which a more durable humanity thinks.
+
+Pieter's opposition may be another useful internal function. His archive, warnings, attacks, and sacrifice can all help the emerging intelligence understand and incorporate dissent.
+
+See `structure/HORROR-GRADIENT.md`.
 
 ## Magic and operational danger
 

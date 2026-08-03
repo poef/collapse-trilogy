@@ -116,3 +116,34 @@
 ## Conceptual-accessibility pass
 
 Apply `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` whenever a scene depends on philosophical, technical, or cosmological distinctions. The reader should feel and explain the distinction in ordinary language before needing its specialist name.
+
+## Horror-gradient pass
+
+- Which stage is this scene serving: discomfort, unease, dread, horror, or existential horror?
+- Is Book II still functioning primarily as mystery rather than prematurely becoming cosmic horror?
+- Does the frightening development grow from a real benefit or humane pressure?
+- Is agency without an agent visible through outcomes before it is explained?
+- Are individuals still psychologically distinct and locally free?
+- Has the scene made them functionally replaceable or systemically irrelevant in a concrete way?
+- Does opposition teach, strengthen, or become useful to the larger pattern?
+- Could the scene remain disturbing if the reader rejects the noosphere?
+
+## Emergence pass
+
+- What local rules, incentives, or mediated choices produce the larger behaviour?
+- Does any individual actually contain the complete intention attributed to the whole?
+- Does the pattern persist when participants change?
+- Are ordinary explanations still available?
+- Has the text confused coordination, emergence, intelligence, and metaphysical identity?
+- Could a reader explain the effect without knowing the word `emergence`?
+
+## Future-location pass
+
+- What happened to this place between 2026 and the scene date?
+- Which climate, demographic, economic, political, or infrastructural pressure altered it?
+- Which older physical or institutional layer remains?
+- Who benefited from the adaptation and who paid?
+- How integrated is the location with mediation infrastructure?
+- What must still be done manually here?
+- Why does the scene happen in this place rather than a generic future room?
+- Which worldbuilding fact can remain visible without explanation?

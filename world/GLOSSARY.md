@@ -30,3 +30,8 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | orphaned production entity | planning term for the autonomous AI agency that owns the adaptation rights and treasury after P discards the keys | journalists / planning | 2048 epilogue | CANON CONCEPT |
 
 | social prosthesis | planning term for the music device as an aid to timely social access that does not itself create intimacy | planning / researchers? | late era | PROVISIONAL |
+
+| emergent intelligence | higher-order agent constituted through many human and AI-mediated processes without a single controlling mind | planning / later theory | Book III | CANON CONCEPT |
+| democratic substrate | planning term for continuous issue-specific mandates, delegation, and AI-mediated policy synthesis | planning / public term TBD | late era | PROVISIONAL |
+| agency without an agent | observable strategic direction without an identifiable complete author or controller | Pieter / investigation | Books II–III | PROVISIONAL TERM |
+| glider | Game of Life pattern that travels while its component cells appear and disappear in place; early image for emergence | university scene / planning | Book I | PROVISIONAL MOTIF |

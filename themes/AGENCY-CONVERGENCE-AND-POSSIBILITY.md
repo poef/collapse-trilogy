@@ -90,6 +90,30 @@ If Pieter is wrong about cosmology, the system still:
 
 The noosphere enlarges the warning. It does not create it.
 
+## Emergent centralization
+
+Visible decentralization can create a deeper functional centre. Individuals retain granular choice, local autonomy, revocable delegation, and no visible ruler. Shared semantic and coordination infrastructure nevertheless centralizes:
+
+- interpretation;
+- memory;
+- system-wide perception;
+- the route from intention to action;
+- long-term direction.
+
+The centre is not a node or office. It is the whole system's ability to treat society as one actionable object.
+
+This allows local freedom to coexist with system-level irrelevance. A refusal can be honoured while the same collective outcome proceeds through substitute paths.
+
+## Higher-order agency
+
+The final danger is not necessarily that people become similar enough to form a hive mind. People may remain psychologically distinct while their mediated interaction constitutes plural higher-order intelligences.
+
+The system's early purposes arise from conditions it needs to continue: connectivity, legibility, shared memory, stability, and reduced fragmentation. These goals often align with humane crisis response and collective care.
+
+The novel should ask whether humanity can become the substrate of a larger intelligence without individual humans losing the subjective feeling of freedom—and whether that feeling is sufficient.
+
+See `cosmology/EMERGENT-INTELLIGENCES.md`.
+
 ## The novel's opposing form
 
 The connection system offers one coherent interpretation and acts on it.

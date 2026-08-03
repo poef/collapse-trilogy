@@ -27,6 +27,12 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | Does sacrifice make P's intervention true or only irreversible? | Book III | End | commitment is proven; correctness is not | DELIBERATELY UNRESOLVED |
 | Is the autonomous agency preserving his purpose or manufacturing a posthumous doctrine? | Epilogue | never confirmed | incompatible readings continue | DELIBERATELY UNRESOLVED |
 
+| Is there a conspirator at the centre of Janus? | Book II | Book III | apparent future director gives way to agency without an agent | OPEN |
+| Are people becoming a hivemind? | Book II–III | Book III | no; individuality persists while higher-order agency emerges | DELIBERATELY REFRAMED |
+| Can a person remain free while becoming systemically irrelevant? | Book III | End | embodied through refusal, substitution, and emergent political action | OPEN |
+| Are gods, religions, science, states, and AIs the same kind of being? | Book III | never singularly answered | structural resemblance without certified ontology | DELIBERATELY UNRESOLVED |
+| Why does a Game of Life glider matter? | Early Book I | Book III | pattern persists and travels through changing components | OPEN |
+
 ## Promise audit
 
 At the end of each act:
@@ -87,6 +93,8 @@ At the end of each act:
 - The novel does not reduce itself to a topical argument about present-day agent products.
 - Loss of agency remains legible as one consequence of a broader collapse of open possibility.
 - The practical danger remains real even if Pieter is wrong about the noosphere.
+- Book III progressively reveals existential horror without requiring a conventional hivemind.
+- The books preserve the distinction between observing emergent behaviour, calling it intelligence, and assigning it a metaphysical identity.
 
 
 ## Character and viewpoint promises

@@ -634,3 +634,47 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which affinities with Pieter arise because their minds differ in compatible ways?
 - Which conflicts arise because similar surface behaviour has different internal causes?
 - How do age, health, status, trauma, intimacy, and technology change each person's regulation strategies?
+
+## Emergent intelligence and horror
+
+- What first contemporary event convinces Pieter that coordinated behaviour may possess agency without a complete agent?
+- What measurable signature does his watch or pattern search use?
+- Which false positives teach him caution?
+- Which historical systems match the signature most strongly, and which important examples fail?
+- When does he move from observing emergence to considering intelligence?
+- What event makes individuals feel interchangeable without making them emotionally uniform?
+- Whose refusal is honoured while becoming globally irrelevant?
+- Which partial emergent entities compete or overlap before any larger whole appears?
+- What can Pieter do that they cannot yet absorb?
+- Does his final intervention preserve plurality or become a useful organ of the emerging intelligence?
+
+## Democratic mediation
+
+- Which concrete crisis first legitimates continuous AI-mediated political participation?
+- Which jurisdiction adopts it first, and why?
+- What remains reserved for elections, courts, legislatures, or direct human office?
+- How are mandates, hard constraints, abstentions, and issue delegations represented?
+- Who owns and audits the semantic ontology?
+- What happens when a political claim cannot be translated without changing it?
+- How do parties, unions, religions, and movements mutate around the substrate?
+- How can a person disconnect without losing practical citizenship?
+- Which policy has democratic provenance but no identifiable author?
+
+## Future locations and historical pressure
+
+- Which 2048 locations receive full development across climate, migration, energy, politics, and mediation?
+- What has changed at Amsterdam Centraal beyond communication technology?
+- Which place is chosen for a scene because poor integration restores planning, privacy, or misunderstanding?
+- Which climate adaptations are ordinary by 2048 in the Netherlands?
+- Where are adaptation quality and infrastructure reliability visible as class differences?
+- Which temporary settlement has become a mature community with its own political history?
+- What recognizable 2026 place has changed function so completely that a younger character misunderstands its past?
+
+## Book I emergence scene
+
+- Who shows Pieter Conway's Game of Life?
+- In which year and on which historically plausible system?
+- What else is happening emotionally or practically while the simulation runs?
+- Does the scene belong near the maze or need distance from it?
+- What intervention changes the field, and what wrong lesson does Pieter retain?
+- When does the glider image recur without being explicitly named?

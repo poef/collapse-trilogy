@@ -102,6 +102,21 @@ Possible suspects include:
 
 Each suspect should explain some clues and fail on others.
 
+## Agency without an agent
+
+The mystery should contain early evidence that the apparent conspiracy may not possess a stable centre:
+
+- plans persist while members and leaders change;
+- factions disagree about doctrine while producing compatible outcomes;
+- institutions act in complementary ways without shared command;
+- opposition is incorporated as useful feedback;
+- crisis-response and democratic systems generate policies no individual authored;
+- removing one node changes the route but not the direction.
+
+These clues should still support ordinary explanations: distributed organization, copied methods, convergent incentives, institutional selection, Janus manipulation, or hidden AI coordination. Book II does not yet require the reader to accept an emergent intelligence.
+
+Their main dramatic function is to make the future-source solution attractive. A future mind seems to supply the missing centre.
+
 ## Apparent solution
 
 By the end of Book II, Pieter can reasonably establish that:
@@ -144,6 +159,8 @@ Pieter must then consider whether the forecasts arise from:
 - or a real noospheric substrate.
 
 The future knower disappears from the explanation. The future-shaped pattern does not.
+
+Book III may then reframe Janus as one process through which a not-yet-complete higher-order intelligence learns to exist, rather than a network receiving orders from that intelligence. This remains one interpretation rather than proven ontology.
 
 ## The Janus paper archive
 

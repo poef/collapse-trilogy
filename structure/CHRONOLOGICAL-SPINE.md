@@ -26,6 +26,13 @@ For each event, preserve:
 - **False conclusion:** broad direction always matters more than local human detail.
 - **Later consequence:** he repeatedly designs realities other people inhabit.
 
+### Game of Life, early 1990s
+- **Desire:** understand how apparently purposeful structures arise from simple systems.
+- **Action:** watches or modifies a cellular-automaton simulation on university equipment.
+- **Change:** recognizes that a pattern can persist and move without residing in stable components.
+- **False conclusion:** if the rules and leverage points are known, the larger result can be controlled.
+- **Later consequence:** he repeatedly mistakes intervention in an emergent system for authorship of its destination.
+
 ### Hacker circle and CERN scene
 - **Desire:** remain inside the underground world.
 - **Action:** helps maintain and defend compromised infrastructure.
@@ -116,6 +123,13 @@ For each event, preserve:
 - **Change:** humanity enters a new connected phase.
 - **False conclusion:** improved outcomes prove plurality is intact.
 - **Later consequence:** P sees the transformation as catastrophe and accepts responsibility.
+
+### Crisis democracy and emergent agency
+- **Desire:** coordinate collective action without slow, centralized political gatekeepers.
+- **Action:** societies adopt granular mandates, issue delegation, and AI synthesis after successful crisis use.
+- **Change:** political participation becomes more decentralized while shared ontology, memory, and coordination become one functional centre.
+- **False conclusion:** preserved local choice guarantees preserved human-scale agency.
+- **Later consequence:** Pieter detects system-level behaviour that survives individual refusal and begins searching for agency without an agent.
 
 ### War over the pattern
 - **Desire:** force a safer future.

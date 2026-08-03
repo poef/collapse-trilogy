@@ -83,6 +83,20 @@ Touching the Wall, typing, stealing, connecting hardware, signing contracts, age
 
 Crowds can become temporary cognition without being romanticized. They may know something no individual knows and do things no individual intended.
 
+## Glider / moving pattern
+
+A Game of Life glider appears to travel although no individual cell moves with it.
+
+Possible later echoes:
+
+- Janus persisting while every member changes;
+- institutions and religions carrying patterns across generations;
+- policies existing without a single author;
+- emergent intelligences moving through replaceable human components;
+- the autonomous production entity continuing after Pieter.
+
+Introduce the image concretely in Book I and recur mostly through structure rather than repeated naming.
+
 ## Maze
 
 Forms:

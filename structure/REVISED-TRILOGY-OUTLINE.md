@@ -45,6 +45,8 @@ P tries to tell his sister Els what happened. He can report routes, uniforms, ex
 
 Marten has covered a table with attempted maps of P's variable 8×8 maze. P explains that exact position matters less than broad direction, then runs it almost blindly until the final room forces the north-west-south detour. The other students laugh, argue, and call him a wizard without irony. **[NEW working name: Marten]**
 
+A nearby university interlude introduces Conway's Game of Life on equipment P could never afford himself. A glider crosses the field although no cell travels with it. P recognizes that a persistent object can exist only as changing local states and takes the partly wrong lesson that known rules plus a precise intervention amount to control. **[PROVISIONAL: exact character, machine, and placement require research]**
+
 - **Book role:** Gives P his first satisfying community and a playful demonstration of pattern thought.
 - **Strand role:** Belonging becomes personal and repeatable rather than a one-night historical crowd.
 - **Trilogy role:** Establishes the maze model and the first wizard identity.
@@ -287,7 +289,7 @@ P meets incompatible users, refusers, artists, activists, engineers, opportunist
 
 ## 14. Late era — Public inquiry, The Hague — 2048
 
-P presents evidence of semantic narrowing. Amira presents people whose memory, communication, health, and family life depend on the system. The network helps audiences integrate both positions so effectively that conflict becomes a shared balanced statement. P's music device produces a false cadence: the disagreement has been resolved before anyone chose. **[NEW inquiry]**
+P presents evidence of semantic narrowing. Amira presents people whose memory, communication, health, and family life depend on the system. The network helps audiences integrate both positions so effectively that conflict becomes a shared balanced statement. P's music device produces a false cadence: the disagreement has been resolved before anyone chose. **[NEW inquiry]** The hearing itself is partly ceremonial: much real political action now occurs through continuous issue-specific mandates, revocable delegation, and AI synthesis introduced during earlier crises. The substrate can show valid provenance for its decisions while nobody can identify a complete policy author.
 
 - **Book role:** Dramatizes the philosophical argument in public stakes.
 - **Strand role:** Opposition is absorbed rather than censored.
@@ -418,6 +420,8 @@ The apparent future voices return, but contradictions reveal they are not one ci
 - **Trilogy role:** Preserves inevitability at broad resolution while reopening exact form.
 
 ## 13. Late era — CERN archives and Berlin — 2048
+
+Pieter first builds a watch for agency without an agent after several AI-mediated civic, logistical, and care systems preserve the same deeper conditions without shared command. The search returns religions, gods, scientific traditions, states, markets, languages, and institutions: slow historical systems that outlived their participants, recruited replacements, and sometimes behaved as though they possessed memory and direction. None proves intelligence or a common ontology. Their slowness, permeability, and dependence on human institutions distinguish them from the fast emerging systems of 2048.
 
 P, Nadia, and Marten trace Babel forms through universal languages, networks, archives, myths, future fiction, and systems deliberately released beyond their creators' control. CERN becomes a hinge between the hacked machines of youth and the Web's distributed universal medium. The HIP'97 PGP release returns as an example of irreversible publication; Satoshi's unresolved absence returns as an example of a creator-shaped space that accumulates meaning because it remains unsettled. P does not conclude that either was a deliberate spell. He recognizes that people had repeatedly discovered noospherically potent forms for ordinary technical and political reasons. In Berlin, he understands the Wall opening as an inverted Babel event: failed communication producing unity. **[NEW journey and companion combination]**
 

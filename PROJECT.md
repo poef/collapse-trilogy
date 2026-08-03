@@ -74,6 +74,22 @@ The books should not settle this as an accepted maxim. They should make the read
 
 Pieter's music device makes this conflict personal before it becomes civilizational. It can give him timely access to a social moment without giving him another person's meaning. The trilogy should repeatedly distinguish accurate information, fluent response, mutual understanding, and intimacy. The device's success is real; its incompleteness is what later engineering tries to remove.
 
+## Emergent intelligence and horror
+
+The final danger is not that every human mind becomes one mind. People can retain private thought, recognizable personality, disagreement, and apparently free local choices while their AI-mediated collective action begins to constitute intelligences at a higher scale.
+
+The trilogy's horror progression is:
+
+- individuals remain distinct but become functionally replaceable;
+- individual refusal remains real but ceases to determine system-level action;
+- human consciousness remains vivid while becoming one internal process of a larger intelligence.
+
+The new entities arise first through useful systems—care, climate response, logistics, democratic mediation, shared memory, and crisis prevention. Their early purposes are continuity, legibility, coordination, and reduced fragmentation. These are humane aims, which is why the danger cannot be solved by exposing an evil controller.
+
+Pieter first notices agency without an agent in modern mediated systems. His search then returns slower historical structures such as religion, gods, science, states, markets, languages, and institutions. Their resemblance remains suggestive rather than proof that they share one ontology.
+
+Book II contains the shadow of this horror inside a fair-play conspiracy mystery. Book III removes the apparent future director and lets the dread mature.
+
 ## Metafictional purpose
 
 The novel may itself be the protagonist’s countermeasure. Its power comes not from communicating one doctrine but from being held differently by many readers while remaining recognizably shared.

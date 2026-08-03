@@ -12,6 +12,7 @@ P's ability to see direction inside unstable detail gives him belonging, technic
 
 - Berlin establishes crisis clarity and social delay.
 - Underworld makes him a literal wizard and gives him technical status.
+- A university or hacker-world encounter with Conway's Game of Life gives the reader a concrete model of emergence: simple local rules produce a persistent moving pattern no cell contains. Pieter takes the partly wrong lesson that understanding rules and leverage points gives him control over the whole.
 - The CERN/Sun hacking episode moves pattern skill into moral ambiguity.
 - HIP'97 becomes the emotional summit of a real hacker community and an attempted love or lasting connection.
 - At HIP, P witnesses the completion of the international PGP 5.0i reconstruction from the edge of the inner circle. He admires the irreversible publication pattern without understanding its long-term descendants or the underlying cryptographic mathematics.
@@ -52,4 +53,7 @@ P can trace the transformation to systems descended from his decisions. He does 
 - at least one direct IRC-log chapter;
 - at least one deniable magical case;
 - several ordinary examples of connection's beauty and convergence's subtle cost;
-- a clear distinction between social information, successful response, and actual closeness.
+- a clear distinction between social information, successful response, and actual closeness;
+- one concrete, emotionally and historically plausible introduction to emergence before the later conspiracy uses it.
+
+See `scenes/BOOK-I-EMERGENCE.md`.

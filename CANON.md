@@ -101,6 +101,20 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The novel acts as a counter-pattern intended to preserve belonging without complete legibility or absorption.
 - **PROVISIONAL:** The countermeasure may restore uncertainty, loneliness, conflict, and reduced collective capacity, while recruiting readers without informed consent.
 
+## Emergent intelligence and existential horror
+
+- **CANON:** The mature danger is not a conventional hivemind. Individuals retain private thought, recognizable personality, disagreement, and apparently free local choices.
+- **CANON:** Shared AI-mediated semantic, political, institutional, and social infrastructure can nevertheless enable higher-order emergent intelligences whose perception, memory, coordination, and continuity no individual contains or controls.
+- **CANON:** The horror progresses from individuals remaining distinct but becoming functionally interchangeable, to remaining free but systemically irrelevant, to becoming components within a larger intelligence whose purposes operate at another scale.
+- **CANON:** The first emergent entities are partial, plural, overlapping, and expressed through coordinated outcomes rather than a collective voice.
+- **CANON:** Crisis response and prevention are major pressures toward deeper integration because the shared substrate genuinely saves lives, improves adaptation, and outperforms slower institutions.
+- **CANON:** Book II shows the shadow of agency without an agent but remains primarily a mystery. Book III progresses from discomfort through unease and dread into existential horror.
+- **PROVISIONAL:** Pieter first detects strategic higher-order behaviour in contemporary AI-mediated collective action, creates a watch for further instances, and discovers structurally similar behaviour in older religions, gods, scientific traditions, states, markets, languages, and institutions.
+- **CANON:** Historical resemblance does not prove that these systems are one metaphysical class. Older forms are slower, more porous, and easier to resist; new mediated forms can perceive and react at network speed.
+- **PROVISIONAL:** A crisis-born, granular democratic mediation layer provides one route by which visible decentralization creates functional centralization in shared ontology, memory, coordination, and long-term direction.
+- **CANON:** Future locations must show independent historical development through climate, demography, infrastructure, politics, inequality, and uneven integration rather than appearing as generic present-day settings with better AI.
+- **PROVISIONAL:** Conway's Game of Life introduces emergence in Book I through the image of a moving pattern whose individual cells do not travel.
+
 ## Test-reading form and prose
 
 - **CANON:** Hard changes of era, date, place, document type, or narrative frame use a centered `* * *` marker plus a place-and-date heading where appropriate.

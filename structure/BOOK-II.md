@@ -59,6 +59,9 @@ The mystery becomes a trap when he recognizes that his attempt to solve it may b
 
 ## Arc
 
+Book II should also reveal the first shadow of agency without an agent. Janus survives changes of membership, contradictory factions preserve compatible direction, democratic or institutional systems produce coherent outcomes without a visible author, and Pieter's resistance becomes useful to the pattern. These signs create dread but must not displace the fair-play mystery. The apparent future-intelligence solution temporarily restores an identifiable adversary.
+
+
 Pieter believes the third collapse can still be redirected through sufficiently precise intervention. His investigation connects a real intergenerational network, Janus, to sealed forecasts, technical standards, financial positioning, religious material, science fiction, crypto-anarchist history, and Recall's development.
 
 The conspiracy is real. Its claimed source remains uncertain.
@@ -132,6 +135,12 @@ Maintain a finite set of plausible explanations:
 - a source of information outside the present.
 
 Each explains some evidence and fails on other evidence.
+
+## Horror boundary
+
+Book II may contain discomfort, anticipation, and the fear that the conspiracy lacks a centre. It should not yet fully reveal human subsumption or higher-order minds. The reader should still experience the evidence primarily as a mystery about hidden coordination and future knowledge.
+
+See `structure/HORROR-GRADIENT.md` and `cosmology/EMERGENT-INTELLIGENCES.md`.
 
 ## Apparent solution
 

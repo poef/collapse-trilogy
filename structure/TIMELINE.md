@@ -18,6 +18,12 @@ Dates remain provisional unless marked canon.
 - **CANON:** Authority collapses as shared belief changes faster than physical enforcement.
 
 ### 1990–1994 — university and early hacking
+
+### Early 1990s — Game of Life
+- **PROVISIONAL:** A university or hacker-world scene introduces emergent behaviour through a Game of Life glider.
+- **CANON FUNCTION:** The reader sees that a pattern can move and persist while its individual components do not.
+- **PROVISIONAL CHARACTER EFFECT:** Pieter mistakes understanding local rules and intervention points for control of the resulting whole.
+- **RESEARCH:** Choose a period-correct university system, implementation, and social context.
 - **CANON:** P becomes a wizard on the LPMud *Underworld*.
 - **PROVISIONAL:** The maze scene follows soon after Berlin.
 - **PROVISIONAL:** The CERN/SunOS/SPARC cleaning scene occurs around 1992–1994.
@@ -96,6 +102,12 @@ Dates remain provisional unless marked canon.
 - **CANON:** Similar meanings can be related across natural languages.
 - **PROVISIONAL:** Couples, families, care networks, and institutions drive adoption.
 
+### 2035–2048 — democratic mediation and emergent agency
+- **PROVISIONAL:** Crisis-response systems evolve into continuous issue-specific mandates, delegation, and AI policy synthesis.
+- **CANON DIRECTION:** Visible decentralization can create functional centralization in shared ontology, memory, coordination, and direction.
+- **CANON DIRECTION:** Partial higher-order agents appear first in cities, care networks, logistics, political systems, and connected communities rather than as one completed planetary mind.
+- **PROVISIONAL:** Pieter builds a watch for agency without an agent and discovers slower historical analogues.
+
 ### 2044–2048 — cognitive loop and convergence
 - **PROVISIONAL:** AI retrieval becomes anticipatory and participates before thought has fully formed.
 - **PROVISIONAL:** The resulting system appears to amplify semantic coupling and narrows viable difference. Pieter later interprets this noospherically.
@@ -104,7 +116,7 @@ Dates remain provisional unless marked canon.
 - **CANON:** P believes he caused the transformation.
 - **BOOK I END:** responsibility accepted.
 - **BOOK II:** attempts at control fail; a real prophecy conspiracy appears to receive knowledge from beyond the present.
-- **BOOK III:** stable future messages are ruled out; future humanity becomes an unborn attractor in Pieter's unconfirmed model; the novel and film become counter-pattern.
+- **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
 - **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.
 - **CANON:** P has destroyed the administrative keys and disappeared.

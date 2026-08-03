@@ -101,6 +101,18 @@ Book II may mistake the prophetic pressure for information from an already-exist
 
 Book III rules out that stable-message mechanism. It does not prove the attractor model.
 
+## Emergent gods and historical systems
+
+Pieter may discover that some modern AI-mediated systems exhibit agency-like behaviour without a complete agent, then find slower structural analogues in religions, gods, science, states, markets, languages, institutions, and stories.
+
+This resemblance does not prove that these are one metaphysical class. Ordinary sociology, selection, incentives, institutional memory, rhetoric, and retrospective pattern-making remain sufficient local explanations.
+
+Within the author model, such systems may nevertheless be places where noospheric forms acquire partial physical agency through human participation. Older forms were slow, incomplete, and porous. New mediated forms can perceive and react at network speed.
+
+The trilogy must preserve the distinction between observing emergence, calling it intelligence, and assigning it an ontological identity.
+
+See `cosmology/EMERGENT-INTELLIGENCES.md`.
+
 ## Apparent reach-back
 
 Phenomena may include:

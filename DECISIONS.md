@@ -486,3 +486,45 @@ recognition becomes possible.
 **Decision:** Major recurring characters require distinctive cognitive engines as well as biographies and beliefs. Pieter's technical and outsider milieus should contain multiple forms of eccentricity, unusual attention, competence, difficulty, and self-regulation.  
 **Reason:** One psychologically specific protagonist surrounded by “normal” supporting characters would make the cast feel artificial and weaken the credibility of Pieter's belonging.  
 **Consequences:** Autobiographies describe lived cognitive texture before labels. Do not assign diagnoses as cast roles. These patterns change with age, stress, relationships, health, and status.
+
+### 2026-08-02 — Existential horror through emergent intelligence
+
+**Status:** CANON DIRECTION  
+**Decision:** The final danger is not a conventional hivemind. Individuals retain private thought and local choice while shared AI-mediated systems enable higher-order intelligences. The horror progresses from functional interchangeability to systemic irrelevance and possible subsumption.
+
+**Reason:** This makes the threat ontologically deeper than uniformity or mind control and connects social mediation, politics, noosphere, and the loss of human-scale agency.
+
+### 2026-08-02 — Horror gradient across Books II and III
+
+**Status:** CANON STRUCTURAL RULE  
+**Decision:** Book II contains limited dread at the edge of the mystery; Book III progresses deliberately from discomfort to unease, dread, horror, and existential horror.
+
+**Reason:** The prophecy mystery needs stakes without surrendering its genre, while the final book needs a true emotional escalation rather than only intellectual strangeness.
+
+### 2026-08-02 — Historical emergence discovered after modern evidence
+
+**Status:** PROVISIONAL PLOT DIRECTION  
+**Decision:** Pieter first detects agency-like behaviour in contemporary AI-mediated collective action, creates a pattern watch, and only then discovers similar structural behaviour in older religions, gods, science, states, markets, languages, and institutions.
+
+**Reason:** This gives Book III an investigative path and prevents the metaphysics from arriving as a lecture. Historical systems remain ordinary social phenomena under other readings.
+
+### 2026-08-02 — Crisis-born democratic mediation
+
+**Status:** PROVISIONAL WORLDBUILDING DIRECTION  
+**Decision:** A continuous, granular, issue-specific democratic mediation layer is the preferred political direction for 2048. It grows through successful crisis response rather than a clean ideological redesign.
+
+**Reason:** It plausibly preserves visible freedom and decentralization while creating a shared semantic, mnemonic, and coordinating centre through which higher-order political agency can emerge.
+
+### 2026-08-02 — Future locations carry independent history
+
+**Status:** CANON WORLDBUILDING METHOD  
+**Decision:** Future settings must embody climate, demographic, infrastructural, economic, and political changes unrelated to the main plot. Uneven mediation must alter what characters do manually and may motivate the choice of location.
+
+**Reason:** The world should feel historically developed rather than labelled by date or decorated with future devices.
+
+### 2026-08-02 — Game of Life introduces emergence
+
+**Status:** PROVISIONAL SCENE DECISION  
+**Decision:** Conway's Game of Life is the preferred Book I introduction to emergence. The glider supplies the image of a pattern moving while its individual components do not.
+
+**Reason:** It belongs naturally to Pieter's university and hacker world, is conceptually accessible, foreshadows Janus and higher-order intelligence, and supports Pieter's mistaken belief that knowing rules and leverage points gives control.
