@@ -49,9 +49,9 @@ For each event, preserve:
 - **False conclusion:** the community can be preserved if its technical freedom is preserved, and sufficiently elegant technical moves can route around social and political conflict.
 - **Later consequence:** he tries to control the community's response to law and adulthood; decades later he traces irreversible publication and creator absence into his own final intervention.
 
-### Community becomes company, 1998–2000
+### Employment becomes one-person company becomes shared venture, 1997–2000
 - **Desire:** carry technical belonging into adult life without asking institutional permission.
-- **Action:** protects an open core, creates a company when administration fails, invites friends and colleagues into ownership, and makes his home common infrastructure.
+- **Action:** begins work on an open core in 1997; attends HIP as an employee without an entrepreneurial plan; creates a one-person invoicing company in 1998 when administration fails; after the predecessor collapses in 1999, invites friends and colleagues into ownership and makes his home common infrastructure.
 - **Change:** friendship acquires clients, money, architectural authority, and obligations.
 - **False conclusion:** a technically coherent, openly governed system can preserve the community that built it.
 - **Later consequence:** shared scarcity makes later private wealth morally and emotionally asymmetrical.

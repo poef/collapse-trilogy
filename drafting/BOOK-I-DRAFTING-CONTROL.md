@@ -151,10 +151,10 @@ The following order is established even where exact years remain provisional:
 
 - **1989:** Berlin Wall opening; Pieter is seventeen.
 - **Early to mid-1990s:** campus network, Underworld, Game of Life, hacker life, trespass, and changing legal stakes.
-- **1997:** HIP'97. No business idea is present even as hindsight.
-- **c. 1998:** predecessor company; Pieter becomes chief architect of an open core and receives a staged architecture payment.
-- **c. 1999:** Pieter creates the software company as an administrative workaround; the predecessor later fails; clients and colleagues move.
-- **1999–2000:** living-room company; first office in leftover space inside the hosting friends' old bank building.
+- **1997:** Pieter begins work for the predecessor company and is already its open-core architect during HIP'97. HIP remains emotionally and narratively non-entrepreneurial: he has no plan for a company of his own and does not treat the camp as an incubator.
+- **1998:** administrative delay prompts Pieter to create a one-person company and invoice the still-operating predecessor. The staged architecture payment supplies runway.
+- **1999:** the predecessor fails; Pieter's one-person company becomes the continuity vehicle; clients follow; former colleagues and hacker friends join as co-owners.
+- **1999–2000:** living-room shared company; first office in leftover space inside the hosting friends' old bank building.
 - **31 December 1999 / 1 January 2000:** Y2K rollover.
 - **2000:** unexpected Saturday disaster if the historical event survives fictionalization; exact place remains open.
 - **2000–2002:** dot-com crash corridor, first market position, second world ending, and resulting asymmetry.
@@ -373,6 +373,10 @@ Use this preferred sequence for difficult ideas:
 4. **Complicate:** another person, consequence, or failure proves the formulation incomplete.
 
 Do not perform all four stages in one scene.
+
+### First-use terminology rule
+
+Every unfamiliar or specialist word needed by the story must become recoverable at its first meaningful use. Prefer showing the phenomenon first, then attaching the term and giving one concise contextual explanation. Do not define an unfamiliar term only through other unfamiliar terms, and avoid introducing several new terms in the same passage. Later uses may assume familiarity. Temporary opacity is allowed only when deliberate, locally non-blocking, and resolved later.
 
 Each scene should carry at most one primary new conceptual burden. It may echo established material, but if a scene introduces a new technology, institution, relationship rupture, historical event, and cosmological interpretation simultaneously, split or simplify it.
 

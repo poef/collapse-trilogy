@@ -610,9 +610,9 @@ recognition becomes possible.
 ### 2026-08-03 — The first software company is distinct from the secure-hosting company
 
 **Status:** ACCEPTED STRUCTURAL DIRECTION  
-**Decision:** Pieter starts a software/CMS company around 1999 after HIP'97. Long-time hacker friends independently operate secure hosting in an old bank building. Pieter's company rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.  
-**Reason:** This is truer to the source ecology, preserves peer competence, and prevents Pieter from absorbing the entire early Web into his biography.  
-**Consequences:** HIP'97 remains commercially innocent. The hosting friends require independent biographies. The dot-com insight may arise from proximity, but the later private bet remains Pieter's fictional choice.
+**Decision:** Pieter begins working for the predecessor company in 1997 and already has that job during HIP'97, but has no plan for a company of his own. Administrative delay prompts him to create a one-person software/CMS company in 1998. When the predecessor fails in 1999, that company becomes the continuity vehicle and friends and former colleagues join as co-owners. Long-time hacker friends independently operate secure hosting in an old bank building; Pieter's company later rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.  
+**Reason:** The spaced chronology is truer to the source ecology and gives the transition from hacker belonging to enterprise room to develop. It preserves peer competence and prevents Pieter from absorbing the entire early Web into his biography.  
+**Consequences:** HIP'97 remains entrepreneurially innocent despite Pieter's existing day job. The 1998 one-person year becomes a solitary bridge; the shared company begins only after the 1999 failure. The hosting friends require independent biographies. The dot-com insight may arise from proximity, but the later private bet remains Pieter's fictional choice.
 
 ### 2026-08-03 — Book I may use lived source material only through a fiction firewall
 

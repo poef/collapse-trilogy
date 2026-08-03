@@ -24,7 +24,8 @@ Transferable truths:
 - the later company group already had friendship, shared work, and technical trust before money entered;
 - one socially attuned member quietly maintained cohesion and could speak privately to either side of a disagreement;
 - technical brilliance was distributed across the group rather than concentrated in the founder;
-- HIP'97 belongs before the business idea and must remain free of entrepreneurial hindsight.
+- Pieter already works for the predecessor company during HIP'97, but the idea of his own company does not yet exist and HIP must remain free of entrepreneurial hindsight;
+- the source chronology is deliberately spaced: predecessor employment in 1997, one-person invoicing company in 1998, predecessor bankruptcy and recruitment into a shared venture in 1999.
 
 Fictionalization rules:
 
@@ -38,10 +39,10 @@ Fictionalization rules:
 
 Transferable truths:
 
-- Pieter is chief architect of an open-source core used by clients;
+- Pieter begins working for the predecessor in 1997 and is already chief architect of an open-source core during HIP'97;
 - a predecessor company receives a large grant and pays him a substantial staged architecture fee;
-- the predecessor is slow or unreliable with administration, prompting Pieter to create a company and invoice;
-- the predecessor later fails;
+- in 1998, while the predecessor still operates, administrative delay prompts Pieter to create a one-person company and invoice;
+- the predecessor fails in 1999, after which the one-person company becomes a shared venture;
 - clients follow Pieter because he is known to their technical staff and controls the open foundation;
 - a proprietary editorial layer survives temporarily but is eventually replaced wholesale;
 - open infrastructure outlives the institution that funded it.

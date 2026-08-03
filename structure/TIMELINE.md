@@ -29,20 +29,23 @@ Dates remain provisional unless marked canon.
 - **PROVISIONAL:** The CERN/SunOS/SPARC cleaning scene occurs around 1992–1994.
 - **CANON:** P finds belonging in technical outsider culture.
 
-### 1997 — HIP'97
+### 1997 — predecessor work and HIP'97
+- **PROVISIONAL:** Pieter begins work for the predecessor company and is already its open-core architect during HIP'97.
+- **CANON DIRECTION:** Employment is present, but the idea of Pieter's own company is not; HIP remains an emotional summit of belonging rather than a business incubator.
 - **PROVISIONAL:** HIP'97 becomes an emotional summit of the hacker-community strand.
 - **PROVISIONAL:** P forms or deepens a friendship and attempted love relationship there.
 - **CANON:** P witnesses the final PGP 5.0i international-reconstruction effort from outside its inner circle.
 - **CANON:** He understands the immediate structure—printed source, distributed reconstruction, replication, and irreversible publication—but does not foresee its later technical or noospheric descendants.
 - **RESEARCH:** Exact participants, visibility, timing, terminology, and working mechanics require historical verification.
 
-### 1998–1999 — community becomes company
-- **PROVISIONAL:** Pieter works as chief architect of an open-source core at a small predecessor company.
-- **PROVISIONAL:** A substantial staged architecture payment gives him runway; unlike the source history, he retains a disclosed private reserve.
-- **PROVISIONAL:** Administrative delay prompts him to create a company and invoice rather than wait.
-- **PROVISIONAL:** When the predecessor fails, clients follow technical trust and the open core; friends and colleagues join as co-owners.
+### 1998 — one-person company
+- **PROVISIONAL:** A substantial staged architecture payment gives Pieter runway; unlike the source history, he retains a disclosed private reserve.
+- **PROVISIONAL:** Administrative delay at the still-operating predecessor prompts him to create a one-person company and invoice rather than wait.
+
+### 1999 — predecessor failure and shared company
+- **PROVISIONAL:** When the predecessor fails, Pieter's one-person company becomes the continuity vehicle; clients follow technical trust and the open core.
+- **PROVISIONAL:** Only then do friends and former colleagues join as co-owners.
 - **PROVISIONAL:** The living-room phase precedes the move into leftover office space inside an old bank building used by secure-hosting friends.
-- **CANON DIRECTION:** HIP'97 remains entirely before this business idea.
 
 ### 1999–2000 — infrastructure and shared scarcity
 - **PROVISIONAL:** Public terminals expose a compositional security failure and produce responsible disclosure.

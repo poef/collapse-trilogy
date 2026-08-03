@@ -100,7 +100,7 @@ Important concepts should normally pass through this sequence:
 5. **Technical language** — a precise term becomes useful.
 6. **Challenge** — another event or character reveals what the term does not settle.
 
-The sequence need not occur in one scene or in this exact order, but the terminology should arrive as a tool the reader now wants, not as an entrance exam.
+The sequence need not occur in one scene or in this exact order, but the terminology should arrive as a tool the reader now wants, not as an entrance exam. Every unfamiliar or specialist word needed by the story must be made recoverable at its first meaningful use: preferably demonstrate the phenomenon first, then attach the word and explain it once in concrete context. Do not define an unfamiliar term only through other unfamiliar terms, and do not stack several new terms unless their relationship is immediately legible. Later uses may assume familiarity.
 
 ## Examples from the trilogy
 
@@ -297,6 +297,16 @@ The future could not be sending completed messages into the past. Yet the recurr
 
 These are not final summaries or jacket copy. They are accessibility checks. If the books cannot be described this way without importing specialist concepts, the underlying experience has not yet been dramatized sufficiently.
 
+## Deliberate complexity gradient
+
+The trilogy may become more demanding by design:
+
+- **Book I:** plot, causality, and language remain broadly clear even when ideas are rich.
+- **Book II:** the mystery requires memory, comparison, and close attention.
+- **Book III:** concepts, vocabulary, and sentence structures may become substantially denser after the trilogy has earned that concentration.
+
+Rereading is productive when it reveals structure or meaning that was present. It is accidental opacity when the reader must already know the intended message to parse the sentence, when jargon replaces demonstration, or when a causal transition is missing.
+
 ## Productive disorientation in Book III
 
 Book III does not owe the reader a complete map. It does owe them a visible chain of movement.
@@ -333,7 +343,7 @@ Conceptual accessibility does not require:
 
 - simplifying every idea to one analogy;
 - eliminating unfamiliar words;
-- pausing to define terminology;
+- stopping for dictionary-style definitions when first-use context or action can explain the term more naturally;
 - ensuring every reader notices every layer;
 - making all interpretations equally valid;
 - turning experts into teachers;

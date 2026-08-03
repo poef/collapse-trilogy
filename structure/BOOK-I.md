@@ -21,15 +21,15 @@ The next page cuts directly to **Berlin — 9 November 1989**. No immediate 2048
 
 Berlin establishes Pieter's crisis clarity and delayed emotional access. Student and hacker life then becomes a lived community rather than a chain of emblematic technical feats. Underworld, the maze, Game of Life, ordinary IRC life, shared trespass, law, intimacy, and HIP'97 show Pieter discovering that usefulness and shared systems can provide a place.
 
-HIP'97 remains entirely pre-commercial. It is a temporary city Pieter wants to inhabit, not an incubator he already views as a future business network. Its dismantling ends the innocent belonging phase.
+HIP'97 remains entirely pre-entrepreneurial in meaning. Pieter already works for a small predecessor company, but has no plan for a company of his own and does not view the temporary city as a future business network. Its dismantling ends the innocent belonging phase.
 
 ## Company corridor — community becomes infrastructure
 
-Around 1999, Pieter's first company grows from an existing technical community and a failed predecessor:
+The company corridor develops in three spaced steps rather than appearing immediately after HIP:
 
-- he is known as chief architect of an open-source core;
-- clients follow technical trust and continuity after the predecessor collapses;
-- friends and colleagues become co-owners through different routes;
+- in 1997 Pieter already works for the predecessor and is known as chief architect of an open-source core;
+- in 1998 administrative delay prompts him to create a one-person company and invoice the still-operating predecessor;
+- in 1999 the predecessor collapses, clients follow technical trust and continuity, and only then do friends and colleagues become co-owners through different routes;
 - the living room functions as office, archive, kitchen, and social centre;
 - architectural authority, distributed brilliance, and quiet social mediation coexist;
 - growth moves the team into leftover office space inside an old bank building occupied by secure-hosting friends;

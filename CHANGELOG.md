@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-08-03 — Early-company chronology and terminology rule
+
+- Corrected the Book I company chronology: Pieter begins work for the predecessor in 1997 and already has that job during HIP'97; he creates a one-person invoicing company in 1998; the predecessor fails and friends join the shared venture in 1999.
+- Preserved HIP'97 as entrepreneurially innocent despite Pieter's existing day job, with the one-person year providing a distinct bridge between hacker belonging and communal enterprise.
+- Propagated the chronology through the chapter architecture, expansion board, drafting control, source map, Book I structure, chronological spine, timeline, and decisions.
+- Added the accepted first-use terminology rule and deliberate trilogy complexity gradient to the drafting accessibility controls: demonstrate unfamiliar concepts before naming them where possible, explain new terms once, and distinguish productive rereading from accidental opacity.
+
 ## 2026-08-03 — Book I full-length test drafting control
 
 - Added `drafting/BOOK-I-DRAFTING-CONTROL.md` as the governing document for a 100,000–115,000-word diagnostic Book I artifact.
@@ -14,7 +21,7 @@
 - Expanded the Book I planning route from a general board into a provisional chapter architecture covering community, first company, open-source continuity, shared scarcity, infrastructure, the dot-com insight, platform closure, investor conflict, departure, communications networks, and the late connection arc.
 - Added `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` with source tags, 59 provisional cards, full late-era ancestry, balance rules, and cut priorities.
 - Added `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` to distinguish personal source, friend source, composite material, and deliberate fictional divergence while protecting real identities.
-- Established that HIP'97 precedes any business idea; Pieter's software company begins around 1999 and remains distinct from the secure-hosting company run by friends in the same old bank building.
+- Established the spaced early-company chronology: predecessor employment already exists during HIP'97, a one-person company begins in 1998, the shared company begins after the 1999 failure, and secure hosting remains a separate venture run by friends in the same old bank building.
 - Replaced the mature pre-crash pattern engine with a narrow first asymmetric position based on real infrastructure knowledge and limited personal capital; moved the weak-signal laboratory later.
 - Added living-room company texture, open-core client continuity, recruitment differences, shared cash allocation, the versioned-workspace dispute, Y2K, unexpected-disaster IRC resilience, and public-terminal security testing.
 - Corrected the website-builder, BV, investor, hardware, court, and lawyer corridor to 2004 or later.
