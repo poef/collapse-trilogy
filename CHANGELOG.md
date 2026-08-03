@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-08-03 — Movement I early-era rhythm pass
+
+- Created a fourth diagnostic Movement I revision without deliberately changing scene content, chronology, historical claims, character functions, or thematic architecture.
+- Reduced the uniform clipped call-and-response rhythm across family, student, institutional, moral, client, and intimate conversations.
+- Let Anke, Eva, Koen, Marit, Renske, Pieter's colleague, and university representatives use different line lengths and different methods of repairing misunderstanding.
+- Preserved terse language where the medium or situation supports it: Berlin under bodily pressure, IRC, LPMud output, jokes, and urgent technical coordination.
+- Varied repeated “that was not the question” corrections: Marit now waits Pieter out; Renske mirrors or reframes; Eva argues the premise; Pieter retains the important “that is not the same” recognition about seeing Renske again.
+- Recast Underworld activity as room-local LPMud output: arrivals are shown without an origin direction, departures include a direction, and speech appears as in-room action.
+- Expanded selected narration where short assertion/qualification pairs had become a reusable template, while retaining the Berlin opening's clipped physical register.
+- Updated the Movement I notes, brief, style guide, prose/form guide, status, and changelog for the style-only pass.
+
+## 2026-08-03 — Movement I HIP material and compression pass
+
+- Removed official HIP participant badges and replaced badge printing with site maps, schedules, volunteer sheets, and other paper registration material.
+- Replaced the registration disk full of digital photographs with a print-spool failure and removed ordinary digital-camera use from the journey home.
+- Moved Renske's telephone number and Pieter's keepsake to an outdated site map.
+- Corrected peg-dhcp teardown: pegs are not counted, sorted, or retained for a future camp; they lose meaning with the temporary network.
+- Replaced “Koen looked older than he had on Thursdays” with an explicit comparison to the old Thursday table and extended the early-era anti-compression rule to narration.
+- Changed Pieter's spoken “PGP 5.0i” to ordinary human shorthand, “PGP.”
+- Recorded Ananke's 1991 Underworld handle as a quiet provisional long-range echo.
+- Updated the Movement I notes, brief, drafting control, style and form guidance, motif ledger, source map, research notes, decisions, status, context, chapter navigation, and project metadata.
+
 ## 2026-08-03 — Movement I author-feedback revision
 
 - Replaced the uploaded Movement I prose with the author's revised full test and applied the subsequent line, historical, cultural, and fiction-firewall feedback.

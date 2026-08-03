@@ -1,14 +1,14 @@
 # Book I — Movement I test notes
 
-**Status:** AUTHOR REVIEW AND HISTORICAL-CORRECTION PASS IN PROGRESS
+**Status:** FOURTH DIAGNOSTIC REVISION — STYLE-ONLY DECOMPRESSION PASS READY FOR CLEAN READ
 
 **Prose file:** `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`  
-**Approximate words:** 19,100  
+**Approximate words:** 20,400  
 **Span:** Berlin, 9 November 1989, through return from HIP'97 in August 1997
 
 This is a diagnostic artifact governed by `drafting/BOOK-I-DRAFTING-CONTROL.md` and `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. No sentence, local biography, route, character name, or historical implementation becomes canon because it appears in prose.
 
-The author has completed a first full read through much of the movement and supplied line-level, cultural, biographical-firewall, and structural corrections. The current prose incorporates those accepted corrections. It should now be read as the **second diagnostic revision**, not the untouched first draft.
+The author has completed a full read of the movement and supplied line-level, cultural, biographical-firewall, and structural corrections. The current prose preserves those accepted contents and applies a separate style-only decompression pass. Events, scene order, historical claims, character functions, and thematic architecture have not been deliberately changed. It should now be read as the **fourth diagnostic revision**.
 
 ## Reading units in the current draft
 
@@ -60,7 +60,9 @@ Early- and middle-era conversation should remain inefficient in ordinary human w
 
 The clean, unusually compressed rhythm belongs increasingly to Pieter after adaptation to the music device and to connected late-era conversation. Ordinary speech returns with unconnected people, incompatibles, refusers, or where shared recall is unavailable.
 
-The revised rent-committee/chip exchange is the current style example for early dialogue.
+This applies to narration as well as dialogue. Early-era prose should not omit the ordinary temporal or comparative steps a reader still needs. “Koen looked older than he had on Thursdays” was revised to “Away from the old Thursday table, Koen looked older” for this reason.
+
+The revised rent-committee/chip exchange is the current style example for early dialogue. The fourth revision extends that principle across the movement: Anke, Eva, Koen, Marit, Renske, Pieter's colleague, and the university representatives now receive less uniform line lengths and more explicit conversational work. Terse language remains where the medium or situation supports it—Berlin under bodily pressure, IRC, LPMud output, jokes, and urgent technical coordination. The aim is range, not mechanical lengthening.
 
 ### Canterbury
 
@@ -110,6 +112,7 @@ This bridge should make the progression less episodic:
 - The serial ring, switching equipment, direct device-to-device paths, discarded equipment, old text terminals, and lack of general campus Internet derive from author source material.
 - The original group has no clubhouse; rooms become hubs because their owners connect several terminals to one machine.
 - Exact topology, commands, room ownership, and Linux/terminal implementation still need period-level tuning.
+- **Ananke** appears as a player handle entering Underworld. Keep this as a provisional intentional long-range echo; do not explain it later unless the name choice itself becomes dramatically necessary.
 
 ### Early cast
 
@@ -144,11 +147,14 @@ This bridge should make the progression less episodic:
 ### HIP
 
 - Peg-dhcp and its HIP'97 origin are historically documented.
-- The horsefly bite, swollen knee, bucket of water, and towel derive directly from the author's experience and remain **potentially identifying**.
-- Renske's volunteer role and relationship initiation are invented.
+- The pegs are disposable camp objects, not inventoried assets. At teardown they lose meaning, disappear into pockets or grass, or are swept into miscellaneous boxes; nobody counts them for a future camp.
+- Official participant badges have been removed. Printers remain as ordinary 1997 infrastructure for maps, schedules, volunteer sheets, corrections, and possible receipts.
+- A digital camera was technically plausible as rare new equipment, but the current prose omits it because it did no necessary work. The journey home now uses undeveloped film.
+- The horsefly bite, swollen knee, bucket of water, towel, and pen-line detail derive from or remain close to the author's experience and remain **potentially identifying**. The author explicitly chose to keep the current scene.
+- Renske's volunteer role and relationship initiation are invented. Her telephone number is written on an outdated site map, not a badge.
 - The power/network failure and storm are composites.
 - The Saturday/Sunday sequence has been corrected in the current prose.
-- The release scene compresses the PGP 5.0i reconstruction and availability into one public camp moment for dramatic testing.
+- The release scene compresses the PGP 5.0i reconstruction and availability into one public camp moment for dramatic testing. In ordinary dialogue Pieter calls it simply “PGP”; the exact version label belongs in narration or technical context.
 
 ## Source-status summary
 
@@ -180,26 +186,26 @@ This bridge should make the progression less episodic:
 
 1. Does the new second-association chapter create enough causal continuity, or does it add another essay-like institutional example?
 2. Does Pieter's situational observation now read as calibration rather than generic withdrawal?
-3. Which remaining early conversations still sound too neat or late-era efficient?
+3. Does the decompression pass create natural variation, or do any expanded exchanges now feel over-explained or less character-specific?
 4. Does “Cleaning the boxes” now communicate the historical moral frame without excusing it?
 5. Are technical terms beyond *root* still too dense for a general reader?
 6. Does Renske retain enough friction and independent life?
 7. Is the unidentified person calling Pieter in Berlin a continuity error?
-8. Is the horsefly/bucket detail worth its identification risk?
-9. Does the PGP scene overstate one release moment?
-10. Where does the older narrator still explain a lesson the scene already demonstrates?
-11. Should the final journey-home reflection end earlier, after the call or Renske's message, rather than summarizing the movement?
-12. Is the new Movement I length and rhythm still within the intended diagnostic range?
+8. Does the PGP scene overstate one release moment?
+9. Where does the older narrator still explain a lesson the scene already demonstrates?
+10. Should the final journey-home reflection end earlier, after the call or Renske's message, rather than summarizing the movement?
+11. Do the badge-free paper materials and disposable peg teardown now feel natural rather than revised-in?
+12. Does the approximately 20,400-word length still feel proportionate, and is enough terse contrast preserved inside the looser early-era baseline?
 
 ## Required next workflow
 
 Do not draft Movement II before completing:
 
-1. the remainder of the author's line and historical read;
+1. one clean read of this fourth diagnostic revision, concentrating on whether the new rhythm feels human rather than merely longer;
 2. a structural audit against each unit's irreversible change;
-3. technical and historical tuning of Berlin, Crosslink, hacker culture, HIP, and PGP;
-4. a dialogue-efficiency audit;
-5. chronology, character-state, source-provenance, and identification-risk updates;
-6. a keep / revise / remove decision for the horsefly detail and the final journey-home close.
+3. remaining technical and historical tuning of Berlin, Crosslink, hacker culture, HIP, and PGP;
+4. a dialogue-and-narration rhythm audit, recording both remaining over-compression and any places where the new version over-explains;
+5. chronology, character-state, source-provenance, and identification-risk confirmation;
+6. a keep / revise / remove decision for the final journey-home close.
 
 Canterbury is now retained rather than placed in the cut-first category.

@@ -5,7 +5,7 @@
 **Movement:** I — Belonging  
 **Architecture cards:** opening page, 1–12  
 **Working span:** 9 November 1989 to August 1997  
-**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 19,100 words)  
+**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 20,400 words after style-only decompression)  
 **Default viewpoint:** Pieter, narrated retrospectively from the limited understanding available during Book I's 2048 stage
 
 This brief governs the first bounded movement of the full-length diagnostic Book I. The author reviewed and approved it for a first prose test, with the specific decisions and corrections recorded below. The resulting prose remains provisional and does not settle biography, historical route, or scene content merely because an implementation reads convincingly.
@@ -319,6 +319,7 @@ Do not call the maze a model of the trilogy or a method for reading history.
 - LPMud interfaces and plausible local access;
 - avoid Internet, browser, packet-network, or ubiquitous-connectivity assumptions in 1990–1992;
 - **Crosslink** is invented to replace the identifying real project name *Multilink*.
+- Ananke enters Underworld as an ordinary player handle. Keep the long-range echo quiet; do not explain its later significance here.
 
 ## 4. The glider
 
@@ -748,6 +749,7 @@ People can build a temporary social order whose authority comes from participati
 - no conversion of Renske into the camp's conscience;
 - no business foreshadowing;
 - no older narrator announcing that this was the prototype for later systems.
+- no official participant badges or modern conference registration texture; paper maps, schedules, lists, and corrections are appropriate.
 
 ## 12. Publication, teardown, and return
 
@@ -767,7 +769,7 @@ The camp is designed to disappear. Publication can make information irreversible
 
 - Pieter witnesses or learns the practical meaning of the PGP 5.0i publication from someone with credible access.
 - He understands enough to see that release changes what institutions can prevent.
-- Camp infrastructure is dismantled, including the physical peg allocation returning to boxes and clotheslines coming down.
+- Camp infrastructure is dismantled. The clotheslines come down, but the cheap pegs are not inventoried or preserved; once the machines leave, their numbers stop meaning anything.
 - Renske raises a practical question about contact after the camp and gives Pieter a continuation that is possible but not secured.
 - The final beat moves through teardown and the journey home into IRC/email contact, where handles now carry remembered bodies and voices.
 - Pieter returns to his existing job at the predecessor company. He has no entrepreneurial plan.
@@ -1109,7 +1111,7 @@ Maintain this outside the prose during drafting.
 | Crosslink serial routes / old terminals | Unit 3 | local connection and meeting space are physical and scarce | fade as the residence network reaches every room; contrast with later Internet scale |
 | IRC handles/log form | Units 6–9 | community and documentary form | later evidentiary instability |
 | access credentials / shared route | Units 7–8 | shared risk and ability to leave | exact carry-forward depends on rupture |
-| peg-dhcp clothes-pegs | Units 10–12 | visible, low-tech distributed coordination | return to box at teardown; later contrast with opaque mediation |
+| peg-dhcp clothes-pegs | Units 10–12 | visible, low-tech distributed coordination | lose meaning and are casually discarded at teardown; later contrast with opaque mediation |
 | bucket, towel, swollen knee | Unit 11 | embodied inconvenience and care | identifying-risk review before manuscript use |
 | HIP map/cable/site object | Units 10–12 | temporary material world | teardown and later camp recurrence |
 | PGP publication | Unit 11 | irreversibility beyond creator | later noosphere/form echo |
@@ -1137,12 +1139,15 @@ The author approved the movement brief after the following choices and correctio
 7. **Original association:** place it in distributed student rooms rather than dedicated premises; show old text terminals turning some rooms into natural hubs.
 8. **1994 bridge:** add a heavily fictionalized residence-network rollout and separate users' association. Marit chairs it; Pieter helps design the boundary without reproducing the identifying founding-chair history.
 9. **Pieter's silence:** make it situational model-building, contrasted with fuller presence among trusted people.
-10. **Dialogue:** use interrupted, partially explicit early/middle conversation; reserve unusually clean compression for music-aided and connected late-era speech.
+10. **Dialogue and narration:** use interrupted, partially explicit early/middle conversation and preserve ordinary temporal/comparative links in narration; reserve unusually clean compression for music-aided and connected late-era communication.
 11. **Renske entry:** introduce her during HIP preparation through volunteer coordination.
 12. **Movement ending:** end through teardown, journey home, renewed online contact, and return to the existing predecessor-company job.
 13. **Early network:** replace any 1990–1992 Internet assumption with Crosslink, a fictionalized serial ring network built from discarded university equipment.
 14. **HIP texture:** include real peg-dhcp; retain Pieter's horsefly reaction for the test with an explicit identification-risk marker.
 15. **HIP function:** treat the camp as the bookend where Pieter's community expands from a local circle into a geographically distributed but experientially close Internet community.
+16. **HIP material culture:** no official participant badges. Keep printers for site maps, schedules, volunteer sheets, corrections, and possible receipts. Digital cameras may exist as rare curiosities but should appear only if they do narrative work.
+17. **Peg teardown:** nobody inventories pegs for a future camp; they return to being ordinary painted wood once the temporary network disappears.
+18. **Spoken precision:** use “PGP” in ordinary dialogue and reserve “PGP 5.0i” for narration or genuinely technical context.
 
 ## 11. Cut priorities after the cold read
 
@@ -1175,4 +1180,4 @@ The next step is the three-part review required by `drafting/BOOK-I-DRAFTING-CON
 2. structural audit;
 3. continuity, provenance, and fiction-firewall update.
 
-The main review risks are Berlin continuity, whether the second-association and wider-net bridge creates causality without becoming institutional exposition, remaining over-efficient early dialogue, technical density in “Cleaning the boxes,” Renske's provisional biography, the final journey-home over-explanation, and the identifying horsefly detail.
+The main review risks are Berlin continuity, whether the second-association and wider-net bridge creates causality without becoming institutional exposition, whether the decompressed early dialogue now has sufficient character-specific variation without over-explaining, technical density in “Cleaning the boxes,” Renske's provisional biography, the final journey-home over-explanation, and the identifying horsefly detail.

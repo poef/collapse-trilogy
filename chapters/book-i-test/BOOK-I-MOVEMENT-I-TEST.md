@@ -298,43 +298,33 @@ Anke answered on the third ring.
 
 “Where are you?”
 
-“In the hostel.”
+“In the hostel. I got back—”
 
-“Now?”
+“Just now?”
 
-“Yes.”
+“No. I slept.”
 
-“You could have called.”
+“You slept.” She took a breath. “Pieter, you could have called.”
 
 “I am calling.”
 
-There was a silence in which I understood that this was not a useful answer.
-
-“Mam called the hostel twice,” Anke said. “The first time they said they did not know where you were. The second time they said half the guests had gone out.”
+“Yes, now you are.” There was enough silence afterward for me to understand that this was not a useful answer. “Mam called the hostel twice. The first time they said they did not know where you were, and the second time they said half the guests had gone out.”
 
 “That was accurate.”
 
-“It was not reassuring.”
+“It was also exactly what she was frightened of.”
 
 She told me our father had recorded the late news because he thought I might appear in the crowd. He had paused the tape whenever the camera showed someone tall with dark hair. My mother had telephoned Jeroen’s parents and learned that they knew even less than we did.
 
 “Did you tell them Jeroen was at a concert?”
 
-“Yes.”
-
-“Did that help?”
-
-“No.”
+“I told them. It did not help, because then they knew where he was and still had no idea where you were.”
 
 Anke had been meant to spend the evening preparing something for work. Instead she had sat with our parents until after midnight, watching strangers cross a bridge while trying to decide whether one of them was me. She said this without accusation. The absence of accusation made it worse.
 
-“I did not know it would happen,” I said.
+“I did not know it would happen,” I said. “If I had known, I would have called before we went out.”
 
-“I know.”
-
-“If I had known, I would have called first.”
-
-“I know that too.”
+“I know. That is why nobody is angry that you went. We are angry that you disappeared afterward.”
 
 The personal problem had no missing fact I could supply. This was unfamiliar and therefore irritating.
 
@@ -348,23 +338,23 @@ Another silence.
 
 I explained that the crossing at Bornholmer Straße had opened at approximately half past ten, although different people gave different times. I described the route from Gesundbrunnen, the crowd, the side gate, the passports, the barrier, the trains. I told her I had crossed east and back. I told her Jeroen had been at a concert and was fine.
 
-“Pieter.”
+“Pieter,” Anke said, after I had reached the trains.
 
-“Yes?”
+“What?”
 
-“Were you frightened?”
+“You have told me where you walked and what time the crossing opened. Were you frightened?”
 
 “No.”
 
-“Are you frightened now?”
+“Are you frightened now, then?”
 
 I watched a man at the next telephone argue with the operator. Outside the glass booth, people were buying newspapers with headlines large enough to read from across the street.
 
 “I don’t think so.”
 
-“You don’t think so.”
+“You don’t sound very certain.”
 
-“My hands shook afterward.”
+“My hands shook afterward. I noticed that.”
 
 Anke breathed out. It was almost a laugh and not at all one.
 
@@ -396,11 +386,7 @@ There was no Internet connection. Not in the sense people later used the word, a
 
 Crosslink began with a cabinet of discarded switching equipment and a stack of multiplexers whose documentation had been discarded separately. The cabinet could connect a serial port in one building to a serial port in another, provided the signal survived the route and nobody had borrowed the relevant cable. The links were combined around a ring. At a console, you could ask for a device and, if the relays agreed, be connected to it.
 
-It was not packet-switched. Nothing found its own way. The system made one path at a time and held it until you were finished.
-
-This made it comprehensible.
-
-It also made it ours.
+It was not packet-switched. Nothing found its own way: the system made one path at a time and held it until you were finished. Because we could follow every connection through rooms, risers and cabinets, we understood what it was doing, and that made it feel like ours.
 
 The cabinet itself stood in a locked service room, though the lock had become symbolic after someone copied the key. Inside, rows of sockets were labelled with building codes and room numbers. Connecting two devices meant selecting both endpoints at the console and listening for relays to close around the ring. If the path failed, we traced it physically: room, riser, basement, conduit, cabinet.
 
@@ -420,15 +406,13 @@ A voice answered from the receiver.
 
 Koen’s hand appeared from beneath the table.
 
-“Small screwdriver.”
+“Small screwdriver. No, not that one—the smaller one.”
 
-I gave him a large one.
+I looked at the tools beside his knee. “There are three small ones.”
 
-“The other small.”
+“The one with the blue handle. I’m pointing at it.”
 
-“There are three.”
-
-“The one I mean.”
+Only his hand was visible, and it was pointing at the underside of the table. I gave him the blue one anyway.
 
 Eva sat at a terminal with six sheets of graph paper spread around the keyboard. She had drawn boxes connected by arrows, each labelled in her compact handwriting. Several arrows had question marks. One had been crossed out hard enough to tear the paper.
 
@@ -436,7 +420,7 @@ Eva sat at a terminal with six sheets of graph paper spread around the keyboard.
 
 “I wrote it.”
 
-“That does not answer the accusation.”
+“That is how you had the opportunity to cheat. These rooms don’t fit together.”
 
 The terminal showed a room description from Underworld, the local LPMud we ran on a borrowed machine that had once belonged to a research group. Underworld was text, but calling it only text was like calling a university only concrete. You entered rooms, carried objects, met people, fought monsters, argued, built things and sometimes waited twenty minutes for Koen to restart the machine after someone filled the disk.
 
@@ -487,17 +471,13 @@ I typed `east`, then `north`, then `west`, moving through rooms whose descriptio
 
 “You are following the draught,” Eva said.
 
-“Sometimes.”
+“Sometimes. The slope as well, and the sounds.”
 
-“The draught changes.”
+“The draught changes between rooms.”
 
-“Not enough.”
+“Not enough to erase the general direction.”
 
-“The slopes change too.”
-
-“Not enough.”
-
-“That is disgusting.”
+She watched me choose another exit. “You have turned a maze into an average. That is disgusting.”
 
 Koen emerged with dust in his hair. “Is he winning?”
 
@@ -563,17 +543,23 @@ Marit hung up the telephone.
 
 “We can get a metal sleeve if one of you stops stealing screwdrivers and helps me speak to the workshop.”
 
-The network console clicked behind us. Somewhere in another residence block, someone had requested the MUD machine. A relay closed. A line opened. On the screen, a player connected.
+The network console clicked behind us. Somewhere in another residence block, someone had requested the MUD machine. A relay closed and a line opened. On Eva’s terminal, someone entered the room.
 
-> Ananke has entered Underworld.
+> Ananke arrives.  
+> Ananke says: Is the crypt still broken?  
+> Ananke leaves south.
 
-Then another.
+A few seconds later:
 
-> BlueMonday has entered Underworld.
+> Ananke arrives.  
+> Ananke says: Yes.  
+> BlueMonday arrives.
 
-Then another.
+I typed `say It is not broken.` On Eva’s screen, the game printed:
 
-My title appeared beside my name when I spoke: **Pieter the Wizard**.
+> Pieter the Wizard says: It is not broken.
+
+My title appeared as part of my name whenever other players saw me speak: **Pieter the Wizard**.
 
 It was an ordinary title. It meant I could create rooms and repair objects and accidentally delete everyone’s possessions. Still, the first time someone addressed me by it without irony, I felt the word settle around me like a coat that happened to fit.
 
@@ -589,11 +575,7 @@ The machine had a large grey monitor and enough memory to make people lower thei
 
 “What is it?” I asked.
 
-“Waiting.”
-
-“For what?”
-
-“For that.” She pointed at the calculation. “This is what mathematicians do while computers are thinking.”
+“Something to do while that finishes.” She pointed at the columns of numbers. “This is what mathematicians do while computers are thinking.”
 
 She clicked five cells into a small crooked pattern, then started the simulation.
 
@@ -603,25 +585,25 @@ For one step it became another shape, then another. After four steps the origina
 
 I watched it repeat.
 
-“What moves it?”
+“What is making it move?”
 
-“Nothing.”
+“Nothing is moving in the way you mean. Watch the cells.”
 
-“It moves.”
+“It is crossing the screen.”
 
-“The cells don’t.”
+“The pattern is. The individual cells are not.”
 
 She stopped the program and stepped through it one generation at a time. Each cell followed simple rules. A living cell survived if enough neighbours remained around it, but not too many. A dead cell became alive if exactly the right number surrounded it. No cell knew the shape. No instruction said *move diagonally*.
 
 I leaned closer to the screen.
 
-“It must store the object somewhere.”
+“It must store the object somewhere, even if it only stores its position.”
 
-“It stores the grid.”
+“It stores the grid. There is no object and no position for one.”
 
-“Then it recognizes the object.”
+“Then it must recognize the shape when it appears.”
 
-“It does not.”
+“It doesn’t recognize anything. That is the point.”
 
 The pattern crossed the screen again. None of the black squares that composed it at the start remained part of it. The thing persisted. Its parts did not.
 
@@ -651,13 +633,13 @@ I added one in its path. The glider broke apart.
 
 I reset the grid and tried again. A cell placed in one position destroyed the pattern. A cell placed one square away diverted it into a different collision. The rules were fixed, but the future was not obvious from the initial arrangement.
 
-“Can you make it go where you want?” I asked.
+“Could you make it go somewhere specific?” I asked.
 
-“With enough calculation.”
+“With enough calculation, perhaps.”
 
-“How much?”
+“How much calculation?”
 
-“That depends on what else is in the world.”
+“That depends on everything else you put in the world with it. One extra cell is easy. A crowded grid is not.”
 
 The main calculation finished. Eva closed the grid before I had finished looking.
 
@@ -677,21 +659,11 @@ My father objected on principle. We had already bought tickets to enter a church
 
 The machine hung from a strap around my neck. Its plastic headphones pressed against my ears without sealing out the building. A printed number beside each stop told me when to press play.
 
-I expected information.
-
-The voice gave me some. Dates. Names. The destruction and replacement of older buildings. Thomas Becket. Pilgrims. Stone brought from elsewhere. Then it stopped speaking and Gregorian chant filled the headphones.
-
-I waited for the explanation to resume.
-
-It did not.
+I expected information, and at first the voice gave me some: dates, names, the destruction and replacement of older buildings, Thomas Becket, pilgrims, stone brought from elsewhere. Then it stopped speaking and Gregorian chant filled the headphones. I waited for the explanation to resume, but the chant continued.
 
 We walked down the nave. The sound in the headphones was dry and close, voices recorded in another place. The sound outside them returned from stone. Footsteps came back altered. A cough rose into the roof and lost its owner. My mother moved ahead, reading every plaque. My father had found a guidebook and was verifying the cassette against it.
 
-I slowed down.
-
-The building changed when I moved through it. Pillars concealed and revealed one another. Arches nested. The choir remained hidden until the route admitted it. Light from high windows did not illuminate the floor so much as show the distance between floor and glass.
-
-The chant made no claim about any of this. It gave my attention a pace.
+I slowed down, and the building changed as I moved through it. Pillars concealed and revealed one another; arches nested; the choir remained hidden until the route admitted it. Light from the high windows did not illuminate the floor so much as show the distance between floor and glass. The chant made no claim about any of this. It only gave my attention a pace.
 
 At one stop, the narrator said almost nothing. A bell sounded in the recording. Then the voices returned, lower than before. I stood beneath a crossing and became aware—not of God, not of history, not of anything I could defend afterward—but of the fact that the building had been arranged to place my body inside a sequence.
 
@@ -741,23 +713,21 @@ The conversation moved too quickly.
 
 A joke about the university rector became a discussion of a Unix command, became a story about someone’s failed date, became an argument over whether the onions were burning. I understood each transition after it had happened. By then everyone else had already moved again.
 
-“You’re quiet,” Saskia said to me.
+After a while Saskia turned toward me. “Have you said anything since I arrived?”
 
 “I am eating.”
 
-“You can do both.”
+“So are the rest of us.”
 
-“I cannot do either if you monitor it.”
+“They already know one another. I’m still trying to work out what sort of conversation this is.”
 
-She stared at me. Koen laughed. I did not know whether he was laughing at her, at me, or on my behalf.
+She stared at me. Koen laughed, and I could not tell whether he was laughing at her, at me, or on my behalf.
 
-Marit put another spoonful of food on my plate.
+Marit put another spoonful of food on my plate. “Leave him alone. He spoke voluntarily last week.”
 
-“Leave him alone. He spoke voluntarily last week.”
+“I asked a technical question,” I said.
 
-“I asked a technical question.”
-
-“It still counts.”
+Marit shrugged. “It still counts.”
 
 There were six of us by then, though people came and went. Someone from the floor above borrowed a soldering iron and stayed for bread. A first-year student appeared to ask how to connect a terminal and was given three incompatible answers. Eva left for half an hour to return a library book with Saskia. They came back still arguing about the protest.
 
@@ -765,15 +735,15 @@ The network fault remained.
 
 At ten, someone connected to Underworld from the neighbouring block and complained that the line dropped whenever he entered the kitchen. That was new information. Koen put down his beer.
 
-“The kitchen terminal.”
+“It must be the kitchen terminal,” Koen said.
 
-“There is no terminal in the kitchen,” Marit said.
+Marit stopped stirring. “There is no terminal in the kitchen.”
 
-“There is a cable.”
+“No, but there is a cable. We ran one through there when somebody thought they might move a terminal later.”
 
-“There is a cable because you put it there.”
+“You ran a cable through a kitchen and then forgot about it.”
 
-“We put cables everywhere.”
+“We ran cables everywhere. Forgetting some of them was inevitable.”
 
 We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Saskia went ahead, arms linked, still discussing the protest. Koen carried tools. Marit carried the association keys and a container of leftover food. I carried nothing because I had not noticed everyone else choosing things.
 
@@ -781,19 +751,19 @@ The neighbouring block’s kitchen contained no terminal, but it did contain a c
 
 Koen found it. Marit found the tape. I watched.
 
-“You can say it,” Koen told me.
+“You can say it,” Koen told me while he stripped the damaged section.
 
-“Say what?”
+“I don’t know what you want me to say.”
 
-“That you had a more complicated theory.”
+“That you had several theories and none of them involved somebody looping the cable around a radiator.”
 
-“I had several.”
+“I did have several theories.”
 
-“Were any of them the radiator?”
+“Of course you did. Was the radiator among them?”
 
 “No.”
 
-“Good.”
+“Then I have everything I need.”
 
 He repaired the cable. The student upstairs tested the connection. Underworld remained stable.
 
@@ -851,15 +821,11 @@ Koen divided the remaining food into containers. He handed one to me.
 
 “I don’t need it.”
 
-“You missed lunch.”
+“You missed lunch,” Koen said. “At four you complained that the vending machine had stolen your money, and then you ate three pieces of bread before dinner.”
 
-“How do you know?”
+“That doesn’t prove I missed lunch. It proves—”
 
-“You complained that the vending machine stole your money at four and then ate three pieces of bread before dinner.”
-
-“That does not prove—”
-
-“Take the food.”
+“Take the food before you find a theory in which you ate.”
 
 I took it.
 
@@ -962,19 +928,13 @@ Koen disappeared from the channel.
 
 I waited. IRC showed absence badly. A person could be thinking, typing, disconnected, arrested, or making tea. The channel rendered all of these as silence.
 
-Eva turned a page at the other table.
+Eva turned a page at the other table, then looked up again. “The patch exists because they know people are using the flaw. You have just discovered that they failed to close it, and your first reaction is relief.”
 
-“You know the patch exists because they believe people are using the flaw,” she said.
+“Yes. If they had fixed both paths, Koen would have to rebuild everything.”
 
-“Yes.”
+“I understood the reason. I’m asking whether you hear how it sounds before you say it.”
 
-“And your response is relief that they failed to remove it completely.”
-
-“Yes.”
-
-“Do you ever hear yourself before speaking?”
-
-“Usually at the same time.”
+“Usually at about the same time.”
 
 She shook her head and returned to her work.
 
@@ -1015,23 +975,11 @@ Koen began checking the remaining systems. The patch would close one route and l
 
 That was useful.
 
-Eva turned another page, then closed the book again.
+Eva turned another page, then closed the book. “You call this cleaning, but what you mean is that you remove other people’s tools because you do not trust them and leave yours because you do.”
 
-“You call this cleaning.”
+“Not because we trust ourselves. Because we know what ours do. Some of the others fill disks or change system files.”
 
-“It is cleaning.”
-
-“You remove other people’s files.”
-
-“Other hackers’ files. Bad ones.”
-
-“And leave yours.”
-
-“We know what ours do.”
-
-She looked toward the terminals.
-
-“So does everyone, according to themselves.”
+“And every person whose files you remove probably has a version of that explanation.” She looked toward the terminals. “Everybody knows that their own tools are the careful ones.”
 
 Koen asked me for another checksum before I could answer.
 
@@ -1095,55 +1043,31 @@ Marit closed the door.
 
 Koen took a folded sheet from his pocket. It was a list of machines, routes and accounts, handwritten in his compressed notation.
 
-“We shut down everything that touches the university,” he said. “Tonight. We remove the captures. We erase the route through Zephyr. We stop reading the CERT mail.”
+“We shut down everything that touches the university,” he said. “Tonight. We remove the captures, erase the route through Zephyr and stop reading the CERT mail. Anything that can lead back through here goes.”
 
-“Zephyr is not on the university network,” I said.
+“Zephyr is not on the university network. We can move that route and reach it through Belgium.”
 
-“It is reached from it.”
+“No. I don’t want a better route.”
 
-“We can move the route.”
+“Then your account can disappear and somebody else can maintain it.”
 
-“No.”
+Koen looked at me. It took me a moment to understand that I had said the wrong thing, and longer to understand why.
 
-“We can access it through Belgium.”
-
-“No.”
-
-“Then only your account needs to disappear.”
-
-Koen looked at me.
-
-It took me a moment to understand that I had said the wrong thing, and longer to understand why.
-
-“It isn’t about my account.”
-
-“It is the part they can connect to you.”
-
-“It is about me being done.”
+“You’re still treating this as an access problem,” he said. “It isn’t about which account they can connect to me. I’m done.”
 
 The room remained quiet. One of the terminals refreshed its login prompt and waited.
 
-“You don’t have to do anything,” I said. “We can keep the rest separate.”
+“You don’t have to do anything,” I said. “The rest of us can keep going and make sure nothing still points at you.”
 
-“That is not separate. You have my tools. You know my routes. Half those machines have logs with both of us in them.”
-
-“We can clean them.”
-
-“That sentence is the problem.”
+“That isn’t separate, Pieter. You have my tools, you know my routes, and half those machines have logs with both of us in them. Every time you say you can clean it, you’re describing the reason I can’t walk away cleanly.”
 
 He gave the list to Marit, not to me.
 
 We spent the evening dismantling what we had built. Accounts were deleted. Capture files vanished. Forwarding addresses were removed. A machine at CERN went back to being a name we could no longer reach. Koen watched each step.
 
-When I suggested keeping one route because the divide path still worked, he said no.
+When I suggested keeping one route because the divide path still worked, he stopped me before I could explain how we could move it.
 
-“It doesn’t touch the university directly.”
-
-“It touches me directly.”
-
-“We can move it.”
-
-“You are still solving the wrong problem.”
+“It touches me,” he said. “That’s the part you keep missing. I don’t care whether the packets enter through Belgium or whether the university can see the final connection. I’m in the logs, you learned the route from me, and I’m telling you I want it gone.”
 
 Near midnight, Marit fed the paper list into the small shredder used for financial records. It jammed halfway. Koen pulled the strips out and tore them by hand.
 
@@ -1187,41 +1111,29 @@ They asked us.
 
 The meeting took place in a room with a carpet thick enough to hide cables and a jug of water nobody touched. Three university employees sat on one side of the table. Marit, Koen and I sat on the other. I had expected a technical discussion and spent the first ten minutes trying to locate it.
 
-The network manager described registration forms, acceptable-use rules, complaints, disconnected rooms and the need for a recognizable student organization.
+The network manager described registration forms, acceptable-use rules, complaints, disconnected rooms and the need for a recognizable student organization. “The computing centre will remain responsible for the physical network and the active equipment. What we need from you is a body that can register users, explain the agreement, receive complaints and communicate decisions to residents.”
 
-“We would not operate the network?” I asked.
+“So we would not operate the network or have access to the switches and traffic?” I asked.
 
-“No. The computing centre remains responsible for the infrastructure.”
+“No. Those responsibilities remain with us.”
 
-“We would not have access to traffic?”
+“Then I’m trying to understand what the word *administer* means here.”
 
-“No.”
-
-“Or switches?”
-
-“No.”
-
-“Then what are we administering?”
-
-The woman from student affairs answered.
-
-“Membership. Communication. The relationship with residents.”
+The woman from student affairs leaned forward. “Membership, communication, and the relationship with residents. There has to be somewhere a student can go without first knowing which university department owns the problem.”
 
 Those were three different things. I wrote them down separately.
 
-Marit asked who would answer when a student’s connection failed at two in the morning.
+Marit asked what would happen when a student’s connection failed at two in the morning.
 
-“The computing centre has office hours,” the network manager said.
+“The computing centre has office hours,” the network manager said. “Outside them, faults can be reported and will be handled the following working day, except in the case of a major outage.”
 
-Marit tapped the table with her pencil. “I mean who picks up the telephone.”
+“I understand the procedure,” Marit said, tapping the table with her pencil. “I mean who picks up the telephone when the student ignores it.”
 
 Nobody answered immediately.
 
 Koen looked at me. I looked at the list I had made. The university wanted a boundary with a name and a postal address. It wanted complaints to arrive already sorted into technical failures, rule disputes and ordinary confusion. It wanted students to feel represented without having to negotiate with thousands of them individually.
 
-The request was reasonable.
-
-It would also destroy us.
+I could see why the university wanted this. The request was reasonable in every way that mattered to them, and accepting it would still destroy the group they had asked.
 
 We were an association because paperwork had once been useful, but the group itself existed in bedrooms, kitchens and terminal windows. People arrived because someone was awake. Nobody checked membership before handing over a screwdriver. If we accepted responsibility for every connected room, our evenings would become office hours and every argument would acquire a procedure.
 
@@ -1229,51 +1141,35 @@ We were an association because paperwork had once been useful, but the group its
 
 Back in her room, the discussion began before anyone had removed a coat.
 
-“It comes with money,” Koen said.
+“It comes with money,” Koen said while taking off his coat. “Enough for equipment, perhaps a proper room, maybe even somebody paid to deal with the dull parts.”
 
-“It comes with obligations,” Marit said.
+“It comes with obligations that reproduce faster than equipment,” Marit said. “The money will buy a telephone, and then the telephone will ring in somebody’s room at two in the morning.”
 
-“Money can purchase obligation-removal equipment.”
+“We already have a telephone.”
 
-“It can purchase a telephone that rings.”
+“Yes. Mine.”
 
-“We already have one.”
-
-“Mine.”
-
-The telephone rang.
-
-Nobody answered it.
+The telephone rang. Nobody answered it.
 
 Eva arrived halfway through the argument, learned what the university wanted and said no before sitting down.
 
-“They are building the thing you wanted,” I said.
+“They are building the thing we wanted,” I said.
 
-“They are building a network.”
+“They are building a network,” Eva replied. “What we wanted was for people to connect machines because they chose to. The university now wants the same group to make several thousand students administratively legible.”
 
-“That is the thing.”
+“They need some way to know who is connected. Rooms change occupants.”
 
-“No. You wanted people to connect machines because they chose to. They want us to make people administratively legible.”
+“Then they need a list. That doesn’t mean this group has to become the list.”
 
-“They need some way to know who is connected.”
-
-“They have rooms.”
-
-“Rooms change occupants.”
-
-“So make a list.”
-
-“That is what they asked us to do.”
+“That is exactly what they asked us to do.”
 
 Eva took the bread knife from Koen, who was using it to open an envelope.
 
-“Then make another association.”
+“Then make another association,” Eva said. “Put the membership, complaints, rules and all the things you don’t want in this room into a structure built for them. Give it a chair, minutes, and a telephone it can own.”
 
 The room went quiet for less than a second.
 
 Marit turned toward her. “Only for the residence network?”
-
-“Membership, complaints, rules, all the things you don’t want here. Give them a chair and minutes and a telephone they can own.”
 
 Koen put down the envelope.
 
@@ -1291,29 +1187,21 @@ I liked writing them.
 
 In the next meeting, the university lawyer objected to the sentence stating that the association did not guarantee service.
 
-“Students will expect service,” he said.
+“Students will expect service,” he said. “If the association is presented as their representative, a disclaimer cannot be so broad that it appears to reject responsibility for the very thing that justifies its existence.”
 
-“Then they’ll call us when the network fails.”
+“Then they will call us when the network fails, and we will call the computing centre because we cannot repair it. That makes us a telephone with membership forms.”
 
-“Yes.”
-
-“And we call the computing centre.”
-
-“That is the intention.”
-
-“So we are a telephone with membership forms.”
-
-He began explaining why that was an unfair description. Marit kicked my shoe beneath the table, not hard enough to hurt, and took over.
+He began explaining why this was an unfair and legally incomplete description. Marit kicked my shoe beneath the table, not hard enough to hurt, and took over.
 
 She described what would happen when a corridor full of students lost its connection during an examination week. The lawyer listened to her and accepted wording only slightly different from mine.
 
 On the train back, I asked why.
 
-“You gave him a definition,” she said. “I gave him an angry corridor full of students.”
+“You gave him a definition,” she said. “He could argue with the definition because it had no people in it. I gave him an angry corridor full of students during examination week.”
 
 “The definition was accurate.”
 
-“It helped me explain the corridor.”
+“Yes. It helped me understand what the corridor was angry about.”
 
 The new association acquired a name, a bank account and, eventually, a small office the original group had never possessed. Marit became its first chair because everyone already treated her as the person who knew which problem belonged to whom. I helped write the charter and refused a board position before anyone offered me one.
 
@@ -1327,9 +1215,7 @@ Nobody suggested moving our table.
 
 # The wider net — 1994–1997
 
-The underground did not end. It lost its centre.
-
-After Koen’s warning and the new law, Thursday evenings continued, but fewer people arrived with fresh routes or passwords. Underworld remained. Crosslink faded as the residence network reached more rooms. What disappeared was the assumption that every interesting machine was part of one shared territory.
+The underground did not end so much as lose its centre. After Koen’s warning and the new law, Thursday evenings continued, but fewer people arrived with fresh routes or passwords. Underworld remained. Crosslink faded as the residence network reached more rooms. What disappeared was the assumption that every interesting machine was part of one shared territory.
 
 The change happened unevenly.
 
@@ -1339,9 +1225,7 @@ I continued entering systems for a while, but the work became solitary.
 
 Solitary trespass was less interesting. There was no room full of people waiting for the result, no Koen maintaining ten routes while I compared two pieces of code, no common channel where an unexpected prompt could become a joke before it became fear. The machines remained. The world around them had changed.
 
-At the same time, the Internet became easier to reach.
-
-Not easy. Easier.
+At the same time, the Internet became easier to reach—not easy yet, but easier in ways that accumulated quickly.
 
 The new residence network made the Internet ordinary inside student rooms long before it became ordinary elsewhere. Modems also became faster. Providers appeared. Mailing lists connected people who would never share a room. IRC channels remained open after the people in any one room had gone to sleep. Underworld acquired players from outside the campus. A question asked at night might receive an answer from another country before morning.
 
@@ -1385,35 +1269,25 @@ I was not imagining my own company. I was trying to protect the code from the or
 
 The job introduced a different kind of network. I met technical people at client organizations during demonstrations and instruction sessions. They knew me as the person who could explain why the platform behaved as it did. Salespeople introduced me as chief architect before anyone had decided whether this was my title. The phrase made customers listen differently.
 
-At work I learned to speak in two layers.
-
-The first described what the system did.
-
-The second reassured people that the system would continue doing it after they had spent money.
+At work I learned that technical conversations often had two layers. One described what the system did; the other reassured people that it would continue doing it after they had spent money.
 
 I was better at the first. Another colleague, older and more socially fluent, handled the second whenever he could. He could tell when a client’s technical question was actually a question about risk, status or whether they would look foolish in front of their manager. I answered the technical words. He answered the question.
 
 After demonstrations he sometimes explained what had happened.
 
-“They were not asking whether the template supports three columns,” he said once on the train home.
+“They were not really asking whether the template supports three columns,” he said once on the train home. “The communications manager kept returning to it because she wanted to know whether her department could change the site without asking IT for permission every time.”
 
-“They asked exactly that.”
+“They asked exactly about columns.”
 
-“They were asking whether their communications department can change the site without calling IT.”
+“Yes, because columns were the example they had. They assumed you would hear the question behind it.”
 
-“That is a different question.”
+“Why would they assume that instead of asking the other question?”
 
-“Yes.”
-
-“Why didn’t they ask it?”
-
-“They thought they did.”
-
-I watched dark fields pass outside the window. The glass reflected our compartment over them.
+He thought about this while dark fields passed outside the window, our compartment reflected over them. “Because from their side they did ask it. They gave you the situation and expected you to recognize the risk.”
 
 “Did I answer them?”
 
-“Eventually.”
+“Eventually. You answered every technical version of the question until one of them happened to contain the answer they needed.”
 
 This was one of the first times I understood that a person could be technically honest and still fail to communicate what another person needed. I did not yet conclude that the problem could be solved. I was only irritated that questions arrived disguised.
 
@@ -1470,7 +1344,7 @@ Marit saw me and pointed toward a trailer.
 
 This was how authority emerged at hacker events: not through appointment, but through proximity to an unanswered question.
 
-I found the site plan inside the trailer under a box of badges. It showed neat rows of tents and straight paths. Outside, the first volunteers had already placed two structures in locations that contradicted it. A delivery truck stood where the main route should be. The ground near the intended network tent was softer than anyone had expected.
+I found the site plan inside the trailer under a stack of volunteer lists. It showed neat rows of tents and straight paths. Outside, the first volunteers had already placed two structures in locations that contradicted it. A delivery truck stood where the main route should be. The ground near the intended network tent was softer than anyone had expected.
 
 I was holding the plan in the field when a woman carrying a clipboard asked whether I knew when registration would have power.
 
@@ -1490,7 +1364,7 @@ She looked at the plan, then at the field.
 
 Her name was Renske. She had arrived with people working on the information desk, volunteer coordination and transport from Almere. She did not know enough about networks to distinguish a router from a cable drum, and knew exactly how many people were waiting for a decision before they could begin their own work.
 
-“Registration needs one terminal, one printer and light,” she said. “The terminal needs the network. The printer apparently needs a computer but nobody brought the cable. The people putting up the information tent need to know whether they can move it three metres. The toilets need to move twenty metres unless we want the queue for badges to pass through them.”
+“Registration needs one terminal, one printer and light,” she said. “The terminal needs the network. The printer apparently needs a computer but nobody brought the cable. The people putting up the information tent need to know whether they can move it three metres. The toilets need to move twenty metres unless we want everyone arriving at the camp to queue through them.”
 
 “The toilets are not network.”
 
@@ -1548,49 +1422,43 @@ The site filled gradually. Vans arrived from Germany, Belgium, Britain, France a
 
 “Pvos?”
 
-I turned.
-
-The man pointing at me was taller than his writing style.
+I turned. The man pointing at me was taller than his writing style.
 
 “Spook?”
 
-“You have hair.”
+“You have hair,” he said, then looked annoyed at the sentence. “Obviously you have hair. I just never put any on the text.”
 
 “So do you.”
 
-“Not in my mental image.”
+“Yes, but I knew that.”
 
 We shook hands, then stood without anything else to do. Online, we could speak while looking somewhere else. In the field, eye contact became another protocol neither of us had implemented.
 
 Renske appeared carrying a roll of tape.
 
-“Pieter, registration printer. It prints one badge and then stops.”
+“Pieter, registration printer. It prints one site map and then stops.”
 
 “Why me?”
 
 “Because you are standing still.”
 
-The printer problem was not a printer problem. The badge software wrote temporary files to a disk partition already filled with old photographs. Spook found the full disk. I found the files. Renske found the person who knew which photographs had to be kept.
+The printer problem was not a printer problem. A failed job remained in the spool and produced another temporary file each time someone tried again. Spook found the spool directory. I found why it was not being cleared. Renske found the volunteer who knew which version of the map was current.
 
-When the first badge emerged, three people cheered. It was only a rectangle of card with a grainy digital photograph, but it meant the camp could admit people it had not yet received.
+When the next map emerged, three people cheered. It showed little more than fields, paths and broad camping areas, but without it registration had been pointing into the distance and saying *somewhere over there*.
 
 By midnight, registration had light, the network tent had power, and the first router could see a line beyond the field. The toilets were still in the wrong place, but in a different and less catastrophic way.
 
 Renske sat on a folded tarpaulin and ate bread from a paper bag. I sat beside her because all other horizontal surfaces held equipment.
 
-“You work like this normally?” she asked.
-
-“Like what?”
-
-“As if every problem is waiting to reveal the smaller problem hidden inside it.”
+“Do you work like this normally?” she asked. “As if every problem is waiting to reveal a smaller problem hidden inside it?”
 
 “That is usually where the solution is.”
 
-“Sometimes the smaller problem is that forty people have not eaten.”
+“Sometimes the smaller problem is that the people solving everything else have forgotten to eat. I asked forty of them.”
 
-“Did forty people not eat?”
+“Forty people had not eaten?”
 
-“Thirty-seven. Three lied.”
+“Thirty-seven. Three claimed that beer counted.”
 
 She handed me half the bread.
 
@@ -1606,7 +1474,7 @@ By Friday afternoon, the field contained more computers than the university depa
 
 People arrived carrying desktop cases in towels, monitors strapped into car seats, coils of cable, tents they had never assembled, crates of club-mate and equipment whose value was expressed entirely through stories. The road into the campsite narrowed until cars queued among trees. Volunteers directed them into parking areas that had existed only on the latest revision of the map.
 
-Registration printed badges continuously. The network tent distributed painted pegs. The radio station broadcast instructions, music and accusations. Someone erected a fake gravestone for Bill Gates near the entrance. Someone else placed flowers beside it.
+Registration handed out site maps and schedules faster than the printer could replace them. The network tent distributed painted pegs. The radio station broadcast instructions, music and accusations. Someone erected a fake gravestone for Bill Gates near the entrance. Someone else placed flowers beside it.
 
 The field became dense with names.
 
@@ -1660,37 +1528,25 @@ For the next two days I crossed the camp carrying a plastic bucket half full of 
 
 Renske found me beside the radio tent, rewrapping the towel.
 
-“You know there are people here whose assigned role is medical?”
+“You know there are people here whose assigned role is medical?” Renske asked.
 
-“I spoke to them.”
+“I spoke to them. They provided the towel.”
 
-“And?”
+“They also told you to keep walking on it?”
 
-“They provided the towel.”
+“No. There are three network faults.”
 
-“You are limping.”
+“There will still be three network faults if you sit down for half an hour. If your leg falls off, there will be three faults and a much more interesting problem.”
 
-“Yes.”
-
-“You could stop walking.”
-
-“There are three network faults.”
-
-“There will still be three if your leg falls off.”
-
-“There might be four.”
+“There might be four by then.”
 
 She crouched and inspected the pen line. The redness had not crossed it.
 
-“Fine,” she said. “But you’re eating with us at seven.”
+“Fine,” she said. “But you’re eating with us at seven. I don’t care which fault you’re in the middle of.”
 
-“Who is us?”
+“Who is *us*?”
 
-“People who eat.”
-
-“I may be working.”
-
-“That was not a scheduling question.”
+“The people I can still persuade to sit down. You may call it a maintenance window if that helps.”
 
 She left before I could answer.
 
@@ -1750,11 +1606,11 @@ There was no chair left.
 
 Renske moved her bag from one.
 
-“You’re late.”
+“You’re late,” Renske said as she moved her bag from the chair.
 
 “The network failed.”
 
-“We noticed.”
+“We noticed. Half the table has been listening to people explain why their part was the important part.”
 
 I sat.
 
@@ -1784,15 +1640,15 @@ I found him outside a tent where someone was demonstrating a payphone modificati
 
 Spook raised his bottle. “A tragic misunderstanding.”
 
-Koen looked older than he had on Thursdays. Not much older. Enough that I could see work, rent and decisions in the way he watched the demonstration without moving closer.
+Away from the old Thursday table, Koen looked older. Not much older. Enough that I could see work, rent and decisions in the way he watched the demonstration without moving closer.
 
 “How is the leg?” he asked.
 
 “Functional.”
 
-“You are carrying a bucket.”
+“You’re carrying a bucket everywhere, Pieter. That isn’t normally evidence of a functioning leg.”
 
-“Also functional.”
+“The bucket is also functional.”
 
 He introduced me to the others by handle. One ran an Internet provider in London. One maintained systems for a German university. One had come from Budapest with a computer held together by tape. They had all known Koen online before I knew him in person.
 
@@ -1802,25 +1658,13 @@ A burst of pirate radio came from a speaker tied to a tree. The presenter announ
 
 Koen smiled.
 
-“Still miss it?” I asked.
+“Do you still miss the old work?” I asked.
 
-“This?”
+Koen watched Spook explain something to the university administrator from Germany. “I miss how simple it felt to believe that everybody who told us no was less interesting than we were. We could turn every refusal into proof that we understood more than they did.”
 
-“The old work.”
+The answer irritated me because it was not an answer I could argue with. “You were good at it.”
 
-He watched Spook explain something to the university administrator from Germany.
-
-“I miss being certain the people who said no were less interesting than us.”
-
-The answer irritated me because it was not an answer I could argue with.
-
-“You were good at it.”
-
-“I am still good at it.”
-
-“That isn’t the same.”
-
-“No,” he said. “It isn’t.”
+“I’m still good at it. I just no longer think that settles the argument.”
 
 Someone called his handle from across the path. He raised a hand and went to join them.
 
@@ -1856,17 +1700,15 @@ On the way back, Renske said, “You enjoyed that.”
 
 “The cable reached.”
 
-“That is not what I meant.”
+She looked at me. “Yes, Pieter. The cable reached.”
 
-I knew this. I also knew she would not accept a technical description in place of the answer.
+We walked several metres before I tried again. “He had a problem and we solved it. He can sleep somewhere now.”
 
-“He had a problem,” I said. “We solved it.”
-
-“You made room.”
+“You made room for him.”
 
 “We moved a table.”
 
-“Sometimes that is how room is made.”
+“That is often what making room looks like before somebody turns it into a principle.”
 
 We stopped near the lake. The camp noise reached us as separate layers: bass, radio speech, laughter, generators, someone hammering metal long after hammering metal could be useful.
 
@@ -1880,31 +1722,21 @@ Renske sat on the grass. I lowered myself beside her with my leg straight.
 
 She considered the question instead of producing the quick answer I expected.
 
-“Friends,” she said. “Politics. Curiosity. I helped at a media centre last year and half the interesting people knew half the interesting people here. Also, most public discussions about the Internet are conducted by people who have never watched anyone use it.”
+“Friends, mostly. Politics and curiosity as well.” She pulled grass apart between her fingers. “I helped at a media centre last year, and every interesting person there seemed to know somebody interesting who was coming here. Also, most public discussions about the Internet are conducted by people who have never watched anyone use it for anything except sending a memo.”
 
 “Use it for what?”
 
-“Exactly.”
-
-She pulled grass apart between her fingers.
+She laughed. “Exactly. That is already a better question.”
 
 “My mother thinks this is a computer fair. My father thinks it is a criminal conspiracy. They are both disappointed that the tents are ordinary.”
 
 “What do you think?”
 
-“I think it is a village where everybody insists they are only responsible for the interesting infrastructure.”
+“I think it is a village where everybody insists they are only responsible for the interesting infrastructure,” she said. “People want to build radios and networks and arguments about freedom. Nobody arrives wanting to move toilets or count who has eaten.”
 
-“That is unfair.”
+“That is unfair. Registration is infrastructure.”
 
-“Yes.”
-
-“Registration is infrastructure.”
-
-“So are toilets.”
-
-“You are still upset about the toilets.”
-
-“I will be upset about sanitation until the revolution develops intestines.”
+“So are toilets, and I will remain upset about sanitation until the revolution develops intestines.”
 
 I laughed. The movement hurt my knee.
 
@@ -1912,29 +1744,25 @@ She looked at me, surprised and pleased, as if laughter were a thing she had rep
 
 We sat without speaking. Silence with another person usually accumulated pressure until I had to fill it or leave. This silence did not. The camp existed behind us. The dark water existed in front. Renske was not waiting for me to perform.
 
-Then she said, “You’re doing it again.”
+After a while she said, “You have gone away again.”
 
-“What?”
+“I’m sitting here.”
 
-“Leaving without moving.”
+“I know. You do it without moving. You become very still when you stop knowing what kind of conversation you are in.”
 
-I turned toward her.
+I turned toward her. “I know which conversation.”
 
-“You go very still when you stop knowing which conversation you’re in.”
-
-“I know which conversation.”
-
-“Which?”
+“Then tell me.”
 
 I reviewed the last several minutes. The explicit subject had been the camp. The implicit subject might have been why she was sitting beside me rather than working. There were other possibilities.
 
 “I don’t know,” I said.
 
-“Good.”
+“That is better.”
 
-“Why is that good?”
+“Better than what?”
 
-“Because you didn’t invent an answer.”
+“Than choosing the safest answer and pretending it was the one you meant.”
 
 A cheer rose from the field. The radio announced that the external connection had reached a new speed. Somewhere, a machine began playing a melody through its internal speaker.
 
@@ -1979,15 +1807,15 @@ The loudest defenders of decentralized responsibility had already left for the n
 
 I helped lift the canvas with a pole. Cold water poured down the far side and flooded someone’s boots.
 
-“This is your entire argument,” Renske said.
+“This is your entire argument,” Renske said while we pushed upward.
 
 “What is?”
 
-“The roof works because five people are currently holding it.”
+“The roof works because five people noticed it was failing and are holding it up. It’s decentralized, voluntary and currently pouring water into my sleeve.”
 
-“That does not refute publication.”
+“That doesn’t refute publication.”
 
-“I am not refuting publication. I am asking you to keep holding the roof.”
+“I’m not trying to refute publication. I’m trying to keep you holding the roof until the water is off it.”
 
 The storm passed. Tents leaked. The external connection survived. Several private systems did not. People moved equipment, shared dry space and argued over whose extension leads had caused which failures.
 
@@ -2013,7 +1841,7 @@ Sunday morning began with a queue for coffee and a dispute about whether coffee 
 
 The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
 
-I joined the queue with the bucket. A man behind me recognized the handle on my badge and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee.
+I joined the queue with the bucket. Someone farther back called me Pvos. A man behind me heard the name and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee.
 
 At the front of the queue, he noticed my knee.
 
@@ -2081,9 +1909,9 @@ I wanted to say that availability had to come first. Once the capability existed
 
 Then I thought of the Danish participant arriving without a tent, of the Prague woman receiving a message whose meaning we could not know, of coloured pegs explaining network state because software could not.
 
-“First it has to be possible,” I said. “Then it has to be usable.”
+“First it has to be possible,” I said. “You can’t make an unavailable capability easy to use. Once it exists outside the restriction, people can work on the second problem.”
 
-“And who does the second part?” the journalist asked.
+“And who is responsible for doing that second part?” the journalist asked.
 
 Nobody answered immediately.
 
@@ -2092,19 +1920,15 @@ The compilation error appeared before we had to.
 
 Eva stood beside me with her arms folded.
 
-“You like this,” she said.
-
-“Yes.”
-
-“Because the law distinguished paper from information.”
+“You like this,” Eva said. “Not only the software. You like that the law tried to distinguish paper from information and people found a route around it.”
 
 “Because the distinction failed.”
 
-“It did not fail. People performed a great deal of work to route around it.”
+“It did not fail by itself. People scanned every page, corrected errors, rebuilt the program and agreed to host it. Calling that a system failure makes the work disappear.”
 
-“That is how systems fail.”
+“That is how systems fail: enough people make the rule impossible to enforce.”
 
-“No. That is how systems are defeated. The difference is agency.”
+“No. That is how systems are defeated. The difference is that somebody acted.”
 
 On the table, the compilation stopped with an error.
 
@@ -2112,25 +1936,19 @@ The audience laughed. Three people leaned toward the screen. Someone called out 
 
 Renske appeared at the edge of the crowd carrying a stack of revised programmes. She handed them to a volunteer, then saw me and made her way over.
 
-“What are they releasing?” she asked.
+“What are they releasing?” Renske asked.
 
-“Encryption software.”
+“Encryption software reconstructed from the printed source.”
 
 “We already have encryption software.”
 
-“This version can be legally developed outside the United States.”
+“This version can be developed legally outside the United States because the source crossed the border as books.”
 
-“Because it was printed?”
+She looked toward the stack. “So printing it made it legal?”
 
-“Yes.”
+“Printing made the export legal. Scanning it turned the same information back into software.”
 
-She looked toward the books.
-
-“Does printing it make it legal?”
-
-“Printing made exporting it legal. Scanning made it software again.”
-
-“And now?”
+“And now what happens?”
 
 “Now it is everywhere.”
 
@@ -2138,9 +1956,9 @@ It was not literally everywhere. It existed on a table, on several servers, and 
 
 Renske turned to me.
 
-“You say *everywhere* when you mean *difficult to stop*.”
+“You keep saying *everywhere* when you mean *on enough machines that it will be difficult to stop*.”
 
-“In this case the difference is temporary.”
+“In this case I think the difference is temporary.”
 
 The build completed.
 
@@ -2170,23 +1988,23 @@ Koen examined the books.
 
 One of the volunteers asked us to move because the next talk needed the table. The source books were stacked into boxes. The laptops remained. People left carrying disks and addresses.
 
-Outside, camp infrastructure had already begun to contract. Participants with long journeys were taking down tents. Cars moved carefully between pedestrians. The clotheslines in the network tent had gaps where pegs had been returned.
+Outside, camp infrastructure had already begun to contract. Participants with long journeys were taking down tents. Cars moved carefully between pedestrians.
 
 I went there to help.
 
-Each returned peg meant a machine had disconnected. Joris clipped them back in numerical order by colour. Several were missing. One had been painted black. Another came back attached to a handwritten note apologizing for a duplicate address and blaming an operating system.
+In the network tent, the clotheslines had begun to empty without anyone managing the process. Some participants returned their pegs. Others left them clipped to cables, dropped them under tables or carried them home without noticing.
 
-“Do we chase the missing leases?” I asked.
+Joris pulled down one of the lines. The remaining pegs slid together in his hand.
 
-“International collection agency,” Joris said. “Very severe.”
+“Are we keeping those?” I asked.
 
-He dropped another peg into a box.
+“They’re clothes-pegs.”
 
-The physical repository made the ending visible. Blue subnet first, then red, then yellow. What had looked like a city-wide allocation system became a box of clothes-pegs again.
+He dropped them into a box containing tape, loose connectors and things nobody wanted to identify.
 
-The PGP source did the opposite. It had begun as boxes of paper and was becoming less physical every minute.
+The allocation system did not need an archive. Once the machines had left, the numbers stopped meaning anything.
 
-I carried that contrast with me, though not in those words. At the time I only knew that one thing was leaving the field and another could no longer be made to leave the world.
+The PGP source was moving in the opposite direction. It had begun as boxes of paper and was becoming harder to locate in any one place.
 
 Renske found me by the clotheslines.
 
@@ -2202,7 +2020,7 @@ Renske found me by the clotheslines.
 
 We carried boxes.
 
-The information tent contained lost property, unused badges, paper maps, volunteer lists, two broken radios and a collection of messages for people known only by handles. Renske sorted them into categories that existed only long enough to empty the tent.
+The information tent contained lost property, outdated site maps, paper schedules, volunteer lists, two broken radios and a collection of messages for people known only by handles. Renske sorted them into categories that existed only long enough to empty the tent.
 
 A wallet went to registration. A jacket went to the radio announcement pile. A note for an American cryptographer went to someone who knew which tent he had slept in. A child’s red boot sat alone on the table.
 
@@ -2242,7 +2060,7 @@ The question came out more directly than I had intended. Renske stopped sorting.
 
 “No.”
 
-She wrote a telephone number on the back of an unused badge and handed it to me.
+She wrote a telephone number on the back of an outdated site map and handed it to me.
 
 “Call when nothing happens,” she said.
 
@@ -2284,17 +2102,11 @@ Marit stood in the network tent with a clipboard, reading numbers from equipment
 
 “Then put it in the not-stolen van.”
 
-Joris took down the final clothesline of pegs. He ran them through his hands, checking numbers, then poured them into a cardboard box.
+Joris took down the final clothesline. Several pegs fell onto the ground. He picked up the nearest ones and left another in the grass when someone called for help with a switch.
 
-“We lost twenty-three addresses,” he said.
+No one counted them.
 
-“Can we reuse the rest?” I asked.
-
-“At the next camp.”
-
-“When is that?”
-
-He shrugged. “When everyone forgets how much work this was.”
+A peg that had represented a unique address all weekend was now only a small piece of painted wood. One snapped beneath a boot as we carried the equipment outside.
 
 Spook was dismantling a rack with two Germans and an electrician. Koen had left during the night after promising to visit and refusing to specify when. Eva was somewhere near the talk tents helping pack borrowed chairs. Renske was already home or at work or sleeping on a train. The camp no longer gave me access to everyone’s location.
 
@@ -2356,9 +2168,7 @@ This pleased me. Speeches would have implied the event ended because someone dec
 
 The last structure standing was registration.
 
-Its printer had survived the camp. Renske’s revised maps, volunteer lists and handwritten corrections covered the table. I found one unused badge with my grainy photograph on it. The printer had misaligned the text so that **Pvos** crossed my chin.
-
-I put it in my pocket.
+Its printer had survived the camp. Renske’s revised maps, volunteer lists and handwritten corrections covered the table. The original site plan lay underneath them, its straight paths contradicted by nearly every note added later.
 
 Marit found me looking at the empty field.
 
@@ -2384,25 +2194,15 @@ Near the entrance, it passed beneath the fake gravestone for Bill Gates. The flo
 
 Marit lifted one side of the stone while I pulled the cable.
 
-“You know this is the point where you say something emotional,” she said.
+“You know this is the point where most people would say something emotional,” she said.
 
 “About Bill Gates?”
 
-“About HIP.”
+“About HIP. We have spent four days building and removing a small city, and all you have said is that the cable should have gone around the stone.”
 
-“It happened.”
+“It happened,” I said after a moment. “Most of it worked. Enough of it.”
 
-“That is true.”
-
-“It worked.”
-
-“Parts of it.”
-
-“Enough.”
-
-She lowered the gravestone.
-
-“Also true.”
+Marit lowered the gravestone. “There. I knew you had one.”
 
 We rolled the cable toward each other. The loop grew heavy between us.
 
@@ -2410,31 +2210,23 @@ We rolled the cable toward each other. The loop grew heavy between us.
 
 “Yes.”
 
-“You like it?”
+“Do you like it there?”
 
 “The work is interesting.”
 
-“That was not the question.”
+Marit continued rolling the cable without replying. The loop between us grew larger.
 
-People had begun asking me second questions more often. Perhaps I had become predictable.
-
-“I don’t know yet.”
+“I don’t know yet,” I said.
 
 “What do they build?”
 
-“Websites. A system for building them. The core is mine.”
+“Websites, and a system for building them. I designed the core.”
 
-“Yours?”
+She waited again.
 
-“I designed it.”
+“It is open source,” I added.
 
-“That is not the same.”
-
-“It is open source.”
-
-Marit smiled.
-
-“Better answer.”
+Marit smiled. “That sounds more like the part you care about.”
 
 We tied the cable and carried it to the communal pile.
 
@@ -2444,7 +2236,7 @@ For a while, the remaining volunteers stood with nothing obvious to do.
 
 Then people hugged, exchanged numbers they already had online, promised visits, discovered missing bags, and left.
 
-I walked toward the road with my backpack, the empty bucket and the unused badge in my pocket.
+I walked toward the road with my backpack, the empty bucket and Renske’s folded map in my pocket.
 
 The road had seemed narrow when thousands of people arrived. With the traffic gone, it looked unnecessarily wide.
 
@@ -2458,7 +2250,7 @@ The driver had placed the boot on the dashboard. Every time the bus turned, it s
 
 Nobody claimed it.
 
-I sat beside Eva. She slept before we reached the main road, head against the window, waking only when the bus crossed a bump large enough to threaten her teeth. Across the aisle, two Germans compared photographs taken with an early digital camera. Each image appeared slowly on its small screen. They had photographed tents, cables, signs, people asleep, the gravestone, the pegs, the storm and several objects nobody remembered seeing.
+I sat beside Eva. She slept before we reached the main road, head against the window, waking only when the bus crossed a bump large enough to threaten her teeth. Across the aisle, two Germans argued about whether either of them had photographed the storm. Their film would not be developed until later.
 
 At Almere station, the group separated according to tickets, destinations and how much equipment each person could carry without help.
 
@@ -2466,7 +2258,7 @@ Eva took a train west. Marit left in a van full of association equipment. Spook 
 
 The train was clean in a way that felt hostile. Seats remained in rows. Doors opened when expected. Nobody had taped a cable across anything.
 
-I took Renske’s number from my pocket. The ink had blurred where the badge had become damp. I could still read it.
+I took the folded site map from my pocket. The ink of Renske’s number had blurred where the paper had become damp. I could still read it.
 
 I put it back.
 
@@ -2478,25 +2270,23 @@ It was not wrong. It was too small.
 
 The man noticed me reading over the paper.
 
-“Were you there?” he asked.
+“Were you there?” he asked, folding the paper slightly so he could see me over it.
 
 “Yes.”
 
-“Hackers?”
+“With the hackers?”
 
-“Yes.”
+“I was one of them.”
 
-“What do they do?”
+He looked back at the photograph. “The article says a great deal about what they believe. What do they actually do there?”
 
-I considered the possible answers.
-
-“Mostly carry things,” I said.
+I considered the possible answers. “Mostly carry things,” I said.
 
 He laughed politely and returned to the article.
 
 At home, my room smelled closed. Books and clothes remained where I had left them. The bed was made because I had made it before leaving, an act of optimism unsupported by experience.
 
-I put the bucket in the shower. I unpacked damp clothes, cables that did not belong to me and the unused badge. My answering machine held two messages from work, one from Anke and none from Renske.
+I put the bucket in the shower. I unpacked damp clothes, cables that did not belong to me and the folded site map. My answering machine held two messages from work, one from Anke and none from Renske.
 
 I called Anke first.
 
@@ -2570,19 +2360,17 @@ The next morning I went back to work.
 
 The office occupied two rooms above a shop. A customer had reported that an image disappeared whenever an editor changed the page title. My colleague had left the printout on my keyboard with **WELCOME BACK, HACKER** written across it.
 
-I hung my wet coat over a chair and began tracing the fault through the platform. The code was familiar, bounded and mine to change. Around ten, the director asked whether HIP had produced anything useful.
+I hung my wet coat over a chair and began tracing the fault through the platform. The code was familiar, bounded and mine to change. Around ten, the director stopped beside my desk and asked whether HIP had produced anything useful for the company.
 
-“PGP 5.0i,” I said.
+“PGP,” I said.
 
-“Can we sell it?”
+“Can we sell it, support it, or use it in one of the sites?”
 
 “No.”
 
-“Then did you meet any clients?”
+“Did you at least meet anyone who might become a client?”
 
-I thought of the field, the storm, the pegs, the people whose handles now contained bodies.
-
-“Not exactly.”
+I thought of the field, the storm, the pegs, and the people whose handles now contained bodies. “Not exactly.”
 
 He returned to his office.
 

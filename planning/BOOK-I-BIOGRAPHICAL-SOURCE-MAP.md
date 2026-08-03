@@ -316,3 +316,23 @@ Fictionalization and safety rules:
 - use unnamed high-status systems rather than traceable government targets;
 - show the ethic accurately without treating it as consent or modern responsibility;
 - preserve the retrospective line that non-destruction genuinely looked responsible from inside the culture.
+
+
+## Source cluster P — HIP material culture and teardown
+
+**Provenance:** PERSONAL SOURCE / EVENT MEMORY
+
+Transferable truths:
+
+- official participant badges are not remembered and would import corporate-conference culture into the camp;
+- printers remain plausible and useful because maps, schedules, lists, corrections, and receipts circulated on paper;
+- digital cameras existed but were rare enough that they should appear only as a conspicuous new gadget, not ordinary group equipment;
+- peg-dhcp pegs were disposable clothes-pegs, not assets to inventory for a future camp years away;
+- at teardown, pegs lost their meaning with the network and could remain on cables, fall into grass, enter pockets, or be swept into miscellaneous boxes;
+- Pieter would say “PGP” in ordinary conversation rather than the exact version label.
+
+Fictionalization and use rules:
+
+- keep the badge-free, paper-heavy material culture unless documentary evidence gives a strong reason otherwise;
+- do not add a rare digital camera merely because it is historically possible; it must change texture, character, or theme;
+- preserve the contrast between disposable visible coordination and PGP source becoming increasingly distributed.

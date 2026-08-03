@@ -245,6 +245,11 @@ a practical example, abandoning the question, or answering around Pieter.
 The revised rent-committee and stolen-chip exchange in
 `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is the current early-era rhythm example.
 
+Do not turn this into a quota for longer speech. Berlin under pressure, IRC, MUD output, jokes, and urgent technical work can remain terse. The test is whether different people and situations have access to different rhythms, not whether every short line is expanded.
+
+The same rule applies to narration. Concision must not remove the ordinary temporal, comparative, or causal steps a reader still needs. A line such as “Koen looked older than he had on Thursdays” is too compressed for the early-era register because the intended comparison exists only in the author’s head. Prefer the explicit human relation: “Away from the old Thursday table, Koen looked older.”
+
+
 ### Music-aided and connected speech
 
 Pieter's own timing may become cleaner as he learns the music device. Fully connected late-era

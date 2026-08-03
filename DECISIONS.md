@@ -711,3 +711,40 @@ architecture without advertising its later importance.
 
 **Consequences:** Canterbury is no longer cut-first. Revise its transition or explanatory weight
 before considering removal.
+
+
+### 2026-08-03 — HIP material culture remains improvised and paper-based
+
+**Status:** PROVISIONAL SCENE BASELINE  
+**Decision:** Remove official participant badges and ordinary digital-camera use from the HIP'97 prose. Keep printers for practical paper outputs such as site maps, schedules, volunteer sheets, corrections, and possible receipts. Renske writes her telephone number on an outdated site map.
+
+**Reason:** Badge infrastructure imported corporate-conference culture, while digital photographs were presented as more ordinary than they would have felt in the author's circle. Historical possibility alone is not sufficient reason to place a gadget in the scene.
+
+**Consequences:** Identification remains social and handle-based. Undeveloped film preserves the period's delayed relation to photographs. Exact camera models may be researched later only if a device performs real narrative work.
+
+### 2026-08-03 — Peg-dhcp ends with the temporary network
+
+**Status:** PROVISIONAL SCENE DECISION  
+**Decision:** At HIP teardown, nobody counts, sorts, or saves the clothes-pegs for a future camp. They disappear into cables, pockets, grass, miscellaneous boxes, or rubbish and return to being ordinary painted wood.
+
+**Reason:** The pegs were cheap and the next camp was expected to be years away. Treating them as inventoried infrastructure was historically and culturally false.
+
+**Consequences:** Preserve the contrast with PGP: the visible allocation convention loses meaning when the temporary network disappears, while the source becomes harder to contain or locate in one place.
+
+### 2026-08-03 — Early-era compression rule applies to narration
+
+**Status:** CANON FORMAL GRADIENT  
+**Decision:** The anti-compression rule applies to narration as well as dialogue. Early prose may be concise, but it must retain the temporal, comparative, causal, and social links a reader needs.
+
+**Reason:** Elliptical lines such as “Koen looked older than he had on Thursdays” accidentally mimic the shared-context efficiency reserved for the connected era.
+
+**Consequences:** Audit early narration for elegant omissions whose intended relation is not immediately legible. Reserve conspicuously compressed precision for mediated or connected communication.
+
+### 2026-08-03 — Ananke handle remains a quiet long-range echo
+
+**Status:** PROVISIONAL MOTIF DECISION  
+**Decision:** Keep Ananke as an ordinary Underworld player handle in 1991. Do not explain the echo when the later entity receives the name unless the act of choosing it requires a brief recognition.
+
+**Reason:** The name's first appearance in Pieter's created text world is a useful long-range recurrence, but explicit explanation would reduce it to a planted clue.
+
+**Consequences:** Record the recurrence in notes; leave it available for careful readers.

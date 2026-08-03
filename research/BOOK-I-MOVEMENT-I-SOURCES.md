@@ -123,3 +123,14 @@ for the fictional community, not as universal claims about every early-1990s hac
   low-status behaviour demonstrating incompetence.
 - CERN was crowded, ordinary territory inside the community rather than a trophy. Systems that
   conferred real status were generally not named openly.
+
+
+### HIP material-culture corrections from author memory
+
+Treat these as primary-source event texture rather than independently verified universal facts:
+
+- The author does not remember official participant badges at HIP'97. The prose therefore removes badge printing and uses handles, introductions, lists, maps, schedules, and paper notices instead.
+- Printers remain plausible infrastructure because practical information still circulated on paper.
+- Digital cameras existed in 1997, but nobody in the author's immediate circle normally had one. The current prose omits the camera because it was not doing enough narrative work.
+- Peg-dhcp pegs were cheap disposable objects. They were not counted or retained for a future camp expected only years later.
+- In ordinary speech, a participant would say “PGP,” not “PGP 5.0i,” unless the exact version mattered technically.

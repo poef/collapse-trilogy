@@ -622,6 +622,10 @@ Early and ordinary middle-era dialogue must include ordinary communicative frict
 interrupt, explain, misread, arrive late, and use action in place of perfect verbal response.
 Pieter's silence is situational model-building, not a uniform trait.
 
+The same chronology governs narration. Early prose may be concise, but it must retain ordinary
+temporal, comparative, causal, and social links instead of assuming the shared context of the
+connected era.
+
 Pieter's dialogue may become cleaner as the music device improves timing. Fully connected
 late-era speech may omit premises because mediation and recall supply them. Conversations
 with unconnected people or where recall fails must recover slower, explicit human speech.

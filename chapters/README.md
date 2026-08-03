@@ -24,7 +24,7 @@ Before creating Movement I chapter files, read `drafting/BOOK-I-DRAFTING-CONTROL
 
 ## Current diagnostic prose
 
-- `book-i-test/BOOK-I-MOVEMENT-I-TEST.md` — current approximately 19,100-word Movement I diagnostic revision, from the two-line confession through return from HIP'97.
+- `book-i-test/BOOK-I-MOVEMENT-I-TEST.md` — current approximately 19,100-word third Movement I diagnostic revision, from the two-line confession through return from HIP'97.
 - `book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` — accepted author feedback, local inventions, source status, identification risks, and remaining review questions.
 
-Do not treat this directory as canonical manuscript prose. Author review and historical correction are in progress; Movement I must still complete structural, dialogue, continuity, and source/firewall reviews before Movement II begins.
+Do not treat this directory as canonical manuscript prose. The author has completed the full read, but this revised version still needs one clean confirmation read plus structural, continuity, and source/firewall checks before Movement II begins.

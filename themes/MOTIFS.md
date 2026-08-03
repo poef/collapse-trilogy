@@ -110,6 +110,10 @@ Forms:
 
 Do not repeat the maze as an explicit symbol too often. Its strongest recurrence is structural.
 
+## Name recurrence / Ananke
+
+Ananke first appears quietly as an ordinary player handle entering Underworld in 1991. The later entity may reuse the name, but the books should not explain the recurrence as a planted clue. At most, the act of choosing the later name may carry a brief hesitation or recognition. Leave the echo primarily to attentive readers.
+
 ## Seed / crystal / phase
 
 A small seed matters only when the surrounding system is ready to reorganize.

@@ -134,3 +134,8 @@ The books should contract gradually:
 Documentary material should progressively displace Pieter's authority. The epilogue finally reconstructs him from outside.
 
 This formal convergence should be felt even if most readers never diagram it.
+
+
+## Era-specific compression
+
+Early- and middle-era prose may be concise, but it should not depend on omitted shared context that the characters and reader do not yet possess. Preserve ordinary explanatory, temporal, and comparative links in both dialogue and narration. Reserve conspicuously clean, premise-rich compression for Pieter after the music device and for connected late-era communication. When recall fails or an unconnected person enters, restore the missing steps. Do not mechanically lengthen every exchange: medium, urgency, intimacy, fatigue, and character should determine rhythm.
