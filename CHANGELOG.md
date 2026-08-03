@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-08-03 — Book I Movement I diagnostic prose
+
+- Added `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, an approximately 18,000-word first prose test from the two-line confession through return from HIP'97.
+- Revised `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` after author review: Crosslink replaces early campus-Internet assumptions; the first boundary uses the caught-friend warning followed by the 1993 law; HIP includes peg-dhcp; the horsefly/bucket detail remains provisionally with an identification warning; HIP closes the movement by expanding community from local to geographically distributed.
+- Added the 1994–1997 “wider net” bridge and preserved the chronology in which Pieter begins work for the predecessor company during 1997 but has no idea of founding his own company.
+- Added `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` with local inventions, provenance, identification risks, and cold-read questions.
+- Added `research/BOOK-I-MOVEMENT-I-SOURCES.md` with Berlin, Dutch computer-crime law, HIP'97, peg-dhcp, and PGP 5.0i source notes and explicit historical cautions.
+- Updated drafting control, chapters navigation, status, and project index. Movement II remains blocked until the Movement I cold read, structural audit, and continuity/source review are complete.
+
+## 2026-08-03 — Book I Movement I prose brief
+
+- Added `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` as the reviewable construction plan for the 18,000–21,000-word Belonging movement.
+- Converted the opening and cards 1–12 into ten proposed reading units with word ranges, desires, obstacles, actions, irreversible turns, conceptual loads, motif use, withholding rules, research packets, and cut priorities.
+- Added compact provisional Movement I biographies for Pieter, Anke, Eva, Koen, and Renske without promoting test details or names to canon.
+- Admitted Canterbury as a short cut-first interlude, proposed a hybrid IRC-log form for the security chapter, and kept the exact first hacker rupture visibly unresolved pending biography and legal research.
+- Added a live chronology, relationship, object, promise, and invention ledger plus the narrow decisions required before Berlin research and prose begin.
+- Updated Book I navigation, drafting workflow, project status, chapter guidance, context, and repository index.
+
 ## 2026-08-03 — Early-company chronology and terminology rule
 
 - Corrected the Book I company chronology: Pieter begins work for the predecessor in 1997 and already has that job during HIP'97; he creates a one-person invoicing company in 1998; the predecessor fails and friends join the shared venture in 1999.

@@ -8,6 +8,10 @@ The test exists to discover whether the expanded Book I works as a lived novel a
 
 The eventual published prose remains the author's work. This test may contain useful scenes, structures, voices, and discoveries, but no sentence survives by inertia.
 
+The approved movement-level implementation beneath this control begins with `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. Where that brief proposes local scene content, its choices remain provisional and subordinate to this file.
+
+**Current execution state:** Movement I has a complete first diagnostic draft at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`. Its adjacent notes file records inventions, provenance, and identification risks. The draft is awaiting the three required reviews; Movement II is not yet authorized.
+
 ## 1. Authority and source order
 
 When drafting decisions conflict, use this order:
@@ -585,14 +589,15 @@ After assembling all five movements, test the novel without consulting the plann
 - Are Pieter's flaws and major moral choices clearly invented?
 - Have identifiable legal and security details been sufficiently transformed?
 
-## 19. Immediate next step after approval
+## 19. Immediate next step after Movement I brief
 
-After the author reviews and approves or revises this control document:
+After the author reviews and approves or revises `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`:
 
-1. prepare the detailed brief for **Movement I — Belonging**;
-2. create compact provisional biographies only for characters admitted to that movement;
-3. settle the Berlin and HIP research requirements needed for prose;
-4. decide whether Canterbury is a standalone scene, a later memory, or omitted from the first test;
-5. draft the opening page and Berlin movement only after the brief is reviewed.
+1. resolve the seven narrow decisions listed at the end of the brief;
+2. complete Berlin research Packet A and record the chosen route, objective, and physical resolution;
+3. update the Movement I ledger with the approved Berlin facts and any new invented details;
+4. draft only the two-line page and Berlin unit;
+5. perform a cold read, structural audit, and control update before drafting the call home or university material.
 
-Do not begin the full prose artifact merely because this control file exists. Its purpose is to make the first movement a bounded, testable construction.
+Do not treat approval of the movement brief as approval of all proposed test biography. Local cast and scene details remain provisional until prose and cold reading provide evidence.
+

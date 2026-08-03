@@ -93,6 +93,7 @@ Amsterdam Centraal is where the third ending begins or where it first becomes vi
 - `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — provisional chapter sequence.
 - `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` — source provenance and fiction firewall.
 - `drafting/BOOK-I-DRAFTING-CONTROL.md` — governing control for the movement-by-movement full-length diagnostic artifact.
+- `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` — detailed review brief for the opening through HIP'97.
 
 ## Optional biographical motifs
 

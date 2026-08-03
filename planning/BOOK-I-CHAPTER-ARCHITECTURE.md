@@ -8,6 +8,8 @@ Working target: **100,000–115,000 words**, likely **38–48 finished chapters*
 
 Source tags refer to `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`.
 
+The detailed implementation proposal for the opening and cards 1–12 is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. It may merge or stage cards for the diagnostic draft without changing their repository status.
+
 ## Opening page
 
 ### 0. The confession

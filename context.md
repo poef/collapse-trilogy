@@ -89,7 +89,7 @@ The project is translating the results of two compressed test novellas into guid
 
 The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
+The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` now supplies the reviewable 18,000–21,000-word construction plan for the opening through HIP'97, including compact cast state, research packets, withholding rules, and cut priorities. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
 ### Book II — The Prophecy Conspiracy
 
@@ -362,6 +362,7 @@ Read:
 - `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md`
 - `drafting/PROSE-AND-FORM.md`
 - `drafting/BOOK-I-DRAFTING-CONTROL.md` when constructing or reviewing the full-length Book I test
+- `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` when researching, drafting, or reviewing the opening through HIP'97
 - `chapters/README.md`
 - relevant continuity, character, timeline, and reader-promise files
 
