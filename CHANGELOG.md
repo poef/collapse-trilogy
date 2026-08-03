@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-08-03 — Completed artifact reading and book integration
+
+- Added `planning/TEST-READING-CONCLUSIONS-2026-08-03.md`: the large revisions worked; remaining work is concentrated in density, transitions, and several explicit structural corrections.
+- Book I now opens with the two-line confession alone on a page, cuts directly to Berlin, and ends at Amsterdam Centraal with the system’s genuine boon and structural exclusion visible together.
+- Gdańsk is fixed as Book II’s real political victory and false climax. Pieter stops ratification, then immediately learns that his characteristic intervention was encoded in a sealed forecast.
+- Added the concrete Gdańsk setup: ordinary useful deliberation, a humane but materially altered translation of an incompatible collective demand, and the personal-veto dilemma.
+- Moth now preserves discarded Janus states, making her Janus’s archivist and source of continuity and memory. Her custodial constraints create a third axis between current Janus and Pieter without resolving her personal mystery.
+- Janus’s doctrine now explicitly concerns a future collective intelligence selecting histories that produce it, while remaining belief rather than established ontology.
+- Book III now distinguishes necessary cosmological difficulty from lost local orientation and preserves transitions between failed explanatory models.
+- Connected dialogue deliberately omits premises carried through mediation; scenes with voluntary refusers and incompatible people expose the missing communicative work and its consequences.
+- Preserved the pre-test character autobiographies, offstage-life method, cognitive engines, and viewpoint rules as the repository baseline.
+
 ## 2026-08-02 — Emergent intelligence, horror gradient, mediated democracy, and future locations
 
 - Added `cosmology/EMERGENT-INTELLIGENCES.md`: the final danger is higher-order agency emerging from distinct, locally free humans rather than a conventional hivemind.

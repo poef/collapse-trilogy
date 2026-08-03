@@ -29,9 +29,11 @@ Book II needs four pressures operating together.
 
 Amsterdam Centraal begins a transitional phase rather than completing the third collapse. Connection has crossed a threshold but has not stabilized. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
 
-Pieter discovers at least one sealed forecast whose final event has not yet occurred. It predicts direction, role, or trigger rather than arbitrary exact detail. He has days or weeks, not years, before a protocol decision, coherence event, institutional settlement, or mass adoption closes important alternatives.
+The Common Deliberative Layer and its proposed ratification provide the political horizon. Ratification is initially weeks away, leaving space for the Janus investigation, Moth's archive, the 2006 forecast, Prague, the ledger, and provenance disputes. Near Gdańsk, a crisis or political manoeuvre abruptly brings the decision forward and starts the hard countdown.
 
-The exact clock remains to be designed in the clue ledger.
+Once the Gdańsk countdown begins, every scene must consume time, alter tactics, or raise the cost of failure. Do not interrupt it with unrelated historical excursions.
+
+The exact trigger, revised timetable, and sealed forecast wording remain to be designed in the clue ledger.
 
 ### Active opposition
 
@@ -66,7 +68,21 @@ Pieter believes the third collapse can still be redirected through sufficiently 
 
 The conspiracy is real. Its claimed source remains uncertain.
 
-Book II should contain a false or partial victory in which Pieter acts on a defensible theory, damages or accelerates something important, and discovers that Janus anticipated both the action and the interpretation of its failure.
+Gdańsk is the false climax. Pieter acts on a defensible theory and genuinely stops ratification. The political victory matters. Almost immediately, however, he discovers that his intervention—including the characteristic method by which he stopped Janus—was already encoded in a sealed forecast. His victory becomes an epistemic defeat and opens the deeper mystery rather than beginning a long denouement.
+
+## Gdańsk false climax and personal veto
+
+Before the confrontation, establish the stakes concretely:
+
+1. show the Common Deliberative Layer functioning usefully in ordinary life;
+2. show a person, movement, or incompatible collective demand being translated into something humane but materially different because the shared ontology cannot represent it;
+3. let Pieter recognize that ratification would constitutionalize that limitation.
+
+The personal-veto scene is the emotional anchor. It must hold the contradiction rather than resolve it: a non-refusable system is inhuman because it can absorb or override refusal, while a fully refusable system may fail to preserve the care, memory, coordination, and access people built it to provide.
+
+Pieter stops ratification. While the victory is still immediate, Moth's archive or the ledger reveals that his refusal and method were forecast. The mystery changes from “How do we stop Janus?” to “How could the pattern contain Pieter's free choice, and why did stopping Janus fulfil rather than defeat it?”
+
+The post-Gdańsk chapters pursue that question through Moth's archive, the 2006 forecast, Prague, provenance disputes, the ledger, and Janus's continuity.
 
 ## Early-era movement: belonging fractures
 
@@ -106,18 +122,26 @@ The consequences should be social, cognitive, relational, institutional, or medi
 
 ## Moth's role
 
-Moth is not simply the person who knows the answer. She is the keeper and arranger of the thread.
+Moth is not simply the person who knows the answer. She is the keeper and arranger of the thread, and she must form a visible third axis rather than reading only as Janus's lieutenant or Pieter's covert ally.
 
-She may:
+The central mechanism is explicit:
 
-- provide the first usable forecast;
-- choose which identities and archives Pieter encounters;
+> Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.
+
+She preserves discarded versions, contradictions, provenance, and sequence. Her loyalty may be to Janus as a continuing and internally contradictory entity rather than to its current programme. Reveal these constraints before revealing her ultimate motive.
+
+Before Gdańsk, give her actions taken without Pieter and not immediately useful to him. She may:
+
+- preserve a Janus state the current organization wants erased;
+- refuse Pieter a clean or weaponizable archive;
+- choose which identities and forecasts he encounters, while leaving contradictions intact;
+- obstruct Janus and Pieter when either tries to force an irreversible interpretation;
 - help him evade one faction while exposing him to another;
 - warn him against an action she believes the prophecy requires;
 - tell him truths she expects him to reject;
 - need the trickster to perform an action she cannot.
 
-Her presence should make Pieter feel observed at the level of character: the conspiracy seems to know not only what he will do, but what kind of refusal he cannot resist.
+Her presence should make Pieter feel observed at the level of character: the conspiracy seems to know not only what he will do, but what kind of refusal he cannot resist. The reader need not know whether her Gdańsk action is treason, custodianship, fulfilment, resistance, or some mixture, but it must not feel arbitrary.
 
 Do not use a central Moth viewpoint if it would require dishonest omission of decisive knowledge.
 
@@ -141,6 +165,16 @@ Each explains some evidence and fails on other evidence.
 Book II may contain discomfort, anticipation, and the fear that the conspiracy lacks a centre. It should not yet fully reveal human subsumption or higher-order minds. The reader should still experience the evidence primarily as a mystery about hidden coordination and future knowledge.
 
 See `structure/HORROR-GRADIENT.md` and `cosmology/EMERGENT-INTELLIGENCES.md`.
+
+## Janus doctrine: the future selector
+
+Introduce Janus's belief before it becomes plot-critical and state that the intelligence is **future**, not merely an emergent present collective:
+
+> Janus believed that a collective intelligence emerging in the future was selecting among possible histories for those that would bring about its own existence.
+
+Build the doctrine in stages. Forecasts first seem to favour sequences that increase later convergence. The direction survives changes in carriers, leaders, and institutions. Only then does Janus propose that the selecting intelligence does not yet exist, but histories that produce it are preferentially preserved.
+
+This is Janus's ontology, not a fact established by Book II. Pieter may still adopt the simpler apparent answer that present conspirators receive limited guidance from future descendants or allies.
 
 ## Apparent solution
 

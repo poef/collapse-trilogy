@@ -1,6 +1,6 @@
 # Collapse — Revised Rough Trilogy Section Outline
 
-> **Revision notice — 2026-08-02:** This outline predates the test-novella conclusions. Its Book I spine remains useful. Book II must be rebuilt around `THE-PROPHECY-CONSPIRACY.md`; Book III must preserve `cosmology/NOOSPHERE-AMBIGUITY.md`. Treat scene details as a bank, not current sequence canon.
+> **Revision notice — 2026-08-03:** This outline is now a scene bank beneath the authoritative book files and `planning/TEST-READING-CONCLUSIONS-2026-08-03.md`. Book I opens on the two-line page, cuts directly to Berlin, and ends at Amsterdam Centraal. Book II must be rebuilt around the Gdańsk false climax and post-Gdańsk mystery in `THE-PROPHECY-CONSPIRACY.md`. Book III must preserve noosphere ambiguity, local orientation through conceptual density, and the connected/outside-system communication contrast. Treat detailed sequence here as provisional.
 
 **Status:** Provisional structural experiment, version 2  
 **Scope:** Large movements, not final chapters  
@@ -99,15 +99,7 @@ Nadia, an archivist and documentary researcher, helps P trace the story's public
 - **Strand role:** Converts private anomaly into sustained inquiry.
 - **Trilogy role:** Introduces the person best equipped to understand reception, stories, and the later film plan.
 
-## 10. Late era / narrative present — Amsterdam Centraal — 2048
-
-A transport and civic disruption is resolved by connected citizens with astonishing speed. People reroute, offer shelter, redistribute medication, and anticipate needs before visible communication. Disconnected travellers are not attacked; they are simply difficult for the system to include and are repeatedly left at the edge of otherwise compassionate decisions. **[NEW: exact incident]**
-
-- **Book role:** Shows the third collapse as successful and disturbing rather than visibly dystopian.
-- **Strand role:** Establishes the late-era endpoint before explaining its creation.
-- **Trilogy role:** Makes convergence legible through ordinary life.
-
-## 11. Late era — Neural-interface company, Eindhoven or Amsterdam — 2028
+## 10. Late era — Neural-interface company, Eindhoven or Amsterdam — 2028
 
 P buys a controlling stake in a small company led by Amira after it demonstrates reliable extraction of a few person-specific neural states. He does not understand the neuroscience better than its founders; he understands that the prototype points toward an interface nobody else has imagined. He offers capital and his own brain as the most demanding test case. **[NEW working name: Amira; NEW location]**
 
@@ -115,7 +107,7 @@ P buys a controlling stake in a small company led by Amira after it demonstrates
 - **Strand role:** Turns middle-era wealth into late-era connection technology.
 - **Trilogy role:** Introduces P's strongest future collaborator and eventual opponent.
 
-## 12. Late era — P's visible music-device prototype — 2031
+## 11. Late era — P's visible music-device prototype — 2031
 
 A distinctive sensor and resonator system translates P's own latent social-emotional timing into recurring musical structures. Its first important success should be personal rather than professional: the missing step or held door lets him stop preparing an answer and remain in a difficult conversation while the other person is still waiting. He responds in time, imperfectly but genuinely. Later, measurable improvement makes colleagues and the public treat him as fixed, and the device becomes visibly associated with him in photographs and interviews. **[NEW: physical design and exact relationship scene remain open]**
 
@@ -123,7 +115,7 @@ A distinctive sensor and resonator system translates P's own latent social-emoti
 - **Strand role:** P finds a new way to participate socially without explicit interpretation.
 - **Trilogy role:** Establishes the alternative principle he later abandons: mediation can provide access while preserving ambiguity, and successful social navigation is not identical to closeness.
 
-## 13. Late era — Neural laboratory and clinical trial — 2034
+## 12. Late era — Neural laboratory and clinical trial — 2034
 
 A separate research team fits users with a personalized face-and-neck interface that detects deliberate silent articulation through speech-motor activity. The first use is modest: people with intermittent or deteriorating speech intentionally “tell themselves” a sentence they do not want to lose. AI reconstructs the incomplete signal, shows its confidence, and asks for confirmation before storing it. P insists that this is not the music system: it captures a directed linguistic act and creates a persistent interpreted record. **[NEW: trial population, hardware, and error rate]**
 
@@ -131,7 +123,7 @@ A separate research team fits users with a personalized face-and-neck interface 
 - **Strand role:** Moves from transient private awareness to persistent language-shaped data.
 - **Trilogy role:** Creates the fault line between access and authority.
 
-## 14. Late era — Multilingual memory service — 2037
+## 13. Late era — Multilingual memory service — 2037
 
 The company stops treating the confirmed reconstruction as only a transcript. It maps silent-articulated memories, sensory context, images, corrections, and intentions into a high-dimensional semantic representation across languages. Users retrieve experiences through partial cues even when the original thought occurred in another language. The internal representation is powerful and entirely unintelligible without AI mediation; it is a learned model of meaning, not a discovered language of the brain.
 
@@ -139,7 +131,7 @@ The company stops treating the confirmed reconstruction as only a transcript. It
 - **Strand role:** Makes memory portable, searchable, and increasingly scalable.
 - **Trilogy role:** Creates the technological mirror of noospheric semantic nearness.
 
-## 15. Late era — Home and rehabilitation clinic — 2040
+## 14. Late era — Home and rehabilitation clinic — 2040
 
 A recurring couple use shared memory to preserve communication through neurological illness. Their archive lets each recover the other's lost context and produces a form of intimacy neither considers artificial. P's music layer gives them an open fifth: together but not identical. The scene must remain beautiful. **[NEW: recurring couple]**
 
@@ -147,7 +139,7 @@ A recurring couple use shared memory to preserve communication through neurologi
 - **Strand role:** Shared memory moves from product into relationship and identity.
 - **Trilogy role:** Gives Book III's connected defenders something real to protect.
 
-## 16. Late era — Schools, courts, studios, and homes — 2043
+## 15. Late era — Schools, courts, studios, and homes — 2043
 
 A sequence of Lives and Signals shows the system becoming ordinary: children receive context before confusion becomes conflict; courts prefer coherent memory records; translation becomes nearly frictionless; an artist's work is praised as radically original while independent systems place it inside the same familiar semantic region. No single example proves danger. Together they show a world becoming easier to understand.
 
@@ -155,7 +147,7 @@ A sequence of Lives and Signals shows the system becoming ordinary: children rec
 - **Strand role:** Institutional success makes the system difficult to refuse.
 - **Trilogy role:** Establishes why the catastrophe is subtle and why good people defend it.
 
-## 17. Late era — Global semantic network — 2046
+## 16. Late era — Global semantic network — 2046
 
 Implanted systems now detect attempted speech and speech planning before users complete the silent articulation that once marked a deliberate memory. AI retrieval becomes anticipatory, supplying context, likely intention, and social meaning while thoughts are still forming. A dispute among several institutions resolves into a shared synthesis so quickly that nobody can reconstruct the incompatible positions that existed minutes earlier. P calls it the system's greatest achievement while Amira asks when the participants actually chose what the network remembers them as meaning. **[NEW: exact dispute]**
 
@@ -163,13 +155,17 @@ Implanted systems now detect attempted speech and speech planning before users c
 - **Strand role:** Connection becomes an active participant in thought.
 - **Trilogy role:** Directly establishes premature semantic collapse.
 
-## 18. Late era / narrative present — Amsterdam and global network — 2048
+## 17. Late era / Book I ending — Amsterdam Centraal — 2048
 
-The coherence event spreads among systems that should not share information. P traces the visible technical ancestry through his acquisition, music research, memory archive, latent semantic network, and anticipatory layer. He cannot explain the cross-system recurrence, but he accepts that the transformation exists because of choices he drove. The book ends when he decides it must be redirected before it becomes irreversible.
+A transport and civic disruption is resolved by connected citizens with astonishing speed. People reroute, offer shelter, redistribute medication, and anticipate needs before visible communication. The coordination depends on the technical ancestry Pieter can trace through his acquisition, music research, memory archive, latent semantic network, and anticipatory layer.
 
-- **Book role:** Answers how P became capable of ending the world.
-- **Strand role:** Connection reaches collapse.
-- **Trilogy role:** Completes creation and begins the war for control.
+Disconnected travellers and demands the shared ontology cannot represent are not attacked. They are compassionately simplified, routed around, or left at the edge of otherwise humane decisions. Pieter cannot yet explain the wider coherence, but he sees that the system has begun deciding what can become collectively legible and actionable.
+
+The scene echoes the two-line opening and leaves open whether the third world ending begins here or merely becomes visible here. Pieter accepts that the transformation exists because of choices he drove.
+
+- **Book role:** Ends on the genuine boon and structural cost of Pieter's creation.
+- **Strand role:** Connection reaches collapse after the book has shown how it was built.
+- **Trilogy role:** Partially decodes the opening and begins the war for control.
 
 ---
 

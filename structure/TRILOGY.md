@@ -6,7 +6,7 @@
 
 ### Book I — Creation / The Pattern-Maker
 
-A historical coming-of-age story with science-fiction bookends. Pieter finds belonging, discovers that he can perceive and influence patterns, emerges wealthy from the second collapse, acquires the neural company, develops the music and memory systems, and accepts responsibility for the third collapse.
+A historical coming-of-age story framed by the two-line 2048 confession and ending at Amsterdam Centraal. Pieter finds belonging, discovers that he can perceive and influence patterns, emerges wealthy from the second collapse, acquires the neural company, develops the music and memory systems, and sees their genuine civic boon become inseparable from structural exclusion.
 
 Reader experience:
 
@@ -14,7 +14,7 @@ Reader experience:
 
 ### Book II — The Prophecy Conspiracy
 
-A fair-play conspiracy mystery. Pieter and the reader investigate a real network whose eerily accurate forecasts appear to come from the future. The book supplies suspects, clues, failures, red herrings, and an apparent solution.
+A fair-play conspiracy mystery. Pieter and the reader investigate a real network whose eerily accurate forecasts appear to come from the future. At Gdańsk he genuinely stops ratification, then learns that his intervention was itself forecast. The political victory opens the deeper mystery of Moth’s archive, Janus continuity, and the apparent source beyond the present.
 
 Reader experience:
 
@@ -48,7 +48,7 @@ The noosphere is a working explanation, not a confirmed answer.
 
 - Geography and chronology begin broad and contract toward Amsterdam and 2048.
 - Documentary material increases as Pieter loses exclusive authority over the story.
-- Early dialogue is socially incomplete; late connected dialogue becomes unnaturally efficient.
+- Early dialogue is socially incomplete; late connected dialogue becomes unnaturally efficient, with omitted premises made visible when connected people speak to refusers or incompatible people.
 - Signals and Lives place unruly source material beside Pieter's increasingly standardized taxonomy.
 - The epilogue removes the narrative from Pieter's voice completely.
 

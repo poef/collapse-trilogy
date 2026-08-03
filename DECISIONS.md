@@ -429,7 +429,7 @@ recognition becomes possible.
 **Status:** CANON GUARDRAIL  
 **Decision:** *The Prophecy Conspiracy* must combine its fair-play intellectual mystery with a present clock, active anticipation by opponents, personal exposure, and consequences when Pieter acts on the wrong interpretation. His investigation may itself be a forecast event.  
 **Reason:** The test novella's mystery remains interesting even to a reader who knows the answer, but the archive investigation lacks drama when waiting has no cost.  
-**Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. At least one sealed forecast remains unresolved. Pieter reaches a defensible false or partial victory that harms or accelerates something important. The exact countdown and event remain provisional until the clue ledger is built.
+**Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. At least one sealed forecast remains unresolved. **Superseded in specificity on 2026-08-03:** the false victory is now Gdańsk, where Pieter genuinely stops ratification and immediately discovers that his intervention was forecast. The exact crisis trigger and forecast wording remain provisional until the clue ledger is built.
 
 ### 2026-08-02 — Moth as keeper of the thread
 
@@ -528,3 +528,60 @@ recognition becomes possible.
 **Decision:** Conway's Game of Life is the preferred Book I introduction to emergence. The glider supplies the image of a pattern moving while its individual components do not.
 
 **Reason:** It belongs naturally to Pieter's university and hacker world, is conceptually accessible, foreshadows Janus and higher-order intelligence, and supports Pieter's mistaken belief that knowing rules and leverage points gives control.
+
+## 2026-08-03 — Completed test-artifact reading
+
+**Status:** ACCEPTED DESIGN GUIDANCE  
+**Decision:** Treat the completed compressed artifact as confirmation that the large structural revisions work. Most remaining fixes are local; the main cross-book issue is conceptual density caused by compression. Preserve the pre-test character autobiographies, offstage lives, viewpoint rules, and cognitive engines as the fuller baseline.  
+**Reason:** The artifact now carries the intended structure and moral ambiguity, but sometimes moves through ideas faster than even an informed reader can rebuild their model.  
+**Consequences:** Expand transitions, aftermath, ordinary life, and failed explanations rather than repeating theses or adding indiscriminate plot. The artifact remains diagnostic rather than canonical prose.
+
+### 2026-08-03 — Book I opens on Berlin and ends at Amsterdam Centraal
+
+**Status:** CANON  
+**Decision:** Place the two fixed opening lines alone on a page, then cut directly to Berlin. End Book I at Amsterdam Centraal, where the connected system's extraordinary civic benefit and its exclusion of unrepresentable people or demands become visible together.  
+**Reason:** The opening works better as an unresolved promise. Amsterdam Centraal can provide the first partial decoding while ending the book on the real moral dilemma rather than an abstract warning.  
+**Consequences:** Remove the immediate 2048 crisis scene from between the confession and Berlin. Let the ending remain ambiguous about whether the third ending began there or only became visible there. Preserve the question of what humanity must give up to retain the system's genuine boon.
+
+### 2026-08-03 — Gdańsk is a real political victory and false climax
+
+**Status:** CANON STRUCTURAL DECISION  
+**Decision:** Pieter stops ratification at Gdańsk. Almost immediately, a sealed forecast or ledger mechanism reveals that his characteristic intervention was already encoded. The victory remains politically real while becoming an epistemic defeat.  
+**Reason:** Book II continues too long after Gdańsk for the scene to function as its true climax. The mystery requires an immediate deeper question rather than an extended denouement.  
+**Consequences:** The post-Gdańsk investigation asks how Pieter's free refusal could be forecast and why stopping Janus fulfilled the pattern. It follows Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity. Ratification is initially weeks away; a late crisis brings it forward, and every scene after the countdown starts must consume time, change tactics, or raise failure cost.
+
+### 2026-08-03 — Gdańsk personal veto carries both losses
+
+**Status:** CANON SCENE FUNCTION  
+**Decision:** Establish Gdańsk's stakes through ordinary successful use of the Common Deliberative Layer, followed by a concrete collective demand that the shared ontology translates into a humane but materially different substitute. The personal-veto scene must show both the inhumanity of a non-refusable system and the human cost of making essential coordination fully refusable.  
+**Reason:** The scene is powerful because it demonstrates what the system is doing and what is lost without it. Abstract political or ontological exposition alone arrives too late and cannot carry the dilemma.  
+**Consequences:** Pieter recognizes that ratification would constitutionalize the system's current representational limits. Neither side can be reduced to villainy or technological naïveté.
+
+### 2026-08-03 — Moth gives Janus memory
+
+**Status:** CANON CHARACTER FUNCTION; MOTIVE REMAINS OPEN  
+**Decision:** Moth preserves discarded Janus states, contradictions, provenance, and order. “Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.” Her visible constraints form a third axis between Janus's current programme and Pieter's intervention.  
+**Reason:** In a two-sided Janus–Pieter frame, her help otherwise reads as unexplained betrayal. A consistent custodial project makes her actions legible without solving her personal mystery.  
+**Consequences:** Give Moth earlier actions that are not responses to Pieter and not immediately useful to him. She may resist present Janus while remaining loyal to Janus as a continuous contradictory entity. Preserve viewpoint fairness and leave the personal origin and endpoint of that loyalty unresolved.
+
+### 2026-08-03 — Janus believes in a future selector
+
+**Status:** CANON DOCTRINE; ONTOLOGY UNCONFIRMED  
+**Decision:** State explicitly that Janus believes a collective intelligence emerging in the future selects histories that bring about its own existence. Introduce the belief gradually through convergence-favouring forecasts and continuity across changing carriers before naming the doctrine.  
+**Reason:** “Emergent collective intelligence” alone can be misread as a present system, while the future direction is central to Book II's apparent explanation and Book III's reversal.  
+**Consequences:** Distinguish Janus's strong doctrine from Pieter's simpler apparent conclusion that information originates beyond the present. Book III removes the completed future sender without erasing the future-shaped pattern.
+
+### 2026-08-03 — Book III preserves missing conversation
+
+**Status:** CANON FORMAL EFFECT  
+**Decision:** Preserve connected conversations whose spoken lines omit premises and context carried by mediation. The reader should first suspect missing text and then understand that the omission is intentional. Add explicit contrast through voluntary refusers and incompatible people, forcing connected characters to recover explanations they have forgotten.  
+**Reason:** The artifact communicates the transformed social world with exceptional efficiency, but without contrast the reader may recognize the effect without fully grasping what has changed or been lost.  
+**Consequences:** Do not fill connected dialogue with restored exposition. Put expansion around it through cross-boundary conversations, social failure, resentment, damaged trust, and practical consequences.
+
+### 2026-08-03 — Book III may lack a map but not local footing
+
+**Status:** CANON DRAFTING RULE  
+**Decision:** Preserve Book III's conceptual difficulty and unresolved cosmology while making each transition locally clear: what failed, why the next inquiry follows, what Pieter does, and what it costs.  
+**Reason:** The rabbit-hole experience is essential, but even the author needed mental gymnastics to follow some compressed transitions. First-time readers would lose the chain rather than experience productive disorientation.  
+**Consequences:** Let explanatory frameworks remain useful long enough for their failure to register. Expand transitions and consequences instead of repeating polished summaries.
+

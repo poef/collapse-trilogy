@@ -57,7 +57,9 @@ Every opened boundary should free something and expose something.
 
 ## Opening mode
 
-After the two-line frame, use `* * *` before the immediate 2048 crisis. Use another hard break and place/date heading when entering Berlin:
+Place the two-line confession alone on its own page, then cut directly to the place/date heading **Berlin — 9 November 1989**. Do not insert an immediate 2048 crisis scene between them.
+
+In Berlin:
 
 - stay immediate;
 - prefer perception and bodily reaction over composed description;
@@ -65,6 +67,8 @@ After the two-line frame, use `* * *` before the immediate 2048 crisis. Use anot
 - keep the physical objective legible;
 - use only knowledge and vocabulary available to the seventeen-year-old;
 - defer retrospective interpretation until the opening movement concludes.
+
+Book I returns to 2048 only as the late strand catches up, culminating at Amsterdam Centraal.
 
 ## Narrator knowledge rule
 

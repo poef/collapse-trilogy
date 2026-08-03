@@ -6,7 +6,16 @@ How did P become capable of causing the third world ending?
 
 ## Arc
 
-P's ability to see direction inside unstable detail gives him belonging, technical power, wealth, and eventually a way to connect to other people. The late-era technology that begins as a personal aid grows into a universal semantic infrastructure. P ends the book recognizing that his greatest success has initiated a transformation he considers potentially catastrophic.
+P's ability to see direction inside unstable detail gives him belonging, technical power, wealth, and eventually a way to connect to other people. The late-era technology that begins as a personal aid grows into a universal semantic infrastructure. P ends the book at Amsterdam Centraal, recognizing that his greatest success has initiated—or first made visible—a transformation he considers potentially catastrophic.
+
+## Opening frame
+
+The fixed two-line confession appears alone on its own page:
+
+> This is the third time I’ve seen the world end.  
+> This time, it was because of me.
+
+A page turn or hard cut goes directly to **Berlin — 9 November 1989**. Do not insert an immediate 2048 crisis scene between the confession and Berlin. The loss of immediate explanatory clarity is intentional: the lines remain a promise and a question until the book's ending begins to decode them.
 
 ## Early-era movement: belonging found
 
@@ -41,9 +50,15 @@ P's ability to see direction inside unstable detail gives him belonging, technic
 - AI enters the cognitive loop before unfinished thought fully forms.
 - The third collapse appears as extraordinarily successful coordination and narrowing possibility.
 
-## Ending
+## Ending — Amsterdam Centraal
 
-P can trace the transformation to systems descended from his decisions. He does not yet understand the noosphere or far-future attractor, but he accepts: “This time, it was because of me.”
+Book I ends with the Amsterdam Centraal disruption. Connected strangers coordinate with astonishing speed, reroute travellers, distribute care, anticipate needs, and solve a civic crisis without visible command. The scene must preserve the technology's beauty and practical value.
+
+At the same time, people and demands the shared semantic system cannot represent are compassionately simplified, routed around, or left at the edge of otherwise humane decisions. Pieter sees that the system has changed more than communication: it has begun deciding what can become collectively legible and actionable.
+
+The ending echoes the opening without fully decoding it. Amsterdam Centraal may be the start of the third world ending, or only the place where Pieter first sees that it has begun. He does not yet understand the noosphere or far-future attractor. He understands that the benefit is real, the cost may be structural, and the system descends from his decisions.
+
+The closing dilemma is not whether to destroy an obviously evil machine. It is what humanity would have to give up to retain what the machine has genuinely given it.
 
 ## Required texture
 

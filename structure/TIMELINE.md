@@ -114,8 +114,8 @@ Dates remain provisional unless marked canon.
 
 ### 2048 — third ending
 - **CANON:** P believes he caused the transformation.
-- **BOOK I END:** responsibility accepted.
-- **BOOK II:** attempts at control fail; a real prophecy conspiracy appears to receive knowledge from beyond the present.
+- **BOOK I END:** Amsterdam Centraal shows extraordinary connected coordination and structural exclusion together; responsibility is accepted.
+- **BOOK II:** Pieter stops ratification at Gdańsk, then discovers that his intervention was forecast; the deeper mystery appears to involve knowledge originating beyond the present.
 - **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
 - **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.

@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-02
+Last updated: 2026-08-03
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -80,7 +80,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Opening, narration, and the book
 
-- **CANON:** The novel opens with exactly the two lines about the third world ending. They form a separate frame, followed by `* * *` before the immediate 2048 crisis; a later hard break and place/date heading lead into Berlin.
+- **CANON:** The novel opens with exactly the two lines about the third world ending, alone on their own page. A page turn or hard cut leads directly to **Berlin — 9 November 1989**; no immediate 2048 crisis scene intervenes.
+- **CANON:** Book I ends at Amsterdam Centraal, where the connected system's genuine civic boon and structural exclusion become visible together. The scene echoes the opening while preserving whether this is the start of the third ending or merely the first place Pieter can see it.
 - **CANON:** The opening Berlin movement is fast, immediate, and close to stream-of-consciousness. Use controlled retrospective leakage sparingly rather than continuous memoir explanation.
 - **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
 - **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
@@ -89,6 +90,16 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The physical novel written in 2026 is itself a noospheric intervention needed in 2048.
 - **PROVISIONAL:** Pieter believes reading may strengthen the story-pattern enough to influence events; the trilogy never confirms the mechanism or outcome.
 - **PROVISIONAL:** A fictional writer in 2026 is one participant in the distributed authorship of the book.
+
+## Book II — Gdańsk, Janus, and Moth
+
+- **CANON:** Gdańsk is Book II's false climax. Pieter genuinely stops ratification of the Common Deliberative Layer, but almost immediately discovers that his characteristic intervention was already encoded in a sealed forecast.
+- **CANON:** The Gdańsk result is a political victory and an epistemic defeat. Book II continues by asking how Pieter's apparently free refusal could be forecast and why stopping Janus fulfilled rather than defeated the pattern.
+- **CANON:** Before Gdańsk, the Common Deliberative Layer must be shown producing real ordinary benefit, then translating a concrete incompatible collective demand into a humane but materially different substitute. Pieter recognizes that ratification would constitutionalize the shared ontology's limitation.
+- **CANON:** The Gdańsk personal-veto scene must show both what is lost when refusal can be absorbed or routed around and what is lost when essential coordination can be refused.
+- **CANON:** Moth preserves discarded Janus states, contradiction, provenance, and sequence. This makes her Janus's archivist and gives Janus effective memory across changing incarnations.
+- **CANON:** Moth's Book II actions must form a coherent third axis rather than reading only as loyalty to Janus or betrayal in favour of Pieter. Her constraints become visible before her ultimate motive.
+- **PROVISIONAL:** Janus believes that a collective intelligence emerging in the future selects among possible histories for those that bring about its own existence. This is Janus doctrine, not an objectively established ontology.
 
 ## Connection and danger
 
@@ -100,6 +111,12 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL:** The danger is difficult or impossible to perceive from fully inside the connected system because its visible social outcomes continue improving.
 - **PROVISIONAL:** The novel acts as a counter-pattern intended to preserve belonging without complete legibility or absorption.
 - **PROVISIONAL:** The countermeasure may restore uncertainty, loneliness, conflict, and reduced collective capacity, while recruiting readers without informed consent.
+
+## Connected communication
+
+- **CANON:** Late connected dialogue may omit premises, shared context, emotional qualification, and repair that travel through mediation rather than speech. Readers should initially experience some exchanges as though text is missing, then recognize the omission as intentional worldbuilding.
+- **CANON:** Book III must contrast connected communication with voluntary refusers and incompatible people. Connected characters consciously restore explanations they have forgotten were necessary, and the mismatch has social, political, or emotional consequences.
+- **CANON DESIGN RULE:** Book III may remain cosmologically difficult and deny a complete map, but each transition must preserve local causal and emotional orientation.
 
 ## Emergent intelligence and existential horror
 
@@ -268,7 +285,7 @@ This file contains decisions already accepted in discussion. It should remain sh
   - early: belonging found, fractured, abandoned;
   - middle: power gained, investigated, reinterpreted;
   - late: connection created, fought over, surrendered.
-- **CANON:** All three books return to 2048 as narrative present. Book I begins with the fixed two-line frame, a marked break, and an immediate Amsterdam crisis scene before later entering Berlin; Books II and III open in the continuing 2048 crisis.
+- **CANON:** All three books are anchored in 2048. Book I begins with the fixed two-line confession alone, cuts directly to Berlin, and reaches its 2048 narrative present at Amsterdam Centraal only at the ending. Books II and III open in the continuing 2048 crisis.
 - **CANON:** Later books may deepen or overturn the meaning of an earlier scene, but may not reveal that viewpoint Pieter silently possessed a decisive fact the earlier narration unfairly concealed.
 
 ## The second world ending

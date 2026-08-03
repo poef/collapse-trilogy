@@ -545,6 +545,14 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What evidence would Pieter regard as disproof, and does he ever encounter it?
 - How does the narrative prevent destruction of the research from becoming proof that it was real?
 
+## Book III density and transitions
+
+- Which explanatory framework does the reader inhabit long enough to trust before it fails?
+- What concrete event, cost, or failed prediction forces each transition to the next framework?
+- At which points does the current compressed chain require mental gymnastics even for a reader who knows the intended model?
+- What can be added around those transitions without repeating the same idea in sharper language?
+- Which human objective remains clear when the ontology becomes least stable?
+
 ## Myth, religion, and psychedelics
 
 - Who guides or supervises Pieter’s LSD experience, and what safeguards prevent it from becoming a mystical shortcut?
@@ -559,6 +567,9 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which recurring characters receive distinct syntactic and conversational profiles?
 - Which scenes deliberately retain a thesis-like closer, and which should end open?
 - How rapidly does late dialogue become unnaturally fluent?
+- Which connected exchange first makes the reader suspect that lines are missing?
+- Which later conversation with a refuser or incompatible person reveals exactly what connected speakers have stopped saying?
+- Which communicative mismatch causes lasting emotional, political, or practical harm rather than serving only as explanation?
 - Which source documents are raw, damaged, fraudulent, corrected, or never verified?
 - Which archive entry retains a marginal correction showing Pieter was wrong?
 - Which case remains only because of its human cost rather than its evidentiary value?
@@ -590,16 +601,23 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What technical, institutional, or social settlement becomes irreversible if Pieter waits?
 - Which actions has Janus prepared for before Pieter decides to take them?
 - What personally important life depends on each available intervention?
-- What defensible theory produces Pieter's false or partial victory?
-- Who pays its cost, and why does that person not exist merely as Pieter's lesson?
-- How does the failure reveal that Pieter's resistance was incorporated into the forecast?
+- What exact political or evidentiary theory lets Pieter stop ratification at Gdańsk?
+- Which person, movement, or incompatible collective demand exposes the shared ontology's limitation before ratification?
+- How does the personal-veto scene show both the cost of absorbed refusal and the cost of failed coordination?
+- What precise sealed wording or provenance mechanism proves immediately that Pieter's characteristic intervention was forecast?
+- Who pays the cost of the victory, and why does that person not exist merely as Pieter's lesson?
+- How quickly after Gdańsk does the archive or ledger reveal the deeper mystery?
+- What route links Gdańsk to the 2006 forecast, Prague, the ledger, and Janus continuity without becoming an extended denouement?
 
 ## Moth
 
 - Who was Moth before the pseudonym and before Janus became central to her life?
 - What did she preserve that mattered for reasons unrelated to prophecy?
 - Which ignored warning or inherited duty made continuity feel morally necessary?
-- Does she believe she is maintaining the thread, testing it, or trying to break it?
+- Which discarded Janus states did she preserve, and what did keeping them cost her?
+- What action before Gdańsk demonstrates her constraints without revealing her motive?
+- Does she believe she is maintaining the thread, testing it, preventing a current Janus from erasing itself, or trying to break the pattern?
+- Where does loyalty to Janus as continuity conflict with loyalty to a living person or present institution?
 - What remains of her identity if the future sender never existed?
 - Does she accept responsibility for the effects of the pattern, double down, or find a third response?
 

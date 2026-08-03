@@ -155,9 +155,9 @@ Use a centered scene-break marker for hard changes of era, place, document, or n
 
 Use blank space for shifts within one scene. Controlled retrospective leakage does not require a marker.
 
-The opening two lines form their own frame and should be followed by a scene break before the immediate 2048 crisis.
+**Superseded by the completed artifact reading on 2026-08-03:** the opening two lines form their own page and cut directly to **Berlin — 9 November 1989**. The immediate 2048 crisis scene is removed; Amsterdam Centraal becomes Book I's ending and first partial decoding of the frame.
 
-Place-and-date headings identify where the reader lands after the break.
+Place-and-date headings identify where the reader lands after later breaks.
 
 ## Signals, Lives, and the archive
 
@@ -261,7 +261,7 @@ Book II therefore needs:
 - a transition in 2048 that has begun but not yet stabilized;
 - opponents or structures that anticipate Pieter's characteristic moves;
 - personal lives that depend on incompatible interventions;
-- a defensible false or partial victory that produces a real cost;
+- the Gdańsk personal-veto confrontation as a defensible false victory: Pieter wins politically, but the method of his intervention is already present in a sealed forecast;
 - recognition that solving, publishing, or resisting the mystery may complete part of the prophecy.
 
 The urgency should arise primarily from social, cognitive, relational, medical, and institutional consequences rather than a conventional bomb plot.

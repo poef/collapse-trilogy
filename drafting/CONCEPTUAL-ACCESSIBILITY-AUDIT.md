@@ -297,6 +297,21 @@ The future could not be sending completed messages into the past. Yet the recurr
 
 These are not final summaries or jacket copy. They are accessibility checks. If the books cannot be described this way without importing specialist concepts, the underlying experience has not yet been dramatized sufficiently.
 
+## Productive disorientation in Book III
+
+Book III does not owe the reader a complete map. It does owe them a visible chain of movement.
+
+A reader may remain unsure what reality is while still understanding:
+
+- what Pieter believes at the start of the scene;
+- what evidence or consequence breaks that belief;
+- why the next framework becomes necessary;
+- what choice follows before certainty is available.
+
+When the author still needs mental gymnastics to recover the transition between two ideas, a first-time reader is likely to lose the chain entirely. Add a scene, consequence, failed prediction, argument, or period of provisional confidence between the ideas rather than another explanatory paragraph after them.
+
+The aim is not full paraphrasability on first reading. It is productive vertigo with reliable local footing.
+
 ## Warning signs
 
 Watch for:

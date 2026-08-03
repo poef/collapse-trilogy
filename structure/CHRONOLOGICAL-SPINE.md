@@ -133,8 +133,8 @@ For each event, preserve:
 
 ### War over the pattern
 - **Desire:** force a safer future.
-- **Action:** targets systems, factions, narratives, and institutions.
-- **Change:** opposition is absorbed and recurrence continues without transmission.
+- **Action:** targets systems, factions, narratives, and institutions; stops ratification at Gdańsk through a personal veto.
+- **Change:** the political intervention succeeds, then becomes evidence when its characteristic form is found in a sealed forecast.
 - **False conclusion:** an already-existing future intelligence is transmitting guidance to Janus.
 - **Later consequence:** Book III rules out the message mechanism while preserving the prophecy evidence.
 

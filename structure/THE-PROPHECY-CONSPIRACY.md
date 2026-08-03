@@ -83,9 +83,27 @@ Use four interacting pressures:
 - **personal exposure:** every available intervention threatens a life, relationship, dependency, or responsibility that matters independently of the mystery;
 - **interpretive consequence:** naming, publishing, attacking, or resisting the conspiracy can help produce the outcome.
 
-Pieter should achieve a defensible false or partial victory that damages or accelerates something important. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
+Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then discovers almost immediately that his refusal and method were already encoded in the forecast sequence. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
 
 Moth controls access and ordering within the clue path. She does not need to know the final answer, but she may understand Pieter's predictable refusals well enough to make them part of the route.
+
+## Gdańsk: false climax, real victory
+
+Gdańsk must resolve the immediate political problem and rupture the explanatory model at the same moment.
+
+Pieter stops ratification of the Common Deliberative Layer. The victory remains materially real. The system's semantic limitation is not constitutionalized, at least for now. Almost immediately, a sealed forecast, ledger entry, or provenance mechanism demonstrates that Pieter's refusal and the form of his intervention were already part of the expected sequence.
+
+This is not merely “the villain planned to lose.” It shifts the mystery from Janus's programme to the source and nature of the pattern. The post-Gdańsk investigation follows Moth's archive, the 2006 forecast, Prague, the ledger, Janus's continuity, and the question of how a free intervention could become evidence for the prophecy.
+
+Before Gdańsk, show the deliberative layer producing genuine civic benefit, then show a concrete incompatible demand being translated into a humane substitute that removes what its participants were actually demanding. The personal-veto scene must show both what the system overrides and what society loses when coordination can be refused.
+
+## Moth as a third axis
+
+Moth's legibility comes from visible constraints rather than disclosed motive. She preserves discarded Janus versions, contradictory forecasts, order, provenance, and gaps. She may oppose the current Janus configuration without opposing Janus as a continuing entity.
+
+> Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.
+
+Give her earlier actions that neither simply help Pieter nor serve Janus's current programme. Her mystery should concern why she preserves continuity and where that loyalty ends, not whether the author forgot to supply a motive.
 
 ## Suspect field
 
@@ -116,6 +134,14 @@ The mystery should contain early evidence that the apparent conspiracy may not p
 These clues should still support ordinary explanations: distributed organization, copied methods, convergent incentives, institutional selection, Janus manipulation, or hidden AI coordination. Book II does not yet require the reader to accept an emergent intelligence.
 
 Their main dramatic function is to make the future-source solution attractive. A future mind seems to supply the missing centre.
+
+## Janus's future-intelligence belief
+
+Janus believes that a **future** collective intelligence is selecting the histories in which it will eventually come into being. The intelligence is not assumed to exist already as a completed sender.
+
+Introduce the belief through evidence before doctrine: forecasts favour convergence-producing sequences; compatible direction survives organizational discontinuity; interpretations disagree about incarnation while preserving shape. Janus then names this as selection by an intelligence emerging in the future.
+
+The doctrine is stronger than Book II's apparent solution and must remain distinguishable from it. Pieter can conclude that information originates beyond the present without accepting Janus's full ontology.
 
 ## Apparent solution
 

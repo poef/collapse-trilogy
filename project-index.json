@@ -2,7 +2,7 @@
   "project": "Collapse",
   "working_title": "Collapse",
   "created": "2026-07-30",
-  "updated": "2026-08-02",
+  "updated": "2026-08-03",
   "status_labels": [
     "CANON",
     "PROVISIONAL",
@@ -56,6 +56,7 @@
     "planning/STATUS.md",
     "planning/STRUCTURAL-REVISION-2026-08-01.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-02.md",
+    "planning/TEST-READING-CONCLUSIONS-2026-08-03.md",
     "planning/TITLES.md",
     "project-index.json",
     "reference/INFLUENCES.md",

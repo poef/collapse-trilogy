@@ -5,19 +5,15 @@
 > This is the third time I’ve seen the world end.  
 > This time, it was because of me.
 
-Then:
+The two lines are the only text on their page. A page turn or hard cut then enters:
 
-```markdown
-* * *
-```
+**Berlin — 9 November 1989**
 
-The immediate Amsterdam 2048 crisis begins. A later hard break and place-and-date heading enter Berlin.
-
-The Berlin movement remains immediate, with controlled retrospective leakage rather than continuous future explanation.
+Do not place an immediate Amsterdam 2048 crisis scene between the confession and Berlin. The Berlin movement remains immediate, with controlled retrospective leakage rather than continuous future explanation.
 
 ## 2048 as recurring present
 
-Book I opens with the two-line frame and an immediate 2048 crisis scene, then enters Berlin. Later Book I sections return to the late era and catch up to the third collapse.
+Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal, where the third collapse first becomes visible to Pieter without being fully understood.
 
 Book II opens directly in the ongoing 2048 crisis with P attempting to intervene.
 
@@ -42,7 +38,7 @@ P's disappearance removes the narrator before any retrospective verdict can be d
 
 ## Scene-break grammar
 
-Use `* * *` for hard changes in era, date, location, document type, or narrative frame. The opening two lines are their own frame. Controlled retrospective leakage inside one remembered scene remains unmarked.
+Use `* * *` for hard changes in era, date, location, document type, or narrative frame. The opening two lines are their own page and frame; the page turn and Berlin place-and-date heading perform the first transition. Controlled retrospective leakage inside one remembered scene remains unmarked.
 
 ## Controlled leakage
 

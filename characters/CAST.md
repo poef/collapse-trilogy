@@ -124,8 +124,10 @@ Moth is Pieter's strongest human mirror in the prophecy conspiracy. See `MOTH.md
 Current story contact:
 
 - peripheral recorder around HIP'97 or its aftermath;
-- keeper and arranger of routes through fragmented forecasts, names, keys, and institutions;
-- guide, suspect, recruiter, dissident, and possible opponent in Book II;
+- keeper of discarded Janus states, giving the changing entity effective memory and continuity;
+- arranger of routes through fragmented forecasts, names, keys, and institutions;
+- visible third axis between Pieter and Janus's current programme rather than a simple traitor or covert ally;
+- guide, suspect, recruiter, dissident, archivist, and possible opponent in Book II;
 - appears to preserve a thread from a future source;
 - must confront the collapse of that source model in Book III.
 

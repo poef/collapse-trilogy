@@ -223,6 +223,31 @@ Newly difficult acts include:
 - using ambiguity deliberately;
 - proving that silence meant nothing.
 
+## Connected conversation and missing premises
+
+By 2048, connected speech may be only the audible remainder of a much larger exchange. Personal systems supply shared context, likely referents, remembered history, emotional qualification, objections, and repair before speakers formulate them aloud.
+
+The prose should teach this gradually. At first, the reader may believe a sentence, scene, or prior acquaintance has been omitted. Repetition reveals that the omissions are real: meaning is being carried outside speech.
+
+This creates a necessary contrast among:
+
+- **connected users**, who experience full explanation as redundant and exhausting;
+- **voluntary refusers**, who know what is being omitted and object to being treated as deficient for demanding explicit language;
+- **incompatible people**, who cannot receive the missing context and may experience connected speech as evasive, patronizing, manipulative, or incoherent;
+- **temporarily disconnected users**, who discover how much communicative skill they have delegated.
+
+In conversations across that boundary, connected characters must consciously reconstruct:
+
+- who or what they are discussing;
+- the premises that make the conclusion follow;
+- emotional qualifications normally conveyed silently;
+- shared references, metaphors, and social history;
+- the distinction between what is known, inferred, and merely likely.
+
+Do not turn outsiders into exposition devices. The mismatch should have practical and emotional consequences: failed consent, damaged apologies, political exclusion, mistaken intimacy, avoidable delay, or resentment at being translated rather than addressed.
+
+The system has not only improved communication. It has changed what its users recognize as communication.
+
 ## Uneven integration and manual zones
 
 A location in 2048 may look old because its infrastructure is old, but the more important distinction is how much work people must perform themselves.

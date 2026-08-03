@@ -18,8 +18,8 @@
 
 ### Late era: 2028–2048 — connection
 
-- **Book I:** P acquires the neural company; the music device, memory device, latent semantic network, and cognitive loop culminate in the third collapse.
-- **Book II:** P attempts to control the transformation and fights apparent factions.
+- **Book I:** P acquires the neural company; the music device, memory device, latent semantic network, and cognitive loop culminate at Amsterdam Centraal, where the third collapse becomes visible.
+- **Book II:** P attempts to control the transformation, stops ratification at Gdańsk, and discovers that his resistance was already part of the forecast.
 - **Book III:** he understands the noosphere, redirects an unavoidable attractor, destroys the method, and relinquishes authority.
 
 ## Section test
@@ -32,12 +32,12 @@ Every section must work in three ways:
 
 A later revelation must deepen an earlier scene, never rescue a scene that was pointless on first reading.
 
-## 2048 openings
+## 2048 anchors
 
-Using 2048 at the start of all three books is a conscious anchor:
+All three books are anchored in the same late crisis, but not through identical openings:
 
-- responsibility;
-- intervention;
-- ontological reversal.
+- Book I offers only the two-line 2048 confession, then cuts directly to Berlin and reaches Amsterdam Centraal at the ending;
+- Book II opens in intervention and the fight over ratification;
+- Book III opens in ontological reversal after the apparent future-source solution.
 
 The emotional and epistemic state changes even when the date is close.

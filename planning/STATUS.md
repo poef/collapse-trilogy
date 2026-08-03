@@ -2,21 +2,21 @@
 
 ## Current phase
 
-Translating the results of two compressed test novellas into guidance for the eventual full trilogy. Book I's historical coming-of-age spine is largely sound. Book II requires a fair-play mystery redesign with a present clock, active opposition, personal exposure, and consequences for wrong interpretation. Book III requires an experiential and intellectually ambiguous route through prophecy, emergent intelligence, myth, religion, psychedelics, magic, failed physics, and genuine existential horror.
+The completed compressed test artifact has been integrated into the full-trilogy design. The large structural revisions worked; most remaining corrections are local. The main cross-book task is density: expansion must provide interpretive space without repeating the argument. Book I's opening and Amsterdam Centraal ending, Book II's Gdańsk false climax and Moth/Janus revisions, and Book III's local-orientation and communication contrast are now established in the repository. The next phase is detailed scene, clue, and transition design.
 
 ## Current structural spine
 
 ### Book I — Creation
 
-Pieter finds belonging, appears after the second collapse as a financial wizard, acquires the neural company, develops the music and memory systems, and accepts responsibility for the third collapse.
+The two-line confession appears alone, then cuts directly to Berlin. Pieter finds belonging, appears after the second collapse as a financial wizard, acquires the neural company, and develops the music and memory systems. Book I ends at Amsterdam Centraal, where their real civic boon and structural exclusion become visible together and partially decode the opening.
 
 ### Book II — The Prophecy Conspiracy
 
-Pieter investigates a real network with eerily accurate forecasts while an unresolved prediction and unstable 2048 transition create a clock. The reader receives suspects, evidence, failures, and enough clues to anticipate the apparent answer: the group has access to future knowledge. Pieter’s own intervention may complete part of the forecast. Early signs of agency without an agent add dread but remain subordinate to the mystery.
+Pieter investigates a real network with eerily accurate forecasts while ratification of the Common Deliberative Layer approaches. Near Gdańsk the deadline is abruptly brought forward. Pieter genuinely stops ratification, then immediately learns that his characteristic intervention was encoded in a sealed forecast. The political victory becomes an epistemic defeat and opens the deeper investigation into Moth's archive, the 2006 forecast, Prague, the ledger, Janus continuity, and the apparent source beyond the present.
 
 ### Book III — Surrender
 
-The future-message explanation is ruled out, but the prophecies remain. Pieter detects agency without an agent in AI-mediated collective action, builds a watch for it, and finds slower historical analogues in religion, gods, science, states, markets, languages, and institutions. The book progresses from discomfort through unease and dread into existential horror before the noosphere becomes his strongest unproven model. He destroys the operational method, releases the novel through Ananke, and disappears.
+The future-message explanation is ruled out, but the prophecies remain. Pieter moves through successive failed explanations toward the noosphere as his strongest unproven model. The book may deny a complete map, but every transition must preserve local causal and emotional footing. Connected dialogue remains unnaturally efficient and initially appears to omit text; conversations with refusers and incompatible people reveal the missing premises and costs. Pieter destroys the operational method, releases the novel through Ananke, and disappears.
 
 ## Established corrections
 
@@ -46,27 +46,23 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter d
 
 ## Most urgent next work
 
-1. Design the finite suspect field and clue ledger for **The Prophecy Conspiracy**, including limited signs of agency without an agent.
-2. Choose three to five sealed forecasts, including at least one failure and one provenance dispute.
-3. Define the exact negative theorem used in Book III without pretending it is present-day accepted physics.
-4. Design Book III's horror gradient and Pieter's investigative path from modern emergent behaviour to slower historical analogues.
-5. Design the provisional crisis-born democratic mediation substrate and one policy with democratic provenance but no identifiable human author.
-6. Build a future-location bible grounded in climate, demographics, infrastructure, political settlement, and uneven mediation.
-7. Place and historically research the Book I Game of Life emergence scene.
-8. Plan the progression through myth, ritual, religious experience, psychedelics, and magic so each route is motivated by a failed earlier explanation.
-9. Expand the hacker-community fracture, dot-com collapse, and technology-development corridors rather than every outline section equally.
-10. Draft the complete personal music-device relationship sequence: ordinary music helping timing, first genuine emotional success, public appearance of being fixed, and a later confident intimate misreading.
-11. Write autobiographies for Renske, Koen, Eva, Leila, Samira, Moth, and Nadia; derive multiple independent arcs and syntactic change from those lives.
-12. Redesign three Signals/Lives entries with radically different raw source forms plus Pieter's separate annotations.
-13. Choose ordinary late-era examples that make convergence, emergent centralization, and disappearing agency felt without explicit political exposition.
-14. Test a Book II clue sequence on a reader who has not seen the planning documents.
-15. Test a Book III scene in which emergent agency is frightening while both ordinary systems theory and the noosphere remain viable readings.
-16. Preserve the autonomous-production epilogue and final sacrifice without allowing either to confirm that Pieter was right.
-17. Build Book II's pressure system: unresolved forecast, irreversible deadline, active anticipation, personal cost, and a damaging false victory.
-18. Test candidate non-Pieter chapters against the viewpoint admission and fairness rules.
-19. Build scene-specific communication and device research for the early and middle eras from `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
-20. Define contrasting 2048 integration zones and trace their second- and third-order social effects.
-21. Add cognitive-texture sections to the major character autobiographies before assigning more scenes.
+1. Rebuild the Book II late-era sequence around the Gdańsk false climax and immediate sealed-forecast reversal.
+2. Design the exact Common Deliberative Layer ratification, crisis-driven acceleration, personal veto, and concrete incompatible collective demand.
+3. Build the post-Gdańsk clue route through Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity.
+4. Expand Moth's autobiography and earlier independent actions while preserving her personal mystery and viewpoint fairness.
+5. Introduce Janus's belief in a future collective intelligence gradually and distinguish it from Book II's simpler apparent future-information solution.
+6. Carry Book I's fixed two-line opening page and Amsterdam Centraal ending into detailed chapter planning and drafting.
+7. Expand Book III's transitions between failed explanatory models so the reader retains local orientation without receiving a complete cosmological map.
+8. Design several connected/refuser/incompatible conversations that expose missing premises and carry emotional, political, or practical consequences.
+9. Design the finite suspect field and full clue ledger for **The Prophecy Conspiracy**, including three to five sealed forecasts, at least one failure, and one provenance dispute.
+10. Define the exact negative theorem used in Book III without pretending it is present-day accepted physics.
+11. Preserve and extend the pre-test character autobiographies, offstage chronologies, cognitive engines, and independent relationships before assigning more scenes.
+12. Expand the hacker-community fracture, dot-com collapse, and technology-development corridors rather than every outline section equally.
+13. Draft the complete personal music-device relationship sequence: ordinary music helping timing, first genuine emotional success, public appearance of being fixed, and a later confident intimate misreading.
+14. Redesign three Signals/Lives entries with radically different raw source forms plus Pieter's separate annotations.
+15. Test the revised Gdańsk-to-post-Gdańsk sequence on a reader who has not seen the planning documents.
+16. Test a Book III conceptual transition and connected/outside-system conversation for productive disorientation rather than loss of the chain.
+17. Preserve the autonomous-production epilogue and final sacrifice without allowing either to confirm that Pieter was right.
 
 ## Accepted test-reading conclusions
 
@@ -81,6 +77,13 @@ The future-message explanation is ruled out, but the prophecies remain. Pieter d
 - convergence stands in for the broader post-AI collapse of open possibility;
 - the music device genuinely improves access but does not complete intimacy; its personal limit prefigures the larger tragedy;
 - test novellas remain diagnostic rather than canonical prose.
+- the completed artifact confirms that the large structural changes work; most remaining fixes are local or density-related;
+- Book I opens on the two-line page and cuts directly to Berlin, then ends at Amsterdam Centraal;
+- Gdańsk is a real political victory and false climax whose sealed-forecast reversal immediately opens the deeper mystery;
+- Moth's preservation of discarded Janus states gives Janus memory and creates a third axis between current Janus and Pieter;
+- Janus explicitly believes in a future collective intelligence selecting histories that produce it;
+- Book III preserves efficient connected dialogue whose missing premises become visible through refusers and incompatible people;
+- Book III may remain difficult and mapless, but each transition must preserve local footing;
 - technology and communication must be embodied through uneven access, era-specific everyday action, and the objects → apps → intent progression;
 - by 2048 most applications and gadgets have disappeared behind AI-mediated intent, while manual zones and visible devices remain socially meaningful;
 - the Janus paper archive preserves provenance and ambiguity outside live semantic mediation;

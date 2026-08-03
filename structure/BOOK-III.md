@@ -10,6 +10,23 @@ Book III moves from conspiracy and hard science into myth, ritual, religious exp
 
 It should become stranger without becoming a catalogue of ideas. Every mode of inquiry must arise because the previous mode failed.
 
+## Density and local orientation
+
+Book III is allowed to be difficult. By this point the reader is far down the rabbit hole and no complete map should exist. The difficulty must come from the instability of the subject, not from losing the causal chain.
+
+At every transition, keep local orientation explicit through scene action:
+
+- what Pieter has just learned;
+- which explanation has failed;
+- why the next mode of inquiry follows;
+- what decision or experiment is now necessary;
+- what it costs;
+- which uncertainty narrowed and which widened.
+
+Let each explanatory framework remain useful long enough for the reader to inhabit it. Its failure should register as an event, not as the next paragraph in a catalogue of ideas. Expansion should add transitions, aftermath, failed conversations, and human consequence rather than repeated conceptual summaries.
+
+The stable compass is Pieter's practical problem: what can be stopped, what must be destroyed, and what is he willing to sacrifice without ever knowing whether his explanation is correct?
+
 ## Arc
 
 The early era reveals the moral turn by which Pieter stopped trying to belong and profited from the second collapse. The middle era reinterprets AI mediation, semantic vectors, the obscure 2026 novel, and the neural company. The late era proves the Book II time-message theory impossible, then searches for an explanation that can hold the surviving prophecy evidence.
@@ -54,6 +71,25 @@ The search returns older structures—religions and gods, scientific traditions,
 A decentralized democratic mediation layer may provide the clearest political embodiment. Citizens remain free and authority appears distributed, while one shared semantic and coordination substrate becomes the functional centre through which collective action occurs.
 
 See `cosmology/EMERGENT-INTELLIGENCES.md` and `world/DEMOCRATIC-MEDIATION.md`.
+
+## Connected communication and its contrast
+
+One of Book III's strongest formal effects is the efficiency of connected conversation. Complete strangers speak as though a longer discussion has already happened. Premises, context, emotional qualification, and likely objections travel through mediation rather than spoken language. The reader should initially suspect that lines or scenes are missing, then gradually realize that the omission is the worldbuilding.
+
+Do not restore all missing steps during expansion. Make the change explicit through encounters with people who have opted out or are incompatible.
+
+Connected Pieter and other users must consciously recover communicative work they have forgotten:
+
+- identify the subject;
+- restore missing premises;
+- explain why one fact follows from another;
+- state emotional qualifications;
+- define shared references and metaphors;
+- answer questions they no longer expect anyone to ask.
+
+Voluntary refusers know the connected culture and may resent being treated as deficient. Incompatible people may hear connected speech as evasive, manipulative, patronizing, or incoherent. The mismatch should damage trust, intimacy, political participation, or practical coordination rather than serve only as exposition.
+
+The contrast shows that the system has changed not merely how well people communicate, but what its users consider communication to be.
 
 ## Late-era movement III: strange evidence
 

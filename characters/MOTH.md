@@ -40,6 +40,26 @@ Moth needs a full autobiography independent of Janus. Possible foundations inclu
 
 She must want things unrelated to Pieter and the conspiracy. The pseudonym may outlive identities, but the person carrying it still has work, attachments, fatigue, shame, and limits.
 
+## Janus continuity and the archive
+
+Moth's defining action is not merely serving Janus but preserving its discarded states.
+
+> Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.
+
+Janus may exist through changing people, names, keys, factions, doctrines, and institutions. Without an archive, each incarnation can call itself continuous while erasing the contradictions that make continuity meaningful. Moth preserves versions the current Janus would prefer to forget.
+
+This gives her a third position in the apparent Janus–Pieter conflict. She may resist Janus's present programme while remaining loyal to Janus as a continuing entity. She may help Pieter stop an irreversible act while refusing to let him flatten the archive into evidence for his own theory.
+
+Reveal her constraints before her motives:
+
+- she will not permit convenient erasure;
+- she will not hand either side a clean, weaponizable story;
+- she preserves provenance, sequence, gaps, and contradiction;
+- she treats capture, deletion, and forced interpretation as related threats;
+- she may obstruct Pieter and Janus for the same underlying reason.
+
+The reader should be able to recognize a consistent purpose without yet knowing its personal origin or final allegiance.
+
 ## Book progression
 
 ### Book I
@@ -48,9 +68,11 @@ A peripheral presence around HIP'97 or its aftermath. Interested in preservation
 
 ### Book II
 
-Guide, suspect, recruiter, dissident, and possible opponent. She provides a usable path through Janus but never a complete explanation. She may tell Pieter the truth because she knows he will interpret it as manipulation.
+Guide, suspect, recruiter, dissident, archivist, and possible opponent. She provides a usable path through Janus but never a complete explanation. She may tell Pieter the truth because she knows he will interpret it as manipulation.
 
-She should not defeat the trickster through greater tactical cleverness. She understands that Pieter's characteristic refusals are predictable at a deeper level and can be built into the route.
+Before Gdańsk, she needs room in which her actions are not responses to Pieter. Show her preserving an obsolete Janus state, refusing a requested deletion, protecting a provenance chain, or withholding a simplification from both sides. These scenes establish that she has a project without revealing why it became her life.
+
+She should not defeat the trickster through greater tactical cleverness. She understands that Pieter's characteristic refusals are predictable at a deeper level and can be built into the route. At Gdańsk, helping him stop ratification may be treason, custodianship, fulfilment, resistance, or several at once. The reader must be able to place the action even while its final meaning remains open.
 
 ### Book III
 

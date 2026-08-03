@@ -187,6 +187,18 @@ This is one route by which individuals become:
 2. free but globally irrelevant;
 3. internal processes of a larger political intelligence.
 
+## Gdańsk ratification test
+
+The Common Deliberative Layer becomes politically decisive at Gdańsk. Before ratification, the novel must establish why reasonable people want it constitutionalized.
+
+First show the layer working in ordinary life: coordinating care, transport, emergency response, access needs, resources, and competing mandates more effectively than older institutions.
+
+Then show a concrete demand the shared ontology cannot carry. The system does not censor it. It translates the demand into individually satisfiable needs or a balanced package that is humane, competent, and materially different from what the group was trying to make possible. The people are helped while their collective political claim disappears.
+
+The personal-veto scene should expose the central dilemma. A person's refusal may be formally accepted while the system routes around it, or the refusal may block coordination on which vulnerable people depend. A non-refusable system is inhuman; a fully refusable system may fail at the work that justifies its existence.
+
+Pieter recognizes that ratification would not merely approve a tool. It would constitutionalize the shared ontology's present limits: claims the layer cannot represent would have no durable route into collective action.
+
 ## Book use
 
 ### Book II

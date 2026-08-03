@@ -39,10 +39,25 @@ A useful test:
 ### Late era after convergence
 
 - speakers understand the question behind the question;
+- premises, context, and emotional qualification may never be spoken;
 - misunderstandings are repaired before they hurt;
 - opposing positions arrive in their strongest form;
+- complete strangers can sound as though they are continuing an old conversation;
 - dialogue becomes unusually concise, balanced, and quotable;
-- the reader should gradually experience this fluency as both beautiful and wrong.
+- the reader should initially suspect that text is missing, then gradually experience the fluency as both beautiful and wrong;
+- conversations with refusers or incompatible people force connected characters to restore explanations they have forgotten were ever necessary.
+
+## Productive density in Book III
+
+Book III may deny the reader a complete cosmological map, but it must preserve local coordinates. A scene can remain ontologically uncertain while making clear what just failed, why Pieter proceeds, and what the next action risks.
+
+Do not solve density by repeating the same explanation in progressively sharper language. Expand the transitions between models. Give a temporary explanation enough scenes, consequences, and emotional investment that its failure changes the reader's understanding.
+
+The desired layers are:
+
+- immediately clear: what Pieter is doing and why;
+- gradually reconstructable: how one failed framework forced the next;
+- permanently unresolved: what reality ultimately is and whether Pieter was right.
 
 ## Character syntax
 
@@ -104,9 +119,9 @@ Use a blank line for shifts within one scene.
 
 Controlled retrospective leakage does not require a marker.
 
-The opening two lines form a distinct frame and are followed by a scene break before the immediate 2048 crisis.
+The opening two lines form a distinct frame and occupy their own page. A page turn and the Berlin place-and-date heading identify the first landing point; there is no intervening 2048 crisis scene.
 
-Place-and-date headings identify the new landing point.
+Place-and-date headings identify later landing points.
 
 ## Formal convergence
 

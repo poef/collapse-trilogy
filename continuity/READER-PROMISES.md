@@ -105,3 +105,13 @@ At the end of each act:
 - Anke's limited appearances promise a substantial life beyond the frame rather than a later explanatory dossier.
 - Book II's mystery will create a present clock, active resistance, personal exposure, and consequences for wrong interpretation.
 - The reader may reject the noosphere without being excluded from the emotional or political warning.
+
+## Test-artifact promises — 2026-08-03
+
+- The two-line opening is not immediately explained; Amsterdam Centraal provides the first partial decoding at Book I’s end.
+- Gdańsk delivers a real political victory before the sealed forecast turns it into a deeper mystery in the same movement.
+- Moth’s actions become legible through custodial constraints before her motive or allegiance is settled.
+- Janus’s future-collective-intelligence doctrine is introduced as belief, not retroactive fact.
+- Connected dialogue may initially seem incomplete; later encounters with refusers and incompatible people reveal what has been omitted.
+- Book III can remain mapless, but the reader is never denied the local chain from failed explanation to next action.
+
