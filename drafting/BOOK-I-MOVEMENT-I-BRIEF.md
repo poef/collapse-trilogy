@@ -1,16 +1,24 @@
 # Book I full-length test — Movement I prose brief
 
-**Status: SECOND DIAGNOSTIC REVISION / AUTHOR REVIEW IN PROGRESS**
+**Status: ACCEPTED DIAGNOSTIC BASELINE / INTERPRETIVE-OPENNESS REVISION CONTROLS ADDED**
 
 **Movement:** I — Belonging  
 **Architecture cards:** opening page, 1–12  
 **Working span:** 9 November 1989 to August 1997  
-**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 20,400 words after style-only decompression)  
+**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 20,300 words after style-only decompression and IRC timing correction)  
 **Default viewpoint:** Pieter, narrated retrospectively from the limited understanding available during Book I's 2048 stage
 
 This brief governs the first bounded movement of the full-length diagnostic Book I. The author reviewed and approved it for a first prose test, with the specific decisions and corrections recorded below. The resulting prose remains provisional and does not settle biography, historical route, or scene content merely because an implementation reads convincingly.
 
-The movement must first succeed as the story of a young person finding a community in which his oddness, precision, and usefulness become socially valuable. Its later thematic meanings are secondary during drafting.
+The accepted prose now embeds the revision controls from `drafting/BOOK-REVISION-PRINCIPLES.md`. The movement must first succeed as the story of a young person finding a community in which his oddness, precision, and usefulness become socially valuable. Its later thematic meanings are secondary during drafting.
+
+## Current revision priority
+
+Preserve the lived experience and remove adjudication. Do not shorten HIP merely because an incident has delivered its apparent thematic information; its duration lets a temporary society acquire independent presence. At the same time, remove retrospective narration, dialogue, symbolic closers or structural juxtapositions that certify what the reader should conclude.
+
+HIP must not be retrospectively explained as a demonstration of emergence or of the later recursive wager. The reader may notice those patterns, but the prose must leave them available rather than authorized.
+
+A later Book I construction may let Pieter recognize something in a completed system that he could not formulate before building it. That recognition must have causal and ethical force and remain open to several accounts, including tacit knowledge, genuine discovery, accident and projection.
 
 ## 1. Movement contract
 
@@ -471,7 +479,7 @@ PROVISIONAL ANCHOR / POSSIBLE IRC-LOG CHAPTER / RESEARCH.
 
 ### Form decision
 
-Preferred first-test form: a hybrid chapter dominated by IRC logs, terminal output, and a small amount of embodied framing. It should teach the reader to read handles, timing, joins, silence, and concurrent conversation before later books make transcripts evidentiary and unstable.
+Preferred first-test form: a hybrid chapter dominated by IRC logs, terminal output, and a small amount of embodied framing. It should teach the reader to read handles, timing, joins, silence, and concurrent conversation before later books make transcripts evidentiary and unstable. Timestamps should be irregular rather than advancing line by line: allow immediate bursts when people are already watching, but leave multi-minute gaps for reading, typing, transfers, switching terminals, remote tests, and unexplained absence. The early transcript must not imply the frictionless response speed reserved for connected late-era communication.
 
 ### Immediate desire
 

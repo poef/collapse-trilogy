@@ -13,6 +13,21 @@
 - Does the future contain ordinary inconvenience?
 - Does the historical period contain more than iconic events?
 
+## Interpretive-openness pass
+
+- What lived, material or temporal experience must remain for meaning to arise?
+- Does narration explain, summarize, certify or clarify what the scene has already made available?
+- If the explanation is removed, has closure merely moved into a symbolic final object, gesture, line, “correct” character or juxtaposition?
+- Can an attentive reader form more than one textually supported impression?
+- Does the ending enlarge or unsettle the scene rather than adjudicate it?
+- Are details allowed to remain incidental, contradictory, resistant or unresolved?
+- Is ambiguity genuine, or has the scene hidden a single answer?
+- Is compression removing habitation, simultaneity, recurrence or life continuing outside the focal action?
+- In HIP, does the reader experience a temporary society or merely receive evidence that one existed?
+- Is a later construction-as-knowing moment left open among tacit knowledge, discovery, accident and projection?
+
+Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
+
 ## Character pass
 
 - Can the reader infer desire from action?

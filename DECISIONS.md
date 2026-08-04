@@ -748,3 +748,19 @@ before considering removal.
 **Reason:** The name's first appearance in Pieter's created text world is a useful long-range recurrence, but explicit explanation would reduce it to a planted clue.
 
 **Consequences:** Record the recurrence in notes; leave it available for careful readers.
+
+
+### 2026-08-04 — Movement II source-rich diagnostic pass
+
+**Status:** AUTHOR-APPROVED DIAGNOSTIC METHOD  
+**Decision:** Draft Movement II using source chronology, roles, geography, amounts, technical details, and previously withheld material directly where useful. Suspend the publication firewall until the movement works. All active first-company participants are co-owners; Renske remains outside the company; the real Enschede disaster is used; Pieter retains roughly fl. 32,000 from the fl. 96,000 architecture payment; the first market instrument is provisionally invented; unequal optionality is a major company fracture; the movement ends at an explicit financial-wizard profile.  
+**Reason:** Premature fictionalization would weaken the lived causal and emotional sequence before its strongest form is known.  
+**Consequences:** Treat the first Movement II draft as private diagnostic prose. Reintroduce the firewall through a dedicated later pass that changes identifying names, institutions, chronology, geography, formal roles, and ownership of incidents while preserving the discovered story.
+
+### 2026-08-04 — Preserve experience, remove adjudication
+
+**Status:** CANON FORMAL REVISION PRINCIPLE  
+**Decision:** Revision must preserve lived, material and temporal experience while removing narration or structure that selects, explains or certifies what the experience means. Interpretive closure may not be transferred into a symbolic final object, gesture, authoritative character or strategic juxtaposition. HIP has protected duration: ordinary work, recurrence and simultaneity remain when they create habitation and independent social presence. A later construction-as-knowing recursion remains latent until it has causal and ethical force and must support tacit knowledge, discovery, accident and projection without certifying one account.  
+**Reason:** Concision can destroy the conditions from which meaning emerges, while explanatory prose and overdetermined structure can collapse the reader's act of interpretation. HIP must be experienced as a temporary world, not reduced to evidence for a thesis.  
+**Consequences:** Read `drafting/BOOK-REVISION-PRINCIPLES.md` before revision. Remove adjudication before compressing duration. Do not use the later recursive wager to explain HIP retrospectively.
+

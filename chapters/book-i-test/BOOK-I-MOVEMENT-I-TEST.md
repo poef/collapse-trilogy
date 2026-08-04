@@ -2,6 +2,103 @@
 
 **Diagnostic artifact. Provisional prose.**
 
+<!--
+CURRENT REVISION PRIORITY — PRESERVE EXPERIENCE, REMOVE ADJUDICATION
+
+Apply the constraints together rather than independently. Preserve the lived,
+material, and temporal conditions from which meaning can arise; remove any
+narrative or structural device that selects and certifies what those conditions
+mean. Do not confuse concision with precision. A sequence may require duration,
+recurrence, mundane activity, and life beyond the focal incident in order to
+become a world rather than evidence for a thesis.
+
+The governing distinction is not long versus concise, but generative experience
+versus interpretive control. Compress only where prose adds neither a new
+experiential pressure nor the continuing presence of a world outside Pieter's
+immediate attention. In HIP especially, preserve the conditions that allowed
+the author to recognize something not previously available in words. Do not
+convert that recognition into the sequence's sanctioned meaning, and do not use
+the later recursive wager to explain HIP retrospectively.
+
+
+PRIME FORMAL CONSTRAINT — INTERPRETIVE OPENNESS
+
+Meaning must emerge from the prose; the narration must not collapse it into an
+authorized interpretation. No scene, sequence, paragraph, image, gesture, line
+of dialogue, or juxtaposition may explain, summarize, certify, or clarify what
+the reader has just read. In particular, do not end scenes with aphoristic
+statements of meaning.
+
+Do not route around this rule. Removing an explicit explanation is insufficient
+if the scene has been overdetermined so that only one interpretation remains,
+or if a final object, gesture, “correct” character, symbolic image, or strategic
+juxtaposition silently performs the same closure. No character—including the
+retrospective narrator—possesses the book’s final ontology. Interpretations may
+appear only as situated, partial, contestable acts within the continuing field
+of experience.
+
+Revision test:
+- After deleting any explanatory conclusion, does the scene still permit only
+  one sanctioned account? If so, revise the scene itself.
+- Can an attentive reader form more than one textually supported impression
+  without contradicting the established facts?
+- Does the ending enlarge or unsettle the scene, or does it adjudicate it?
+- Are details allowed to remain material, incidental, resistant, or unresolved,
+  rather than all reporting for thematic duty?
+
+Aim for specificity without adjudication. Trust the prose and the reader. Allow
+meaning to remain distributed across details, characters, later events, and the
+reader’s own act of pattern-making.
+
+
+PROTECTED DURATION — HIP AS LIVED EMERGENCE
+
+HIP is not primarily a sequence that argues for a theme. Its duration is part of
+what it represents: a temporary society becoming perceptible through dispersed
+work, failures, meals, weather, interruptions, jokes, queues, bodies, cables,
+and improvised decisions without central control. The reader must inhabit that
+emergence before it can be named.
+
+Do not cut merely because a scene has “made its case.” HIP is not making a case.
+Accumulation, recurrence, mundane maintenance, and room to breathe may be
+constitutive. Preserve enough lived density that teardown registers as the end
+of a world, not just the conclusion of an event. Montage may compress repeated
+operations, but must not turn the city into summary.
+
+Revise by distinguishing repetition that is inert from repetition that produces
+habitation, scale, simultaneity, social density, or continuing life beyond
+Pieter's attention. After any proposed cut, ask whether the reader still
+experiences a society coming into being, or merely understands the proposition
+that one did.
+
+Protect the experiential difference of HIP, recognized again by the author at
+CCC Camp 2015. Do not replace that experience with explanatory language about
+“emergence.” Remove forced interpretations while preserving the world from
+which multiple interpretations can emerge.
+
+
+LONG-ARC RECURSIVE WAGER — CONSTRUCTION AS A MODE OF KNOWING
+
+At a later consequential point, Pieter should encounter something he has made—a
+system, world, model, text, or behaviour—and recognize in its completed pattern
+something he could not have put into words before constructing it. The making
+must be part of the knowing: local decisions produce a whole that becomes newly
+legible even to its maker.
+
+Do not resolve what happened. The prose must support several live accounts: he
+may have known without being able to formulate it; the constructed thing may
+have disclosed a real pattern; its architecture may expose assumptions he did
+not know he held; the result may be accidental; or he may be projecting meaning
+back onto it. No narrator, character, or later explanation may certify one
+account as the book’s answer.
+
+Do not turn this into a metafictional ornament or a polished paradox. It must
+have causal and ethical consequences in the story. Do not insert an explanatory
+version into HIP merely to announce the motif. Let the recursion exist across
+scales—maker and made thing, author and novel, reader and pattern—without the
+book naming or closing that recursion.
+-->
+
 <div style="page-break-after: always;"></div>
 
 This is the third time I’ve seen the world end.  
@@ -852,13 +949,13 @@ I was in Marit’s room with two old terminals, one telephone line and coffee th
 ```
 [00:43] *** Kain has joined #nightshift
 [00:43] <Kain> sun says urgent
-[00:43] <Spook> sun always says urgent
-[00:44] <Kain> cert copy landed
-[00:44] <Pvos> which machines
-[00:44] <Kain> sparc, old sunos, local root
-[00:44] <Lemma> "local" is doing moral work there
-[00:45] <Kain> hello eva
-[00:45] <Lemma> I am studying.
+[00:44] <Spook> sun always says urgent
+[00:46] <Kain> cert copy landed
+[00:47] <Pvos> which machines
+[00:49] <Kain> sparc, old sunos, local root
+[00:51] <Lemma> "local" is doing moral work there
+[00:52] <Kain> hello eva
+[00:54] <Lemma> I am studying.
 ```
 
 The CERT mail had reached us through a route that did not belong to us. One of the Dutch incident-response people received vendor advisories before public release. Someone had left mail accessible on a system where a friend of a friend still had an account. The arrangement was temporary in the way geological eras are temporary.
@@ -876,13 +973,13 @@ Koen maintained more than forty machines he did not own. Several belonged to uni
 Maintaining access required work. Password captures filled disks. Other intruders changed files. Administrators upgraded software without warning. Logs recorded things they should not. Koen checked the machines the way other people checked pets left with neighbours.
 
 ```
-[00:48] <Kain> patch will kill half the boxen
-[00:48] <Pvos> if they install it
-[00:48] <Kain> they will
-[00:49] <Spook> optimism from kain, mark the date
-[00:49] <Kain> admins love patches they don't understand
-[00:49] <Lemma> unlike hackers
-[00:49] <Kain> exactly
+[00:58] <Kain> patch will kill half the boxen
+[01:01] <Pvos> if they install it
+[01:02] <Kain> they will
+[01:04] <Spook> optimism from kain, mark the date
+[01:05] <Kain> admins love patches they don't understand
+[01:07] <Lemma> unlike hackers
+[01:08] <Kain> exactly
 ```
 
 Koen began checking versions. Hostnames appeared in the channel and vanished into private messages. He was fast because he knew the machines as individual places: which had slow disks, which administrator logged in early, which one needed its audit file trimmed, which had another intruder whose tools were badly hidden.
@@ -913,15 +1010,15 @@ I compared the surrounding structure. Different operation, same assumptions. The
 
 ```
 [01:17] <Pvos> they fixed multiply
-[01:17] <Kain> yes that is the content of the mail
-[01:17] <Pvos> divide uses the same frame
-[01:18] <Kain> no
-[01:18] <Pvos> look at handler after 0x3c
-[01:18] <Kain> which binary
-[01:18] <Pvos> old first. then patch. same structure remains in div
-[01:19] <Spook> usable?
-[01:19] <Pvos> probably
-[01:19] <Kain> "probably" is my favourite access-control model
+[01:19] <Kain> yes that is the content of the mail
+[01:20] <Pvos> divide uses the same frame
+[01:23] <Kain> no
+[01:24] <Pvos> look at handler after 0x3c
+[01:27] <Kain> which binary
+[01:29] <Pvos> old first. then patch. same structure remains in div
+[01:32] <Spook> usable?
+[01:34] <Pvos> probably
+[01:35] <Kain> "probably" is my favourite access-control model
 ```
 
 Koen disappeared from the channel.
@@ -941,17 +1038,17 @@ She shook her head and returned to her work.
 Koen reappeared.
 
 ```
-[01:31] *** Kain has joined #nightshift
-[01:31] <Kain> confirmed on eel
-[01:31] <Spook> root?
-[01:31] <Kain> root
-[01:31] <Pvos> patched?
-[01:31] <Kain> patched multiply. divide still opens
-[01:32] <Spook> beautiful
-[01:32] <Lemma> that word again
-[01:32] <Kain> we don't have to replace everything tonight
-[01:32] <Pvos> no
-[01:33] <Kain> coffee
+[01:47] *** Kain has joined #nightshift
+[01:47] <Kain> confirmed on eel
+[01:49] <Spook> root?
+[01:50] <Kain> root
+[01:51] <Pvos> patched?
+[01:53] <Kain> patched multiply. divide still opens
+[01:54] <Spook> beautiful
+[01:56] <Lemma> that word again
+[01:58] <Kain> we don't have to replace everything tonight
+[01:59] <Pvos> no
+[02:01] <Kain> coffee
 ```
 
 Relief moved through me physically. My shoulders dropped. We would not have to find new access to every patched machine. Koen would not have to update tools across three time zones. Our routes would remain.
@@ -963,12 +1060,12 @@ The important thing was not to damage anything.
 Breaking a machine proved only that you had reached it and lacked the skill to remain there. Anyone could fill a disk, destroy a file or leave a system unable to start. That put you beneath the people who entered noiselessly, understood what they had found and left the machine doing exactly what its owners expected.
 
 ```
-[01:37] <Pvos> divide still opens
-[01:37] <Kain> keep it quiet
-[01:38] <Spook> checking
-[01:38] <Lemma> on whose machines
-[01:38] <Kain> the usual ones
-[01:39] <Lemma> of course
+[02:06] <Pvos> divide still opens
+[02:08] <Kain> keep it quiet
+[02:10] <Spook> checking
+[02:12] <Lemma> on whose machines
+[02:15] <Kain> the usual ones
+[02:17] <Lemma> of course
 ```
 
 Koen began checking the remaining systems. The patch would close one route and leave another. Administrators would install it, see the reported problem disappear and stop looking.
@@ -983,7 +1080,7 @@ Eva turned another page, then closed the book. “You call this cleaning, but wh
 
 Koen asked me for another checksum before I could answer.
 
-At two, Spook left. At half past, Eva packed her books.
+Not long after, Spook left. At half past, Eva packed her books.
 
 “Good night,” I said.
 

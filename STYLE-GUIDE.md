@@ -14,6 +14,23 @@ This is not yet a prose style sheet. It records effects the writing should prese
 - Institutions that are neither monolithic nor stupid.
 - Moral ambiguity without moral emptiness.
 
+## Governing revision priority
+
+Read `drafting/BOOK-REVISION-PRINCIPLES.md` before developmental or line revision.
+The current priority is **preserve experience, remove adjudication**:
+
+- preserve the lived, material and temporal conditions from which meaning can arise;
+- remove narration, dialogue, scene endings and structural arrangements that select or certify one authorized interpretation;
+- do not confuse efficiency with precision;
+- allow details to remain incidental, resistant, contradictory or unresolved;
+- compress only when prose adds neither a new experiential pressure nor the continuing presence of life beyond the focal action.
+
+The test is not whether a scene states its theme elegantly. It is whether an attentive reader can form more than one textually supported impression while the concrete facts remain clear.
+
+### No interpretive workaround
+
+Deleting an explanatory final sentence is insufficient if the same closure has been transferred into a symbolic object, a strategically final gesture, an infallibly perceptive character, or a juxtaposition that silently tells the reader what to conclude. No character, including retrospective Pieter, possesses the book's final ontology.
+
 ## Avoid
 
 - The chosen-one reveal.
@@ -156,6 +173,8 @@ See `drafting/PROSE-AND-FORM.md`.
 
 ## Aphorism and scene-ending rule
 
+Interpretive openness is stricter than an aphorism budget. A non-aphoristic ending can still adjudicate a scene. During revision, ask whether the final image, gesture, dialogue line or juxtaposition enlarges the field of possible meaning or merely hides the authorized reading more elegantly.
+
 Do not ban short declarative reversals, fragments, or scene-ending insights. Budget them.
 
 Watch especially for repeated:
@@ -246,6 +265,8 @@ The revised rent-committee and stolen-chip exchange in
 `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is the current early-era rhythm example.
 
 Do not turn this into a quota for longer speech. Berlin under pressure, IRC, MUD output, jokes, and urgent technical work can remain terse. The test is whether different people and situations have access to different rhythms, not whether every short line is expanded.
+
+For historical IRC transcripts, terse language does not mean instant exchange. Use uneven timestamps: quick reactions may cluster, while reading, typing, file transfer, switching terminals, testing a remote system, or ordinary distraction creates gaps of several minutes. Sustained near-immediate replies belong to the late connected era, not to a 1990s modem channel.
 
 The same rule applies to narration. Concision must not remove the ordinary temporal, comparative, or causal steps a reader still needs. A line such as “Koen looked older than he had on Thursdays” is too compressed for the early-era register because the intended comparison exists only in the author’s head. Prefer the explicit human relation: “Away from the old Thursday table, Koen looked older.”
 

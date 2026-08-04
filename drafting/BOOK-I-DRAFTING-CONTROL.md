@@ -8,9 +8,15 @@ The test exists to discover whether the expanded Book I works as a lived novel a
 
 The eventual published prose remains the author's work. This test may contain useful scenes, structures, voices, and discoveries, but no sentence survives by inertia.
 
-The approved movement-level implementation beneath this control begins with `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. Where that brief proposes local scene content, its choices remain provisional and subordinate to this file.
+The accepted Movement I implementation beneath this control is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. The first review brief for the next bounded unit is `drafting/BOOK-I-MOVEMENT-II-BRIEF.md`. Where either brief proposes local scene content, its choices remain provisional and subordinate to this file.
 
-**Current execution state:** Movement I has a complete first diagnostic draft at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`. Its adjacent notes file records inventions, provenance, and identification risks. The draft is awaiting the three required reviews; Movement II is not yet authorized.
+**Current execution state:** Movement I is the accepted approximately 20,300-word diagnostic baseline at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`; its current revision priority is embedded in the prose comment and governed separately by `drafting/BOOK-REVISION-PRINCIPLES.md`. Movement II has an approved brief and a first full diagnostic draft at `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`; its biographical firewall remains suspended while the source-rich version is evaluated.
+
+## Governing revision priority
+
+For revision, use `drafting/BOOK-REVISION-PRINCIPLES.md` together with this control. Preserve lived, material and temporal experience; remove narration and structure that adjudicate its meaning. Do not treat brevity as an automatic improvement, especially where duration creates a social world. Do not preserve duration that adds neither new experiential pressure nor the continuing presence of life beyond the focal scene.
+
+HIP has protected duration. The later recursive construction-as-knowing wager remains latent and must not be used to explain HIP retrospectively.
 
 ## 1. Authority and source order
 
@@ -20,11 +26,12 @@ When drafting decisions conflict, use this order:
 2. `CANON.md`;
 3. `DECISIONS.md`;
 4. `structure/BOOK-I.md` and `structure/OPENING-AND-NARRATOR.md`;
-5. this drafting-control file;
-6. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`;
-7. `planning/BOOK-I-EXPANSION-BOARD.md`;
-8. `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`;
-9. scene-bank material and open invention.
+5. `drafting/BOOK-REVISION-PRINCIPLES.md` for revision method;
+6. this drafting-control file;
+7. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`;
+8. `planning/BOOK-I-EXPANSION-BOARD.md`;
+9. `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`;
+10. scene-bank material and open invention.
 
 A detailed scene in the test does not outrank an unresolved question in the repository. Convincing implementation is evidence, not a decision.
 
@@ -33,6 +40,7 @@ Before drafting each movement, reread at minimum:
 - this file;
 - the relevant cards in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`;
 - the relevant sections of `characters/PROTAGONIST.md` and `characters/CAST.md`;
+- `drafting/BOOK-REVISION-PRINCIPLES.md`;
 - `drafting/PROSE-AND-FORM.md`;
 - `continuity/READER-PROMISES.md`;
 - the topic-specific technology, history, theme, or scene files.

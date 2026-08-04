@@ -1,14 +1,26 @@
 # Book I — Movement I test notes
 
-**Status:** FOURTH DIAGNOSTIC REVISION — STYLE-ONLY DECOMPRESSION PASS READY FOR CLEAN READ
+**Status:** MOVEMENT I DIAGNOSTIC BASELINE — REVISION PRINCIPLES EMBEDDED / PROSE CONTENT OTHERWISE UNCHANGED
 
 **Prose file:** `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`  
-**Approximate words:** 20,400  
+**Approximate words:** 20,300  
 **Span:** Berlin, 9 November 1989, through return from HIP'97 in August 1997
 
 This is a diagnostic artifact governed by `drafting/BOOK-I-DRAFTING-CONTROL.md` and `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. No sentence, local biography, route, character name, or historical implementation becomes canon because it appears in prose.
 
-The author has completed a full read of the movement and supplied line-level, cultural, biographical-firewall, and structural corrections. The current prose preserves those accepted contents and applies a separate style-only decompression pass. Events, scene order, historical claims, character functions, and thematic architecture have not been deliberately changed. It should now be read as the **fourth diagnostic revision**.
+The author has completed a full read of the movement and supplied line-level, cultural, biographical-firewall, and structural corrections. The current prose preserves those accepted contents and applies a separate style-only decompression pass. Events, scene order, historical claims, character functions, thematic architecture, and reading prose are unchanged from the previous baseline; the 4 August revision adds embedded editorial controls at the top of the Markdown file. The standalone governing document is `drafting/BOOK-REVISION-PRINCIPLES.md`.
+
+## Current revision priority
+
+The immediate revision task is **preserve experience, remove adjudication**.
+
+- Keep lived duration, material detail, ordinary maintenance and simultaneous life where they create a world the reader can inhabit.
+- Remove retrospective explanation and any final line, object, gesture, character or juxtaposition that certifies one reading.
+- Do not compress HIP because an incident has “made its point.” Its duration is part of the temporary society's presence.
+- Do not protect duration indiscriminately; cut where repetition changes neither pressure, relation, rhythm, scale nor the sense of life continuing beyond Pieter.
+- Keep the later recursive wager latent: Pieter may eventually learn through something he has constructed, but HIP must not be rewritten as the authorized demonstration of that idea.
+
+The prose file repeats these controls in a hidden Markdown comment so that any extracted standalone draft carries its revision context.
 
 ## Reading units in the current draft
 
@@ -63,6 +75,8 @@ The clean, unusually compressed rhythm belongs increasingly to Pieter after adap
 This applies to narration as well as dialogue. Early-era prose should not omit the ordinary temporal or comparative steps a reader still needs. “Koen looked older than he had on Thursdays” was revised to “Away from the old Thursday table, Koen looked older” for this reason.
 
 The revised rent-committee/chip exchange is the current style example for early dialogue. The fourth revision extends that principle across the movement: Anke, Eva, Koen, Marit, Renske, Pieter's colleague, and the university representatives now receive less uniform line lengths and more explicit conversational work. Terse language remains where the medium or situation supports it—Berlin under bodily pressure, IRC, LPMud output, jokes, and urgent technical coordination. The aim is range, not mechanical lengthening.
+
+The IRC logs now preserve medium-specific terseness without pretending that everyone responds immediately. Consecutive lines may arrive quickly when several people are already watching, but analysis, file transfer, changing terminals, testing a remote machine, or simply composing a reply should create uneven gaps of one to several minutes. Historical IRC timing must not accidentally imitate the late-era shared-context rhythm.
 
 ### Canterbury
 
@@ -199,13 +213,14 @@ This bridge should make the progression less episodic:
 
 ## Required next workflow
 
-Do not draft Movement II before completing:
+Movement II has already been drafted. Preserve this Movement I version as the accepted diagnostic baseline while later revision proceeds under `drafting/BOOK-REVISION-PRINCIPLES.md`.
 
-1. one clean read of this fourth diagnostic revision, concentrating on whether the new rhythm feels human rather than merely longer;
-2. a structural audit against each unit's irreversible change;
-3. remaining technical and historical tuning of Berlin, Crosslink, hacker culture, HIP, and PGP;
-4. a dialogue-and-narration rhythm audit, recording both remaining over-compression and any places where the new version over-explains;
-5. chronology, character-state, source-provenance, and identification-risk confirmation;
-6. a keep / revise / remove decision for the final journey-home close.
+The next Movement I pass should be selective rather than a rewrite:
 
-Canterbury is now retained rather than placed in the cut-first category.
+1. remove adjudicating conclusions, including any final images or dialogue lines that merely hide the same authorized interpretation;
+2. preserve HIP's lived duration unless a passage repeats an experiential beat without changing scale, pressure, relation, rhythm or material texture;
+3. tune remaining technical and historical details without replacing experience with explanation;
+4. test the journey-home close for openness rather than choosing the shortest possible ending;
+5. leave the construction-as-knowing recursion latent until a later scene gives it causal and ethical force.
+
+Canterbury remains retained rather than cut-first.

@@ -153,6 +153,8 @@ The card count is not a required chapter count. Short cards may merge; long corr
 
 HIP'97 must remain a world Pieter wants to inhabit, not a pre-incubator for later companies. Pieter may already have a technical day job, but he does not yet imagine his own company; the entrepreneurial corridor begins only afterward.
 
+HIP has protected duration under `drafting/BOOK-REVISION-PRINCIPLES.md`. Its mundane work, recurrence, simultaneity and interruptions may be constitutive rather than excessive. Remove adjudicating interpretation before compressing the lived conditions from which multiple meanings can arise.
+
 # Movement II — Building, fracture, and power
 
 ## Corridor A — From employment to one-person company to shared venture, 1997–1999

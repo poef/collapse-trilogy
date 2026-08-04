@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-08-04 — Movement I interpretive-openness revision controls
+
+### Added
+
+- `drafting/BOOK-REVISION-PRINCIPLES.md`: governing revision priority **preserve experience, remove adjudication**, including interpretive openness, HIP's protected duration, and the latent construction-as-knowing wager.
+
+### Changed
+
+- `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`: replaced with the author-supplied 4 August baseline; reading prose is unchanged, while a hidden Markdown comment carries the current revision controls with the standalone manuscript.
+- Movement I notes, brief, drafting control, style guide, prose/form guide, revision checklist, expansion board, status, decisions, context, chapter navigation, and project metadata now reflect the new revision hierarchy.
+- HIP must be inhabited rather than reduced to evidence for emergence; the later recursive wager may not be used to explain it retrospectively.
+
+## 2026-08-04 — Movement II first full diagnostic draft
+
+### Added
+
+- `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`: approximately 19,800 words covering 1997–2002, from the return to the architect’s desk through the first financial-wizard profile.
+- `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.notes.md`: provenance, author decisions, historical scaffold, provisional inventions, research blockers, and first-read questions.
+
+### Changed
+
+- `drafting/BOOK-I-MOVEMENT-II-BRIEF.md`: author-approved status, suspended biographical firewall, resolved review questions, and note on the added first-customer-replacement chapter.
+- `planning/STATUS.md`, `chapters/README.md`, `DECISIONS.md`, and `project-index.json`: Movement II is now the current diagnostic artifact awaiting author review.
+
+
+## 2026-08-03 — Movement II first prose brief
+
+- Added `drafting/BOOK-I-MOVEMENT-II-BRIEF.md` for cards 13–27, provisionally spanning August 1997 to late 2001 or early 2002 at 22,000–25,000 words.
+- Defined the local movement as community becoming company infrastructure, then losing assumed equality when Pieter's private market success creates disproportionate freedom.
+- Proposed thirteen reading units covering the architect's desk, public terminal, company-by-invoice workaround, predecessor failure, living-room company, branch/workspace dispute, bank-building move, Y2K, unexpected disaster, shared scarcity, PDF survival work, hosting evidence, first position, second ending, and financial-wizard capstone.
+- Added provisional compact biographies for Bram, Sander, Niels, Ivo, and the predecessor director while keeping names, geography, disability details, ownership, disaster, and market mechanics open to author review and the fiction firewall.
+- Preserved Movement I's early-era dialogue baseline and explicitly blocked late-era compressed communication from becoming Movement II's default prose rhythm.
+- Added research gates for Dutch company continuity, public terminals, fictional geography, Y2K/disaster, the first market position, and dot-com/9-11 chronology.
+- Updated drafting control, status, context, and project metadata. Movement II prose remains unauthorized until the brief is reviewed.
+
+
+## 2026-08-03 — Movement I baseline and IRC timing correction
+
+- Accepted the style-pass manuscript as the Movement I diagnostic baseline for subsequent Book I work.
+- Spaced the “Cleaning the boxes” IRC timestamps irregularly: brief bursts remain possible, but file transfer, reading, typing, terminal changes, remote tests, and ordinary absence now create work-sized gaps.
+- Added the rule that historical transcript terseness must not imitate the frictionless response speed of late connected communication.
+- Updated the Movement I notes, brief, style guide, prose/form guide, status, context, and project metadata.
+
 ## 2026-08-03 — Movement I early-era rhythm pass
 
 - Created a fourth diagnostic Movement I revision without deliberately changing scene content, chronology, historical claims, character functions, or thematic architecture.

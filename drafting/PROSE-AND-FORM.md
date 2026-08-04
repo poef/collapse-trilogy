@@ -2,6 +2,34 @@
 
 **Status: DRAFTING GUIDE DERIVED FROM TEST NOVELLAS**
 
+## Current revision priority — preserve experience, remove adjudication
+
+The governing distinction is not **long versus concise**, but **generative experience versus interpretive control**. Preserve the duration, recurrence, material detail and ordinary activity through which a world becomes perceptible. Remove prose that explains, certifies or settles what that experience means.
+
+Meaning may be distributed across objects, bodies, practical work, disagreement, later scenes and the reader's own pattern-making. No narrator, character or formal arrangement may function as the book's authorized interpreter.
+
+Revision questions:
+
+- Does the scene remain worth inhabiting before its thematic use is understood?
+- After removing an explanatory conclusion, does the scene still permit only one sanctioned account?
+- Is the final image genuinely open, or is it an explanation disguised as symbolism?
+- Are apparently incidental details allowed to remain incidental?
+- Has compression removed lived duration that creates scale, simultaneity or independent social presence?
+
+See `drafting/BOOK-REVISION-PRINCIPLES.md` for the complete constraint.
+
+## Protected duration — HIP
+
+HIP is not primarily evidence for a claim about emergence. Its duration is constitutive. Work, food, queues, jokes, weather, failed systems, bodies, cables and interruptions must accumulate until the temporary society has a presence beyond Pieter's immediate attention.
+
+Do not cut merely because a passage has “made its point.” Cut when it repeats an experiential beat without changing scale, relation, pressure, rhythm or material texture. After a proposed cut, ask whether the reader still experiences a society coming into being or merely understands that one did.
+
+## Long-arc recursive wager — construction as a mode of knowing
+
+At a later consequential point, Pieter should encounter something he has made and recognize a completed pattern he could not have formulated before making it. Construction must be part of the knowing, but the prose must leave several accounts alive: tacit prior knowledge, discovery through architecture, accidental pattern, external reality, or retrospective projection.
+
+Do not announce this recursion in HIP or resolve it through a polished paradox. It belongs where recognition changes action and carries ethical cost.
+
 ## Controlled leakage
 
 The default mode is lived scene first, retrospective interpretation second.
@@ -138,4 +166,4 @@ This formal convergence should be felt even if most readers never diagram it.
 
 ## Era-specific compression
 
-Early- and middle-era prose may be concise, but it should not depend on omitted shared context that the characters and reader do not yet possess. Preserve ordinary explanatory, temporal, and comparative links in both dialogue and narration. Reserve conspicuously clean, premise-rich compression for Pieter after the music device and for connected late-era communication. When recall fails or an unconnected person enters, restore the missing steps. Do not mechanically lengthen every exchange: medium, urgency, intimacy, fatigue, and character should determine rhythm.
+Early- and middle-era prose may be concise, but it should not depend on omitted shared context that the characters and reader do not yet possess. Preserve ordinary explanatory, temporal, and comparative links in both dialogue and narration. Reserve conspicuously clean, premise-rich compression for Pieter after the music device and for connected late-era communication. When recall fails or an unconnected person enters, restore the missing steps. Do not mechanically lengthen every exchange: medium, urgency, intimacy, fatigue, and character should determine rhythm. Historical transcripts carry the same distinction: an IRC log may be verbally terse while still showing the elapsed time needed to read, type, transfer files, change terminals, run a test, or make coffee. Avoid continuous minute-by-minute call-and-response unless the scene is genuinely a brief burst.

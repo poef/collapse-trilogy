@@ -81,7 +81,7 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
-## Current state as of the 2026-08-03 snapshot
+## Current state as of the 2026-08-04 snapshot
 
 The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
 
@@ -89,7 +89,7 @@ The project is translating the results of two compressed test novellas into guid
 
 The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` supplies the reviewable construction plan for the opening through HIP'97, and `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is now an approximately 20,400-word fourth diagnostic revision awaiting a clean confirmation read. It preserves the revised crowd opening, Canterbury transition, distributed student-room community, corrected early hacker ethic, and fictionalized 1994 residence-network/users'-association bridge, while loosening the overly uniform clipped rhythm of early dialogue and narration without deliberately changing scene content. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
+The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is an approximately 20,300-word accepted Movement I diagnostic baseline. Its 4 August revision leaves the reading prose unchanged while embedding the current controls from `drafting/BOOK-REVISION-PRINCIPLES.md`: preserve experience, remove adjudication; protect HIP's constitutive duration; and keep the later construction-as-knowing recursion latent. Movement II now has an approved brief and a first full diagnostic draft covering 1997–2002. The author has completed a first read: the movement works structurally but needs selective revision for density, character-voice variation, technical precision, financial clarity, Renske's independent stakes, and less adjudicating prose. Its biographical firewall remains suspended for the source-rich diagnostic pass. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
 ### Book II — The Prophecy Conspiracy
 
@@ -188,6 +188,8 @@ Useful modes are defined in `planning/AI-COLLABORATION.md`:
 When no mode is stated and an idea is visibly early, default to **incubate**.
 
 Core prose rules:
+
+The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIPLES.md`: preserve lived, material and temporal experience; remove narration and structure that adjudicate its meaning. HIP has protected duration. A later construction-as-knowing recursion remains latent and unresolved.
 
 - concrete human experience before abstract cosmology;
 - emotional action before thematic interpretation;
@@ -356,6 +358,7 @@ Read:
 
 Read:
 
+- `drafting/BOOK-REVISION-PRINCIPLES.md`
 - `drafting/CHAPTER-TEMPLATE.md`
 - `drafting/SCENE-TEMPLATE.md`
 - `drafting/REVISION-CHECKLIST.md`
