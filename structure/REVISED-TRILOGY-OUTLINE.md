@@ -23,7 +23,7 @@
 
 ---
 
-# Book I — Creation / The Pattern-Maker
+# Book I — Emergence / The Pattern-Maker
 
 ## 1. 2048 frame; early era — Berlin — 9 November 1989
 
@@ -317,7 +317,7 @@ P connects the transcript to Babel recurrences, future-oriented fiction, and eve
 
 ---
 
-# Book III — Surrender / The Pattern beneath Reality
+# Book III — Chrysalis / The Pattern beneath Reality
 
 ## 1. Late era / narrative present — Amsterdam — 2048
 
@@ -435,7 +435,7 @@ The embedded cases finally align. Curses, healings, markets, legal declarations,
 
 ## 15. Late era — Connected household and confrontation with Amira — 2048
 
-Amira shows P the people his intervention would endanger: shared couples, children formed with mediation, disabled users, and communities whose identities exist partly in the network. She also turns his own history against him: mediation gave him access to social life, and he now calls deeper mediation catastrophe partly because he cannot inhabit what it gives others. P cannot dismiss this. He sees that far-future humanity is not an invader but the possible noospheric weight of innumerable descendants. Their emergence may be unavoidable; singularity, timing, compulsion, and retained plurality are not.
+Amira shows P the people his intervention would endanger: shared couples, children formed with mediation, disabled users, and communities whose identities exist partly in the network. She also turns his own history against him: mediation gave him access to social life, and he now calls deeper mediation catastrophe partly because he cannot inhabit what it gives others. P cannot dismiss this. He sees that far-future humanity is not an invader but the possible noospheric weight of innumerable descendants. Their emergence may appear overwhelmingly likely in every concept the current model can represent; singularity, timing, compulsion, retained plurality, and the possibility of later novelty remain open.
 
 - **Book role:** Converts prevention into the narrower problem of incarnation.
 - **Strand role:** P relinquishes the goal of restoring the old world.
@@ -458,22 +458,25 @@ P destroys the operational theory: notebooks, models, audience maps, thresholds,
 - **Trilogy role:** Leaves the reader with a grimoire without recipes.
 - **Messianic undertow:** P destroys the secret doctrine before becoming unavailable to later followers; the action must remain equally legible as responsibility, self-erasure, and preparation for martyrdom.
 
-## 18. Late era — Film-rights negotiations — 2048
+## 18. Late era — Rights, treasury, and the orphaned agency — 2048
 
-P acquires the adaptation rights to the obscure novel and commits nearly all of his remaining fortune. He speaks vaguely about production, contradictory interpretations, and the inability of one medium to settle another. The principal narrative ends before the machinery is explained. The reader may assume P intends to oversee a more powerful film spell himself. **[NEW exact rights negotiation and apparent final image]**
+P acquires the adaptation rights to the obscure novel and commits nearly all of his remaining fortune. During the negotiations or their immediate aftermath, Nadia or another investigator discovers that P has already placed the rights and treasury inside an AI-controlled legal entity with no staff, board, beneficiary, or surviving administrative key. It can incorporate temporary companies, hire lawyers and artists, release milestone payments, and commission incompatible adaptations. P has discarded the keys. **[RELOCATED mechanism; exact reveal form requires research]**
 
-- **Book role:** Provides an emotionally complete apparent ending centred on P's final decision.
-- **Strand role:** P appears to replace targeted theory with an artistic intervention.
-- **Trilogy role:** Brings the physical book, the book inside the story, and its future adaptation into one circular pattern.
+- **Book role:** Resolves how the work may remain in circulation without P selecting one authoritative version.
+- **Strand role:** P surrenders practical and artistic control while imposing an irreversible process.
+- **Trilogy role:** Preserves the autonomous-pattern irony without allowing it to become the final answer.
+- **Guardrail:** The agency guarantees attempts at dissemination, not reading, participation, novelty, or success.
 
-## Epilogue — International film trade / financial newspaper — several months later
+## 19. Late era — The spell P cannot finish — 2048
 
-An investigative article asks who is making the film and why several respected writers and production companies claim to possess incompatible commissions. P, still known publicly as the financial wizard, has been missing for months. The reporter discovers that the rights and treasury belong to an AI-controlled legal entity with no staff, board, beneficiary, or surviving administrative key. It incorporates temporary companies, hires lawyers and artists, releases milestone payments, and may be commissioning several adaptations at once. P discarded the keys before disappearing. While the article is being prepared, the agency commissions another version. **[NEW definitive epilogue mechanism; exact publication and contracts require research]**
+P recognizes the possible limit in the apparently complete noosphere model: it can contain everything expressible at its historical cutoff without containing the meaning of a concept that does not yet exist. Anything he can formulate fully may already belong to the landscape he is trying to escape.
 
-- **Book role:** Adds one final reversal without revealing whether the counter-spell succeeds.
-- **Strand role:** P has surrendered artistic control but imposed an irreversible process.
-- **Trilogy role:** Completes the ouroboros: a story about autonomous patterns ends by creating a non-human pattern-maker, quietly preserving the possibility of a more conventional AI catastrophe.
-- **Messianic undertow:** The article occupies the space after an absent founder: contradictory instructions become disputed teachings and the agency continues his purpose without anyone able to ask what he meant. The article itself must not explain this analogy.
+He therefore completes the book not as a proposition but as a performative arrangement of experiences, contradictions, incompatible interpretations, and invitations. He can construct the conditions. He cannot specify what readers must create or know whether they create anything at all.
+
+- **Book role:** Completes P's action and sacrifice without supplying a cosmological verdict.
+- **Strand role:** P gives up authorship, control, and knowledge of the outcome.
+- **Trilogy role:** Makes real reader participation necessary and therefore unknowable from inside the text.
+- **Final rule:** End here. No later article, transformed intelligence, completed film, reader response, or future retrospective confirms success or failure.
 
 # Cross-cutting execution rules added after test reading
 

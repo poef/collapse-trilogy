@@ -53,25 +53,39 @@ Consequences:
 - other people’s attachment to imperfect structures can look irrational;
 - the costs of crossing fall disproportionately on people without his mobility.
 
-## Moral progression
+## Moral and psychological progression
 
-### 1989
-Crosses a personal or political boundary for curiosity, loyalty, or courage.
+Pieter's development is not innocence → error → patience. Core traits persist, but their balance changes through repeated partial success.
 
-### Early 1990s
-Learns that rules can be bypassed and that technical ability creates status.
+### 1989 — discovery and youthful optimism
 
-### Late 1990s
-Turns exploration into money and identity reinvention.
+Crosses a personal or political boundary for curiosity, loyalty, or courage. He is socially uncertain but still open, earnest, excitable, and surprised by what the world can become. He assumes that seeing a mechanism clearly can help people change it.
 
-### 2001
-Survives or profits because he is willing to use tools respectable actors reject.
+### Early 1990s — rebel confidence
 
-### Later career
-Uses wealth to fund systems that promise direct understanding and broad access.
+Learns that rules can be bypassed and that technical ability creates status. He becomes playful, transgressive, competitive, and more willing to believe that a constructed boundary has lost its moral authority. He argues, boasts, improvises, and treats opposition as evidence that someone has failed to understand the system.
 
-### 2048
-Faces a world where his deepest value has been realized in a form that excludes him and may dissolve the separateness he wanted others to cross.
+### Late 1990s — builder authority
+
+Moves from entering systems to creating code, institutions, and companies on which others depend. He becomes more socially forceful in familiar settings and begins to speak with authority before noticing that people are waiting for his judgment. Success strengthens both his generosity and his belief that architectural competence justifies decision-making power.
+
+### 2000–2001 — the worst kind of succeeding
+
+His projects work enough to prove change possible but not enough to transform the larger structures around them. He neither succeeds decisively nor fails hard enough to stop. He profits from one correctly perceived collapse while discovering that being right creates unequal freedom and relational damage.
+
+### Early and middle career — cynicism
+
+Repeated partial success hardens frustration into cynicism rather than patience. Dry humour becomes sharper and more defensive. Cynicism feels like wisdom because it predicts institutional absurdity, but it increasingly protects him from disappointment and lets him stand outside failures he helped produce.
+
+### Later career — post-cynic construction
+
+He does not return to innocence. He learns that a foolish action does not define a foolish person, and that behaviour may arise from incentives, fear, fatigue, identity, and obligations outside his view. Accurate negative feedback rarely produces the change it demands. He increasingly builds examples, hospitable structures, and alternatives rather than trying to condemn people into agreement.
+
+This is a change in perception before it is a method. In action it becomes visible as constructive demonstration rather than moral self-description.
+
+### 2048 — open possibility without control
+
+Faces a world where his deepest value has been realized in a form that excludes him and may dissolve the separateness he wanted others to cross. His final act no longer attempts to deliver the correct answer. He constructs conditions under which readers may create something he cannot formulate, command, or know to have succeeded.
 
 ## Apparent hero arc
 
@@ -102,7 +116,7 @@ Faces a world where his deepest value has been realized in a form that excludes 
 
 During scarcity, money is not personal wealth to him. It is “funny money”: numbers that can be shifted to keep the group alive but cannot buy groceries until clients pay. The owners allocate cash by immediate need and track what the company owes each of them.
 
-Pieter's first private market position is a deliberate divergence from that communal habit. He keeps a disclosed reserve, spends some supporting the group, and risks the remainder on a structure he thinks he sees. The payoff is the first moment capital becomes a tool he alone can direct. That change matters more than the trading mechanics.
+Pieter's first private market position is a deliberate divergence from that communal habit. He keeps a disclosed reserve, spends some supporting the group, and risks the remainder on a structure he thinks he sees. The instrument limits his maximum loss to the stake but can still erase a meaningful part of the future he and Renske are trying to build. Disclosure to the company does not substitute for discussing that shared future with her. He closes the position before 11 September 2001. The payoff is the first moment capital becomes a tool he alone can direct. That change matters more than catching the exact market bottom.
 
 ## Openness, closure, and architectural authority
 
@@ -496,6 +510,16 @@ humanity's inherited stories, or attractive because it converts his guilt into a
 
 His sacrifice proves that he is committed. It does not prove that he is right.
 
+
+## Retrospective limitation — sentences and consequences
+
+A central limit on Pieter's narration is:
+
+> I understood each sentence and had never lived inside their consequences.
+
+He may report exactly what someone told him and still fail to inhabit the experience behind it. Retrospective clarity does not grant complete moral comprehension. Avoid making him his own ideal critic through polished apologies, perfect categories of harm, or narration that settles which interpretation was correct.
+
+He can know more than he knew then. He cannot know everything the novel knows.
 
 ## Test-reading lesson: language
 

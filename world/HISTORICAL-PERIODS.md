@@ -69,7 +69,7 @@ Connection created, fought over, and surrendered.
 - the machine-native semantic network;
 - public inquiries, disconnected communities, and connected civic systems;
 - CERN and Berlin revisited;
-- P's archive, the 2026 novel, the apparent film-rights ending, and the autonomous production agency revealed in the epilogue.
+- P's archive, the 2026 novel, the autonomous production agency revealed before the final spell, and the unresolved reader-dependent ending.
 
 ### Narrative function
 

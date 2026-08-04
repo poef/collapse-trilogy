@@ -18,6 +18,14 @@ Pieter may believe that:
 
 The reader must retain alternatives.
 
+## Incompleteness remains an author model
+
+The deep model now permits temporal consciousness to create genuinely new semantic structures. The published trilogy must not certify that this happened.
+
+A late Pieter may infer that a model fixed at one historical moment cannot represent a concept that does not yet exist. Readers must still be able to interpret the same evidence as model error, cultural innovation, self-fulfilment, collective invention, or ordinary historical contingency.
+
+The distinction between an attractor and a destiny is central. It is not proof of metaphysical free will.
+
 ## What mathematics may prove
 
 Book III may establish a negative theorem:
@@ -75,4 +83,4 @@ His sacrifice proves commitment, not correctness.
 
 The ideal response is:
 
-> I do not know whether Pieter was right about the noosphere. I do know that the systems and choices he feared had become real.
+> I do not know whether Pieter was right about the noosphere. I do know that the systems and choices he feared had become real, and that the book could not settle what readers might still create afterward.

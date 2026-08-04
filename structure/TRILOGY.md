@@ -4,7 +4,7 @@
 
 ## Core progression
 
-### Book I — Creation / The Pattern-Maker
+### Book I — Emergence / The Pattern-Maker
 
 A historical coming-of-age story framed by the two-line 2048 confession and ending at Amsterdam Centraal. Pieter finds belonging, discovers that he can perceive and influence patterns, emerges wealthy from the second collapse, acquires the neural company, develops the music and memory systems, and sees their genuine civic boon become inseparable from structural exclusion.
 
@@ -12,7 +12,7 @@ Reader experience:
 
 > How did Pieter become capable of causing this?
 
-### Book II — The Prophecy Conspiracy
+### Book II — Agency / The Prophecy Conspiracy
 
 A fair-play conspiracy mystery. Pieter and the reader investigate a real network whose eerily accurate forecasts appear to come from the future. At Gdańsk he genuinely stops ratification, then learns that his intervention was itself forecast. The political victory opens the deeper mystery of Moth’s archive, Janus continuity, and the apparent source beyond the present.
 
@@ -20,9 +20,9 @@ Reader experience:
 
 > Who are the conspirators, how do they know the future, and can Pieter solve the pattern before his response completes it?
 
-### Book III — Surrender / The Pattern beneath Reality
+### Book III — Chrysalis / The Pattern beneath Reality
 
-An occult, scientific, and metaphysical investigation. A negative theorem destroys the future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena. He adopts the noosphere as his strongest model without proving it true, destroys the targeting knowledge, and releases the novel through an autonomous production entity.
+An occult, scientific, and metaphysical investigation. A negative theorem destroys the future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena. He adopts the noosphere as his strongest model without proving it true, discovers only very late that the present semantic landscape may be incomplete, destroys the targeting knowledge, and constructs a reader-dependent spell whose outcome the trilogy cannot narrate.
 
 Reader experience:
 
@@ -50,7 +50,7 @@ The noosphere is a working explanation, not a confirmed answer.
 - Documentary material increases as Pieter loses exclusive authority over the story.
 - Early dialogue is socially incomplete; late connected dialogue becomes unnaturally efficient, with omitted premises made visible when connected people speak to refusers or incompatible people.
 - Signals and Lives place unruly source material beside Pieter's increasingly standardized taxonomy.
-- The epilogue removes the narrative from Pieter's voice completely.
+- A late documentary reveal temporarily removes the narrative from Pieter's voice to expose the dissemination mechanism, then the final reader-dependent spell ends without an outside authority.
 
 ## Moral progression
 
@@ -83,6 +83,6 @@ Pieter remains the gravitational centre while the camera widens:
 
 - Book I is overwhelmingly Pieter, with rare departures that reveal the first limits of his account.
 - Book II uses selective other viewpoints to show distributed knowledge, present consequences, and urgency.
-- Book III increasingly allows the story to escape him until the epilogue proceeds without his voice.
+- Book III increasingly allows the story to escape him. A documentary reveal exposes what he built, but the final spell escapes every narrator because its outcome depends on readers outside the text.
 
 Anke remains a deliberate exception: mostly offstage, without a regular viewpoint, she suggests a whole life through a few strong emotional strokes.

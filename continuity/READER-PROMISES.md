@@ -7,6 +7,7 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | What is the third world ending? | Opening line | Trilogy | progressive partial reveal | OPEN |
 | How was it because of him? | Opening line | Book II–III | moral and technical answer | OPEN |
 | Why is this book being written now? | opening / early capstones | Book III | narration is an intervention during the crisis | OPEN |
+| Can readers create something the model cannot represent? | very late Book III | beyond the book | deliberately unknowable from inside the text | DELIBERATELY UNRESOLVED |
 | Why can he not participate? | Book I | Book I–II | personal and technical answer | OPEN |
 | Is apparent magic real? | Book I | Book I | establish yes, explanation later | OPEN |
 | What fell before the Wall physically fell? | 1989 chapters | Book I | shared belief and authority | PROVISIONAL |
@@ -25,7 +26,7 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | Is the narrator reliable? | Opening | End | sincere but knowledge-limited | OPEN |
 | Is P becoming a saviour, a martyr, a fraud, or merely an absent founder? | Book II–III | never singularly answered | structural messiah pattern with secular and noospheric readings | DELIBERATELY UNRESOLVED |
 | Does sacrifice make P's intervention true or only irreversible? | Book III | End | commitment is proven; correctness is not | DELIBERATELY UNRESOLVED |
-| Is the autonomous agency preserving his purpose or manufacturing a posthumous doctrine? | Epilogue | never confirmed | incompatible readings continue | DELIBERATELY UNRESOLVED |
+| Is the autonomous agency preserving his purpose or manufacturing a posthumous doctrine? | late Book III reveal | never confirmed | incompatible readings continue | DELIBERATELY UNRESOLVED |
 
 | Is there a conspirator at the centre of Janus? | Book II | Book III | apparent future director gives way to agency without an agent | OPEN |
 | Are people becoming a hivemind? | Book II–III | Book III | no; individuality persists while higher-order agency emerges | DELIBERATELY REFRAMED |
@@ -67,9 +68,9 @@ At the end of each act:
 | Is accurate information about another person the same as closeness? | Book I late | Trilogy | relationships keep the distinction open | DELIBERATELY UNRESOLVED |
 | Who is far-future humanity? | Book II ending | Book III | apparent antagonist becomes attractor | OPEN |
 | What knowledge does P destroy? | Book III | ending | operational targeting method, not broad cosmology | OPEN |
-| Who is actually making the film? | apparent Book III ending | epilogue | autonomous production entity with no human controller | CANON REVEAL |
+| Who is actually making the film? | late Book III | before final spell | autonomous production entity with no human controller | CANON REVEAL |
 | Does the film spell work? | Book III ending | never confirmed | reader interpretation | DELIBERATELY UNRESOLVED |
-| Is the autonomous entity merely a production mechanism or another apocalypse seed? | epilogue | never confirmed | quiet final irony | DELIBERATELY UNRESOLVED |
+| Is the autonomous entity merely a production mechanism or another apocalypse seed? | late Book III reveal | never confirmed | quiet irony before unresolved ending | DELIBERATELY UNRESOLVED |
 
 
 ## Mystery and cosmology promises

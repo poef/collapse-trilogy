@@ -114,6 +114,27 @@ The novel should ask whether humanity can become the substrate of a larger intel
 
 See `cosmology/EMERGENT-INTELLIGENCES.md`.
 
+## Attractor is not destiny
+
+A sufficiently strong model can make one future feel inevitable because every presently represented route converges toward it. That does not make the model complete.
+
+Temporal participants may create concepts, distinctions, and commitments for which the current model has no representation. This is not merely a low-probability event inside the forecast and not the intervention of one exceptional chosen person. The incompleteness belongs to every model built from an existing semantic world.
+
+The trilogy should keep this possibility hidden until very late in Book III so that inevitability retains its cosmic-horror force.
+
+## Post-cynic agency
+
+Pieter's mature alternative to control is not more accurate condemnation. He learns that negative feedback rarely produces the change it demands and that a bad action does not exhaust the identity of the person who performed it.
+
+Agency therefore becomes constructive and invitational:
+
+- build an example;
+- make another practice inhabitable;
+- create conditions for participation;
+- preserve room for a response the builder cannot specify.
+
+The final book-as-spell is the largest form of this practice. It does not deliver the correct future; it attempts to leave room for readers to create one not already represented.
+
 ## The novel's opposing form
 
 The connection system offers one coherent interpretation and acts on it.

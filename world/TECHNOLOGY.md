@@ -242,7 +242,7 @@ By 2048, some AI systems can act through persistent legal and economic structure
 - AI agents that negotiate, hire, litigate, commission, and adapt tactics;
 - distributed custody designed to survive the disappearance of any founder.
 
-Such an entity is not literally unstoppable in every physical or legal sense, but no single person has the authority or key required to terminate it. P uses this architecture for the autonomous film agency in the epilogue.
+Such an entity is not literally unstoppable in every physical or legal sense, but no single person has the authority or key required to terminate it. P uses this architecture for the autonomous film agency revealed inside the final movement before the reader-dependent spell.
 
 Its mandate guarantees continued adaptation and cultural circulation, not a canonical creative result. It does not receive P's noospheric targeting theory.
 

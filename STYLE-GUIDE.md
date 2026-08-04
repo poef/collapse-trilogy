@@ -288,3 +288,32 @@ Restore messier, more explicit speech when:
 
 The contrast should first feel impressive, then increasingly reveal forgotten communicative
 labour.
+
+
+## Retrospective Pieter is not the moral authority
+
+He may reconstruct mechanisms, chronology, and exact wording with unusual clarity. He must not routinely provide the perfect apology or the final ethical category of his own failure.
+
+Use the limit:
+
+> I understood each sentence and had never lived inside their consequences.
+
+Let the reader and other characters retain interpretations Pieter cannot fully inhabit.
+
+## Characters continue outside Pieter
+
+Distinct voices do not require stable thematic departments. Competencies overlap; moods and judgments vary with fatigue, fear, money, health, intimacy, family, grief, and events outside the narrated scenes.
+
+A character should enter as someone who has been living since the last appearance, not as the function the current scene needs.
+
+## Pieter changes with age
+
+Preserve core traits while changing their balance:
+
+- youthful earnest optimism;
+- rebel confidence and pleasure in crossing boundaries;
+- builder authority and belief in his own models;
+- prolonged partial success hardening into cynicism;
+- later post-cynic construction without restored innocence.
+
+Show this through humour, argument, risk, status, and action rather than retrospective labels.

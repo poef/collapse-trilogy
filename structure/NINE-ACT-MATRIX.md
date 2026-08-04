@@ -14,7 +14,7 @@ The acts are dramatic movements braided across all three chronological strands. 
 | II | 3 | False victory opens deeper mystery | personal harm cannot be repaired | Janus, Moth’s archive, and prophecy lineage become legible | Gdańsk ratification is stopped, Pieter’s intervention is revealed as forecast, and knowledge appears to originate beyond the present |
 | III | 1 | Message theory fails | dot-com foresight, profit, failed love, and 9/11 end belonging | current AI and the 2026 novel prepare the acquisition | stable backward information is ruled out; prophecy remains |
 | III | 2 | Pattern beneath explanation | — | neural acquisition and archive are reinterpreted | myth, religion, psychedelics, magic, and the ambiguous attractor model emerge |
-| III | 3 | Surrender control | — | — | notes destroyed; apparent film-rights ending; autonomous-production epilogue; no outcome |
+| III | 3 | Surrender control | — | — | notes destroyed; autonomous dissemination revealed; performative reader-dependent spell completed; outcome unknowable |
 
 ## Act design questions
 

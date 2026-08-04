@@ -11,6 +11,8 @@ Read the prose once before using these notes. This file separates source-derived
 
 ## 1. What this version tests
 
+The first diagnostic manuscript is intentionally preserved unchanged while feedback accumulates. The next test revision is governed by `planning/TEST-READING-CONCLUSIONS-2026-08-04.md` and the updated Movement II brief.
+
 Movement II tests whether Book One can sustain a second local story after HIP:
 
 > a distributed community becomes a co-owned company; shared work and scarcity deepen belonging; Pieter’s retained reserve becomes a private market position; the resulting independence fractures the equality on which the company depended; a public profile converts the group’s history into the simpler identity **financial wizard**.
@@ -111,7 +113,7 @@ The source account that local telephony and cable failed while IRC remained usab
 ### Bankruptcy and customer continuity
 
 - what services and contracts could continue during Dutch bankruptcy proceedings;
-- rights around the proprietary editor, existing customer copies, licence service, and replacement work;
+- rights around the proprietary modules, existing customer licences, caretaker-approved continuation, replacement-server installation, and gradual module replacement;
 - whether the receiver needs to appear or can remain outside Pieter’s view.
 
 ### Public terminals
@@ -165,3 +167,20 @@ Read the entire movement before line editing. The most important test is whether
 > shared work becomes shared ownership; shared ownership survives scarcity; private optionality then changes the meaning of staying.
 
 If that holds, revise chronology, finance, technical history, and dialogue texture without rebuilding the movement’s causal spine.
+
+
+## 11. Accepted direction for the next test version — 4 August 2026
+
+- Preserve the current structure and company duration; revise selectively.
+- Remove the invented licence server and use the real multi-tenant/open-core/proprietary-module transition.
+- Compress the general CMS explanation and the PDF extraction mechanics.
+- Preserve and clarify the put-warrant corridor for non-specialist readers.
+- Give Renske independent shared-future stakes in the unilateral risk.
+- Close Pieter's position before 11 September 2001.
+- Cut or disrupt at least half the aphoristic closing chimes.
+- Vary voices, moods, and confrontation shapes.
+- Treat “I understood each sentence and had never lived inside their consequences” as a limit on retrospective Pieter.
+- Let supporting characters possess overlapping competence, inconsistency, and off-page lives.
+- Make Pieter's movement from optimism toward early cynicism visible without granting him later post-cynic wisdom.
+
+The manuscript itself has not yet been altered to implement these decisions.

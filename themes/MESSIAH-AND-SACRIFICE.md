@@ -155,7 +155,7 @@ The physical novel repeats the pattern it depicts:
 - it survives that figure;
 - readers receive knowledge no surviving in-world character possesses in complete form;
 - disagreement about the story keeps the pattern active;
-- the epilogue reveals an institution carrying the work beyond its absent creator.
+- a late documentary reveal establishes an institution carrying the work beyond its absent creator before the final unresolved spell.
 
 The book therefore does not merely refer to a messiah pattern. It becomes another vehicle through
 which the pattern reproduces.

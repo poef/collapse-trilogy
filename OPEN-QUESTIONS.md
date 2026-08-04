@@ -134,6 +134,9 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What does conscious Time experience?
 - Is entropy eating Time, feeding it, or causing it to reproduce?
 - Which answers must remain hidden author knowledge?
+- What threshold distinguishes a passing new thought from genuinely new noospheric structure?
+- How can the story hint that temporal participation creates novelty without naming the rule before late Book III?
+- Which apparent inevitability remains frightening even after the attractor/destiny distinction becomes available?
 
 ## Apparent magic
 
@@ -253,7 +256,8 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - How directly does the fictional writer resemble the real author?
 - Does the alias appear inside the story before publication?
 - What cost does the counter-spell impose on connected people who never chose it?
-- Does it avert convergence, split it into multiple futures, or create a new danger?
+- What concrete experiences can the book arrange without specifying the new concept readers may or may not create?
+- Where must the autonomous production mechanism be revealed so the final pages still end before confirmation?
 
 ## Crisis state and risk-seeking
 
@@ -513,21 +517,18 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which political disagreement is resolved so successfully that the missing conflict becomes frightening?
 - How much explicit explanation remains necessary after these examples?
 
-### Final book, sacrifice, and epilogue
+### Final book, sacrifice, and unresolved outcome
 
 - How funny or absurd should P's discovery of the obscure novel feel?
-- Who helps him secure the adaptation rights before learning that no human will control production?
+- Who helps him secure the adaptation rights before learning that no human will control dissemination?
 - What exact operational material must be destroyed?
 - Must P erase parts of his augmented memory to prevent reconstruction?
-- What does the main narrative show before it appears to end with the rights purchase?
 - What legal and technical structure lets the autonomous entity own rights, hold wealth, and hire people?
-- Does it commission several films immediately or begin with competing scripts and treatments?
-- How are mutually incompatible briefs generated without embedding P's noospheric theory?
-- Which journalist, publication, and industry mystery frame the epilogue?
-- What evidence proves there is no board, beneficiary, override key, or living controller?
+- At what point before the final spell is that mechanism revealed?
+- How can its continuing activity remain clearly insufficient to prove reader participation or cosmological success?
 - What physical or social form does P's disappearance take?
-- What banal final transaction or commission supplies the last line?
-- How strongly should the text imply a new autonomous-agent danger without naming it?
+- What final lived action completes Pieter's spell without explaining what readers should create?
+- How does the trilogy stop before confirmation while still resolving Pieter's sacrifice and practical plan?
 
 ### Messiah pattern and noospheric contamination
 
@@ -537,7 +538,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which companion most strongly accuses him of converting guilt into a grand redemptive role?
 - What does P refuse to do because it would make the messianic parallel too convenient for him?
 - Which post-disappearance interpretations turn him into saviour, fraud, martyr, coward, or founder?
-- How can the epilogue show a posthumous institution without naming the church-like rhyme?
+- How can the late documentary reveal show a posthumous institution without naming the church-like rhyme or displacing the reader-dependent ending?
 - Which recurring images arise organically enough to support the pattern without creating a one-to-one allegory?
 - Does the title of a book, part, chapter, or in-world adaptation lightly point toward sacrifice without revealing the structure?
 

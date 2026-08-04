@@ -40,3 +40,16 @@ The final meanings create the useful contradiction:
 - The Necessary Distance
 - The Pattern Between Us
 - The Future Behind Us
+
+
+## Provisional trilogy book titles — 4 August 2026
+
+**Status: PROVISIONAL, CURRENTLY PREFERRED**
+
+- **Book I — Emergence**
+- **Book II — Agency**
+- **Book III — Chrysalis**
+
+The progression is intentionally not a simple ascent. Book I shows patterns, communities, companies, and eventually technologies emerging from local action. Book II asks who or what possesses agency inside those patterns. Book III uses **Chrysalis** for an unresolved transformation: humanity may be entering another form, but the book ends before it can certify what emerges or whether Pieter's spell changes the process.
+
+Earlier functional labels such as **Creation**, **The Prophecy Conspiracy**, and **Surrender** remain useful internal descriptors but are no longer the preferred book-title set.

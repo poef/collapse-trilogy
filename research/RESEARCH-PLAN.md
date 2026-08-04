@@ -240,7 +240,7 @@ The fictional mature system may extend these ideas without misrepresenting curre
 
 ## Priority: autonomous economic agents and film rights
 
-Research enough to make the epilogue administratively convincing without turning it into a blockchain lecture:
+Research enough to make the late documentary or live reveal administratively convincing without turning it into a blockchain lecture:
 
 - smart contracts and the limits of autonomous on-chain execution;
 - off-chain AI agents, oracles, custody, and transaction initiation;

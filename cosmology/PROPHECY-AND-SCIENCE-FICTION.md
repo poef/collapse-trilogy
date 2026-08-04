@@ -110,3 +110,12 @@ The book may be:
 - another pattern helping create what it describes.
 
 It cannot know which role it finally plays.
+
+
+## Attractor, ontology, and the Foundation guardrail
+
+Do not structure the late trilogy as a complete mathematical history model disrupted by one exceptional statistical anomaly. Pieter is not a Mule-like singular exception, and nobody possesses a hidden superior plan capable of restoring history to its correct path.
+
+Janus and the noosphere model may be extraordinarily accurate about the possibilities represented when they were made. Their structural weakness is ontological: later temporal participants may create a distinction or commitment for which the model had no representation.
+
+The goal is not to restore a plan but to preserve plural futures. A late surprise is therefore not merely a black swan inside the forecast. It may be an **ontological surprise**: something that becomes possible in terms the model did not yet possess.

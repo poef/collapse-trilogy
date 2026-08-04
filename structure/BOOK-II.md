@@ -1,4 +1,4 @@
-# Book II — The Prophecy Conspiracy
+# Book II — Agency / The Prophecy Conspiracy
 
 **Structural role:** Control / the war over the pattern
 

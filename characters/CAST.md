@@ -118,6 +118,14 @@ Possible story contact:
 Samira must want, protect, repair, and refuse things not arranged as evidence for either side. She may become a constitutional dissident within connection rather than convert to Pieter's position.
 
 
+## Ensemble rule — facets, variability, and off-page life
+
+No recurring person should become a stable department in Pieter's moral education. Social fluency, economic realism, architectural vision, humour, intimacy, and ethical perception must overlap across the cast.
+
+People change with fatigue, fear, money, health, family, confidence, resentment, grief, and events the book does not follow. A character may be perceptive in one scene and obtuse in another without either moment defining their identity. Let off-page lives appear through absence, changed behaviour, practical constraints, unfinished references, and consequences Pieter only partly understands.
+
+The novel remains centred on Pieter. The cast must nevertheless feel as though they continue living when he is absent.
+
 ## Book I company and network ecosystem [PROVISIONAL ROLES]
 
 These are role requirements, not settled characters. Biography work may merge some roles, but no one person should exist merely to supply Pieter with a skill.

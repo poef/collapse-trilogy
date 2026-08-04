@@ -87,3 +87,48 @@ Do not force this into the current HIP sequence simply to establish the idea. HI
 
 Avoid polished formulations such as “I knew it before I knew that I knew it.” Let the contradiction appear in ordinary, possibly inadequate language and remain active. Its value lies in what it changes, not in how neatly it can be stated.
 
+
+
+## Narrative authority — comprehension without possession
+
+Retrospective intelligence must not become moral ownership of every scene.
+
+Use the distinction:
+
+> I understood each sentence and had never lived inside their consequences.
+
+Pieter may reconstruct chronology, mechanism, wording, and visible consequence with precision. He must not routinely formulate the exact ethical category of his failure, deliver the ideal apology, certify another character's interpretation, or pre-forgive himself by performing the reader's criticism.
+
+Let understanding arrive in layers:
+
+- semantic comprehension;
+- practical recognition;
+- lived consequence;
+- moral change.
+
+These may be separated by years, and the final layer may remain incomplete.
+
+## Character continuity — off-page causality and variable psychology
+
+Do not distribute stable psychologies and moral functions too neatly across the cast. A character may be perceptive in one scene and obtuse in another; generous and self-protective; technically brilliant and socially attentive; financially literal and emotionally impulsive.
+
+Characters have good days, bad days, fatigue, fear, health, family, work, grief, shame, confidence, and private ambition. Important causes may remain outside the narrated scene. Show off-page life through absence, changed behaviour, interrupted references, practical constraints, and consequences Pieter only partly understands.
+
+The novel may remain centred on Pieter. It must still allow other lives to continue beyond his attention.
+
+Revision test:
+
+1. Does the character arrive as the function the plot needs, or as someone who has been living since the previous scene?
+2. Could their competence or blindness vary under present conditions?
+3. Does the scene change their life, or only Pieter's understanding?
+4. Is an inconsistency being overexplained as a clue rather than allowed to be human?
+
+## Development through changing balance
+
+A long-lived character must not retain one stable mix of optimism, confidence, humour, risk, and restraint across decades. Preserve continuity of core traits while changing their balance through consequence.
+
+For Pieter, the current long arc is:
+
+> optimism → prolonged partial success → cynicism → post-cynic constructive action
+
+Do not summarize this arc in narration. Make it visible through argument style, humour, risk tolerance, group posture, authority, response to criticism, and what he chooses to build.

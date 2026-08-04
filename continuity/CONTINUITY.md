@@ -43,7 +43,7 @@
 
 - P destroys usable targeting theory.
 - P cannot remain canonical interpreter.
-- The epilogue may reveal the autonomous continuation mechanism, but it must not confirm success, failure, a completed film, or the resulting future.
+- The final movement may reveal the autonomous continuation mechanism before Pieter completes the spell, but it must not confirm success, failure, a completed film, reader participation, or the resulting future. No post-spell epilogue follows.
 - The film is not shown completed.
 - Readers know broad principles but not operational recipes.
 

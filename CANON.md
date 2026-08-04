@@ -229,7 +229,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 ## Book escalation
 
 - **CANON:** Book I is primarily a lived historical coming-of-age story with science-fiction bookends. It contains the full late-era technology arc and only deniable uncanny material.
-- **CANON:** Book II has the provisional title **The Prophecy Conspiracy** and must function as a fair-play mystery. The reader investigates who possesses future knowledge and what future they are trying to create.
+- **PROVISIONAL TITLE SET:** The currently preferred book titles are **Emergence**, **Agency**, and **Chrysalis**. **The Prophecy Conspiracy** remains Book II's functional mystery descriptor.
+- **CANON:** Book II must function as a fair-play mystery. The reader investigates who possesses future knowledge and what future they are trying to create.
 - **CANON:** Book II ends with a persuasive apparent solution: a real conspiracy has access to information originating beyond the present. The mechanism remains unexplained.
 - **CANON:** Book III rules out ordinary stable messages from an existing future intelligence, then turns to myth, ritual, religious experience, psychedelics, magic, and uncertain semantic phenomena.
 - **CANON:** Book III presents the noosphere as Pieter’s strongest synthesis, not as a mathematically proven substrate.
@@ -237,10 +238,10 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Timeless possibility and physical collapse
 
-- **PROVISIONAL AUTHOR MODEL:** The noosphere has no intrinsic causal direction equivalent to physical time and may contain unresolved possibilities rather than explicit future information.
+- **PROVISIONAL AUTHOR MODEL:** The noosphere has no intrinsic causal direction equivalent to physical time and may contain unresolved possibilities rather than explicit future information. It is underlying but not complete: temporal participants may create genuinely new concepts, distinctions, commitments, and forms of agency that become new noospheric structure.
 - **PROVISIONAL AUTHOR MODEL:** Physical reality may be understood as the irreversible survivor of a collapse from several compatible possibilities.
 - **CANON:** The narrative must preserve alternative interpretations of the same evidence.
-- **CANON:** The fixed past constrains future possibility; some broad connected future may have become an attractor without already existing as an intentional agent.
+- **CANON:** The fixed past constrains future possibility; some broad connected future may have become an overwhelmingly strong attractor without already existing as an intentional agent. An attractor is not a destiny, but the narrative hides that distinction until very late Book III.
 - **CANON:** Prophecy is strongest about direction, role, and constraint and weak about arbitrary exact details.
 - **CANON:** Far-future humanity does not demonstrably send ordinary messages backward. Book II may make that hypothesis persuasive before Book III invalidates its mechanism.
 
@@ -295,8 +296,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** The second world ending spans the dot-com collapse and the destruction of the World Trade Center on 11 September 2001 as separate events within one historical transition.
 - **CANON:** The dot-com crash ends the 1990s technological dream of an open, borderless, automatically liberating Web.
 - **CANON:** 9/11 ends the post-1989 political dream of steadily increasing openness, stability, and the disappearance of ideological history.
-- **CANON:** Pieter foresees and profits from the dot-com collapse.
-- **CANON:** Pieter does not cause, predict, enable, or knowingly profit from 9/11.
+- **CANON:** Pieter foresees and profits from the dot-com collapse, closing his position before 11 September 2001.
+- **CANON:** Pieter does not cause, predict, enable, or knowingly profit from 9/11. The attacks do not increase his financial gain.
 - **CANON:** 9/11 will not be reframed as an occult act, noospheric spell, or event secretly caused by the protagonist.
 - **CANON:** Pieter's public reputation as a financial or market wizard arises after the dot-com collapse.
 - **CANON:** The three endings form a moral progression: the first he lived through; the second he foresaw and profited from; the third he caused.
@@ -354,16 +355,17 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 - **CANON:** Book II ends with the apparent discovery that a real conspiracy receives knowledge originating beyond the present.
 - **CANON:** Book III rules out stable messages from an existing future intelligence and allows Pieter to reinterpret the evidence as an unborn attractor, without proving that model.
-- **CANON:** Its broad emergence may be unavoidable while its exact incarnation, timing, plurality, inclusion, and violence remain malleable.
+- **CANON:** For most of Book III the attractor must feel cosmically inevitable. Very late, Pieter identifies only a possible limit: a model cannot contain the meaning of a concept that does not yet exist.
 - **CANON:** Pieter buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
-- **CANON:** The main narrative appears to end with that purchase, leaving the reader to assume Pieter will personally attempt a stronger spell through film.
 - **CANON:** Pieter destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
 - **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
-- **CANON:** An epilogue in the form of a newspaper or trade-press investigation reveals that Pieter created an economically autonomous AI production entity with its own treasury, adaptation rights, and an irreversible mandate to commission one or more incompatible versions of the work.
+- **CANON:** An economically autonomous AI production entity may own the treasury, adaptation rights, and an irreversible mandate to commission incompatible versions of the work. Its existence must be revealed within the final movement, before the reader-dependent spell is complete, not in a documentary epilogue after it.
 - **CANON:** The production entity has no living human controller, beneficiary, administrative key, or authoritative interpretation capable of terminating or settling its mandate.
+- **CANON:** The entity can continue dissemination attempts but cannot guarantee reading, participation, genuine novelty, or cosmological success.
 - **CANON:** Pieter discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
-- **CANON:** The epilogue reveals only the mechanism continuing the intervention. It never confirms whether a film is completed, whether the spell works, or what humanity becomes.
-- **CANON:** The autonomous entity carries a quiet final irony: in trying to prevent one AI-mediated collapse, Pieter may have created the seed of a more conventional autonomous-agent catastrophe.
+- **CANON:** Pieter's final book/spell is performative rather than propositional. He cannot state the new idea; he can only arrange conditions in which readers may create something neither he nor the model can specify.
+- **CANON:** The trilogy resolves Pieter's choice, sacrifice, destruction of the method, and completion of the spell. It ends before confirming whether readers participate, whether new noospheric structure appears, whether the attractor changes, or what humanity becomes.
+- **CANON:** The autonomous entity retains a quiet irony: in trying to prevent one AI-mediated collapse, Pieter may have created the seed of a more conventional autonomous-agent catastrophe, but this irony cannot displace the unresolved reader-dependent ending.
 
 ## Messiah pattern and sacrificial undertow
 
@@ -372,7 +374,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Pieter does not consciously announce or perform the role of Messiah. Other people, institutions, and later interpretations create much of the role around his absence.
 - **CANON:** The sacrifice proves irreversible commitment, not moral correctness. It must not absolve Pieter or confirm that his diagnosis and intervention were right.
 - **CANON:** Pieter cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
-- **CANON:** The autonomous production entity may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
+- **CANON:** The autonomous production entity and Pieter's absent authorship may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
 - **CANON:** Secular, psychological, technological, religious, and noospheric readings of the pattern must remain simultaneously available.
 
 ## Era texture, uneven futures, and cognitive diversity

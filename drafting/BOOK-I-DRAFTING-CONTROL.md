@@ -2,7 +2,7 @@
 
 **Status: REVIEW DRAFT / GOVERNING CONTROL FOR A DIAGNOSTIC FULL-LENGTH ARTIFACT**
 
-This file governs construction of a book-length test version of **Book I — Creation / The Pattern-Maker**. It does not authorize a definitive manuscript and does not convert provisional planning into canon.
+This file governs construction of a book-length test version of **Book I — Emergence / The Pattern-Maker**. It does not authorize a definitive manuscript and does not convert provisional planning into canon.
 
 The test exists to discover whether the expanded Book I works as a lived novel at approximately **100,000–115,000 words**: whether Pieter remains emotionally accessible across decades, whether the supporting cast acquires independent life, whether the technology remains desirable before its cost becomes visible, and whether Amsterdam Centraal feels like the consequence of the whole biography rather than the arrival of a new argument.
 

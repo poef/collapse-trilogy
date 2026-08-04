@@ -764,3 +764,60 @@ before considering removal.
 **Reason:** Concision can destroy the conditions from which meaning emerges, while explanatory prose and overdetermined structure can collapse the reader's act of interpretation. HIP must be experienced as a temporary world, not reduced to evidence for a thesis.  
 **Consequences:** Read `drafting/BOOK-REVISION-PRINCIPLES.md` before revision. Remove adjudication before compressing duration. Do not use the later recursive wager to explain HIP retrospectively.
 
+
+
+### 2026-08-04 — Movement II selective revision hierarchy
+
+**Status:** ACCEPTED REVISION DIRECTION  
+**Decision:** Preserve Movement II's structure and financial duration. Compress the Raster/CMS and PDF explanations once their dramatic function is clear, but retain and clarify the put-warrant mechanics for non-specialist readers. Pieter closes the position before 11 September 2001. Renske's objection concerns a shared future altered without discussion, not legal ownership of the reserve.  
+**Reason:** The technical corridors are currently longer than their scene function requires, while the financial mechanism must be understood for the moral fracture to work. Separating the gain from 9/11 removes an unnecessary emotional barrier.  
+**Consequences:** The next test pass is selective, not a rebuild. Research must establish a plausible Dutch retail put warrant, but the prose should explain maximum loss, leverage, expiry, timing, and imperfect exit in ordinary language.
+
+### 2026-08-04 — Netvorm continuity uses multi-tenancy and temporary module rights
+
+**Status:** ACCEPTED SOURCE-RICH DIAGNOSTIC DIRECTION  
+**Decision:** Remove the invented licence server. Netvorm's multi-tenant system continues running temporarily after bankruptcy. Raster remains open source; proprietary editorial modules remain with the estate. Customers pay the caretaker for continued use, allowing those modules to be installed for them on a replacement server while Pieter's new company gradually replaces them.  
+**Reason:** The real structure is dramatically stronger and less binary. It separates code, service, ownership, permission, value, and responsibility without requiring a full product reconstruction.  
+**Consequences:** Compress the implementation into one or two concrete customer problems. Publication-firewall review later changes any identifying combination of terminology, chronology, customer, module, or legal detail.
+
+### 2026-08-04 — Pieter understands sentences before consequences
+
+**Status:** ACCEPTED NARRATIVE-VOICE RULE  
+**Decision:** Use “I understood each sentence and had never lived inside their consequences” as a limit on retrospective Pieter. He may be exact about mechanisms, chronology, and wording without supplying the final moral diagnosis of his own failures.  
+**Reason:** Perfect ethical self-analysis makes him too easy to forgive and lets narration perform the reader's criticism.  
+**Consequences:** Remove polished apologies, routine “I understood that” adjudication, and narration that certifies one character's interpretation. Retrospective Pieter knows more than scene-Pieter but not everything the novel knows.
+
+### 2026-08-04 — Supporting characters have variable psychology and off-page causality
+
+**Status:** ACCEPTED CHARACTER RULE  
+**Decision:** Do not assign social translation, economic realism, architectural challenge, humour, and ethical consequence as stable departments across Bram, Niels, Sander, Koen, and Renske. Competencies overlap; mood and perception change; lives outside Pieter's scenes affect behaviour.  
+**Reason:** Real people are messier than thematic functions. The book can remain Pieter-centred while allowing other lives to continue beyond his attention.  
+**Consequences:** Let characters be perceptive and obtuse at different times, be wrong inside their usual competence, conflict with one another, arrive changed by off-page events, and act without teaching Pieter a lesson.
+
+### 2026-08-04 — Pieter's long arc passes through cynicism
+
+**Status:** ACCEPTED PROVISIONAL CHARACTER ARC  
+**Decision:** Develop Pieter through optimism → prolonged partial success → cynicism → post-cynic constructive action. Book I shows youthful optimism, rebel confidence, builder authority, and the growth of cynicism. Later books develop a post-cynic perception in which foolish action does not define a foolish person and examples often change more than negative feedback.  
+**Reason:** Pieter currently changes too little between seventeen and his mid-thirties. Partial successes that neither transform the world nor justify giving up provide a stronger source for his dry humour and later development than generic patience.  
+**Consequences:** Change humour, argument style, risk tolerance, authority, and response to people across eras. Post-cynicism is a broader change in perception, not merely an influence technique or return to innocence.
+
+### 2026-08-04 — The noosphere is underlying but not complete
+
+**Status:** ACCEPTED DEEP AUTHOR MODEL / HIDDEN UNTIL LATE BOOK III  
+**Decision:** The noosphere has no intrinsic physical time but is not a timelessly complete inventory of all future meaning. Temporal beings may create genuinely new concepts, distinctions, commitments, and forms of agency, which then become new noospheric structure and alter attractors.  
+**Reason:** This restores meaningful human freedom without reducing the noosphere to a secondary physical product. It also distinguishes an attractor from destiny.  
+**Consequences:** A model can map all presently represented possibilities and still fail to exhaust the future. Genuine novelty is not a convenient low-probability exception and requires participation or irreversible commitment. Avoid a Foundation-like complete history science broken by one exceptional person.
+
+### 2026-08-04 — Book III ends before the reader-dependent outcome
+
+**Status:** ACCEPTED ENDING DECISION  
+**Decision:** Keep genuine novelty hidden while Book III leans into cosmic inevitability. Very late, Pieter recognizes only the possibility that a model cannot contain the meaning of a concept that does not yet exist. His final book/spell is performative, arranging conditions in which readers may create something he cannot formulate. The trilogy ends before confirming whether this happens.  
+**Reason:** The unresolved reader participation is the point, not a missing denouement. Confirming success would turn the new possibility back into a predetermined event contained by the book.  
+**Consequences:** Resolve Pieter's act, sacrifice, destroyed method, and surrender of control. Do not show a future retrospective, transformed intelligence, or proof that a new idea entered the noosphere. Any autonomous-production reveal must occur before the final unresolved stop.
+
+### 2026-08-04 — Provisional book-title progression
+
+**Status:** PROVISIONAL TITLE DECISION  
+**Decision:** Prefer **Emergence**, **Agency**, and **Chrysalis** as the three book titles.  
+**Reason:** The sequence tracks patterns coming into being, the struggle over who or what acts through them, and an unresolved transformation whose result the trilogy cannot certify.  
+**Consequences:** Keep functional descriptors in planning files where useful, but use the provisional titles in current structural summaries.

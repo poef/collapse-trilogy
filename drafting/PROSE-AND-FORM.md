@@ -102,6 +102,25 @@ Examples:
 
 Remove dialogue tags temporarily during revision. A speaker should remain recognizable through conversational behaviour, not accent or catchphrase.
 
+## Retrospective intelligence and ethical limits
+
+Pieter's retrospective voice may be lucid without becoming the novel's final moral authority. He can understand literal sentences, technical mechanisms, chronology, and later consequences while remaining unable to inhabit what another person lived through.
+
+Avoid:
+
+- perfect next-day apologies;
+- “I understood that…” paragraphs which settle the conflict;
+- narration that confirms which character supplied the correct reading;
+- moral vocabulary that makes Pieter too easy to forgive.
+
+The narrator may know more than scene-Pieter. He does not know everything the novel knows.
+
+## Variable people, not stable cognitive departments
+
+Character syntax should remain distinctive, but no person owns one permanent mode of perception. Competencies overlap and behaviour varies with circumstance. Bram can fail to read a room; Niels can act against arithmetic; Sander can notice social cost; Koen can stop joking; Renske can misread, become impatient, or attend to a life that has nothing to do with Pieter.
+
+Let off-page causality alter entrances and exits. A person may return changed without the narration immediately explaining why. Do not turn every variation into a reveal.
+
 ## Aphorism budget
 
 Watch for repeated use of:
@@ -159,7 +178,7 @@ The books should contract gradually:
 - more repeated places, archives, and present-day investigation in Book II;
 - increasing concentration around Amsterdam and the 2048 crisis in Book III.
 
-Documentary material should progressively displace Pieter's authority. The epilogue finally reconstructs him from outside.
+Documentary material should progressively displace Pieter's authority. A late documentary reveal may reconstruct the autonomous dissemination mechanism from outside, but it must occur before the final reader-dependent spell. The last pages return to an unresolved act the book cannot interpret from beyond.
 
 This formal convergence should be felt even if most readers never diagram it.
 

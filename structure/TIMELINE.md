@@ -144,9 +144,9 @@ Dates remain provisional unless marked canon.
 - **BOOK II:** Pieter stops ratification at Gdańsk, then discovers that his intervention was forecast; the deeper mystery appears to involve knowledge originating beyond the present.
 - **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
-- **CANON:** A later newspaper/trade epilogue reveals that an autonomous AI production entity controls the rights and treasury.
-- **CANON:** P has destroyed the administrative keys and disappeared.
-- **CANON:** The epilogue reveals no completed film or outcome.
+- **CANON:** Before the final spell is complete, a newspaper/trade, legal, or live reveal establishes that an autonomous AI production entity controls the rights and treasury.
+- **CANON:** P has destroyed the administrative keys and made himself unavailable.
+- **CANON:** P then completes the performative book-as-spell; the trilogy ends before a completed film, reader response, new noospheric structure, or outcome can be shown.
 
 ## Communication-layer progression
 

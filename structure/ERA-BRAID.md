@@ -20,7 +20,7 @@
 
 - **Book I:** P acquires the neural company; the music device, memory device, latent semantic network, and cognitive loop culminate at Amsterdam Centraal, where the third collapse becomes visible.
 - **Book II:** P attempts to control the transformation, stops ratification at Gdańsk, and discovers that his resistance was already part of the forecast.
-- **Book III:** he understands the noosphere, redirects an unavoidable attractor, destroys the method, and relinquishes authority.
+- **Book III:** he adopts the noosphere as his strongest unproven model, confronts an overwhelmingly strong attractor, discovers only a possible boundary in genuine novelty, destroys the method, and relinquishes authority.
 
 ## Section test
 

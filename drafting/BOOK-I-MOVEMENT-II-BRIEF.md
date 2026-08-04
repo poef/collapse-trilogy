@@ -1,6 +1,6 @@
 # Book I full-length test — Movement II prose brief
 
-**Status: AUTHOR-APPROVED FOR FIRST DIAGNOSTIC PROSE / BIOGRAPHICAL FIREWALL SUSPENDED**
+**Status: FIRST DIAGNOSTIC PROSE COMPLETE / NEXT REVISION DIRECTION ACCEPTED / BIOGRAPHICAL FIREWALL SUSPENDED**
 
 **Movement:** II — Community becomes infrastructure  
 **Architecture cards:** 13–27  
@@ -13,6 +13,8 @@ This brief begins from the accepted Movement I diagnostic baseline. The author a
 Movement II must first work as the story of friends turning shared competence into a company, discovering that a company can preserve their community and change it at the same time, and then surviving long enough for one member's private insight to create a new inequality between them.
 
 The reader does not yet need the later platform, LARP, communications-company, neural-interface, Janus, or noosphere material. The local story must be complete and emotionally intelligible on its own.
+
+The current Movement II manuscript remains a diagnostic baseline while author feedback accumulates. Do not revise it piecemeal. The next test version is governed by `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`: compress the Raster/CMS and PDF explanations, preserve and clarify the financial corridor, replace the invented licence-server mechanism, close Pieter's position before 11 September 2001, vary voices and confrontation outcomes, and reduce retrospective moral adjudication.
 
 ## 1. Movement contract
 
@@ -93,7 +95,7 @@ The immediate causal line should remain visible:
 - HIP is not reframed as an entrepreneurial origin story.
 - In 1998, administrative delay causes Pieter to create a one-person company and invoice the still-operating predecessor.
 - In 1999, the predecessor fails.
-- The open core survives; clients follow because Pieter is known and the core is legally and technically available.
+- The open core survives, but service continuity is not automatic: Netvorm's multi-tenant installation keeps running temporarily, proprietary editorial modules remain part of the estate, and customers require a caretaker-approved transition to a replacement server while those modules are gradually replaced.
 - Friends and former colleagues join only after the failure, through different choices and at different speeds.
 - The early shared company first operates from Pieter's living room with four desktop computers and CRT monitors.
 - The secure-hosting company remains separate from Pieter's company.
@@ -102,7 +104,7 @@ The immediate causal line should remain visible:
 - Pieter uses a disclosed personal reserve left from the architecture payment after spending part of it to support the company.
 - The first market position is narrow, limited, frightening, partly wrong, and imperfectly exited.
 - The payoff creates independence and a first reputation beat, not instant celebrity or unlimited wealth.
-- Pieter neither predicts nor causes 9/11.
+- Pieter neither predicts nor causes 9/11, and he has closed the put-warrant position before the attacks.
 - The financial-wizard identity follows the crash.
 
 ### Required functions
@@ -117,6 +119,8 @@ The immediate causal line should remain visible:
 - the PDF job must show Pieter extracting structure from a document while failing to understand the institution around it;
 - hosting proximity must produce the market insight without making the hosts Pieter's research staff;
 - the private trade must create fear, doubt, and asymmetry rather than competence fantasy;
+- the put-warrant mechanics must be legible to a non-specialist reader: limited initial loss, leveraged upside, expiry, timing risk, liquidity or issuer constraints, and the possibility of losing the entire stake while being broadly right;
+- Renske's objection must arise from a shared future altered without discussion, not from a claim that Pieter's reserve legally belongs to her;
 - the public profile must simplify the group history in a way that is flattering, useful, and false by omission.
 
 ### Provisional
@@ -127,7 +131,7 @@ The immediate causal line should remain visible:
 - **Niels** is the provisional numbers-oriented friend or later partner who initially handles invoices and cash because he remembers figures and everyone else avoids them. He need not enter immediately.
 - **Ivo** is the provisional principal contact among the independent secure-hosting friends. The hosting company has other founders and a life outside Pieter's story.
 - The public-terminal incident occurs while the predecessor company still exists and becomes one reason clients know Pieter's wider circle can solve problems responsibly.
-- Renske appears through ordinary relationship continuity rather than becoming a company employee or the designated observer of its moral cost.
+- Renske appears through ordinary relationship continuity rather than becoming a company employee or the designated observer of its moral cost. Her own work, plans, fatigue, and obligations must affect how she enters scenes.
 - The company and bank building remain in a fictionalized Dutch university city whose exact geography is not named in the first diagnostic draft unless research and the fiction firewall support a choice.
 - The Saturday disaster is a researched composite or relocated historical event, not a one-to-one reconstruction of Enschede.
 - The first position may concern a listed telecom, hosting, network-equipment, or infrastructure claim whose public valuation visibly diverges from actual use. Exact instrument and target remain research-blocked.
@@ -356,16 +360,19 @@ Keep customers' sites and the open core functioning long enough to understand wh
 
 ### Obstacle
 
-The predecessor's collapse is administrative, financial, and social rather than one dramatic explosion. Accounts freeze, people avoid clear statements, proprietary components have uncertain ownership, customers want continuity, and former employees need income.
+The predecessor's collapse is administrative, financial, and social rather than one dramatic explosion. Accounts freeze, people avoid clear statements, and former employees need income. Netvorm's shared multi-tenant CMS continues serving customers because shutting it down would immediately destroy customer value and reduce the estate's residual value, but normal support has disappeared. Nobody reliably answers the phone, adds features, or owns the whole obligation.
 
-Pieter does not initially know whether preserving service is loyalty, trespass, rescue, or an accidental takeover.
+Raster, the open core, remains legally and technically available. Several commercial editorial modules above it do not. Pieter does not initially know whether preserving service is loyalty, trespass, rescue, or an accidental takeover.
 
 ### Action
 
 - customers contact Pieter because technical staff know him from demonstrations and training;
-- the open core can legally and practically continue;
-- the proprietary editorial layer cannot simply be taken and must be replaced over time;
-- Pieter's one-person company sends the invoices and becomes the provisional continuity vehicle;
+- Pieter helps keep the existing shared installation alive while no normal support organization remains;
+- his one-person company can operate an alternative server and migrate most of each customer's site because the open core remains available;
+- customers have already paid for use of the commercial modules, but the rights remain with Netvorm's estate;
+- a practical arrangement with the caretaker lets particular customers pay the estate for continued use and have those modules installed on the replacement server;
+- the temporary permission creates time to replace the proprietary modules rather than pretending they have become free or ownerless;
+- Pieter's one-person company sends the new invoices and becomes the provisional continuity vehicle;
 - he invites several people to join as owners rather than employees.
 
 Koen, if used, accepts quickly because he has low immediate obligations and recognizes another shared adventure. Sander does not understand the invitation at first. He expects a job offer or assumes Pieter is being generous. Pieter leaves the offer open rather than persuading him. Sander returns after several days prepared to discuss ownership seriously.
@@ -378,7 +385,7 @@ A workaround becomes a company. Pieter is no longer preserving only code; he has
 
 ### Primary conceptual load
 
-Open infrastructure can survive institutional death, but human continuity still requires someone to assume responsibility.
+Open infrastructure can survive institutional death, but code, service, ownership, permission, value, and responsibility separate unevenly when the institution around it fails.
 
 ### Character state
 
@@ -398,9 +405,10 @@ Open infrastructure can survive institutional death, but human continuity still 
 
 ### Research needed
 
-- plausible Dutch bankruptcy continuity, customer contracts, open-source rights, and invoicing;
-- what can remain running while ownership is uncertain;
-- how much legal detail must remain off page.
+- plausible Dutch bankruptcy continuity, caretaker authority, customer contracts, open-source rights, and invoicing;
+- how a paid customer licence for proprietary modules could be extended or reauthorized on a replacement server;
+- what can remain running while ownership and support are uncertain;
+- how much legal and technical detail must remain off page.
 
 ## 17–18. Four computers in the living room / The branch that takes over the tree
 
@@ -682,7 +690,7 @@ No one gives a speech about solidarity. People reveal need reluctantly, make jok
 
 ### Action: The PDF
 
-A small institution has a semi-structured PDF or print-derived document listing projects, grants, programmes, or public initiatives. The document contains recurring forms with human exceptions. Pieter extracts enough pattern to build a useful website in days.
+A small institution has a semi-structured PDF or print-derived document listing projects, grants, programmes, or public initiatives. Pieter recognizes enough recurring structure to turn it into a useful website in days. Show one or two stubborn exceptions, then move on; the extraction mechanics must not become a tutorial.
 
 The job is unglamorous and underpaid. The fee arrives quickly enough to solve one immediate problem. Pieter can infer the document's structure but cannot discover who actually owns each entry, which office will update it, or why the institution's internal divisions keep changing.
 
@@ -804,15 +812,16 @@ Pieter is not a professional investor. He has incomplete evidence, limited capit
 
 ### Action
 
-Pieter learns the minimum required to place one narrow, limited-loss position. The mechanics should occupy only enough space for the reader to understand:
+Pieter learns the minimum required to place one narrow put-warrant position. The prose must explain the mechanism in ordinary language rather than merely naming it:
 
-- how much he can lose;
-- why the payoff could be larger;
-- why timing matters;
-- why he cannot simply wait without cost;
-- why the position is private despite the underlying observations being socially produced.
+- he pays a fixed price for a warrant that becomes more valuable if the selected share or basket falls;
+- he cannot lose more than the money paid for the warrant, because he does not borrow shares or accept an open-ended margin obligation;
+- leverage means a relatively small reserve can produce a disproportionate gain;
+- the warrant expires, so being right eventually can still lose the entire stake;
+- timing, liquidity, issuer terms, and an imperfect exit can prevent the clean payoff suggested by the thesis;
+- the position is private even though the observations beneath it were produced inside a shared environment.
 
-He tells the other owners and Renske what he is doing. Disclosure does not make the choice communal. Some believe the reserve should remain available to the company. Others insist that disclosed personal money is his to risk. Nobody needs to become morally pure.
+He tells the other owners what he is doing. With Renske, disclosure is not enough: she may learn only when the risk is already present or when the practical decision can no longer be discussed meaningfully. The money is legally his, but they are arranging work, housing, time, and a possible future around one another. Her anger concerns the unilateral decision, not ownership of the reserve. Some owners believe the money should remain available to the company. Others insist it is his to risk. Nobody needs to become morally pure.
 
 The position initially moves against him or fails to react. Pieter considers exiting. A technical or market fact makes his original thesis look wrong in one respect and intact in another.
 
@@ -827,7 +836,7 @@ A prediction becomes morally different when money makes one outcome personally a
 ### Character state
 
 - **Pieter:** frightened, secretively exhilarated, and inclined to treat risk as a system he can understand.
-- **Renske:** may support his right to act while resisting his conversion of shared life into evidence.
+- **Renske:** can understand his legal right and still be angry that he altered their shared future without discussion. She may misunderstand part of the instrument, make him explain it twice, ask practical questions he has not modeled, and remain angry after the mathematics is clear.
 - **Koen:** may joke about gambling, envy the possibility, or decline to judge because he did not keep a reserve.
 - **Niels:** understands the cash consequence and may be the least impressed by abstract payoff.
 - **Ivo:** refuses any implication that he supplied inside information.
@@ -864,7 +873,9 @@ Survive the market collapse, keep the company alive, and decide when the positio
 
 The crash is prolonged. Some hollow companies collapse quickly; others rise again; real businesses are pulled down with them. Pieter is early in some respects and wrong in others. Closing too soon leaves most of the payoff unrealized. Waiting can erase it. Meanwhile the company loses clients, delays projects, and needs cash.
 
-Then 11 September 2001 produces a different rupture that Pieter did not model. The event must not be used as a clever validation of his trade.
+Pieter closes the position before 11 September 2001. He does not catch the absolute bottom; an imperfect, bounded exit converts the thesis into actual independence and ends his financial exposure before the attacks.
+
+Then 11 September produces a different rupture that Pieter did not model. The event must not increase his gain or function as a clever validation of his trade.
 
 ### Action
 
@@ -873,9 +884,9 @@ The chapter follows consequences rather than market headlines alone:
 - a client vanishes or cuts work;
 - hosting racks empty or unpaid machines are removed;
 - friends who dismissed Pieter's position now fear for jobs or savings;
-- Pieter closes the trade imperfectly and converts paper gain into actual independence;
+- Pieter closes the trade imperfectly before 11 September and converts paper gain into actual independence;
 - some money may return to the company through loans, work, or patience, but it remains his to direct;
-- on 11 September, the group watches events with the rest of the world and has no privileged interpretation.
+- on 11 September, the group watches events with the rest of the world and has no privileged interpretation or financial exposure tied to the attacks.
 
 Pieter should experience the second ending as two overlapping losses:
 
@@ -1225,6 +1236,30 @@ Movement II belongs to the early era. It must not spend the communicative vocabu
 
 Movement II may become slightly more polished than Movement I as Pieter gains professional confidence and a public role. That change should remain social and learned, not unnaturally efficient. The music device in Movement IV must still create a perceptible leap in timing and precision.
 
+## 7A. Next-test variation and narrator controls
+
+The current first draft is structurally sound but too uniform in several ways. Apply these controls together rather than as independent line edits.
+
+### Closing shapes
+
+Cut or disrupt at least half the short aphoristic section endings. Do not merely replace explanation with a conspicuously symbolic object or a final line that silently supplies the same sanctioned meaning. Some scenes should end on unfinished work, a mundane consequence, a practical interruption, an unresolved exchange, or life continuing elsewhere.
+
+### Confrontation shapes
+
+Do not repeat precise accusation → Pieter's silence → cut. Let some arguments ramble, restart, fail, become practical, produce a bad joke, continue into later work, or end with both parties still misunderstanding part of the other.
+
+### Narrative authority
+
+Use “I understood each sentence and had never lived inside their consequences” as a governing limit. Retrospective Pieter may describe mechanisms and chronology precisely without supplying the final moral interpretation. Avoid polished apologies and post-conflict paragraphs that perform the reader's criticism for them.
+
+### Character lives and variability
+
+Bram, Niels, Sander, Koen, and Renske must not become departments in Pieter's education. Their competencies overlap; their behaviour changes with fatigue, fear, money, health, intimacy, resentment, confidence, and events outside the narrated scenes. Let off-page lives enter through absence, changed mood, unfinished references, and practical constraints without explaining every variation.
+
+### Pieter's age progression
+
+Movement II should show optimism becoming builder confidence and beginning to harden into cynicism. Pieter is more socially and professionally forceful than in Movement I, more willing to believe that a correct model settles the question, and increasingly skilled at the dry line that protects him from disappointment. Do not give him the later post-cynic understanding yet.
+
 ## 8. Motif progression
 
 ### Wizard
@@ -1280,7 +1315,7 @@ Movement II can be briefed without these answers, but prose should not invent pr
 
 - Dutch sole-proprietorship formation and invoicing in 1998;
 - staged architecture payments and plausible tax handling;
-- bankruptcy, customer continuity, open-source ownership, proprietary-layer replacement, and client contracts;
+- bankruptcy, customer continuity, open-source ownership, caretaker authority, existing commercial licences, replacement-server installation, gradual proprietary-module replacement, and client contracts;
 - minimal terminology needed in prose.
 
 ### Gate B — public terminals
@@ -1391,6 +1426,14 @@ The movement succeeds if a first-time reader finishes it believing all of the fo
 10. Invent a plausible limited-loss market instrument provisionally; research and correct it later.
 11. Unequal optionality must be an important emotional fracture in the company, echoing the earlier hacker-group fracture.
 12. Lean visibly into the **financial wizard** label. Subtlety can come in later revision.
+13. Replace the licence-server mechanism with the multi-tenant/open-core/proprietary-module transition described above.
+14. Compress Raster/CMS and PDF mechanics once their human and causal function is clear.
+15. Preserve and expand ordinary-language explanation of the put warrant and its risks.
+16. Pieter closes the position before 11 September 2001.
+17. Renske's financial conflict concerns unilateral risk to a shared future, not legal ownership of Pieter's reserve.
+18. Retrospective Pieter may understand sentences without having lived inside their consequences; he must not provide the final ethical diagnosis of every failure.
+19. Supporting characters retain variable psychology, overlapping competence, and off-page lives rather than stable thematic departments.
+20. Movement II should show youthful optimism becoming builder confidence and early cynicism; post-cynicism belongs later.
 
 ## 14. Diagnostic-draft implementation note
 

@@ -85,13 +85,13 @@ An articulate AI suggestion is not canon. Promotion to canon requires an explici
 
 The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
 
-### Book I — Creation
+### Book I — Emergence
 
 The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
 The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is an approximately 20,300-word accepted Movement I diagnostic baseline. Its 4 August revision leaves the reading prose unchanged while embedding the current controls from `drafting/BOOK-REVISION-PRINCIPLES.md`: preserve experience, remove adjudication; protect HIP's constitutive duration; and keep the later construction-as-knowing recursion latent. Movement II now has an approved brief and a first full diagnostic draft covering 1997–2002. The author has completed a first read: the movement works structurally but needs selective revision for density, character-voice variation, technical precision, financial clarity, Renske's independent stakes, and less adjudicating prose. Its biographical firewall remains suspended for the source-rich diagnostic pass. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
-### Book II — The Prophecy Conspiracy
+### Book II — Agency / The Prophecy Conspiracy
 
 Book II remains the largest structural design task. Pieter investigates a real network with eerily accurate forecasts. Gdańsk is now fixed as a genuine political victory and false climax: Pieter stops ratification, then immediately discovers that his characteristic intervention was encoded in a sealed forecast. The post-Gdańsk mystery turns to Moth’s archive, the 2006 forecast, Prague, the ledger, and Janus continuity. The mystery must remain fair-play and reader-solvable, with:
 
@@ -107,11 +107,11 @@ Book II remains the largest structural design task. Pieter investigates a real n
 
 The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention completes part of a forecast, while Janus’s stronger belief in a future collective intelligence selecting histories remains doctrine rather than fact. Early evidence should also suggest agency without an agent, but the book must contain that dread inside the fair-play mystery.
 
-### Book III — Surrender
+### Book III — Chrysalis
 
 Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter detects strategic higher-order behaviour in AI-mediated collective action, builds a watch for it, and finds slower historical analogues in religion, gods, science, states, markets, languages, and institutions. The book then moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact. The emotional progression must move from discomfort through unease and dread into existential horror. The book may remain conceptually dense and deny a complete map, but transitions must preserve local causal and emotional footing. Connected dialogue deliberately omits premises carried by mediation; refusers and incompatible people expose what connected characters have forgotten to explain.
 
-Pieter destroys the operational method for targeted spellweaving, acquires the adaptation rights to the obscure 2026 novel, creates an economically autonomous production entity with no living controller or override key, and disappears. The epilogue reveals that the mechanism continues, not whether it succeeds or what humanity becomes.
+Pieter destroys the operational method for targeted spellweaving and constructs the book as a performative spell. An economically autonomous production entity may remain part of the dissemination machinery, but its reveal must occur before the final unresolved stop. The book ends after Pieter completes the spell and surrenders control, before it can know whether readers participate, whether a genuinely new concept enters the noosphere, or what humanity becomes.
 
 His final arc carries an understated messiah and sacrifice pattern. Sacrifice proves commitment, not correctness. The books must preserve secular, psychological, technological, religious, and noospheric readings.
 
@@ -168,7 +168,7 @@ Preserve these unless the author explicitly revises them:
 - Future locations must embody climate, demographic, infrastructural, and political history beyond the main plot.
 - Operational spellweaving knowledge is destroyed.
 - The final autonomous production entity has no living controller, beneficiary, administrative key, or authoritative interpretation.
-- The epilogue reveals the continuing mechanism but not the result.
+- Its mechanism is revealed before the final spell; no post-spell epilogue confirms continuation or outcome.
 
 Consult `CANON.md` for the complete and current list.
 
@@ -205,6 +205,17 @@ The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIP
 - preserve materially different good-faith readings.
 
 Read `STYLE-GUIDE.md` and `drafting/PROSE-AND-FORM.md` before line editing or drafting a style probe.
+
+## Current character, model, and ending controls — 4 August 2026
+
+- Retrospective Pieter may understand a sentence without having lived inside its consequences; he is not the book's final moral authority.
+- Supporting characters possess variable psychology, overlapping competence, and off-page lives.
+- Pieter's long arc is optimism → prolonged partial success → cynicism → post-cynic constructive action.
+- The deep noosphere model is underlying but incomplete: temporal participation may create genuinely new semantic structure.
+- An attractor is not a destiny, but this distinction remains hidden until very late Book III.
+- The final spell is performative; Pieter cannot state the missing idea or know whether readers create it.
+- The trilogy ends before confirmation of reader participation or cosmological success.
+- For Movement II, use `planning/TEST-READING-CONCLUSIONS-2026-08-04.md` before revising prose.
 
 ## Resource map by task
 

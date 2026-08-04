@@ -19,7 +19,7 @@ A story held by one mind is a weak noospheric structure. A story read, imagined,
 
 The readers do not need to agree on its meaning. Their shared encounter with an irreducibly plural story is the pattern.
 
-Once strong enough, that pattern can bias what crystallizes in physical reality.
+Pieter can only hope that such participation may create or strengthen a noospheric possibility. The book cannot know whether the pattern becomes strong enough, whether readers create anything genuinely new, or whether physical reality changes.
 
 ## Intended counter-pattern
 
@@ -30,6 +30,16 @@ The novel attempts to establish another possibility:
 > Belonging without complete legibility. Connection without absorption. A shared world that preserves minds capable of surprising one another.
 
 The spell is not a slogan or proposition. It must be carried by the reader’s emotional experience of the entire story, including incompatible but defensible interpretations.
+
+## Performative rather than propositional
+
+Very late in Book III, Pieter recognizes a possible limit in the apparently complete model: it can contain everything expressible at its historical cutoff without containing the meaning of an idea that does not yet exist.
+
+He cannot simply write the missing answer. Anything he can formulate completely may already belong to the represented landscape. The novel must therefore arrange experiences, contradictions, recognitions, and invitations through which readers may participate in creating something Pieter cannot specify.
+
+The governing distinction is:
+
+> Pieter can complete the spell, but he cannot complete its outcome.
 
 ## Moral ambiguity
 
@@ -126,23 +136,29 @@ Each retelling adds semantic mass while preserving disagreement.
 
 The archive and novel may therefore help instantiate the pattern they claim to investigate.
 
-## Resolution without verdict
+## Resolution without outcome
 
-The novel must resolve enough physical action to avoid evasiveness.
+The novel resolves enough physical action to avoid evasiveness:
+
+- Pieter chooses the attempt;
+- destroys the operational targeting method;
+- constructs and releases the book-as-spell;
+- surrenders control, authorship, and knowledge of the result.
 
 It must not resolve:
 
+- whether readers participate sufficiently;
+- whether their participation coheres;
+- whether a genuinely new concept or commitment enters the noosphere;
 - whether P saved humanity;
 - whether he sabotaged a better form of life;
 - whether the counter-spell changed the future or completed it;
 - whether plurality justifies renewed loneliness and conflict;
 - whether the readers were liberated or recruited.
 
-Post-reading discussion continues the counter-spell by producing new incompatible variants of
-the story.
+The book cannot narrate a result that depends on real participation after the text is complete. End before confirmation. Do not add a future retrospective, transformed intelligence, or authorial proof that the spell worked.
 
-The final pages should enable this inference without explaining it as an instruction to the
-reader.
+Post-reading discussion may itself participate in the unresolved process, but the text must not explain this as an instruction or certify that participation has cosmological effect.
 
 ## Film adaptation as divergent amplification
 
@@ -165,7 +181,7 @@ The narrative may acknowledge the absurdity of finding the answer in an obscure 
 
 ## The autonomous production entity
 
-The epilogue reveals the hidden mechanism.
+**Placement must precede the final unresolved stop.** The entity may remain the dissemination mechanism, but its existence cannot function as an epilogue that stands after the reader-dependent spell or implies that the outcome is already under way.
 
 P has placed the adaptation rights, treasury, and production mandate under an economically autonomous AI entity. Its architecture descends from smart contracts, autonomous organizations, legal wrappers, and agentic systems capable of negotiating with people and institutions.
 
@@ -191,6 +207,12 @@ It cannot:
 The entity guarantees continuation, not interpretation. Different teams may receive distinct, individually coherent, mutually incompatible briefs. Multiple adaptations are a feature rather than a failure.
 
 This is also P's final moral contradiction. He preserves plurality by creating an unstoppable system nobody consented to and nobody can fully control.
+
+## Final-page placement
+
+Any documentary reveal about adaptation rights, treasury, or autonomous production must occur before Pieter's final performative construction is complete, or be integrated into the physical action that completes it. The last movement belongs to the unresolved invitation, not to a later report explaining what continued.
+
+The entity can guarantee dissemination attempts. It cannot guarantee reading, participation, novelty, or success.
 
 ## Quiet autonomous-agent irony
 
@@ -241,16 +263,8 @@ The book must not settle the distinction. The physical novel itself becomes part
 contamination by teaching readers to recognize the pattern while withholding the operational
 method.
 
-## Two-stage ending rule
+## Single unresolved ending rule
 
-The principal narrative ends emotionally with P's sacrifice, destruction of knowledge, and acquisition of the movie rights.
+The practical dissemination mechanism is established before Pieter's final spell is complete. The book then ends on his irreversible act of construction and surrender.
 
-The epilogue then reveals only how the intervention will continue without him. It must not show:
-
-- a completed adaptation;
-- audience reaction to the films;
-- evidence that the counter-spell worked;
-- the future society produced by the intervention;
-- whether the autonomous entity ultimately becomes dangerous.
-
-The epilogue's final action should be ordinary and irreversible. The agency may simply commission another version while the journalist is still trying to determine who is in charge.
+No later document may stand outside that ending to explain what continued. The final pages must leave reader participation, genuine novelty, and the future unconfirmed.

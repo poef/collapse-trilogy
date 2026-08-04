@@ -85,6 +85,10 @@ Avoid:
 - treating outsiders as automatically virtuous;
 - restoring present-day humanity as an uncomplicated happy ending.
 
+## Attractor limit
+
+An attractor can dominate every presently represented route without exhausting futures that require concepts not yet created. Keep this distinction hidden until very late Book III; it must not soften the earlier cosmic horror.
+
 ## Ending requirement
 
 The action may resolve. The judgment must not.
@@ -95,7 +99,7 @@ Readers should be able to conclude, defensibly, that P:
 - sabotaged a better form of humanity;
 - preserved freedom by restoring avoidable suffering;
 - fulfilled the future rather than resisting it;
-- changed only the incarnation of an unavoidable attractor;
+- changed only the incarnation of an overwhelmingly strong attractor;
 - created another pattern that will become oppressive in turn.
 
 Discussion, criticism, disagreement, and rereading after publication are not external to the

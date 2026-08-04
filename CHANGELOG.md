@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-08-04 — Movement II feedback, character progression, and open-future ending
+
+### Added
+
+- `planning/TEST-READING-CONCLUSIONS-2026-08-04.md` consolidating the accepted Movement II revision direction and the later cosmology/ending decisions.
+- protagonist progression through optimism, prolonged partial success, cynicism, and post-cynic constructive action;
+- narrative-voice limits based on semantic comprehension without lived comprehension;
+- ensemble controls for variable psychology, overlapping competence, and off-page causality;
+- the deep-model distinction between an attractor and destiny, with temporal creation of new noospheric structure;
+- provisional book titles **Emergence**, **Agency**, and **Chrysalis**.
+
+### Changed
+
+- Movement II planning now removes the licence server, uses the multi-tenant/open-core/proprietary-module transition, compresses CMS and PDF mechanics, preserves financial explanation, gives Renske shared-future stakes, and closes Pieter's position before 9/11;
+- Book III now preserves cosmic inevitability until a very late possibility of genuine novelty;
+- the final spell is performative and reader-dependent;
+- the trilogy ends before confirmation of success;
+- the autonomous production entity remains possible dissemination machinery but no longer stands after the spell as a confirming epilogue;
+- Movement I and Movement II diagnostic prose remain unchanged.
+
 ## 2026-08-04 — Movement I interpretive-openness revision controls
 
 ### Added

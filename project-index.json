@@ -68,6 +68,7 @@
     "planning/STRUCTURAL-REVISION-2026-08-01.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-02.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-03.md",
+    "planning/TEST-READING-CONCLUSIONS-2026-08-04.md",
     "planning/TITLES.md",
     "project-index.json",
     "reference/INFLUENCES.md",
@@ -123,6 +124,6 @@
     "world/TECHNOLOGY.md"
   ],
   "current_artifact": "chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md",
-  "current_artifact_status": "Movement II first full diagnostic draft complete and awaiting revision; Movement I accepted baseline updated with interpretive-openness, protected-duration, and latent construction-as-knowing controls",
-  "current_planning_artifact": "drafting/BOOK-I-MOVEMENT-II-BRIEF.md"
+  "current_artifact_status": "Movement II first diagnostic draft preserved unchanged; selective revision direction accepted for continuity, compression, finance, Renske, voice, ensemble variability, and Pieter age progression",
+  "current_planning_artifact": "planning/TEST-READING-CONCLUSIONS-2026-08-04.md"
 }

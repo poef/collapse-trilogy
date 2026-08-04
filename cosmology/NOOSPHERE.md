@@ -12,25 +12,27 @@ Pieter eventually proposes that the noosphere is more fundamental than physical 
 
 In this model it is not a place, network, database, information space, afterlife, or second physical realm.
 
-It is a field of unresolved possibility:
+It is the underlying field of meaning and unresolved possibility that presently exists:
 
 - meanings that have not become singular;
 - mutually incompatible interpretations;
 - relations;
 - stories;
 - conscious and preconscious forms;
-- possible events;
+- represented possibilities;
 - possible identities;
 - collective patterns;
 - structures too large or alien for one mind.
 
-Physical reality may be what remains when possibility becomes definite.
+It is not a finished catalogue of everything that can ever mean anything. Physical reality may be what remains when possibility becomes definite, while temporal participation can create semantic structures that were not previously represented.
 
 The narrative must preserve other explanations.
 
-## No intrinsic time
+## No intrinsic time, but historical extension
 
-The model has no causal direction equivalent to physical time.
+The model has no causal direction equivalent to physical time. It does not contain a universal clock in which one noospheric state simply replaces another.
+
+Temporal beings can nevertheless create genuinely new concepts, distinctions, commitments, relationships, and forms of agency. When such novelty arises in physical history, it becomes new noospheric structure and alters which meanings and futures are adjacent or strongly attracted. From inside history this appears as change; the noosphere itself need not possess an intrinsic temporal dimension for the relation to the creating act to remain real.
 
 Adjacency follows:
 
@@ -74,15 +76,27 @@ Creation and destruction become the same act: making one possibility real elimin
 
 This is the trilogy's deepest speculative image, not an accepted scientific result.
 
-## Past and future
+## Past, future, and genuine novelty
 
 The past is fixed.
 
-The future remains plural but constrained by everything already fixed.
+The future remains plural and constrained by everything already fixed, but it is not exhausted by the concepts currently available. A present model can map represented possibilities, pressures, and attractors with extraordinary accuracy. It cannot contain the meaning of a genuinely new distinction that temporal participants have not yet created.
 
-A future attractor may therefore describe a family of increasingly likely forms without being a completed physical future or an existing intelligence.
+A future attractor therefore describes a family of increasingly likely forms without becoming destiny, a completed physical future, or an already-existing intelligence. What appears inevitable in the present semantic landscape may later become avoidable when new noospheric structure changes that landscape.
 
-This can explain prophecy in Pieter's model. It can also be read as forecasting, path dependence, cultural recurrence, and self-fulfilment.
+This is not a convenient exception for rare events or chosen individuals. Genuine novelty must acquire consequence through recognition, participation, repetition, or irreversible commitment. Most passing thoughts do not alter the field, and new structure does not erase existing attractors.
+
+This can explain prophecy in Pieter's model. It can also be read as forecasting, path dependence, cultural recurrence, self-fulfilment, conceptual innovation, and the ordinary incompleteness of models.
+
+## Model cutoffs
+
+A model of the noosphere fixed at a historical cutoff lacks more than later facts. It lacks later concepts.
+
+It may discover obscure latent possibilities, combine structures nobody had consciously joined, and predict that conditions are ripe for novelty. It cannot fully specify the meaning of a concept that does not yet exist. This creates the governing distinction:
+
+> The noosphere constrains the future without already containing it.
+
+Inside a fixed model, apparent novelty may be discovery of a path already latent in the cutoff state. In the real noosphere, later participation may create actual new structure. The machine may be unable to prove which kind it is observing.
 
 ## Far-future humanity
 

@@ -338,3 +338,8 @@ A reader should finish having:
 - felt Renske's departure as the return of Pieter's own apparently rational withdrawal;
 - wanted the music and memory systems to succeed;
 - recognized at Amsterdam Centraal that the same system can make humane coordination possible while narrowing what humanity can collectively perceive and choose.
+
+
+## Movement II revision update — 4 August 2026
+
+The first Movement II draft is structurally accepted and remains unchanged while feedback accumulates. Before revising any Movement II slot, read `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`. The next pass must compress CMS/PDF exposition, preserve financial clarity, replace the licence-server mechanism, strengthen Renske's shared-future stakes, vary the ensemble, and show Pieter's movement toward cynicism.

@@ -35,7 +35,11 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - Is social awkwardness shown behaviourally?
 - Is anyone outside the author’s experience being reduced to a category?
 - Does disagreement remain persuasive on both sides?
-- Has age altered the protagonist’s body, patience, memory, risk, and status?
+- Has age altered the protagonist’s body, humour, optimism, cynicism, authority, risk tolerance, and status?
+- Is a supporting character functioning as a stable department in the protagonist’s moral education?
+- Does the character arrive with an off-page life, variable mood, and current pressures?
+- Could the same person be perceptive here and obtuse elsewhere without becoming inconsistent on demand?
+- Does the scene matter to the supporting character, or only to Pieter?
 
 ## Structure pass
 
@@ -56,6 +60,9 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - Prefer precise nouns and verbs over technological fog.
 - Keep terminology period-correct.
 - Read dialogue aloud.
+- Does retrospective Pieter supply the exact moral diagnosis the reader could form unaided?
+- Does an apology sound like the final formulation reached years later rather than what this person can say now?
+- Does the narrator understand the sentence without yet having lived inside its consequences?
 
 ## Mystery pass
 
@@ -76,6 +83,9 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - [ ] Are Pieter’s corrections, uncertainty, and classification history visible?
 - [ ] In Book II, can the reader identify suspects and test the prophecy theory from available clues?
 - [ ] In Book III, does the scene increase evidence without authoritatively proving the noosphere?
+- [ ] Before the very late turn, does the current attractor still feel cosmically inevitable?
+- [ ] Is genuine novelty absent from the model rather than merely assigned a low probability?
+- [ ] Does the final spell resolve Pieter's act without confirming the reader-dependent outcome?
 - [ ] Does the convergence danger remain concrete without being reduced to an explicit political lecture?
 - [ ] Would the scene still matter if the reader rejected Pieter’s cosmology?
 

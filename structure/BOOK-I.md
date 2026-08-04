@@ -1,4 +1,4 @@
-# Book I — Creation / The Pattern-Maker
+# Book I — Emergence / The Pattern-Maker
 
 ## Dramatic question
 

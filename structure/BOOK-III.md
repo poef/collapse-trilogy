@@ -1,4 +1,4 @@
-# Book III — Surrender / The Pattern beneath Reality
+# Book III — Chrysalis / The Pattern beneath Reality
 
 ## Dramatic question
 
@@ -32,6 +32,10 @@ The stable compass is Pieter's practical problem: what can be stopped, what must
 The early era reveals the moral turn by which Pieter stopped trying to belong and profited from the second collapse. The middle era reinterprets AI mediation, semantic vectors, the obscure 2026 novel, and the neural company. The late era proves the Book II time-message theory impossible, then searches for an explanation that can hold the surviving prophecy evidence.
 
 Pieter adopts the noosphere as his strongest working model. The trilogy never objectively confirms that he is right.
+
+For most of the book, this model should deepen rather than relieve the horror. Every known concept, resistance, and alternative appears already represented inside the attractor landscape. Pieter's opposition may be one more useful function of the future he fears.
+
+Only very late does he identify a possible limit: a model fixed at one historical moment cannot contain the meaning of a concept that does not yet exist. This must remain a possibility, not a demonstrated cosmological law or a convenient rescue.
 
 The emotional genre movement must become a genuine horror progression. The future begins as competent and humane, then reveals agency without an agent, historical recurrence without a stable sender, and the possibility that free individual humans are becoming replaceable components of higher-order intelligences.
 
@@ -116,6 +120,9 @@ Pieter constructs a model in which:
 - unresolved possibilities can share structure without a chronological message route;
 - the fixed past constrains future forms;
 - some broad futures become powerful attractors;
+- an attractor is not a destiny;
+- temporal participation may create semantic structure absent from the current model;
+- a model can predict conditions for novelty without representing what the novelty will mean;
 - prophecy detects direction, role, and constraint rather than completed facts;
 - physical reality may be a crystallized survivor of a deeper possibility space.
 
@@ -129,7 +136,7 @@ Alternative explanations remain live:
 - Pieter's apophenia and need for redemption;
 - a real noospheric substrate.
 
-Far-future connected humanity therefore ceases to be a conventional antagonist. It does not yet exist as an intentional actor. Some family of such futures may nevertheless have become difficult or impossible to avoid because of what history has already fixed.
+Far-future connected humanity therefore ceases to be a conventional antagonist. It does not yet exist as an intentional actor. Some family of such futures may have become overwhelmingly likely because of what history and the current conceptual landscape have fixed. The book must initially make this feel indistinguishable from inevitability, then distinguish an attractor from destiny only at the very end.
 
 Its timing, plurality, voluntariness, and exact incarnation remain open.
 
@@ -177,30 +184,22 @@ The novel preserves broad insight but not a reproducible recipe.
 - He removes his authority to explain, revise, or stop the intervention.
 - His sacrifice carries a messianic undertow without becoming proof that he is chosen or correct.
 
-## Apparent ending
+## Final movement — the spell Pieter cannot finish
 
-The principal narrative ends with Pieter destroying the targeting knowledge, securing the adaptation rights, discarding control, and disappearing.
+Pieter destroys the targeting knowledge, secures the book's dissemination machinery, and removes his own authority to revise, explain, or stop it. Any reveal about an autonomous production entity must occur within this movement, before the final unresolved turn; it can continue attempts at dissemination but cannot guarantee reading, participation, novelty, or success.
 
-## Epilogue
+Pieter then recognizes that he cannot formulate the new idea he needs. Anything fully expressible may already belong to the model. His final construction is therefore performative: the book arranges lived experiences, contradictions, incompatible interpretations, and invitations through which readers may create something neither Pieter nor the machine can specify.
 
-A newspaper or entertainment-trade investigation reveals that the rights and treasury belong to an economically autonomous AI production entity.
+The trilogy resolves Pieter's choice, sacrifice, destruction of the operational method, and surrender of control.
 
-It:
+It does not show:
 
-- has no living controller or surviving override key;
-- can form temporary companies and hire humans;
-- commissions mutually incompatible adaptations;
-- receives contradictory creative instructions;
-- continues after Pieter's disappearance.
-
-The epilogue confirms only the mechanism.
-
-Do not show:
-
-- whether a film is completed;
-- whether the spell works;
+- whether readers participate sufficiently;
+- whether participation coheres;
+- whether a genuinely new concept enters the noosphere;
+- whether the attractor changes;
 - whether the noosphere exists;
 - whether Pieter saved or sabotaged humanity;
-- whether Ananke becomes a new catastrophe.
+- a future intelligence or retrospective narrator confirming success.
 
-The final irony remains factual and understated: in trying to preserve open interpretation, Pieter releases a wealthy autonomous pattern-maker no human can revoke.
+End before confirmation. The book can know that Pieter completed the spell. It cannot know whether readers complete its outcome.
