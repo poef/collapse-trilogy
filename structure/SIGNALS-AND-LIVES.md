@@ -71,6 +71,23 @@ Early noospheric clues appear as anomalies among large quantities of ordinary no
 
 Documents are collected, forged, redacted, misdated, translated, and reinterpreted. Genuine recurrence becomes nearly impossible to distinguish from imitation and hoax.
 
+One fixed archive Signal uses a real, publicly findable paper rather than a fictional precursor:
+
+```text
+5293203.pdf
+
+Unfixing the Real:
+Relational Ontology and the Collapse of Methodological Foundations
+
+INGESTED: 2025-06-23
+CLASSIFICATION: speculative metaphysics
+OPERATIONAL VALUE: none identified
+FORECAST VALUE: below retention threshold
+STATUS: discarded
+```
+
+Do not follow this fragment with an explanation. Its placement in Moth's retained discards is enough. See `research/UNFIXING-THE-REAL-5293203.md`.
+
 ### 2048 — mediated perception
 
 Signals may include:

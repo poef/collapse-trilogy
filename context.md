@@ -107,6 +107,8 @@ Book II remains the largest structural design task. Pieter investigates a real n
 
 The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention completes part of a forecast, while Janus’s stronger belief in a future collective intelligence selecting histories remains doctrine rather than fact. Early evidence should also suggest agency without an agent, but the book must contain that dread inside the fair-play mystery.
 
+Moth's retained discards include the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran (SSRN 5293203). Janus classifies it as speculative metaphysics with no identified operational value and discards it; Moth keeps it. The novel does not explain its uncanny fit.
+
 ### Book III — Chrysalis
 
 Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter detects strategic higher-order behaviour in AI-mediated collective action, builds a watch for it, and finds slower historical analogues in religion, gods, science, states, markets, languages, and institutions. The book then moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact. The emotional progression must move from discomfort through unease and dread into existential horror. The book may remain conceptually dense and deny a complete map, but transitions must preserve local causal and emotional footing. Connected dialogue deliberately omits premises carried by mediation; refusers and incompatible people expose what connected characters have forgotten to explain.
@@ -197,6 +199,7 @@ The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIP
 - distinct era textures and distinct character syntax;
 - no villain or narrator who explains the complete cosmology;
 - no repetitive thematic restatement or mechanical sequence of aphoristic corrections;
+- do not explain what the prose has just shown; add new experience, pressure, contradiction, or fact rather than decoding the preceding image or action;
 - budget `X. Not Y.`, three-beat declarations, fragments, and interpretive scene endings;
 - let objects, failed conversations, choices, consequences, and recurrence carry meaning;
 - use `* * *` for hard changes of era, place, document, or narrative frame;

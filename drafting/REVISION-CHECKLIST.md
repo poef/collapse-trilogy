@@ -17,6 +17,8 @@
 
 - What lived, material or temporal experience must remain for meaning to arise?
 - Does narration explain, summarize, certify or clarify what the scene has already made available?
+- Does any sentence merely decode the immediately preceding action, image, gesture, or exchange instead of adding new pressure or information?
+- Has an enacted analogy been named unnecessarily—for example, flock-like crowd behaviour followed by an explicit flock comparison?
 - If the explanation is removed, has closure merely moved into a symbolic final object, gesture, line, “correct” character or juxtaposition?
 - Can an attentive reader form more than one textually supported impression?
 - Does the ending enlarge or unsettle the scene rather than adjudicate it?

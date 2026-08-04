@@ -238,6 +238,12 @@ Research and distinguish:
 
 The fictional mature system may extend these ideas without misrepresenting current technology as complete mind representation.
 
+## Fixed real-world noosphere near-miss
+
+The real 2025 preprint *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran is now a canon Moth-archive artifact. Preserve its real SSRN identifier `5293203` and DOI `10.2139/ssrn.5293203`. Do not improve, fictionalize, or over-quote it. Its use and fixed archive record are documented in `research/UNFIXING-THE-REAL-5293203.md`.
+
+When checking the final manuscript, verify only bibliographic metadata and online discoverability. Do not convert the paper into an authoritative cosmology source.
+
 ## Priority: autonomous economic agents and film rights
 
 Research enough to make the late documentary or live reveal administratively convincing without turning it into a blockchain lecture:

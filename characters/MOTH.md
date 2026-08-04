@@ -60,6 +60,12 @@ Reveal her constraints before her motives:
 
 The reader should be able to recognize a consistent purpose without yet knowing its personal origin or final allegiance.
 
+### A discarded real-world near-miss
+
+One preserved item is the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran, SSRN abstract 5293203. Janus ingested it, classified it as speculative metaphysics, assigned no operational or forecast value, and discarded it. Moth kept the file.
+
+The paper must not be made into a hidden source text or explained as prophecy. Its uncanniness comes from being real, publicly findable, and close enough to the trilogy's relational ontology that a reader may suspect an elaborate planted joke. The archive record should remain dry; Moth's preservation supplies the only emphasis. See `research/UNFIXING-THE-REAL-5293203.md`.
+
 ## Book progression
 
 ### Book I

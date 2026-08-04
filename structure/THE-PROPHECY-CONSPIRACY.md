@@ -204,3 +204,9 @@ The physical originals preserve provenance and ambiguity:
 The scene requires controlled access: no active lenses, recording, live memory layer, or searchable copy; pages remain in order and violation ends access. The procedure is imperfect but creates meaningful friction.
 
 Moth may be controlling not only who sees the archive but how Pieter encounters it. He must read sequentially and decide what matters before an AI supplies a coherent theory. This reinforces her thread-keeper role without making the archive itself supernatural.
+
+### The real paper Janus discarded
+
+The archive contains the real 2025 preprint *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran, SSRN abstract 5293203. Janus's record classifies it as speculative metaphysics, identifies no operational value, places its forecast value below the retention threshold, and marks it discarded. Moth preserved it.
+
+This is not a planted fictional prophecy and should not be explained as one. Use the real metadata and the dry archive entry defined in `research/UNFIXING-THE-REAL-5293203.md`. Its narrative force depends on a reader being able to find the actual paper and wonder whether the correspondence is influence, coincidence, pattern-making, or a joke.

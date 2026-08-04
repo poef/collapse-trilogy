@@ -8,6 +8,8 @@ Movement II has a first approximately 19,800-word full diagnostic draft in `chap
 
 The trilogy-level deep model has also changed. The noosphere remains underlying but is not complete: temporal beings may create genuinely new semantic structure. Book III must hide this possibility until very late, preserve cosmic inevitability for most of its length, and end before the reader-dependent outcome of Pieter's spell can be known.
 
+Moth's archive now includes the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* (SSRN 5293203), discarded by Janus and preserved by Moth. Its fit is not explained inside the novel.
+
 ## Current structural spine
 
 ### Book I — Emergence
@@ -90,6 +92,7 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 - Pieter changes through optimism, builder confidence, partial success, cynicism, and later post-cynic construction;
 - post-cynicism is a broader perception of people, not merely a method;
 - revision prioritizes generative experience over interpretive control;
+- the practical prose rule is: do not explain what has just been shown; explicit flock comparisons in Berlin are marked for removal in the next Movement I prose pass;
 - HIP retains protected duration and no authorized explanation;
 - Book II remains reader-solvable and Gdańsk remains a real victory followed by epistemic defeat;
 - the noosphere is underlying but incomplete in the deep author model;

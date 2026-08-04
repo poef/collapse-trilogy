@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-03
+Last updated: 2026-08-04
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -99,6 +99,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** The Gdańsk personal-veto scene must show both what is lost when refusal can be absorbed or routed around and what is lost when essential coordination can be refused.
 - **CANON:** Moth preserves discarded Janus states, contradiction, provenance, and sequence. This makes her Janus's archivist and gives Janus effective memory across changing incarnations.
 - **CANON:** Moth's Book II actions must form a coherent third axis rather than reading only as loyalty to Janus or betrayal in favour of Pieter. Her constraints become visible before her ultimate motive.
+- **CANON:** Moth's archive contains the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran (SSRN 5293203). Janus classified it as speculative metaphysics with no identified operational value and discarded it; Moth kept it. The novel does not explain the coincidence or turn the paper into proof.
 - **PROVISIONAL:** Janus believes that a collective intelligence emerging in the future selects among possible histories for those that bring about its own existence. This is Janus doctrine, not an objectively established ontology.
 
 ## Connection and danger

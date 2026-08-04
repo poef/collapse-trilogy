@@ -17,9 +17,10 @@ This is not yet a prose style sheet. It records effects the writing should prese
 ## Governing revision priority
 
 Read `drafting/BOOK-REVISION-PRINCIPLES.md` before developmental or line revision.
-The current priority is **preserve experience, remove adjudication**:
+The current priority is **preserve experience, remove adjudication**. Its most practical sentence-level rule is **do not explain what you have just shown**:
 
 - preserve the lived, material and temporal conditions from which meaning can arise;
+- cut interpretive restatements that merely decode the immediately preceding action, image, or exchange;
 - remove narration, dialogue, scene endings and structural arrangements that select or certify one authorized interpretation;
 - do not confuse efficiency with precision;
 - allow details to remain incidental, resistant, contradictory or unresolved;

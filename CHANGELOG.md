@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-08-04 — Moth archive real-world paper and practical openness rule
+
+### Added
+
+- `research/UNFIXING-THE-REAL-5293203.md`: real-world metadata, fixed Janus rejection record, narrative purpose, and restraint notes for Madhu Prabakaran's 2025 SSRN preprint.
+- the paper as a canon item in Moth's retained discards.
+- **do not explain what you have just shown** as the operational sentence-level form of interpretive openness.
+
+### Changed
+
+- Moth, Book II, the prophecy-conspiracy archive, Signals/Lives, research planning, status, canon, decisions, and project metadata now reference the artifact.
+- the next Movement I revision is directed to preserve the Berlin crowd's coordinated behaviour while removing explicit flock labels and their explanatory gloss.
+- Movement I and Movement II diagnostic prose remain unchanged.
+
 ## 2026-08-04 — Movement II feedback, character progression, and open-future ending
 
 ### Added

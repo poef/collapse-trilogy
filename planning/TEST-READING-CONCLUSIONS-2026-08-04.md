@@ -247,3 +247,14 @@ Do not revise the Movement II manuscript piecemeal while feedback is still accum
 8. cut or disrupt at least half the polished closing chimes;
 9. preserve company duration where it creates habitation rather than argument;
 10. check Pieter’s age progression scene by scene.
+
+## Later additions — interpretive restatement and Moth archive artifact
+
+### Do not explain what has just been shown
+
+Treat this as the practical sentence-level form of interpretive openness. After prose has made a pattern, emotion, power relation, or moral tension perceptible, do not label or decode it. In the Berlin opening, preserve the crowd's coordinated turning but remove explicit flock comparisons in the next prose revision. Movement I prose remains unchanged until that revision.
+
+### Real 2025 paper in Moth's archive
+
+Include Madhu Prabakaran's real preprint *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* (SSRN 5293203) as a discarded Janus item Moth preserved. Use real metadata and dry rejection fields. Do not explain the paper's uncanny fit or make it proof; the desired effect is that a reader can find it online and wonder whether the correspondence was planted. See `research/UNFIXING-THE-REAL-5293203.md`.
+

@@ -18,6 +18,12 @@ Meaning must emerge from the prose; the narration must not collapse it into an a
 
 No scene, sequence, paragraph, image, gesture, line of dialogue, or juxtaposition may explain, summarize, certify, or clarify what the reader has just read. In particular, do not end scenes with aphoristic statements of meaning.
 
+### Practical rule — do not explain what you have just shown
+
+After the prose makes a pattern, emotion, power relation, or moral tension perceptible, do not decode it for the reader. A sentence should add a new fact, pressure, contradiction, material detail, or situated perspective. If it merely states what the preceding action, image, or exchange meant, cut it.
+
+This includes naming an analogy after enacting it: the Berlin crowd may turn and transmit attention like a flock, but the narration should not say `Like a flock`, explain the birds, or repeat `Again, the flock`. The same rule applies to polished moral summaries, symbolic closing gestures, retrospective diagnoses, and dialogue that supplies the authorized interpretation.
+
 ### No workarounds
 
 Removing an explicit explanation is insufficient when the scene has been overdetermined so that only one interpretation remains. Do not transfer the same closure into:

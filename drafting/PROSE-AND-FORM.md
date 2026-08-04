@@ -6,6 +6,8 @@
 
 The governing distinction is not **long versus concise**, but **generative experience versus interpretive control**. Preserve the duration, recurrence, material detail and ordinary activity through which a world becomes perceptible. Remove prose that explains, certifies or settles what that experience means.
 
+Operationally: **do not explain what you have just shown**. Once coordinated movement, an emotional asymmetry, a moral failure, or a symbolic relation is present in the scene, do not append its label or interpretation. Add new experience or stop.
+
 Meaning may be distributed across objects, bodies, practical work, disagreement, later scenes and the reader's own pattern-making. No narrator, character or formal arrangement may function as the book's authorized interpreter.
 
 Revision questions:

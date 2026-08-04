@@ -821,3 +821,22 @@ before considering removal.
 **Decision:** Prefer **Emergence**, **Agency**, and **Chrysalis** as the three book titles.  
 **Reason:** The sequence tracks patterns coming into being, the struggle over who or what acts through them, and an unresolved transformation whose result the trilogy cannot certify.  
 **Consequences:** Keep functional descriptors in planning files where useful, but use the provisional titles in current structural summaries.
+
+### 2026-08-04 — Real relational-ontology paper retained by Moth
+
+**Status:** CANON ARCHIVE ARTIFACT  
+**Decision:** Place Madhu Prabakaran's real 2025 preprint *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* (SSRN 5293203; DOI `10.2139/ssrn.5293203`) in Moth's archive. Janus ingested it, classified it as speculative metaphysics, found no operational value, placed its forecast value below the retention threshold, and discarded it. Moth kept it.
+
+**Reason:** The paper genuinely predates the model cutoff and approaches the trilogy's relational ontology closely enough that an attentive reader can find it online and wonder whether the coincidence is influence, prophecy, retrospective pattern-making, or an elaborate joke. A real near-miss is stranger and more persuasive than a fictional paper written to fit.
+
+**Consequences:** Use real metadata and the dry archive fragment in `research/UNFIXING-THE-REAL-5293203.md`. Do not explain the correspondence, make the paper the source of Janus or Pieter's cosmology, or certify it as correct. Moth's preservation is the emphasis.
+
+### 2026-08-04 — Do not explain what the prose has just shown
+
+**Status:** ACCEPTED REVISION RULE  
+**Decision:** Add **do not explain what you have just shown** as the operational sentence-level form of interpretive openness.
+
+**Reason:** Explanatory restatement removes the reader's act of interpretation even when the preceding experience is strong. The explicit flock labels in the Berlin opening are a clear example: coordinated collective movement is already present in the action.
+
+**Consequences:** In the next Movement I prose revision, remove `Like a flock`, its explanatory continuation, and `Again, the flock` while preserving the crowd's behaviour. Apply the rule across scenes, dialogue, moral reflection, symbolism, and endings. The current diagnostic manuscripts remain unchanged until their planned revision passes.
+

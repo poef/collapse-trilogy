@@ -133,6 +133,7 @@ She preserves discarded versions, contradictions, provenance, and sequence. Her 
 Before Gdańsk, give her actions taken without Pieter and not immediately useful to him. She may:
 
 - preserve a Janus state the current organization wants erased;
+- retain apparently useless discarded material, including the real 2025 relational-ontology paper recorded in `research/UNFIXING-THE-REAL-5293203.md`;
 - refuse Pieter a clean or weaponizable archive;
 - choose which identities and forecasts he encounters, while leaving contradictions intact;
 - obstruct Janus and Pieter when either tries to force an irreversible interpretation;
@@ -142,6 +143,8 @@ Before Gdańsk, give her actions taken without Pieter and not immediately useful
 - need the trickster to perform an action she cannot.
 
 Her presence should make Pieter feel observed at the level of character: the conspiracy seems to know not only what he will do, but what kind of refusal he cannot resist. The reader need not know whether her Gdańsk action is treason, custodianship, fulfilment, resistance, or some mixture, but it must not feel arbitrary.
+
+Do not call attention to the uncanny fit of *Unfixing the Real*. Let the filename, title, and rejection metadata appear among other archive material. The reader who follows the reference should discover the real paper outside the novel.
 
 Do not use a central Moth viewpoint if it would require dishonest omission of decisive knowledge.
 
