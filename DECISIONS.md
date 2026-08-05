@@ -840,3 +840,30 @@ before considering removal.
 
 **Consequences:** In the next Movement I prose revision, remove `Like a flock`, its explanatory continuation, and `Again, the flock` while preserving the crowd's behaviour. Apply the rule across scenes, dialogue, moral reflection, symbolism, and endings. The current diagnostic manuscripts remain unchanged until their planned revision passes.
 
+### 2026-08-05 — 9/11 is the second world ending
+
+**Status:** CANON; SUPERSEDES THE 2026-08-01 COMBINED-ENDING DECISION  
+**Decision:** The dot-com crash is not itself a world ending. It ends the unbounded optimism of the early Internet and Web. The destruction of the World Trade Center on 11 September 2001 is the second world ending because it changes the range of politically imaginable futures after 1989. Pieter closes his market position before the attacks and has no causal, prophetic, or financial relation to them.  
+**Reason:** Markets crash and the Internet survives. The attacks instead produce an immediate sense that the post-Cold-War world has changed category, while keeping public tragedy independent of Pieter's plot.  
+**Consequences:** Revise Movement II so the crash remains a material business and cultural collapse, while 9/11 carries the larger historical rupture. Do not label either event in scene-level prose. Author-side, the attacks may later be read as dark spellwork through recognition, repetition, fear, retaliation, and irreversible institutional action, without supernatural causation.
+
+### 2026-08-05 — Movement II may end on an immediate-documentary 9/11 scene
+
+**Status:** PROVISIONAL FORM DECISION  
+**Decision:** Test 9/11 as the ending of Movement II. Begin with a friend's call — “Turn on the television. Now.” — and render Pieter's living-room/office experience through immediate observation, channel changes, incomplete broadcasts, telephone silence, and IRC fragments. The form may briefly shift toward live documentary rather than retrospective explanation.  
+**Reason:** This creates a counterpoint to Movement I ending in HIP's temporary optimism and gives the historical rupture weight without recruiting it into Pieter's financial drama.  
+**Consequences:** The Movement II refactor must solve the placement of the financial-wizard profile, which currently follows 9/11. The scene should not enumerate Afghanistan, Iraq, surveillance, or later consequences; those enter later as lived history.
+
+### 2026-08-05 — Amsterdam Centraal ends denial rather than beginning Janus
+
+**Status:** CANON STRUCTURAL DECISION  
+**Decision:** Amsterdam Centraal is not the first Janus hint or the start of Pieter's investigation. He has encountered, investigated, or resisted Janus intermittently for years. Centraal is the first operational manifestation that no longer permits coincidence, archival selection, ordinary conspiracy, or self-fulfilment to remain sufficient explanations.  
+**Reason:** Book II needs a mystery distributed across years rather than a shallow investigation beginning in 2048. Book I still needs to fulfil the opening confession.  
+**Consequences:** Book I ends with responsibility before complete causation: Pieter knows his technology is materially involved. Book II begins after Centraal as a cold case becoming an active crisis, braiding the 2048 present with earlier investigations, forecasts, Prague, Moth's archive, and failed explanations.
+
+### 2026-08-05 — Movement III accepted working version
+
+**Status:** ACCEPTED DIAGNOSTIC ARTIFACT  
+**Decision:** Treat `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md` as the current approved working Movement III. Preserve the committed fantasy register of the Neer LARP scene, the Vitrine reliability corridor, Renske's unresolved departure, Sidetone's ambient authority, the repaired institute, and the narrow neural threshold.  
+**Reason:** The movement now retains deliberate architecture while allowing repairs to remain visible and varied.  
+**Consequences:** In “The review,” end on the compensation-script argument and omit the motorway paragraph. Do not reopen broad Movement III revision until the full Book I pass unless a specific problem is identified.

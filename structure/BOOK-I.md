@@ -37,13 +37,15 @@ The company corridor develops in three spaced steps rather than appearing immedi
 
 Pieter does **not** found or join the secure-hosting company. Proximity to its founders and machines gives him credible knowledge of actual infrastructure demand.
 
-## Second ending and first financial beat
+## Dot-com collapse, 9/11, and first financial beat
 
 Pieter retains a disclosed personal reserve from a substantial architecture payment, spends part supporting the company, and uses what remains for one limited asymmetric market position based on technical insight into the bubble's infrastructure claims.
 
 The trade is brief, uncertain, and only partly successful. It gives him independence and the first reputation beat, not instant financial-guru identity. A later investment in a genuinely useful Web company may serve as a second beat showing that he distinguishes the real Web from the speculative story built around it.
 
-The dot-com collapse and 9/11 remain separate causes within the second world ending. Pieter foresees and profits from the former; he neither predicts nor causes the latter.
+The dot-com collapse is not itself a world ending. It ends the unbounded optimism of the early Web while leaving infrastructure, builders, and ordinary work alive. Pieter foresees and profits from that market collapse, closing his position before 11 September 2001.
+
+9/11 is the second world ending. Pieter watches it without foreknowledge or leverage and senses only that the post-1989 future has changed category. Movement II may end on an immediate-documentary rendering of that experience, counterpointing HIP's optimism without explaining later wars, surveillance, or the event's eventual spell-like structure.
 
 ## Middle movement — power, persona, and failed reconstruction
 
@@ -52,10 +54,11 @@ After the crash:
 - public narration turns Pieter's messy first success into the “financial wizard” persona;
 - the optional Dans der Dageraad sequence gives him a conscious method for navigating roles, goals, alliances, and possible continuations;
 - the method succeeds professionally and costs authenticity in close relationships;
-- the original company later builds a working but closed website platform, formalizes ownership, accepts investment, follows a rational hardware detour, and learns that legal and commercial structures do not align responsibility with control;
-- the closed platform teaches Pieter that removing technical barriers can still create dependence on a central owner;
-- wealth, architectural authority, institutional exhaustion, and jealousy contribute to his eventual departure;
-- Renske's later departure mirrors the emotional form of his own exit without reducing her motives to a lesson for him;
+- after a time skip, Pieter no longer works at Pieter Vos Software, which continues under his name and causes occasional confusion;
+- a new company, supported by service income and Pieter's finite capital, builds a working browser-based website platform and the internet-connected Vitrine digital-signage system;
+- reliable fanless metal-cased players survive careless real-world use, while cheaper nominally capable replacements fail intermittently and create a dispute in which responsibility and control separate;
+- the surviving platform teaches Pieter that removing technical barriers can still create dependence on a central owner;
+- Renske's later departure grows from their materially shared life without reducing her motives to a lesson for him;
 - Pieter tries to recreate his old group through a communications company, but ownership and reputation prevent equality;
 - network specialists introduced there later possess independent reasons to help or oppose him around Janus;
 - the Spanish cathedral, motorway motif, weak-signal laboratory, and Nadia's archive turn belonging, distributed coordination, and durable meaning into adult institutions.
@@ -85,7 +88,7 @@ Connected strangers resolve a civic and transport disruption with astonishing hu
 
 People and demands the shared representation cannot contain are not attacked. They are compassionately simplified, mistranslated, or routed around. Pieter sees that the system is beginning to decide what can become collectively legible and actionable.
 
-Amsterdam Centraal is where the third ending begins or where it first becomes visible. The book does not settle which. The technology's boon remains real, so “turn it off” is not a morally sufficient answer.
+Amsterdam Centraal is not the first Janus hint or necessarily the causal start of the third ending. It is the first manifestation Pieter can no longer explain away. The civic boon remains real, structural exclusion becomes operationally visible, and Pieter knows technology he helped create is materially involved before he knows how. This delivers responsibility before causation and turns a long ambiguous investigation into Book II's active crisis.
 
 ## Full-length planning references
 
@@ -100,7 +103,7 @@ Amsterdam Centraal is where the third ending begins or where it first becomes vi
 - **Canterbury Cathedral:** music, movement, and architecture tune attention.
 - **Dans der Dageraad:** social role-play creates usable participation and authenticity risk.
 - **Spanish cathedral:** durable collective meaning is embodied across generations.
-- **Motorway driving:** distributed belonging without conversation; non-language thought surfaces.
+- **Motorway driving:** recurring transition texture for distributed belonging without conversation; never a standalone explanatory chapter.
 
 These remain optional or provisional until the full balance pass.
 

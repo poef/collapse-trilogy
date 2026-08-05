@@ -185,123 +185,89 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 - **Turn:** Pieter risks a personally frightening but limited amount on a narrow asymmetric position. He is early, partly wrong, and tempted to exit.
 - **Guardrail:** keep finance mechanics short and human.
 
-## 26. The second ending
+## 26. The crash / Turn on the television
 
-- **Status:** CANON DIRECTION / RESEARCH.
-- **Turn:** the prolonged crash validates enough of Pieter's model to create independence, then 9/11 ends a different dream he neither predicted nor caused.
-- **Cost:** the friends shared scarcity; Pieter alone now has disproportionate freedom.
+- **Status:** CANON DIRECTION / PROVISIONAL FORM / RESEARCH.
+- **Turn:** the prolonged crash validates enough of Pieter's bounded market model to create independence. After he closes the position, 9/11 ends the wider post-1989 future he neither predicted nor caused.
+- **Form:** test an immediate-documentary movement ending built from television, telephone, channel changes, and IRC uncertainty.
+- **Cost:** the friends shared scarcity; Pieter alone now has disproportionate freedom, but no leverage over the historical rupture.
 
 ## 27. “Financial wizard”
 
 - **Status:** PROVISIONAL ANCHOR.
 - **Turn:** an interview or profile turns a messy, uncertain first success into a clean public legend. Pieter discovers that the persona is more legible than the history.
 
-## 28. Dans der Dageraad: outside the game
+## 28–29. Dans der Dageraad: Neer, Rom, and the failed alliance
 
-- **Status:** OPTIONAL / PROVISIONAL.
-- **Turn:** Pieter cannot enter the LARP's social fiction and becomes genuinely angry and frustrated.
-
-## 29. Dans der Dageraad: the trader
-
-- **Status:** OPTIONAL / PROVISIONAL.
-- **Turn:** using real frustration inside the role reveals goals, alliances, and possible continuations. Pieter discovers a transferable method and refuses at least one out-of-game exploitation.
-- **Cost seed:** the role works better than unperformed selfhood.
+- **Status:** ACCEPTED DIAGNOSTIC SCENE / SOURCE-DERIVED / HEIGHTENED FANTASY REGISTER.
+- **Turn:** the Neer traders' supposed barbarian protectors fail while Rom raiders perform their role reliably. Pieter's genuine in-game anger becomes usable through his trader persona.
+- **Collective strategy:** several Neer traders generate the alliance reversal, profit-share loophole, bar lease, public self-robbery, and advisory leverage; Pieter synthesizes rather than invents every move.
+- **Form:** withhold the LARP frame and commit to dramatic fantasy dialogue until “Game over,” when ordinary speech and props return.
 
 ## 30. The real Web
 
-- **Status:** PROVISIONAL / RESEARCH.
-- **Period:** c. 2004.
-- **Turn:** Pieter recognizes a technically strong, genuinely used Web company and invests despite post-crash fear around him.
-- **Function:** optional second market beat; prove he is not merely a short seller or anti-Web pessimist.
+- **Status:** OMITTED FROM CURRENT MOVEMENT III DIAGNOSTIC.
+- **Function:** retain only as optional later source material if Book I needs a second market beat.
 
-## 31. The site anyone can build
+## 31. A company without his name
 
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Turn:** the original company builds a working browser-based site platform for nontechnical users.
-- **Promise:** remove specialist permission.
-- **Trap:** every extension still returns to the central team.
+- **Status:** ACCEPTED DIAGNOSTIC DIRECTION.
+- **Turn:** after a time skip, Pieter no longer works at Pieter Vos Software, which still exists under his name. A new company combines service income, finite personal capital, and protected product time.
+- **Promise:** nontechnical people should publish and manage sites without repeated specialist permission.
+- **Trap:** every unusual extension still returns to the central team.
 
-## 32. Funny ownership
+## 32–35. Vitrine
 
-- **Status:** SOURCE-DERIVED / COMPOSITE / RESEARCH.
-- **Turn:** incorporation forces changing work, debt, need, and friendship into fixed shares. A dynamic ownership system fails tax law; equal division and a small mentor stake survive.
-- **Mentor:** communications entrepreneur teaches banks, investors, sales, and limited liability.
-
-## 33. The one-week detour
-
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Turn:** exhausted founders accept a real hardware-dependent opportunity; a quick prototype makes the detour irresistible to everyone.
-
-## 34. Responsibility without control
-
-- **Status:** SOURCE-DERIVED / HEAVILY FICTIONALIZED / RESEARCH.
-- **Turn:** investors substitute cheap hardware, failures appear, software defects are fixed, hardware instability remains, and payment is withheld.
-- **Lesson:** responsibility is assigned to the party without control.
-
-## 35. Protection all the way down
-
-- **Status:** SOURCE-DERIVED / HEAVILY FICTIONALIZED.
-- **Turn:** court settlement ends one dependency; the company's lawyer creates another through an opaque bill that cannot survive inspection.
-- **Tone:** exhausted black comedy, not a legal thriller.
+- **Status:** ACCEPTED SOURCE-RICH DIAGNOSTIC CORRIDOR.
+- **Product:** internet-connected digital signage with web management, local offline playback, 720p video, playlists, and nearest-matching prioritized schedules.
+- **Reliable hardware:** compact laptop-style components in fanless rugged metal cases; visibly deformed returned units usually still work.
+- **Conflict:** partners substitute cheaper machines that meet visible performance requirements but fail intermittently under unattended real-world operation. Software absorbs watchdogs, recovery, and diagnostics; payment is withheld.
+- **End:** settlement ends the investor relationship without returning time, trust, or momentum; the lawyer supplies exhausted black comedy.
 
 ## 36. The platform that cannot escape itself
 
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Turn:** custom work keeps the platform alive for years, but agencies want unique capabilities that shared features erase, and outside innovation cannot enter without rebuilding.
+- **Status:** ACCEPTED DIAGNOSTIC DIRECTION.
+- **Turn:** service work keeps the platform alive, but agencies want unique capabilities that shared features erase, and outside innovation cannot enter without rebuilding.
 - **Long echo:** Pieter later solves feature closure and creates a meaning bottleneck.
 
-## 37. Leaving the company
+## 37. Off-page departure
 
-- **Status:** FICTIONAL DIVERGENCE / OPEN.
-- **Turn:** wealth asymmetry, architectural authority, investor exhaustion, and accumulated tension make departure appear the least damaging option.
-- **Ambiguity:** Pieter may leave generously and still avoid the conversation that staying would require.
+- **Status:** ACCEPTED FORM DECISION.
+- **Turn:** do not stage Pieter leaving Pieter Vos Software. The new company and the dry confusion caused by the old name establish the transition.
 
-## 38. Renske leaves
+## 38. Renske's boxes
 
-- **Status:** PROVISIONAL DIRECTION / OPEN CHARACTER CAUSALITY.
-- **Turn:** Renske makes her own rational departure after Pieter's. He understands her reasons and still experiences abandonment.
+- **Status:** ACCEPTED DIAGNOSTIC SCENE.
+- **Turn:** Renske leaves after years of materially shared life. The conversation remains cross-domain, incomplete, and resistant to one certified reason.
 - **Guardrail:** her life and decision do not exist to teach him symmetry.
 
-## 39. Buying a place in the network
+## 39–40. Sidetone and the outage
 
-- **Status:** COMPOSITE / OPEN INVENTION.
-- **Turn:** Pieter starts, buys, or capitalizes a small communications company, partly hoping difficult technical work will produce peers again.
-- **Failure:** everyone knows he is owner, investor, or legend.
+- **Status:** ACCEPTED DIAGNOSTIC CORRIDOR.
+- **Turn:** Pieter buys or capitalizes a communications company hoping difficult technical work will produce peers. During an outage, shared expertise briefly does so; ownership turns a suggestion into an order.
+- **Repair:** incident procedure explicitly bounds ownership without pretending status disappears.
 
-## 40. The outage
+## 41. Motorway texture
 
-- **Status:** OPEN INVENTION grounded in FRIEND-DERIVED expertise.
-- **Turn:** a cascading communications failure briefly restores the old collective focus. One casual remark from Pieter becomes an order and breaks the illusion of equality.
-- **Cast seed:** routing, fraud, billing, resilience, and network specialists later divide around Janus.
+- **Status:** RECURRING TRANSITION ONLY.
+- **Use:** brief observations of spacing, braking, and coordinated flow where movement needs texture or breath.
+- **Guardrail:** no standalone explanatory chapter or symbolic phone call.
 
-## 41. The motorway
+## 42. Burgos
 
-- **Status:** OPTIONAL MOTIF CHAPTER or recurring transition.
-- **Turn:** anonymous coordinated motion gives Pieter belonging without conversation and allows non-language thought to surface.
-- **Guardrail:** ordinary driving, not supernatural skill.
+- **Status:** ACCEPTED DIAGNOSTIC SCENE.
+- **Turn:** Pieter tries to reproduce Canterbury and instead encounters religion as durable, contested participation embodied in maintenance, worship, tourism, habit, and ordinary disagreement.
 
-## 42. The living cathedral
+## 43–44. The Institute and Nadia
 
-- **Status:** OPTIONAL / PROVISIONAL.
-- **Turn:** Pieter tries to reproduce Canterbury and instead encounters religion as durable participation embodied in people, habit, architecture, and generations.
-- **Long error:** he later tries to preserve collective meaning while removing the ambiguity that kept it human.
-
-## 43. The weak-signal laboratory
-
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** wealth turns pattern search into an institution. The first anomalous result resists the categories built to contain it.
-- **Chronology:** this is later than the first dot-com market insight; it does not create that wealth.
-
-## 44. Nadia and the archive
-
-- **Status:** PROVISIONAL ANCHOR.
-- **Turn:** Nadia preserves provenance, contradiction, and reception while Pieter wants search, taxonomy, and leverage.
-- **End state:** the post-crash conspiracy investigation has a durable human counterpart.
+- **Status:** ACCEPTED DIAGNOSTIC CORRIDOR.
+- **Turn:** wealth institutionalizes pattern research. Archival practices develop through lost data, overwritten transformations, copied sources, and failed audit rather than arriving as Nadia's complete doctrine.
+- **Distinction:** Nadia's formal research archive remains separate from Moth's independent preservation of Janus continuity.
 
 ## 45. The neural threshold
 
-- **Status:** PROVISIONAL / RESEARCH.
-- **Turn:** an existing company's limited demonstration connects Pieter's personal need, accumulated capital, and pattern archive to a new technical direction.
+- **Status:** ACCEPTED DIAGNOSTIC SCENE / RESEARCH.
+- **Turn:** an existing company's limited, calibrated assistive demonstration connects Pieter's missed conversational openings, capital, and pattern work to a new direction.
 - **Boundary:** the acquisition itself begins Part III.
 
 # Part III — Connection created

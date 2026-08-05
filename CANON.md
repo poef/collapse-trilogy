@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-04
+Last updated: 2026-08-05
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -72,7 +72,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** In 1989 these fragments initially support the appearance of historical fiction.
 - **CANON:** The fragments evolve from historical record to network traffic to potentially direct noospheric signal.
 - **CANON:** The 1990s are primarily grounded hacker history; strange correspondences remain peripheral and easy to dismiss.
-- **CANON:** The protagonist's sustained conspiracy investigation begins after the dot-com collapse rather than defining his early hacker years.
+- **CANON:** The protagonist's sustained conspiracy investigation begins after the dot-com collapse and may continue intermittently for decades before Amsterdam Centraal. It does not define his early hacker years.
 - **CANON:** He detects a real recurring pattern but initially mistakes it for a conventional ancient organization.
 - **PROVISIONAL:** Apparent ancient or eldritch influence may be interpreted as a cultural shadow of a possible far-future connected humanity, without proving such a future already acts.
 - **PROVISIONAL:** Some clues may be future-shaped without containing stable information from an already-existing future. The narrative never confirms a causal loop.
@@ -81,7 +81,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 ## Opening, narration, and the book
 
 - **CANON:** The novel opens with exactly the two lines about the third world ending, alone on their own page. A page turn or hard cut leads directly to **Berlin — 9 November 1989**; no immediate 2048 crisis scene intervenes.
-- **CANON:** Book I ends at Amsterdam Centraal, where the connected system's genuine civic boon and structural exclusion become visible together. The scene echoes the opening while preserving whether this is the start of the third ending or merely the first place Pieter can see it.
+- **CANON:** Book I ends at Amsterdam Centraal, where the connected system's genuine civic boon and structural exclusion become visible together. The event is not the first Janus trace or necessarily the causal start of the third ending; it is the first operational manifestation Pieter can no longer explain away. He recognizes that technology he helped build is materially involved before he understands the mechanism.
 - **CANON:** The opening Berlin movement is fast, immediate, and close to stream-of-consciousness. Use controlled retrospective leakage sparingly rather than continuous memoir explanation.
 - **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
 - **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
@@ -294,14 +294,14 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## The second world ending
 
-- **CANON:** The second world ending spans the dot-com collapse and the destruction of the World Trade Center on 11 September 2001 as separate events within one historical transition.
-- **CANON:** The dot-com crash ends the 1990s technological dream of an open, borderless, automatically liberating Web.
-- **CANON:** 9/11 ends the post-1989 political dream of steadily increasing openness, stability, and the disappearance of ideological history.
+- **CANON:** The dot-com crash is not itself a world ending. Markets crash, infrastructure changes hands, and the people building the Internet continue working.
+- **CANON:** The crash ends a particular early-Web optimism: unbounded growth, effortless value creation, and the assumption that openness and technical progress will expand naturally.
+- **CANON:** The destruction of the World Trade Center on 11 September 2001 is the second world ending. It closes the post-1989 expectation that history was opening toward greater stability, connection, and declining ideological conflict.
 - **CANON:** Pieter foresees and profits from the dot-com collapse, closing his position before 11 September 2001.
 - **CANON:** Pieter does not cause, predict, enable, or knowingly profit from 9/11. The attacks do not increase his financial gain.
-- **CANON:** 9/11 will not be reframed as an occult act, noospheric spell, or event secretly caused by the protagonist.
-- **CANON:** Pieter's public reputation as a financial or market wizard arises after the dot-com collapse.
-- **CANON:** The three endings form a moral progression: the first he lived through; the second he foresaw and profited from; the third he caused.
+- **HIDDEN AUTHOR MODEL:** 9/11 may later be understood as structurally spell-like: an act whose globally repeated image recruits fear, retaliation, institutional commitment, and irreversible choices, narrowing possible futures through ordinary causality. Book I does not call it a spell or certify a supernatural mechanism.
+- **CANON:** Pieter's public reputation as a financial or market wizard arises from the dot-com collapse, not from the attacks.
+- **CANON:** The three endings are Berlin, 9/11, and the 2048 transformation. Pieter witnesses the first, is powerless before the second, and bears substantial responsibility for the third.
 
 ## Personal relationships
 

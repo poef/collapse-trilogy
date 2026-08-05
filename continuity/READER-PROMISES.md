@@ -61,7 +61,7 @@ At the end of each act:
 | Does P save plurality or sabotage connection? | Book III | deliberately unresolved | reader judgment continues the spell | OPEN |
 | Why is P repeatedly called a wizard? | Book I–II | Book III | world creation, self-fulfilling prediction, collapse influence | OPEN |
 
-| What ended between 1989 and 2001? | Book I | Book III early strand | technological and political world shown through crash and 9/11 | OPEN |
+| What ended between 1989 and 2001? | Book I | Book III early strand | the crash ends one Web story; 9/11 closes the broader post-1989 future | OPEN |
 | How did P become the financial wizard? | Book I middle | Book III early | foresight and profit from dot-com collapse, not causation | OPEN |
 | Why is the music device different from the memory layer? | Book I late | Book III | private ambiguity versus standardized semantic infrastructure | OPEN |
 | Did the music device truly help Pieter, or only make him perform understanding? | Book I late | Book III | it genuinely improves access and timing but cannot complete intimacy | DELIBERATELY COMPLEX |
@@ -109,7 +109,7 @@ At the end of each act:
 
 ## Test-artifact promises — 2026-08-03
 
-- The two-line opening is not immediately explained; Amsterdam Centraal provides the first partial decoding at Book I’s end.
+- The two-line opening is not immediately explained; Amsterdam Centraal provides the first partial decoding at Book I’s end. It is the end of denial, not the first Janus trace.
 - Gdańsk delivers a real political victory before the sealed forecast turns it into a deeper mystery in the same movement.
 - Moth’s actions become legible through custodial constraints before her motive or allegiance is settled.
 - Janus’s future-collective-intelligence doctrine is introduced as belief, not retroactive fact.

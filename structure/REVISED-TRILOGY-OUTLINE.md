@@ -355,7 +355,7 @@ The first market gain changes the group's social geometry after shared scarcity,
 
 P watches the attacks unfold with friends, family, and strangers through television and networks. He has no foreknowledge and no useful pattern that can contain what happened. The event changes borders, security, war, surveillance, and the emotional meaning of the networked world. His recent financial victory becomes morally small and ugly beside a tragedy he could neither foresee nor exploit. The text refuses occult interpretation.
 
-- **Book role:** Completes the second world ending without turning atrocity into plot machinery.
+- **Book role:** Carries the second world ending without turning atrocity into plot machinery; the preceding dot-com crash remains a separate market and cultural collapse.
 - **Strand role:** The 1989–2001 world closes.
 - **Trilogy role:** Establishes a hard ethical boundary on P's pattern power and the cosmology.
 

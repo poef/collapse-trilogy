@@ -13,9 +13,9 @@ Do not place an immediate Amsterdam 2048 crisis scene between the confession and
 
 ## 2048 as recurring present
 
-Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal, where the third collapse first becomes visible to Pieter without being fully understood.
+Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. The event is not the first Janus trace or necessarily the causal beginning; it is the first operational manifestation Pieter can no longer deny. He knows his technology is materially involved without yet understanding how.
 
-Book II opens directly in the ongoing 2048 crisis with P attempting to intervene.
+Book II opens directly in the ongoing 2048 crisis with P attempting to intervene, while gradually revealing that his investigation and conflict with Janus extend across many earlier years.
 
 Book III opens after the apparent discovery that Janus receives knowledge originating beyond the present.
 

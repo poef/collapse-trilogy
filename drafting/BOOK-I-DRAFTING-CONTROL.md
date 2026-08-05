@@ -8,9 +8,9 @@ The test exists to discover whether the expanded Book I works as a lived novel a
 
 The eventual published prose remains the author's work. This test may contain useful scenes, structures, voices, and discoveries, but no sentence survives by inertia.
 
-The accepted Movement I implementation beneath this control is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. The first review brief for the next bounded unit is `drafting/BOOK-I-MOVEMENT-II-BRIEF.md`. Where either brief proposes local scene content, its choices remain provisional and subordinate to this file.
+The accepted Movement I implementation beneath this control is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. Movement II is governed by `drafting/BOOK-I-MOVEMENT-II-BRIEF.md` together with `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`. Movement III is represented by its accepted diagnostic manuscript and notes. Where a brief or test proposes local scene content, its choices remain provisional and subordinate to this file.
 
-**Current execution state:** Movement I is the accepted approximately 20,300-word diagnostic baseline at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`; its current revision priority is embedded in the prose comment and governed separately by `drafting/BOOK-REVISION-PRINCIPLES.md`. Movement II has an approved brief and a first full diagnostic draft at `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`; its biographical firewall remains suspended while the source-rich version is evaluated.
+**Current execution state:** Movement I is the accepted approximately 19,500-word dialogue-closure pass at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`. Movement II is the approximately 16,100-word Netvorm-corrected third draft and awaits the focused dot-com/9/11 refactor. Movement III is the accepted approximately 17,500-word kintsugi/dialogue pass and is provisionally complete. The biographical firewall remains suspended while these source-rich diagnostic movements are evaluated.
 
 ## Governing revision priority
 
@@ -169,7 +169,7 @@ The following order is established even where exact years remain provisional:
 - **1999–2000:** living-room shared company; first office in leftover space inside the hosting friends' old bank building.
 - **31 December 1999 / 1 January 2000:** Y2K rollover.
 - **2000:** unexpected Saturday disaster if the historical event survives fictionalization; exact place remains open.
-- **2000–2002:** dot-com crash corridor, first market position, second world ending, and resulting asymmetry.
+- **2000–2002:** dot-com crash corridor, first market position, separate 9/11 world ending, and resulting asymmetry.
 - **After the crash:** the public financial-wizard persona begins. The early-2000s LARP may occur here.
 - **c. 2004 onward:** optional second Web investment; site-building platform; BV, investors, hardware detour, court and lawyer corridor; closed-platform lesson.
 - **Later middle era:** Pieter leaves the first company; Renske leaves later; communications-company reconstruction attempt; motorway and Spanish cathedral; weak-signal laboratory and Nadia archive.
@@ -355,7 +355,7 @@ Motifs recur only when their meaning changes. Do not repeat a symbol simply to p
 
 | Motif | Early meaning | Middle transformation | Late consequence |
 |---|---|---|---|
-| **World endings** | Berlin feels like liberation and possibility | dot-com collapse destroys one imagined Web; 9/11 ends a separate historical confidence | Amsterdam reveals an ending produced by success rather than obvious destruction |
+| **World endings** | Berlin feels like liberation and possibility | dot-com collapse ends one imagined Web without ending the world; 9/11 closes the broader post-1989 future | Amsterdam reveals an ending produced by success rather than obvious destruction |
 | **Hidden structure** | maze, glider, network, document patterns | market contradiction, roles, platform architecture, anomalies | latent semantic structure and social coordination become powerful enough to govern action |
 | **Belonging through systems** | student association, Underworld, HIP | company, bank building, communications network | connection layer gives society the belonging Pieter sought |
 | **Roles and personas** | wizard as affectionate play | trader, financial wizard, owner, investor | mediated Pieter becomes easier to understand than uncertain Pieter |

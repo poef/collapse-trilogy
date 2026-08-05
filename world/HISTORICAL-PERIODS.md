@@ -24,12 +24,12 @@ This era begins with P discovering that collapse makes him unusually capable. It
 
 ### Second world ending
 
-The dot-com crash and 9/11 are separate events within one transition:
+The dot-com crash and 9/11 are separate ruptures with different scale:
 
-- the crash destroys the 1990s dream of the Web as automatic freedom and limitless growth;
-- 9/11 destroys the post-1989 expectation of increasing openness and declining ideological conflict.
+- the crash ends the 1990s dream of the Web as automatic freedom and limitless growth, while infrastructure and builders continue;
+- 9/11 is the second world ending, closing the post-1989 expectation of increasing openness and declining ideological conflict.
 
-P foresees and profits from the market crash. He does not cause or predict 9/11.
+P foresees and profits from the market crash. He closes the position before the attacks and does not cause, predict, enable, or profit from them.
 
 ## Middle era — 2002–2028
 
@@ -49,7 +49,7 @@ Isolation becomes power; power becomes investigation; investigation leads toward
 
 ### Narrative function
 
-P appears as the financial wizard created by the second collapse. He uses money, time, access, and semantic tools to investigate patterns. The era ends when real AI and neural prototypes make his late-era project possible.
+P appears as the financial wizard created by the dot-com collapse and the story later told about it. He uses money, time, access, and semantic tools to investigate patterns. The era ends when real AI and neural prototypes make his late-era project possible.
 
 ### Technology rule
 

@@ -21,7 +21,7 @@ This is deep cosmology, not settled exposition. Characters encounter fragments, 
 The protagonist was born around 1972 and is seventeen in 1989.
 
 - In **1989**, he witnesses the fall of the Berlin Wall: the first time he sees a world end.
-- Around **2001**, the dot-com bubble bursts: the second world ends, while the Web that will actually dominate civilization is born through pain, loss, consolidation, and reinvention.
+- Around **2001**, the dot-com bubble bursts and ends the first imagined Web without ending the world. On 11 September, the post-Cold-War future closes far more abruptly: the second time Pieter sees a world end.
 - In **2048**, at age seventy-five or seventy-six, he witnesses a third ending caused in substantial part by his own work.
 
 ## Opening promise

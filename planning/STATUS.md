@@ -2,19 +2,25 @@
 
 ## Current phase
 
-Movement I remains the accepted approximately 20,300-word diagnostic baseline. Its reading prose is unchanged; revision follows **preserve experience, remove adjudication**, with HIP's duration protected.
+Book I now has three current diagnostic movements:
 
-Movement II has a first approximately 19,800-word full diagnostic draft in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`. The author has completed a full read and added detailed revision direction in `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`. The structure works. Do not revise the manuscript piecemeal while feedback is still accumulating. The next pass is selective: factual customer continuity, compressed CMS/PDF explanation, expanded financial clarity, Renske's independent shared-future stakes, pre-9/11 exit, varied voices and confrontations, reduced aphoristic endings, less retrospective moral adjudication, messier supporting lives, and clearer age progression for Pieter.
+- Movement I: accepted approximately 19,500-word dialogue-closure pass in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
+- Movement II: approximately 16,100-word Netvorm-corrected third draft in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`;
+- Movement III: accepted approximately 17,500-word kintsugi/dialogue pass in `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md`, including the final cut that ends “The review” on the compensation-script argument.
 
-The trilogy-level deep model has also changed. The noosphere remains underlying but is not complete: temporal beings may create genuinely new semantic structure. Book III must hide this possibility until very late, preserve cosmic inevitability for most of its length, and end before the reader-dependent outcome of Pieter's spell can be known.
+Movement I remains strong but has a pending revision TODO: the quantity-based maze coin trail, removal of the duplicated “Others pointed out...” sentence, restoration of Janus's camouflage origin and early spread, placement of Moth's first independent preservation beat, and the relationship/family repair list recorded in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.
 
-Moth's archive now includes the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* (SSRN 5293203), discarded by Janus and preserved by Moth. Its fit is not explained inside the novel.
+Movement II works structurally and now needs a focused refactor rather than another general pass. The dot-com crash should remain a market and cultural collapse, not a world ending. Test 9/11 as the final scene through an immediate-documentary genre shift beginning with “Turn on the television. Now.” The financial-wizard profile placement must be solved if that ending is adopted.
+
+Movement III is provisionally complete. Do not reopen it broadly before the full Book I pass.
+
+Book I's ending and Book II's mystery relationship have been clarified: Amsterdam Centraal is the end of denial, not the first Janus hint. Pieter has investigated or resisted Janus intermittently for years; the station converts that ambiguous cold case into an active crisis and establishes that his technology is materially involved.
 
 ## Current structural spine
 
 ### Book I — Emergence
 
-The two-line confession appears alone, then cuts directly to Berlin. Pieter finds belonging, becomes a rebel and builder, experiences the corrosive effects of prolonged partial success, appears after the second collapse as a financial wizard, acquires the neural company, and develops the music and memory systems. Book I ends at Amsterdam Centraal, where their real civic boon and structural exclusion become visible together and partially decode the opening. The book should show optimism hardening toward cynicism, not yet resolving into post-cynic wisdom.
+The two-line confession appears alone, then cuts directly to Berlin. Pieter finds belonging, becomes a rebel and builder, experiences the corrosive effects of prolonged partial success, appears after the dot-com collapse as a financial wizard, acquires the neural company, and develops the music and memory systems. Book I ends at Amsterdam Centraal, where their real civic boon and structural exclusion become visible together and partially decode the opening. The book should show optimism hardening toward cynicism, not yet resolving into post-cynic wisdom.
 
 ### Book II — Agency / The Prophecy Conspiracy
 
@@ -66,23 +72,23 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 
 ## Most urgent next work
 
-1. Continue collecting precise author feedback on the current Movement II draft without altering it piecemeal.
-2. When ready, produce a section-level revision map before rewriting prose.
-3. Replace the licence-server mechanism with the multi-tenant/open-core/proprietary-module transition.
-4. Compress Raster/CMS and PDF mechanics while preserving their human and causal function.
-5. Rewrite the financial corridor for ordinary-language clarity, expiry/timing risk, Renske's shared-future stakes, and a pre-9/11 exit.
-6. Vary character syntax, mood, competence, confrontation outcomes, and section endings; cut or disrupt at least half the closing chimes.
-7. Reduce retrospective ethical adjudication and preserve the distinction between understanding words and living consequences.
-8. Make Pieter's age progression visible from optimism through early cynicism.
-9. Reintroduce the biographical firewall only after the source-rich revision works.
-10. Preserve Movement I as the accepted baseline and begin the Movement III brief only after Movement II's next test pass.
+1. Prepare the Movement II refactor around the revised dot-com/9/11 distinction and decide whether 9/11 becomes the movement ending.
+2. Solve the financial-wizard profile chronology if Movement II ends on 11 September 2001.
+3. Apply the Movement I repair TODO, especially Janus's camouflage origin and early spread, only when the next full Movement I pass begins.
+4. Prepare Movement IV from the 2028 neural-company acquisition through the music-device relationship sequence.
+5. Preserve Movement III as the accepted working version until the full Book I review.
+6. Keep Book II's mystery multi-year: build the 2048 active-crisis line together with the 2006 folder, Prague, sealed forecasts, failed explanations, Moth's archive, and prior interventions.
+7. Continue the trilogy-level work on supporting-character lives, Gdańsk's clue ledger, and the late Book III novelty boundary.
 
 ## Accepted test-reading conclusions
 
 - Movement II works structurally and needs selective variation rather than reconstruction;
 - CMS and PDF corridors should be compressed, while the financial corridor needs clearer explanation rather than equivalent cutting;
 - the put warrant must be intelligible as limited-loss, leveraged, expiring, timing-sensitive, and capable of total stake loss;
-- Pieter exits before 9/11;
+- Pieter closes the put-warrant position before 9/11;
+- the dot-com crash ends early-Web optimism but is not itself a world ending;
+- 9/11 is the second world ending and may become Movement II’s immediate-documentary final scene;
+- Amsterdam Centraal ends denial after years of Janus investigation rather than beginning the mystery;
 - Renske's anger is relational and practical, rooted in a shared future changed without discussion;
 - the real multi-tenant/proprietary-module transition is dramatically stronger than the licence-server invention;
 - closing chimes, character idiolect, and confrontation shape are too uniform;

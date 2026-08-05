@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-08-05 — Three Book I movements, 9/11 ending, and multi-year Janus mystery
+
+### Added
+
+- Added the current Movement III diagnostic manuscript and notes to `chapters/book-i-test/`, with the accepted final cut in “The review.”
+- Added `planning/TEST-READING-CONCLUSIONS-2026-08-05.md` covering the Movement I repair TODO, Movement II refactor, accepted Movement III state, Amsterdam Centraal ending, and Book II seam.
+
+### Changed
+
+- Updated Movement I and II repository manuscripts to their latest accepted dialogue-closure and Netvorm-corrected passes.
+- Recast the dot-com crash as the end of early-Web optimism rather than a world ending; 9/11 is now the second world ending.
+- Added the provisional immediate-documentary 9/11 form and the open question of ending Movement II there.
+- Clarified that Amsterdam Centraal is the end of denial, not the first Janus hint or necessarily the causal beginning of the third ending.
+- Reframed Book II as a multi-year cold-case mystery becoming an active 2048 crisis.
+- Replaced stale Movement III company architecture with the new company, Vitrine digital signage, off-page departure, accepted LARP, Sidetone, institute, and neural-threshold structure.
+- Updated canon, decisions, continuity, chronology, opening/narrator, project context, status, and Book I/II planning accordingly.
+
 ## 2026-08-04 — Moth archive real-world paper and practical openness rule
 
 ### Added

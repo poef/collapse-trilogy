@@ -13,7 +13,7 @@
 | Ending | P's relationship | Causation rule |
 |---|---|---|
 | Berlin, 1989 | lives through and feels it | no causation |
-| dot-com to 9/11, 2000–2001 | foresees and profits from market collapse | no causation of crash; no prediction or causation of 9/11 |
+| 9/11, 2001 | watches the rupture after closing his separate dot-com position | no prediction, causation, enablement, or profit from the attacks |
 | connection, 2048 | builds the chain that causes it | substantial responsibility |
 
 ## Technology chronology

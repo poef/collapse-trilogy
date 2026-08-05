@@ -5,7 +5,7 @@
 **Movement:** I — Belonging  
 **Architecture cards:** opening page, 1–12  
 **Working span:** 9 November 1989 to August 1997  
-**Working length:** 18,000–21,000 words (current diagnostic revision: approximately 20,300 words after style-only decompression and IRC timing correction)  
+**Working length:** 18,000–21,000 words (current dialogue-closure pass: approximately 19,500 words)  
 **Default viewpoint:** Pieter, narrated retrospectively from the limited understanding available during Book I's 2048 stage
 
 This brief governs the first bounded movement of the full-length diagnostic Book I. The author reviewed and approved it for a first prose test, with the specific decisions and corrections recorded below. The resulting prose remains provisional and does not settle biography, historical route, or scene content merely because an implementation reads convincingly.

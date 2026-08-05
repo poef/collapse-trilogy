@@ -8,7 +8,7 @@ Who are the conspirators, how do they know the future, and can Pieter understand
 
 ## Genre promise
 
-Book II is a genuine fair-play conspiracy mystery under present pressure.
+Book II is a genuine fair-play conspiracy mystery under present pressure. Its investigation is distributed across years rather than beginning at Amsterdam Centraal. The 2048 line turns a long ambiguous cold case into an active crisis; historical chapters reveal earlier forecasts, failed theories, Prague, Moth's archive, and prior attempts to identify or oppose Janus.
 
 The reader should be able to:
 
@@ -27,7 +27,7 @@ Book II needs four pressures operating together.
 
 ### Clock
 
-Amsterdam Centraal begins a transitional phase rather than completing the third collapse. Connection has crossed a threshold but has not stabilized. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
+Amsterdam Centraal is the end of denial, not the beginning of Janus. Connection has crossed a threshold but has not stabilized. Pieter already possesses years of disputed evidence; the station is the first operational manifestation that makes the cold case an active crisis. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
 
 The Common Deliberative Layer and its proposed ratification provide the political horizon. Ratification is initially weeks away, leaving space for the Janus investigation, Moth's archive, the 2006 forecast, Prague, the ledger, and provenance disputes. Near Gdańsk, a crisis or political manoeuvre abruptly brings the decision forward and starts the hard countdown.
 
@@ -58,6 +58,15 @@ Characters enter these conflicts through their own lives, not as assigned positi
 Pieter's theory changes what becomes possible. Naming, exposing, attacking, or recruiting opposition may strengthen the pattern he is trying to stop.
 
 The mystery becomes a trap when he recognizes that his attempt to solve it may be one of the forecast events.
+
+## Multi-year mystery braid
+
+Book II should alternate or otherwise braid:
+
+- a 2048 present line beginning immediately after Amsterdam Centraal, where consequences accelerate and ratification supplies a political horizon;
+- earlier investigations across multiple years, including the 2006 folder, Prague, sealed forecasts, failed explanations, Moth's archive, and previous interventions Pieter believed had contained part of Janus.
+
+The reader should gradually discover that Pieter has pursued the pattern for years. Amsterdam Centraal does not ask “Does Janus exist?” It asks what Janus has become, how the forecasts work, why opposition strengthens the pattern, and how Pieter's technology became part of its route.
 
 ## Arc
 

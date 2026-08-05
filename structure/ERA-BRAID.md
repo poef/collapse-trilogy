@@ -8,7 +8,7 @@
 
 - **Book I:** P finds a tribe in university, LPMud culture, hackers, camps, and an attempted relationship.
 - **Book II:** law, adulthood, divergent ethics, and P's attempts at control fracture that belonging.
-- **Book III:** the dot-com collapse and 9/11 complete the ending of the 1989–2001 world; P chooses detachment and profit.
+- **Book III:** the dot-com collapse ends one Web story; 9/11 closes the wider 1989–2001 world. P later converts separation and market success into role and power.
 
 ### Middle era: 2002–2028 — power
 
@@ -37,7 +37,7 @@ A later revelation must deepen an earlier scene, never rescue a scene that was p
 All three books are anchored in the same late crisis, but not through identical openings:
 
 - Book I offers only the two-line 2048 confession, then cuts directly to Berlin and reaches Amsterdam Centraal at the ending;
-- Book II opens in intervention and the fight over ratification;
+- Book II opens after Amsterdam Centraal, when a multi-year Janus investigation becomes an active intervention and fight over ratification;
 - Book III opens in ontological reversal after the apparent future-source solution.
 
 The emotional and epistemic state changes even when the date is close.

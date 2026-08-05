@@ -1,6 +1,6 @@
 # Book I — Movement I test draft
 
-**Diagnostic artifact. Provisional prose.**
+**Third diagnostic prose pass. Provisional. Dialogue-closure consistency pass.**
 
 <!--
 CURRENT REVISION PRIORITY — PRESERVE EXPERIENCE, REMOVE ADJUDICATION
@@ -122,10 +122,6 @@ Then the crowd changed its mind.
 
 The pressure vanished from my left side and arrived on my right. Heads turned first, then shoulders, then hips and feet. The movement passed through us faster than any instruction could have.
 
-Like a flock.
-
-Not the birds themselves. The turn. Every one of them separate and all of them changing direction at once.
-
 I looked for the person who had started it.
 
 There wasn’t one.
@@ -234,17 +230,7 @@ The guard flinched.
 
 The same person pressed his palm flat against the glass. After a moment the guard raised his own hand on the other side.
 
-The crowd saw.
-
 A cheer broke loose, smaller than the first but sharper. People twisted to look. The movement spread outward and backward. Those who hadn’t seen the hands saw everyone else turning and turned too.
-
-Again, the flock.
-
-Again, no signal I could find.
-
-I was inside something that could see with eyes that weren’t mine.
-
-It knew where the opening was. It knew when the guard had surrendered. It knew that two hands had met against the glass. Most of the people around me knew none of those things, but the crowd knew and carried the knowledge through us.
 
 I tried to keep sight of the booth.
 
@@ -276,7 +262,7 @@ The fabric stretched. I reached back, found a fistful of someone else’s sleeve
 
 The person behind me said, “Entschuldigung.”
 
-I said, “Doesn’t matter,” though he couldn’t have understood me.
+I said, “Doesn’t matter,” though he probably didn’t understand me.
 
 He grinned anyway.
 
@@ -423,7 +409,7 @@ Anke had been meant to spend the evening preparing something for work. Instead s
 
 “I know. That is why nobody is angry that you went. We are angry that you disappeared afterward.”
 
-The personal problem had no missing fact I could supply. This was unfamiliar and therefore irritating.
+I searched for something else to tell her.
 
 Behind her, a cupboard door closed. Someone asked her something. She covered the receiver and replied, then came back.
 
@@ -461,7 +447,7 @@ Anke breathed out. It was almost a laugh and not at all one.
 
 “Because nothing happening to you is information we would like to have.”
 
-Someone behind her called her name again. She said she had to go. I heard a child crying, though I did not know whose child it was or why she was there. Anke’s life contained rooms I entered only by telephone.
+Someone behind her called her name again. She said she had to go. I heard a child crying, though I did not know whose child it was or why she was there.
 
 After she hung up, I remained in the booth until the tone stopped.
 
@@ -728,7 +714,7 @@ I added one in its path. The glider broke apart.
 
 “I’m not worried about the simulation. I’m worried about what you’re going to try to make it do.”
 
-I reset the grid and tried again. A cell placed in one position destroyed the pattern. A cell placed one square away diverted it into a different collision. The rules were fixed, but the future was not obvious from the initial arrangement.
+I reset the grid and tried again. A cell placed in one position destroyed the pattern. A cell placed one square away diverted it into a different collision.
 
 “Could you make it go somewhere specific?” I asked.
 
@@ -740,9 +726,7 @@ I reset the grid and tried again. A cell placed in one position destroyed the pa
 
 The main calculation finished. Eva closed the grid before I had finished looking.
 
-For weeks afterward, I drew gliders in the margins of lecture notes. I understood the important part correctly: the moving thing was not an object carried through space. It was a continuity produced by changing parts.
-
-The mistake came more quietly. I also learned that if you found the right cell, you could change where it went.
+For weeks afterward, I drew the five cells in the margins of lecture notes. Sometimes I added a sixth square beside them, crossed it out, and tried another position.
 
 * * *
 
@@ -762,11 +746,9 @@ We walked down the nave. The sound in the headphones was dry and close, voices r
 
 I slowed down, and the building changed as I moved through it. Pillars concealed and revealed one another; arches nested; the choir remained hidden until the route admitted it. Light from the high windows did not illuminate the floor so much as show the distance between floor and glass. The chant made no claim about any of this. It only gave my attention a pace.
 
-At one stop, the narrator said almost nothing. A bell sounded in the recording. Then the voices returned, lower than before. I stood beneath a crossing and became aware—not of God, not of history, not of anything I could defend afterward—but of the fact that the building had been arranged to place my body inside a sequence.
+At one stop, the narrator said almost nothing. A bell sounded in the recording. Then the voices returned, lower than before. I stood beneath a crossing and tried to follow what had changed since the entrance.
 
-Entrance. Approach. Obstruction. Turning. Height. Sound. Stillness.
-
-It was doing something whether I believed in it or not.
+Approach. A wall where I had expected an opening. A turn. The roof lifting beyond it. The bell still fading in the headphones.
 
 My father touched my shoulder.
 
@@ -774,7 +756,9 @@ My father touched my shoulder.
 
 I moved aside.
 
-Outside, he complained that the cassette had contained too much music and not enough explanation. I agreed with him. It was only later, on the ferry home, that I realized the missing explanation was the part I remembered.
+Outside, he complained that the cassette had contained too much music and not enough explanation.
+
+I agreed with him.
 
 * * *
 
@@ -910,7 +894,7 @@ Everyone stopped.
 
 Marit smiled. “Good. Meet here at eight.”
 
-The moment passed. Nobody praised me for agreeing or asked why. The plan simply expanded to contain me.
+Koen asked whose car we were taking. The conversation moved on before I had answered.
 
 We returned to Marit’s room after midnight. Saskia had left a note saying she and Eva had gone to make protest posters and had taken the black marker. Marit read the note twice and smiled in a way I understood only because she thought nobody was looking.
 
@@ -925,8 +909,6 @@ Koen divided the remaining food into containers. He handed one to me.
 “Take the food before you find a theory in which you ate.”
 
 I took it.
-
-Nobody had needed my solution that evening. The cable had been repaired without me. The conversation had continued when I failed to follow it. Food had been saved because somebody had noticed a fact I had not announced.
 
 I remained until Marit said she wanted to sleep and began physically placing people’s possessions in the corridor.
 
@@ -1055,8 +1037,6 @@ Relief moved through me physically. My shoulders dropped. We would not have to f
 
 Nobody suggested telling CERT. CERT was where the warning had come from and where routes went to die. The administrators were opponents too, although most of them were less capable and therefore easier to ignore.
 
-The important thing was not to damage anything.
-
 Breaking a machine proved only that you had reached it and lacked the skill to remain there. Anyone could fill a disk, destroy a file or leave a system unable to start. That put you beneath the people who entered noiselessly, understood what they had found and left the machine doing exactly what its owners expected.
 
 ```
@@ -1093,8 +1073,6 @@ Koen and I stayed until dawn, checking which machines remained open and which ot
 By six, the university heating came on. Pipes knocked in the wall. The first buses began outside.
 
 We had found a flaw in a patch meant to close another flaw. The machines still worked. Our access remained. Nobody who owned them knew we had been there.
-
-At the time, that was what responsible behaviour looked like to us.
 
 * * *
 
@@ -1174,7 +1152,7 @@ The law did not arrive as police at the door. It arrived as changed jokes.
 
 Someone proposed testing a new university system and another person asked, “How many years?” Someone pasted a login prompt into IRC and the channel went silent before anyone offered a username. People who once boasted about routes began describing only vulnerabilities they had permission to examine.
 
-The fear was inconsistent. Some believed prosecution unlikely. Some believed the law targeted damage, not curiosity. Others pointed out that nobody wanted to become the case used to decide what the words meant. The uncertainty itself chilled the group. A rule did not need to be enforced everywhere to change what people were willing to share publicly.
+The fear was inconsistent. Some believed prosecution unlikely. Some believed the law targeted damage, not curiosity. Others pointed out that nobody wanted to become the case used to decide what the words meant. Nobody wanted to become that case.
 
 Crosslink traffic became cleaner. The common channels became safer and less alive. The people who continued moved into smaller rooms where trust was assumed and therefore never tested until too late.
 
@@ -1188,9 +1166,7 @@ Once, I asked whether he missed it.
 
 “I miss not knowing what it cost,” he said.
 
-At the time I thought he meant the risk of expulsion.
-
-I did not understand that he was also mourning the version of us who had believed access was something we could share without making each other responsible.
+The kettle clicked off behind him. Koen poured water into two mugs, handed me one and asked whether I still had his blue screwdriver.
 
 * * *
 
@@ -1364,11 +1340,11 @@ He laughed because he thought I was making a joke about the company’s size.
 
 I was not imagining my own company. I was trying to protect the code from the organization currently paying me to write it. This seemed like ordinary caution.
 
-The job introduced a different kind of network. I met technical people at client organizations during demonstrations and instruction sessions. They knew me as the person who could explain why the platform behaved as it did. Salespeople introduced me as chief architect before anyone had decided whether this was my title. The phrase made customers listen differently.
+The job introduced a different kind of network. I met technical people at client organizations during demonstrations and instruction sessions. They knew me as the person who could explain why the platform behaved as it did. Salespeople introduced me as chief architect before anyone had decided whether this was my title. The first two times I corrected them. By spring I waited until after the meeting.
 
-At work I learned that technical conversations often had two layers. One described what the system did; the other reassured people that it would continue doing it after they had spent money.
+At demonstrations, customers asked whether the platform supported columns, colours, approvals and every other feature visible on the screen. Another colleague, older and more socially fluent, often answered before I did. He spoke about who would be able to change the site, who would have to approve it, and what would happen after the people in the room had moved to other jobs.
 
-I was better at the first. Another colleague, older and more socially fluent, handled the second whenever he could. He could tell when a client’s technical question was actually a question about risk, status or whether they would look foolish in front of their manager. I answered the technical words. He answered the question.
+I usually waited for him to finish, then answered the technical question.
 
 After demonstrations he sometimes explained what had happened.
 
@@ -1386,7 +1362,11 @@ He thought about this while dark fields passed outside the window, our compartme
 
 “Eventually. You answered every technical version of the question until one of them happened to contain the answer they needed.”
 
-This was one of the first times I understood that a person could be technically honest and still fail to communicate what another person needed. I did not yet conclude that the problem could be solved. I was only irritated that questions arrived disguised.
+I watched our reflections cross the dark windows.
+
+“They should ask the question they want answered,” I said.
+
+He laughed once. “Yes. You should probably tell clients that.”
 
 Outside work, messages about HIP began circulating.
 
@@ -1406,11 +1386,7 @@ The plan showed fields, tents, talk spaces, power routes, food, registration and
 
 “That is how you know it is fiction,” Marit replied.
 
-I studied the map.
-
-Crosslink had begun with discarded equipment and a small group who needed to connect one machine to another. HIP proposed doing the same thing at another scale: not merely connecting machines, but bringing the people behind distant handles into one place.
-
-The map did not show that. It showed rectangles.
+I studied the map. It showed rectangles, paths, and a network drawn as lines between places that did not exist yet.
 
 I volunteered for networking.
 
@@ -1439,8 +1415,6 @@ Marit saw me and pointed toward a trailer.
 
 “You, apparently.”
 
-This was how authority emerged at hacker events: not through appointment, but through proximity to an unanswered question.
-
 I found the site plan inside the trailer under a stack of volunteer lists. It showed neat rows of tents and straight paths. Outside, the first volunteers had already placed two structures in locations that contradicted it. A delivery truck stood where the main route should be. The ground near the intended network tent was softer than anyone had expected.
 
 I was holding the plan in the field when a woman carrying a clipboard asked whether I knew when registration would have power.
@@ -1459,15 +1433,13 @@ She looked at the plan, then at the field.
 
 “Good. We have a functioning administration.”
 
-Her name was Renske. She had arrived with people working on the information desk, volunteer coordination and transport from Almere. She did not know enough about networks to distinguish a router from a cable drum, and knew exactly how many people were waiting for a decision before they could begin their own work.
+Her name was Renske. She had arrived with people working on the information desk, volunteer coordination and transport from Almere. She referred to routers and cable drums alike as *network things* and carried a page covered with names, arrows and times.
 
 “Registration needs one terminal, one printer and light,” she said. “The terminal needs the network. The printer apparently needs a computer but nobody brought the cable. The people putting up the information tent need to know whether they can move it three metres. The toilets need to move twenty metres unless we want everyone arriving at the camp to queue through them.”
 
 “The toilets are not network.”
 
 “They are in the same physical universe.”
-
-This was difficult to dispute.
 
 We moved the information tent first. The network point moved with it. Power objected, then discovered the new location shortened one of their cable runs. The toilets moved last, after a tractor became available and someone found the person with the correct key.
 
@@ -1547,21 +1519,19 @@ By midnight, registration had light, the network tent had power, and the first r
 
 Renske sat on a folded tarpaulin and ate bread from a paper bag. I sat beside her because all other horizontal surfaces held equipment.
 
-“Do you work like this normally?” she asked. “As if every problem is waiting to reveal a smaller problem hidden inside it?”
+“Do you always start with the part nobody else can see?” she asked.
 
-“That is usually where the solution is.”
+“Usually.”
 
-“Sometimes the smaller problem is that the people solving everything else have forgotten to eat. I asked forty of them.”
+“I spent an hour asking volunteers whether they had eaten.”
 
-“Forty people had not eaten?”
+“How many hadn’t?”
 
-“Thirty-seven. Three claimed that beer counted.”
+“Thirty-seven. Three said beer counted, so I put them in the same column.”
 
-She handed me half the bread.
+She handed me half the bread. I had eaten most of it before I thought to ask what was in it.
 
-I had been thinking about packet loss and had not noticed I was hungry.
-
-Across the field, pegs moved from the clothesline to cables. Lights appeared inside tents. The temporary city did not rise all at once. It became harder, minute by minute, to say it was not already there.
+Across the field, pegs moved from the clothesline to cables. Lights appeared inside tents.
 
 * * *
 
@@ -1579,8 +1549,6 @@ Not legal names. Handles.
 
 A German I had argued with for three years about encryption turned out to be a woman with a baby tied against her chest. An American whose messages read like declarations of war spoke so quietly that everyone leaned toward him. A programmer from Poland recognized Koen by a function name he had used in code posted years earlier. People who had never met embraced. People who had met online every night stood beside each other and stared at the ground.
 
-The Internet had given us continuity without bodies. HIP supplied the bodies all at once.
-
 My assigned network work should have ended once participants began arriving. It did not. Every machine introduced a new interpretation of Ethernet. Some cards refused full duplex. Some cables had been made by people who considered wire order an authoritarian suggestion. Participants took pegs of the wrong colour, entered the right address with the wrong netmask, or configured someone else’s address because they had used it at home for years and regarded it as personal property.
 
 The peg system survived all of this better than software would have. A duplicate address could be investigated by locating two cables with the same number, or one numbered cable and one person who had ignored the pegs. The state of the network hung on clotheslines where anyone could inspect it.
@@ -1597,7 +1565,7 @@ The peg system survived all of this better than software would have. A duplicate
 
 He looked toward the network tent, saw the rows of coloured wood, and accepted the answer.
 
-Renske had acquired a radio, three pencils and the ability to appear whenever a technical problem became visible to the public. She spent most of Friday locating volunteers, finding missing equipment and explaining to impatient people that the camp had been built by other impatient people and therefore contained no hidden professional staff.
+By Friday, Renske carried a radio and three pencils, none of which remained in the same pocket for long. She spent most of the day locating volunteers, finding missing equipment and explaining to impatient people that the camp contained no hidden professional staff.
 
 We crossed paths repeatedly without speaking for more than a minute.
 
@@ -1757,17 +1725,15 @@ Koen smiled.
 
 “Do you still miss the old work?” I asked.
 
-Koen watched Spook explain something to the university administrator from Germany. “I miss how simple it felt to believe that everybody who told us no was less interesting than we were. We could turn every refusal into proof that we understood more than they did.”
+Koen watched Spook explain something to the university administrator from Germany. “I miss when every no meant they were boring and we were right.”
 
-The answer irritated me because it was not an answer I could argue with. “You were good at it.”
+“You were good at it.”
 
-“I’m still good at it. I just no longer think that settles the argument.”
+“I’m still good at it.” He drank. “That turns out not to answer everything.”
 
 Someone called his handle from across the path. He raised a hand and went to join them.
 
-I stood with my bucket and understood, for the first time, that Koen had not left the community when he stopped entering machines. He had changed his relation to one part of it. I had mistaken the part I understood for the whole.
-
-The realization did not make me feel wiser. It made me feel late.
+I remained where I was until somebody asked whether the bucket belonged to first aid.
 
 Near midnight, Renske found me at the edge of the field where the noise thinned into trees.
 
@@ -1797,15 +1763,17 @@ On the way back, Renske said, “You enjoyed that.”
 
 “The cable reached.”
 
-She looked at me. “Yes, Pieter. The cable reached.”
+“I noticed.”
 
-We walked several metres before I tried again. “He had a problem and we solved it. He can sleep somewhere now.”
+“He can sleep somewhere now.”
 
-“You made room for him.”
+“Yes.”
 
-“We moved a table.”
+She was smiling.
 
-“That is often what making room looks like before somebody turns it into a principle.”
+“What?”
+
+“Nothing.”
 
 We stopped near the lake. The camp noise reached us as separate layers: bass, radio speech, laughter, generators, someone hammering metal long after hammering metal could be useful.
 
@@ -1829,37 +1797,31 @@ She laughed. “Exactly. That is already a better question.”
 
 “What do you think?”
 
-“I think it is a village where everybody insists they are only responsible for the interesting infrastructure,” she said. “People want to build radios and networks and arguments about freedom. Nobody arrives wanting to move toilets or count who has eaten.”
+“I think everybody came to build the interesting parts,” she said. “Radios, networks, arguments about freedom. Then the toilets are wrong and half the volunteers forget to eat.”
 
 “That is unfair. Registration is infrastructure.”
 
 “So are toilets, and I will remain upset about sanitation until the revolution develops intestines.”
 
-I laughed. The movement hurt my knee.
+I laughed. The movement hurt my knee. Renske laughed too, although I was not sure which part she found funny.
 
-She looked at me, surprised and pleased, as if laughter were a thing she had repaired.
+We sat without speaking. Silence with another person usually accumulated pressure until I had to fill it or leave. This silence did not. The camp existed behind us. The dark water existed in front.
 
-We sat without speaking. Silence with another person usually accumulated pressure until I had to fill it or leave. This silence did not. The camp existed behind us. The dark water existed in front. Renske was not waiting for me to perform.
+After a while she said, “Are you bored?”
 
-After a while she said, “You have gone away again.”
+“No.”
 
-“I’m sitting here.”
+“You look bored.”
 
-“I know. You do it without moving. You become very still when you stop knowing what kind of conversation you are in.”
+“I’m trying to work out whether you want to be alone.”
 
-I turned toward her. “I know which conversation.”
+Renske looked at me. “I thought you wanted me to leave.”
 
-“Then tell me.”
+“I don’t.”
 
-I reviewed the last several minutes. The explicit subject had been the camp. The implicit subject might have been why she was sitting beside me rather than working. There were other possibilities.
+“Oh.”
 
-“I don’t know,” I said.
-
-“That is better.”
-
-“Better than what?”
-
-“Than choosing the safest answer and pretending it was the one you meant.”
+She pulled another blade of grass apart. “Good.”
 
 A cheer rose from the field. The radio announced that the external connection had reached a new speed. Somewhere, a machine began playing a melody through its internal speaker.
 
@@ -1900,19 +1862,17 @@ I found myself defending the value of publishing tools nobody could revoke. Anot
 
 Renske stood near the back, holding one side of the tent where rainwater had pooled overhead. When the discussion ended, she asked four people to help push the water off before the canvas collapsed.
 
-The loudest defenders of decentralized responsibility had already left for the next talk.
-
 I helped lift the canvas with a pole. Cold water poured down the far side and flooded someone’s boots.
 
-“This is your entire argument,” Renske said while we pushed upward.
+“Higher,” Renske said while we pushed upward.
 
-“What is?”
+I changed my grip. “The pole is slipping.”
 
-“The roof works because five people noticed it was failing and are holding it up. It’s decentralized, voluntary and currently pouring water into my sleeve.”
+“I know. Mine is pouring water into my sleeve.”
 
-“That doesn’t refute publication.”
+“That doesn’t mean—”
 
-“I’m not trying to refute publication. I’m trying to keep you holding the roof until the water is off it.”
+“Pieter. Hold the roof.”
 
 The storm passed. Tents leaked. The external connection survived. Several private systems did not. People moved equipment, shared dry space and argued over whose extension leads had caused which failures.
 
@@ -1920,19 +1880,11 @@ By afternoon the sun returned with insulting brightness.
 
 My knee was worse. The pen circle had vanished beneath new swelling. The first-aid volunteer produced antihistamines from a box that had arrived with another volunteer and told me to stop pretending water was medicine.
 
-Renske brought food without comment and sat while I swallowed the tablets.
+Renske brought food without comment and sat while I swallowed the tablets. She had a volunteer list on her knee and crossed out three names while I ate.
 
-“You don’t have to stay,” I said.
+By Saturday night, the field was louder than before the storm.
 
-“I know.”
-
-This answer meant more than if she had said she wanted to.
-
-Around us, the temporary city repaired itself. Not automatically. Not because its participants shared one mind or one politics. It repaired itself because people noticed specific failures and took responsibility for pieces small enough to carry.
-
-By Saturday night, the field was more alive than before the storm.
-
-I moved through it slowly with my bucket. Every few metres someone called a name I knew from a screen. Conversations began in the middle. References crossed countries. A person I had never met handed me a disk containing code I had discussed with him for months. Someone from New York described a gathering happening there at the same time and the fragile links intended to connect the two events. The distance between places had not disappeared. It had become traversable through people who remembered one another.
+I moved through it slowly with my bucket. Every few metres someone called a name I knew from a screen. Conversations began in the middle. References crossed countries. A person I had never met handed me a disk containing code I had discussed with him for months. Someone from New York described a gathering happening there at the same time and the fragile links intended to connect the two events.
 
 Sunday morning began with a queue for coffee and a dispute about whether coffee was infrastructure.
 
@@ -1952,17 +1904,11 @@ This appeared to be offered as comfort.
 
 Later, a woman from Prague asked me to look at a routing problem. The fault belonged to her machine, but the solution came from a French participant who spoke little English and communicated through commands typed directly at the keyboard. The three of us solved it without learning one another’s legal names.
 
-When the route came up, the Prague machine downloaded mail. She read one message, covered her mouth, and left the tent without explanation. The French participant looked at me. I looked at him. Neither of us knew whether we had delivered good news or bad.
+When the route came up, the Prague machine downloaded mail. She read one message, covered her mouth, and left the tent without explanation.
 
-The network moved meaning faster than it moved context. HIP made that visible too.
+The French participant looked at me. I looked at him.
 
-The local group I had thought of as *the community* was everywhere and nowhere. Marit was in the information tent. Koen was drinking with system administrators. Eva had spent an hour arguing with a cryptographer and another hour helping the German woman carry her sleeping baby through the mud. Spook had vanished into a cluster of security people. Renske belonged to six overlapping circles I could not name.
-
-I belonged too.
-
-Not centrally. Not completely. Nobody did.
-
-For those three days, that felt less like failure than design.
+He closed the terminal window and checked the cable again.
 
 
 * * *
@@ -1977,7 +1923,7 @@ American law treated strong cryptography as a controlled technology. A file cont
 
 The process had already been under way before the camp. HIP gave it a public moment.
 
-I saw the books in a crowded tent on Sunday morning. They were thick, inelegant volumes printed in a typeface chosen for machines rather than eyes. Several pages had handwritten marks beside ambiguous characters. A zero mistaken for the letter O could break a line. A missing semicolon could survive scanning and stop compilation much later. Freedom, in this form, required proofreading.
+I saw the books in a crowded tent on Sunday morning. They were thick, inelegant volumes printed in a typeface chosen for machines rather than eyes. Several pages had handwritten marks beside ambiguous characters. A zero mistaken for the letter O could break a line. A missing semicolon could survive scanning and stop compilation much later.
 
 A volunteer held up one of the books.
 
@@ -1990,6 +1936,7 @@ Someone in the audience asked whether the scanner was export-compliant.
 This received applause.
 
 The tent was too full. People stood outside and listened through the open sides.
+
 Before the compilation, a journalist asked what ordinary people would do with the software.
 
 The answers came too quickly.
@@ -1998,9 +1945,7 @@ Protect mail. Authenticate files. Hide from governments. Hide from employers. Pr
 
 The journalist asked who would help ordinary users manage keys without losing them.
 
-The tent became less certain.
-
-One developer said interfaces would improve. Another said people already managed house keys. Eva muttered that a lost house key did not usually make every old letter unreadable. Renske asked whether a tool remained liberating if only experts could use it safely.
+One developer said interfaces would improve. Another said people already managed house keys. Eva muttered that a lost house key did not usually make every old letter unreadable.
 
 I wanted to say that availability had to come first. Once the capability existed, usability could be solved. The argument seemed obvious.
 
@@ -2013,19 +1958,20 @@ Then I thought of the Danish participant arriving without a tent, of the Prague 
 Nobody answered immediately.
 
 The compilation error appeared before we had to.
- A laptop on the table displayed build output. Another machine held the reconstructed source. The release was not one button pressed by one hero. It was a chain of conversions, checks, arguments, mirrors and people willing to host copies.
+
+A laptop on the table displayed build output. Another machine held the reconstructed source.
 
 Eva stood beside me with her arms folded.
 
-“You like this,” Eva said. “Not only the software. You like that the law tried to distinguish paper from information and people found a route around it.”
+“You like this,” Eva said. “Not only the software. You like the loophole.”
 
 “Because the distinction failed.”
 
-“It did not fail by itself. People scanned every page, corrected errors, rebuilt the program and agreed to host it. Calling that a system failure makes the work disappear.”
+“It did not fail. They scanned every page.”
 
-“That is how systems fail: enough people make the rule impossible to enforce.”
+“Same result.”
 
-“No. That is how systems are defeated. The difference is that somebody acted.”
+“Not if you are one of the people doing it.”
 
 On the table, the compilation stopped with an error.
 
@@ -2049,21 +1995,13 @@ She looked toward the stack. “So printing it made it legal?”
 
 “Now it is everywhere.”
 
-It was not literally everywhere. It existed on a table, on several servers, and on machines connected by a network that had failed twice in three days. But people in the tent were already announcing mirrors. Addresses were written on boards. Copies moved outward.
-
-Renske turned to me.
-
-“You keep saying *everywhere* when you mean *on enough machines that it will be difficult to stop*.”
-
-“In this case I think the difference is temporary.”
+A volunteer at the table said the Amsterdam mirror had timed out. Someone else called out an address in Germany. Two more went onto the board.
 
 The build completed.
 
 The room reacted before the person at the keyboard did. Applause moved through the tent and outside it. Someone raised both hands. The radio presenter, who had been waiting near the entrance, ran toward the studio to announce the release.
 
 On the screen, the program existed in a form that could be copied without the books.
-
-I understood why people cheered. Not because the code was perfect, or because everyone would use it, or because governments had become powerless. They cheered because a capability had crossed a boundary and the boundary could not be rebuilt around every copy.
 
 Koen arrived after the applause.
 
@@ -2098,10 +2036,6 @@ Joris pulled down one of the lines. The remaining pegs slid together in his hand
 “They’re clothes-pegs.”
 
 He dropped them into a box containing tape, loose connectors and things nobody wanted to identify.
-
-The allocation system did not need an archive. Once the machines had left, the numbers stopped meaning anything.
-
-The PGP source was moving in the opposite direction. It had begun as boxes of paper and was becoming harder to locate in any one place.
 
 Renske found me by the clotheslines.
 
@@ -2161,13 +2095,7 @@ She wrote a telephone number on the back of an outdated site map and handed it t
 
 “Call when nothing happens,” she said.
 
-I recognized the sentence but could not place it immediately. Then I thought of Anke in 1989, of a telephone booth in Berlin and coins that had not returned.
-
-“Why?” I asked, though this time I knew.
-
-Renske smiled.
-
-“Practice.”
+I folded the map along an existing crease and put it in my pocket.
 
 * * *
 
@@ -2203,11 +2131,9 @@ Joris took down the final clothesline. Several pegs fell onto the ground. He pic
 
 No one counted them.
 
-A peg that had represented a unique address all weekend was now only a small piece of painted wood. One snapped beneath a boot as we carried the equipment outside.
+One of the fallen pegs snapped beneath a boot as we carried the equipment outside.
 
-Spook was dismantling a rack with two Germans and an electrician. Koen had left during the night after promising to visit and refusing to specify when. Eva was somewhere near the talk tents helping pack borrowed chairs. Renske was already home or at work or sleeping on a train. The camp no longer gave me access to everyone’s location.
-
-That absence felt like a system failure.
+Spook was dismantling a rack with two Germans and an electrician. Koen had left during the night after promising to visit and refusing to specify when. Eva was somewhere near the talk tents helping pack borrowed chairs. Renske was already home or at work or sleeping on a train.
 
 I checked the network status from habit. Only the core remained, connecting the volunteers still on site. The external line was scheduled to go down at noon. After that, the camp would become local again.
 
@@ -2230,8 +2156,6 @@ I looked at the box of pegs.
 ```
 <Pvos> it was here
 ```
-
-The answer did not satisfy anyone, including me.
 
 At eleven fifty, we warned the remaining volunteers that the outside link would disappear. Nobody listened because everyone who needed the link believed someone else needed it more.
 
@@ -2261,7 +2185,7 @@ At the eating area, rubbish bags outnumbered people. A woman scraped dried soup 
 
 Nobody gave a closing speech.
 
-This pleased me. Speeches would have implied the event ended because someone declared it ended. In reality it ended through thousands of small removals. A power cable unplugged. A tent folded. A radio frequency falling silent. A final toilet loaded onto a truck.
+A power cable came loose from the grass. A tent folded. The radio frequency fell silent. The final toilet went onto a truck.
 
 The last structure standing was registration.
 
@@ -2281,9 +2205,9 @@ Marit found me looking at the empty field.
 
 “I already have the ticket.”
 
-She accepted this as the complete answer because she had known me long enough.
+Marit looked at me, then handed me one end of a cable.
 
-“Help with the last cable, then.”
+“Help with the last one, then.”
 
 The cable ran from the former network tent toward the site entrance. It had been placed early, before paths changed around it. People had stepped over it, driven over it and covered part of it with sand. We followed it across the field, pulling it free.
 
@@ -2291,17 +2215,13 @@ Near the entrance, it passed beneath the fake gravestone for Bill Gates. The flo
 
 Marit lifted one side of the stone while I pulled the cable.
 
-“You know this is the point where most people would say something emotional,” she said.
+“It is caught on something,” she said.
 
-“About Bill Gates?”
+“The cable or the grave?”
 
-“About HIP. We have spent four days building and removing a small city, and all you have said is that the cable should have gone around the stone.”
+“Both.”
 
-“It happened,” I said after a moment. “Most of it worked. Enough of it.”
-
-Marit lowered the gravestone. “There. I knew you had one.”
-
-We rolled the cable toward each other. The loop grew heavy between us.
+We pulled it free and rolled the cable toward each other. The loop grew heavy between us.
 
 “Are you going back to the company tomorrow?” she asked.
 
@@ -2323,7 +2243,11 @@ She waited again.
 
 “It is open source,” I added.
 
-Marit smiled. “That sounds more like the part you care about.”
+Marit kept rolling. “And what do people use it for?”
+
+“Changing websites.”
+
+“All right.”
 
 We tied the cable and carried it to the communal pile.
 
@@ -2363,8 +2287,6 @@ Outside, the polder passed in long horizontal layers: water, road, fields, sky. 
 
 A man across from me read a newspaper. HIP appeared in a small article near the bottom of one page. The headline referred to hackers gathering in the woods. The photograph showed a row of tents and three men looking at a screen. The article mentioned computer security, encryption, pirate radio and concern from authorities. It did not mention toilets, food, the child’s boot, the storm roof, the Danish participant, the people who had spent three days explaining the same network settings, or the woman who had brought me soup when my knee swelled.
 
-It was not wrong. It was too small.
-
 The man noticed me reading over the paper.
 
 “Were you there?” he asked, folding the paper slightly so he could see me over it.
@@ -2381,7 +2303,7 @@ I considered the possible answers. “Mostly carry things,” I said.
 
 He laughed politely and returned to the article.
 
-At home, my room smelled closed. Books and clothes remained where I had left them. The bed was made because I had made it before leaving, an act of optimism unsupported by experience.
+At home, my room smelled closed. Books and clothes remained where I had left them. The bed was made. I had forgotten doing it.
 
 I put the bucket in the shower. I unpacked damp clothes, cables that did not belong to me and the folded site map. My answering machine held two messages from work, one from Anke and none from Renske.
 
@@ -2397,7 +2319,7 @@ I called Anke first.
 
 “Then tell me later. I’m cooking.”
 
-There were children in the background again. This time I knew they belonged to a neighbour she was helping, but only because she had explained it during an earlier call. Her life remained full when I was absent.
+There were children in the background again. This time I knew they belonged to a neighbour she was helping, but only because she had explained it during an earlier call.
 
 I dialled Renske’s number and stopped before the final digit.
 
@@ -2443,8 +2365,6 @@ She sent me a private message.
 
 I could not tell whether she meant the bucket.
 
-The room around me was quiet. The camp was gone. I could no longer walk from one tent to another and find the person behind a handle. But the distance had changed. People I had thought of as remote now occupied remembered bodies, voices, gestures and unfinished conversations. The network did not make them less far away. It made far away a place from which someone could still be present.
-
 I called Renske.
 
 She answered with “Nothing happened,” before I could speak.
@@ -2452,35 +2372,3 @@ She answered with “Nothing happened,” before I could speak.
 “Good,” I said.
 
 We talked for an hour.
-
-The next morning I went back to work.
-
-The office occupied two rooms above a shop. A customer had reported that an image disappeared whenever an editor changed the page title. My colleague had left the printout on my keyboard with **WELCOME BACK, HACKER** written across it.
-
-I hung my wet coat over a chair and began tracing the fault through the platform. The code was familiar, bounded and mine to change. Around ten, the director stopped beside my desk and asked whether HIP had produced anything useful for the company.
-
-“PGP,” I said.
-
-“Can we sell it, support it, or use it in one of the sites?”
-
-“No.”
-
-“Did you at least meet anyone who might become a client?”
-
-I thought of the field, the storm, the pegs, and the people whose handles now contained bodies. “Not exactly.”
-
-He returned to his office.
-
-A mail message arrived from Renske. No subject. One line.
-
-```
-The bucket was not the part I was worried about.
-```
-
-I read it several times, unable to determine whether I understood it. Then I saved it and returned to the disappearing image.
-
-At lunch, I opened IRC from the office machine. The camp channel was still active. Someone was collecting corrections to the programme archive. Someone else wanted photographs of the peg lines. A participant I had spoken to only once asked whether I could review a patch. Marit was arranging the return of borrowed equipment. Joris had already drafted a joke specification for peg-dhcp.
-
-Nothing on the screen resembled the field. No mud, no queues, no swollen knee, no smell of wet canvas. Yet the people were no longer abstractions behind text. When a handle joined, I heard a voice. When someone paused, I pictured a face looking away from a keyboard.
-
-The local room had opened onto a community that did not require one location to remain real. I did not yet know what that would cost. I only knew I had found it.

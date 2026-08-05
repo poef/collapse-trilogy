@@ -1,6 +1,6 @@
 # Book I full-length test — Movement II prose brief
 
-**Status: FIRST DIAGNOSTIC PROSE COMPLETE / NEXT REVISION DIRECTION ACCEPTED / BIOGRAPHICAL FIREWALL SUSPENDED**
+**Status: THIRD DIAGNOSTIC PROSE COMPLETE / FOCUSED DOT-COM–9/11 REFACTOR PENDING / BIOGRAPHICAL FIREWALL SUSPENDED**
 
 **Movement:** II — Community becomes infrastructure  
 **Architecture cards:** 13–27  
@@ -14,7 +14,7 @@ Movement II must first work as the story of friends turning shared competence in
 
 The reader does not yet need the later platform, LARP, communications-company, neural-interface, Janus, or noosphere material. The local story must be complete and emotionally intelligible on its own.
 
-The current Movement II manuscript remains a diagnostic baseline while author feedback accumulates. Do not revise it piecemeal. The next test version is governed by `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`: compress the Raster/CMS and PDF explanations, preserve and clarify the financial corridor, replace the invented licence-server mechanism, close Pieter's position before 11 September 2001, vary voices and confrontation outcomes, and reduce retrospective moral adjudication.
+The current Movement II manuscript is the Netvorm-corrected third diagnostic pass. Its next refactor is governed by `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`: preserve the successful structural and dialogue work, distinguish the dot-com collapse from the 9/11 world ending, test the immediate-documentary form, and solve the financial-wizard profile chronology if 9/11 becomes the movement ending.
 
 ## 1. Movement contract
 
@@ -42,7 +42,7 @@ By the end of the movement:
 - the group has lived through ordinary work, architectural disagreement, physical relocation, Y2K preparation, an unexpected disaster, late invoices, unpaid salaries, and survival jobs;
 - Pieter has seen the difference between market stories and machines that are actually used and paid for;
 - he has risked a limited private reserve on one narrow position and gained disproportionate independence;
-- the dot-com collapse and 9/11 have ended the optimistic world associated with the early public Web, though Pieter predicted only part of that ending and caused none of it;
+- the dot-com collapse has ended the early Web’s unbounded optimism; 9/11 separately closes the wider post-1989 future, and Pieter caused or predicted neither event beyond his bounded market thesis;
 - an interview or profile has converted the uncertain history into the simpler identity **financial wizard**;
 - his friends still care about him, but equality can no longer be assumed;
 - the reader should understand why the money feels earned and why it nevertheless changes the group.
@@ -168,7 +168,7 @@ The fifteen architecture cards should produce approximately thirteen reading uni
 | 22–23 | Who gets paid / The PDF | 2,300–2,900 | REQUIRED SCARCITY + SURVIVAL WORK | may divide at the payment decision |
 | 24 | Quiet machines | 1,200–1,600 | REQUIRED MARKET SETUP / RESEARCH | merge into 25 only if hosting friends retain independent life |
 | 25 | The first position | 1,700–2,200 | REQUIRED TURN / RESEARCH-BLOCKED | keep finance mechanics compact |
-| 26 | The second ending | 2,100–2,700 | CANON DIRECTION / RESEARCH | may contain two dated sections |
+| 26 | The crash / Turn on the television | 2,100–2,700 | CANON DIRECTION / PROVISIONAL FORM | test 9/11 as the movement ending |
 | 27 | Financial wizard | 1,000–1,400 | REQUIRED MOVEMENT CAPSTONE | none |
 
 Expected total with connective relationship and family material: approximately **22,000–25,000 words**.
@@ -855,19 +855,19 @@ Do not make everyone speak in exact financial terminology. Pieter may over-expla
 - exact crash timeline and imperfect exit;
 - legal and ethical separation from hosting-customer information.
 
-## 26. The second ending
+## 26. The crash / Turn on the television
 
 ### Status
 
-CANON DIRECTION / RESEARCH-BLOCKED IN FINANCIAL AND HISTORICAL DETAIL.
+CANON DIRECTION / PROVISIONAL FORM / RESEARCH-BLOCKED IN FINANCIAL AND HISTORICAL DETAIL.
 
 ### Working period and form
 
-2000–2001, possibly two or three dated sections rather than one continuous scene.
+2000–2001. Keep the prolonged market collapse and 9/11 as formally and causally separate material. Test 9/11 as the final scene of Movement II.
 
 ### Immediate desire
 
-Survive the market collapse, keep the company alive, and decide when the position has proved enough to close.
+During the crash, survive, keep the company alive, and decide when the position has proved enough to close. On 11 September, there is no actionable desire beyond understanding what is on the screen and remaining present with the people contacting him.
 
 ### Obstacle
 
@@ -875,55 +875,69 @@ The crash is prolonged. Some hollow companies collapse quickly; others rise agai
 
 Pieter closes the position before 11 September 2001. He does not catch the absolute bottom; an imperfect, bounded exit converts the thesis into actual independence and ends his financial exposure before the attacks.
 
-Then 11 September produces a different rupture that Pieter did not model. The event must not increase his gain or function as a clever validation of his trade.
+The attacks are not a second market beat. They change the world outside the model.
 
-### Action
-
-The chapter follows consequences rather than market headlines alone:
+### Action — dot-com corridor
 
 - a client vanishes or cuts work;
 - hosting racks empty or unpaid machines are removed;
 - friends who dismissed Pieter's position now fear for jobs or savings;
 - Pieter closes the trade imperfectly before 11 September and converts paper gain into actual independence;
 - some money may return to the company through loans, work, or patience, but it remains his to direct;
-- on 11 September, the group watches events with the rest of the world and has no privileged interpretation or financial exposure tied to the attacks.
+- infrastructure, engineers, and ordinary Internet work continue after the market story collapses.
 
-Pieter should experience the second ending as two overlapping losses:
+### Action — 11 September
 
-1. the dot-com story that confused the open Web with effortless value creation collapses;
-2. 9/11 closes the broader post-Cold-War future in a way his financial model did not and could not contain.
+Begin with a friend calling Pieter in his living-room/office:
+
+> “Turn on the television. Now.”
+
+Use a temporary genre shift toward immediate documentary experience:
+
+- channels carrying incomplete and sometimes contradictory information;
+- the same images repeated before language catches up;
+- a telephone line on which neither person knows what to say;
+- IRC moving faster than verification;
+- Pieter switching sources because he cannot yet determine the event's category;
+- the second aircraft striking while he watches live.
+
+Pieter does not formulate the end of post-Cold-War optimism. He knows only that retaliation will come, that no clear target yet exists, and that the space of plausible futures has narrowed.
 
 ### Irreversible change
 
-Pieter now possesses freedom from immediate salary and client dependence. The people around him do not. Shared scarcity has become unequal optionality.
+The crash gives Pieter unequal optionality. 9/11 changes the historical world in which that optionality will be used.
 
 ### Primary conceptual load
 
-Correctly identifying one unstable story does not make a person the author or interpreter of everything that follows.
+Correctly identifying one unstable market story does not make a person the interpreter of an event that reorganizes collective expectation before reliable knowledge exists.
 
 ### Character state
 
-- **Pieter:** relieved, ashamed of relief, tempted to believe the result proves a general gift.
-- **Company partners:** may be grateful for practical help and still resent that the gain belongs to him.
-- **Renske:** sees both the fear he carried and the new ease with which he can leave situations others must endure.
-- **Hosting friends:** experience the crash through real customers, layoffs, unpaid hardware, or consolidation.
-- **Anke:** may provide one ordinary family contact around 9/11, preventing the historical event from becoming only a business marker.
+- **Pieter:** financially relieved before the attacks; during them, unable to turn pattern recognition into leverage or explanation.
+- **Company partners and hosting friends:** experience the crash through work and the attacks through the same mediated uncertainty as everyone else.
+- **Renske or the calling friend:** present without becoming an interpreter of the event.
+- **Anke:** optional ordinary family contact, especially if it prevents the scene from remaining only a technology-room experience.
+
+### Movement-ending question
+
+If 9/11 becomes the final scene, decide where the financial-wizard profile moves. Options include an earlier, smaller profile before the attacks or relocating the full public-persona beat to the opening of Movement III without broadly reopening that accepted movement.
 
 ### Guardrails
 
-- no detailed replay of 9/11 suffering for atmosphere;
+- no detailed replay of suffering for atmosphere;
+- no later-war or surveillance inventory in the immediate scene;
 - no suggestion that Pieter predicted terrorism;
-- no clean “I was right” moment;
-- no instant vast fortune;
-- no claim that every dot-com company was empty;
-- no reduction of friends' resentment to jealousy.
+- no gain after the attacks;
+- no occult label or explicit spell language in Book I;
+- no clean sentence explaining that the world has ended.
 
 ### Research needed
 
 - exact market sequence for the chosen target and instrument;
 - dates of major Dutch and international telecom/dot-com failures;
-- office and media experience of 11 September in the Netherlands;
-- realistic scale of payoff and resulting independence.
+- Dutch television channels, broadcasts, telephone, and IRC texture on 11 September 2001;
+- realistic scale of payoff and resulting independence;
+- plausible timing of the public financial-wizard profile.
 
 ## 27. Financial wizard
 
@@ -1344,12 +1358,13 @@ Movement II can be briefed without these answers, but prose should not invent pr
 - local observation versus inside information;
 - tax and currency only where necessary.
 
-### Gate F — dot-com and 9/11 chronology
+### Gate F — dot-com chronology and 9/11 immediate-documentary form
 
 - crash phases rather than one-day simplification;
 - company/client consequences in the Netherlands;
 - exact date of exit from position;
-- restrained 9/11 staging and aftermath;
+- period-correct Dutch broadcast, telephone, and IRC texture for 9/11;
+- whether 9/11 ends the movement and where the profile moves;
 - timing of the profile.
 
 ## 10. Publication-firewall decisions — suspended for this diagnostic pass
@@ -1408,7 +1423,7 @@ The movement succeeds if a first-time reader finishes it believing all of the fo
 - Pieter's architectural authority is understandable and genuinely unequal;
 - shared scarcity makes the later private gain emotionally complicated;
 - the market success comes from a real insight but not supernatural foresight;
-- the crash and 9/11 constitute a second world ending without turning mass history into Pieter's personal plot;
+- the crash ends one Web story while 9/11 becomes the second world ending without turning mass history into Pieter's personal plot;
 - “financial wizard” is attractive, misleading, and powerful;
 - the reader still wants Pieter to succeed, while noticing that success has begun to change what belonging means.
 

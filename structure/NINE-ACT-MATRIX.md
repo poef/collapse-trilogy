@@ -8,11 +8,11 @@ The acts are dramatic movements braided across all three chronological strands. 
 |---|---:|---|---|---|---|
 | I | 1 | Discover pattern | Berlin and Underworld establish crisis clarity and belonging | — | two-line 2048 frame establishes responsibility mystery without an immediate future scene |
 | I | 2 | Turn pattern into power | hacking and HIP'97 deepen community and moral trespass | financial-wizard status and first anomalies | neural acquisition, music, memory, and semantic space |
-| I | 3 | Creation becomes catastrophe | early prophecy remains deniable | investigation begins | Amsterdam Centraal reveals the system’s boon and structural exclusion; P accepts responsibility |
+| I | 3 | Creation becomes catastrophe | early prophecy remains deniable | a long investigation accumulates without resolution | Amsterdam Centraal reveals the system’s boon and structural exclusion, ends denial, and makes P accept responsibility |
 | II | 1 | Preserve and redirect | hacker community fractures under P's control | archive and conspiracy acquire form | first countermeasures fail |
 | II | 2 | Solve the prophecy conspiracy | invented organization becomes real | sealed forecasts, suspects, failures, literature, Babel, and camps form a fair puzzle | factions and public conflict |
 | II | 3 | False victory opens deeper mystery | personal harm cannot be repaired | Janus, Moth’s archive, and prophecy lineage become legible | Gdańsk ratification is stopped, Pieter’s intervention is revealed as forecast, and knowledge appears to originate beyond the present |
-| III | 1 | Message theory fails | dot-com foresight, profit, failed love, and 9/11 end belonging | current AI and the 2026 novel prepare the acquisition | stable backward information is ruled out; prophecy remains |
+| III | 1 | Message theory fails | dot-com foresight ends one Web dream; 9/11 closes the wider post-1989 world | current AI and the 2026 novel prepare the acquisition | stable backward information is ruled out; prophecy remains |
 | III | 2 | Pattern beneath explanation | — | neural acquisition and archive are reinterpreted | myth, religion, psychedelics, magic, and the ambiguous attractor model emerge |
 | III | 3 | Surrender control | — | — | notes destroyed; autonomous dissemination revealed; performative reader-dependent spell completed; outcome unknowable |
 

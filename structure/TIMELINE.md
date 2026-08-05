@@ -54,7 +54,7 @@ Dates remain provisional unless marked canon.
 - **PROVISIONAL:** Owners openly allocate scarce cash by rent and grocery need while tracking unpaid salary as company debt.
 - **PROVISIONAL:** Pieter gains proximity to actual hosting utilization without founding or owning the secure-hosting company.
 
-### 2000–2002 — second ending and first market success
+### 2000–2002 — first market success and second world ending
 - **CANON:** P detects the dot-com collapse early and positions himself to profit.
 - **PROVISIONAL:** The first position is a narrow, limited-loss asymmetric bet based on technical insight into actual infrastructure demand, not a large predictive engine.
 - **PROVISIONAL:** It yields independence and early credibility rather than instant great wealth.
@@ -75,19 +75,19 @@ Dates remain provisional unless marked canon.
 - **PROVISIONAL:** A public profile simplifies one uncertain first success into a clean legend.
 - **OPTION:** A 2004 investment in a genuinely useful Web company becomes a second validating beat.
 - **PROVISIONAL:** An early-2000s LARP gives Pieter a conscious role-based method for navigating social situations and seeds authenticity loss.
-- **PROVISIONAL:** Around 2004, the original company develops a working browser-based website platform, incorporates, and considers investment.
-- **PROVISIONAL:** A rational investor-funded hardware detour later produces attribution conflict, litigation, and lasting distrust of legal intermediaries.
+- **PROVISIONAL:** By 2004, Pieter no longer works at Pieter Vos Software and builds a new service-funded company with finite personal capital.
+- **PROVISIONAL:** The new company develops a browser-based platform and the Vitrine internet-connected digital-signage system. A commercially rational substitution of cheaper but unreliable hardware produces attribution conflict, litigation, and lasting distrust of legal intermediaries.
 - **RESEARCH:** Exact trades, instruments, corporate form, legal chronology, and product technology require verification.
 
 ### 2005–2018 — exit, communications, and failed reconstruction
-- **PROVISIONAL:** Wealth asymmetry and accumulated tension contribute to Pieter leaving the first company.
-- **PROVISIONAL:** Renske leaves after Pieter's exit, making him experience a rational departure as abandonment.
+- **PROVISIONAL:** Pieter's departure from Pieter Vos Software occurs off-page before the new company is introduced; the old company continues under his name.
+- **PROVISIONAL:** Renske later leaves after years of materially shared life, without her decision becoming a lesson about Pieter's company exit.
 - **PROVISIONAL:** Pieter starts, buys, or capitalizes a communications company partly to recreate his earlier group; status prevents equality.
 - **PROVISIONAL:** Network specialists introduced here later divide over Janus.
 - **OPTION:** A living cathedral in Spain and recurring motorway drives deepen his attraction to durable participation and distributed coordination.
 
 ### 2006–2018 — conspiracy and cases
-- **CANON:** Sustained investigation begins after the crash.
+- **CANON:** Sustained investigation begins after the crash and continues intermittently for years; Amsterdam Centraal later makes the cold case operationally undeniable.
 - **PROVISIONAL:** P and companions collect markets, prophecies, curses, healings, literary precedents, and institutional rituals.
 - **PROVISIONAL:** CCC events, camps, hackerspaces, makerspaces, and EMF allow old relationships and alternative life paths to recur.
 
@@ -140,7 +140,7 @@ Dates remain provisional unless marked canon.
 
 ### 2048 — third ending
 - **CANON:** P believes he caused the transformation.
-- **BOOK I END:** Amsterdam Centraal shows extraordinary connected coordination and structural exclusion together; responsibility is accepted.
+- **BOOK I END:** Amsterdam Centraal shows extraordinary connected coordination and structural exclusion together. It ends Pieter's ability to deny the pattern; he accepts that his technology is involved before he understands the mechanism.
 - **BOOK II:** Pieter stops ratification at Gdańsk, then discovers that his intervention was forecast; the deeper mystery appears to involve knowledge originating beyond the present.
 - **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.

@@ -11,7 +11,7 @@ The repository is the authoritative working record. This file explains how to lo
 It follows Pieter Vos through three world endings:
 
 - **1989:** the fall of the Berlin Wall;
-- **2001:** the collapse of the first imagined Web during the dot-com crash, followed separately by the shock of 9/11;
+- **2001:** the dot-com crash ends the first imagined Web; 9/11 then closes the wider post-Cold-War future and becomes the second world ending;
 - **2048:** a transformation Pieter helped set in motion.
 
 The opening promise is:
@@ -33,7 +33,7 @@ At the start of any substantial task, locate the freshest available copy of the 
 3. Treat remembered project context as orientation only when it conflicts with repository files.
 4. State the repository snapshot date when it matters. Read `project-index.json`, the top of `CHANGELOG.md`, and the newest dated file in `planning/` to determine freshness.
 
-The repository archive current when this file was updated has one top-level directory named `collapse-trilogy/` and a recorded update date of **2026-08-03**. A later GitHub checkout or ZIP supersedes that snapshot.
+The repository archive current when this file was updated has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-05**. A later GitHub checkout or ZIP supersedes that snapshot.
 
 Do not invent a GitHub URL, branch, commit hash, or repository state that is not present in the available source.
 
@@ -81,7 +81,7 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
-## Current state as of the 2026-08-04 snapshot
+## Current state as of the 2026-08-05 snapshot
 
 The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
 
@@ -89,11 +89,11 @@ The project is translating the results of two compressed test novellas into guid
 
 The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md` is an approximately 20,300-word accepted Movement I diagnostic baseline. Its 4 August revision leaves the reading prose unchanged while embedding the current controls from `drafting/BOOK-REVISION-PRINCIPLES.md`: preserve experience, remove adjudication; protect HIP's constitutive duration; and keep the later construction-as-knowing recursion latent. Movement II now has an approved brief and a first full diagnostic draft covering 1997–2002. The author has completed a first read: the movement works structurally but needs selective revision for density, character-voice variation, technical precision, financial clarity, Renske's independent stakes, and less adjudicating prose. Its biographical firewall remains suspended for the source-rich diagnostic pass. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
+The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. Book I now has three current diagnostic movements: an approximately 19,500-word Movement I dialogue-closure pass, an approximately 16,100-word Netvorm-corrected Movement II third draft, and an accepted approximately 17,500-word Movement III kintsugi/dialogue pass. Movement I retains a next-revision TODO including Janus's camouflage origin. Movement II needs the focused dot-com/9/11 refactor in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`. Movement III is provisionally complete. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The station is the end of denial rather than the first Janus hint: Pieter recognizes that technology he helped build is materially involved before he understands the mechanism. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-Book II remains the largest structural design task. Pieter investigates a real network with eerily accurate forecasts. Gdańsk is now fixed as a genuine political victory and false climax: Pieter stops ratification, then immediately discovers that his characteristic intervention was encoded in a sealed forecast. The post-Gdańsk mystery turns to Moth’s archive, the 2006 forecast, Prague, the ledger, and Janus continuity. The mystery must remain fair-play and reader-solvable, with:
+Book II remains the largest structural design task. Pieter investigates a real network with eerily accurate forecasts across multiple years. Amsterdam Centraal converts that long ambiguous cold case into an active 2048 crisis rather than beginning the investigation. Gdańsk is fixed as a genuine political victory and false climax: Pieter stops ratification, then immediately discovers that his characteristic intervention was encoded in a sealed forecast. The post-Gdańsk mystery turns to Moth’s archive, the 2006 forecast, Prague, the ledger, and Janus continuity. The mystery must remain fair-play and reader-solvable, with:
 
 - a finite suspect field;
 - a clue ledger;
@@ -121,17 +121,12 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Integrate the Gdańsk false climax, personal veto, immediate forecast reversal, and post-Gdańsk clue route.
-2. Expand Moth’s independent life and third-axis custodial role without resolving her personal mystery.
-3. Design Book II’s suspect field, forecasts, clue ledger, and pressure system.
-4. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-5. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations, with clear transitions between failed models.
-6. Design connected/refuser/incompatible conversations that expose missing premises without filling connected dialogue with exposition.
-7. Expand hacker-community fracture, HIP’97, the dot-com collapse, and technology-development corridors.
-8. Write the complete personal music-device relationship sequence, including genuine success and a later confident intimate misreading.
-9. Continue prose autobiographies, cognitive engines, and offstage chronologies for the major recurring cast before assigning detailed scene functions.
-10. Redesign Signals/Lives material using radically heterogeneous sources plus Pieter’s separate taxonomy.
-11. Test selective non-Pieter viewpoints against fairness and admission rules.
+1. Refactor Movement II around the dot-com/9/11 distinction and test 9/11 as the movement ending.
+2. Solve the financial-wizard profile chronology if that ending is adopted.
+3. Apply the Movement I repair TODO, including Janus's camouflage origin and early spread, during the next full Movement I pass.
+4. Prepare Movement IV from the neural-company acquisition through the personal music-device relationship sequence.
+5. Keep Book II's mystery multi-year and build its 2048 crisis line together with the 2006 folder, Prague, Moth's archive, sealed forecasts, and prior interventions.
+6. Continue the Gdańsk clue ledger, supporting-character lives, and late Book III novelty boundary.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 
@@ -156,7 +151,7 @@ Preserve these unless the author explicitly revises them:
 - By 2048, most applications and gadgets have disappeared behind AI as the ordinary interface, while visible devices and manual zones remain meaningful.
 - The Janus paper archive preserves material provenance, original order, gaps, and ambiguity outside live semantic indexing; paper is not treated as inherently secure.
 - Pieter acquires rather than founds the neural-interface company.
-- The dot-com collapse and 9/11 belong to the same historical ending but have no shared cause; Pieter does not cause or predict 9/11.
+- The dot-com crash ends early-Web optimism but is not itself a world ending. 9/11 is the second world ending; Pieter does not cause, predict, enable, or profit from it.
 - Major characters have lives beyond Pieter and beyond their thematic functions.
 - Major recurring characters require distinctive cognitive engines; Pieter must not be the only psychologically unusual person in his technical and outsider milieus.
 - Pieter is the gravitational centre, not the only viewpoint.
@@ -209,7 +204,7 @@ The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIP
 
 Read `STYLE-GUIDE.md` and `drafting/PROSE-AND-FORM.md` before line editing or drafting a style probe.
 
-## Current character, model, and ending controls — 4 August 2026
+## Current character, model, and ending controls — 5 August 2026
 
 - Retrospective Pieter may understand a sentence without having lived inside its consequences; he is not the book's final moral authority.
 - Supporting characters possess variable psychology, overlapping competence, and off-page lives.
@@ -218,7 +213,7 @@ Read `STYLE-GUIDE.md` and `drafting/PROSE-AND-FORM.md` before line editing or dr
 - An attractor is not a destiny, but this distinction remains hidden until very late Book III.
 - The final spell is performative; Pieter cannot state the missing idea or know whether readers create it.
 - The trilogy ends before confirmation of reader participation or cosmological success.
-- For Movement II, use `planning/TEST-READING-CONCLUSIONS-2026-08-04.md` before revising prose.
+- For Movement II, use `planning/TEST-READING-CONCLUSIONS-2026-08-05.md` before revising prose.
 
 ## Resource map by task
 

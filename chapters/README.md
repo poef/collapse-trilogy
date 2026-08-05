@@ -24,9 +24,11 @@ Before creating or revising Movement I chapter files, read `drafting/BOOK-REVISI
 
 ## Current diagnostic prose
 
-- `book-i-test/BOOK-I-MOVEMENT-I-TEST.md` — accepted approximately 20,300-word Movement I diagnostic baseline, from the two-line confession through return from HIP'97; the file now embeds the current interpretive-openness and protected-duration controls in a hidden comment.
+- `book-i-test/BOOK-I-MOVEMENT-I-TEST.md` — accepted approximately 19,500-word Movement I dialogue-closure pass, from the two-line confession through return from HIP'97; the file now embeds the current interpretive-openness and protected-duration controls in a hidden comment.
 - `book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` — Movement I feedback, local inventions, source status, identification risks, and remaining review questions.
-- `book-i-test/BOOK-I-MOVEMENT-II-TEST.md` — first approximately 19,800-word Movement II diagnostic draft, from Pieter's return to work through the first financial-wizard profile.
-- `book-i-test/BOOK-I-MOVEMENT-II-TEST.notes.md` — Movement II provenance, deliberate inventions, research blockers, and first-read questions.
+- `book-i-test/BOOK-I-MOVEMENT-II-TEST.md` — current approximately 16,100-word Netvorm-corrected third draft, from Pieter's return to work through the first financial-wizard profile.
+- `book-i-test/BOOK-I-MOVEMENT-II-TEST.notes.md` — current Movement II revision notes and remaining refactor questions.
+- `book-i-test/BOOK-I-MOVEMENT-III-TEST.md` — accepted approximately 17,500-word Movement III diagnostic draft, from the Neer LARP through the 2028 neural threshold.
+- `book-i-test/BOOK-I-MOVEMENT-III-TEST.notes.md` — Movement III provenance, accepted revisions, and final local cut.
 
-Do not treat this directory as canonical manuscript prose. Movement I is the accepted baseline. The author has completed Movement II’s first read; it works structurally but awaits a selective revision. Its biographical firewall remains intentionally suspended until the source-rich movement works structurally, emotionally, and stylistically.
+Do not treat this directory as canonical manuscript prose. Movements I and III are accepted working versions. Movement II works structurally but awaits the focused dot-com/9/11 refactor described in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.

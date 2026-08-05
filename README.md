@@ -5,7 +5,7 @@ A working repository for **Collapse**, a science-fiction trilogy that moves thro
 The trilogy follows one man through three world endings:
 
 - **1989:** the fall of the Berlin Wall;
-- **2001:** the collapse of the first imagined Web during the dot-com crash;
+- **2001:** 9/11 and the closing of the post-Cold-War future; the preceding dot-com crash ends the first imagined Web but not the world;
 - **2048:** a transformation he helped set in motion.
 
 Pieter Vos appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
@@ -63,7 +63,8 @@ The title does not expose the noosphere as the trilogy's possible deep explanati
 
 The latest structural lessons are collected in:
 
-- `planning/TEST-READING-CONCLUSIONS-2026-08-02.md`
+- `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`
+- `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`
 - `structure/THE-PROPHECY-CONSPIRACY.md`
 - `drafting/PROSE-AND-FORM.md`
 - `cosmology/NOOSPHERE-AMBIGUITY.md`

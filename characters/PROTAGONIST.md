@@ -441,11 +441,11 @@ This establishes an important limit on his gift. P can recognize the direction a
 
 That belonging fractures under law, adulthood, divergent ethics, and his attempts to control what other people choose.
 
-The dot-com collapse and 9/11 complete his acceptance that he is apart. He converts separation into wealth and role.
+The dot-com collapse converts his technical proximity into wealth and role. 9/11 is a different rupture: he has no useful pattern or leverage, only the immediate sense that the post-1989 future has closed.
 
 ### Middle era
 
-P's financial-wizard identity is a chrysalis formed from the second collapse.
+P's financial-wizard identity is a chrysalis formed from the dot-com collapse and its public retelling, not from 9/11.
 
 He no longer asks ordinary communities to admit him. He creates value, infrastructure, access, and explanation that make others come to him.
 

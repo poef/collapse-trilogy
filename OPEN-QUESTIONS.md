@@ -736,3 +736,13 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - Does the scene belong near the maze or need distance from it?
 - What intervention changes the field, and what wrong lesson does Pieter retain?
 - When does the glider image recur without being explicitly named?
+
+## Movement II ending and Book I / Book II seam
+
+- Does 9/11 become the final scene of Movement II?
+- If so, does the financial-wizard profile move before the attacks, become a smaller pre-9/11 piece, or shift into Movement III without weakening its accepted opening?
+- How far should the 9/11 scene commit to documentary fragments before returning to ordinary prose?
+- Which Dutch channels, captions, telephone details, and IRC rhythms are period-correct?
+- What exact earlier Janus investigations does Pieter already remember when Amsterdam Centraal ends his ability to deny the pattern?
+- Which Book I traces remain peripheral enough not to turn the book into a mystery before the book-level genre shift?
+- How does Book II reveal the years-long investigation without making Book I's narrator unfairly conceal decisive knowledge?
