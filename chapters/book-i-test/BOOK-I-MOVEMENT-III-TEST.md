@@ -1,12 +1,13 @@
 # Book I — Movement III test draft
 
-**Third diagnostic prose pass. Provisional. LARP agency, dialogue, endings, and institute revised; biographical firewall intentionally suspended.**
+**Fourth diagnostic prose pass. Provisional. Financial-wizard profile relocated after the LARP opening; biographical firewall intentionally suspended.**
 
 <!--
 MOVEMENT CONTRACT
 
-Movement III begins after the public “financial wizard” profile and ends at the
-threshold of Pieter’s involvement with an existing neural-interface company.
+Movement III begins with a chosen fantasy persona, then shows the public
+“financial wizard” persona being imposed and consciously operated. It ends at
+the threshold of Pieter’s involvement with an existing neural-interface company.
 It tests persona, capital, responsibility without control, failed reconstruction
 of peer belonging, and the conversion of Pieter’s social difficulty into a
 technical direction.
@@ -551,6 +552,122 @@ Near midnight, Pieter helped carry the bar’s remaining crates towards a delive
 Hanno walked past carrying the axe in a bin bag.
 
 Pieter stepped aside before remembering there was room.
+* * *
+
+# Financial wizard — 2002
+
+The journalist wanted to photograph me beside the servers.
+
+I told him they were not ours.
+
+“That is fine,” he said. “They represent the Internet.”
+
+“They represent Ivo’s hosting company.”
+
+“We will mention that in the caption.”
+
+Ivo refused access to the secure rooms. The photograph was taken in the corridor outside our office, where one locked door and a strip of server-room window appeared behind my shoulder.
+
+During the first attempt, Bram crossed the frame carrying a monitor from the loading area.
+
+The photographer asked him to wait.
+
+The second photograph contained only me.
+
+The article was for a regional business magazine. A customer had mentioned the warrants during an interview about surviving the dot-com collapse. The story combined three things the editor liked: a young technology entrepreneur, failed Internet companies and somebody who had made money by seeing the fall early.
+
+I tried to correct the categories.
+
+“I was not an entrepreneur when I built Raster. I worked for Netvorm.”
+
+“Did Netvorm’s failure teach you to recognize the bubble?”
+
+“Not directly.”
+
+“But you had seen a technology company collapse.”
+
+“For different reasons.”
+
+“And then you founded this company.”
+
+“The legal company already existed because I needed to send an invoice. The others joined as owners.”
+
+“How many employees?”
+
+“Five owners.”
+
+“So five staff, including you.”
+
+“That is true, but it removes the point.”
+
+“What point?”
+
+I began explaining shared ownership, unpaid balances and why we had sometimes decided who needed cash before deciding who had earned it. He listened, then asked which companies I had shorted.
+
+“I did not short individual companies. I bought put warrants on a basket.”
+
+“Can you explain that for readers?”
+
+I did.
+
+He asked how I had known the market would fall.
+
+“I did not know the timing. The hosting people saw machines. My partners saw customers and invoices. I saw some of the connections and bought the position.”
+
+“So you saw the pattern.”
+
+“Yes, and I was early enough to lose money first.”
+
+“How much did you make?”
+
+I gave him a range.
+
+“Enough not to work?”
+
+“For a while.”
+
+“But you are still here.”
+
+“The work is interesting.”
+
+Bram sat at the other end of the table. He did not look up.
+
+“And the company belongs to all of us,” I added.
+
+The article appeared three weeks later.
+
+## THE FINANCIAL WIZARD OF THE WEB
+
+The opening paragraph described a hacker-turned-entrepreneur who had anticipated the collapse of Internet infrastructure companies and used the proceeds to protect his young software firm. It mentioned the other owners in the fourth paragraph and the hosting company near the end.
+
+Koen taped it to the office door and wrote **Pieter the Wizard** beneath the headline.
+
+For one morning, everyone used the title.
+
+“Wizard, printer is broken.”
+
+“Wizard, Veldhuis still has not paid.”
+
+“Wizard, locate the coffee filters.”
+
+Then a bank that had ignored our request for a small credit facility returned Bram’s call. A prospective client asked that I attend its first meeting because the director had read the profile. A local businessman wanted advice about shares. Someone invited me to speak about the future of the Internet at an event whose organizers had never heard of Raster.
+
+At the next client meeting, questions intended for Sander and Bram were directed to me. I redirected them. They returned.
+
+When Sander explained the content model, the customer’s director looked at me for confirmation.
+
+“It is his design,” I said.
+
+The director nodded to Sander, then asked me whether the Web would survive the crash.
+
+“The Web is not the companies that crashed.”
+
+He wrote the sentence down.
+
+We won the work.
+
+The article remained on the office door. Above Koen’s handwriting, the photograph showed the locked corridor, a strip of light from Ivo’s server room, and me standing where Bram and the monitor had been.
+
 * * *
 
 # The wizard at the table — 2003

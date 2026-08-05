@@ -6,7 +6,9 @@ This file preserves one internally coherent account. The trilogy should never re
 
 ## Possible axiom
 
-The noosphere may be a pre-temporal field of unresolved meanings and physically possible forms.
+The noosphere may be a pre-temporal field containing all possible meanings, relations, and future forms without containing them as completed messages or chronologically ordered branches.
+
+A temporal observer can access only the subset still reachable from its fixed past and present semantic position. Exceptional events may change reachability rather than create a future in ordinary causal time.
 
 Everything described as magic can be made consistent with this axiom plus ordinary physical causation.
 
@@ -122,3 +124,14 @@ In either case, the exact route may remain open:
 - Does Recall reveal semantic structure or impose it?
 - Can operational spell results be separated from persuasion and institutional leverage?
 - Does the memory network amplify an existing field, create a new collective dynamic, or only make ordinary coordination look metaphysical?
+
+## Black-swan reachability
+
+Pieter's late model distinguishes two kinds of surprise:
+
+- **statistical surprise:** an unlikely event already represented by the model;
+- **ontological or topological surprise:** an event that changes which semantic futures are adjacent, visible, or reachable from the current historical position.
+
+The book is intended as the concrete candidate for the second kind. This remains a hypothesis, not narrative proof.
+
+Noospheric collapse itself should remain only partly specified in the published trilogy. The author model needs consistency about what narrows possibility, preserves differentiation, changes reachability, and cannot be done. The characters and reader should receive effects, arguments, and failed models rather than a final cosmological lecture.

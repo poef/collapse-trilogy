@@ -69,8 +69,8 @@ Do not explain the motif early.
 
 The satisfying recognition is:
 
-> Book I: he creates worlds.  
-> Book II: he makes predictions come true.  
+> Book I: he creates worlds.
+> Book II: he makes predictions come true.
 > Book III: he understands that these were always the same act.
 
 ## Revised timing of the financial wizard
@@ -82,3 +82,13 @@ Book I may introduce P already carrying the reputation.
 Book III's early-era strand later reveals how he earned it: he recognized the crash, positioned himself to profit, and emerged from the wider 2000–2001 ending with wealth and influence.
 
 Do not imply that he caused the dot-com crash. His morally compromising act is choosing gain over attempted warning or solidarity.
+
+## Author-level echo
+
+The wizard motif knowingly extends to the making of the trilogy.
+
+The author-director treats a cultural artefact as an attempted spell: a designed arrangement of symbols and experiences intended to alter recognition, imagination, discussion, and possible action.
+
+The ethical boundary is anti-authoritarian. The work may open a route but cannot claim the right to choose the reader's interpretation, guarantee influence, or declare that the world has been changed in the desired direction.
+
+Hubris remains part of the stance and should not be disguised as certainty or noble sacrifice. Humour, doubt, obscurity, criticism, and failure keep the wizard role from becoming authority.

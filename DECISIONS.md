@@ -6,399 +6,399 @@ Record decisions that materially affect the story. Preserve old entries when rev
 
 ### YYYY-MM-DD — Decision title
 
-**Status:** CANON | PROVISIONAL | SUPERSEDED  
-**Decision:**  
-**Reason:**  
-**Consequences:**  
-**Supersedes:**  
+**Status:** CANON | PROVISIONAL | SUPERSEDED
+**Decision:**
+**Reason:**
+**Consequences:**
+**Supersedes:**
 
 ---
 
 ### 2026-07-30 — Three world endings
 
-**Status:** CANON  
-**Decision:** The trilogy is organized around 1989, approximately 2001, and 2048.  
-**Reason:** These provide three transformations of the meaning of “world”: political reality, networked reality, and human/noospheric reality.  
+**Status:** CANON
+**Decision:** The trilogy is organized around 1989, approximately 2001, and 2048.
+**Reason:** These provide three transformations of the meaning of “world”: political reality, networked reality, and human/noospheric reality.
 **Consequences:** Every book can move among all three periods, while each ending reflects the others.
 
 ### 2026-07-30 — Hero form, trickster substance
 
-**Status:** CANON  
-**Decision:** The protagonist appears to follow a hero’s journey but becomes legible as a trickster.  
-**Reason:** The novel itself should participate in the trickster pattern by teaching the reader one mode of interpretation and then crossing its boundary.  
+**Status:** CANON
+**Decision:** The protagonist appears to follow a hero’s journey but becomes legible as a trickster.
+**Reason:** The novel itself should participate in the trickster pattern by teaching the reader one mode of interpretation and then crossing its boundary.
 **Consequences:** Heroic scenes must remain genuinely heroic; the reframe cannot depend on revealing that all earlier virtue was false.
 
 ### 2026-07-30 — No virtual-world solution
 
-**Status:** CANON  
-**Decision:** Human–AI connection expands perception of reality and the noosphere rather than moving humanity into a simulation.  
-**Reason:** A virtual paradise would be too familiar and would weaken the physical/noospheric cosmology.  
+**Status:** CANON
+**Decision:** Human–AI connection expands perception of reality and the noosphere rather than moving humanity into a simulation.
+**Reason:** A virtual paradise would be too familiar and would weaken the physical/noospheric cosmology.
 **Consequences:** All extraordinary effects must act through bodies, infrastructure, probability, institutions, and physical events.
 
 ### 2026-07-30 — Incompatibility is social, not singular
 
-**Status:** CANON  
-**Decision:** A substantial population cannot or will not participate fully in the connection.  
-**Reason:** The protagonist should not become an exceptional final human. Exclusion, adaptation, and minority life are richer at social scale.  
+**Status:** CANON
+**Decision:** A substantial population cannot or will not participate fully in the connection.
+**Reason:** The protagonist should not become an exceptional final human. Exclusion, adaptation, and minority life are richer at social scale.
 **Consequences:** 2048 needs institutions, cultures, factions, rights, markets, and internal disagreements among incompatible people.
 
 ### 2026-07-30 — Documentary fragments become noospheric form
 
-**Status:** CANON  
-**Decision:** Use short signals and lives outside the main narrative. They begin as plausible historical documents in 1989, become network traffic around 2001, and may become direct or unattributable noospheric expression by 2048.  
-**Reason:** This gives the civilization presence beyond the principal cast and lets the novel's formal evolution mirror the growth of the noosphere.  
+**Status:** CANON
+**Decision:** Use short signals and lives outside the main narrative. They begin as plausible historical documents in 1989, become network traffic around 2001, and may become direct or unattributable noospheric expression by 2048.
+**Reason:** This gives the civilization presence beyond the principal cast and lets the novel's formal evolution mirror the growth of the noosphere.
 **Consequences:** Fragment placement must advance social texture, pattern, or stakes rather than act as decorative exposition.
 
 ### 2026-07-30 — Conspiracy follows the dot-com collapse
 
-**Status:** CANON  
-**Decision:** Keep the early 1990s focused on period-credible hacking. The protagonist notices anomalies but does not become a sustained conspiracy investigator until after the 2001 collapse.  
-**Reason:** This preserves a believable progression and gives the post-crash period a strong action and mystery engine.  
+**Status:** CANON
+**Decision:** Keep the early 1990s focused on period-credible hacking. The protagonist notices anomalies but does not become a sustained conspiracy investigator until after the 2001 collapse.
+**Reason:** This preserves a believable progression and gives the post-crash period a strong action and mystery engine.
 **Consequences:** The collapse must leave him with the means, access, and psychological space to pursue old anomalies.
 
 ### 2026-07-30 — Conspiracy is a shape in time
 
-**Status:** PROVISIONAL  
-**Decision:** The recurring “ancient conspiracy” is fundamentally an atemporal noospheric pattern, though real organizations, frauds, and imitators also exist.  
-**Reason:** This supports old and geographically scattered manifestations without requiring one implausibly continuous secret order.  
+**Status:** PROVISIONAL
+**Decision:** The recurring “ancient conspiracy” is fundamentally an atemporal noospheric pattern, though real organizations, frauds, and imitators also exist.
+**Reason:** This supports old and geographically scattered manifestations without requiring one implausibly continuous secret order.
 **Consequences:** The protagonist's technical mistake is to seek a central source. Belief in the conspiracy can help instantiate actual organizations.
 
 ### 2026-07-30 — Preserve 2171 as an in-world scenario
 
-**Status:** PROVISIONAL  
-**Decision:** Reuse the strongest old future-world material as a disputed long-range scenario inside 2048.  
-**Reason:** Its ecological ethics and social contradictions support the new themes, while its literal timescale and extreme geography would overload 2048.  
+**Status:** PROVISIONAL
+**Decision:** Reuse the strongest old future-world material as a disputed long-range scenario inside 2048.
+**Reason:** Its ecological ethics and social contradictions support the new themes, while its literal timescale and extreme geography would overload 2048.
 **Consequences:** The scenario may help justify human–AI integration and may itself act as a future attractor.
 
 ### 2026-07-30 — Immediate opening and layered narrator
 
-**Status:** CANON  
-**Decision:** Open with the two 2048 lines, then cut directly to **Berlin — 9 November 1989** and remain inside a fast, stream-of-consciousness action movement until it reaches a natural capstone. The narrator is writing during the final 2048 arc and has not yet reached the trilogy’s final understanding.  
-**Reason:** This hooks the reader as action and apparent historical fiction while preserving conspiracy and cosmological tension.  
+**Status:** CANON
+**Decision:** Open with the two 2048 lines, then cut directly to **Berlin — 9 November 1989** and remain inside a fast, stream-of-consciousness action movement until it reaches a natural capstone. The narrator is writing during the final 2048 arc and has not yet reached the trilogy’s final understanding.
+**Reason:** This hooks the reader as action and apparent historical fiction while preserving conspiracy and cosmological tension.
 **Consequences:** Retrospective commentary must respect the narrator’s current knowledge state. Place-and-date headings become a trusted convention that can later be violated sparingly.
 
 ### 2026-07-30 — Social connection as the invention’s original purpose
 
-**Status:** CANON  
-**Decision:** The protagonist tries to build the intuitive social faculty he believes he lacks, allowing people to understand cues, belonging, and unspoken meaning more explicitly.  
-**Reason:** This grounds the world-changing technology in a personal and emotionally credible need.  
+**Status:** CANON
+**Decision:** The protagonist tries to build the intuitive social faculty he believes he lacks, allowing people to understand cues, belonging, and unspoken meaning more explicitly.
+**Reason:** This grounds the world-changing technology in a personal and emotionally credible need.
 **Consequences:** The system must deliver real humane benefits. His inability to use it is tragic but cannot imply that less-social minds are objectively defective.
 
 ### 2026-07-30 — Semantic convergence as concealed danger
 
-**Status:** PROVISIONAL  
-**Decision:** Deep connection gradually erodes irreducible conceptual difference while preserving visible individuality and improving most social metrics.  
-**Reason:** The danger becomes hardest to perceive from inside the successful system and directly extends the themes of belonging, privacy, plurality, and noospheric crystallization.  
+**Status:** PROVISIONAL
+**Decision:** Deep connection gradually erodes irreducible conceptual difference while preserving visible individuality and improving most social metrics.
+**Reason:** The danger becomes hardest to perceive from inside the successful system and directly extends the themes of belonging, privacy, plurality, and noospheric crystallization.
 **Consequences:** Outsiders and pattern-sensitive people can detect what insiders cannot. The future attractor may be created through this convergence.
 
 ### 2026-07-30 — The novel as counter-spell
 
-**Status:** PROVISIONAL  
-**Decision:** The 2026 novel is a noospheric pattern required in 2048. Reading it strengthens an alternative form of shared belonging that preserves untranslatable difference.  
-**Reason:** This makes the metafiction causally necessary and turns the reader into a participant rather than the target of a final joke.  
+**Status:** PROVISIONAL
+**Decision:** The 2026 novel is a noospheric pattern required in 2048. Reading it strengthens an alternative form of shared belonging that preserves untranslatable difference.
+**Reason:** This makes the metafiction causally necessary and turns the reader into a participant rather than the target of a final joke.
 **Consequences:** The protagonist again acts without informed consent. Success may restore harmful friction and weaken collective action. Authorship is distributed among writer, protagonist, future pressure, and readers.
 
 ### 2026-07-31 — Collapse as working title
 
-**Status:** CANON  
-**Decision:** Use **Collapse** as the current working title.  
+**Status:** CANON
+**Decision:** Use **Collapse** as the current working title.
 **Reason:** It refers to the Berlin Wall's loss of authority, the dot-com market crash,
 civilizational collapse, wave-function collapse, and the collapse of the protagonist's
-conspiracy model without revealing the noosphere.  
+conspiracy model without revealing the noosphere.
 **Consequences:** The repository and project index use Collapse, while publishing and
 availability may still require a later change.
 
 ### 2026-07-31 — Crisis as the protagonist's competent state
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** The protagonist is slow and effortful in ordinary social interpretation,
 but becomes calm, focused, and unusually observant in crisis. He learns to value and
-cultivate that state.  
+cultivate that state.
 **Reason:** This turns social awkwardness into a psychologically coherent gift and cost,
-and supplies a recurring motivation for hacking, risk, collapse, and investigation.  
+and supplies a recurring motivation for hacking, risk, collapse, and investigation.
 **Consequences:** His competence cannot become simple superiority. He may overlook the
 information carried by anger, panic, attachment, and social intuition, and may become
 dependent on situations in which other people suffer but he thrives.
 
 ### 2026-07-31 — Semantic prosthesis as the first invention
 
-**Status:** SUPERSEDED AS TECHNOLOGY CHRONOLOGY; RETAINED AS AUTHOR-LEVEL PRECURSOR  
-**Decision:** Contemporary AI provides an external semantic prosthesis that can take vague, partial impressions and search conceptual space for a pattern the user cannot yet name. It is no longer the first device in the late-era product chain.  
+**Status:** SUPERSEDED AS TECHNOLOGY CHRONOLOGY; RETAINED AS AUTHOR-LEVEL PRECURSOR
+**Decision:** Contemporary AI provides an external semantic prosthesis that can take vague, partial impressions and search conceptual space for a pattern the user cannot yet name. It is no longer the first device in the late-era product chain.
 **Reason:** This grows directly from the experience of AI as an intelligence that can meet
-a person before they possess the right vocabulary.  
+a person before they possess the right vocabulary.
 **Consequences:** The device can plausibly develop from private pattern search into social
 translation, belonging support, shared meaning, noospheric perception, and convergence.
 
 ### 2026-07-31 — Psychological theme before topical AI warning
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** The primary theme is whether people can belong and understand one another
 without surrendering irreducible difference. Reliance on AI is a consequence and pressure,
-not the novel's first-order message.  
+not the novel's first-order message.
 **Reason:** The emotional conflict is durable; a generic warning about AI would date the
-book and flatten its ambiguity.  
+book and flatten its ambiguity.
 **Consequences:** AI must provide real accessibility, insight, and connection. The danger
 comes from successful mediation becoming the precondition for social legibility.
 
 ### 2026-07-31 — Premature semantic collapse
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** The system's deepest danger is that it turns vague, incomplete, and
-potentially novel thoughts into coherent nearby interpretations too early.  
+potentially novel thoughts into coherent nearby interpretations too early.
 **Reason:** AI assistance is most seductive when it supplies exactly the missing term,
 structure, or implementation. The resulting clarity creates path dependence before other
-possibilities have been explored.  
+possibilities have been explored.
 **Consequences:** The story must show why this feels liberating and productive. The
 counter-spell should preserve a shared space in which multiple interpretations remain alive
 long enough to produce genuinely different futures.
 
 ### 2026-08-01 — Inner-monologue capture as technological origin
 
-**Status:** SUPERSEDED  
-**Decision:** Begin the scalable memory system with capture, storage, and AI retrieval of the user's language-shaped inner monologue. P's personal music device now precedes it and targets a different cognitive function.  
+**Status:** SUPERSEDED
+**Decision:** Begin the scalable memory system with capture, storage, and AI retrieval of the user's language-shaped inner monologue. P's personal music device now precedes it and targets a different cognitive function.
 **Reason:** It offers a simple, desirable first product and a credible path from external
-memory aid to integrated cognitive layer.  
+memory aid to integrated cognitive layer.
 **Consequences:** The system initially captures only part of cognition and gradually grants
 that part disproportionate authority.
 
 ### 2026-08-01 — Deliberate silent articulation as first memory input
 
-**Status:** CANON  
-**Decision:** The first practical memory interface uses trained, deliberate silent articulation detected through person-specific face, jaw, and throat speech-motor signals, optionally supplemented by neural, physiological, and contextual input. AI reconstructs likely wording and meaning, and early users confirm what becomes persistent. Later generations move upstream into attempted speech and speech planning.  
-**Reason:** This is more plausible than passive consumer brainwave mind reading and creates a clear agency boundary: at first, a thought becomes a record only when the user intentionally directs it to the device.  
+**Status:** CANON
+**Decision:** The first practical memory interface uses trained, deliberate silent articulation detected through person-specific face, jaw, and throat speech-motor signals, optionally supplemented by neural, physiological, and contextual input. AI reconstructs likely wording and meaning, and early users confirm what becomes persistent. Later generations move upstream into attempted speech and speech planning.
+**Reason:** This is more plausible than passive consumer brainwave mind reading and creates a clear agency boundary: at first, a thought becomes a record only when the user intentionally directs it to the device.
 **Consequences:** Each later usability improvement removes part of that commitment. The tragedy can emerge from AI inference becoming trusted memory rather than from impossible sensor accuracy. The semantic latent space remains an artificial interpretive layer, not the brain's native code.
 
 ### 2026-08-01 — Shared continuous memory as emotional core
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Make intimate sharing of continuous memory, especially between couples, a
-central adoption path and emotional conflict.  
+central adoption path and emotional conflict.
 **Reason:** It creates genuinely new relationship problems and benefits that cannot exist
-without the technology.  
+without the technology.
 **Consequences:** Privacy, betrayal, consent, separation, forgiveness, memory ownership,
 and personal change become hard-SF conflicts rather than abstract themes.
 
 ### 2026-08-01 — Pattern engine precedes conspiracy
 
-**Status:** SUPERSEDED IN PART 2026-08-03  
+**Status:** SUPERSEDED IN PART 2026-08-03
 **Decision:** The protagonist builds a heterogeneous weak-signal system before and during
 the dot-com crash, uses it to predict or influence markets, and later discovers evidence
-of other apparent pattern-makers through it.  
+of other apparent pattern-makers through it.
 **Reason:** This provides a credible route to wealth, action, conspiracy, and later
-noospheric insight.  
+noospheric insight.
 **Consequences:** His success must mix detection and intervention, creating moral
 responsibility and uncertainty about whether the system reveals or instantiates patterns. **Revision:** the mature weak-signal engine now follows the first market success rather than causing it; see the 2026-08-03 decision below.
 
 ### 2026-08-01 — Nucleation model
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Model large noospheric and social changes as metastable phase transitions
-triggered by small nucleation events.  
+triggered by small nucleation events.
 **Reason:** It explains how small human actions can produce vast consequences without
-granting omnipotence.  
+granting omnipotence.
 **Consequences:** The protagonist searches for critical seeds and leverage points but
 cannot fully control the resulting phase.
 
 ### 2026-08-01 — The protagonist discovers the 2026 novel
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** The protagonist does not write the counter-spell novel. It already exists in
-his history and he discovers it in 2048.  
+his history and he discovers it in 2048.
 **Reason:** This keeps the author-character and protagonist distinct and strengthens the
-atemporal causal loop.  
+atemporal causal loop.
 **Consequences:** Reception history, reviews, underground readers, and apparent cultural
 failure become evidence he must interpret.
 
 ### 2026-08-01 — Maze and hacking scenes near the beginning
 
-**Status:** PROVISIONAL  
+**Status:** PROVISIONAL
 **Decision:** Place the LPMud maze directly after or very soon after Berlin, followed by a
-university hacking scene.  
+university hacking scene.
 **Reason:** Berlin establishes crisis focus and social distance; the maze demonstrates
 belonging, pattern creation, and approximate navigation; hacking moves those traits into
-real moral and technical consequence.  
+real moral and technical consequence.
 **Consequences:** University arrival can be skipped. The reader infers progress through
 action rather than exposition.
 
 ### 2026-08-01 — Chronological spine before detailed braid
 
-**Status:** CANON WORKFLOW  
+**Status:** CANON WORKFLOW
 **Decision:** Build a concise chronological causal spine before assigning all events to the
 three interleaved books. Then define book-level dramatic questions, create a nine-cell era
-braid, and outline only Book I in detail.  
-**Reason:** This preserves causality while reducing sunk cost and scene shoehorning.  
+braid, and outline only Book I in detail.
+**Reason:** This preserves causality while reducing sunk cost and scene shoehorning.
 **Consequences:** Favourite material remains in a scene bank until it earns a structural role.
 
 ### 2026-08-01 — Noosphere as unresolved possibility
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Define the noosphere as pre-temporal and pre-informational: a field of unresolved
 possibilities and non-singular meanings. Physical reality consists of the single survivors
-of collapse.  
+of collapse.
 **Reason:** This unifies the title, time, prophecy, magic, memory mediation, and the moral cost
-of making one interpretation real.  
+of making one interpretation real.
 **Consequences:** The past is fixed; the future is constrained but plural; meaning-adjacent
 future forms can bias earlier unresolved events without ordinary time travel.
 
 ### 2026-08-01 — Magic as constrained collapse bias
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Magic biases which physically possible outcome survives collapse. It does not
-use mana, computational power, portals, information energy, or sacrificed life as fuel.  
+use mana, computational power, portals, information energy, or sacrificed life as fuel.
 **Reason:** This keeps apparent magic close to hard SF once the noosphere is accepted and
-clearly distinguishes the trilogy from computational-demonology cosmologies.  
+clearly distinguishes the trilogy from computational-demonology cosmologies.
 **Consequences:** Most effects resemble coincidence, expectation, ritual coordination,
 narrative pressure, and improbable but possible survival.
 
 ### 2026-08-01 — Semantic participation
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Replace binary belief with a four-part author model: intent, recognition,
-repetition, and irreversible commitment.  
+repetition, and irreversible commitment.
 **Reason:** This is more respectful of diverse ritual traditions and creates a stronger
-fictional mechanism.  
+fictional mechanism.
 **Consequences:** Disbelief does not grant automatic immunity; resistance, institutions,
 fear, inherited symbolism, and community practice may all recruit someone into a pattern.
 
 ### 2026-08-01 — Dark magic as foreclosure
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Dark magic is the intentional destruction of possible meanings, identities, and
-futures.  
+futures.
 **Reason:** It follows directly from collapse and avoids treating destruction as a source of
-power.  
+power.
 **Consequences:** Curses remove exits; propaganda, diagnosis, naming, reputational destruction,
 and continuous interpretation can all have magical analogues.
 
 ### 2026-08-01 — Babel as recurrent attractor
 
-**Status:** PROVISIONAL CENTRAL MOTIF  
+**Status:** PROVISIONAL CENTRAL MOTIF
 **Decision:** Use Babel as a noospheric form recurring across eras and possibly standing in for
-far-future humanity.  
+far-future humanity.
 **Reason:** Its contradictory meanings—unity and danger, scattering and protection—fit the
-central conflict and preserve ambiguity.  
+central conflict and preserve ambiguity.
 **Consequences:** Early recurrences look like imagery, Book II treats them as transmission or
 conspiracy, and late Book III reveals recurrence without ordinary historical continuity.
 
 ### 2026-08-01 — Science fiction as prophecy
 
-**Status:** CANON  
+**Status:** CANON
 **Decision:** Treat science fiction as one way unresolved futures acquire language, emotional
-weight, and causal influence before becoming physical.  
+weight, and causal influence before becoming physical.
 **Reason:** It supplies a plausible mechanism for prophecy and makes the novel formally part of
-its own cosmology.  
+its own cosmology.
 **Consequences:** Earlier literature may appear as transformed patterns, evidence, warnings,
 blueprints, and competing future seeds.
 
 ### 2026-08-01 — Embedded magical cases
 
-**Status:** CANON FORM  
-**Decision:** Include short uncanny cases uncovered by P through Signals and Lives.  
-**Reason:** They increase mystery and scale without overloading the main plot.  
+**Status:** CANON FORM
+**Decision:** Include short uncanny cases uncovered by P through Signals and Lives.
+**Reason:** They increase mystery and scale without overloading the main plot.
 **Consequences:** The cases must retain several explanations, vary culturally and
 institutionally, and directly affect P's theory and the book's spell.
 
 ### 2026-08-01 — Open judgment
 
-**Status:** CANON  
-**Decision:** Resolve the final physical action without resolving whether P was right.  
+**Status:** CANON
+**Decision:** Resolve the final physical action without resolving whether P was right.
 **Reason:** The counter-spell requires incompatible interpretations rather than one optimized
-message.  
+message.
 **Consequences:** Reader argument and rereading continue the narrative mechanism after the final
 page.
 
 ### 2026-08-01 — Three wizard reveals
 
-**Status:** PROVISIONAL  
+**Status:** PROVISIONAL
 **Decision:** Repeat P's identity as wizard in increasingly literal forms: LPMud title,
-financial reputation, and noospheric understanding.  
+financial reputation, and noospheric understanding.
 **Reason:** It supplies a hidden trilogy-scale rhyme between world creation, self-fulfilling
-prediction, and deliberate influence over collapse.  
+prediction, and deliberate influence over collapse.
 **Consequences:** The motif should remain natural and unannounced until retrospective
 recognition becomes possible.
 
 ### 2026-08-01 — Era boundaries follow the world endings
 
-**Status:** CANON  
-**Decision:** Use 1989–2001, 2002–2028, and 2028–2048 as the three broad narrative strands rather than evenly spaced life stages.  
-**Reason:** This gives each strand a complete emotional and causal arc while keeping speculative technology in a plausible period.  
+**Status:** CANON
+**Decision:** Use 1989–2001, 2002–2028, and 2028–2048 as the three broad narrative strands rather than evenly spaced life stages.
+**Reason:** This gives each strand a complete emotional and causal arc while keeping speculative technology in a plausible period.
 **Consequences:** The strands become belonging, power, and connection histories that each advance across the trilogy.
 
 ### 2026-08-01 — Dot-com and 9/11 form one historical ending without shared causation
 
-**Status:** CANON  
-**Decision:** Treat the dot-com collapse and 9/11 as the opening and closing movements of the second world ending. P foresees and profits from the former but has no causal or prophetic relation to the latter.  
-**Reason:** Together they end the technological and political world born in 1989, while preserving respect for actual tragedy.  
+**Status:** CANON
+**Decision:** Treat the dot-com collapse and 9/11 as the opening and closing movements of the second world ending. P foresees and profits from the former but has no causal or prophetic relation to the latter.
+**Reason:** Together they end the technological and political world born in 1989, while preserving respect for actual tragedy.
 **Consequences:** The financial-wizard reputation begins after the crash. P's moral descent comes from choosing private gain over warning or solidarity, not from causing mass violence.
 
 ### 2026-08-01 — Relationships must carry the philosophy
 
-**Status:** CANON  
-**Decision:** Add recurring family, friendship, love, rivalry, and collaboration rather than using P's isolation as an absence of personal story.  
-**Reason:** Readers need to experience his empathy, failed belonging, and moral choices through specific people.  
+**Status:** CANON
+**Decision:** Add recurring family, friendship, love, rivalry, and collaboration rather than using P's isolation as an absence of personal story.
+**Reason:** Readers need to experience his empathy, failed belonging, and moral choices through specific people.
 **Consequences:** Supporting characters require independent wants, skills, boundaries, and actions that change the plot.
 
 ### 2026-08-01 — Late era owns the complete neural-technology arc
 
-**Status:** CANON  
-**Decision:** Place the music device, deliberate silent-articulation capture, reconstructed memory, implanted speech-planning detection, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.  
-**Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.  
+**Status:** CANON
+**Decision:** Place the music device, deliberate silent-articulation capture, reconstructed memory, implanted speech-planning detection, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.
+**Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.
 **Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown.
 
 ### 2026-08-01 — P acquires rather than founds the neural company
 
-**Status:** CANON  
-**Decision:** P buys a major stake or control after an existing company demonstrates neural signal extraction.  
-**Reason:** This fits his post-crash wealth and pattern-recognition role better than making him the inventor of every component.  
+**Status:** CANON
+**Decision:** P buys a major stake or control after an existing company demonstrates neural signal extraction.
+**Reason:** This fits his post-crash wealth and pattern-recognition role better than making him the inventor of every component.
 **Consequences:** The founders and researchers become independent characters who can challenge his direction.
 
 ### 2026-08-01 — Machine-native semantic language
 
-**Status:** CANON  
-**Decision:** The shared memory network's common language is a high-dimensional latent semantic geometry that unaided humans cannot directly understand. Natural languages are translated into and out of it.  
-**Reason:** It plausibly supports cross-language meaning, mirrors noospheric semantic adjacency, and makes convergence subtler than imposing one spoken language.  
+**Status:** CANON
+**Decision:** The shared memory network's common language is a high-dimensional latent semantic geometry that unaided humans cannot directly understand. Natural languages are translated into and out of it.
+**Reason:** It plausibly supports cross-language meaning, mirrors noospheric semantic adjacency, and makes convergence subtler than imposing one spoken language.
 **Consequences:** Control over the learned geometry becomes control over which meanings, distinctions, and alternatives remain representable.
 
 ### 2026-08-01 — Apparent future enemy at Book II ending
 
-**Status:** CANON  
-**Decision:** End Book II with evidence that far-future humanity is the apparent force reaching backward to secure its existence. Reinterpret this in Book III as attractor pressure rather than conventional intent.  
-**Reason:** This gives Book II a satisfying conspiracy/cosmic-horror reveal and Book III a genuine ontological reversal.  
+**Status:** CANON
+**Decision:** End Book II with evidence that far-future humanity is the apparent force reaching backward to secure its existence. Reinterpret this in Book III as attractor pressure rather than conventional intent.
+**Reason:** This gives Book II a satisfying conspiracy/cosmic-horror reveal and Book III a genuine ontological reversal.
 **Consequences:** The future may be inevitable at broad resolution while still open in form and timing.
 
 ### 2026-08-01 — Film rights as final dissemination mechanism
 
-**Status:** CANON  
-**Decision:** P buys the adaptation rights and commits his remaining wealth to ensuring that the novel continues through one or more film adaptations. The main narrative appears to end with the purchase rather than with an explanation of the production mechanism.  
-**Reason:** Film multiplies interpretations through many collaborators and audiences, while the absurdity keeps the metafiction from becoming solemnly self-important.  
+**Status:** CANON
+**Decision:** P buys the adaptation rights and commits his remaining wealth to ensuring that the novel continues through one or more film adaptations. The main narrative appears to end with the purchase rather than with an explanation of the production mechanism.
+**Reason:** Film multiplies interpretations through many collaborators and audiences, while the absurdity keeps the metafiction from becoming solemnly self-important.
 **Consequences:** The apparent ending implies a more potent spell without showing a completed film or resulting future.
 
 ### 2026-08-01 — Autonomous production-entity epilogue
 
-**Status:** CANON  
-**Decision:** A short newspaper or trade-press epilogue reveals that P placed the adaptation rights and most of his wealth under an economically autonomous AI entity. It can commission, finance, revise, and distribute multiple incompatible productions through legal entities and smart-contract-like mandates, but no living person retains the keys or authority to stop it. P has been missing for months.  
-**Reason:** This completes the book's circular form. P preserves interpretive divergence by creating an unstoppable pattern-maker, then removes himself. It is both his final surrender of authorship and one last repetition of his habit of building systems that constrain everyone else's future.  
+**Status:** CANON
+**Decision:** A short newspaper or trade-press epilogue reveals that P placed the adaptation rights and most of his wealth under an economically autonomous AI entity. It can commission, finance, revise, and distribute multiple incompatible productions through legal entities and smart-contract-like mandates, but no living person retains the keys or authority to stop it. P has been missing for months.
+**Reason:** This completes the book's circular form. P preserves interpretive divergence by creating an unstoppable pattern-maker, then removes himself. It is both his final surrender of authorship and one last repetition of his habit of building systems that constrain everyone else's future.
 **Consequences:** The epilogue reveals mechanism rather than outcome. Its final AI-apocalypse implication remains a quiet irony, not a new antagonist or sequel hook announced by the text.
 
 ### 2026-08-01 — Destroy operational spellweaving knowledge
 
-**Status:** CANON  
-**Decision:** P destroys every usable model of targeted noospheric influence, including notes, backups, calibration data, and relevant parts of his own recoverable memory if necessary.  
-**Reason:** The final sacrifice must prevent successors from turning the noosphere into an instrument of control.  
+**Status:** CANON
+**Decision:** P destroys every usable model of targeted noospheric influence, including notes, backups, calibration data, and relevant parts of his own recoverable memory if necessary.
+**Reason:** The final sacrifice must prevent successors from turning the noosphere into an instrument of control.
 **Consequences:** Readers receive a broad fictional insight but not a reproducible method. The book is a grimoire without recipes.
 
 ### 2026-08-01 — Crypto-anarchism as historical pattern, not cryptocurrency plot
 
-**Status:** CANON  
-**Decision:** P witnesses the PGP 5.0i international-release effort at HIP'97 from outside its inner circle. He recognizes the immediate structural move—using printed source, distributed reconstruction, and replication to make containment impractical—but does not predict its later descendants. Crypto-anarchism, cypherpunk culture, Satoshi's unresolved absence, smart contracts, and discarded keys may recur as a minor lineage that P only understands retrospectively.  
-**Reason:** The current was historically present in P's hacker-adjacent world and directly rhymes with irreversible publication, persistent pseudonymous identity, creator absence, and the final autonomous production agency. P's limited understanding protects him from becoming retrospectively omniscient.  
+**Status:** CANON
+**Decision:** P witnesses the PGP 5.0i international-release effort at HIP'97 from outside its inner circle. He recognizes the immediate structural move—using printed source, distributed reconstruction, and replication to make containment impractical—but does not predict its later descendants. Crypto-anarchism, cypherpunk culture, Satoshi's unresolved absence, smart contracts, and discarded keys may recur as a minor lineage that P only understands retrospectively.
+**Reason:** The current was historically present in P's hacker-adjacent world and directly rhymes with irreversible publication, persistent pseudonymous identity, creator absence, and the final autonomous production agency. P's limited understanding protects him from becoming retrospectively omniscient.
 **Consequences:** HIP'97 should dramatize community and a widely admired action rather than make P a cryptographer or prophet. Book II can trace the lineage as possible conspiracy evidence. Book III can recognize the noospheric form without declaring Bitcoin or PGP to be deliberate spells. Cryptocurrency markets and ideology remain peripheral.
 
 ### 2026-08-01 — Understated messiah and sacrifice pattern
 
-**Status:** CANON  
-**Decision:** Weave a messianic and sacrificial pattern through P's final arc as structural resonance rather than explicit allegory. The approach should resemble the biblical undertow of *East of Eden*: visible to readers who notice it, but never turned into a self-conscious interpretive key inside the novel.  
-**Reason:** P's hidden knowledge, warning, divided companions, irreversible sacrifice, disappearance, surviving text, contradictory instructions, and posthumous institution already form a powerful recurrent pattern. Treating that recurrence as possible noospheric contamination deepens the cosmology while preserving a complete secular tragedy.  
+**Status:** CANON
+**Decision:** Weave a messianic and sacrificial pattern through P's final arc as structural resonance rather than explicit allegory. The approach should resemble the biblical undertow of *East of Eden*: visible to readers who notice it, but never turned into a self-conscious interpretive key inside the novel.
+**Reason:** P's hidden knowledge, warning, divided companions, irreversible sacrifice, disappearance, surviving text, contradictory instructions, and posthumous institution already form a powerful recurrent pattern. Treating that recurrence as possible noospheric contamination deepens the cosmology while preserving a complete secular tragedy.
 **Consequences:** P is not chosen, sacrifice does not prove he is right, and no character delivers the correct allegorical interpretation. Avoid one-to-one Gospel reenactment. Let other people create the prophet, martyr, or saviour figure after his disappearance. The autonomous agency may rhyme with a church or succession crisis only at the structural level.
 
 
@@ -418,226 +418,226 @@ recognition becomes possible.
 
 ## 2026-08-02 — Social prosthesis does not complete intimacy
 
-**Status:** CANON  
-**Decision:** The music device genuinely gives Pieter timely access to latent social-emotional structure, but it does not tell him what another person means, create closeness, or remove the need for trust and risk. Pieter may appear socially fixed while remaining privately uncertain whether he is understanding people or navigating them more successfully.  
-**Reason:** This gives the device an emotional success and a meaningful limit. It embeds the trilogy's central distinction between useful interpretation and premature closure inside Pieter's relationships before it becomes a civilizational problem.  
+**Status:** CANON
+**Decision:** The music device genuinely gives Pieter timely access to latent social-emotional structure, but it does not tell him what another person means, create closeness, or remove the need for trust and risk. Pieter may appear socially fixed while remaining privately uncertain whether he is understanding people or navigating them more successfully.
+**Reason:** This gives the device an emotional success and a meaningful limit. It embeds the trilogy's central distinction between useful interpretation and premature closure inside Pieter's relationships before it becomes a civilizational problem.
 **Consequences:** A close relationship must show the device first allowing Pieter to arrive in time, then enabling a confident misreading when he trusts the model over the other person's chosen words. The first device remains humane because it preserves ambiguity; the later system becomes dangerous by treating every remaining gap as another interpretation problem. The novel must not imply that assistive or mediated communication is fake.
 
 
 ### 2026-08-02 — Book II needs pressure as well as fair clues
 
-**Status:** CANON GUARDRAIL  
-**Decision:** *The Prophecy Conspiracy* must combine its fair-play intellectual mystery with a present clock, active anticipation by opponents, personal exposure, and consequences when Pieter acts on the wrong interpretation. His investigation may itself be a forecast event.  
-**Reason:** The test novella's mystery remains interesting even to a reader who knows the answer, but the archive investigation lacks drama when waiting has no cost.  
+**Status:** CANON GUARDRAIL
+**Decision:** *The Prophecy Conspiracy* must combine its fair-play intellectual mystery with a present clock, active anticipation by opponents, personal exposure, and consequences when Pieter acts on the wrong interpretation. His investigation may itself be a forecast event.
+**Reason:** The test novella's mystery remains interesting even to a reader who knows the answer, but the archive investigation lacks drama when waiting has no cost.
 **Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. At least one sealed forecast remains unresolved. **Superseded in specificity on 2026-08-03:** the false victory is now Gdańsk, where Pieter genuinely stops ratification and immediately discovers that his intervention was forecast. The exact crisis trigger and forecast wording remain provisional until the clue ledger is built.
 
 ### 2026-08-02 — Moth as keeper of the thread
 
-**Status:** PROVISIONAL  
-**Decision:** Build Moth under hidden Ariadne and nocturnal-navigation pressure: she preserves and orders a thread through Janus while Pieter navigates by direction and disruption. She may guide his rebellion along the route the pattern requires.  
-**Reason:** This creates a historically compatible hacker/crypto-archive mirror for Pieter without making her merely another clever trickster.  
+**Status:** PROVISIONAL
+**Decision:** Build Moth under hidden Ariadne and nocturnal-navigation pressure: she preserves and orders a thread through Janus while Pieter navigates by direction and disruption. She may guide his rebellion along the route the pattern requires.
+**Reason:** This creates a historically compatible hacker/crypto-archive mirror for Pieter without making her merely another clever trickster.
 **Consequences:** Moth overestimates inevitability as Pieter overestimates intervention. Her life must exist beyond Janus. Do not use a Book II interior viewpoint that would require unfair concealment. Book III forces her to confront responsibility when the presumed future source cannot be demonstrated.
 
 ### 2026-08-02 — Character autobiographies before scene functions
 
-**Status:** CANON METHOD  
-**Decision:** Write prose autobiographies for major recurring characters before detailed scene assignment. Their personal, relational, and world-facing arcs must include substantial material unrelated to the trilogy's themes.  
-**Reason:** A cast designed as positions, archetypes, or responses to Pieter will feel mechanically intelligent rather than emotionally alive.  
+**Status:** CANON METHOD
+**Decision:** Write prose autobiographies for major recurring characters before detailed scene assignment. Their personal, relational, and world-facing arcs must include substantial material unrelated to the trilogy's themes.
+**Reason:** A cast designed as positions, archetypes, or responses to Pieter will feel mechanically intelligent rather than emotionally alive.
 **Consequences:** Character lives may obstruct the outline. A thematically ideal character can be absent because their current life gives them no reason to attend. Beliefs migrate, change at different speeds, and carry personal costs. Archetypes remain hidden author-side pressure rather than casting assignments.
 
 ### 2026-08-02 — Controlled widening of viewpoint
 
-**Status:** CANON STRUCTURAL RULE  
-**Decision:** The trilogy may contain full chapters from other characters' viewpoints. Pieter remains the gravitational centre while the camera widens from rare Book I departures to greater contestation in Books II and III.  
-**Reason:** Other lives must exist formally, not only in planning notes, and they can supply consequences and urgency Pieter cannot perceive.  
+**Status:** CANON STRUCTURAL RULE
+**Decision:** The trilogy may contain full chapters from other characters' viewpoints. Pieter remains the gravitational centre while the camera widens from rare Book I departures to greater contestation in Books II and III.
+**Reason:** Other lives must exist formally, not only in planning notes, and they can supply consequences and urgency Pieter cannot perceive.
 **Consequences:** Every non-Pieter chapter requires its own local story and must advance time or a separate causal line rather than replay a scene to explain it. All viewpoints obey the fairness rule. Anke remains mostly outside the book and receives no regular viewpoint; her few strong emotional strokes imply a larger life the novel does not own.
 
 ### 2026-08-02 — Reader perspectives are an audit, not a cast map
 
-**Status:** CANON METHOD  
-**Decision:** Use reader priors only to test whether scenes and evidence remain fair to intelligent disagreement. Do not assign one character to embody each reader type or philosophical position.  
-**Reason:** One-to-one representation would turn the cast into a debate diagram and repeat the semantic closure the trilogy warns against.  
+**Status:** CANON METHOD
+**Decision:** Use reader priors only to test whether scenes and evidence remain fair to intelligent disagreement. Do not assign one character to embody each reader type or philosophical position.
+**Reason:** One-to-one representation would turn the cast into a debate diagram and repeat the semantic closure the trilogy warns against.
 **Consequences:** Characters may contain contradictory positions and change over time. The book may persuade through lived consequences while preserving alternatives. A reader may reject the noosphere and still fully receive the emotional and political warning.
 
 ### 2026-08-02 — Communication ecology and unevenly distributed futures
 
-**Status:** CANON DESIGN RULE  
-**Decision:** Build every era and location through its communication ecology: what exists, who can access it, what must be planned or remembered, what infrastructure performs silently, and what happens when integration fails. Use the broad progression from physical objects and places, through devices and applications, to AI-mediated intention.  
-**Reason:** Date labels and gadget substitutions do not make worlds historically or futuristically distinct. The future is always mixed with older systems and distributed by class, place, institution, age, subculture, and choice.  
+**Status:** CANON DESIGN RULE
+**Decision:** Build every era and location through its communication ecology: what exists, who can access it, what must be planned or remembered, what infrastructure performs silently, and what happens when integration fails. Use the broad progression from physical objects and places, through devices and applications, to AI-mediated intention.
+**Reason:** Date labels and gadget substitutions do not make worlds historically or futuristically distinct. The future is always mixed with older systems and distributed by class, place, institution, age, subculture, and choice.
 **Consequences:** Student Pieter may use advanced university systems while owning obsolete equipment. 2048 contains seamless districts and manual zones. Locations can be selected because poor integration creates privacy, delay, uncertainty, or mistakes. Drafting uses `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
 
 ### 2026-08-02 — Applications disappear behind intent
 
-**Status:** CANON LATE-WORLD RULE  
-**Decision:** By 2048, AI is the apparent universal interface to communication, commerce, navigation, administration, identity, and most services. People usually express an intention rather than selecting an application or gadget.  
-**Reason:** This creates a legible material progression from the early physical world through the app-saturated middle era into a future where technology has disappeared from attention.  
+**Status:** CANON LATE-WORLD RULE
+**Decision:** By 2048, AI is the apparent universal interface to communication, commerce, navigation, administration, identity, and most services. People usually express an intention rather than selecting an application or gadget.
+**Reason:** This creates a legible material progression from the early physical world through the app-saturated middle era into a future where technology has disappeared from attention.
 **Consequences:** Visible devices carry meaning. Advertising to humans largely disappears while commercial influence moves upstream into agent trust and candidate selection. Social validation persists through mediated presence rather than a discrete feed.
 
 ### 2026-08-02 — Janus paper archive preserves provenance and ambiguity
 
-**Status:** CANON STORY ELEMENT  
-**Decision:** The Janus archive in 2048 is a controlled box of physical originals. Paper is used because the evidence's order, material provenance, gaps, contradictions, and chain of custody matter, and because live digital mediation would index and interpret it before Pieter encounters it.  
-**Reason:** A paper archive in an interface-free future needs a practical evidentiary purpose rather than nostalgia. It also makes the past physically intrude into 2048 and forces Pieter to read without instant semantic collapse.  
+**Status:** CANON STORY ELEMENT
+**Decision:** The Janus archive in 2048 is a controlled box of physical originals. Paper is used because the evidence's order, material provenance, gaps, contradictions, and chain of custody matter, and because live digital mediation would index and interpret it before Pieter encounters it.
+**Reason:** A paper archive in an interface-free future needs a practical evidentiary purpose rather than nostalgia. It also makes the past physically intrude into 2048 and forces Pieter to read without instant semantic collapse.
 **Consequences:** Paper is not treated as unhackable. The scene requires isolation from lenses, recording, remote access, and the memory layer. Moth controls both access and sequence.
 
 ### 2026-08-02 — Psychological diversity beyond Pieter
 
-**Status:** CANON CHARACTER METHOD  
-**Decision:** Major recurring characters require distinctive cognitive engines as well as biographies and beliefs. Pieter's technical and outsider milieus should contain multiple forms of eccentricity, unusual attention, competence, difficulty, and self-regulation.  
-**Reason:** One psychologically specific protagonist surrounded by “normal” supporting characters would make the cast feel artificial and weaken the credibility of Pieter's belonging.  
+**Status:** CANON CHARACTER METHOD
+**Decision:** Major recurring characters require distinctive cognitive engines as well as biographies and beliefs. Pieter's technical and outsider milieus should contain multiple forms of eccentricity, unusual attention, competence, difficulty, and self-regulation.
+**Reason:** One psychologically specific protagonist surrounded by “normal” supporting characters would make the cast feel artificial and weaken the credibility of Pieter's belonging.
 **Consequences:** Autobiographies describe lived cognitive texture before labels. Do not assign diagnoses as cast roles. These patterns change with age, stress, relationships, health, and status.
 
 ### 2026-08-02 — Existential horror through emergent intelligence
 
-**Status:** CANON DIRECTION  
+**Status:** CANON DIRECTION
 **Decision:** The final danger is not a conventional hivemind. Individuals retain private thought and local choice while shared AI-mediated systems enable higher-order intelligences. The horror progresses from functional interchangeability to systemic irrelevance and possible subsumption.
 
 **Reason:** This makes the threat ontologically deeper than uniformity or mind control and connects social mediation, politics, noosphere, and the loss of human-scale agency.
 
 ### 2026-08-02 — Horror gradient across Books II and III
 
-**Status:** CANON STRUCTURAL RULE  
+**Status:** CANON STRUCTURAL RULE
 **Decision:** Book II contains limited dread at the edge of the mystery; Book III progresses deliberately from discomfort to unease, dread, horror, and existential horror.
 
 **Reason:** The prophecy mystery needs stakes without surrendering its genre, while the final book needs a true emotional escalation rather than only intellectual strangeness.
 
 ### 2026-08-02 — Historical emergence discovered after modern evidence
 
-**Status:** PROVISIONAL PLOT DIRECTION  
+**Status:** PROVISIONAL PLOT DIRECTION
 **Decision:** Pieter first detects agency-like behaviour in contemporary AI-mediated collective action, creates a pattern watch, and only then discovers similar structural behaviour in older religions, gods, science, states, markets, languages, and institutions.
 
 **Reason:** This gives Book III an investigative path and prevents the metaphysics from arriving as a lecture. Historical systems remain ordinary social phenomena under other readings.
 
 ### 2026-08-02 — Crisis-born democratic mediation
 
-**Status:** PROVISIONAL WORLDBUILDING DIRECTION  
+**Status:** PROVISIONAL WORLDBUILDING DIRECTION
 **Decision:** A continuous, granular, issue-specific democratic mediation layer is the preferred political direction for 2048. It grows through successful crisis response rather than a clean ideological redesign.
 
 **Reason:** It plausibly preserves visible freedom and decentralization while creating a shared semantic, mnemonic, and coordinating centre through which higher-order political agency can emerge.
 
 ### 2026-08-02 — Future locations carry independent history
 
-**Status:** CANON WORLDBUILDING METHOD  
+**Status:** CANON WORLDBUILDING METHOD
 **Decision:** Future settings must embody climate, demographic, infrastructural, economic, and political changes unrelated to the main plot. Uneven mediation must alter what characters do manually and may motivate the choice of location.
 
 **Reason:** The world should feel historically developed rather than labelled by date or decorated with future devices.
 
 ### 2026-08-02 — Game of Life introduces emergence
 
-**Status:** PROVISIONAL SCENE DECISION  
+**Status:** PROVISIONAL SCENE DECISION
 **Decision:** Conway's Game of Life is the preferred Book I introduction to emergence. The glider supplies the image of a pattern moving while its individual components do not.
 
 **Reason:** It belongs naturally to Pieter's university and hacker world, is conceptually accessible, foreshadows Janus and higher-order intelligence, and supports Pieter's mistaken belief that knowing rules and leverage points gives control.
 
 ## 2026-08-03 — Completed test-artifact reading
 
-**Status:** ACCEPTED DESIGN GUIDANCE  
-**Decision:** Treat the completed compressed artifact as confirmation that the large structural revisions work. Most remaining fixes are local; the main cross-book issue is conceptual density caused by compression. Preserve the pre-test character autobiographies, offstage lives, viewpoint rules, and cognitive engines as the fuller baseline.  
-**Reason:** The artifact now carries the intended structure and moral ambiguity, but sometimes moves through ideas faster than even an informed reader can rebuild their model.  
+**Status:** ACCEPTED DESIGN GUIDANCE
+**Decision:** Treat the completed compressed artifact as confirmation that the large structural revisions work. Most remaining fixes are local; the main cross-book issue is conceptual density caused by compression. Preserve the pre-test character autobiographies, offstage lives, viewpoint rules, and cognitive engines as the fuller baseline.
+**Reason:** The artifact now carries the intended structure and moral ambiguity, but sometimes moves through ideas faster than even an informed reader can rebuild their model.
 **Consequences:** Expand transitions, aftermath, ordinary life, and failed explanations rather than repeating theses or adding indiscriminate plot. The artifact remains diagnostic rather than canonical prose.
 
 ### 2026-08-03 — Book I opens on Berlin and ends at Amsterdam Centraal
 
-**Status:** CANON  
-**Decision:** Place the two fixed opening lines alone on a page, then cut directly to Berlin. End Book I at Amsterdam Centraal, where the connected system's extraordinary civic benefit and its exclusion of unrepresentable people or demands become visible together.  
-**Reason:** The opening works better as an unresolved promise. Amsterdam Centraal can provide the first partial decoding while ending the book on the real moral dilemma rather than an abstract warning.  
+**Status:** CANON
+**Decision:** Place the two fixed opening lines alone on a page, then cut directly to Berlin. End Book I at Amsterdam Centraal, where the connected system's extraordinary civic benefit and its exclusion of unrepresentable people or demands become visible together.
+**Reason:** The opening works better as an unresolved promise. Amsterdam Centraal can provide the first partial decoding while ending the book on the real moral dilemma rather than an abstract warning.
 **Consequences:** Remove the immediate 2048 crisis scene from between the confession and Berlin. Let the ending remain ambiguous about whether the third ending began there or only became visible there. Preserve the question of what humanity must give up to retain the system's genuine boon.
 
 ### 2026-08-03 — Gdańsk is a real political victory and false climax
 
-**Status:** CANON STRUCTURAL DECISION  
-**Decision:** Pieter stops ratification at Gdańsk. Almost immediately, a sealed forecast or ledger mechanism reveals that his characteristic intervention was already encoded. The victory remains politically real while becoming an epistemic defeat.  
-**Reason:** Book II continues too long after Gdańsk for the scene to function as its true climax. The mystery requires an immediate deeper question rather than an extended denouement.  
+**Status:** CANON STRUCTURAL DECISION
+**Decision:** Pieter stops ratification at Gdańsk. Almost immediately, a sealed forecast or ledger mechanism reveals that his characteristic intervention was already encoded. The victory remains politically real while becoming an epistemic defeat.
+**Reason:** Book II continues too long after Gdańsk for the scene to function as its true climax. The mystery requires an immediate deeper question rather than an extended denouement.
 **Consequences:** The post-Gdańsk investigation asks how Pieter's free refusal could be forecast and why stopping Janus fulfilled the pattern. It follows Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity. Ratification is initially weeks away; a late crisis brings it forward, and every scene after the countdown starts must consume time, change tactics, or raise failure cost.
 
 ### 2026-08-03 — Gdańsk personal veto carries both losses
 
-**Status:** CANON SCENE FUNCTION  
-**Decision:** Establish Gdańsk's stakes through ordinary successful use of the Common Deliberative Layer, followed by a concrete collective demand that the shared ontology translates into a humane but materially different substitute. The personal-veto scene must show both the inhumanity of a non-refusable system and the human cost of making essential coordination fully refusable.  
-**Reason:** The scene is powerful because it demonstrates what the system is doing and what is lost without it. Abstract political or ontological exposition alone arrives too late and cannot carry the dilemma.  
+**Status:** CANON SCENE FUNCTION
+**Decision:** Establish Gdańsk's stakes through ordinary successful use of the Common Deliberative Layer, followed by a concrete collective demand that the shared ontology translates into a humane but materially different substitute. The personal-veto scene must show both the inhumanity of a non-refusable system and the human cost of making essential coordination fully refusable.
+**Reason:** The scene is powerful because it demonstrates what the system is doing and what is lost without it. Abstract political or ontological exposition alone arrives too late and cannot carry the dilemma.
 **Consequences:** Pieter recognizes that ratification would constitutionalize the system's current representational limits. Neither side can be reduced to villainy or technological naïveté.
 
 ### 2026-08-03 — Moth gives Janus memory
 
-**Status:** CANON CHARACTER FUNCTION; MOTIVE REMAINS OPEN  
-**Decision:** Moth preserves discarded Janus states, contradictions, provenance, and order. “Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.” Her visible constraints form a third axis between Janus's current programme and Pieter's intervention.  
-**Reason:** In a two-sided Janus–Pieter frame, her help otherwise reads as unexplained betrayal. A consistent custodial project makes her actions legible without solving her personal mystery.  
+**Status:** CANON CHARACTER FUNCTION; MOTIVE REMAINS OPEN
+**Decision:** Moth preserves discarded Janus states, contradictions, provenance, and order. “Moth kept them. That made her Janus’s archivist. It also meant that, for the first time, Janus could remember.” Her visible constraints form a third axis between Janus's current programme and Pieter's intervention.
+**Reason:** In a two-sided Janus–Pieter frame, her help otherwise reads as unexplained betrayal. A consistent custodial project makes her actions legible without solving her personal mystery.
 **Consequences:** Give Moth earlier actions that are not responses to Pieter and not immediately useful to him. She may resist present Janus while remaining loyal to Janus as a continuous contradictory entity. Preserve viewpoint fairness and leave the personal origin and endpoint of that loyalty unresolved.
 
 ### 2026-08-03 — Janus believes in a future selector
 
-**Status:** CANON DOCTRINE; ONTOLOGY UNCONFIRMED  
-**Decision:** State explicitly that Janus believes a collective intelligence emerging in the future selects histories that bring about its own existence. Introduce the belief gradually through convergence-favouring forecasts and continuity across changing carriers before naming the doctrine.  
-**Reason:** “Emergent collective intelligence” alone can be misread as a present system, while the future direction is central to Book II's apparent explanation and Book III's reversal.  
+**Status:** CANON DOCTRINE; ONTOLOGY UNCONFIRMED
+**Decision:** State explicitly that Janus believes a collective intelligence emerging in the future selects histories that bring about its own existence. Introduce the belief gradually through convergence-favouring forecasts and continuity across changing carriers before naming the doctrine.
+**Reason:** “Emergent collective intelligence” alone can be misread as a present system, while the future direction is central to Book II's apparent explanation and Book III's reversal.
 **Consequences:** Distinguish Janus's strong doctrine from Pieter's simpler apparent conclusion that information originates beyond the present. Book III removes the completed future sender without erasing the future-shaped pattern.
 
 ### 2026-08-03 — Book III preserves missing conversation
 
-**Status:** CANON FORMAL EFFECT  
-**Decision:** Preserve connected conversations whose spoken lines omit premises and context carried by mediation. The reader should first suspect missing text and then understand that the omission is intentional. Add explicit contrast through voluntary refusers and incompatible people, forcing connected characters to recover explanations they have forgotten.  
-**Reason:** The artifact communicates the transformed social world with exceptional efficiency, but without contrast the reader may recognize the effect without fully grasping what has changed or been lost.  
+**Status:** CANON FORMAL EFFECT
+**Decision:** Preserve connected conversations whose spoken lines omit premises and context carried by mediation. The reader should first suspect missing text and then understand that the omission is intentional. Add explicit contrast through voluntary refusers and incompatible people, forcing connected characters to recover explanations they have forgotten.
+**Reason:** The artifact communicates the transformed social world with exceptional efficiency, but without contrast the reader may recognize the effect without fully grasping what has changed or been lost.
 **Consequences:** Do not fill connected dialogue with restored exposition. Put expansion around it through cross-boundary conversations, social failure, resentment, damaged trust, and practical consequences.
 
 ### 2026-08-03 — Book III may lack a map but not local footing
 
-**Status:** CANON DRAFTING RULE  
-**Decision:** Preserve Book III's conceptual difficulty and unresolved cosmology while making each transition locally clear: what failed, why the next inquiry follows, what Pieter does, and what it costs.  
-**Reason:** The rabbit-hole experience is essential, but even the author needed mental gymnastics to follow some compressed transitions. First-time readers would lose the chain rather than experience productive disorientation.  
+**Status:** CANON DRAFTING RULE
+**Decision:** Preserve Book III's conceptual difficulty and unresolved cosmology while making each transition locally clear: what failed, why the next inquiry follows, what Pieter does, and what it costs.
+**Reason:** The rabbit-hole experience is essential, but even the author needed mental gymnastics to follow some compressed transitions. First-time readers would lose the chain rather than experience productive disorientation.
 **Consequences:** Let explanatory frameworks remain useful long enough for their failure to register. Expand transitions and consequences instead of repeating polished summaries.
 
 ### 2026-08-03 — Book I expansion board before full drafting
 
-**Status:** ACCEPTED PLANNING DECISION  
-**Decision:** Develop Book I through `planning/BOOK-I-EXPANSION-BOARD.md` before attempting an uninterrupted full-length manuscript. The board expands the compressed seventeen structural beats into roughly thirty-five scene-sequence slots, with movement word budgets, character prerequisites, research blockers, motif repetition, and readiness gates.  
-**Reason:** Book I already contains enough conceptual and biographical material for a 300–500-page novel. What it lacks is dramatized connective tissue: ordinary life, relationship history, repeated encounters, aftermath, and human continuity through the technological stages. Drafting directly from the compressed outline would risk long explanatory chapters and emotionally unsupported jumps.  
+**Status:** ACCEPTED PLANNING DECISION
+**Decision:** Develop Book I through `planning/BOOK-I-EXPANSION-BOARD.md` before attempting an uninterrupted full-length manuscript. The board expands the compressed seventeen structural beats into roughly thirty-five scene-sequence slots, with movement word budgets, character prerequisites, research blockers, motif repetition, and readiness gates.
+**Reason:** Book I already contains enough conceptual and biographical material for a 300–500-page novel. What it lacks is dramatized connective tissue: ordinary life, relationship history, repeated encounters, aftermath, and human continuity through the technological stages. Drafting directly from the compressed outline would risk long explanatory chapters and emotionally unsupported jumps.
 **Consequences:** Fixed story choices remain locked. Provisional anchors may change in execution. Open slots permit new inventions, but substantial invented material must be labelled provisional and cannot become canon merely by appearing in a detailed outline. Supporting-character autobiographies and three corridor probes precede the final chapter map.
 
 ### 2026-08-03 — Optional cathedral and LARP biography seeds
 
-**Status:** PROVISIONAL BIOGRAPHICAL DIRECTION  
-**Decision:** Preserve Canterbury Cathedral, Dans der Dageraad, and a later living cathedral in Spain as optional Book I scene families while testing their structural value. Canterbury links music to altered attention; the LARP links social navigation to adopted persona and authenticity loss; Spain links collective meaning to living ritual and durable institutions.  
-**Reason:** Together they provide personal origins for Pieter's later mediation work without requiring a new subplot. They also repeat core themes through experience rather than explanation.  
+**Status:** PROVISIONAL BIOGRAPHICAL DIRECTION
+**Decision:** Preserve Canterbury Cathedral, Dans der Dageraad, and a later living cathedral in Spain as optional Book I scene families while testing their structural value. Canterbury links music to altered attention; the LARP links social navigation to adopted persona and authenticity loss; Spain links collective meaning to living ritual and durable institutions.
+**Reason:** Together they provide personal origins for Pieter's later mediation work without requiring a new subplot. They also repeat core themes through experience rather than explanation.
 **Consequences:** None is mandatory until the expansion board and character lives prove its place. If used, Canterbury must not interrupt the direct Berlin opening; the LARP must not become a single master-key explanation for Pieter's success; the Spanish cathedral must respect the lives of worshippers and must not imply that Pieter now understands religion completely.
 
 
 ### 2026-08-03 — Book I's first market success remains small, technical, and human
 
-**Status:** ACCEPTED STRUCTURAL DIRECTION  
-**Decision:** Pieter's first profit from the dot-com collapse comes from one narrow asymmetric position based on proximity to real hosting use and infrastructure demand. He has only a disclosed personal reserve from an earlier architecture payment, not institutional capital or a mature predictive engine. The payoff creates independence and early credibility but does not make him the complete financial wizard. A later investment in a genuinely useful Web company may supply a second beat.  
-**Reason:** The mechanism must be plausible without turning Book I into finance fiction or breaking reader identification. Pieter's edge comes from the Web he knows, not from suddenly becoming a hedge-fund manager.  
+**Status:** ACCEPTED STRUCTURAL DIRECTION
+**Decision:** Pieter's first profit from the dot-com collapse comes from one narrow asymmetric position based on proximity to real hosting use and infrastructure demand. He has only a disclosed personal reserve from an earlier architecture payment, not institutional capital or a mature predictive engine. The payoff creates independence and early credibility but does not make him the complete financial wizard. A later investment in a genuinely useful Web company may supply a second beat.
+**Reason:** The mechanism must be plausible without turning Book I into finance fiction or breaking reader identification. Pieter's edge comes from the Web he knows, not from suddenly becoming a hedge-fund manager.
 **Consequences:** Move the weak-signal laboratory later, after wealth. Research the exact instrument, dates, amount, and imperfect outcome. Keep finance mechanics compact and preserve the crash's human and infrastructural consequences.
 
 ### 2026-08-03 — The first software company is distinct from the secure-hosting company
 
-**Status:** ACCEPTED STRUCTURAL DIRECTION  
-**Decision:** Pieter begins working for the predecessor company in 1997 and already has that job during HIP'97, but has no plan for a company of his own. Administrative delay prompts him to create a one-person software/CMS company in 1998. When the predecessor fails in 1999, that company becomes the continuity vehicle and friends and former colleagues join as co-owners. Long-time hacker friends independently operate secure hosting in an old bank building; Pieter's company later rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.  
-**Reason:** The spaced chronology is truer to the source ecology and gives the transition from hacker belonging to enterprise room to develop. It preserves peer competence and prevents Pieter from absorbing the entire early Web into his biography.  
+**Status:** ACCEPTED STRUCTURAL DIRECTION
+**Decision:** Pieter begins working for the predecessor company in 1997 and already has that job during HIP'97, but has no plan for a company of his own. Administrative delay prompts him to create a one-person software/CMS company in 1998. When the predecessor fails in 1999, that company becomes the continuity vehicle and friends and former colleagues join as co-owners. Long-time hacker friends independently operate secure hosting in an old bank building; Pieter's company later rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.
+**Reason:** The spaced chronology is truer to the source ecology and gives the transition from hacker belonging to enterprise room to develop. It preserves peer competence and prevents Pieter from absorbing the entire early Web into his biography.
 **Consequences:** HIP'97 remains entrepreneurially innocent despite Pieter's existing day job. The 1998 one-person year becomes a solitary bridge; the shared company begins only after the 1999 failure. The hosting friends require independent biographies. The dot-com insight may arise from proximity, but the later private bet remains Pieter's fictional choice.
 
 ### 2026-08-03 — Book I may use lived source material only through a fiction firewall
 
-**Status:** ACCEPTED PROCESS DECISION  
-**Decision:** Preserve experiential, technical, and emotional truth while changing or redistributing names, companies, products, geography, chronology, ownership, legal facts, and moral choices. Track material as personal source, friend source, composite, or fictional divergence in `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`.  
-**Reason:** The source material gives Book I the texture needed for full length, but a one-to-one transplant would identify the author and real friends and could falsely attribute Pieter's flaws to them.  
+**Status:** ACCEPTED PROCESS DECISION
+**Decision:** Preserve experiential, technical, and emotional truth while changing or redistributing names, companies, products, geography, chronology, ownership, legal facts, and moral choices. Track material as personal source, friend source, composite, or fictional divergence in `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`.
+**Reason:** The source material gives Book I the texture needed for full length, but a one-to-one transplant would identify the author and real friends and could falsely attribute Pieter's flaws to them.
 **Consequences:** No real person maps cleanly to one fictional character. Pieter's manipulation, withdrawal, concentration of power, and responsibility for collapse remain invented. Source-derived scenes must pass a publication-firewall check before drafting.
 
 ### 2026-08-03 — The post-2004 platform and investor arc remains chronologically separate
 
-**Status:** ACCEPTED CHRONOLOGY CORRECTION  
-**Decision:** The nontechnical website-builder, BV conversion, dynamic-share proposal, investor-funded hardware detour, court settlement, lawyer dispute, and closed-platform lesson occur after the dot-com crash, around 2004 or later. They do not finance or motivate Pieter's first market success.  
-**Reason:** Moving this real source arc before 2001 would be anachronistic. Its thematic value is stronger as a later lesson about closure, responsibility, legal form, and institutional trust.  
+**Status:** ACCEPTED CHRONOLOGY CORRECTION
+**Decision:** The nontechnical website-builder, BV conversion, dynamic-share proposal, investor-funded hardware detour, court settlement, lawyer dispute, and closed-platform lesson occur after the dot-com crash, around 2004 or later. They do not finance or motivate Pieter's first market success.
+**Reason:** Moving this real source arc before 2001 would be anachronistic. Its thematic value is stronger as a later lesson about closure, responsibility, legal form, and institutional trust.
 **Consequences:** The early company corridor and dot-com capital need their own plausible timeline. The later platform arc may be compressed if it unbalances Book I.
 
 ### 2026-08-03 — Pieter accepts partial social outsiderness but keeps building access
 
-**Status:** PROVISIONAL CHARACTER DIRECTION  
-**Decision:** After losing equality in the first company, experiencing Renske's departure, and failing to recreate peers through a communications company, Pieter comes to believe he will never fully inhabit the tacit emotional network of ordinary society. He accepts this without bitterness and redirects the desire toward making mutual understanding easier for others.  
-**Reason:** This gives his technology a humane autobiographical motive while preserving the tragedy: a reasonable accessibility project grows until representation acquires authority.  
+**Status:** PROVISIONAL CHARACTER DIRECTION
+**Decision:** After losing equality in the first company, experiencing Renske's departure, and failing to recreate peers through a communications company, Pieter comes to believe he will never fully inhabit the tacit emotional network of ordinary society. He accepts this without bitterness and redirects the desire toward making mutual understanding easier for others.
+**Reason:** This gives his technology a humane autobiographical motive while preserving the tragedy: a reasonable accessibility project grows until representation acquires authority.
 **Consequences:** Renske's departure must belong to her independent life. The communications-company cast must not become a support team. The novel should not certify Pieter's belief that full belonging was impossible.
 
 ### 2026-08-03 — Movement I early-community correction
 
-**Status:** PROVISIONAL DIAGNOSTIC DIRECTION  
+**Status:** PROVISIONAL DIAGNOSTIC DIRECTION
 **Decision:** The original student hacker association has no dedicated premises. It exists in
 friends' rooms around shared computers and old text terminals. Expertise is fluid, competitive,
 and demonstrated through action rather than professional labels. A later 1994 high-speed
@@ -656,7 +656,7 @@ interface protects an informal culture.
 
 ### 2026-08-03 — Early hacker ethic is non-destructive competition, not disclosure
 
-**Status:** PROVISIONAL CULTURAL BASELINE  
+**Status:** PROVISIONAL CULTURAL BASELINE
 **Decision:** In Movement I, CERT and administrators are opposition. Pieter and his peers do not
 consider reporting zero-days. Their internal ethic values skill, invisibility, persistence, and
 leaving machines operational; careless damage or bricking a system destroys status. CERN is
@@ -671,7 +671,7 @@ consent and ownership remain outside the frame.
 
 ### 2026-08-03 — Pieter's silence is situational calibration
 
-**Status:** PROVISIONAL CHARACTER RULE  
+**Status:** PROVISIONAL CHARACTER RULE
 **Decision:** Pieter becomes watchful when either the social situation or the people are
 unfamiliar. He observes to model expectations and possible responses. Once he trusts the people
 or the model, he can be active, funny, argumentative, and socially forceful.
@@ -685,7 +685,7 @@ enjoyment visible.
 
 ### 2026-08-03 — Conversation rhythm follows mediation
 
-**Status:** CANON FORMAL GRADIENT  
+**Status:** CANON FORMAL GRADIENT
 **Decision:** Early and ordinary middle-era conversation includes interruption, partial attention,
 misunderstanding, repair, action, and missing context that people must explicitly restore.
 Pieter's speech may become cleaner as he adapts to the music device. Fully connected late-era
@@ -700,7 +700,7 @@ Avoid making every character deliver polished corrective lines.
 
 ### 2026-08-03 — Canterbury retained through family transition
 
-**Status:** PROVISIONAL SCENE DECISION  
+**Status:** PROVISIONAL SCENE DECISION
 **Decision:** Keep Canterbury in Movement I. Open it as the final family holiday: Pieter, Anke,
 and their parents still share one route and roof for a week, but the siblings' independent lives
 are already beginning.
@@ -715,7 +715,7 @@ before considering removal.
 
 ### 2026-08-03 — HIP material culture remains improvised and paper-based
 
-**Status:** PROVISIONAL SCENE BASELINE  
+**Status:** PROVISIONAL SCENE BASELINE
 **Decision:** Remove official participant badges and ordinary digital-camera use from the HIP'97 prose. Keep printers for practical paper outputs such as site maps, schedules, volunteer sheets, corrections, and possible receipts. Renske writes her telephone number on an outdated site map.
 
 **Reason:** Badge infrastructure imported corporate-conference culture, while digital photographs were presented as more ordinary than they would have felt in the author's circle. Historical possibility alone is not sufficient reason to place a gadget in the scene.
@@ -724,7 +724,7 @@ before considering removal.
 
 ### 2026-08-03 — Peg-dhcp ends with the temporary network
 
-**Status:** PROVISIONAL SCENE DECISION  
+**Status:** PROVISIONAL SCENE DECISION
 **Decision:** At HIP teardown, nobody counts, sorts, or saves the clothes-pegs for a future camp. They disappear into cables, pockets, grass, miscellaneous boxes, or rubbish and return to being ordinary painted wood.
 
 **Reason:** The pegs were cheap and the next camp was expected to be years away. Treating them as inventoried infrastructure was historically and culturally false.
@@ -733,7 +733,7 @@ before considering removal.
 
 ### 2026-08-03 — Early-era compression rule applies to narration
 
-**Status:** CANON FORMAL GRADIENT  
+**Status:** CANON FORMAL GRADIENT
 **Decision:** The anti-compression rule applies to narration as well as dialogue. Early prose may be concise, but it must retain the temporal, comparative, causal, and social links a reader needs.
 
 **Reason:** Elliptical lines such as “Koen looked older than he had on Thursdays” accidentally mimic the shared-context efficiency reserved for the connected era.
@@ -742,7 +742,7 @@ before considering removal.
 
 ### 2026-08-03 — Ananke handle remains a quiet long-range echo
 
-**Status:** PROVISIONAL MOTIF DECISION  
+**Status:** PROVISIONAL MOTIF DECISION
 **Decision:** Keep Ananke as an ordinary Underworld player handle in 1991. Do not explain the echo when the later entity receives the name unless the act of choosing it requires a brief recognition.
 
 **Reason:** The name's first appearance in Pieter's created text world is a useful long-range recurrence, but explicit explanation would reduce it to a planted clue.
@@ -752,79 +752,79 @@ before considering removal.
 
 ### 2026-08-04 — Movement II source-rich diagnostic pass
 
-**Status:** AUTHOR-APPROVED DIAGNOSTIC METHOD  
-**Decision:** Draft Movement II using source chronology, roles, geography, amounts, technical details, and previously withheld material directly where useful. Suspend the publication firewall until the movement works. All active first-company participants are co-owners; Renske remains outside the company; the real Enschede disaster is used; Pieter retains roughly fl. 32,000 from the fl. 96,000 architecture payment; the first market instrument is provisionally invented; unequal optionality is a major company fracture; the movement ends at an explicit financial-wizard profile.  
-**Reason:** Premature fictionalization would weaken the lived causal and emotional sequence before its strongest form is known.  
+**Status:** AUTHOR-APPROVED DIAGNOSTIC METHOD
+**Decision:** Draft Movement II using source chronology, roles, geography, amounts, technical details, and previously withheld material directly where useful. Suspend the publication firewall until the movement works. All active first-company participants are co-owners; Renske remains outside the company; the real Enschede disaster is used; Pieter retains roughly fl. 32,000 from the fl. 96,000 architecture payment; the first market instrument is provisionally invented; unequal optionality is a major company fracture; the movement ends at an explicit financial-wizard profile.
+**Reason:** Premature fictionalization would weaken the lived causal and emotional sequence before its strongest form is known.
 **Consequences:** Treat the first Movement II draft as private diagnostic prose. Reintroduce the firewall through a dedicated later pass that changes identifying names, institutions, chronology, geography, formal roles, and ownership of incidents while preserving the discovered story.
 
 ### 2026-08-04 — Preserve experience, remove adjudication
 
-**Status:** CANON FORMAL REVISION PRINCIPLE  
-**Decision:** Revision must preserve lived, material and temporal experience while removing narration or structure that selects, explains or certifies what the experience means. Interpretive closure may not be transferred into a symbolic final object, gesture, authoritative character or strategic juxtaposition. HIP has protected duration: ordinary work, recurrence and simultaneity remain when they create habitation and independent social presence. A later construction-as-knowing recursion remains latent until it has causal and ethical force and must support tacit knowledge, discovery, accident and projection without certifying one account.  
-**Reason:** Concision can destroy the conditions from which meaning emerges, while explanatory prose and overdetermined structure can collapse the reader's act of interpretation. HIP must be experienced as a temporary world, not reduced to evidence for a thesis.  
+**Status:** CANON FORMAL REVISION PRINCIPLE
+**Decision:** Revision must preserve lived, material and temporal experience while removing narration or structure that selects, explains or certifies what the experience means. Interpretive closure may not be transferred into a symbolic final object, gesture, authoritative character or strategic juxtaposition. HIP has protected duration: ordinary work, recurrence and simultaneity remain when they create habitation and independent social presence. A later construction-as-knowing recursion remains latent until it has causal and ethical force and must support tacit knowledge, discovery, accident and projection without certifying one account.
+**Reason:** Concision can destroy the conditions from which meaning emerges, while explanatory prose and overdetermined structure can collapse the reader's act of interpretation. HIP must be experienced as a temporary world, not reduced to evidence for a thesis.
 **Consequences:** Read `drafting/BOOK-REVISION-PRINCIPLES.md` before revision. Remove adjudication before compressing duration. Do not use the later recursive wager to explain HIP retrospectively.
 
 
 
 ### 2026-08-04 — Movement II selective revision hierarchy
 
-**Status:** ACCEPTED REVISION DIRECTION  
-**Decision:** Preserve Movement II's structure and financial duration. Compress the Raster/CMS and PDF explanations once their dramatic function is clear, but retain and clarify the put-warrant mechanics for non-specialist readers. Pieter closes the position before 11 September 2001. Renske's objection concerns a shared future altered without discussion, not legal ownership of the reserve.  
-**Reason:** The technical corridors are currently longer than their scene function requires, while the financial mechanism must be understood for the moral fracture to work. Separating the gain from 9/11 removes an unnecessary emotional barrier.  
+**Status:** ACCEPTED REVISION DIRECTION
+**Decision:** Preserve Movement II's structure and financial duration. Compress the Raster/CMS and PDF explanations once their dramatic function is clear, but retain and clarify the put-warrant mechanics for non-specialist readers. Pieter closes the position before 11 September 2001. Renske's objection concerns a shared future altered without discussion, not legal ownership of the reserve.
+**Reason:** The technical corridors are currently longer than their scene function requires, while the financial mechanism must be understood for the moral fracture to work. Separating the gain from 9/11 removes an unnecessary emotional barrier.
 **Consequences:** The next test pass is selective, not a rebuild. Research must establish a plausible Dutch retail put warrant, but the prose should explain maximum loss, leverage, expiry, timing, and imperfect exit in ordinary language.
 
 ### 2026-08-04 — Netvorm continuity uses multi-tenancy and temporary module rights
 
-**Status:** ACCEPTED SOURCE-RICH DIAGNOSTIC DIRECTION  
-**Decision:** Remove the invented licence server. Netvorm's multi-tenant system continues running temporarily after bankruptcy. Raster remains open source; proprietary editorial modules remain with the estate. Customers pay the caretaker for continued use, allowing those modules to be installed for them on a replacement server while Pieter's new company gradually replaces them.  
-**Reason:** The real structure is dramatically stronger and less binary. It separates code, service, ownership, permission, value, and responsibility without requiring a full product reconstruction.  
+**Status:** ACCEPTED SOURCE-RICH DIAGNOSTIC DIRECTION
+**Decision:** Remove the invented licence server. Netvorm's multi-tenant system continues running temporarily after bankruptcy. Raster remains open source; proprietary editorial modules remain with the estate. Customers pay the caretaker for continued use, allowing those modules to be installed for them on a replacement server while Pieter's new company gradually replaces them.
+**Reason:** The real structure is dramatically stronger and less binary. It separates code, service, ownership, permission, value, and responsibility without requiring a full product reconstruction.
 **Consequences:** Compress the implementation into one or two concrete customer problems. Publication-firewall review later changes any identifying combination of terminology, chronology, customer, module, or legal detail.
 
 ### 2026-08-04 — Pieter understands sentences before consequences
 
-**Status:** ACCEPTED NARRATIVE-VOICE RULE  
-**Decision:** Use “I understood each sentence and had never lived inside their consequences” as a limit on retrospective Pieter. He may be exact about mechanisms, chronology, and wording without supplying the final moral diagnosis of his own failures.  
-**Reason:** Perfect ethical self-analysis makes him too easy to forgive and lets narration perform the reader's criticism.  
+**Status:** ACCEPTED NARRATIVE-VOICE RULE
+**Decision:** Use “I understood each sentence and had never lived inside their consequences” as a limit on retrospective Pieter. He may be exact about mechanisms, chronology, and wording without supplying the final moral diagnosis of his own failures.
+**Reason:** Perfect ethical self-analysis makes him too easy to forgive and lets narration perform the reader's criticism.
 **Consequences:** Remove polished apologies, routine “I understood that” adjudication, and narration that certifies one character's interpretation. Retrospective Pieter knows more than scene-Pieter but not everything the novel knows.
 
 ### 2026-08-04 — Supporting characters have variable psychology and off-page causality
 
-**Status:** ACCEPTED CHARACTER RULE  
-**Decision:** Do not assign social translation, economic realism, architectural challenge, humour, and ethical consequence as stable departments across Bram, Niels, Sander, Koen, and Renske. Competencies overlap; mood and perception change; lives outside Pieter's scenes affect behaviour.  
-**Reason:** Real people are messier than thematic functions. The book can remain Pieter-centred while allowing other lives to continue beyond his attention.  
+**Status:** ACCEPTED CHARACTER RULE
+**Decision:** Do not assign social translation, economic realism, architectural challenge, humour, and ethical consequence as stable departments across Bram, Niels, Sander, Koen, and Renske. Competencies overlap; mood and perception change; lives outside Pieter's scenes affect behaviour.
+**Reason:** Real people are messier than thematic functions. The book can remain Pieter-centred while allowing other lives to continue beyond his attention.
 **Consequences:** Let characters be perceptive and obtuse at different times, be wrong inside their usual competence, conflict with one another, arrive changed by off-page events, and act without teaching Pieter a lesson.
 
 ### 2026-08-04 — Pieter's long arc passes through cynicism
 
-**Status:** ACCEPTED PROVISIONAL CHARACTER ARC  
-**Decision:** Develop Pieter through optimism → prolonged partial success → cynicism → post-cynic constructive action. Book I shows youthful optimism, rebel confidence, builder authority, and the growth of cynicism. Later books develop a post-cynic perception in which foolish action does not define a foolish person and examples often change more than negative feedback.  
-**Reason:** Pieter currently changes too little between seventeen and his mid-thirties. Partial successes that neither transform the world nor justify giving up provide a stronger source for his dry humour and later development than generic patience.  
+**Status:** ACCEPTED PROVISIONAL CHARACTER ARC
+**Decision:** Develop Pieter through optimism → prolonged partial success → cynicism → post-cynic constructive action. Book I shows youthful optimism, rebel confidence, builder authority, and the growth of cynicism. Later books develop a post-cynic perception in which foolish action does not define a foolish person and examples often change more than negative feedback.
+**Reason:** Pieter currently changes too little between seventeen and his mid-thirties. Partial successes that neither transform the world nor justify giving up provide a stronger source for his dry humour and later development than generic patience.
 **Consequences:** Change humour, argument style, risk tolerance, authority, and response to people across eras. Post-cynicism is a broader change in perception, not merely an influence technique or return to innocence.
 
 ### 2026-08-04 — The noosphere is underlying but not complete
 
-**Status:** ACCEPTED DEEP AUTHOR MODEL / HIDDEN UNTIL LATE BOOK III  
-**Decision:** The noosphere has no intrinsic physical time but is not a timelessly complete inventory of all future meaning. Temporal beings may create genuinely new concepts, distinctions, commitments, and forms of agency, which then become new noospheric structure and alter attractors.  
-**Reason:** This restores meaningful human freedom without reducing the noosphere to a secondary physical product. It also distinguishes an attractor from destiny.  
+**Status:** ACCEPTED DEEP AUTHOR MODEL / HIDDEN UNTIL LATE BOOK III
+**Decision:** The noosphere has no intrinsic physical time but is not a timelessly complete inventory of all future meaning. Temporal beings may create genuinely new concepts, distinctions, commitments, and forms of agency, which then become new noospheric structure and alter attractors.
+**Reason:** This restores meaningful human freedom without reducing the noosphere to a secondary physical product. It also distinguishes an attractor from destiny.
 **Consequences:** A model can map all presently represented possibilities and still fail to exhaust the future. Genuine novelty is not a convenient low-probability exception and requires participation or irreversible commitment. Avoid a Foundation-like complete history science broken by one exceptional person.
 
 ### 2026-08-04 — Book III ends before the reader-dependent outcome
 
-**Status:** ACCEPTED ENDING DECISION  
-**Decision:** Keep genuine novelty hidden while Book III leans into cosmic inevitability. Very late, Pieter recognizes only the possibility that a model cannot contain the meaning of a concept that does not yet exist. His final book/spell is performative, arranging conditions in which readers may create something he cannot formulate. The trilogy ends before confirming whether this happens.  
-**Reason:** The unresolved reader participation is the point, not a missing denouement. Confirming success would turn the new possibility back into a predetermined event contained by the book.  
+**Status:** ACCEPTED ENDING DECISION
+**Decision:** Keep genuine novelty hidden while Book III leans into cosmic inevitability. Very late, Pieter recognizes only the possibility that a model cannot contain the meaning of a concept that does not yet exist. His final book/spell is performative, arranging conditions in which readers may create something he cannot formulate. The trilogy ends before confirming whether this happens.
+**Reason:** The unresolved reader participation is the point, not a missing denouement. Confirming success would turn the new possibility back into a predetermined event contained by the book.
 **Consequences:** Resolve Pieter's act, sacrifice, destroyed method, and surrender of control. Do not show a future retrospective, transformed intelligence, or proof that a new idea entered the noosphere. Any autonomous-production reveal must occur before the final unresolved stop.
 
 ### 2026-08-04 — Provisional book-title progression
 
-**Status:** PROVISIONAL TITLE DECISION  
-**Decision:** Prefer **Emergence**, **Agency**, and **Chrysalis** as the three book titles.  
-**Reason:** The sequence tracks patterns coming into being, the struggle over who or what acts through them, and an unresolved transformation whose result the trilogy cannot certify.  
+**Status:** PROVISIONAL TITLE DECISION
+**Decision:** Prefer **Emergence**, **Agency**, and **Chrysalis** as the three book titles.
+**Reason:** The sequence tracks patterns coming into being, the struggle over who or what acts through them, and an unresolved transformation whose result the trilogy cannot certify.
 **Consequences:** Keep functional descriptors in planning files where useful, but use the provisional titles in current structural summaries.
 
 ### 2026-08-04 — Real relational-ontology paper retained by Moth
 
-**Status:** CANON ARCHIVE ARTIFACT  
+**Status:** CANON ARCHIVE ARTIFACT
 **Decision:** Place Madhu Prabakaran's real 2025 preprint *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* (SSRN 5293203; DOI `10.2139/ssrn.5293203`) in Moth's archive. Janus ingested it, classified it as speculative metaphysics, found no operational value, placed its forecast value below the retention threshold, and discarded it. Moth kept it.
 
 **Reason:** The paper genuinely predates the model cutoff and approaches the trilogy's relational ontology closely enough that an attentive reader can find it online and wonder whether the coincidence is influence, prophecy, retrospective pattern-making, or an elaborate joke. A real near-miss is stranger and more persuasive than a fictional paper written to fit.
@@ -833,7 +833,7 @@ before considering removal.
 
 ### 2026-08-04 — Do not explain what the prose has just shown
 
-**Status:** ACCEPTED REVISION RULE  
+**Status:** ACCEPTED REVISION RULE
 **Decision:** Add **do not explain what you have just shown** as the operational sentence-level form of interpretive openness.
 
 **Reason:** Explanatory restatement removes the reader's act of interpretation even when the preceding experience is strong. The explicit flock labels in the Berlin opening are a clear example: coordinated collective movement is already present in the action.
@@ -842,28 +842,112 @@ before considering removal.
 
 ### 2026-08-05 — 9/11 is the second world ending
 
-**Status:** CANON; SUPERSEDES THE 2026-08-01 COMBINED-ENDING DECISION  
-**Decision:** The dot-com crash is not itself a world ending. It ends the unbounded optimism of the early Internet and Web. The destruction of the World Trade Center on 11 September 2001 is the second world ending because it changes the range of politically imaginable futures after 1989. Pieter closes his market position before the attacks and has no causal, prophetic, or financial relation to them.  
-**Reason:** Markets crash and the Internet survives. The attacks instead produce an immediate sense that the post-Cold-War world has changed category, while keeping public tragedy independent of Pieter's plot.  
+**Status:** CANON; SUPERSEDES THE 2026-08-01 COMBINED-ENDING DECISION
+**Decision:** The dot-com crash is not itself a world ending. It ends the unbounded optimism of the early Internet and Web. The destruction of the World Trade Center on 11 September 2001 is the second world ending because it changes the range of politically imaginable futures after 1989. Pieter closes his market position before the attacks and has no causal, prophetic, or financial relation to them.
+**Reason:** Markets crash and the Internet survives. The attacks instead produce an immediate sense that the post-Cold-War world has changed category, while keeping public tragedy independent of Pieter's plot.
 **Consequences:** Revise Movement II so the crash remains a material business and cultural collapse, while 9/11 carries the larger historical rupture. Do not label either event in scene-level prose. Author-side, the attacks may later be read as dark spellwork through recognition, repetition, fear, retaliation, and irreversible institutional action, without supernatural causation.
 
 ### 2026-08-05 — Movement II may end on an immediate-documentary 9/11 scene
 
-**Status:** PROVISIONAL FORM DECISION  
-**Decision:** Test 9/11 as the ending of Movement II. Begin with a friend's call — “Turn on the television. Now.” — and render Pieter's living-room/office experience through immediate observation, channel changes, incomplete broadcasts, telephone silence, and IRC fragments. The form may briefly shift toward live documentary rather than retrospective explanation.  
-**Reason:** This creates a counterpoint to Movement I ending in HIP's temporary optimism and gives the historical rupture weight without recruiting it into Pieter's financial drama.  
+**Status:** PROVISIONAL FORM DECISION
+**Decision:** Test 9/11 as the ending of Movement II. Begin with a friend's call — “Turn on the television. Now.” — and render Pieter's living-room/office experience through immediate observation, channel changes, incomplete broadcasts, telephone silence, and IRC fragments. The form may briefly shift toward live documentary rather than retrospective explanation.
+**Reason:** This creates a counterpoint to Movement I ending in HIP's temporary optimism and gives the historical rupture weight without recruiting it into Pieter's financial drama.
 **Consequences:** The Movement II refactor must solve the placement of the financial-wizard profile, which currently follows 9/11. The scene should not enumerate Afghanistan, Iraq, surveillance, or later consequences; those enter later as lived history.
 
 ### 2026-08-05 — Amsterdam Centraal ends denial rather than beginning Janus
 
-**Status:** CANON STRUCTURAL DECISION  
-**Decision:** Amsterdam Centraal is not the first Janus hint or the start of Pieter's investigation. He has encountered, investigated, or resisted Janus intermittently for years. Centraal is the first operational manifestation that no longer permits coincidence, archival selection, ordinary conspiracy, or self-fulfilment to remain sufficient explanations.  
-**Reason:** Book II needs a mystery distributed across years rather than a shallow investigation beginning in 2048. Book I still needs to fulfil the opening confession.  
+**Status:** CANON STRUCTURAL DECISION
+**Decision:** Amsterdam Centraal is not the first Janus hint or the start of Pieter's investigation. He has encountered, investigated, or resisted Janus intermittently for years. Centraal is the first operational manifestation that no longer permits coincidence, archival selection, ordinary conspiracy, or self-fulfilment to remain sufficient explanations.
+**Reason:** Book II needs a mystery distributed across years rather than a shallow investigation beginning in 2048. Book I still needs to fulfil the opening confession.
 **Consequences:** Book I ends with responsibility before complete causation: Pieter knows his technology is materially involved. Book II begins after Centraal as a cold case becoming an active crisis, braiding the 2048 present with earlier investigations, forecasts, Prague, Moth's archive, and failed explanations.
 
 ### 2026-08-05 — Movement III accepted working version
 
-**Status:** ACCEPTED DIAGNOSTIC ARTIFACT  
-**Decision:** Treat `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md` as the current approved working Movement III. Preserve the committed fantasy register of the Neer LARP scene, the Vitrine reliability corridor, Renske's unresolved departure, Sidetone's ambient authority, the repaired institute, and the narrow neural threshold.  
-**Reason:** The movement now retains deliberate architecture while allowing repairs to remain visible and varied.  
+**Status:** ACCEPTED DIAGNOSTIC ARTIFACT
+**Decision:** Treat `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md` as the current approved working Movement III. Preserve the committed fantasy register of the Neer LARP scene, the Vitrine reliability corridor, Renske's unresolved departure, Sidetone's ambient authority, the repaired institute, and the narrow neural threshold.
+**Reason:** The movement now retains deliberate architecture while allowing repairs to remain visible and varied.
 **Consequences:** In “The review,” end on the compensation-script argument and omit the motorway paragraph. Do not reopen broad Movement III revision until the full Book I pass unless a specific problem is identified.
+
+## 2026-08-05 — Trilogy-first completion and delayed finalization
+
+**Status:** AUTHOR-APPROVED WORKFLOW DECISION
+**Decision:** Complete first versions of all three books before publishing any part of the trilogy. Book-level approvals remain provisional enough that later books may reshape earlier chronology, motifs, viewpoint, genre pressure, and cosmological implications. Reserve the strongest structural and kintsugi review until the complete trilogy exists.
+**Reason:** The trilogy is one evolving form. Publishing Book I first would harden choices before Books II and III reveal their full consequences.
+**Consequences:** Do not treat a polished movement or Book One draft as immutable. Perform a coordinated review after each book's first version, then a trilogy-wide structural, viewpoint, temporal-form, title, uniform-polish, and kintsugi pass after all three first versions exist.
+
+### 2026-08-05 — Prose remains malleable and collaboration remains visible
+
+**Status:** AUTHORSHIP AND REVISION PRINCIPLE
+**Decision:** Treat prose as clay rather than marble. Existing text earns authority through what it accomplishes, not through the labour already invested in it. Do not rewrite successful AI-assisted prose merely to simulate solitary authorship or erase evidence of the actual process.
+**Reason:** Rewriting for concealment would be less honest than preserving collaboration. Revision remains necessary when prose is weak, false, overdesigned, tonally wrong, or no longer serves the whole.
+**Consequences:** Revise for the work, not for appearances. Preserve version history and provenance privately. Establish deliberate firing points so malleability does not become endless indecision.
+
+### 2026-08-05 — Ensemble acknowledgement and consent safeguard
+
+**Status:** PUBLICATION DECISION
+**Decision:** Add a brief acknowledgement or epigraph thanking the creative ensemble and lightly but clearly disclosing ChatGPT's participation. Frame the credited author as author-director without assigning individual sentences, ideas, scenes, or discoveries to contributors.
+**Reason:** Distributed and partly unknowable authorship belongs to the trilogy's design, but disclosure must remain truthful.
+**Consequences:** Any human collaborator whose contribution would ordinarily merit credit must explicitly choose named credit, anonymous credit, collective credit, or no credit. Silence is not consent. Preserve a private provenance record sufficient to honour later requests or resolve disputes.
+
+### 2026-08-05 — Book One title and uniform-polish audits
+
+**Status:** REQUIRED PRE-FINALIZATION PASSES
+**Decision:** Before Book One is finalized, review every chapter title as a sequence and audit the manuscript for uniform polish.
+**Reason:** Strong recurring techniques have begun to become predictable: exact dry corrections distributed across the cast, compressed conceptual openings, aphoristic afterthoughts, and resonant-object endings. The problem is not derivative voice but too much assistance from every character and chapter.
+**Consequences:** Preserve the strongest instances. Let some characters explain badly, repeat themselves, make an unfunny joke, abandon a sentence, remain silent, care about another problem, or arrive at understanding late. Vary chapter entrances and allow some endings to stop inside work, noise, interruption, or unresolved conversation. Review titles for framing, expectation, ambiguity, symbolic weight, and consistency without making them mechanically uniform.
+
+### 2026-08-05 — Protected viewpoint asymmetry
+
+**Status:** ACCEPTED ARTISTIC CHOICE
+**Decision:** Pieter's first-person narration may possess unusual authority about the lived phenomenology of his own perception. It does not possess final authority over social meaning, ethical interpretation, effects on others, or the adequacy of his technological remedy. Other viewpoints reveal experiences and costs unavailable to him without becoming the hidden correct diagnosis.
+**Reason:** Pieter is partly autobiographical. The trilogy can use genuine inside knowledge without converting one perspective into the truth against which all others are measured.
+**Consequences:** Review the distribution of epistemic authority after each book's first version and again after the full trilogy. Preserve the asymmetry: Pieter knows the inside texture better than others can; other people know what living beside him costs in ways he cannot; no viewpoint owns the complete picture.
+
+### 2026-08-05 — Time is local and relational in form
+
+**Status:** ACCEPTED FORMAL AND AUTHOR-MODEL DIRECTION
+**Decision:** Treat time as local and relational rather than merely illusory. The undated Neer Camp heading is deliberate. The 9/11 present-tense ending creates a formal obligation for later disturbances of tense, date, sequence, archive, repetition, and machine-local time to establish a family of methods.
+**Reason:** The noosphere is organized by semantic nearness rather than physical chronology, while characters, machines, archives, rituals, and narrators inhabit real but partly incommensurable times.
+**Consequences:** Do not explain the missing date prematurely. One anomaly can look like error; later related anomalies should make it retrospectively legible without becoming a formal checklist.
+
+### 2026-08-05 — Genre escalation is epistemic
+
+**Status:** ACCEPTED TRILOGY ARCHITECTURE
+**Decision:** Book I is a coming-of-age or bildungsroman, Book II a mystery with strong conspiracy form, and Book III cosmic horror and future-humanity science fiction. Each genre embodies a different assumption about access to meaning and then places that assumption under pressure.
+**Reason:** Bildungsroman expects experience to form understanding; mystery expects a recoverable pattern; cosmic horror confronts a pattern whose scale may make understanding unsafe or insufficient.
+**Consequences:** Honour enough of each genre's contract to remain satisfying. Book II must provide real discoveries and a fair apparent solution even while preserving residue. Book III's horror is not nihilistic absence of meaning but excessive convergence of meaning. Avoid making the three books mechanically symmetrical demonstrations of one thesis.
+
+### 2026-08-05 — Premature ontological collapse
+
+**Status:** ACCEPTED WORKING TERM FOR THE CIVILIZATIONAL DANGER
+**Decision:** Use **premature ontological collapse** for the direction in which shared ontology and mediation become so effective that individual differentiation, unfinished identity, and category-breaking novelty recede. It is not exactly a hive mind and does not require malicious coercion.
+**Reason:** The horror is excessive convergence: meaning becomes too unified, legible, anticipatory, and frictionless for distinct perspectives to remain generative.
+**Consequences:** Preserve the future's genuine benefits: communication, continuity, coordination, safety, relief from misunderstanding, and political responsiveness. Show loss through lived situations rather than abstract diagnosis. Keep `premature semantic collapse` for the smaller process by which an unfinished thought is interpreted too early; ontological collapse is its civilization-scale direction.
+
+### 2026-08-05 — Atemporal possibility and black-swan reachability
+
+**Status:** DEEP AUTHOR MODEL; SUPERSEDES `The noosphere is underlying but not complete` OF 2026-08-04
+**Decision:** All possible futures exist atemporally in the noosphere, but beings inside time can perceive only futures still reachable from their current historical position. What appears to be a genuinely new future may therefore be newly visible or reachable from within time while not being newly created from the noosphere's perspective. Exceptional black-swan events can alter this reachability.
+**Reason:** The apparent paradox arises from imposing causal language such as `already`, `new`, and `created` on an atemporal substrate.
+**Consequences:** Do not treat the black swan as a low-probability variable already visible to the model. It changes the topology of reachable possibility. Keep noospheric collapse partly unresolved in the published trilogy; maintain a consistent private model while allowing characters only incomplete and competing accounts. Use quantum collapse as an in-world analogy, not proof from established physics.
+
+### 2026-08-05 — Pieter's sacrifice is semantic disappearance, not literal death
+
+**Status:** ACCEPTED ENDING DIRECTION
+**Decision:** Pieter does not die as the sacrificial resolution. His cost is closer to ego death, loss of continuity, and disappearance from the shared addressable semantic layer maintained by the memory system.
+**Reason:** Literal death would be too neat and conventionally tragic. The more relevant sacrifice is identity, recognition, authorship, predictability, and the ability to be carried forward in shared memory.
+**Consequences:** The reader should know what Pieter deliberately gives up while the ultimate noospheric effect remains unknown. Clarify later how much physical and local social presence remains. Do not accidentally define disappearance so absolutely that it becomes metaphysical annihilation.
+
+### 2026-08-05 — The book is the concrete black-swan attempt
+
+**Status:** ACCEPTED METAFICTIONAL ENDING PRINCIPLE
+**Decision:** The concrete event intended to change the reachable future is the book itself. Pieter makes *Collapse* a cultural artefact that is simultaneously widely reproducible and resistant to authoritative interpretation. The plot escapes the closed fictional system by making actual readers' interpretation, disagreement, memory, criticism, adaptation, and transmission part of the attempted intervention.
+**Reason:** The text is not merely a record of the spell; it is one of its operative forms. Readers outside the modeled cutoff may instantiate relations the internal model cannot settle.
+**Consequences:** The book is initially obscure, criticized, and only later recovered in 2048. Neither fictional recovery nor real publication proves success. The spell matters only if people actually discuss, doubt, transform, or transmit it, and even cultural success may turn it into doctrine, branding, propaganda, or training data. Do not flatter the reader, announce that they completed the spell, or certify that the artefact escaped Janus. Establish only uncontrolled uptake as a real possibility.
+
+### 2026-08-05 — Author-wizard stance and anti-authoritarian limit
+
+**Status:** AUTHORIAL DESIGN PRINCIPLE
+**Decision:** The wizard motif knowingly extends beyond Pieter. The author-director is consciously attempting cultural magic in the sense that a story can alter what people recognize, imagine, discuss, and do. The ethical limit is anti-authoritarian: the work may introduce a possibility but may not claim the right to select the reader's interpretation or guarantee the cultural result.
+**Reason:** Ambition without this limit would reproduce the premature collapse the trilogy opposes. Irony, doubt, criticism, obscurity, and the possibility of failure are safeguards rather than defects.
+**Consequences:** A pseudonym may serve both the formal removal of an authoritative centre and ordinary personal shelter. Do not convert that shelter into a heroic sacrifice myth. The author remains responsible for the work while declining to dictate what it becomes.

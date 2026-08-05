@@ -53,3 +53,19 @@ The final meanings create the useful contradiction:
 The progression is intentionally not a simple ascent. Book I shows patterns, communities, companies, and eventually technologies emerging from local action. Book II asks who or what possesses agency inside those patterns. Book III uses **Chrysalis** for an unresolved transformation: humanity may be entering another form, but the book ends before it can certify what emerges or whether Pieter's spell changes the process.
 
 Earlier functional labels such as **Creation**, **The Prophecy Conspiracy**, and **Surrender** remain useful internal descriptors but are no longer the preferred book-title set.
+
+## Book One pre-finalization title pass
+
+Before Book One is finalized, review every chapter title in sequence.
+
+Check whether each title:
+
+- frames the chapter without explaining it in advance;
+- creates the intended expectation or productive misdirection;
+- earns any symbolic or thematic weight;
+- is too generic, too polished, too neat, or too explicitly interpretive;
+- works beside neighbouring titles rather than only in isolation;
+- respects the place-and-date practice and its deliberate exceptions;
+- preserves formal effects such as the undated Neer Camp and immediate-documentary rupture.
+
+Do not revise titles piecemeal merely because a local alternative sounds better. The pass is about the title architecture of the whole book.

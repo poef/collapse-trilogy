@@ -104,3 +104,12 @@ The mature layer does not merely explain a person's thought. It can select, prep
 The loss is often invisible because the user sees the excellent final option rather than the alternatives removed upstream.
 
 This is one bridge to the Appocalypse interpretation, but the novel should keep the broader focus on open possibility rather than current product politics.
+
+## Semantic collapse and ontological collapse
+
+Keep two related scales distinct:
+
+- **premature semantic collapse:** an unfinished thought settles too early into a nearby legible interpretation;
+- **premature ontological collapse:** a civilization's shared ontology becomes so effective that unfinished persons, resistant differences, and category-breaking futures lose room to develop.
+
+The second does not require identical opinions or loss of private thought. People may remain recognizably themselves while the systems connecting them continually translate novelty into forms the whole can already use.

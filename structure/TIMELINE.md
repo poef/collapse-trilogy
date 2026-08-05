@@ -146,7 +146,7 @@ Dates remain provisional unless marked canon.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.
 - **CANON:** Before the final spell is complete, a newspaper/trade, legal, or live reveal establishes that an autonomous AI production entity controls the rights and treasury.
 - **CANON:** P has destroyed the administrative keys and made himself unavailable.
-- **CANON:** P then completes the performative book-as-spell; the trilogy ends before a completed film, reader response, new noospheric structure, or outcome can be shown.
+- **CANON:** P then completes the performative book-as-spell; the trilogy ends before a completed film, sufficient reader response, changed reachability, or outcome can be shown.
 
 ## Communication-layer progression
 

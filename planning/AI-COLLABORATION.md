@@ -95,3 +95,36 @@ When developing prophecy, Babel, magic, or the ending:
 - leave some relations unexplained;
 - distinguish author model from what characters can prove;
 - test whether a new explanation reduces productive ambiguity.
+
+## Publication disclosure and ensemble credit
+
+The published trilogy should include a brief acknowledgement or epigraph that:
+
+- thanks the creative ensemble;
+- lightly but clearly states that ChatGPT participated in the creative process;
+- describes the credited author as author-director;
+- does not assign particular sentences, scenes, ideas, jokes, structures, or discoveries to individual contributors;
+- preserves mystery about the exact distribution of authorship without implying solitary creation.
+
+The author-director accepts responsibility for the finished work.
+
+### Human collaborator consent
+
+Any human collaborator whose contribution would ordinarily merit credit must explicitly choose among:
+
+- named credit;
+- anonymous credit;
+- a collective label;
+- no credit.
+
+Do not infer consent from friendship, informal participation, prior sharing, or silence. Preserve a private provenance record and revisit consent before publication.
+
+### Do not rewrite for concealment
+
+Successful AI-assisted prose need not be overwritten to hide the process. Revision should improve the work rather than erase provenance for appearances.
+
+### Author-wizard stance
+
+The project consciously treats cultural artefacts as a kind of magic: stories can change what people recognize, imagine, discuss, repeat, and do. This ambition is constrained by an anti-authoritarian rule. The book may create a possibility but may not claim the right to settle interpretation, guarantee influence, or certify its own success.
+
+A pseudonym may support the work's distributed-authorship design and provide ordinary personal shelter. Do not recast fear or shelter as heroic self-sacrifice.

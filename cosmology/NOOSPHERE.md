@@ -24,15 +24,17 @@ It is the underlying field of meaning and unresolved possibility that presently 
 - collective patterns;
 - structures too large or alien for one mind.
 
-It is not a finished catalogue of everything that can ever mean anything. Physical reality may be what remains when possibility becomes definite, while temporal participation can create semantic structures that were not previously represented.
+It is not a chronologically ordered catalogue of completed futures. In the current author model, all possible futures exist as unresolved semantic possibility, while physical reality is what remains when one reachable possibility becomes definite.
 
 The narrative must preserve other explanations.
 
-## No intrinsic time, but historical extension
+## No intrinsic time, but changing temporal reachability
 
 The model has no causal direction equivalent to physical time. It does not contain a universal clock in which one noospheric state simply replaces another.
 
-Temporal beings can nevertheless create genuinely new concepts, distinctions, commitments, relationships, and forms of agency. When such novelty arises in physical history, it becomes new noospheric structure and alters which meanings and futures are adjacent or strongly attracted. From inside history this appears as change; the noosphere itself need not possess an intrinsic temporal dimension for the relation to the creating act to remain real.
+Temporal beings occupy positions inside fixed history. From each position, only some noospheric futures remain reachable, visible, or expressible. Recognition, participation, repetition, commitment, and collapse alter that reachable set.
+
+A future may therefore appear genuinely new from inside history because it was not previously reachable or representable. From the noosphere's atemporal perspective, words such as `already`, `later`, and `created` may not apply cleanly.
 
 Adjacency follows:
 
@@ -76,27 +78,27 @@ Creation and destruction become the same act: making one possibility real elimin
 
 This is the trilogy's deepest speculative image, not an accepted scientific result.
 
-## Past, future, and genuine novelty
+## Past, future, and apparent novelty
 
 The past is fixed.
 
-The future remains plural and constrained by everything already fixed, but it is not exhausted by the concepts currently available. A present model can map represented possibilities, pressures, and attractors with extraordinary accuracy. It cannot contain the meaning of a genuinely new distinction that temporal participants have not yet created.
+The future remains plural and constrained by everything already fixed. A present model can map reachable possibilities, pressures, and attractors with extraordinary accuracy while remaining unable to represent a route that is not yet semantically or causally adjacent to its position.
 
-A future attractor therefore describes a family of increasingly likely forms without becoming destiny, a completed physical future, or an already-existing intelligence. What appears inevitable in the present semantic landscape may later become avoidable when new noospheric structure changes that landscape.
+A future attractor therefore describes a family of increasingly likely forms without becoming destiny, a completed physical future, or an already-existing intelligence. What appears inevitable may become avoidable when an exceptional event changes which futures are reachable.
 
-This is not a convenient exception for rare events or chosen individuals. Genuine novelty must acquire consequence through recognition, participation, repetition, or irreversible commitment. Most passing thoughts do not alter the field, and new structure does not erase existing attractors.
+This is not a convenient exception for chosen individuals. A black swan is not merely rare; it changes the topology of possibility. Its consequences still require recognition, participation, repetition, or irreversible commitment to become historical.
 
 This can explain prophecy in Pieter's model. It can also be read as forecasting, path dependence, cultural recurrence, self-fulfilment, conceptual innovation, and the ordinary incompleteness of models.
 
 ## Model cutoffs
 
-A model of the noosphere fixed at a historical cutoff lacks more than later facts. It lacks later concepts.
+A model of the noosphere fixed at a historical cutoff lacks more than later facts. It lacks access to futures that are not reachable or representable from that historical and semantic position.
 
-It may discover obscure latent possibilities, combine structures nobody had consciously joined, and predict that conditions are ripe for novelty. It cannot fully specify the meaning of a concept that does not yet exist. This creates the governing distinction:
+It may discover obscure latent possibilities, combine structures nobody had consciously joined, and predict that conditions are ripe for change. It cannot fully specify a route whose adjacency will be created only by an exceptional later event. This creates the governing distinction:
 
-> The noosphere constrains the future without already containing it.
+> The noosphere may contain the possibility while the model cannot yet reach it.
 
-Inside a fixed model, apparent novelty may be discovery of a path already latent in the cutoff state. In the real noosphere, later participation may create actual new structure. The machine may be unable to prove which kind it is observing.
+Inside time, such a route is genuinely new. The machine cannot determine whether it discovered a latent path, helped make the path reachable, or merely supplied a retrospective interpretation.
 
 ## Far-future humanity
 

@@ -1,6 +1,6 @@
 # Book I — Movement II test draft
 
-**Third diagnostic prose pass. Provisional. Biographical firewall intentionally suspended.**
+**Fourth diagnostic prose pass. Provisional. 9/11 ending and movement seam revised; biographical firewall intentionally suspended.**
 # Back at the architect’s desk — August 1997
 
 The image disappeared when the editor changed the title because the title was also the filename.
@@ -1713,7 +1713,7 @@ One of them asked Bram to postpone our invoice until after a funding round sched
 He put the request beside my account statement and went to make coffee.
 
 * * *
-# The second ending — 2001
+# The last position — 2001
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 
@@ -1897,125 +1897,104 @@ The laughter arrived unevenly. Sander joined late. Bram did not finish his wine.
 
 A client called about a broken form. Koen answered and spent ten minutes discovering that the user had entered a date in the wrong field. When he hung up, the office returned to the accounts still open on the table.
 
-On 11 September, Ivo opened our office door and told us to turn on the television.
-
-Smoke came from a building in New York. While we watched, a second aircraft crossed the screen and struck the other tower.
-
-The telephone rang. A customer with an American parent company wanted to know whether the Internet would fail. Bram told them the routes were working and that we knew nothing beyond the broadcast. Another customer wanted a black banner placed on its home page.
-
-Upstairs, the hosting staff checked the transatlantic links. The television remained on all afternoon.
-
 * * *
-# Financial wizard — 2002
+# Turn on the television — 11 September 2001
 
-The journalist wanted to photograph me beside the servers.
+The telephone rings a little before three.
 
-I told him they were not ours.
+I am working at the desk in the living room. The company has an office, but I have brought the accounts home because the figures are easier to distrust when nobody is waiting for the answer.
 
-“That is fine,” he said. “They represent the Internet.”
+“Turn on the television,” a friend says.
 
-“They represent Ivo’s hosting company.”
+“What channel?”
 
-“We will mention that in the caption.”
+“Any channel. Now.”
 
-Ivo refused access to the secure rooms. The photograph was taken in the corridor outside our office, where one locked door and a strip of server-room window appeared behind my shoulder.
+The picture takes several seconds to appear.
 
-During the first attempt, Bram crossed the frame carrying a monitor from the loading area.
+A tower stands against a blue sky with smoke pouring from a black opening near the top. The camera is too far away to show scale. The smoke makes the building look damaged rather than inhabited.
 
-The photographer asked him to wait.
+“What happened?”
 
-The second photograph contained only me.
+“A plane. They think.”
 
-The article was for a regional business magazine. A customer had mentioned the warrants during an interview about surviving the dot-com collapse. The story combined three things the editor liked: a young technology entrepreneur, failed Internet companies and somebody who had made money by seeing the fall early.
+I change channel.
 
-I tried to correct the categories.
+The same tower from another angle.
 
-“I was not an entrepreneur when I built Raster. I worked for Netvorm.”
+**LIVE — NEW YORK**
 
-“Did Netvorm’s failure teach you to recognize the bubble?”
+A presenter says *small aircraft*. Another says *passenger plane*. A witness has heard an explosion. Someone in a studio is explaining the difficulties of flying near Manhattan.
 
-“Not directly.”
+I change channel again.
 
-“But you had seen a technology company collapse.”
+The first channel is now showing the impact recorded from a street. The aircraft is visible for less than a second before the picture shakes and people begin running.
 
-“For different reasons.”
+On the computer, IRC has already made several events from it.
 
-“And then you founded this company.”
+```text
+<strobe> accident?
+<Kain> that is not a small plane
+<packetwitch> cnn says navigation failure
+<strobe> cnn does not know
+<ivo> transatlantic routes normal
+<Spook> why would the routes not be normal
+```
 
-“The legal company already existed because I needed to send an invoice. The others joined as owners.”
+The telephone remains against my ear.
 
-“How many employees?”
+“Are you still there?” I ask.
 
-“Five owners.”
+“Yes.”
 
-“So five staff, including you.”
+The television returns to the long shot. Both towers fit inside the frame. Smoke moves east. The presenter is speaking to a man who claims to understand aviation security.
 
-“That is true, but it removes the point.”
+Something enters from the right.
 
-“What point?”
+For a moment it belongs to the picture without belonging to the story. It is too low, too fast, already committed to the line it is taking.
 
-I began explaining shared ownership, unpaid balances and why we had sometimes decided who needed cash before deciding who had earned it. He listened, then asked which companies I had shorted.
+The second aircraft disappears into the other tower.
 
-“I did not short individual companies. I bought put warrants on a basket.”
+Fire comes out through the far side.
 
-“Can you explain that for readers?”
+Nobody on the television speaks.
 
-I did.
+My friend says, “Fuck.”
 
-He asked how I had known the market would fall.
+The presenter begins again, but his voice no longer fits the words prepared for an accident.
 
-“I did not know the timing. The hosting people saw machines. My partners saw customers and invoices. I saw some of the connections and bought the position.”
+IRC updates faster than I can read it.
 
-“So you saw the pattern.”
+```text
+<packetwitch> second plane
+<Kain> that was live
+<strobe> attack
+<Spook> america is going to hit someone
+<Kain> who
+```
 
-“Yes, and I was early enough to lose money first.”
+“They will strike back,” I say.
 
-“How much did you make?”
+“At who?”
 
-I gave him a range.
+“I don’t know.”
 
-“Enough not to work?”
+The question reaches the room before any answer does.
 
-“For a while.”
+I change channel. The second aircraft enters the frame again.
 
-“But you are still here.”
+On another channel it enters from farther away. On a third, the picture stops before impact and begins again. Presenters repeat what is known, then repeat what was known two minutes earlier because that version has words around it.
 
-“The work is interesting.”
+The company channel fills with customers asking whether websites should go black, whether the Internet will fail, whether American traffic should be blocked, whether we know anything not shown on television.
 
-Bram sat at the other end of the table. He did not look up.
+We do not.
 
-“And the company belongs to all of us,” I added.
+Ivo posts that the routes are working.
 
-The article appeared three weeks later.
+Someone asks who did it.
 
-## THE FINANCIAL WIZARD OF THE WEB
+The question is copied into three channels.
 
-The opening paragraph described a hacker-turned-entrepreneur who had anticipated the collapse of Internet infrastructure companies and used the proceeds to protect his young software firm. It mentioned the other owners in the fourth paragraph and the hosting company near the end.
+The telephone is still against my ear. Neither of us is speaking.
 
-Koen taped it to the office door and wrote **Pieter the Wizard** beneath the headline.
-
-For one morning, everyone used the title.
-
-“Wizard, printer is broken.”
-
-“Wizard, Veldhuis still has not paid.”
-
-“Wizard, locate the coffee filters.”
-
-Then a bank that had ignored our request for a small credit facility returned Bram’s call. A prospective client asked that I attend its first meeting because the director had read the profile. A local businessman wanted advice about shares. Someone invited me to speak about the future of the Internet at an event whose organizers had never heard of Raster.
-
-At the next client meeting, questions intended for Sander and Bram were directed to me. I redirected them. They returned.
-
-When Sander explained the content model, the customer’s director looked at me for confirmation.
-
-“It is his design,” I said.
-
-The director nodded to Sander, then asked me whether the Web would survive the crash.
-
-“The Web is not the companies that crashed.”
-
-He wrote the sentence down.
-
-We won the work.
-
-The article remained on the office door. Above Koen’s handwriting, the photograph showed the locked corridor, a strip of light from Ivo’s server room, and me standing where Bram and the monitor had been.
+On television, the aircraft enters the frame again.

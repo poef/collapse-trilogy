@@ -145,3 +145,15 @@ The mode becomes occult investigation, hard-SF negative discovery, and cosmic un
 Stable backward messages are ruled out. Myth, ritual, religious experience, psychedelics, and apparent magic become necessary because the evidence survives the failed mechanism.
 
 The noosphere is the most powerful synthesis Pieter reaches, not a final authorial answer. The explanation should enlarge the earlier genres without exposing them as fake or forcing one ontology.
+
+## Trilogy genre contract
+
+The large-scale genre progression should remain legible even as each book contains other modes.
+
+| Book | Dominant genre | Reader contract | Pressure applied |
+|---|---|---|---|
+| I | coming of age / bildungsroman | experience can form a self and produce understanding | Pieter's growth increases capability without granting complete self-knowledge |
+| II | mystery / conspiracy | a real pattern exists and can be recovered through fair evidence | the apparent answer is real but does not settle agency, causation, or prophecy |
+| III | cosmic horror / future humanity | the pattern exceeds the human scale and understanding may be dangerous | scale does not erase meaning; excessive shared meaning threatens generative difference |
+
+Honour each contract enough that refusal of an easy answer feels earned rather than evasive.

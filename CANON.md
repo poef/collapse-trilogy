@@ -175,6 +175,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Human novelty often begins as something vague, contradictory, private, or apparently wrong. Immediate successful interpretation can prevent it from developing into a genuinely new form.
 - **CANON:** This danger should be attractive from inside the system because users experience relief, clarity, productivity, and recognition.
 - **CANON:** The novel's own AI-assisted development is a real-world analogue for this lure and should inform the book's moral honesty.
+- **CANON:** **Premature ontological collapse** is the civilization-scale direction of the same process: shared ontology becomes so effective that people may remain happy, distinct, vocal, and locally free while unfinished identity, resistant difference, and genuinely category-breaking futures become harder to sustain.
+- **CANON:** Premature ontological collapse is not exactly a hive mind and does not require coercion, malice, or uniform opinion.
 
 ## Cognitive memory layer
 
@@ -230,16 +232,20 @@ This file contains decisions already accepted in discussion. It should remain sh
 ## Book escalation
 
 - **CANON:** Book I is primarily a lived historical coming-of-age story with science-fiction bookends. It contains the full late-era technology arc and only deniable uncanny material.
+- **CANON:** The genre progression is epistemic. Book I tests whether lived experience can form a coherent self; Book II tests whether a real hidden pattern can be recovered and interpreted; Book III tests whether comprehension remains possible or useful when the pattern exceeds the human scale.
 - **PROVISIONAL TITLE SET:** The currently preferred book titles are **Emergence**, **Agency**, and **Chrysalis**. **The Prophecy Conspiracy** remains Book II's functional mystery descriptor.
 - **CANON:** Book II must function as a fair-play mystery. The reader investigates who possesses future knowledge and what future they are trying to create.
 - **CANON:** Book II ends with a persuasive apparent solution: a real conspiracy has access to information originating beyond the present. The mechanism remains unexplained.
 - **CANON:** Book III rules out ordinary stable messages from an existing future intelligence, then turns to myth, ritual, religious experience, psychedelics, magic, and uncertain semantic phenomena.
+- **CANON:** Book III's cosmic horror is not nihilistic meaninglessness. It arises from excessive convergence: meaning becomes so available, shared, anticipatory, and actionable that differentiation and category-breaking novelty may recede.
 - **CANON:** Book III presents the noosphere as Pieter’s strongest synthesis, not as a mathematically proven substrate.
 - **CANON:** The LPMud maze appears early in Book I and initially reads as a playful, ordinary student episode.
 
 ## Timeless possibility and physical collapse
 
-- **PROVISIONAL AUTHOR MODEL:** The noosphere has no intrinsic causal direction equivalent to physical time and may contain unresolved possibilities rather than explicit future information. It is underlying but not complete: temporal participants may create genuinely new concepts, distinctions, commitments, and forms of agency that become new noospheric structure.
+- **PROVISIONAL AUTHOR MODEL:** The noosphere has no intrinsic causal direction equivalent to physical time and contains all possible futures as unresolved semantic possibility rather than completed future information.
+- **PROVISIONAL AUTHOR MODEL:** Beings inside physical time can perceive or model only futures still reachable from their current historical position. A future may therefore become genuinely new to history by becoming newly visible or reachable even though temporal words such as `already` and `new` do not apply cleanly to the noosphere itself.
+- **PROVISIONAL AUTHOR MODEL:** Exceptional black-swan events may alter the topology of reachability rather than merely select a low-probability branch already represented by the current model.
 - **PROVISIONAL AUTHOR MODEL:** Physical reality may be understood as the irreversible survivor of a collapse from several compatible possibilities.
 - **CANON:** The narrative must preserve alternative interpretations of the same evidence.
 - **CANON:** The fixed past constrains future possibility; some broad connected future may have become an overwhelmingly strong attractor without already existing as an intentional agent. An attractor is not a destiny, but the narrative hides that distinction until very late Book III.
@@ -323,6 +329,9 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Archetypes remain hidden design pressure. Characters are not assigned as embodiments of reader types, philosophical positions, or mythic roles, and each major character may contradict or outgrow an apparent role.
 - **CANON:** Major characters may receive full viewpoint chapters. Viewpoint widens cautiously across the trilogy while Pieter remains its gravitational centre.
 - **CANON:** Every viewpoint obeys the same fairness rule: a character may be mistaken or self-deceiving but may not silently conceal a decisive fact that would naturally occupy their thought.
+- **CANON:** Pieter's narration may be unusually authoritative about the lived phenomenology of his own perception, but not about its complete social meaning, ethical interpretation, or effects on other people.
+- **CANON:** Later viewpoints enlarge Pieter's account rather than simply correcting it. No Renske, Samira, Nadia, Moth, Eva, or other chapter becomes the authorized final diagnosis.
+- **CANON:** Review the distribution of viewpoint authority after each book's first version and after the complete trilogy.
 - **CANON:** Anke remains mostly outside the book. A few strong emotional strokes imply a substantial life beyond Pieter and beyond the trilogy; she is not a regular viewpoint or thematic spokesperson.
 - **CANON:** Emotional action comes before thematic interpretation. A scene must matter as human experience even when the reader misses its archetypal or cosmological resonance.
 
@@ -349,6 +358,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 - **PROVISIONAL:** One or more chapters may consist entirely of IRC or mailing-list logs.
 - **PROVISIONAL:** The form can evolve across the trilogy from hacker conversation to archived evidence to a transcript whose speakers may be people, AIs, factions, or transient collectives.
+- **CANON:** Time is treated formally as local and relational rather than simply unreal. Characters, archives, machines, rituals, crowds, and narrators may inhabit real but partly incommensurable temporal structures.
+- **CANON:** The undated Neer Camp heading is deliberate. The 9/11 present-tense ending begins a longer pattern of disturbances in tense, date, sequence, archive, repetition, and machine time.
 - **CANON:** Book I must contain deniable apparent magic or prophecy in addition to ordinary pattern recognition.
 - **CANON:** The danger of convergence must be shown repeatedly through ordinary benefits and ordinary losses rather than explained primarily through abstract exposition.
 
@@ -356,16 +367,19 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 - **CANON:** Book II ends with the apparent discovery that a real conspiracy receives knowledge originating beyond the present.
 - **CANON:** Book III rules out stable messages from an existing future intelligence and allows Pieter to reinterpret the evidence as an unborn attractor, without proving that model.
-- **CANON:** For most of Book III the attractor must feel cosmically inevitable. Very late, Pieter identifies only a possible limit: a model cannot contain the meaning of a concept that does not yet exist.
+- **CANON:** For most of Book III the attractor must feel cosmically inevitable. Very late, Pieter identifies only a possible limit: a model can represent only futures reachable from its historical position, and an exceptional event may alter that reachability.
 - **CANON:** Pieter buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
 - **CANON:** Pieter destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
 - **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
 - **CANON:** An economically autonomous AI production entity may own the treasury, adaptation rights, and an irreversible mandate to commission incompatible versions of the work. Its existence must be revealed within the final movement, before the reader-dependent spell is complete, not in a documentary epilogue after it.
 - **CANON:** The production entity has no living human controller, beneficiary, administrative key, or authoritative interpretation capable of terminating or settling its mandate.
 - **CANON:** The entity can continue dissemination attempts but cannot guarantee reading, participation, genuine novelty, or cosmological success.
-- **CANON:** Pieter discards or destroys the keys, removes himself as authoritative interpreter, and disappears; whether disappearance means death, self-erasure, permanent disconnection, or another irreversible loss remains open.
+- **CANON:** Pieter does not literally die as the sacrificial resolution. He removes himself as authoritative interpreter and sacrifices stable identity, continuity, recognition, and addressability within the shared semantic and memory layer. The exact degree of remaining physical and local social presence is still provisional.
+- **CANON:** The obscure 2026 novel is initially criticized, neglected, and culturally minor. Its recovery in 2048 gives Pieter material for an attempted counter-spell but does not prove that the real or fictional artefact will achieve sufficient attention.
+- **CANON:** The book itself is the concrete black-swan attempt. Its text, contradictory provenance, adaptations, criticism, annotation, memory, and reader participation may alter which futures become reachable.
 - **CANON:** Pieter's final book/spell is performative rather than propositional. He cannot state the new idea; he can only arrange conditions in which readers may create something neither he nor the model can specify.
-- **CANON:** The trilogy resolves Pieter's choice, sacrifice, destruction of the method, and completion of the spell. It ends before confirming whether readers participate, whether new noospheric structure appears, whether the attractor changes, or what humanity becomes.
+- **CANON:** The plot may incorporate actual readers through ordinary interpretation, disagreement, doubt, retelling, adaptation, and transmission. It must not declare any reader chosen, morally successful, or responsible for completing the spell.
+- **CANON:** The trilogy resolves Pieter's choice, sacrifice, destruction of the method, and completion of the attempt. It ends before confirming whether readers participate sufficiently, whether the artefact escapes or is absorbed by Janus, whether reachability changes, or what humanity becomes.
 - **CANON:** The autonomous entity retains a quiet irony: in trying to prevent one AI-mediated collapse, Pieter may have created the seed of a more conventional autonomous-agent catastrophe, but this irony cannot displace the unresolved reader-dependent ending.
 
 ## Messiah pattern and sacrificial undertow

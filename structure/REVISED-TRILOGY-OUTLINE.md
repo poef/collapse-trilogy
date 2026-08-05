@@ -2,8 +2,8 @@
 
 > **Revision notice — 2026-08-03:** This outline is now a scene bank beneath the authoritative book files and `planning/TEST-READING-CONCLUSIONS-2026-08-03.md`. Book I opens on the two-line page, cuts directly to Berlin, and ends at Amsterdam Centraal. Book II must be rebuilt around the Gdańsk false climax and post-Gdańsk mystery in `THE-PROPHECY-CONSPIRACY.md`. Book III must preserve noosphere ambiguity, local orientation through conceptual density, and the connected/outside-system communication contrast. Treat detailed sequence here as provisional.
 
-**Status:** Provisional structural experiment, version 2  
-**Scope:** Large movements, not final chapters  
+**Status:** Provisional structural experiment, version 2
+**Scope:** Large movements, not final chapters
 **Target length:** Each movement may expand into one to three narrative chapters plus Signals, Lives, logs, documents, or case fragments. A finished volume may contain roughly 24–36 narrative chapters and 6–12 shorter interstitials.
 
 ## Legend
@@ -469,9 +469,9 @@ P acquires the adaptation rights to the obscure novel and commits nearly all of 
 
 ## 19. Late era — The spell P cannot finish — 2048
 
-P recognizes the possible limit in the apparently complete noosphere model: it can contain everything expressible at its historical cutoff without containing the meaning of a concept that does not yet exist. Anything he can formulate fully may already belong to the landscape he is trying to escape.
+P recognizes the possible limit in the apparently complete noosphere model: it can represent only futures reachable from its historical cutoff. A black-swan event may change semantic adjacency and make another route visible without letting him state what that route will become. Anything he can formulate fully may already belong to the landscape he is trying to escape.
 
-He therefore completes the book not as a proposition but as a performative arrangement of experiences, contradictions, incompatible interpretations, and invitations. He can construct the conditions. He cannot specify what readers must create or know whether they create anything at all.
+He therefore completes the book not as a proposition but as a performative arrangement of experiences, contradictions, incompatible interpretations, and invitations. He can construct the conditions. He cannot specify what readers must make reachable or know whether they change anything at all.
 
 - **Book role:** Completes P's action and sacrifice without supplying a cosmological verdict.
 - **Strand role:** P gives up authorship, control, and knowledge of the outcome.

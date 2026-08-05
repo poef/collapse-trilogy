@@ -133,3 +133,39 @@ Before accepting a magical or prophetic event, verify:
 
 Before accepting a final thematic explanation, verify that a defensible opposing reading
 survives.
+
+## Trilogy-first production and firing points
+
+Complete first versions of all three books before publishing any part of the trilogy.
+
+Treat the trilogy as one malleable form. Later books may require changes to earlier chronology, chapter boundaries, motifs, genre emphasis, viewpoint distribution, and cosmological implication. A polished movement is a working vessel, not sacred text.
+
+Use deliberate firing points:
+
+1. provisional movement acceptance;
+2. first complete version of each book;
+3. complete first version of the trilogy;
+4. trilogy-wide structural and kintsugi review;
+5. publication finalization.
+
+Do not let malleability become permanent indecision. At each firing point, record what is protected, what remains provisional, and which later pass is permitted to reopen it.
+
+## Revision for the work, not concealment
+
+AI-assisted prose may survive when it is the strongest available prose. Do not rewrite it merely to produce the appearance of solitary authorship.
+
+Revise when a sentence, scene, or structure is weak, false, overdesigned, repetitive, tonally wrong, or contradicted by the emerging whole. Existing language receives no authority merely from the cost of having written it.
+
+Preserve private version history and provenance. Public disclosure follows `planning/AI-COLLABORATION.md`.
+
+## Post-completion kintsugi review
+
+After the first complete version of the trilogy, inspect breaks and repairs across the whole form.
+
+Ask:
+
+- Where has the novel broken its own pattern, and has revision polished that break away or allowed it to become part of the form?
+- Does an irregularity belong to the novel's history, characters, material, or process, or was it manufactured merely to make the design look less designed?
+- Where has repair changed the work's meaning, and should the seam remain visible rather than being normalized into false inevitability?
+
+Do not manufacture asymmetry as camouflage for deliberate architecture. Kintsugi preserves real history; it is not random damage applied as style.

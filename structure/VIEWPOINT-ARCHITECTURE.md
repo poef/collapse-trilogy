@@ -1,3 +1,20 @@
+# Viewpoint authority and temporal form
+
+**Date:** 5 August 2026
+**Status:** ACCEPTED ARTISTIC CHOICE
+
+## Viewpoint authority
+
+Pieter's first-person account may be exact and authoritative about the lived texture of his own perception. It is not the trilogy's final authority on what that experience means socially, morally, or historically.
+
+Other viewpoints disclose experiences, consequences, and costs Pieter cannot access. They do not merely correct him, and none becomes the authorized diagnosis.
+
+The protected asymmetry is:
+
+> Pieter knows the inside texture better than anyone else. Other characters know what living beside it costs in ways he cannot. No viewpoint owns the complete picture.
+
+The technology later built partly in response to this gap must remain both genuinely helpful and genuinely dangerous. It can be an accommodation, a social invention, an act of care, an externalized personal remedy, and a route toward control at the same time.
+
 # Viewpoint architecture
 
 **Status: PROVISIONAL STRUCTURAL RULE**

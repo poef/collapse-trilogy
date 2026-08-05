@@ -94,25 +94,36 @@ Do not force this into the current HIP sequence simply to establish the idea. HI
 Avoid polished formulations such as “I knew it before I knew that I knew it.” Let the contradiction appear in ordinary, possibly inadequate language and remain active. Its value lies in what it changes, not in how neatly it can be stated.
 
 
+## Viewpoint authority — the inside is true but not whole
 
-## Narrative authority — comprehension without possession
+Treat the asymmetry between Pieter's interior account and the ensemble's experience of him as a protected artistic choice.
 
-Retrospective intelligence must not become moral ownership of every scene.
+Pieter is partly autobiographical. His first-person narration may therefore possess unusual authority about phenomenology:
 
-Use the distinction:
+- what he notices and in what order;
+- what he understands literally but not socially;
+- what arrives too late;
+- what he rehearses, suppresses, or cannot name;
+- how technical structures, roles, and explicit rules alter his ability to participate;
+- what he experiences bodily and cognitively even when he cannot interpret it.
 
-> I understood each sentence and had never lived inside their consequences.
+That authority must not silently expand into authority over:
 
-Pieter may reconstruct chronology, mechanism, wording, and visible consequence with precision. He must not routinely formulate the exact ethical category of his failure, deliver the ideal apology, certify another character's interpretation, or pre-forgive himself by performing the reader's criticism.
+- what his behaviour means to other people;
+- the personal cost of living or working beside him;
+- the ethical category of his choices;
+- the adequacy of his apologies;
+- whether his technological remedy is care, control, accommodation, evasion, or some unstable combination;
+- the final diagnosis of Pieter himself.
 
-Let understanding arrive in layers:
+Preserve the asymmetry:
 
-- semantic comprehension;
-- practical recognition;
-- lived consequence;
-- moral change.
+> Pieter knows the inside texture better than anyone else. Other characters know what living beside it costs in ways he cannot. No viewpoint owns the complete picture.
 
-These may be separated by years, and the final layer may remain incomplete.
+Book Two's ensemble perspectives must enlarge Book One rather than correct it from a position of final authority. Renske, Nadia, Moth, and other viewpoint characters may disclose consequences unavailable to Pieter, but each remains situated, interested, incomplete, and capable of error. Do not appoint any one of them as the novel's authorized interpreter.
+
+The later technology should remain readable both as a genuine attempt to help people understand one another and as Pieter's attempt to externalize a difficulty he can describe from within but cannot fully comprehend in relation to others. Neither reading cancels the other.
+
 
 ## Character continuity — off-page causality and variable psychology
 
@@ -138,3 +149,56 @@ For Pieter, the current long arc is:
 > optimism → prolonged partial success → cynicism → post-cynic constructive action
 
 Do not summarize this arc in narration. Make it visible through argument style, humour, risk tolerance, group posture, authority, response to criticism, and what he chooses to build.
+
+### Required review after each book's first complete version
+
+1. Does the book give its dominant viewpoint genuine epistemic limits?
+2. Has phenomenological precision become moral or social authority by accident?
+3. Does any supporting character exist mainly to diagnose, translate, or correct Pieter?
+4. Do outside viewpoints add lived consequence rather than merely explaining earlier scenes?
+5. Can materially different perspectives remain simultaneously true without one being demoted to misunderstanding?
+6. Are disagreements produced by different positions and needs, rather than by withholding one answer the novel later certifies?
+
+### Required review after the complete trilogy
+
+1. Trace the distribution of authority across all three books.
+2. Verify that later viewpoints transform earlier scenes without invalidating their observed facts.
+3. Check that the ensemble creates a fuller but still incomplete account.
+4. Preserve irreducible perspectives on the promise and harm of Pieter's technology.
+5. Remove any final synthesis that reduces Pieter, the technology, or the trilogy's conflict to one diagnosis or verdict.
+
+## Temporal form — time is local
+
+The trilogy should not reduce its temporal argument to “time is an illusion.” Its more precise working principle is:
+
+> Time is local, relational, and real within a frame, while different temporal frames may be incommensurable.
+
+Potential frames include physical chronology, remembered time, retrospective narration, live broadcast time, machine schedules, archival version histories, ritual or game time, forecast time, and noospheric semantic relation.
+
+Formal anomalies should arise where these frames diverge:
+
+- absent or unstable dates;
+- tense changes;
+- loops and repetitions;
+- documents whose ordering changes what they mean;
+- machines continuing inside obsolete schedules;
+- forecasts recovered after fulfilment;
+- events that cannot yet be integrated into retrospective narration.
+
+Do not explain each anomaly as it occurs. Repeat and vary the method until earlier disturbances become retrospectively legible. The form should demonstrate temporal plurality before any character can formulate it.
+
+## Verification schedule
+
+After the first complete version of each book:
+
+- audit which experiences each viewpoint can and cannot know;
+- check that interior precision has not become final moral authority;
+- remove characters functioning as definitive interpreters;
+- verify that temporal anomalies read as deliberate within the growing pattern.
+
+After the full trilogy:
+
+- trace authority and temporal form across all three books;
+- ensure later viewpoints enrich rather than invalidate earlier ones;
+- preserve a fuller but incomplete ensemble account;
+- remove any final synthesis that resolves distributed experience into one diagnosis, chronology, or verdict.

@@ -18,11 +18,11 @@ Pieter may believe that:
 
 The reader must retain alternatives.
 
-## Incompleteness remains an author model
+## Reachability remains an author model
 
-The deep model now permits temporal consciousness to create genuinely new semantic structures. The published trilogy must not certify that this happened.
+The deep model treats all futures as atemporal possibility while limiting each temporal observer or machine to futures still reachable from its historical position. The published trilogy must not certify that this account is true.
 
-A late Pieter may infer that a model fixed at one historical moment cannot represent a concept that does not yet exist. Readers must still be able to interpret the same evidence as model error, cultural innovation, self-fulfilment, collective invention, or ordinary historical contingency.
+A late Pieter may infer that an exceptional event can change semantic adjacency and expose a route the model could not previously represent. Readers must still be able to interpret the same evidence as model error, cultural innovation, self-fulfilment, collective invention, or ordinary historical contingency.
 
 The distinction between an attractor and a destiny is central. It is not proof of metaphysical free will.
 

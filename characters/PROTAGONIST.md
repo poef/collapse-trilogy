@@ -544,3 +544,20 @@ Preserve counterexamples. With unconnected people, refusers, incompatible partic
 places where recall fails, Pieter must restore context and speak more slowly. His discomfort
 in those conversations helps expose how much communicative work the connected world has
 forgotten.
+
+## Final sacrifice — semantic disappearance
+
+Pieter should not die as the neat completion of his arc.
+
+His final cost is the destruction or surrender of the semantic continuity by which the shared system can remember, authenticate, model, predict, and authoritatively interpret `Pieter Vos`.
+
+Possible surviving conditions remain provisional:
+
+- physically alive but absent from mediated recognition;
+- locally remembered by a few people through contradictory, degrading, or deliberately private memories;
+- unable to recover or prove his own complete autobiographical continuity;
+- causally present but no longer usable as the authorial key to the book or spell.
+
+The reader must know that the loss is deliberate and irreversible enough to matter. The reader must not know whether it opens another reachable future, delays convergence, accelerates it, or performs Janus's expected function.
+
+The culmination is not that Pieter becomes capable of genuine connection only through disappearance. He has connected throughout the trilogy. His final change is relinquishing the demand to secure, guarantee, or authoritatively interpret connection.

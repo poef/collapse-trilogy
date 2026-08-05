@@ -10,7 +10,7 @@ No manuscript travels backwards through physical time. In the noosphere, semanti
 
 The book is therefore a self-causing artefact:
 
-> It exists in 2048 because it was written in 2026.  
+> It exists in 2048 because it was written in 2026.
 > It was written in 2026 because it is needed in 2048.
 
 ## How reading gives it power
@@ -268,3 +268,35 @@ method.
 The practical dissemination mechanism is established before Pieter's final spell is complete. The book then ends on his irreversible act of construction and surrender.
 
 No later document may stand outside that ending to explain what continued. The final pages must leave reader participation, genuine novelty, and the future unconfirmed.
+
+## The book as the concrete black-swan attempt
+
+Pieter's semantic disappearance is the sacrifice. The cultural artefact is the attempted black swan.
+
+The book crosses the boundary of the modeled system only through actual uptake:
+
+- reading;
+- disagreement;
+- criticism;
+- doubt;
+- annotation;
+- adaptation;
+- recollection and misrecollection;
+- retelling;
+- transformation into unrelated action.
+
+The reader is not chosen and is not promised moral significance. The text may be ignored, absorbed, canonized, commercialized, used as training data, or turned into propaganda.
+
+The fictional book initially sells modestly and is critically cut down. Its 2048 recovery is one possible future represented inside the artefact, not evidence that the real trilogy succeeds.
+
+Ananke can keep commissioning and circulating interpretations. It cannot manufacture genuine attention, honest disagreement, cultural consequence, or a change in reachable futures without becoming the targeted persuasion system Pieter destroys.
+
+Structural support means only that uncontrolled uptake is materially possible. It must never become proof that the artefact escaped Janus or completed the counter-spell.
+
+## Ubiquitous and unknowable
+
+The intended cultural object is reproducible enough to persist and plural enough to resist one settled identity.
+
+Its unknowability does not come from withholding a secret solution. It comes from the impossibility of observing the total field of interpretations and consequences attached to it.
+
+Pieter removes his own authoritative identity so the system cannot settle the artefact through a final appeal to intention. Responsibility remains; the authorial key does not.

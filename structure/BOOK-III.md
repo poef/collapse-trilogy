@@ -35,7 +35,7 @@ Pieter adopts the noosphere as his strongest working model. The trilogy never ob
 
 For most of the book, this model should deepen rather than relieve the horror. Every known concept, resistance, and alternative appears already represented inside the attractor landscape. Pieter's opposition may be one more useful function of the future he fears.
 
-Only very late does he identify a possible limit: a model fixed at one historical moment cannot contain the meaning of a concept that does not yet exist. This must remain a possibility, not a demonstrated cosmological law or a convenient rescue.
+Only very late does he identify a possible limit: a model fixed at one historical moment can contain only futures reachable and representable from that position. A black-swan event may change semantic adjacency and expose another route. This must remain a possibility, not a demonstrated cosmological law or a convenient rescue.
 
 The emotional genre movement must become a genuine horror progression. The future begins as competent and humane, then reveals agency without an agent, historical recurrence without a stable sender, and the possibility that free individual humans are becoming replaceable components of higher-order intelligences.
 
@@ -196,10 +196,16 @@ It does not show:
 
 - whether readers participate sufficiently;
 - whether participation coheres;
-- whether a genuinely new concept enters the noosphere;
+- whether another future becomes reachable;
 - whether the attractor changes;
 - whether the noosphere exists;
 - whether Pieter saved or sabotaged humanity;
 - a future intelligence or retrospective narrator confirming success.
 
 End before confirmation. The book can know that Pieter completed the spell. It cannot know whether readers complete its outcome.
+
+## Semantic disappearance
+
+Pieter's final sacrifice is not literal death. He destroys or surrenders the stable continuity by which the shared memory layer can remember, authenticate, model, predict, and authoritatively interpret him.
+
+The immediate action and cost must be clear. The degree of remaining physical and local social presence remains provisional. His disappearance removes the authoritative centre from the book without proving that the resulting artefact changes the future.

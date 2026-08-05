@@ -1,5 +1,16 @@
 # Prose and form
 
+**Date:** 5 August 2026
+**Status:** ACCEPTED ARTISTIC CHOICE
+
+## Temporal form
+
+The trilogy's working claim is not simply that time is unreal. Time is local and relational: real within a frame, but not necessarily commensurable across frames.
+
+The books may express this through dates, missing dates, tense shifts, archives, repetitions, machine schedules, forecasts, remembered sequence, and retrospective narration. The undated Neer Camp and the present-tense 9/11 ending are early instances.
+
+The technique should recur in materially varied forms so that readers can recognize a system retrospectively. It should not be explained at first occurrence.
+
 **Status: DRAFTING GUIDE DERIVED FROM TEST NOVELLAS**
 
 ## Current revision priority — preserve experience, remove adjudication
@@ -188,3 +199,32 @@ This formal convergence should be felt even if most readers never diagram it.
 ## Era-specific compression
 
 Early- and middle-era prose may be concise, but it should not depend on omitted shared context that the characters and reader do not yet possess. Preserve ordinary explanatory, temporal, and comparative links in both dialogue and narration. Reserve conspicuously clean, premise-rich compression for Pieter after the music device and for connected late-era communication. When recall fails or an unconnected person enters, restore the missing steps. Do not mechanically lengthen every exchange: medium, urgency, intimacy, fatigue, and character should determine rhythm. Historical transcripts carry the same distinction: an IRC log may be verbally terse while still showing the elapsed time needed to read, type, transfer files, change terminals, run a test, or make coffee. Avoid continuous minute-by-minute call-and-response unless the scene is genuinely a brief burst.
+
+## Uniform-polish audit
+
+The distinctive voice is not the problem. The risk is distributing its exact rhetorical intelligence too evenly across characters and chapters.
+
+Audit repeated forms such as:
+
+- `That is not X. It is Y.`;
+- literal answer versus social question;
+- perfectly timed dry correction;
+- compressed conceptual or paradoxical opening sentence;
+- unintended comedy followed by a polished afterthought;
+- resonant concrete object placed as a thematic clasp.
+
+Preserve the strongest instances. Introduce unevenness through character and situation rather than arbitrary roughness:
+
+- explain badly;
+- repeat;
+- abandon a sentence;
+- make an unfunny joke;
+- arrive at the distinction too late;
+- act without articulating it;
+- care about an unrelated practical problem;
+- remain silent;
+- disagree from a position that cannot be made elegant.
+
+Vary chapter entrances through action, ongoing dialogue, administrative detail, sensory experience, documents, interruption, or unresolved practical work. Let some endings stop inside work, ambient noise, interruption, inconclusive conversation, or a detail that refuses thematic employment.
+
+Movement III requires particular attention because its aphorism and semantic-correction density is currently highest.

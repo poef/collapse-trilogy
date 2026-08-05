@@ -134,8 +134,8 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What does conscious Time experience?
 - Is entropy eating Time, feeding it, or causing it to reproduce?
 - Which answers must remain hidden author knowledge?
-- What threshold distinguishes a passing new thought from genuinely new noospheric structure?
-- How can the story hint that temporal participation creates novelty without naming the rule before late Book III?
+- What threshold distinguishes an ordinary event from a black swan that changes semantic reachability?
+- How can the story hint that temporal participation changes reachability without naming the rule before late Book III?
 - Which apparent inevitability remains frightening even after the attractor/destiny distinction becomes available?
 
 ## Apparent magic
@@ -746,3 +746,13 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - What exact earlier Janus investigations does Pieter already remember when Amsterdam Centraal ends his ability to deny the pattern?
 - Which Book I traces remain peripheral enough not to turn the book into a mystery before the book-level genre shift?
 - How does Book II reveal the years-long investigation without making Book I's narrator unfairly conceal decisive knowledge?
+
+## Semantic disappearance and the book black swan — 2026-08-05
+
+- What exactly remains of Pieter's physical, legal, social, and autobiographical identity after he disappears from the shared semantic layer?
+- Which people can still remember or recognize him locally, and what prevents those memories from simply reconstructing the authoritative model?
+- What concrete operation makes the disappearance irreversible without reducing it to literal death?
+- How does the 2026 book remain inside Janus's evidence while its actual uptake can still be outside the model's settled prediction?
+- What distinguishes uncontrolled cultural participation from Ananke's ordinary funded dissemination?
+- How can the ending make reader participation materially possible without flattering the reader or implying that obscurity proves hidden significance?
+- Which later disturbances of time, date, archive, repetition, and machine-local chronology make the undated Neer Camp and 9/11 present tense read as method?

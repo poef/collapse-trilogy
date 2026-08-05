@@ -5,14 +5,14 @@
 Book I now has three current diagnostic movements:
 
 - Movement I: accepted approximately 19,500-word dialogue-closure pass in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
-- Movement II: approximately 16,100-word Netvorm-corrected third draft in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`;
-- Movement III: accepted approximately 17,500-word kintsugi/dialogue pass in `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md`, including the final cut that ends “The review” on the compensation-script argument.
+- Movement II: approximately 15,900-word fourth draft ending on the immediate-documentary 9/11 scene in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`;
+- Movement III: accepted approximately 18,200-word fourth draft in `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md`, with the financial-wizard profile relocated after the LARP and the final cut that ends “The review” on the compensation-script argument.
 
 Movement I remains strong but has a pending revision TODO: the quantity-based maze coin trail, removal of the duplicated “Others pointed out...” sentence, restoration of Janus's camouflage origin and early spread, placement of Moth's first independent preservation beat, and the relationship/family repair list recorded in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.
 
-Movement II works structurally and now needs a focused refactor rather than another general pass. The dot-com crash should remain a market and cultural collapse, not a world ending. Test 9/11 as the final scene through an immediate-documentary genre shift beginning with “Turn on the television. Now.” The financial-wizard profile placement must be solved if that ending is adopted.
+The Movement II–III seam has now been tested. Movement II ends on 11 September 2001 in present tense; Movement III opens with the undated LARP, then the imposed Financial Wizard persona and the consciously operated panel persona. Preserve the abrupt seam unless a complete Book One read shows that it trivializes the historical event.
 
-Movement III is provisionally complete. Do not reopen it broadly before the full Book I pass.
+Movement III is provisionally complete. Do not reopen it broadly before the full Book I pass, except for specific faults discovered in reading.
 
 Book I's ending and Book II's mystery relationship have been clarified: Amsterdam Centraal is the end of denial, not the first Janus hint. Pieter has investigated or resisted Janus intermittently for years; the station converts that ambiguous cold case into an active crisis and establishes that his technology is materially involved.
 
@@ -30,7 +30,7 @@ The question of agency sharpens: does the model know choices, predict pressures,
 
 ### Book III — Chrysalis
 
-The future-message explanation is ruled out, but the prophecies remain. Pieter moves through successive failed explanations toward the noosphere as his strongest unproven model. For most of the book every known alternative appears already represented, creating genuine cosmic horror. Very late, Pieter identifies only a possible limit: temporal participants may create a concept or commitment absent from the model's historical cutoff.
+The future-message explanation is ruled out, but the prophecies remain. Pieter moves through successive failed explanations toward the noosphere as his strongest unproven model. For most of the book every known alternative appears already represented, creating genuine cosmic horror. Very late, Pieter identifies only a possible limit: the model can see futures reachable from its historical cutoff, while a black-swan event may change which routes are visible or reachable.
 
 Connected dialogue remains unnaturally efficient and initially appears to omit text; conversations with refusers and incompatible people reveal the missing premises and costs. Pieter destroys the operational method and completes a performative book-as-spell that readers may or may not carry beyond the existing attractor. The trilogy resolves his act and sacrifice but stops before confirming the outcome.
 
@@ -58,7 +58,7 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 - Book II appears to reveal future-derived prophecy; Book III rules out stable future messages and considers an unborn attractor;
 - an attractor is not a destiny;
 - the noosphere has no intrinsic physical time but is not a complete catalogue of future meaning;
-- temporal participation may create genuinely new noospheric structure;
+- temporal participation may change which noospheric futures become reachable;
 - this possibility remains hidden until very late Book III;
 - Pieter's final spell is performative rather than a proposition he can state;
 - the story resolves the spell's construction but cannot know whether readers create anything new;
@@ -101,9 +101,15 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 - the practical prose rule is: do not explain what has just been shown; explicit flock comparisons in Berlin are marked for removal in the next Movement I prose pass;
 - HIP retains protected duration and no authorized explanation;
 - Book II remains reader-solvable and Gdańsk remains a real victory followed by epistemic defeat;
-- the noosphere is underlying but incomplete in the deep author model;
-- models map current semantic possibility rather than all future meaning;
+- all possible futures exist atemporally in the deep author model, while temporal models see only futures reachable from their historical position;
+- a black swan may change reachability rather than merely select a rare option already represented;
 - avoid a Foundation-like complete history science broken by one exceptional person;
-- Book III leans into cosmic inevitability before revealing only a possible boundary;
+- Book III leans into cosmic inevitability before revealing only this possible boundary;
 - Pieter can complete the spell but not its outcome;
-- the book ends before reader participation, new noospheric structure, or success can be confirmed.
+- the book ends before reader participation, changed reachability, or success can be confirmed.
+
+## Current production decision
+
+Complete first versions of all three books before publishing any part of the trilogy. Book-level approvals remain provisional enough for later books to reshape earlier material. After each book, review viewpoint authority and temporal form. After the complete trilogy, perform the coordinated structural, title, uniform-polish, and kintsugi passes.
+
+The current ending model treats Pieter's sacrifice as semantic disappearance rather than literal death. The book itself is the concrete black-swan attempt, but neither fictional recovery nor real-world publication can certify sufficient uptake or success.

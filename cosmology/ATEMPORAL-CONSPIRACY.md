@@ -100,3 +100,22 @@ It is an unresolved but powerful possibility.
 
 Its broad conditions may bias history while its exact incarnation remains open. This permits
 real wiggle room without allowing the fixed past to be rewritten.
+
+## Reachability rather than temporal creation
+
+The current author model treats all possible futures as atemporally present in the noosphere.
+
+Temporal observers do not have access to that totality. From a particular historical position they can perceive or model only futures still reachable through the constraints already fixed.
+
+A future can therefore appear genuinely new from inside history because it was previously:
+
+- invisible;
+- semantically inaccessible;
+- causally unreachable;
+- absent from the model's available distinctions.
+
+This does not require the noosphere itself to acquire a new future at a later moment. `Already`, `later`, and `created` are temporal descriptions that may fail when applied to the substrate.
+
+A black swan is not merely an unlikely event inside the existing map. It may change the map's adjacency and expose a route that could not previously be reached or represented.
+
+The published trilogy should not settle this account. Characters may alternate among causal loops, selection effects, self-fulfilment, future pressure, archival manufacture, and atemporal reachability.

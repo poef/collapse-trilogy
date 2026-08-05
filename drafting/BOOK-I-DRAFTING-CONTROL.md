@@ -10,7 +10,7 @@ The eventual published prose remains the author's work. This test may contain us
 
 The accepted Movement I implementation beneath this control is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. Movement II is governed by `drafting/BOOK-I-MOVEMENT-II-BRIEF.md` together with `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`. Movement III is represented by its accepted diagnostic manuscript and notes. Where a brief or test proposes local scene content, its choices remain provisional and subordinate to this file.
 
-**Current execution state:** Movement I is the accepted approximately 19,500-word dialogue-closure pass at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`. Movement II is the approximately 16,100-word Netvorm-corrected third draft and awaits the focused dot-com/9/11 refactor. Movement III is the accepted approximately 17,500-word kintsugi/dialogue pass and is provisionally complete. The biographical firewall remains suspended while these source-rich diagnostic movements are evaluated.
+**Current execution state:** Movement I is the accepted approximately 19,500-word dialogue-closure pass at `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`. Movement II is the approximately 15,900-word fourth draft ending on the immediate-documentary 9/11 scene. Movement III is the approximately 18,200-word fourth draft with the financial-wizard profile relocated after the LARP and is provisionally complete. The biographical firewall remains suspended while these source-rich diagnostic movements are evaluated.
 
 ## Governing revision priority
 

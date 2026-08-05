@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-08-05 — Movement II–III seam and trilogy ending decisions
+
+- Replaced the active Movement II diagnostic manuscript with the fourth draft ending on the immediate-documentary 9/11 scene.
+- Replaced the active Movement III diagnostic manuscript with the fourth draft placing the Financial Wizard profile after the undated LARP opening.
+- Updated both movement note files for the new seam, present-tense obligation, persona sequence, and local-time design.
+- Added canonical and decision records for trilogy-first completion, malleable prose, ensemble acknowledgement and consent, Book One title and uniform-polish passes, protected viewpoint asymmetry, epistemic genre escalation, premature ontological collapse, atemporal future reachability, Pieter's non-lethal semantic disappearance, and the book as the unresolved black-swan attempt.
+- Superseded the earlier author model in which the noosphere was incomplete; the current model contains all possibilities atemporally while temporal reachability changes.
+- Updated workflow, collaboration, title, prose, revision, cosmology, theme, world, genre, protagonist, status, open-question, context, and index files.
+
 ## 2026-08-05 — Three Book I movements, 9/11 ending, and multi-year Janus mystery
 
 ### Added

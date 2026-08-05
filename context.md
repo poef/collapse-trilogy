@@ -11,7 +11,7 @@ The repository is the authoritative working record. This file explains how to lo
 It follows Pieter Vos through three world endings:
 
 - **1989:** the fall of the Berlin Wall;
-- **2001:** the dot-com crash ends the first imagined Web; 9/11 then closes the wider post-Cold-War future and becomes the second world ending;
+- **2001:** the collapse of the first imagined Web during the dot-com crash, followed separately by the shock of 9/11;
 - **2048:** a transformation Pieter helped set in motion.
 
 The opening promise is:
@@ -33,7 +33,7 @@ At the start of any substantial task, locate the freshest available copy of the 
 3. Treat remembered project context as orientation only when it conflicts with repository files.
 4. State the repository snapshot date when it matters. Read `project-index.json`, the top of `CHANGELOG.md`, and the newest dated file in `planning/` to determine freshness.
 
-The repository archive current when this file was updated has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-05**. A later GitHub checkout or ZIP supersedes that snapshot.
+The repository archive current when this file was created has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-02**. A later GitHub checkout or ZIP supersedes that snapshot.
 
 Do not invent a GitHub URL, branch, commit hash, or repository state that is not present in the available source.
 
@@ -81,19 +81,19 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
-## Current state as of the 2026-08-05 snapshot
+## Current state as of the 2026-08-02 snapshot
 
 The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
 
-### Book I — Emergence
+### Book I — Creation
 
-The historical coming-of-age spine is largely sound. A detailed full-length route now exists in `planning/BOOK-I-EXPANSION-BOARD.md`, `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`, and `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
+The historical coming-of-age spine is largely sound. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-The opening uses the two-line 2048 confession alone on its own page, then cuts directly into **Berlin — 9 November 1989**. No immediate 2048 crisis intervenes. Book I now has three current diagnostic movements: an approximately 19,500-word Movement I dialogue-closure pass, an approximately 16,100-word Netvorm-corrected Movement II third draft, and an accepted approximately 17,500-word Movement III kintsugi/dialogue pass. Movement I retains a next-revision TODO including Janus's camouflage origin. Movement II needs the focused dot-com/9/11 refactor in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`. Movement III is provisionally complete. Book I ends at Amsterdam Centraal, where the system’s genuine civic boon and its exclusion of unrepresentable people or demands become visible together. The station is the end of denial rather than the first Janus hint: Pieter recognizes that technology he helped build is materially involved before he understands the mechanism. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
+The opening should use a two-line 2048 frame, a hard scene break, an immediate 2048 crisis, then another hard break into **Berlin — 9 November 1989**. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
 
-### Book II — Agency / The Prophecy Conspiracy
+### Book II — The Prophecy Conspiracy
 
-Book II remains the largest structural design task. Pieter investigates a real network with eerily accurate forecasts across multiple years. Amsterdam Centraal converts that long ambiguous cold case into an active 2048 crisis rather than beginning the investigation. Gdańsk is fixed as a genuine political victory and false climax: Pieter stops ratification, then immediately discovers that his characteristic intervention was encoded in a sealed forecast. The post-Gdańsk mystery turns to Moth’s archive, the 2006 forecast, Prague, the ledger, and Janus continuity. The mystery must remain fair-play and reader-solvable, with:
+Book II needs the largest structural redesign. Pieter investigates a real network with eerily accurate forecasts. The mystery must become fair-play and reader-solvable, with:
 
 - a finite suspect field;
 - a clue ledger;
@@ -105,15 +105,13 @@ Book II remains the largest structural design task. Pieter investigates a real n
 - personal exposure and cost;
 - a damaging false victory.
 
-The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention completes part of a forecast, while Janus’s stronger belief in a future collective intelligence selecting histories remains doctrine rather than fact. Early evidence should also suggest agency without an agent, but the book must contain that dread inside the fair-play mystery.
+The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention may complete part of a forecast.
 
-Moth's retained discards include the real 2025 paper *Unfixing the Real: Relational Ontology and the Collapse of Methodological Foundations* by Madhu Prabakaran (SSRN 5293203). Janus classifies it as speculative metaphysics with no identified operational value and discards it; Moth keeps it. The novel does not explain its uncanny fit.
+### Book III — Surrender
 
-### Book III — Chrysalis
+Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact.
 
-Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter detects strategic higher-order behaviour in AI-mediated collective action, builds a watch for it, and finds slower historical analogues in religion, gods, science, states, markets, languages, and institutions. The book then moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact. The emotional progression must move from discomfort through unease and dread into existential horror. The book may remain conceptually dense and deny a complete map, but transitions must preserve local causal and emotional footing. Connected dialogue deliberately omits premises carried by mediation; refusers and incompatible people expose what connected characters have forgotten to explain.
-
-Pieter destroys the operational method for targeted spellweaving and constructs the book as a performative spell. An economically autonomous production entity may remain part of the dissemination machinery, but its reveal must occur before the final unresolved stop. The book ends after Pieter completes the spell and surrenders control, before it can know whether readers participate, whether a genuinely new concept enters the noosphere, or what humanity becomes.
+Pieter destroys the operational method for targeted spellweaving, acquires the adaptation rights to the obscure 2026 novel, creates an economically autonomous production entity with no living controller or override key, and disappears. The epilogue reveals that the mechanism continues, not whether it succeeds or what humanity becomes.
 
 His final arc carries an understated messiah and sacrifice pattern. Sacrifice proves commitment, not correctness. The books must preserve secular, psychological, technological, religious, and noospheric readings.
 
@@ -121,12 +119,14 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Refactor Movement II around the dot-com/9/11 distinction and test 9/11 as the movement ending.
-2. Solve the financial-wizard profile chronology if that ending is adopted.
-3. Apply the Movement I repair TODO, including Janus's camouflage origin and early spread, during the next full Movement I pass.
-4. Prepare Movement IV from the neural-company acquisition through the personal music-device relationship sequence.
-5. Keep Book II's mystery multi-year and build its 2048 crisis line together with the 2006 folder, Prague, Moth's archive, sealed forecasts, and prior interventions.
-6. Continue the Gdańsk clue ledger, supporting-character lives, and late Book III novelty boundary.
+1. Design Book II’s suspect field, forecasts, clue ledger, pressure system, and false victory.
+2. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
+3. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
+4. Expand hacker-community fracture, HIP’97, the dot-com collapse, and technology-development corridors.
+5. Write the complete personal music-device relationship sequence, including genuine success and a later confident intimate misreading.
+6. Write prose autobiographies and offstage chronologies for the major recurring cast before assigning detailed scene functions.
+7. Redesign Signals/Lives material using radically heterogeneous sources plus Pieter’s separate taxonomy.
+8. Test selective non-Pieter viewpoints against fairness and admission rules.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 
@@ -146,26 +146,17 @@ Preserve these unless the author explicitly revises them:
 - Later systems move upstream into speech planning and reduce the original act of choosing what becomes persistent.
 - The shared latent space is a machine-native learned semantic topology, not the brain’s natural language or an objective complete encoding of meaning.
 - Before 2026, depicted technology must be real or a conservative use of then-existing systems.
-- Technology is unevenly distributed by time, place, personal means, and institutional access.
-- The era texture progresses broadly from physical objects and places, through devices and applications, to AI-mediated intention; old layers persist inside new ones.
-- By 2048, most applications and gadgets have disappeared behind AI as the ordinary interface, while visible devices and manual zones remain meaningful.
-- The Janus paper archive preserves material provenance, original order, gaps, and ambiguity outside live semantic indexing; paper is not treated as inherently secure.
 - Pieter acquires rather than founds the neural-interface company.
-- The dot-com crash ends early-Web optimism but is not itself a world ending. 9/11 is the second world ending; Pieter does not cause, predict, enable, or profit from it.
+- The dot-com collapse and 9/11 belong to the same historical ending but have no shared cause; Pieter does not cause or predict 9/11.
 - Major characters have lives beyond Pieter and beyond their thematic functions.
-- Major recurring characters require distinctive cognitive engines; Pieter must not be the only psychologically unusual person in his technical and outsider milieus.
 - Pieter is the gravitational centre, not the only viewpoint.
 - Anke remains mostly outside the book rather than becoming a regular viewpoint or spokesperson.
 - Book I contains deniable apparent magic.
 - Book II appears to reveal future-derived prophecy.
 - Book III rules out stable future messages but does not prove the noosphere.
-- The final danger is not a conventional hivemind: individual minds and local choice persist while higher-order emergent intelligence becomes possible.
-- Book II shows only the shadow of agency without an agent; Book III develops a deliberate horror gradient.
-- Apparent decentralization may create functional centralization in shared ontology, memory, coordination, and direction.
-- Future locations must embody climate, demographic, infrastructural, and political history beyond the main plot.
 - Operational spellweaving knowledge is destroyed.
 - The final autonomous production entity has no living controller, beneficiary, administrative key, or authoritative interpretation.
-- Its mechanism is revealed before the final spell; no post-spell epilogue confirms continuation or outcome.
+- The epilogue reveals the continuing mechanism but not the result.
 
 Consult `CANON.md` for the complete and current list.
 
@@ -186,15 +177,12 @@ When no mode is stated and an idea is visibly early, default to **incubate**.
 
 Core prose rules:
 
-The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIPLES.md`: preserve lived, material and temporal experience; remove narration and structure that adjudicate its meaning. HIP has protected duration. A later construction-as-knowing recursion remains latent and unresolved.
-
 - concrete human experience before abstract cosmology;
 - emotional action before thematic interpretation;
 - controlled retrospective leakage rather than constant explanation;
 - distinct era textures and distinct character syntax;
 - no villain or narrator who explains the complete cosmology;
 - no repetitive thematic restatement or mechanical sequence of aphoristic corrections;
-- do not explain what the prose has just shown; add new experience, pressure, contradiction, or fact rather than decoding the preceding image or action;
 - budget `X. Not Y.`, three-beat declarations, fragments, and interpretive scene endings;
 - let objects, failed conversations, choices, consequences, and recurrence carry meaning;
 - use `* * *` for hard changes of era, place, document, or narrative frame;
@@ -203,17 +191,6 @@ The governing revision priority is documented in `drafting/BOOK-REVISION-PRINCIP
 - preserve materially different good-faith readings.
 
 Read `STYLE-GUIDE.md` and `drafting/PROSE-AND-FORM.md` before line editing or drafting a style probe.
-
-## Current character, model, and ending controls — 5 August 2026
-
-- Retrospective Pieter may understand a sentence without having lived inside its consequences; he is not the book's final moral authority.
-- Supporting characters possess variable psychology, overlapping competence, and off-page lives.
-- Pieter's long arc is optimism → prolonged partial success → cynicism → post-cynic constructive action.
-- The deep noosphere model is underlying but incomplete: temporal participation may create genuinely new semantic structure.
-- An attractor is not a destiny, but this distinction remains hidden until very late Book III.
-- The final spell is performative; Pieter cannot state the missing idea or know whether readers create it.
-- The trilogy ends before confirmation of reader participation or cosmological success.
-- For Movement II, use `planning/TEST-READING-CONCLUSIONS-2026-08-05.md` before revising prose.
 
 ## Resource map by task
 
@@ -254,13 +231,9 @@ Read:
 Read:
 
 - `structure/BOOK-I.md`
-- `planning/BOOK-I-EXPANSION-BOARD.md` for full-length Book I planning
-- `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` for the provisional Book I sequence
-- `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` for provenance and fictionalization rules
 - `structure/BOOK-II.md`
 - `structure/BOOK-III.md`
 - the corresponding section of `structure/REVISED-TRILOGY-OUTLINE.md`
-
 
 For Book II also read `structure/THE-PROPHECY-CONSPIRACY.md`.
 
@@ -293,7 +266,6 @@ Use `characters/_TEMPLATE.md` when creating a new character file. Character auto
 
 Read:
 
-- `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`
 - `world/TECHNOLOGY.md`
 - `world/2048.md`
 - `world/CONNECTION-AND-CONVERGENCE.md`
@@ -303,20 +275,6 @@ Read:
 - `research/NEURAL-MEMORY-INTERFACE.md`
 
 Separate established research, conservative extrapolation, and fictional invention. Current scientific or historical claims require fresh source verification.
-
-### Emergent intelligence, horror, politics, and future locations
-
-Read:
-
-- `cosmology/EMERGENT-INTELLIGENCES.md`
-- `structure/HORROR-GRADIENT.md`
-- `world/DEMOCRATIC-MEDIATION.md`
-- `world/FUTURE-LOCATIONS-AND-HISTORICAL-PRESSURES.md`
-- `scenes/BOOK-I-EMERGENCE.md`
-- `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`
-- `structure/THE-PROPHECY-CONSPIRACY.md`
-
-Use these files to distinguish conventional hiveminds from higher-order agency, keep Book II's dread inside the mystery, develop Book III's horror progressively, and place future scenes in locations changed by independent history.
 
 ### Noosphere, prophecy, and magic
 
@@ -367,14 +325,10 @@ Read:
 
 Read:
 
-- `drafting/BOOK-REVISION-PRINCIPLES.md`
 - `drafting/CHAPTER-TEMPLATE.md`
 - `drafting/SCENE-TEMPLATE.md`
 - `drafting/REVISION-CHECKLIST.md`
-- `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md`
 - `drafting/PROSE-AND-FORM.md`
-- `drafting/BOOK-I-DRAFTING-CONTROL.md` when constructing or reviewing the full-length Book I test
-- `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` when researching, drafting, or reviewing the opening through HIP'97
 - `chapters/README.md`
 - relevant continuity, character, timeline, and reader-promise files
 
@@ -537,3 +491,44 @@ The archive must contain actual edited files, not a prose description of edits. 
 The trilogy’s deepest question is not simply whether connection is good or whether AI is dangerous. It is whether a medium that helps people understand one another can preserve the unfinished difference from which new persons, meanings, and futures arise.
 
 The novel itself may be Pieter’s counter-spell: a shared artefact that remains alive because different readers hold it differently. The planning process should embody the same principle. Help the work become clearer without making every possibility definite too soon.
+
+## Decisions added — 5 August 2026
+
+### Trilogy production and revision
+
+- Complete all three books before publishing any part of the trilogy, so later books can reshape earlier structures and meanings.
+- Treat prose as malleable clay rather than text that gains authority from the cost of rewriting.
+- Reserve coordinated post-draft reviews after each book and a trilogy-wide structural/kintsugi pass after all three first versions exist. Do not publish any book before the trilogy first draft is complete.
+
+### Viewpoint authority
+
+- Pieter's first-person narration is authoritative about the phenomenology of his own experience, not about its complete social or ethical meaning.
+- Other viewpoints reveal consequences and costs Pieter cannot perceive, but no character becomes the final interpreter of him.
+- Verify the distribution of authority after each book's first version and after the finished trilogy.
+
+### Temporal form
+
+- The working principle is time as local and relational, not merely illusory.
+- The undated Neer Camp heading is deliberate.
+- The 9/11 present-tense ending creates a formal obligation: later disturbances of tense, date, sequence, archive, or machine time should establish a recurring method without explaining it prematurely.
+
+### Final publication acknowledgement
+
+- Add a brief acknowledgement or epigraph thanking the creative ensemble and lightly disclosing ChatGPT's participation.
+- Preserve ambiguity about who contributed particular material while keeping the disclosure honest.
+- Obtain explicit consent before leaving any human collaborator unnamed or using collective credit, and preserve a private provenance record.
+
+### Book One finalization reviews
+
+- Review every chapter title as a coordinated sequence.
+- Audit uniform polish in dialogue, conceptual openings, aphorisms, and resonant-object endings.
+- Preserve the distinctive narrative voice while reducing the tendency for every character and chapter to display the same exact rhetorical intelligence.
+
+### Ending cosmology and the book black swan
+
+- Supersede the earlier `noosphere is not complete` formulation: all possible futures exist atemporally, while temporal observers can model only futures still reachable from their current historical position.
+- A black swan can change reachability or semantic adjacency rather than merely select a low-probability option already visible to the model.
+- Pieter's sacrifice is semantic disappearance from the shared addressable memory layer, not literal death.
+- The concrete black-swan attempt is the book itself. Actual reader discussion, disagreement, criticism, adaptation, memory, and transmission become part of the unresolved intervention.
+- The fictional book is initially obscure and criticized; 2048 recovery does not prove real-world success. End without certifying that the artefact escaped Janus or changed the future.
+- Preserve the anti-authoritarian author-wizard limit: create a possibility without dictating interpretation or claiming the right to guarantee cultural effect.

@@ -87,7 +87,9 @@ Avoid:
 
 ## Attractor limit
 
-An attractor can dominate every presently represented route without exhausting futures that require concepts not yet created. Keep this distinction hidden until very late Book III; it must not soften the earlier cosmic horror.
+An attractor can dominate every future currently visible and reachable from a historical position without exhausting the atemporal possibility field. A black-swan event may change which routes are adjacent or representable rather than simply selecting an unlikely option inside the existing model.
+
+Keep this distinction hidden until very late Book III; it must not soften the earlier cosmic horror.
 
 ## Ending requirement
 

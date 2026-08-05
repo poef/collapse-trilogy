@@ -231,3 +231,18 @@ The novel need not name this as an agentic-AI political thesis. It is one concre
 ## Practical danger without cosmology
 
 Even if the noosphere is only Pieter's interpretation, the network still gains power by becoming the route through which people are represented, understood, and able to act.
+
+## Working name: premature ontological collapse
+
+The civilization-scale direction of semantic convergence is **premature ontological collapse**.
+
+The phrase names a condition in which:
+
+- people remain locally distinct;
+- communication and coordination work exceptionally well;
+- refusals can be preserved formally;
+- the larger system routes around individual absence;
+- unfamiliar pressures are translated into satisfiable existing needs;
+- potential new categories lose the friction and duration needed to become real.
+
+This is not a conventional hive mind. The horror is that a humane, responsive, plural system can preserve every visible difference while reducing the conditions from which a genuinely new difference could emerge.

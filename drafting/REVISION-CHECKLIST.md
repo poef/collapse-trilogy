@@ -86,7 +86,7 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - [ ] In Book II, can the reader identify suspects and test the prophecy theory from available clues?
 - [ ] In Book III, does the scene increase evidence without authoritatively proving the noosphere?
 - [ ] Before the very late turn, does the current attractor still feel cosmically inevitable?
-- [ ] Is genuine novelty absent from the model rather than merely assigned a low probability?
+- [ ] Is the late alternative unreachable from the model's historical position rather than merely assigned a low probability?
 - [ ] Does the final spell resolve Pieter's act without confirming the reader-dependent outcome?
 - [ ] Does the convergence danger remain concrete without being reduced to an explicit political lecture?
 - [ ] Would the scene still matter if the reader rejected Pieter’s cosmology?
@@ -174,3 +174,29 @@ Apply `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` whenever a scene depends on p
 - What must still be done manually here?
 - Why does the scene happen in this place rather than a generic future room?
 - Which worldbuilding fact can remain visible without explanation?
+## Book-title and uniform-polish pass
+
+- Do the chapter titles work as a sequence rather than a collection of isolated good lines?
+- Does a title frame experience without naming the chapter's governing interpretation too early?
+- Is a deliberate missing date or formal anomaly protected?
+- How many characters deliver exact dry corrections at the ideal moment?
+- Could some intelligence appear through failed explanation, repetition, silence, late understanding, or action?
+- How many chapters begin with a compressed conceptual sentence? Which ones truly need it?
+- How many endings use a resonant object or aphoristic clasp? Which could stop inside continuing life?
+- Has variation become artificial damage applied merely to disguise architecture?
+
+## Verification schedule
+
+After the first complete version of each book:
+
+- audit which experiences each viewpoint can and cannot know;
+- check that interior precision has not become final moral authority;
+- remove characters functioning as definitive interpreters;
+- verify that temporal anomalies read as deliberate within the growing pattern.
+
+After the full trilogy:
+
+- trace authority and temporal form across all three books;
+- ensure later viewpoints enrich rather than invalidate earlier ones;
+- preserve a fuller but incomplete ensemble account;
+- remove any final synthesis that resolves distributed experience into one diagnosis, chronology, or verdict.

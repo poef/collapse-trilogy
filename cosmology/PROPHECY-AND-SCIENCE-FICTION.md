@@ -116,6 +116,8 @@ It cannot know which role it finally plays.
 
 Do not structure the late trilogy as a complete mathematical history model disrupted by one exceptional statistical anomaly. Pieter is not a Mule-like singular exception, and nobody possesses a hidden superior plan capable of restoring history to its correct path.
 
-Janus and the noosphere model may be extraordinarily accurate about the possibilities represented when they were made. Their structural weakness is ontological: later temporal participants may create a distinction or commitment for which the model had no representation.
+Janus and the noosphere model may be extraordinarily accurate about the futures reachable and representable from their historical cutoff. Their structural weakness is ontological and topological: an exceptional event may make reachable a semantic route for which the model had no usable representation.
 
-The goal is not to restore a plan but to preserve plural futures. A late surprise is therefore not merely a black swan inside the forecast. It may be an **ontological surprise**: something that becomes possible in terms the model did not yet possess.
+From inside time, that route is genuinely new. From the noosphere's atemporal perspective, the language of `new` may not apply.
+
+The goal is not to restore a plan but to preserve plural futures. A late surprise is therefore not merely a black swan inside the forecast. It may be an **ontological surprise** that changes the adjacency of possibility.
