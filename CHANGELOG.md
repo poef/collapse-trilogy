@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-08-06 — Book I feedback revision map
+
+- Preserved the first full external critique at `planning/feedback/BOOK-I-EXTERNAL-CRITIQUE-2026-08-06.md`.
+- Added `planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md`, separating reader observations from current author/assistant interpretation and later revision decisions.
+- Recorded the stable-feedback-edition protocol, the 2028/2025 chronology correction, repeated chapter-engine and Samira-handoff hypotheses, intentional unreliable-narrator dialogue polish, non-mechanical treatment of gendered labour, explanatory-prose review tests, the `no ticket, no service` callback, and the trilogy-level quality bar of **continuity beneath rupture**.
+- Left all diagnostic manuscripts unchanged so subsequent readers encounter the same Book I version.
+
 ## 2026-08-06 — Complete Movement V diagnostic draft
 
 - Added `drafting/BOOK-I-MOVEMENT-V-BRIEF.md` and the approximately 13,100-word `chapters/book-i-test/BOOK-I-MOVEMENT-V-TEST.md` with notes.
