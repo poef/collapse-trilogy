@@ -556,6 +556,8 @@ Pieter stepped aside before remembering there was room.
 
 # Financial wizard — 2002
 
+*Hosting facility, Enschede — newspaper profile after the market trade.*
+
 The journalist wanted to photograph me beside the servers.
 
 I told him they were not ours.
@@ -671,6 +673,8 @@ The article remained on the office door. Above Koen’s handwriting, the photogr
 * * *
 
 # The wizard at the table — 2003
+
+*Industry conference; city not retained — panel on predicting the technology-market crash.*
 
 The conference placed me between a bank economist and a man who had founded three Internet companies, two of them after the first had failed.
 
@@ -811,6 +815,8 @@ I did not explain why it was funny.
 * * *
 
 # Utrecht — 2004
+
+*New company office, Utrecht — ownership, product funding and use of the public persona.*
 
 Pieter Vos Software still existed.
 
@@ -973,6 +979,8 @@ The landlord brought a portable heater the next morning. It tripped the circuit 
 * * *
 
 # A shop in Amersfoort — 2005
+
+*Travel shop, Amersfoort — first live Vitrine demonstration.*
 
 The first screen showed a hotel advertisement in which a woman opened curtains onto a sea that had been filmed in another country.
 
@@ -1192,6 +1200,8 @@ The next morning I invested.
 
 # Sunday — 2005
 
+*Twelve travel shops — national pilot scheduling and local exceptions.*
+
 The first chain deployment contained twelve shops.
 
 Daan called it a national pilot because the shops occupied four provinces. Lotte called it twelve installations because the same technician visited all of them in three days.
@@ -1263,6 +1273,8 @@ Daan was already calculating three hundred shops.
 * * *
 
 # The returned units — 2006
+
+*Vitrine workshop — diagnosis of intermittently failing deployed players.*
 
 The first player came back with one corner pushed inward and a footprint on the lid.
 
@@ -1504,6 +1516,8 @@ The third did not arrive.
 
 # Acceptance — 2007
 
+*Legal conference room and Vitrine test bench — contractual acceptance dispute.*
+
 The contract defined an accepted player as a machine capable of receiving content, storing it locally, following schedules and recovering from ordinary interruption without on-site support.
 
 The phrase **ordinary interruption** appeared eleven times in the dispute.
@@ -1740,6 +1754,8 @@ It played the last one it knew.
 
 # The platform — 2011
 
+*Framewerk offices and customer projects — product survival through bespoke service work.*
+
 Framewerk’s website platform survived because customers continued using it and because custom work paid for the parts nobody could justify as product development.
 
 Agencies could create templates, define editable regions and let customers manage sites through the browser. A new employee could learn the ordinary system in a week. Some customers had used it for seven years without knowing where the server was.
@@ -1833,6 +1849,8 @@ He returned it with **FORMERLY** written above both companies.
 * * *
 
 # Renske’s boxes — 2012
+
+*Shared home and Delft apartment — division of a relationship and household.*
 
 Renske accepted a job in Delft before she told me she had applied for it.
 
@@ -2103,6 +2121,8 @@ The next train left in thirty-eight minutes.
 * * *
 
 # Sidetone — 2015
+
+*Sidetone offices, Nieuwegein — acquisition, carrier routing and major outage response.*
 
 Arjen Brouwer had spent thirty years making telephone systems behave as though the companies behind them trusted one another.
 
@@ -2386,6 +2406,8 @@ He waited for an answer anyway.
 
 # The review — Monday
 
+*Sidetone incident room — post-outage review and authority boundary.*
+
 The outage review began with a timeline and became an argument about grammar.
 
 Maaike had written every action in the passive voice.
@@ -2498,6 +2520,8 @@ Behind me, they began arguing about whether the compensation script should say f
 
 # Burgos — 2017
 
+*Burgos Cathedral — tourist closure during Mass and ordinary congregational use.*
+
 The cathedral was open for Mass and closed for tourists.
 
 This arrangement produced a queue of visitors asking whether they counted as worshippers.
@@ -2563,6 +2587,8 @@ Before I could answer, one of the delivery men came back for the empty crates.
 * * *
 
 # The Institute for Contingent Systems — 2019
+
+*Former insurance office near Utrecht Centraal — creation of a weak-signal research institute.*
 
 The institute acquired its name before it acquired a building.
 
@@ -2638,7 +2664,7 @@ The organization became the Institute for Contingent Systems because Nadia said 
 
 He was right. We spent the next five years explaining it.
 
-The institute rented part of an old insurance office near Utrecht Central. The building had deep floors, sealed windows and a ventilation system that changed temperature according to meetings in rooms we did not occupy. Nadia chose a corner with no direct sunlight for the physical archive. The researchers chose desks near the windows and complained about glare.
+The institute rented part of an old insurance office near Utrecht Centraal. The building had deep floors, sealed windows and a ventilation system that changed temperature according to meetings in rooms we did not occupy. Nadia chose a corner with no direct sunlight for the physical archive. The researchers chose desks near the windows and complained about glare.
 
 Our projects remained mostly ordinary.
 
@@ -2725,6 +2751,8 @@ The normalized version and the incident notes remained beside one another. They 
 * * *
 
 # Versions — 2023
+
+*Institute archive, Utrecht — preservation and comparison of mutable forecasts.*
 
 By 2023, the institute had accumulated enough failed forecasts to become useful.
 
@@ -2876,7 +2904,9 @@ She left the folder where it was.
 
 * * *
 
-# Signals nobody can use — 2028
+# Signals nobody can use — 2025
+
+*Medical-technology building outside Amsterdam — assistive neural-interface demonstration.*
 
 The woman moved the cursor by trying to move a hand that had not moved in nine years.
 

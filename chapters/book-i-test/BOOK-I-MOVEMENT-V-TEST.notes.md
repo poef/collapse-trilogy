@@ -2,13 +2,13 @@
 
 **File:** `BOOK-I-MOVEMENT-V-TEST.md`  
 **Date:** 6 August 2026  
-**Status:** First complete diagnostic working version; all future mechanics and local biography remain provisional.
+**Status:** Integrated post-read revision; all future mechanics and local biography remain provisional.
 
 ## Scope
 
 The movement runs from the immediate aftermath of the 2033 Renske confrontation through deliberate silent articulation, Samira's adoption of Recall, semantic sharing, household dependence, civic coordination, the right to opacity, assistance before completed intention, Amsterdam Centraal, and Pieter's after-the-fact reconstruction.
 
-Approximate word count: 13,100 words.
+Approximate word count: 12,800 words.
 
 ## Structural test
 
@@ -99,9 +99,9 @@ Protect for the next read:
 - conspiracy mechanics arriving only in the aftermath;
 - Samira's refusal of the synthetic final-memory reconstruction as the final human boundary.
 
-## Callback note
+## Callback implemented
 
-`No confirmation, no memory` should later echo the earlier framework-business maxim `no ticket, no service`: client work requires provenance and a traceable request. Add that earlier seed only during a post-Book-I or trilogy-wide revision pass, not now.
+`No confirmation, no memory` now echoes the earlier framework-business maxim `no ticket, no service`: client work requires provenance and a traceable request. The later explanatory sentence has been removed so the callback can remain implicit.
 
 ## First complete Book I read questions
 
@@ -125,3 +125,14 @@ Protect for the next read:
 - The final authorization chain may hand Book Two too clean a clue.
 - Several scene endings remain polished and should be included in the Book I uniform-polish audit.
 - Noor's age and biography relative to Samira require a continuity review against Movement IV.
+
+## Integrated revision additions
+
+- `The shared account` now releases the non-Pieter prose from retrospective conceptual compression while allowing the shared layer to keep some dialogue unnaturally clean.
+- The reply interaction remains deliberately ambiguous: the channel briefly holds both women, then Noor lets it go.
+- The chapter ends on a missing premise and a telephone call rather than a conceptual summary.
+- Chapter orientation metadata is present on reconstructed/classified scenes and absent from Amsterdam Centraal.
+- `Before the words` now identifies the emergency-convergence group’s limited standards role and why Tariq is present.
+- The aftermath now names the Pareto frontier as part of Pieter’s inherited selection architecture.
+- `The red mug` remains unchanged after the author’s first read found the emotional handoff effective.
+- Tariq expansion remains deferred pending other readers.

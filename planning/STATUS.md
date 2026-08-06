@@ -2,13 +2,15 @@
 
 ## Current phase
 
-Book I now has five current diagnostic movements and a complete approximately 81,000-word diagnostic book:
+Book I now has five current movements and an integrated approximately 79,000-word manuscript in `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`:
 
-- Movement I: accepted approximately 19,500-word dialogue-closure pass in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
-- Movement II: approximately 15,900-word fourth draft ending on the immediate-documentary 9/11 scene in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`;
-- Movement III: accepted approximately 18,200-word fourth draft in `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md`, with the financial-wizard profile relocated after the LARP and the final cut that ends “The review” on the compensation-script argument;
-- Movement IV: approximately 14,300-word revised diagnostic draft in `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md`, from the 2025 acquisition negotiation through the protected 2033 Renske confrontation.
-- Movement V: approximately 13,100-word first complete diagnostic draft in `chapters/book-i-test/BOOK-I-MOVEMENT-V-TEST.md`, from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+- Movement I: approximately 18,200 words in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
+- Movement II: approximately 15,700 words, ending on the immediate-documentary 9/11 scene;
+- Movement III: approximately 17,800 words, with the financial-wizard profile after the LARP and `Signals nobody can use` corrected to 2025;
+- Movement IV: approximately 14,100 words, from the 2025 acquisition negotiation through the protected 2033 Renske confrontation;
+- Movement V: approximately 12,800 words, from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+
+The 6 August integrated revision applies all accepted decisions made since Movement V's first complete draft: classified chapter metadata, the `No ticket, no service` callback, the SunOS advisory timing repair, station-name consistency, the revised non-Pieter prose of `The shared account`, working-group orientation in `Before the words`, and the Pareto-frontier recognition in `The record`. Amsterdam Centraal itself remains unchanged and protected.
 
 Movement I remains strong but has a pending revision TODO: the quantity-based maze coin trail, removal of the duplicated “Others pointed out...” sentence, restoration of Janus's camouflage origin and early spread, placement of Moth's first independent preservation beat, and the relationship/family repair list recorded in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.
 
@@ -74,13 +76,13 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 
 ## Most urgent next work
 
-1. Perform the first complete Book I structural and emotional read across all five movements, testing whether the book works at approximately 81,000 words and whether Movement V delivers on the opening lines.
-2. During that read, preserve the Movement IV confrontation and Amsterdam's event-before-explanation form; identify problems without immediately polishing or planting Book Two clues.
-3. Test whether Movement V's widening time jumps create Pieter's ageing and world acceleration, and whether Samira and Tariq have enough life to prevent the movement becoming a technology montage.
-4. Apply the Movement I repair TODO, especially Janus's camouflage origin and early spread, only after the complete-book diagnosis identifies the real priority order.
-5. Preserve Movements II and III as accepted working versions unless the complete Book I read reveals a specific seam or structural failure.
+1. Continue the author's read and collect outside responses to the integrated approximately 79,000-word manuscript without making piecemeal revisions between readers.
+2. Test the new orientation metadata, the revised `The shared account`, the mediation-language progression and the Pareto-frontier aftermath as experiments rather than settled improvements.
+3. Preserve the Movement IV confrontation and Amsterdam's event-before-explanation form. Amsterdam Centraal itself is protected.
+4. Keep compression and Tariq expansion as hypotheses until several readers identify the underlying experience.
+5. Apply the Movement I repair TODO only when the broader feedback map establishes its priority.
 6. After Book I works as a unit, begin Book II's multi-year clue ledger, 2048 clock, 2006 folder, Prague sequence, Moth archive, prior interventions, Gdańsk false victory, and optional Moth opening.
-7. Defer retroactive conspiracy seeds, wider temporal-pattern application, visual interface finalization, and kintsugi repair until the appropriate later firing points.
+7. Defer retroactive conspiracy seeds, general gap-filling, wider temporal-pattern application, final interface rendering and kintsugi repair until the appropriate firing points.
 
 ## Accepted test-reading conclusions
 

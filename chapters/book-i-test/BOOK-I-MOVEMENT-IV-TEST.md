@@ -25,6 +25,8 @@ The music device changes timing, not meaning.
 
 # Terms — 2025
 
+*Leila’s company — acquisition term-sheet negotiation.*
+
 The first term sheet put both headings under **PRODUCTS**.
 
 **LEGACY ASSISTIVE PROGRAMME.**
@@ -282,6 +284,8 @@ I selected **OTHER**.
 
 # Tuesday — 2025
 
+*Assistive laboratory and transport route — inherited programme under new ownership.*
+
 Henk arrived forty minutes late because the accessible vehicle assigned to him had spent the morning carrying children to a school whose lift was being repaired.
 
 The driver apologized to Leila.
@@ -506,6 +510,8 @@ I held the door.
 
 # The room above the exchange — 2025
 
+*Former telephone exchange — Middennet transition dinner and first music-device proposal.*
+
 Renske had helped save Middennet three times.
 
 The first time, the municipality planned to merge the cooperative into a regional infrastructure company whose board treated public access as a branding category. The second time, an energy collective offered enough money to make refusal look irresponsible, then discovered the members expected voting rights after the merger. The third involved a chairman who described unpaid technical work as community ownership until the people doing it began sending invoices.
@@ -714,6 +720,8 @@ She did not answer.
 * * *
 
 # The wrong product — 2026
+
+*Calibration room — rejection of fixed emotional-state classification.*
 
 I called it a temporal classifier.
 
@@ -972,6 +980,8 @@ I also wanted to know what it would taste like.
 
 # Bad music — 2026
 
+*Laboratory and supervised field route — first portable personal-feedback prototype.*
+
 The first portable version required a trolley.
 
 Jules objected to *portable*. The amplifier had wheels, the processor had handles and the battery could be carried by one person who did not mind carrying batteries.
@@ -1202,6 +1212,8 @@ Then I deleted the name and replaced it with the date.
 
 # Winter calibrations — 2026–2031
 
+*Hotels, trams and private test settings — extended calibration outside the laboratory.*
+
 ## The hotel
 
 The device first left the company in a case that could not pass through an ordinary security scanner.
@@ -1402,6 +1414,8 @@ I kept listening for it.
 * * *
 
 # Renske’s Tuesday — 2031
+
+*Renske’s mother’s flat and market district — care, work and missed timing.*
 
 Renske’s mother called at seven thirteen and asked whether the market still opened on Tuesdays.
 
@@ -1622,6 +1636,8 @@ She did not mention the market.
 * * *
 
 # Arriving in time — 2031
+
+*Renske’s mother’s flat — first personal-device test in a setting Pieter does not control.*
 
 Renske chose her mother’s flat because she wanted the device to encounter somewhere Pieter did not control.
 
@@ -1941,6 +1957,8 @@ Renske laughed anyway.
 
 # Other people’s Pieter — 2032
 
+*Company meeting and unsupervised field programme — public use of the improved persona.*
+
 By 2032 the device fit into the shape of a person.
 
 The processor was smaller than the phone I no longer carried separately. Dry contacts curved from my glasses to my temples. A dark strip beneath the collar measured the jaw. The resonator remained visible if someone knew where to look.
@@ -2148,7 +2166,9 @@ Nobody asked me to bring the uninstrumented version instead.
 
 # Proof — 2033
 
-The hearing took place in a former shopping centre beside Utrecht Central.
+*European Continuity Fund offices beside Utrecht Centraal — scale-up funding hearing.*
+
+The hearing took place in a former shopping centre beside Utrecht Centraal.
 
 The shops had become offices, training rooms and temporary project spaces after commercial discovery moved elsewhere. Old advertising screens remained above the walkways. Most showed directions, heat warnings or public notices. One displayed a perfume bottle every morning between 07:42 and 07:44 because nobody had found the contract responsible for removing it.
 
@@ -2465,6 +2485,8 @@ For the first time, people asked where they could buy the person I appeared to b
 * * *
 
 # The option — 2033
+
+*Renske’s mother’s flat and care network — consultation preserved after explicit refusal.*
 
 Renske’s mother was found on a tram toward Haarlem without a ticket.
 

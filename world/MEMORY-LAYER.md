@@ -185,3 +185,25 @@ Each stage removes a boundary:
 7. receives an excellent result without access to the alternatives discarded upstream.
 
 The technology remains desirable at every step.
+
+## Linguistic progression in Movement V
+
+Dialogue and perceived language should change in step with the layer's actual capacity.
+
+- **2033:** deliberate capture, visible uncertainty and explicit confirmation. Speech and ordinary typing remain normal.
+- **2034:** Recall supplies personal context beside ordinary household chat. Incipient silent articulation is deliberate and separately confirmed.
+- **2036:** semantic translation and cross-language equivalence make some exchanges cleaner than their source wording.
+- **2039:** shared history supplies premises, prepares replies and negotiates household continuity. It may be difficult to tell where one person's formulation ends and the shared model begins.
+- **2043:** long coordination exchanges collapse into statuses, summaries, routes and completed actions.
+- **2047:** people increasingly perceive language as procedural objects: complete, resolved, actionable or opaque.
+- **2048:** assistance moves upstream into unfinished intention and can act before explicit request.
+
+Review dated scenes so dialogue, interface behaviour and patterns of perception do not display later capacities prematurely.
+
+## Pareto frontier and mediated choice
+
+A mature system may preserve several non-dominated interpretations or outcomes rather than claiming one answer is simply best. Selection still requires values, weights and policy.
+
+This architecture bears Pieter's fingerprints. In the Amsterdam aftermath he recognizes that Samira's plea and closing the isolation door both remained legitimate points on a Pareto frontier. The system preserved the trade-off, then policy selected which loss to impose.
+
+The hidden intervention may alter weights, thresholds or the time allowed before convergence. It does not invent the moral architecture or exonerate Pieter.

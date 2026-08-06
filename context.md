@@ -83,15 +83,15 @@ An articulate AI suggestion is not canon. Promotion to canon requires an explici
 
 ## Current state as of the 2026-08-06 snapshot
 
-The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
+The project now has a complete integrated Book I working manuscript and continues to use earlier test novellas as diagnostic source material rather than canonical prose.
 
-### Book I — Creation
+### Book I — Emergence
 
 The historical coming-of-age spine is largely sound. Pieter finds belonging in hacker culture, experiences its fracture, appears after the dot-com collapse as a financial wizard, later acquires the neural-interface company, develops the music and memory systems, and accepts responsibility for the third collapse.
 
-The opening should use a two-line 2048 frame, a hard scene break, an immediate 2048 crisis, then another hard break into **Berlin — 9 November 1989**. The younger Pieter’s scenes remain embodied and limited to what he could know then. Older narration may leak in under pressure but must not continually turn experience into thesis.
+The opening places the two-line confession alone, then cuts directly to **Berlin — 9 November 1989**. Pieter's account is retrospective mnemonic narration: it selects and compresses the past into the patterns and sentences that survived for him. Rare viewpoint and genre ruptures escape that ordering intelligence.
 
-### Book II — The Prophecy Conspiracy
+### Book II — Agency / The Prophecy Conspiracy
 
 Book II needs the largest structural redesign. Pieter investigates a real network with eerily accurate forecasts. The mystery must become fair-play and reader-solvable, with:
 
@@ -107,7 +107,7 @@ Book II needs the largest structural redesign. Pieter investigates a real networ
 
 The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention may complete part of a forecast.
 
-### Book III — Surrender
+### Book III — Chrysalis
 
 Book III rules out stable messages from an existing future intelligence, but the prophecies remain. Pieter moves through myth, ritual, religion, psychedelics, semantic anomalies, magic, and failed physics. The noosphere becomes his strongest model without becoming proven authorial fact.
 
@@ -117,7 +117,7 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 ### 2026-08-06 additions
 
-Book I now has five diagnostic movements totalling approximately 81,000 words. Movement V carries the separate memory layer from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+Book I now has five integrated movements totalling approximately 79,000 words, plus a clean manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. Movement V carries the separate memory layer from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
 
 The music device changes attentional salience rather than conveying meaning; **the Buffer** is its provisional public nickname. Pieter's early AI agent and phone-to-smart-glasses progression remain implicit so the reader participates in constructing the future.
 
@@ -129,14 +129,13 @@ The fixed opening lines ultimately belong to Pieter at the end of Book Three imm
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Read all five Book I movements as one approximately 81,000-word novel and diagnose structure, emotional continuity, pacing, viewpoint, and the opening-line payoff.
-2. Test Movement V as a unit, especially Samira and Tariq's independent life, the widening time jumps, Amsterdam's immediate prose, and the aftermath's balance between grief and conspiracy.
-3. Record faults before revising; do not yet optimize Book I for Book II, finish general 2048 worldbuilding, or perform kintsugi repair.
-4. Apply the Movement I repair TODO only after the complete-book read determines its priority.
-5. Once Book I works, build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
+1. Continue the author and outside-reader feedback round on the integrated approximately 79,000-word manuscript.
+2. Evaluate reorientation metadata, viewpoint release, mediation-language progression, Tariq attachment and the Pareto-frontier aftermath without assuming compression is required.
+3. Preserve Amsterdam Centraal, the Movement IV confrontation and the current `The red mug` handoff unless substantive feedback identifies a failure.
+4. Once Book I works, build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
+5. Use earlier-period Book II chapters only for backstory the conspiracy plot needs; do not turn them into a general reframing of Book I.
 6. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-7. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
-8. Continue prose autobiographies and offstage chronologies for the major recurring cast.
+7. Defer kintsugi repair and broad retroactive conspiracy planting until the complete trilogy exists.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 

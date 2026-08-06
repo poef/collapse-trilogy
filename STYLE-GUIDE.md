@@ -318,3 +318,86 @@ Preserve core traits while changing their balance:
 - later post-cynic construction without restored innocence.
 
 Show this through humour, argument, risk, status, and action rather than retrospective labels.
+
+## Retrospective mnemonic narration
+
+Pieter is unreliable primarily through selection, compression and retrospective pattern-making, not through ordinary deception.
+
+- He remembers other people through the sentences and actions that later became causally important to him.
+- Polished corrective dialogue in Pieter-centred narration may therefore share his register.
+- The stability of Pieter's own voice across decades belongs to the older Pieter narrating his younger selves in the vocabulary of the man he became.
+- Do not add explicit signals, corrected transcripts, provenance tricks or self-conscious explanations merely to prove this mechanism. Trust the reader unless substantive feedback shows that the form is not legible.
+- Narrative absences may be part of Pieter's selection. Do not fill disappearing characters or unexplained gaps merely for completeness.
+
+The memoir is not a transparent record of a patterned life. It is one of the systems that produces the pattern.
+
+## Viewpoint release
+
+A viewpoint change must alter the principle by which experience becomes prose, not merely replace first person with third person.
+
+- Pieter's prose explains experience by selecting causes, boundaries and remembered conclusions.
+- Renske's prose may admit competing obligations that do not share one hierarchy.
+- Samira's prose may admit presence before meaning, incomplete continuity, sensory remainder, contradiction and unresolved consequence.
+- Amsterdam Centraal has no time to understand itself: immediate present tense, local knowledge and no retrospective annotation.
+
+The release should be gradual. Preserve the fullest rupture for Amsterdam. Non-Pieter viewpoints remain rare and structurally earned.
+
+The memory layer complicates this contrast. It may make dialogue clean through translation, completion, summary and shared context even outside Pieter's viewpoint. Therefore:
+
+> The device may clean the content; the prose should not clean the experience.
+
+## Ambiguous future interface
+
+Prefer experiential ambiguity over explicit interface description unless plot, causality or reader orientation requires precision.
+
+Show what the environment does and how it changes a human boundary. Leave open the exact screen, sensor, implant, agent or infrastructure involved where possible.
+
+Model:
+
+> Pieter's hand remained beside his untouched glass. The table had already moved it closer.
+>
+> Neither of them had asked.
+
+Give readers concrete consequences and constraints while allowing them to construct their own visual and technical version of the future.
+
+## Classified-memory metadata
+
+Most reconstructed or classified chapters may carry one brief italic orientation line beneath the chapter title. It identifies location and immediate circumstance without interpreting the scene.
+
+- Name the container, not what escapes it.
+- Keep labels short, dry and non-spoiling.
+- Their provenance remains ambiguous: Pieter, Recall, an archive, an editor or several layers may have supplied them.
+- Omit labels when the book escapes classification, especially the Berlin opening, the LARP rupture, the immediate 9/11 chapter and Amsterdam Centraal.
+
+The absence of metadata is itself a formal breach.
+
+## Historical language and material accuracy
+
+Pieter may describe earlier periods using terminology and conceptual categories acquired later. This is retrospective vocabulary, not necessarily period diction.
+
+- Documents, raw logs, contemporary quotations and interfaces should remain period-credible.
+- Place/date headings, causal chronology and material possibility should normally remain accurate.
+- Do not correct a temporal or historical issue when the correction would materially damage story, emotional truth, character pressure or scene placement. First seek a plausible formulation that preserves the scene.
+- Fix errors that only confuse causality or weaken trust.
+
+Accuracy should strengthen the story, not displace it.
+
+## Productive faults
+
+A small number of irregularities may remain simultaneously readable as mistake, memory distortion, translation artifact, documentary contamination or deliberate form.
+
+Preserve only productive faults that create more than one meaningful interpretation. Fix errors that merely look careless or break causality. Do not annotate which irregularities are intentional, and do not manufacture asymmetry merely to disguise design.
+
+## Density and re-entry
+
+The manuscript may remain dense. The reader is not required to remember every person, company, protocol or object.
+
+> You may forget details. The narrative will restore the ones that matter.
+
+Review for re-entry failures rather than simplifying by default. When a proper noun or concept returns after a long absence, restore its present significance through a few contextual words, action or a chapter metadata line. Do not turn reminders into glossary exposition.
+
+## Compressed future
+
+Preserve the 2033–2048 timeline. Its speed is load-bearing: Pieter must age into the direct consequences of his own work.
+
+Support plausibility through uneven adoption, crisis acceleration, persistent old systems, institutional friction and visible failure. Do not over-specify the technical path in an attempt to prove the forecast. The future may feel astonishing; the novel should make its consequences rigorous rather than pretend its arrival is conservative.

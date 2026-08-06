@@ -130,3 +130,15 @@ Each book supplies a plausible temporary location for the voice:
 - Book Three reveals the final speaker-position before the spell.
 
 Earlier readings remain valid partial meanings. The final reading expands the scale of “because of me” without certifying that the spell succeeds.
+
+## Pareto-frontier fingerprint — 6 August 2026
+
+The aftermath may identify a familiar selection architecture beneath the expected-harm decision. Pieter recognizes a descendant of an institute protocol he wrote for forecasts that could not be ranked without first choosing values:
+
+- preserve non-dominated options;
+- expose the weights;
+- let policy select from the Pareto frontier.
+
+Samira's plea and closing the door can both remain valid outcomes on that frontier. The system does not misunderstand or discard her meaning; policy chooses which loss to impose.
+
+The conspiracy intervention changes when the policy is allowed to settle the trade-off, for example by altering convergence timing, corroboration requirements or active weights. It does not invent the frontier and cannot absolve Pieter.

@@ -255,3 +255,116 @@ Do not yet:
 - revise the stable feedback edition between readers for minor issues.
 
 After the first complete trilogy draft, use the collected feedback alongside the title, structural, viewpoint-authority, temporal-form and kintsugi passes. At that point the full cost and value of every Book I irregularity will be visible.
+
+# Author-reading decisions and first integrated revision — later 6 August 2026
+
+This section supersedes any conflicting provisional remedy above. The author completed enough of the first read to authorize one integrated Book I revision based on all accepted decisions since Movement V was drafted.
+
+## Compression remains unproven
+
+Do not compress the business and institutional material merely because the architecture looks dense from above. The author's reading continues to find the detailed explanations pleasurable and necessary. Compression remains a hypothesis to test against specific reader fatigue, not a revision target or word-count goal.
+
+Review first for:
+
+- reorientation failures when names, companies or concepts return;
+- repeated chapter engines that create predictability;
+- explanation that genuinely continues after the scene has done the work.
+
+Prefer selective re-entry and metadata before cutting substantial material.
+
+## Samira and Tariq
+
+The author finds `The red mug` works as the emotional handoff. Keep it unchanged.
+
+Tariq may require more independent life and reader attachment, but do not add material yet. Wait for other readers to establish whether he is experienced chiefly as Samira's brother or chiefly as the final structural victim.
+
+## Unreliable narration — locked
+
+Preserve:
+
+1. aphoristic remembered dialogue as Pieter's semantic compression of other people;
+2. Pieter's stable voice across decades as the older narrator reconstructing his younger selves;
+3. no explicit discrepancies, self-corrections or authorial signals added merely to reveal the device;
+4. rare non-Pieter viewpoints as earned ruptures;
+5. unexplained character disappearances and memoir gaps where they serve selection and negative space.
+
+Book II returns to earlier periods only for backstory the conspiracy plot requires. It must not become a project to repair or reframe Book I.
+
+## Viewpoint and prose progression — applied for testing
+
+`The shared account` has received a genuine stylistic revision. Its dialogue may remain clean where the shared layer mediates it, but the surrounding prose now admits bodily interruption, sensory remainder, incomplete ownership and an unsealed ending.
+
+Use the progression:
+
+> Pieter's prose explains experience. Other viewpoints begin to inhabit it. Amsterdam no longer has time to understand it.
+
+Do not extend viewpoint switching merely to relieve monotony.
+
+## Mediation-language chronology — applied for testing
+
+Review Movement V against the capability available in each dated chapter. Early chat remains visibly authored; later translation, shared context, summary, procedural language and anticipatory action increasingly shape dialogue and perception.
+
+The system may clean what is said. Non-Pieter prose should not automatically clean what the exchange means.
+
+## Orientation metadata — applied for testing
+
+Most classified or reconstructed chapters now carry a short italic location/circumstance line beneath the title. The labels reduce disorientation without adding exposition inside scenes and may plausibly belong to Pieter, Recall, an archive or editorial mediation.
+
+Labels are omitted from formal breaches:
+
+- `Berlin — 9 November 1989`;
+- `Turn on the television — 11 September 2001`;
+- `The Neer Camp — Third Day`;
+- `Amsterdam Centraal — October 2048`.
+
+The absence of classification should help these chapters escape the memoir/reconstruction container.
+
+## Historical and temporal hierarchy — locked
+
+Selected retrospective anachronisms may remain, including older Pieter using later terminology such as `open source` for earlier practice. Raw logs, contemporary documents and material history remain period-sensitive.
+
+Do not fix temporal details when the correction materially harms story or emotional content. Seek a plausible formulation that preserves the scene first. Fix errors that only break chronology, causality or reader trust.
+
+Applied examples:
+
+- `Signals nobody can use — 2028` corrected to **2025** because the old date broke the direct acquisition sequence.
+- `Cleaning the boxes — February 1993` retained, but the advisory is now old and the vendor patch newly obtained. Pieter independently finds the still-undisclosed sibling flaw.
+
+## Productive irregularities — locked
+
+Preserve a small number of interpretable faults when they may plausibly be memory distortion, machine translation, documentary contamination or deliberate form.
+
+- Keep `Mevrouw Smit` as a local, jarring translation artifact.
+- Do not create a global rule that Dutch honorifics always survive translation.
+- Do not publish or preserve a master list distinguishing intentional irregularities from accidents.
+
+Fix only what weakens the book without keeping meaning alive.
+
+## Future-world choices — locked
+
+- Preserve the accelerated 2033–2048 timeline despite plausibility strain; it is necessary for Pieter to age into his own consequences.
+- Support the speed through uneven adoption, crisis acceleration, old systems, friction and failure rather than an exhaustive technical proof.
+- Keep the future specific in consequence and ambiguous in embodiment.
+- Keep `the shared layer` as the ordinary prose term rather than introducing unnecessary jargon.
+- Prefer experiential ambiguity over explicit interface descriptions unless the scene requires a clear mechanism.
+
+## Amsterdam aftermath — applied for testing
+
+The crisis remains immediate, present tense, outside Pieter and free of explanation.
+
+The aftermath now introduces the Pareto frontier only after the event. Pieter recognizes that the selection architecture descends from an institute protocol he wrote: preserve non-dominated outcomes, expose weights and let policy select. Samira's plea remained valid; policy chose a different loss.
+
+The impossible authorization changes when convergence occurs. It does not create the frontier or absolve Pieter.
+
+## Specific accepted prose and continuity changes
+
+- Added `No ticket, no service` to the early framework-company material.
+- Removed the later explanation of why `No confirmation, no memory` sounds like a support rule.
+- Replaced `The wall disappeared behind a city model` with `The city spread across the wall`.
+- Standardized Dutch station naming to `Amsterdam Centraal`, `Rotterdam Centraal` and `Utrecht Centraal`.
+- Replaced the explicit typed reply in `The shared account` with the ambiguous sequence: `They both opened the reply. For a moment, the channel held both of them. Then Noor let it go.`
+- Added minimal authority and participation orientation to the emergency-convergence meeting in `Before the words`.
+
+## New feedback edition
+
+The integrated revised manuscript produced from this pass becomes the next complete Book I version. Preserve the earlier feedback manuscript separately as the baseline used for the first critique.

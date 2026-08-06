@@ -97,3 +97,30 @@ Avoid chapters whose only content is watching or explaining Pieter.
 ## Centre of gravity
 
 Pieter remains the only life connecting all eras and all three books. The widening structure must deepen his tragedy rather than dissolve the trilogy into an evenly distributed ensemble.
+
+## Retrospective voice and remembered dialogue — 6 August 2026
+
+Pieter's sections use two distinct retrospective mechanisms:
+
+1. Other people's speech is retained through Pieter's semantic compression: the line he later believes mattered survives while hesitation, repetition and ordinary talk fall away.
+2. Pieter's own voice remains comparatively stable because the seventy-six-year-old narrator reconstructs his younger selves through later vocabulary and understanding.
+
+Do not add explicit mediation cues to prove either device during the current revision. Test reader response first.
+
+## Rare rupture rule
+
+Leaving Pieter's viewpoint must remain an earned rupture, not a rotating feature used to relieve monotony. Admit a non-Pieter chapter only when Pieter's mediation would prevent the event from being truthfully experienced or when another life must carry a causal line he cannot contain.
+
+Do not automatically fill Koen's disappearance, Anke's absence, the repaired years with Renske or other memoir gaps. Some omissions characterize what Pieter retained. Book II may revisit an earlier period only when its conspiracy plot requires that backstory; any reinterpretation of Book I is incidental.
+
+## Prose progression
+
+Use this broad movement:
+
+> Pieter's prose explains experience. Other viewpoints begin to inhabit it. Amsterdam no longer has time to understand it.
+
+Alternative viewpoints may admit sensory excess, unresolved emotion, simultaneity, bodily interruption and details that do not become lessons. The shared layer may still produce clean dialogue inside those chapters. Distinguish machine-mediated linguistic neatness from Pieter's retrospective neatness.
+
+## Metadata and breach
+
+Brief orientation metadata may accompany reconstructed or classified chapters. Omit it from formal ruptures that escape the memoir/Recall container, including the Berlin opening, the LARP chapter, `Turn on the television`, and `Amsterdam Centraal`.

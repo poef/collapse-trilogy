@@ -64,6 +64,7 @@
     "drafting/REVISION-CHECKLIST.md",
     "drafting/SCENE-TEMPLATE.md",
     "locations/_TEMPLATE.md",
+    "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
     "notes/INBOX.md",
     "planning/ACT-BOARD.md",
     "planning/AI-COLLABORATION.md",
@@ -138,7 +139,7 @@
     "world/SEMANTIC-LATENT-LANGUAGE.md",
     "world/TECHNOLOGY.md"
   ],
-  "current_artifact": "chapters/book-i-test/BOOK-I-MOVEMENT-V-TEST.md",
-  "current_artifact_status": "Movement V first complete diagnostic draft added; Book I now spans five movements and approximately 81,000 words, ending with Samira at Amsterdam Centraal and Pieter in the aftermath",
-  "current_planning_artifact": "planning/TEST-READING-CONCLUSIONS-2026-08-06-MOVEMENT-V.md"
+  "current_artifact": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
+  "current_artifact_status": "Integrated approximately 79,000-word Book I revision across five movements; accepted post-Movement-V decisions applied while Amsterdam Centraal remains protected",
+  "current_planning_artifact": "planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md"
 }

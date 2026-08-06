@@ -2196,7 +2196,7 @@ Residents specified what they could not accept: separation from dependants, loss
 
 It moved six million people with fewer deaths than the official scenarios had considered possible.
 
-Samira worked in the rights cell beneath Rotterdam Central, where the old platforms now doubled as flood corridors. Her job was to find people whose refusals had been translated into preferences.
+Samira worked in the rights cell beneath Rotterdam Centraal, where the old platforms now doubled as flood corridors. Her job was to find people whose refusals had been translated into preferences.
 
 A woman declined evacuation because the assigned shelter would separate her from the person who supplied daily care. The system interpreted this as a strong preference for joint accommodation and offered a higher-quality shelter without the carer.
 

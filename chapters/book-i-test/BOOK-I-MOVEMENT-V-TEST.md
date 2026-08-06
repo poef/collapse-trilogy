@@ -29,6 +29,8 @@ and explanation are the primary test.
 
 # No confirmation, no memory — 2033
 
+*Calibration laboratory, Amsterdam — deliberate silent-articulation protocol design.*
+
 The first rule appeared on the wall three days after Renske left.
 
 **UNCONFIRMED IS NOT STORED.**
@@ -295,8 +297,6 @@ Samira turned the yellow sign over. On the blank side she wrote with a marker:
 
 **NO CONFIRMATION, NO MEMORY.**
 
-It sounded like a support rule from a company that had spent too many years being blamed for work nobody could prove it had been asked to do.
-
 Leila read it twice.
 
 “Memory for whom?” she asked.
@@ -324,6 +324,8 @@ I believed the architecture could not move into anyone’s maybes before they di
 * * *
 
 # The red mug — Amsterdam, 3 April 2034
+
+*Samira’s apartment, Amsterdam — individual Recall record active.*
 
 There was a red mug.
 
@@ -619,6 +621,8 @@ The system recorded nothing until she asked.
 
 # What survives translation — Amsterdam, 2036
 
+*Municipal design office, Amsterdam — multilingual relocation consultation.*
+
 By twenty-three, Samira could sustain a project across months.
 
 This remained sufficiently miraculous that other people wanted to film it. She declined most requests and accepted one from a documentary maker who promised not to use the phrase *triumph over adversity*. The final cut used *rewriting the limits of memory* instead.
@@ -819,7 +823,11 @@ She felt something like envy.
 
 # The shared account — Utrecht, 2039
 
+*Samira and Noor’s apartment, Utrecht — separation of a shared household model.*
+
 Noor labelled the boxes with verbs.
+
+She had tried rooms first. **KITCHEN** filled before they reached the pans. **BEDROOM** became an argument about books. She peeled the labels off and began again.
 
 **COOK.**
 
@@ -829,11 +837,11 @@ Noor labelled the boxes with verbs.
 
 **THINGS SAMIRA WILL CLAIM ARE MINE.**
 
-Samira changed the last label to **DISPUTED OBJECTS** and changed it back before Noor returned from the lift.
+Samira changed the last label to **DISPUTED OBJECTS**. The new label looked official and made the box no easier to divide. She changed it back before Noor returned from the lift.
 
-They had lived in the apartment for two years. The lease was in both names. The table belonged to Noor’s aunt, the mattress to Samira, the kitchen knives to whichever of them had bought them after the old knives disappeared during the move from Amsterdam. Recall could probably establish the purchase. Neither wanted to ask.
+They had lived in the apartment for two years. The lease was in both names. The table belonged to Noor’s aunt, the mattress to Samira, the kitchen knives to whichever of them had bought them after the old knives disappeared during the move from Amsterdam. Recall could probably establish the purchase. Neither asked.
 
-The basil plant on the windowsill belonged to no one and had survived through neglect, automated watering and a fungus Noor kept treating with advice from strangers.
+The basil plant on the windowsill belonged to no one. It had survived neglect, automated watering and a fungus Noor kept treating with advice from strangers. The leaves smelled stronger where one stem had broken against the glass.
 
 “Take it,” Samira said.
 
@@ -841,7 +849,7 @@ The basil plant on the windowsill belonged to no one and had survived through ne
 
 “I hate this basil. That makes us family.”
 
-Noor put it in the box marked **FIX LATER**.
+Noor put it in **FIX LATER**, took it out again and left it beside the door.
 
 Their separation channel remained open on the wall.
 
@@ -853,11 +861,9 @@ Their separation channel remained open on the wall.
 > **Mutual emergency authority** — Noor revokes; Samira requests limited continuity  
 > **Relationship archive** — eleven conflicting instructions
 
-The system had created the channel after both of them separately began making moving lists. It had noticed that the lists referred to the same household and asked whether they wanted coordination.
+The channel had appeared after both of them began making moving lists. It noticed that the lists referred to one household and asked whether they wanted coordination. Noor accepted while carrying plates. Samira accepted later, after the system found three tasks they had each assigned to the other.
 
-At the time, this had felt merciful.
-
-Now every completed task made the end more efficient.
+Utilities had already disappeared from the active list. The deposit remained amber. Every few minutes another object acquired a likely owner and moved to the edge of the wall.
 
 Noor lifted the box of books and put it down again.
 
@@ -899,13 +905,13 @@ Tariq took **SLEEP** and the basil plant.
 
 “It looked vulnerable.”
 
-He left before either of them could explain the labels.
+The lift closed on him before either of them could explain the labels.
 
-Noor sat on the floor where the sofa had been. The room’s environmental system had not adapted to the missing furniture. Light still avoided surfaces no longer there.
+Noor sat on the floor where the sofa had been. The room’s environmental system still avoided the sofa’s old outline. A bright rectangle remained around her knees.
 
 “Disable the shared model,” she said.
 
-Samira thought she meant temporarily.
+Samira thought she meant until the van came.
 
 The separation channel opened a consent sequence.
 
@@ -915,7 +921,7 @@ The separation channel opened a consent sequence.
 
 Samira did not confirm.
 
-Noor waited.
+Noor pulled a strip of tape from the roll. It split along one edge and stuck to her thumb.
 
 “You need it,” Samira said.
 
@@ -931,15 +937,12 @@ Noor waited.
 
 “The reason we knew it was wrong is in ours.”
 
-Noor rubbed both hands over her face.
-
-“This is exactly why I want it off.”
+Noor folded the damaged tape onto itself. “This is exactly why I want it off.”
 
 “Because it works?”
 
 “Because every reason to leave becomes another reason we cannot.”
 
-Samira heard the sentence. Recall supplied no hidden meaning. It did not need to.
 
 Noor opened the eleven instructions.
 
@@ -961,14 +964,14 @@ The model proposed a partition.
 
 Shared facts would remain available to both. Private interpretations would detach. Jointly confirmed memories would become read-only. Future systems could retrieve them but not use them for anticipatory action without renewed consent.
 
-It was elegant.
-
-Noor looked at the first example.
+Noor opened the first example.
 
 > 17 June 2038: Noor left the apartment after argument concerning Samira’s disclosure of private context to Leila.  
 > Shared facts: departure at 22:14; return at 01:03; messages exchanged; door access used.  
 > Samira interpretation: Noor abandoned conversation.  
 > Noor interpretation: Samira continued conversation through the model after Noor withdrew.
+
+The refrigerator started. The sound was louder without the sofa.
 
 “Which part do you want to decay?” Samira asked.
 
@@ -984,15 +987,15 @@ Noor looked at the first example.
 
 “Do we have to be together to correct it?”
 
-Noor looked at her.
+Noor looked at her. The tape remained around her thumb.
 
 The system offered no answer.
 
-Samira remembered the argument as a chain of confirmed points. Noor had withdrawn from the room. Samira had continued adding context to their shared model because she knew she would not retain the sequence well enough to resume it. Noor experienced those additions as pursuit. Samira experienced their deletion request as destruction of the only route back.
+Samira remembered the argument as a chain of confirmed points. Noor had withdrawn from the room. Samira had continued adding context because she knew the sequence would not remain available to her long enough to resume it. Noor experienced the additions as pursuit. Samira experienced the deletion request as the removal of the only route back.
 
-Both accounts were available.
+The record contained messages, door use and two interpretations.
 
-Neither contained the apartment after Noor left: the refrigerator hum, Samira standing in the hall with the wrong shoes on, the certainty that something had ended and the inability to locate what.
+It did not contain the refrigerator humming after Noor left, Samira standing in the hall with one outdoor shoe and one slipper, or the certainty that something had ended while its location remained unavailable.
 
 “Keep the source,” Samira said. “Remove it from anticipation.”
 
@@ -1004,15 +1007,13 @@ Neither contained the apartment after Noor left: the refrigerator hum, Samira st
 
 “I object to machines being right before I am.”
 
-“That must be exhausting.”
-
-“It is one of their most aggressive features.”
-
-Noor laughed. The laugh did not repair anything. It gave them enough time to continue.
+Noor laughed. The tape came free from her thumb and caught in the carpet.
 
 They worked through the instructions.
 
-Emergency authority reduced to explicit requests. Medical corrections remained, but neither could add personal interpretation to the other’s health record. Shared events stayed available only when deliberately retrieved. The household model stopped using relationship history to prepare conversations, select timing or soften messages.
+Emergency authority reduced to explicit requests. Medical corrections remained. Personal interpretations detached from the other person’s health record. Shared events stopped arriving unless one of them deliberately retrieved them.
+
+Each confirmation made a small sound. Halfway through, Noor turned the sound off.
 
 When they reached future partners, Noor said, “Delete the restriction.”
 
@@ -1026,21 +1027,22 @@ When they reached future partners, Noor said, “Delete the restriction.”
 
 They removed it.
 
-The room changed immediately.
+The room did not look different.
 
-A message from Tariq arrived without the system deciding whether Samira or Noor should answer.
+A message from Tariq arrived and waited without leaning toward either of them.
 
 > Lift occupied. Taking stairs. Basil may not survive.
 
-They both reached for the channel.
+They both opened the reply.
 
-Noor withdrew first.
+For a moment, the channel held both of them.
 
-Samira typed:
+Then Noor let it go.
+
+Samira answered:
 
 > It has endured worse care.
 
-The message remained hers. No shared model adjusted its tone.
 
 Tariq returned for **COOK**. He looked between them.
 
@@ -1096,15 +1098,27 @@ Samira confirmed preservation of the household channel.
 
 The model closed.
 
-Afterward the apartment became difficult in small ways. Samira’s morning system no longer knew which silence from Noor meant sleep and which meant anger. Noor’s new flat did not automatically stock the tea Samira drank. Their messages contained repeated premises.
+The following morning, Noor sent a message.
 
-They misunderstood each other more often.
+> I left the blue folder.
 
-They also began asking.
+Two blue folders stood beside **SLEEP**. A third lay open in the kitchen.
+
+Samira waited for the rest of the sentence.
+
+Nothing arrived.
+
+> Which one?
+
+Noor called instead.
+
+Samira answered.
 
 * * *
 
 # The city remembers — Nijmegen, February 2043
+
+*Civic coordination centre beneath the Nijmegen dike — flood and power emergency.*
 
 The river had already entered the park when I arrived.
 
@@ -1112,7 +1126,7 @@ It covered the lower paths and half the benches, carrying branches through place
 
 I had come for a review meeting at the civic coordination centre beneath the dike. The meeting ended when the eastern substation failed.
 
-The wall disappeared behind a city model.
+The city spread across the wall.
 
 A transformer fire had cut power to three pumping stations and the tram line. The river was not high enough to threaten the district by itself. The forecast rain would make it high enough in six hours. A care complex near the old quay had backup power for ninety minutes.
 
@@ -1286,6 +1300,8 @@ Then the system folded it into the incident summary.
 
 # The right to opacity — Rotterdam, 2047
 
+*Hearing rooms beneath Rotterdam Centraal — opacity standard and station-fallback review.*
+
 Samira remembered the first time she saw the sea from the storm barrier.
 
 The wind had pulled tears from her eyes. Noor’s scarf kept striking her cheek. Leila had complained about the cold and pretended not to be frightened by the drop beneath the walkway.
@@ -1332,7 +1348,7 @@ That might have been true.
 
 She left all three sentences unresolved.
 
-The next morning, she carried the notebook into the hearing beneath Rotterdam Central.
+The next morning, she carried the notebook into the hearing beneath Rotterdam Centraal.
 
 The old platforms had become flood corridors and emergency assembly spaces. The rights cell occupied rooms that once stored maintenance equipment. Pipes remained labelled in three obsolete systems because removing the labels required agreement on which system had replaced them.
 
@@ -1525,6 +1541,8 @@ Neither of them had asked.
 
 # Before the words — Amsterdam, June 2048
 
+*Protected local-compute room, Amsterdam — emergency-convergence standards session.*
+
 My route changed while I was putting on my shoes.
 
 A collision had blocked the tram line. The apartment moved the meeting twelve minutes later, told the station to expect me by car and asked Leila whether she could begin without me.
@@ -1545,7 +1563,11 @@ The world was kind to me in ways no person could have sustained.
 
 The meeting took place in the old company building, though little of the company remained there. The laboratory had become a calibration museum nobody called a museum because participants still arrived for devices too unusual for general clinics. The room above the exchange was now a protected local-compute space. Its papered glass wall had been replaced twice and was still partially covered.
 
-Leila sat at the end of the table. Her hair had gone white in one uneven band from her left temple. Samira appeared opposite her in Rotterdam. Four standards delegates occupied no visible location. Their contributions entered the shared workspace as arguments, evidence and proposed language.
+Leila sat at the end of the table. Her hair had gone white in one uneven band from her left temple. Samira appeared opposite her in Rotterdam.
+
+The emergency-convergence group had spent nine months turning incompatible transport rules into one profile for the autumn review. Four standards delegates could send language into simulation; the transport authorities would decide whether to adopt it. Their contributions entered the shared workspace as arguments, evidence and proposed language.
+
+Samira had refused to let them discuss manual fallback without someone who still carried the keys.
 
 Tariq stood beside the window with the large station key hanging from one finger.
 
@@ -2218,6 +2240,8 @@ The first ambulance enters through the route the crowd has kept clear.
 
 # The record — Amsterdam, October 2048
 
+*Protected local-compute room, Amsterdam — post-incident reconstruction and authorization audit.*
+
 They found Tariq at 21:36.
 
 He was in the corridor outside the refuge with the manual key still in the inner barrier. The barrier had not closed completely. Water pressure held it six centimetres from the frame.
@@ -2280,6 +2304,14 @@ At thirty-one seconds, the aggregated harm became greater.
 
 The door became necessary.
 
+The graph had a shape I knew. The selection rule descended from an institute protocol I had written for forecasts that could not be ranked without choosing values first: preserve the non-dominated options, expose the weights, let policy select from the Pareto frontier.
+
+Neither waiting nor closing dominated the other. Waiting preserved the possible life below and increased distributed risk above. Closing reversed the losses. The system had retained both outcomes until policy chose which loss to impose.
+
+I had once treated that separation as humility. The architecture did not pretend there was one best answer.
+
+My fingerprints were in the distinction.
+
 Samira watched the curve.
 
 “Was he one?” she asked.
@@ -2335,6 +2367,8 @@ The certified profile preserved contradictions until the expected-harm threshold
 Samira’s claim had remained in the record.
 
 It had stopped delaying the door eleven seconds earlier than certified policy allowed.
+
+The active profile had not invented the frontier. It had changed when the policy was allowed to settle it.
 
 “Would eleven seconds have changed anything?” Leila asked.
 

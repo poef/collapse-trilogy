@@ -16,6 +16,7 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | premature semantic collapse | an incomplete thought settling too quickly into a nearby legible interpretation | critics/researchers? | 2048 | PROVISIONAL |
 
 | memory layer | technological cognitive layer grown from inner-speech capture and AI retrieval | planning / public term TBD | 2020s–2048 | PROVISIONAL |
+| shared layer | ordinary prose term for the interoperable mediation infrastructure; exact formal name and implementation remain open | users, institutions, narration | 2030s–2048 | PREFERRED PROSE TERM |
 | shared memory | selective or continuous exchange of interpreted autobiographical thought streams | public | 2030s–2048 | PROVISIONAL |
 | nucleation point | small intervention capable of triggering a phase transition in a metastable system | protagonist/researchers | various | PROVISIONAL |
 | Underworld | LPMud where the protagonist becomes a wizard and builds the 8×8 maze | students | early 1990s | PROVISIONAL NAME |

@@ -373,6 +373,8 @@ Then it released them again.
 
 # Berlin — 10 November 1989
 
+*Youth hostel and public telephone, West Berlin — family contact after the border opening.*
+
 The telephone accepted one Deutschmark at a time and returned none of them.
 
 I had waited until morning because calling during the night would have frightened everyone. By morning it had become clear that not calling during the night had frightened them more.
@@ -456,6 +458,8 @@ Then the fear arrived. Not much. Enough to make the coins difficult to pick up f
 * * *
 
 # Crosslink — 1991
+
+*University of Twente student residences — informal terminal and switching network.*
 
 The network was made from things the university had thrown away and things it had not yet noticed were missing.
 
@@ -650,6 +654,8 @@ It was an ordinary title. It meant I could create rooms and repair objects and a
 
 # The glider — 1991
 
+*University mathematics laboratory — unauthorised workstation demonstration.*
+
 Eva showed me the glider because the machine was expensive and the calculation was not finished.
 
 We were in a laboratory neither of us belonged to. She had permission to be there because she assisted a doctoral student who had permission to use the workstation. I was there because Eva had opened the door and failed to tell me to leave.
@@ -732,6 +738,8 @@ For weeks afterward, I drew the five cells in the margins of lecture notes. Some
 
 # Canterbury — 1992
 
+*Canterbury Cathedral — family visit using the recorded-audio route.*
+
 It was the last holiday we took as a family. A week travelling through southern England, all four of us still following the same route and sleeping under the same roof. Anke and I had already begun building lives elsewhere. After that summer, our parents could still gather us for meals and birthdays, but never again for a whole week.
 
 Canterbury Cathedral was one of the places my mother had decided we should see. At the entrance, the cassette player was included only if you paid extra.
@@ -763,6 +771,8 @@ I agreed with him.
 * * *
 
 # The Thursday table — 1992
+
+*Marit’s student room, University of Twente — weekly food, work and network gathering.*
 
 Thursday did not begin at a fixed time.
 
@@ -918,6 +928,8 @@ On the way back to my room, I carried the container in both hands because the li
 
 # Cleaning the boxes — February 1993
 
+*Marit’s student room and IRC channel #nightshift — unofficial review of a delayed SunOS patch.*
+
 Koen called it cleaning because maintenance sounded legitimate and hiding sounded frightened.
 
 The work began after midnight, when transatlantic lines were cheaper, university offices were empty, and system administrators were statistically more likely to be asleep. We met on IRC because the machines were in several countries and the people were too.
@@ -930,9 +942,9 @@ I was in Marit’s room with two old terminals, one telephone line and coffee th
 
 ```
 [00:43] *** Kain has joined #nightshift
-[00:43] <Kain> sun says urgent
-[00:44] <Spook> sun always says urgent
-[00:46] <Kain> cert copy landed
+[00:43] <Kain> sun patch finally landed
+[00:44] <Spook> for the old cert hole
+[00:46] <Kain> yes
 [00:47] <Pvos> which machines
 [00:49] <Kain> sparc, old sunos, local root
 [00:51] <Lemma> "local" is doing moral work there
@@ -940,7 +952,7 @@ I was in Marit’s room with two old terminals, one telephone line and coffee th
 [00:54] <Lemma> I am studying.
 ```
 
-The CERT mail had reached us through a route that did not belong to us. One of the Dutch incident-response people received vendor advisories before public release. Someone had left mail accessible on a system where a friend of a friend still had an account. The arrangement was temporary in the way geological eras are temporary.
+The CERT advisory was old. The patch was not. One of the Dutch incident-response people received vendor binaries before general distribution. Someone had left the accompanying mail accessible on a system where a friend of a friend still had an account. The arrangement was temporary in the way geological eras are temporary.
 
 Koen pasted the useful lines.
 
@@ -1078,6 +1090,8 @@ We had found a flaw in a patch meant to close another flaw. The machines still w
 
 # The first boundary — March 1993
 
+*Marit’s student room — meeting after a university disciplinary interview.*
+
 Koen was caught because a printer produced a page nobody had asked it to print.
 
 The page contained part of a password file, three command lines and the name of a university machine that officially did not communicate with the student network. It emerged at eight forty in the morning in an administration office two buildings away from the room where Koen had been working the night before.
@@ -1171,6 +1185,8 @@ The kettle clicked off behind him. Koen poured water into two mugs, handed me on
 * * *
 
 # The second association — 1994
+
+*University administration building — residence-network users’ association planning.*
 
 The university announced the residence network in a letter none of us had helped write.
 
@@ -1288,6 +1304,8 @@ Nobody suggested moving our table.
 
 # The wider net — 1994–1997
 
+*Student residences and wider online networks — Crosslink dispersal and transition.*
+
 The underground did not end so much as lose its centre. After Koen’s warning and the new law, Thursday evenings continued, but fewer people arrived with fresh routes or passwords. Underworld remained. Crosslink faded as the residence network reached more rooms. What disappeared was the assumption that every interesting machine was part of one shared territory.
 
 The change happened unevenly.
@@ -1394,6 +1412,8 @@ I volunteered for networking.
 * * *
 
 # Building HIP — August 1997
+
+*HIP’97 site, Almere — volunteer infrastructure setup before opening.*
 
 The first thing we built at HIP was a queue.
 
@@ -1536,6 +1556,8 @@ Across the field, pegs moved from the clothesline to cables. Lights appeared ins
 * * *
 
 # The temporary city — 8–10 August 1997
+
+*HIP’97, Almere — public camp in operation.*
 
 By Friday afternoon, the field contained more computers than the university department where I worked and fewer dry chairs than Marit’s student room had once contained.
 
@@ -1915,6 +1937,8 @@ He closed the terminal window and checked the cable again.
 
 # Printed code — 10 August 1997
 
+*HIP’97 publication tent — distribution of printed cryptographic source code.*
+
 The source code arrived as books because books were easier to export than software.
 
 This explanation was repeated often at HIP and never became less absurd.
@@ -2101,6 +2125,8 @@ I folded the map along an existing crease and put it in my pocket.
 
 # Teardown — 11 August 1997
 
+*HIP’97 site, Almere — dismantling temporary infrastructure.*
+
 By Monday morning, HIP looked less like a failed festival than a successful evacuation.
 
 The people had gone first. They left compressed traces: flattened grass, cable marks, rubbish collected into black bags, tent stakes missed in the soil, circles where groups had sat, handwritten signs whose instructions no longer referred to anything.
@@ -2264,6 +2290,8 @@ The road had seemed narrow when thousands of people arrived. With the traffic go
 * * *
 
 # The journey home — 11 August 1997
+
+*Almere station and westbound trains — volunteers returning after teardown.*
 
 The shuttle to Almere carried nine volunteers, fourteen pieces of luggage, three desktop computers, one rolled banner and the red boot.
 

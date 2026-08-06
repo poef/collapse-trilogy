@@ -521,3 +521,24 @@ This update incorporates ideas developed after the initial repository was create
 - The apparent ancient powers may originate in a far-future humanity so transformed that the past interprets its pressure as gods, monsters, archetypes, and conspiracy.
 - Short documentary fragments begin as historical texture in 1989, become network traffic around 2001, and eventually become possible direct noospheric signal.
 - The old 2171 worldbuilding is retained as an in-world scenario, ideology, and possible attractor rather than literal 2048 geography.
+
+## 2026-08-06 — Book I integrated post-Movement-V revision
+
+### Prose and continuity
+
+- Added dry orientation metadata beneath classified/reconstructed chapter titles; omitted it from the Berlin opening, LARP rupture, immediate 9/11 chapter and Amsterdam Centraal.
+- Revised `The shared account` so the surrounding prose escapes Pieter's retrospective compression while shared-layer dialogue may remain mediated and clean.
+- Added `No ticket, no service` to the 1999 framework-company sequence and removed the later explanatory callback.
+- Corrected `Signals nobody can use` from 2028 to 2025.
+- Retained February 1993 for `Cleaning the boxes`, reframing the CERT advisory as old and the vendor patch as newly obtained.
+- Standardized `Centraal` in Dutch station names.
+- Replaced the unclear city-display sentence with `The city spread across the wall.`
+- Clarified the emergency-convergence working group's limited authority and Tariq's presence.
+- Added Pieter's Pareto-frontier recognition to the Amsterdam aftermath without changing the immediate crisis scene.
+
+### Architecture and style
+
+- Locked retrospective mnemonic narration, rare viewpoint rupture and the decision not to add explicit mediation clues.
+- Added the chronological mediation-language progression for Movement V.
+- Preserved the accelerated future, ambiguous interface embodiment, `the shared layer` as ordinary terminology, and selected productive irregularities.
+- Kept compression and Tariq expansion as reader-feedback hypotheses rather than automatic revisions.

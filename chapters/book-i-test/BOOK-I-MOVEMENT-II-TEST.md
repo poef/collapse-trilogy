@@ -3,6 +3,8 @@
 **Fourth diagnostic prose pass. Provisional. 9/11 ending and movement seam revised; biographical firewall intentionally suspended.**
 # Back at the architect’s desk — August 1997
 
+*Netvorm office — Raster maintenance after HIP’97.*
+
 The image disappeared when the editor changed the title because the title was also the filename.
 
 Nobody had intended this. The first customer had wanted readable addresses, the second had wanted titles to update automatically, and somebody had connected the two requests by using the title to name the stored image. By the time I returned from HIP, three layers of the platform depended on the mistake.
@@ -163,6 +165,8 @@ Before going home, I changed the title three times and reloaded the page. The im
 * * *
 # The public terminal — 1998
 
+*Motorway restaurant — security review of a locked public web terminal.*
+
 The terminal stood in the corner of a motorway restaurant between a cigarette machine and a rack of tourist brochures.
 
 It was taller than I expected. The screen sat behind thick glass. A metal keyboard had keys designed to survive fingers, coins and anger. The card reader occupied a separate block beneath it. A small printer inside the cabinet produced directions, hotel addresses and receipts on paper that curled as it emerged.
@@ -300,6 +304,8 @@ Koen kept the train receipt for six months and forgot to give it to anyone.
 * * *
 # Company by invoice — 1998
 
+*Chamber of Commerce and Netvorm administration — conversion of unpaid employment into invoiced work.*
+
 I created my first company because a form had been missing for four months.
 
 Netvorm had agreed to pay me a staged architecture fee for designing and building the open core. The money came from a government programme intended to produce reusable software and employment. The total was ninety-six thousand guilders, paid over two and a half years if the project continued to meet its milestones.
@@ -414,6 +420,8 @@ I expected to close it when the project ended.
 
 * * *
 # The company fails — 1999
+
+*Netvorm office and customer calls — operational collapse before formal bankruptcy.*
 
 Netvorm did not announce its death.
 
@@ -576,6 +584,8 @@ We drank what remained.
 * * *
 # The first replacement — 1999
 
+*Customer meeting and Pieter’s living room — migration from the bankrupt company’s platform.*
+
 The first customer to move did not think of itself as leaving Netvorm.
 
 Its technical manager called and asked when we would take over support for the existing system. The shared server was still running. Editors could still log in. The bankrupt company’s answering machine still thanked callers for their message.
@@ -695,6 +705,8 @@ It did. We added it to the list.
 * * *
 # Four computers in the living room — 1999
 
+*Pieter’s living room — shared-company workday and Raster architecture dispute.*
+
 The company began work each day when the second person arrived.
 
 The first person was always me because the office was my living room.
@@ -738,6 +750,12 @@ Koen lowered them.
 “They agreed we worked them,” I said.
 
 Niels placed the statement on my keyboard. “They did not agree to transfer money for them. Keep the categories separate until the bank confuses them.”
+
+Koen looked at the deduction. “No ticket, no service.”
+
+“There was a ticket,” Niels said. “That is why we can dispute it.”
+
+Koen raised both hands again, though less far.
 
 Sander came at ten. The bus route to my building required a transfer at a stop with no shelter and a kerb that was unreliable on a good day. He arrived wet, angry at the municipality and carrying a folder thick enough to change whatever plans the rest of us had made.
 
@@ -902,6 +920,8 @@ She had already borrowed another copy.
 * * *
 # Inside the bank — 1999
 
+*Former De Nederlandsche Bank building, Enschede — first separate office beside the hosting company.*
+
 We moved out of my living room because the fifth monitor would not fit.
 
 The office was inside the former building of De Nederlandsche Bank. Our hosting friends occupied the secure parts: rooms built around controlled access, reinforced walls and the assumption that whatever entered should be difficult to remove without permission. Their servers stood where money had once required protection.
@@ -1017,6 +1037,8 @@ She pushed one of the containers toward me. “Eat before it gets colder.”
 * * *
 # Midnight, 2000
 
+*Hosting operations room, Enschede — Y2K changeover watch.*
+
 At eleven fifty-eight, every clock in the room showed a different time.
 
 The hosting company had synchronized its servers. Our workstations had been checked, corrected and checked again. The wall clock above the office door remained four minutes slow because nobody trusted it enough to repair it and everyone trusted it enough to use while making coffee.
@@ -1098,6 +1120,8 @@ An alert sounded in the operations room. We went back to see which old machine h
 * * *
 # The Saturday blast — 13 May 2000
 
+*Former bank building, Enschede — communications after the fireworks disaster.*
+
 The first explosion sounded like the university’s high-pressure laboratory had failed again.
 
 It was Saturday afternoon. Koen, Niels and I were in the bank building with two people from the hosting company. A customer wanted a new section online by Monday.
@@ -1156,6 +1180,8 @@ The channel continued with names I did not recognize.
 
 * * *
 # Who gets paid — autumn 2000
+
+*Company office, Enschede — cash-allocation meeting during delayed customer payments.*
 
 The bank balance was fourteen thousand, eight hundred and twelve guilders.
 
@@ -1294,6 +1320,8 @@ Niels erased the date beside it and wrote a new one underneath.
 * * *
 # The PDF — 2000
 
+*Company office — emergency conversion of a university project catalogue into a website.*
+
 The university’s list of active projects existed as a PDF because nobody could agree who owned the information required to make anything else.
 
 Public relations commissioned the website. Research administration supplied part of the document. Faculties supplied other parts. Project leaders corrected their own entries when they noticed errors. Some projects appeared twice. Others were missing because the person responsible had changed jobs.
@@ -1370,6 +1398,8 @@ We did not receive another university project.
 
 * * *
 # Quiet machines — 2000
+
+*Hosting facility, Enschede — review of announced demand against actual server use.*
 
 The bubble first appeared to me as a room full of fans.
 
@@ -1531,6 +1561,8 @@ I began to believe I was early.
 
 * * *
 # The first position — November 2000
+
+*Pieter’s living room and bank telephone service — purchase of a limited downside warrant.*
 
 I placed the order by telephone because the bank’s website did not support the warrant.
 
@@ -1714,6 +1746,8 @@ He put the request beside my account statement and went to make coffee.
 
 * * *
 # The last position — 2001
+
+*Company office and hosting facility — closure of the market position during the dot-com collapse.*
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 

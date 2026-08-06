@@ -1031,3 +1031,45 @@ before considering removal.
 **Reason:** This confirms that the conspiracy is real and turns Pieter's investigation into a genuine cat-and-mouse game rather than possible grief-driven pattern seeking.
 
 **Consequences:** Moth may preserve or expose a trace, verify Amsterdam's result, notice Pieter moving, or shape what he is allowed to find. Keep open whether she serves Janus, opposes it, failed to prevent the event, or protects an independent third position.
+
+### 2026-08-06 — Retrospective mnemonic narration
+
+**Status:** CANON FORM
+**Decision:** Pieter is unreliable through selection, compression and retrospective pattern-making. Other people's remembered dialogue may converge toward his register, and his own voice may remain stable because the old Pieter narrates younger selves through later vocabulary.
+**Reason:** The memoir itself should enact the novel's problem: preservation does not preserve a person whole.
+**Consequences:** Do not normalize aphoristic dialogue globally or add explicit clues proving the device unless substantive reader feedback requires them. Non-Pieter viewpoints remain rare and alter the prose's organizing intelligence.
+
+### 2026-08-06 — Classified chapter metadata
+
+**Status:** ACCEPTED TEST FORM
+**Decision:** Add a concise dry location/circumstance label beneath most chapter titles. Keep the label's provenance ambiguous between memoir, Recall, archive and editorial mediation. Omit it from formal ruptures that escape classification.
+**Reason:** This may solve density and reorientation without interrupting prose or simplifying the book.
+**Consequences:** No labels on the Berlin opening, the LARP chapter, the immediate 9/11 chapter or Amsterdam Centraal. Labels orient but never interpret.
+
+### 2026-08-06 — Historical accuracy hierarchy
+
+**Status:** CANON REVISION RULE
+**Decision:** Retrospective terminology may be anachronistic; logs, documents, dates, causality and material possibility remain period-sensitive. Do not correct an issue when the correction materially harms story or emotional truth unless the discrepancy itself breaks trust or causality.
+**Reason:** Historical accuracy is a constraint, not the novel's highest value.
+**Consequences:** Keep selected productive anachronisms; correct the 2028/2025 heading error; retain February 1993 for the SunOS scene while reframing the old advisory and newly obtained patch.
+
+### 2026-08-06 — Productive faults
+
+**Status:** CANON ARTISTIC PRINCIPLE
+**Decision:** Preserve a small number of interpretable irregularities that may be mistake, memory distortion, translation artifact, documentary contamination or form.
+**Reason:** The artifact should resist collapse into one authorized meaning.
+**Consequences:** Use sparingly; never break causality; do not annotate intent. `Mevrouw Smit` remains as a local translation artifact.
+
+### 2026-08-06 — Compressed future and ambiguous embodiment
+
+**Status:** CANON
+**Decision:** Preserve the 2033–2048 acceleration and Pieter's direct lifespan across it. Render the future through concrete consequences and social effects while leaving many interfaces and mechanisms open to reader imagination.
+**Reason:** Extending the timeline would destroy the single-narrator conceit and weaken the emotional causality of Amsterdam.
+**Consequences:** Use uneven adoption, crisis acceleration, old systems and friction to support plausibility. Keep `the shared layer` as the preferred ordinary term.
+
+### 2026-08-06 — Pareto frontier in Amsterdam reconstruction
+
+**Status:** ACCEPTED TEST
+**Decision:** Pieter recognizes in the aftermath that the crisis selection architecture descends from his work on preserving non-dominated outcomes and allowing policy to choose among them.
+**Reason:** A familiar, respectable optimization principle can explain how Samira's valid meaning remains preserved but powerless.
+**Consequences:** Do not explain it before or during the event. The hidden intervention changes convergence timing or weights, not the underlying moral structure.
