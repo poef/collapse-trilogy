@@ -32,5 +32,7 @@ Before creating or revising Movement I chapter files, read `drafting/BOOK-REVISI
 - `book-i-test/BOOK-I-MOVEMENT-III-TEST.notes.md` — Movement III provenance, accepted revisions, and final local cut.
 - `book-i-test/BOOK-I-MOVEMENT-IV-TEST.md` — current approximately 14,300-word Movement IV diagnostic draft, from the 2025 acquisition negotiation through the 2033 Renske confrontation.
 - `book-i-test/BOOK-I-MOVEMENT-IV-TEST.notes.md` — protected emotional architecture, music mechanism, dialogue controls, chronology, plausibility notes, and remaining revision risks.
+- `book-i-test/BOOK-I-MOVEMENT-V-TEST.md` — current approximately 13,100-word first complete Movement V diagnostic draft, from deliberate silent articulation through Samira's immediate Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+- `book-i-test/BOOK-I-MOVEMENT-V-TEST.notes.md` — movement architecture, temporal contraction, viewpoint controls, source provenance, provisional inventions, Amsterdam protections, and first complete Book I read questions.
 
-Do not treat this directory as canonical manuscript prose. Movements I and III are accepted working versions; Movement IV is the current complete diagnostic working version with a protected ending sequence. Movement II works structurally but awaits the focused dot-com/9/11 refactor described in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.
+Do not treat this directory as canonical manuscript prose. Movements I and III are accepted working versions; Movement II is the current accepted 9/11-ending pass; Movement IV has a protected confrontation; Movement V is the first complete ending diagnostic. Read all five together before reopening them broadly.

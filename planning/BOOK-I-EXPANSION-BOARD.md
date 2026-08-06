@@ -239,7 +239,7 @@ HIP has protected duration under `drafting/BOOK-REVISION-PRINCIPLES.md`. Its mun
 5. A recurring household carries the boon, dependence, multilingual access, shared memory, conflict, and institutional adoption.
 6. A refuser, incompatible person, or unrepresentable collective demand makes exclusion concrete before Amsterdam.
 7. Anticipatory cognition moves upstream into unfinished intention.
-8. Amsterdam Centraal shows extraordinary humane coordination and structural exclusion together; Pieter reconstructs the Berlin-like crowd pattern crossing into apparent agency, finds a known plea stripped of causal force, and discovers an impossible authorization trace. The scene should seem to complete the opening confession.
+8. Amsterdam Centraal shows extraordinary humane coordination and structural exclusion together. Samira experiences the immediate event while Pieter is absent; her known plea loses causal force. A separate aftermath lets Pieter reconstruct his responsibility and the impossible authorization trace. The prose should trust the reader to perceive the Berlin recurrence and apparent agency shift before Pieter explains anything.
 
 # Supporting-character work required
 

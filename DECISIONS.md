@@ -996,11 +996,21 @@ before considering removal.
 
 **Status:** PROVISIONAL BOOK-ENDING ARCHITECTURE
 
-**Decision:** At Amsterdam Centraal, Pieter's architecture makes an intelligible but weakly represented plea procedurally non-causal. An unidentified actor deliberately sharpens the weakness through legitimate mechanisms and leaves a valid but impossible authorization trace. Pieter is absent and reconstructs the event afterward. He recognizes the Berlin crowd pattern and realizes that it now appears to possess agency: individuality remains but has been assimilated into the larger pattern.
+**Decision:** At Amsterdam Centraal, Pieter's architecture makes an intelligible but weakly represented plea procedurally non-causal. Samira carries the crisis in immediate present-tense prose while Pieter is absent. The event itself does not explain the Berlin echo, crowd agency, or its meaning. Pieter reconstructs those mechanisms only in the aftermath, where an unidentified actor is shown to have sharpened the weakness through legitimate mechanisms and a valid but impossible authorization trace.
 
 **Reason:** Book One needs a devastating human consequence, genuine responsibility for Pieter, a civilizational threshold, and a concrete handoff into the Book Two conspiracy.
 
-**Consequences:** The hidden actor cannot be used as an alibi. Do not name Janus at Book One's end. Allow the reader to believe Amsterdam is the third ending until at least the end of Book Two. Later reveal that it was both a real ending and the event that set the larger ending into motion, creating Book Two's clock.
+**Consequences:** The hidden actor cannot be used as an alibi. Do not name Janus at Book One's end. Let the reader perceive the crowd recurrence and agency shift before Pieter formulates them. Separate the immediate event from the technical reconstruction, and return the final emotional beat to Samira's loss and refusal of synthetic closure. Allow the reader to believe Amsterdam is the third ending until at least the end of Book Two.
+
+### 2026-08-06 — Movement V temporal contraction
+
+**Status:** PROVISIONAL FORMAL DECISION
+
+**Decision:** Movement V uses progressively wider time jumps as Pieter ages while the world continues to renew itself, then collapses into continuous time at Amsterdam Centraal.
+
+**Reason:** The asymmetry makes Pieter's remaining life feel slower than the social and technological world around him, permits fifteen years of change to be inferred rather than catalogued, and increases the final event's pressure.
+
+**Consequences:** After the first complete Book I read, consider applying the technique selectively to earlier movements where it strengthens the book, except where historical accuracy or event chronology requires tight spacing.
 
 ### 2026-08-06 — Opening lines resolve only at Book Three's final threshold
 

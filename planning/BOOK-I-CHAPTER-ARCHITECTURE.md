@@ -306,53 +306,63 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 - **Turn:** Pieter uses a family member's request and procedural distinctions to preserve a consultation after Renske explicitly refuses involvement.
 - **Result:** successful navigation is exposed as distinct from consent and closeness. Protect the full confrontation through “Those are my maybes” and the Buffer's delayed fade.
 
-## 52. Deliberate silent articulation
+## 52. No confirmation, no memory — 2033
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** a separate assistive product detects trained, intentional silent articulation; AI reconstructs likely wording, shows uncertainty, and requires confirmation before persistence.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL MECHANICS.
+- **Turn:** Pieter and Leila establish that deliberate silent articulation, AI reconstruction, uncertainty display, and explicit confirmation remain separate acts. Nothing enters the personal archive without confirmation.
 - **Boundary:** this is not passive mind reading and remains distinct from the music device.
 
-## 53. The household's first boon
+## 53. The red mug — 2034
 
-- **Status:** OPEN INVENTION with recurring cast requirement.
-- **Turn:** a household uses deliberate capture to solve a concrete problem in memory, disability, care, language, or family continuity.
-- **Required effect:** the benefit changes ordinary life enough that rejection would carry a real cost.
+- **Status:** CURRENT DIAGNOSTIC SCENE / SOURCE-DERIVED.
+- **Viewpoint:** Samira.
+- **Turn:** Recall supplies enough provenance and delayed context for Samira to keep a promise to Noor without pretending to restore biological memory.
+- **Required effect:** the reader wants the technology; one unrecorded choice remains valuable.
 
-## 54. Across languages
+## 54. What survives translation — 2036
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** confirmed memories and intentions become retrievable through a machine-native semantic topology across languages.
-- **Cost seed:** something is transformed or simplified, but users accept it because access expands dramatically.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL MUNICIPAL CASE.
+- **Viewpoint:** Samira.
+- **Turn:** machine-native semantic representation improves multilingual civic coordination while revealing that accurate summaries can erase a social form the model lacks a category for.
 
-## 55. Shared memory
+## 55. The shared account — 2039
 
-- **Status:** PROVISIONAL SCENE FAMILY.
-- **Turn:** return to the household. Care and intimacy improve while correction, ownership, forgetting, and inferred reconstruction become relational conflicts.
-- **Guardrail:** no side reduces to privacy good or connection good.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL BIOGRAPHY.
+- **Viewpoint:** Samira.
+- **Turn:** Samira and Noor separate while negotiating a shared household model that cannot divide relationship history into cleanly owned records.
+- **Guardrail:** the technology makes the separation both kinder and harder.
 
-## 56. Ordinary civic boon
+## 56. The city remembers — 2043
 
-- **Status:** OPEN INVENTION.
-- **Turn:** a school, clinic, court, studio, home, or public service gains capabilities that make the layer politically and morally difficult to reject.
-- **Required:** reuse established people rather than add a disposable case.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL CRISIS.
+- **Turn:** a flood-and-power emergency demonstrates extraordinary humane distributed coordination; Samira prevents Henk and Inez from being separated by a medically safe plan.
+- **Form:** show the crowd-pattern without naming or explaining a Berlin callback.
 
-## 57. The edge
+## 57. The right to opacity — 2047
 
-- **Status:** OPEN INVENTION.
-- **Turn:** a refuser, incompatible person, or collective demand that the shared representation cannot contain becomes concrete before the final crisis.
-- **Required effect:** exclusion initially resembles an unfortunate exception, etiquette problem, calibration failure, or reasonable simplification.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL LAW AND STATION MECHANICS.
+- **Viewpoint:** Samira.
+- **Turn:** after discovering a synthetic autobiographical memory, Samira secures protection for contradiction, refusal, and unfinished meaning. Opacity can be preserved without becoming equally causal.
+- **Seed:** Tariq's manual refuge at Amsterdam Centraal remains open provisionally.
 
-## 58. Before the words
+## 58. Before the words — June 2048
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** assistance moves upstream into speech planning and unfinished intention. A successful synthesis can no longer be reconstructed as a set of consciously chosen positions.
+- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL STANDARD.
+- **Turn:** assistance moves upstream into unfinished intention. Pieter supports a crisis-convergence rule that permits action before explicit confirmation where delay increases expected harm.
+- **Contrast:** Tariq forces connected participants to restore premises that their shared layer normally omits.
 
-## 59. Amsterdam Centraal
+## 59. Amsterdam Centraal — October 2048
 
-- **Status:** LOCKED LOCATION AND FUNCTION / PROVISIONAL MECHANICS.
-- **Turn:** Pieter reconstructs extraordinary humane coordination after the event. The crowd pattern recalls Berlin, then appears to have acquired agency. A known intelligible plea is correctly recorded but stripped of causal force.
-- **Double cause:** Pieter's architecture contains the weakness; an unidentified actor deliberately sharpens it through legitimate mechanisms and an impossible authorization chain.
-- **Ending:** allow Pieter and the reader to believe this is the third ending. The boon remains real; individuality has become assimilated into a larger pattern. See `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`.
+- **Status:** CURRENT DIAGNOSTIC CLIMAX / PROVISIONAL MECHANICS.
+- **Viewpoint and form:** Samira, immediate present tense. Pieter is absent.
+- **Turn:** the crowd coordinates beautifully and humanely. Samira's plea that Tariq remains below is correctly transcribed, attributed, retained, and answered but cannot stop the isolation door.
+- **Guardrail:** no reconstruction, explicit Berlin callback, conspiracy explanation, or thematic interpretation during the event.
+
+## 60. The record — October 2048
+
+- **Status:** CURRENT DIAGNOSTIC AFTERMATH / PROVISIONAL CONSPIRACY TRACE.
+- **Turn:** Pieter reconstructs that his architecture permits the closure and that an actor sharpened the active profile through a valid authorization chain ending in a dissolved forecasting consultancy.
+- **Ending:** the hidden actor is not an alibi. Return to Samira refusing a reconstruction of Tariq's final minutes rather than end on the puzzle.
 
 # Review passes
 

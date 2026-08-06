@@ -13,7 +13,7 @@ Do not place an immediate Amsterdam 2048 crisis scene between the confession and
 
 ## 2048 as recurring present
 
-Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. It is not the first Janus trace. Pieter reconstructs the event after the fact and sees enough to believe he has witnessed the promised third ending, while an impossible authorization trace leaves causation unresolved and opens Book Two.
+Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. Samira carries the immediate event while Pieter is absent; he reconstructs it afterward and sees enough to believe he has witnessed the promised third ending. An impossible authorization trace leaves causation unresolved and opens Book Two.
 
 Book II opens directly in the ongoing 2048 crisis with P attempting to intervene, while gradually revealing that his investigation and conflict with Janus extend across many earlier years.
 

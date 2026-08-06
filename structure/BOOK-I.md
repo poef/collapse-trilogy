@@ -86,13 +86,11 @@ The late movement must receive the most sustained dramatic space:
 
 Connected strangers resolve a civic and transport disruption with astonishing humanity and speed. They reroute, shelter, translate, redistribute, and anticipate needs. The system visibly delivers what Pieter has spent his life wanting.
 
-People and demands the shared representation cannot contain are not attacked. They are compassionately simplified, mistranslated, or routed around. Pieter sees that the system is beginning to decide what can become collectively legible and actionable.
+Samira carries the immediate event in present tense while Pieter is absent. Her plea that Tariq remains below is correctly transcribed, attributed, preserved, and answered, but it cannot interrupt the isolation sequence. No person consciously chooses to ignore her.
 
-Pieter is probably not physically present. At approximately seventy-six, he reconstructs Amsterdam Centraal through recordings, witness feeds, system logs, and a sequence model after the decisive moment is over.
+The event does not name its Berlin resemblance, diagnose crowd agency, or explain the governing policy. The reader experiences the distributed movement and human consequence first.
 
-Connected strangers resolve a civic crisis with astonishing humanity and speed. Pieter first recognizes the distributed crowd motion from Berlin. Then he sees the inversion: in 1989 the crowd opened a world; here the pattern routes around an intelligible but weakly represented plea and closes one. The individuals remain locally free and recognizable, but their individuality has been assimilated into a larger pattern that appears to act through them.
-
-Pieter's architecture contains the real weakness. An unidentified actor sharpens it through legitimate crisis-convergence, salience, confidence, corroboration, propagation, or authorization mechanisms. The plea is correctly heard and recorded but stripped of causal force. The audit ends in a valid but impossible authorization identity.
+In a separate aftermath, Pieter reconstructs the event through recordings, witness feeds, system logs, and a sequence model. His architecture contains the real weakness. An unidentified actor sharpened it through legitimate crisis-convergence, salience, confidence, corroboration, propagation, and authorization mechanisms. The audit ends in a valid but impossible authorization identity, but the intervention does not absolve Pieter.
 
 The reader should accept Amsterdam as the promised third ending. Do not qualify that inference in Book One. The impossible trace turns the long cold case into Book II's active conspiracy while leaving Pieter responsible for the mechanism used.
 

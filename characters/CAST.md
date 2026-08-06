@@ -103,19 +103,45 @@ Her private doubts and public commitments may move in opposite directions. Her w
 
 Do not make her secretly responsible for convergence or merely the voice of the system.
 
-## Connected user and family — **Samira** and others [PROVISIONAL]
+## Connected user and rights designer — **Samira Ochoa** [PROVISIONAL]
 
-At least one recurring household should make connected life ordinary, valuable, conflictual, and difficult to reverse.
+Current diagnostic biography:
 
-Possible story contact:
+- Leila's daughter, born provisionally in 2013;
+- can retain facts, people, procedures, and feeling while days do not reliably become episodes she can later inhabit;
+- adopts Recall because it lets her keep a promise to Noor without pretending to restore biological memory;
+- develops a career finding people whom universal civic systems quietly exclude;
+- uses shared memory in love and household life, then negotiates its limits during separation;
+- develops the right to opacity after discovering that Recall can construct a synthetic autobiographical memory;
+- carries the Amsterdam Centraal event and refuses a reconstruction of Tariq's final minutes.
 
-- shared memory as genuine intimacy;
-- disability access, recovery, or enlarged participation;
-- a child who has never developed without mediation;
-- conflict over interpretation, consent, inheritance, and separation;
-- resistance to both compulsory convergence and romanticized disconnection.
+Samira must want, protect, repair, and refuse things not arranged as evidence for either side. Preserve her humour, professional ambition, love, family, irritation, and independent work. She is a constitutional dissident within connection, not a convert to Pieter's position.
 
-Samira must want, protect, repair, and refuse things not arranged as evidence for either side. She may become a constitutional dissident within connection rather than convert to Pieter's position.
+## Neural researcher and chosen family — **Noor** [PROVISIONAL]
+
+Current diagnostic biography:
+
+- works in Leila's assistive programme before Pieter's acquisition and notices the embodied conditions the software misses;
+- later becomes Samira's close friend and partner, then former partner and continuing chosen family;
+- gives Samira the green paper notebook with removed pages;
+- wants some shared history to decay without making herself responsible for maintaining Samira's continuity;
+- remains technically and emotionally involved without becoming the designated conscience of the system.
+
+Her age, family, work trajectory, and exact relationship chronology require review against Movement IV.
+
+## Railway maintenance engineer — **Tariq Ochoa** [NEW PROVISIONAL]
+
+Samira's older brother in the current Movement V diagnostic.
+
+Current story contact:
+
+- works inside physical railway infrastructure and uses ordinary mediation without deep cognitive integration;
+- preserves paper maps, manual routes, old radios, a hardwired telephone, and an east service refuge because modelled completeness repeatedly fails at the edge;
+- is funny, competent, irritating, and interested in practical maintenance rather than ideological refusal;
+- forces connected participants to restore premises their shared layer has omitted;
+- remains below the isolation door at Amsterdam Centraal.
+
+High risk: Tariq may feel designed backward from the climax. Before accepting him, write enough independent life, work, relationships, mistakes, and ordinary desire that Amsterdam takes a person rather than a mechanism.
 
 
 ## Ensemble rule — facets, variability, and off-page life

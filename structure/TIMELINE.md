@@ -128,6 +128,9 @@ Dates remain provisional unless marked canon.
 - **CANON:** Similar meanings can be related across natural languages.
 - **PROVISIONAL:** Couples, families, care networks, and institutions drive adoption.
 
+### Movement V temporal form
+- **PROVISIONAL FORMAL RULE:** narrative gaps widen from 2033 through 2047 as Pieter ages while the world accelerates; 2048 contracts from months into continuous time at Amsterdam Centraal and then a separate aftermath.
+
 ### 2035–2048 — democratic mediation and emergent agency
 - **PROVISIONAL:** Crisis-response systems evolve into continuous issue-specific mandates, delegation, and AI policy synthesis.
 - **CANON DIRECTION:** Visible decentralization can create functional centralization in shared ontology, memory, coordination, and direction.
@@ -140,7 +143,7 @@ Dates remain provisional unless marked canon.
 
 ### 2048 — third ending
 - **CANON:** P believes he caused the transformation.
-- **BOOK I END:** Pieter reconstructs Amsterdam Centraal after the fact. The crowd's coordination echoes Berlin but appears to have crossed into agency: individuals remain present while their individuality is assimilated into a larger pattern. A known plea is heard but made non-causal. Pieter's architecture creates the weakness; an unidentified actor sharpens it and leaves an impossible authorization trace. Both Pieter and the reader may understand this as the third ending.
+- **BOOK I END:** Samira experiences Amsterdam Centraal in immediate present tense while Pieter is absent. Her known plea is heard, preserved, and made non-causal as humane crowd coordination proceeds. In the aftermath Pieter reconstructs his architectural responsibility and an unidentified actor's valid but impossible authorization trace. The prose leaves the Berlin echo and apparent crowd agency for the reader to perceive before Pieter formulates them. Both Pieter and the reader may understand this as the third ending.
 - **BOOK II:** Pieter stops ratification at Gdańsk, then discovers that his intervention was forecast; the deeper mystery appears to involve knowledge originating beyond the present.
 - **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.

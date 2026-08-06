@@ -2,6 +2,8 @@
 
 ## Status
 
+**Historical Movement IV snapshot.** Current Book I and Movement V conclusions are in `planning/TEST-READING-CONCLUSIONS-2026-08-06-MOVEMENT-V.md` and `planning/STATUS.md`.
+
 Book I now has four diagnostic movements. Movement IV has been added as `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md`, with a provisional chronology beginning in 2025 and ending in 2033.
 
 The movement is a structural and emotional test, not canonical manuscript prose. Its opening acquisition sequence and final Renske confrontation work strongly enough to protect their core functions during later revision.
@@ -53,8 +55,8 @@ The current preferred provisional architecture is recorded in `scenes/BOOK-I-AMS
 Key points:
 
 - Pieter is absent and reconstructs the event afterward through recordings and system traces.
-- He consciously recognizes the Berlin crowd pattern.
-- The callback inverts: Berlin opened a world; Amsterdam closes one.
+- The event does not explicitly name the Berlin callback; distributed motion, local kindness, and the crowd changing shape should carry it.
+- Pieter may encounter the resemblance later in the aftermath, but should not become the reader's required interpreter.
 - The crowd-pattern appears to have crossed from emergence into agency.
 - Individuals remain locally present but their individuality is assimilated into the larger pattern.
 - A known, intelligible plea is correctly heard but loses causal force.

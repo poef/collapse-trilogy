@@ -117,11 +117,11 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 ### 2026-08-06 additions
 
-Book I now has four diagnostic movements. Movement IV begins with a provisional 2025 acquisition and carries the music-feedback arc through the protected Renske confrontation in 2033.
+Book I now has five diagnostic movements totalling approximately 81,000 words. Movement V carries the separate memory layer from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
 
 The music device changes attentional salience rather than conveying meaning; **the Buffer** is its provisional public nickname. Pieter's early AI agent and phone-to-smart-glasses progression remain implicit so the reader participates in constructing the future.
 
-Amsterdam Centraal now has detailed provisional architecture in `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`: Pieter reconstructs the event after the fact, recognizes an inversion of Berlin, sees individuality assimilated into an apparently agentic crowd-pattern, and finds evidence that an unidentified actor deliberately sharpened a weakness in his own architecture. Book One allows the reader to believe this is the third ending. Near Book Two's end, Amsterdam may be revealed as the event that set a larger ending into motion.
+Amsterdam Centraal now exists in diagnostic prose and in `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`. Samira carries the immediate present-tense event while Pieter is absent; the prose leaves the Berlin echo and apparent agency shift for the reader. Pieter reconstructs the mechanism afterward and finds evidence that an unidentified actor deliberately sharpened a weakness in his own architecture. Book One allows the reader to believe this is the third ending. Near Book Two's end, Amsterdam may be revealed as the event that set a larger ending into motion.
 
 The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell. A Moth viewpoint remains an option for Book Two's opening.
 
@@ -129,14 +129,14 @@ The fixed opening lines ultimately belong to Pieter at the end of Book Three imm
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Read the complete Movement IV diagnostic once more and record only specific local revisions; protect its concluding confrontation.
-2. Design and draft Movement V from deliberate silent articulation through Amsterdam Centraal.
-3. Define Amsterdam's known human stake, irreversible consequence, hidden intervention, and impossible authorization chain.
-4. Build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
-5. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-6. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
-7. Continue prose autobiographies and offstage chronologies for the major recurring cast.
-8. Apply the Movement I repair TODO only when that movement is deliberately reopened.
+1. Read all five Book I movements as one approximately 81,000-word novel and diagnose structure, emotional continuity, pacing, viewpoint, and the opening-line payoff.
+2. Test Movement V as a unit, especially Samira and Tariq's independent life, the widening time jumps, Amsterdam's immediate prose, and the aftermath's balance between grief and conspiracy.
+3. Record faults before revising; do not yet optimize Book I for Book II, finish general 2048 worldbuilding, or perform kintsugi repair.
+4. Apply the Movement I repair TODO only after the complete-book read determines its priority.
+5. Once Book I works, build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
+6. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
+7. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
+8. Continue prose autobiographies and offstage chronologies for the major recurring cast.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 

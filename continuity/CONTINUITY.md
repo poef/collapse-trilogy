@@ -28,6 +28,23 @@
 | 2040–2045 | latent semantic sharing | cross-language, machine-native geometry |
 | 2044–2048 | AI inside cognitive loop | convergence and noospheric coupling |
 
+
+## Movement V diagnostic chronology
+
+| Date | Viewpoint | Irreversible change |
+|---|---|---|
+| 2033 | Pieter | deliberate silent articulation remains unconfirmed and unstored until explicit user action |
+| 3 April 2034 | Samira | Recall lets Samira keep a promise to Noor; she chooses continued use |
+| 2036 | Samira | semantic retrieval works across languages; Samira begins municipal access work and receives Noor's paper notebook |
+| 2039 | Samira | Samira and Noor separate their household model while preserving chosen-family continuity |
+| February 2043 | Pieter | Nijmegen makes distributed semantic coordination default civic emergency infrastructure |
+| 2047 | Samira | the right to opacity preserves contradiction without granting equal interruptive force; Tariq's east refuge remains provisionally active |
+| June 2048 | Pieter | crisis convergence may act before completed confirmation where delay increases expected harm |
+| October 2048 | Samira | Amsterdam's isolation door closes after her correctly understood plea fails to stop it; Tariq dies below |
+| October 2048 | Pieter | audit reveals Pieter's architectural responsibility and a valid authorization chain ending in a dissolved forecasting consultancy |
+
+The dates, locations, Tariq, and exact mechanics remain provisional. The widening gaps and event/aftermath separation are the current formal test.
+
 ## Knowledge ledger
 
 | Concept | Book I P | Book II P | Book III P |

@@ -2,12 +2,13 @@
 
 ## Current phase
 
-Book I now has four current diagnostic movements:
+Book I now has five current diagnostic movements and a complete approximately 81,000-word diagnostic book:
 
 - Movement I: accepted approximately 19,500-word dialogue-closure pass in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
 - Movement II: approximately 15,900-word fourth draft ending on the immediate-documentary 9/11 scene in `chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md`;
 - Movement III: accepted approximately 18,200-word fourth draft in `chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md`, with the financial-wizard profile relocated after the LARP and the final cut that ends “The review” on the compensation-script argument;
 - Movement IV: approximately 14,300-word revised diagnostic draft in `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md`, from the 2025 acquisition negotiation through the protected 2033 Renske confrontation.
+- Movement V: approximately 13,100-word first complete diagnostic draft in `chapters/book-i-test/BOOK-I-MOVEMENT-V-TEST.md`, from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
 
 Movement I remains strong but has a pending revision TODO: the quantity-based maze coin trail, removal of the duplicated “Others pointed out...” sentence, restoration of Janus's camouflage origin and early spread, placement of Moth's first independent preservation beat, and the relationship/family repair list recorded in `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`.
 
@@ -15,7 +16,7 @@ The Movement II–III seam has now been tested. Movement II ends on 11 September
 
 Movement III is provisionally complete. Do not reopen it broadly before the full Book I pass, except for specific faults discovered in reading.
 
-Book I's ending and Book II's mystery relationship now have a stronger provisional architecture. Amsterdam Centraal is the end of denial, not the first Janus hint. Pieter reconstructs the event after the fact, recognizes the Berlin crowd pattern, and sees emergence cross into apparent agency as individual action is assimilated into a larger pattern. His architecture creates the exclusionary weakness; an unidentified actor deliberately sharpens it through legitimate mechanisms and leaves an impossible authorization trace. The reader should believe this is the third ending until at least the end of Book II.
+Book I now reaches Amsterdam Centraal in prose. Samira carries the immediate present-tense event while Pieter is absent; the scene does not explain its Berlin resonance or larger meaning. In the aftermath, Pieter reconstructs how his architecture made Samira's correctly understood plea procedurally non-causal and finds that an unidentified actor sharpened the active profile through a valid but impossible authorization trace. The reader should believe this is the third ending until at least the end of Book II.
 
 ## Current structural spine
 
@@ -73,13 +74,13 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 
 ## Most urgent next work
 
-1. Read Movement IV once more as a complete unit, preserving its protected confrontation while testing the Renske/mother causal chain, Leila's reticence, dialogue compression, and future-detail density.
-2. Design and draft Movement V from deliberate silent articulation through Amsterdam Centraal, including the recurring household, the known excluded stake, the crowd-agency threshold, and the impossible authorization trace.
-3. Apply the Movement I repair TODO, especially Janus's camouflage origin and early spread, only when the next full Movement I pass begins.
-4. Preserve Movements II and III as accepted working versions until the complete Book I read, reopening only identified local faults.
-5. Build Book II's multi-year clue ledger, 2048 clock, 2006 folder, Prague sequence, Moth archive, prior interventions, Gdańsk false victory, and optional Moth opening.
-6. Continue trilogy-level work on supporting-character lives, the Book Two suspect field, and the late Book Three novelty boundary.
-7. After Movement V exists, perform the first complete Book I structural and emotional read without attempting final kintsugi repair.
+1. Perform the first complete Book I structural and emotional read across all five movements, testing whether the book works at approximately 81,000 words and whether Movement V delivers on the opening lines.
+2. During that read, preserve the Movement IV confrontation and Amsterdam's event-before-explanation form; identify problems without immediately polishing or planting Book Two clues.
+3. Test whether Movement V's widening time jumps create Pieter's ageing and world acceleration, and whether Samira and Tariq have enough life to prevent the movement becoming a technology montage.
+4. Apply the Movement I repair TODO, especially Janus's camouflage origin and early spread, only after the complete-book diagnosis identifies the real priority order.
+5. Preserve Movements II and III as accepted working versions unless the complete Book I read reveals a specific seam or structural failure.
+6. After Book I works as a unit, begin Book II's multi-year clue ledger, 2048 clock, 2006 folder, Prague sequence, Moth archive, prior interventions, Gdańsk false victory, and optional Moth opening.
+7. Defer retroactive conspiracy seeds, wider temporal-pattern application, visual interface finalization, and kintsugi repair until the appropriate later firing points.
 
 ## Accepted test-reading conclusions
 

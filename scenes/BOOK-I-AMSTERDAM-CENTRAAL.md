@@ -14,9 +14,11 @@ The scene must show three truths together:
 
 The event should be complete and irreversible enough that the reader does not wait for a larger catastrophe before accepting it as the third ending.
 
-## Pieter is absent
+## Event and aftermath separation
 
-Pieter is approximately seventy-six and should probably not be physically present at Centraal. He learns what happened through video, system logs, witness feeds, and reconstruction after the decisive moment is over.
+Pieter is approximately seventy-six and is not physically present at Centraal. Samira carries the crisis in immediate present-tense prose. The event ends after the decisive moment without audit, conspiracy explanation, metaphysical interpretation, or Pieter's realization.
+
+A separate aftermath chapter lets Pieter encounter video, system logs, witness feeds, and reconstruction after the reader has already experienced the human consequence.
 
 This creates a historical-media progression:
 
@@ -28,14 +30,23 @@ He cannot intervene in the event itself. He can only reconstruct where action be
 
 ## Berlin callback
 
-The footage should initially look beautiful to Pieter. He recognizes pressure finding a direction, a crowd changing shape before any individual decides, and the same distributed movement he first encountered in Berlin.
+Do not name or explain the Berlin resemblance during the event. Show distributed movement, local kindness, direction without command, and a crowd changing shape around need. Trust the reader to make the connection.
 
-Then the inversion becomes visible:
+Pieter may later encounter a bodily or perceptual familiarity in the footage, but the aftermath should not convert the callback into a lecture or authorized interpretation.
 
-- Berlin's crowd opened a world;
-- Amsterdam's crowd efficiently routes around an unrepresented plea and closes one.
+## Immediate prose rule
 
-Pieter should consciously make the connection, but briefly and experientially rather than through an explanatory lecture.
+During the station crisis:
+
+- remain inside Samira's unfolding experience;
+- use present tense;
+- preserve incomplete information and local action;
+- do not explain the policy architecture;
+- do not introduce the impossible authorization trace;
+- do not state that the crowd is an agent;
+- end after the human consequence has become irreversible.
+
+The reader should feel the event before Pieter reconstructs it.
 
 ## Emergence crossing into agency
 
@@ -51,11 +62,9 @@ This is not a conventional hivemind and should not be described through borrowed
 
 ## Known human stake
 
-The excluded plea should belong to a person, household, relationship, or demand the reader already knows. The loss must not be introduced as an anonymous example at the same moment the principle is revealed.
+The current diagnostic version uses Samira's older brother Tariq, a railway maintenance engineer who has spent years preserving manual routes and an east service refuge at Amsterdam Centraal. Tariq and the exact mechanics remain provisional, but the excluded person must belong to a life already present in the movement.
 
-The demand should be immediately intelligible to an ordinary human: someone is still below, someone classified as safe is not safe, a person is missing, or an area declared clear is not clear.
-
-The system hears and records the plea. The tragedy is that the plea no longer has enough procedural weight to alter collective action.
+Samira's plea is immediately intelligible: Tariq is still below. The system hears, attributes, preserves, and responds to it. The tragedy is that the plea no longer has enough procedural weight to alter collective action.
 
 ## Double causation
 

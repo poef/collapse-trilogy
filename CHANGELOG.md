@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-08-06 — Complete Movement V diagnostic draft
+
+- Added `drafting/BOOK-I-MOVEMENT-V-BRIEF.md` and the approximately 13,100-word `chapters/book-i-test/BOOK-I-MOVEMENT-V-TEST.md` with notes.
+- Completed Book I's first approximately 81,000-word diagnostic form across five movements.
+- Implemented widening time jumps from 2033 to 2047, then months, continuous time at Amsterdam Centraal, and a separate aftermath.
+- Continued the IRC/MUD formal lineage through household channels, institutional chat, semantic reconstruction, and coordination without visible messages.
+- Made Samira the immediate viewpoint at Amsterdam while Pieter remains absent until the aftermath.
+- Removed explicit Berlin interpretation from the event and civic-boon scene; the reader encounters the recurrence before Pieter formulates it.
+- Made Tariq and the east service refuge the provisional known human stake; preserved Samira's plea exactly while stripping it of causal force.
+- Ended on Samira refusing reconstruction of Tariq's final minutes rather than on the impossible authorization puzzle.
+- Updated chapter navigation, status, architecture, timeline, canon, decisions, Book I structure, and Amsterdam scene constraints.
+
 ## 2026-08-06 — Movement IV, Amsterdam ending, and trilogy opening voice
 
 - Added the complete revised Movement IV diagnostic draft and notes, with acquisition and earliest music work shifted to 2025–2026.
