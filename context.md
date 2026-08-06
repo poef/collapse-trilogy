@@ -33,7 +33,7 @@ At the start of any substantial task, locate the freshest available copy of the 
 3. Treat remembered project context as orientation only when it conflicts with repository files.
 4. State the repository snapshot date when it matters. Read `project-index.json`, the top of `CHANGELOG.md`, and the newest dated file in `planning/` to determine freshness.
 
-The repository archive current when this file was created has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-02**. A later GitHub checkout or ZIP supersedes that snapshot.
+The repository archive current when this file was last updated has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-06**. A later GitHub checkout or ZIP supersedes that snapshot.
 
 Do not invent a GitHub URL, branch, commit hash, or repository state that is not present in the available source.
 
@@ -81,7 +81,7 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
-## Current state as of the 2026-08-02 snapshot
+## Current state as of the 2026-08-06 snapshot
 
 The project is translating the results of two compressed test novellas into guidance for the eventual full trilogy. The test novellas are diagnostic experiments, not canonical manuscript prose.
 
@@ -115,18 +115,28 @@ Pieter destroys the operational method for targeted spellweaving, acquires the a
 
 His final arc carries an understated messiah and sacrifice pattern. Sacrifice proves commitment, not correctness. The books must preserve secular, psychological, technological, religious, and noospheric readings.
 
+### 2026-08-06 additions
+
+Book I now has four diagnostic movements. Movement IV begins with a provisional 2025 acquisition and carries the music-feedback arc through the protected Renske confrontation in 2033.
+
+The music device changes attentional salience rather than conveying meaning; **the Buffer** is its provisional public nickname. Pieter's early AI agent and phone-to-smart-glasses progression remain implicit so the reader participates in constructing the future.
+
+Amsterdam Centraal now has detailed provisional architecture in `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`: Pieter reconstructs the event after the fact, recognizes an inversion of Berlin, sees individuality assimilated into an apparently agentic crowd-pattern, and finds evidence that an unidentified actor deliberately sharpened a weakness in his own architecture. Book One allows the reader to believe this is the third ending. Near Book Two's end, Amsterdam may be revealed as the event that set a larger ending into motion.
+
+The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell. A Moth viewpoint remains an option for Book Two's opening.
+
 ### Highest-priority work
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Design Book II’s suspect field, forecasts, clue ledger, pressure system, and false victory.
-2. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-3. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
-4. Expand hacker-community fracture, HIP’97, the dot-com collapse, and technology-development corridors.
-5. Write the complete personal music-device relationship sequence, including genuine success and a later confident intimate misreading.
-6. Write prose autobiographies and offstage chronologies for the major recurring cast before assigning detailed scene functions.
-7. Redesign Signals/Lives material using radically heterogeneous sources plus Pieter’s separate taxonomy.
-8. Test selective non-Pieter viewpoints against fairness and admission rules.
+1. Read the complete Movement IV diagnostic once more and record only specific local revisions; protect its concluding confrontation.
+2. Design and draft Movement V from deliberate silent articulation through Amsterdam Centraal.
+3. Define Amsterdam's known human stake, irreversible consequence, hidden intervention, and impossible authorization chain.
+4. Build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
+5. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
+6. Build a motivated experiential path through myth, religion, psychedelics, magic, and failed explanations.
+7. Continue prose autobiographies and offstage chronologies for the major recurring cast.
+8. Apply the Movement I repair TODO only when that movement is deliberately reopened.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 

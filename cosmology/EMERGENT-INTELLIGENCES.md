@@ -2,6 +2,14 @@
 
 **Status: CENTRAL AUTHOR-SIDE MODEL; READER-FACING INTERPRETATION REMAINS UNRESOLVED**
 
+## Amsterdam Centraal threshold
+
+Book One may end at the first moment Pieter can no longer describe higher-order agency as metaphor.
+
+The crowd's movement recalls Berlin, where a pattern emerged from many people and opened a world. At Amsterdam, the pattern appears to act through the people who produce it. Their private thought and local freedom remain, but individuality has been assimilated into a system-level action that can route around an unrepresented person without any participant choosing exclusion.
+
+This is apparent agency, not final ontological proof. An unidentified actor's targeted intervention may have forced the threshold into visibility.
+
 ## Core danger
 
 The final transformation is not a conventional hivemind.

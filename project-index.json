@@ -2,7 +2,7 @@
   "project": "Collapse",
   "working_title": "Collapse",
   "created": "2026-07-30",
-  "updated": "2026-08-05",
+  "updated": "2026-08-06",
   "status_labels": [
     "CANON",
     "PROVISIONAL",
@@ -32,6 +32,8 @@
     "chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.notes.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-III-TEST.notes.md",
+    "chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md",
+    "chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.notes.md",
     "characters/CAST.md",
     "characters/CHARACTER-LIVES.md",
     "characters/MOTH.md",
@@ -72,6 +74,7 @@
     "planning/TEST-READING-CONCLUSIONS-2026-08-03.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-04.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-05.md",
+    "planning/TEST-READING-CONCLUSIONS-2026-08-06.md",
     "planning/TITLES.md",
     "project-index.json",
     "reference/INFLUENCES.md",
@@ -80,6 +83,7 @@
     "research/NEURAL-MEMORY-INTERFACE.md",
     "research/RESEARCH-PLAN.md",
     "research/UNFIXING-THE-REAL-5293203.md",
+    "scenes/BOOK-I-AMSTERDAM-CENTRAAL.md",
     "scenes/BOOK-I-EMERGENCE.md",
     "scenes/BOOK-I-HACKING.md",
     "scenes/BOOK-I-MAZE.md",
@@ -128,7 +132,7 @@
     "world/SEMANTIC-LATENT-LANGUAGE.md",
     "world/TECHNOLOGY.md"
   ],
-  "current_artifact": "chapters/book-i-test/BOOK-I-MOVEMENT-II-TEST.md",
-  "current_artifact_status": "Movement II fourth diagnostic draft ends on immediate-documentary 9/11; Movement III fourth draft opens with chosen, imposed, and operated wizard personas; trilogy-first completion, protected viewpoint asymmetry, local relational time, premature ontological collapse, atemporal reachability, semantic disappearance, and book-as-black-swan ending are recorded",
-  "current_planning_artifact": "planning/TEST-READING-CONCLUSIONS-2026-08-05.md"
+  "current_artifact": "chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md",
+  "current_artifact_status": "Movement IV complete diagnostic draft added with 2025–2033 chronology, protected Renske confrontation, attentional music mechanism, provisional Buffer name, and Amsterdam Centraal double-causation architecture",
+  "current_planning_artifact": "planning/TEST-READING-CONCLUSIONS-2026-08-06.md"
 }

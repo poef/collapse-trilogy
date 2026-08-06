@@ -44,6 +44,18 @@ The noosphere is a working explanation, not a confirmed answer.
 | Middle | 2002–2028 | power and wizard reputation | prophecy investigated | origins and archive reinterpreted |
 | Late | 2028–2048 | connection created and collapse caused | transformation contested | explanation destabilized and control surrendered |
 
+## Opening-line progression
+
+The fixed two-line opening is spoken from the final threshold of Book Three, immediately before Pieter casts the book-as-spell.
+
+Each book temporarily appears to locate it elsewhere:
+
+- Book I: after Amsterdam Centraal;
+- Book II: after the prophecy conspiracy's false victory and deeper revelation;
+- Book III: the actual final threshold.
+
+Earlier interpretations remain valid partial meanings rather than misdirection to be discarded.
+
 ## Formal progression
 
 - Geography and chronology begin broad and contract toward Amsterdam and 2048.

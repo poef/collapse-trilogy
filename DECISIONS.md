@@ -343,7 +343,7 @@ recognition becomes possible.
 **Status:** CANON
 **Decision:** Place the music device, deliberate silent-articulation capture, reconstructed memory, implanted speech-planning detection, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.
 **Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.
-**Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown.
+**Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown. **Partly superseded on 2026-08-06:** acquisition and crude private music-feedback work may begin in 2025–2026; public maturation and the scalable memory chain remain later.
 
 ### 2026-08-01 — P acquires rather than founds the neural company
 
@@ -951,3 +951,73 @@ before considering removal.
 **Decision:** The wizard motif knowingly extends beyond Pieter. The author-director is consciously attempting cultural magic in the sense that a story can alter what people recognize, imagine, discuss, and do. The ethical limit is anti-authoritarian: the work may introduce a possibility but may not claim the right to select the reader's interpretation or guarantee the cultural result.
 **Reason:** Ambition without this limit would reproduce the premature collapse the trilogy opposes. Irony, doubt, criticism, obscurity, and the possibility of failure are safeguards rather than defects.
 **Consequences:** A pseudonym may serve both the formal removal of an authoritative centre and ordinary personal shelter. Do not convert that shelter into a heroic sacrifice myth. The author remains responsible for the work while declining to dictate what it becomes.
+
+## 2026-08-06 — Movement IV mechanism, protection, and chronology
+
+**Status:** PROVISIONAL STRUCTURAL DECISION
+
+**Decision:** Add the complete Movement IV diagnostic draft. Preserve Pieter's clipped structural voice while loosening the surrounding cast, compress lower-stakes procedural dialogue, and protect the full Renske confrontation through the delayed Buffer fade. Move the acquisition negotiation and earliest music-feedback work to 2025–2026 while keeping later maturation and public adoption in the 2030s.
+
+**Reason:** The movement's emotional arc supports Book One at novel scale. Early bespoke neural work is plausible before 2026 for a wealthy private adopter; the old rule placing the complete neural arc after 2028 was unnecessarily restrictive.
+
+**Consequences:** The movement remains malleable, but later rewrites may not erase the confrontation's procedural specificity or emotional accumulation. The pre-2026 technology must remain private, non-invasive, unreliable, expensive, and conservative in relation to existing systems.
+
+### 2026-08-06 — Music changes salience, not meaning
+
+**Status:** LOCKED PROVISIONAL EXPLANATION
+
+**Decision:** Music temporarily shifts the balance of Pieter's attention away from language, categorization, and verbal control, giving more foreground to latent nonverbal timing, pattern, social rhythm, and relational change. The device does not communicate another person's meaning.
+
+**Reason:** This explains why ordinary music helps, why musical feedback preserves ambiguity, why the device can genuinely improve Pieter, and why his interpretations remain fallible.
+
+**Consequences:** Pieter gradually names recurring forms and allows language to colonize the opening. The final intimate failure remains his interpretive and ethical act, not a semantic output from the device.
+
+### 2026-08-06 — The Buffer as public nickname
+
+**Status:** PROVISIONAL NAMING DECISION
+
+**Decision:** Use **the Buffer** as the working public nickname once Pieter's music device becomes culturally visible.
+
+**Reason:** It names the visible pause and public misunderstanding without explaining the actual mechanism. “Auto-Tune for empathy” is too explicit about music and foreshadows filtered meaning in the later memory system too early.
+
+**Consequences:** The company may retain a formal technical name. Public usage becomes impossible to control after the joke escapes.
+
+### 2026-08-06 — Implicit agent and interface disappearance
+
+**Status:** PROVISIONAL FORMAL DECISION
+
+**Decision:** Keep Pieter's early AI agent and its modality understated. A plausible invisible progression is remote AI through a mobile device, increasingly local AI resilient to connectivity loss, convergence of phone and smart glasses, and later cognitive mediation.
+
+**Reason:** Smart glasses fit Pieter's wealth, practical needs, and preference for continuous discreet assistance. Leaving the hardware partly unstated lets the reader imagine the technological continuity, which participates in the book-as-spell.
+
+**Consequences:** Show changing capabilities, failures, and disappearing interfaces. Do not insert a technology-history explanation.
+
+### 2026-08-06 — Amsterdam double causation and apparent third ending
+
+**Status:** PROVISIONAL BOOK-ENDING ARCHITECTURE
+
+**Decision:** At Amsterdam Centraal, Pieter's architecture makes an intelligible but weakly represented plea procedurally non-causal. An unidentified actor deliberately sharpens the weakness through legitimate mechanisms and leaves a valid but impossible authorization trace. Pieter is absent and reconstructs the event afterward. He recognizes the Berlin crowd pattern and realizes that it now appears to possess agency: individuality remains but has been assimilated into the larger pattern.
+
+**Reason:** Book One needs a devastating human consequence, genuine responsibility for Pieter, a civilizational threshold, and a concrete handoff into the Book Two conspiracy.
+
+**Consequences:** The hidden actor cannot be used as an alibi. Do not name Janus at Book One's end. Allow the reader to believe Amsterdam is the third ending until at least the end of Book Two. Later reveal that it was both a real ending and the event that set the larger ending into motion, creating Book Two's clock.
+
+### 2026-08-06 — Opening lines resolve only at Book Three's final threshold
+
+**Status:** TRILOGY-LEVEL DECISION
+
+**Decision:** The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell.
+
+**Reason:** Each book can partially decode the voice while preserving a final trilogy-scale reinterpretation.
+
+**Consequences:** Book One invites the reader to place the voice after Amsterdam. Book Two must offer another convincing apparent location. Book Three reveals the final speaker-position without certifying the spell's outcome.
+
+### 2026-08-06 — Moth viewpoint as Book Two opening option
+
+**Status:** OPTION, NOT CANON
+
+**Decision:** Consider opening Book Two from Moth's viewpoint. Show purposeful activity without explaining her allegiance, role in Amsterdam, or relation to Janus.
+
+**Reason:** This confirms that the conspiracy is real and turns Pieter's investigation into a genuine cat-and-mouse game rather than possible grief-driven pattern seeking.
+
+**Consequences:** Moth may preserve or expose a trace, verify Amsterdam's result, notice Pieter moving, or shape what he is allowed to find. Keep open whether she serves Janus, opposes it, failed to prevent the event, or protects an independent third position.

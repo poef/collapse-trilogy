@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-08-06 — Movement IV, Amsterdam ending, and trilogy opening voice
+
+- Added the complete revised Movement IV diagnostic draft and notes, with acquisition and earliest music work shifted to 2025–2026.
+- Locked the provisional explanation that music changes attentional salience rather than conveying meaning; added **the Buffer** as the public working name.
+- Preserved Pieter's clipped voice while directing dialogue variation into the surrounding cast and compression of low-stakes procedural scenes.
+- Protected the full Renske confrontation and delayed Buffer fade; recorded the remaining Renske/mother causal-chain concern.
+- Added `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md` with Pieter's after-the-fact reconstruction, Berlin inversion, assimilation into apparent crowd agency, double causation, and impossible authorization trace.
+- Established that Book One should let the reader believe Amsterdam is the third ending until at least the end of Book Two, when it may become the ignition point of a larger ending.
+- Established that the opening two lines ultimately belong to Pieter immediately before the Book Three spell.
+- Added the Moth-viewpoint Book Two opening as a non-canonical option.
+- Added implicit AI-agent / smart-glasses progression and expanded the final kintsugi review questions.
+- Updated canon, decisions, status, chronology, book structures, worldbuilding, cosmology, characters, reader promises, workflow, open questions, context, and index.
+
 ## 2026-08-05 — Movement II–III seam and trilogy ending decisions
 
 - Replaced the active Movement II diagnostic manuscript with the fourth draft ending on the immediate-documentary 9/11 scene.

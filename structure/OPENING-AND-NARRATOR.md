@@ -13,17 +13,19 @@ Do not place an immediate Amsterdam 2048 crisis scene between the confession and
 
 ## 2048 as recurring present
 
-Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. The event is not the first Janus trace or necessarily the causal beginning; it is the first operational manifestation Pieter can no longer deny. He knows his technology is materially involved without yet understanding how.
+Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. It is not the first Janus trace. Pieter reconstructs the event after the fact and sees enough to believe he has witnessed the promised third ending, while an impossible authorization trace leaves causation unresolved and opens Book Two.
 
 Book II opens directly in the ongoing 2048 crisis with P attempting to intervene, while gradually revealing that his investigation and conflict with Janus extend across many earlier years.
 
 Book III opens after the apparent discovery that Janus receives knowledge originating beyond the present.
 
-This creates a deliberate progression:
+The reader should repeatedly relocate the voice:
 
-1. I caused it.
-2. I can still control it.
-3. I misunderstood what it is.
+1. **After Book I:** Amsterdam appears to be the third ending and the natural moment of confession.
+2. **After Book II:** the conspiracy, forecast, and false victory provide another convincing apparent location.
+3. **At Book III's end:** the lines are finally understood as Pieter speaking immediately before he casts the book-as-spell.
+
+The earlier readings are partial rather than false. The final placement expands “because of me” without confirming the spell's outcome.
 
 ## Epistemic fairness
 

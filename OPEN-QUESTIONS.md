@@ -19,7 +19,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Why is he in Berlin on 9 November 1989?
 - What does he actively do during the Wall’s fall?
 - What form does his social awkwardness take in behaviour rather than diagnosis?
-- What does Pieter experience as different between responding through the music device and feeling genuinely close to someone?
+- **PARTLY RESOLVED:** Music changes attentional salience rather than giving Pieter meaning. What does genuine closeness still require that improved timing cannot supply?
 - When does he first realize that social success and intimacy are not the same thing?
 - Does he want affection, recognition, usefulness, admiration, certainty, or membership most?
 - Which moral line does he first believe inviolable?
@@ -756,3 +756,19 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - What distinguishes uncontrolled cultural participation from Ananke's ordinary funded dissemination?
 - How can the ending make reader participation materially possible without flattering the reader or implying that obscurity proves hidden significance?
 - Which later disturbances of time, date, archive, repetition, and machine-local chronology make the undated Neer Camp and 9/11 present tense read as method?
+
+## Movement IV and Amsterdam follow-up — 2026-08-06
+
+- Which exact person, relationship, or collective demand supplies the known human stake at Amsterdam Centraal?
+- What irreversible action follows from the plea losing causal force?
+- Which legitimate crisis mechanism does the hidden actor alter: salience, corroboration, confidence, propagation, convergence, authorization, or a combination?
+- What impossible identity terminates the valid authorization chain?
+- How much does Pieter's reconstruction show directly, and how much must the reader assemble from footage, logs, and conflicting summaries?
+- Which Berlin sensory detail returns strongly enough for recognition without turning the callback into explanation?
+- What evidence lets Pieter infer apparent agency rather than merely excellent coordination?
+- What exactly did Amsterdam activate, and when does Book Two reveal that the clock has been running?
+- Does Moth open Book Two? If so, what action proves conspiracy without revealing allegiance?
+- What Book Two climax gives the opening lines a second convincing temporary speaker-position?
+- In the Renske/mother sequence, what circumstance brings the device session to the flat without making the mother's vulnerability feel recruited for the experiment?
+- Which incisive lines in that sequence belong to the characters, and which are the novel polishing the wound too visibly?
+- What formal company name exists beneath the public nickname **the Buffer**?

@@ -14,11 +14,13 @@ It does not:
 - prescribe a response;
 - use a universal emotional vocabulary.
 
-It detects person-specific neural and physiological patterns and sonifies them into a private musical grammar.
+It detects person-specific neural and physiological patterns and sonifies changes into a private musical grammar.
+
+The provisional cognitive explanation is attentional rather than semantic. Pieter relies heavily on language, explanation, categorization, and verbal control. While music occupies the foreground, those processes yield some central attention, allowing latent nonverbal timing, pattern, social rhythm, and relational change to become more salient. Music does not tell him what the pattern means.
 
 ## Chronology
 
-The device belongs to the late era, provisionally around 2028–2033.
+The acquisition and earliest private experiments may begin around 2025–2026. Long calibration, public visibility, and institutional maturation continue through approximately 2033.
 
 Pieter acquires control of an existing neural-interface company after it demonstrates useful signal extraction. The music system becomes the first successful application built around Pieter himself.
 
@@ -33,6 +35,16 @@ Possible design elements remain open:
 - wearable control unit;
 - occasional audible tones other people can hear;
 - deliberate visual design rather than invisible consumer electronics.
+
+## Public nickname — the Buffer
+
+**The Buffer** is the provisional public name once the device becomes culturally visible.
+
+It can begin with a comedian, journalist, or colleague describing Pieter as “buffering” before an answer. The term is inaccurate but observably close to the effect: he pauses, something seems to process, and the instrumented version responds better.
+
+The company may use a formal name such as personal feedback instrument. Pieter may correct the nickname once. The correction helps make it permanent.
+
+Avoid **Auto-Tune for empathy** as the durable name. It explains the musical connection too directly and foreshadows the later problem of filtered meaning.
 
 ## Literary motif grammar
 
@@ -113,6 +125,14 @@ misunderstand her with greater confidence than before.
 
 The conflict must not prove the device false. It proves that accurate relational information is not
 the same thing as mutual discovery, consent, or closeness.
+
+## Protected Movement IV ending
+
+The current diagnostic sequence in `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md` is protected at the level of dramatic function.
+
+Pieter reserves a family consultation after Renske's explicit refusal, preserving every fact needed to permit the action while omitting the fact that should stop it. Renske refuses his procedural divisions, defends ownership of her possible futures, and leaves. Leila tells him to remove the Buffer. Its unresolved line continues briefly after the conversation has ended.
+
+Later revision may tighten wording but must preserve the cumulative moral and emotional sequence. The device has not failed; Pieter has.
 
 ## Why it is not the tragedy
 

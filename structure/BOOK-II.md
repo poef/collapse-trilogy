@@ -10,6 +10,8 @@ Who are the conspirators, how do they know the future, and can Pieter understand
 
 Book II is a genuine fair-play conspiracy mystery under present pressure. Its investigation is distributed across years rather than beginning at Amsterdam Centraal. The 2048 line turns a long ambiguous cold case into an active crisis; historical chapters reveal earlier forecasts, failed theories, Prague, Moth's archive, and prior attempts to identify or oppose Janus.
 
+For most of Book II, both Pieter and the reader may believe Amsterdam was the completed third ending. The hidden clock is that Amsterdam set a larger ending into motion. Do not reveal that extension until at or near Book II's end.
+
 The reader should be able to:
 
 - compare a finite suspect field;
@@ -21,13 +23,23 @@ The reader should be able to:
 
 Do not make the investigation merely a chase through increasingly strange revelations, but do not let it remain an intellectual archive exercise either.
 
+## Provisional opening option — Moth
+
+Book Two may open from Moth's viewpoint before returning to Pieter.
+
+The opening should prove purposeful conspiracy activity without explaining it. Moth acts rather than thinks exposition: she may preserve a trace, verify Amsterdam's result, decide what Pieter is allowed to find, notice that he has begun moving, or shape his route through the evidence.
+
+Keep open whether she caused Amsterdam, observed it, failed to prevent it, serves Janus, opposes Janus, or protects an independent third position. The reader knows both sides exist; the cat-and-mouse game is real even while allegiance and purpose remain obscure.
+
+**Status: OPTION, not canon.**
+
 ## Pressure system
 
 Book II needs four pressures operating together.
 
 ### Clock
 
-Amsterdam Centraal is the end of denial, not the beginning of Janus. Connection has crossed a threshold but has not stabilized. Pieter already possesses years of disputed evidence; the station is the first operational manifestation that makes the cold case an active crisis. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
+Amsterdam Centraal is the end of denial, not the beginning of Janus. It appears to be the third ending, but connection has crossed a threshold rather than stabilized. A valid but impossible authorization trace indicates that an actor inside the system deliberately made Pieter's existing weakness decisive. Pieter already possesses years of disputed evidence; the station is the first operational manifestation that makes the cold case an active crisis. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
 
 The Common Deliberative Layer and its proposed ratification provide the political horizon. Ratification is initially weeks away, leaving space for the Janus investigation, Moth's archive, the 2006 forecast, Prague, the ledger, and provenance disputes. Near Gdańsk, a crisis or political manoeuvre abruptly brings the decision forward and starts the hard countdown.
 

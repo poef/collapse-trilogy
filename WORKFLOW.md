@@ -167,5 +167,12 @@ Ask:
 - Where has the novel broken its own pattern, and has revision polished that break away or allowed it to become part of the form?
 - Does an irregularity belong to the novel's history, characters, material, or process, or was it manufactured merely to make the design look less designed?
 - Where has repair changed the work's meaning, and should the seam remain visible rather than being normalized into false inevitability?
+- Does this episode change Pieter's power, a relationship, the moral meaning of intervention, or the reader's understanding of the governing pattern—or merely provide another elegant example?
+- Is this character speaking from their own life, needs, limitations, and syntax—or supplying the exact corrective sentence the novel needs?
+- Has a polished sentence, balanced reversal, resonant object, or carefully placed ending closed an experience that should remain less resolved?
+- Does each major character possess a life, project, and field of attention outside Pieter's interpretation, including when Pieter is absent?
+- Has Pieter merely noticed a pattern or pressure—or has the prose silently allowed him to treat noticing as authority to interpret, decide, or act?
+
+Use these questions to expose over-control, not to impose a new master pattern. Preserve events that matter because they happened, characters who are wrong without becoming lessons, technical problems that remain technical, and contradictions the trilogy does not finally adjudicate.
 
 Do not manufacture asymmetry as camouflage for deliberate architecture. Kintsugi preserves real history; it is not random damage applied as style.

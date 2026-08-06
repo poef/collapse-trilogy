@@ -79,6 +79,21 @@ Characters may simply:
 
 Visible hardware becomes meaningful. It may signal poverty, institutional lag, age, specialist need, disability, distrust, fashion, subculture, deliberate privacy, or refusal of mediation.
 
+## Pieter's early personal agent
+
+Pieter may use unusually capable AI assistance before comparable systems become ordinary because he can afford bespoke access and tolerate experimental failure.
+
+Keep the modality implicit. A plausible author-side progression is:
+
+1. a mobile device connected to remote AI;
+2. increasingly capable local models that remain useful through network interruption;
+3. phone and smart glasses converging into one wearable system;
+4. later mediation moving from interface into memory and cognition.
+
+Do not narrate this as a product timeline. Let capabilities, failures, synchronization gaps, gestures, pauses, and disappearing screens imply it.
+
+The omission is formally useful. The reader supplies a particular technological continuity from constrained evidence. That participatory completion belongs to the book-as-spell: the interfaces disappear while the effect remains.
+
 ## Historical working bands
 
 These bands guide drafting. Exact devices, prices, Dutch adoption, network coverage, and specialist access must be checked for each dated scene.

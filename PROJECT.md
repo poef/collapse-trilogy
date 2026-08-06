@@ -22,7 +22,7 @@ The protagonist was born around 1972 and is seventeen in 1989.
 
 - In **1989**, he witnesses the fall of the Berlin Wall: the first time he sees a world end.
 - Around **2001**, the dot-com bubble bursts and ends the first imagined Web without ending the world. On 11 September, the post-Cold-War future closes far more abruptly: the second time Pieter sees a world end.
-- In **2048**, at age seventy-five or seventy-six, he witnesses a third ending caused in substantial part by his own work.
+- In **2048**, at age seventy-five or seventy-six, he reconstructs a third ending caused in substantial part by his own work and recognizes it too late to intervene in the event itself.
 
 ## Opening promise
 

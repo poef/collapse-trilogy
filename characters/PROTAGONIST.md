@@ -533,6 +533,12 @@ Pieter's final model may be brilliant, dangerous, grandiose, wrong, or several o
 
 His willingness to destroy the method must not become proof that the ontology was true. He may be containing a real physical discovery, an exceptionally effective manipulation system, or the most consequential expression of his lifelong need to turn patterns into agency.
 
+## Early AI agent and interface habit
+
+Pieter can live slightly ahead of the surrounding public because wealth gives him access to bespoke AI assistance. The agent should solve practical friction rather than function as announced futurism.
+
+Keep its interface implicit: first remote through a mobile device, later increasingly local, then converging with smart glasses. This suits Pieter's preference for continuous discreet support and prepares the later memory system by teaching both Pieter and the reader to experience mediation after its visible interface has disappeared.
+
 ## Dialogue adaptation through the music device
 
 **PROVISIONAL FORMAL DIRECTION:** As Pieter adapts to the music device, his own conversation

@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-05
+Last updated: 2026-08-06
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -81,10 +81,14 @@ This file contains decisions already accepted in discussion. It should remain sh
 ## Opening, narration, and the book
 
 - **CANON:** The novel opens with exactly the two lines about the third world ending, alone on their own page. A page turn or hard cut leads directly to **Berlin — 9 November 1989**; no immediate 2048 crisis scene intervenes.
-- **CANON:** Book I ends at Amsterdam Centraal, where the connected system's genuine civic boon and structural exclusion become visible together. The event is not the first Janus trace or necessarily the causal start of the third ending; it is the first operational manifestation Pieter can no longer explain away. He recognizes that technology he helped build is materially involved before he understands the mechanism.
+- **CANON:** Book I ends at Amsterdam Centraal, where the connected system's genuine civic boon and structural exclusion become visible together. The event is not the first Janus trace. It is the first operational manifestation Pieter can no longer explain away, and it should persuade both Pieter and the reader that they have witnessed the promised third ending.
+- **PROVISIONAL:** Pieter is not physically present at Amsterdam Centraal. At approximately seventy-six, he reconstructs the event afterward through recordings, witness feeds, system logs, and modelled sequence.
+- **PROVISIONAL:** Amsterdam consciously echoes Berlin: Pieter first recognizes the same distributed crowd motion, then sees that the pattern now appears to act through people. Individuals remain present, but their individuality has been assimilated into a higher-order pattern that routes around an unrepresented plea.
+- **PROVISIONAL:** Pieter's architecture contains the exclusionary weakness, while an unidentified actor deliberately sharpens it through legitimate confidence, corroboration, propagation, crisis-convergence, or authorization mechanisms. The intervention must deepen rather than reduce Pieter's responsibility.
 - **CANON:** The opening Berlin movement is fast, immediate, and close to stream-of-consciousness. Use controlled retrospective leakage sparingly rather than continuous memoir explanation.
 - **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
 - **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
+- **CANON:** The two opening lines ultimately belong to Pieter at the end of Book III immediately before he casts the book-as-spell. Book I and Book II each provide plausible partial locations for the voice; the final reading expands rather than invalidates them.
 - **CANON:** Early narration has three distinct knowledge levels: the young protagonist’s experience, the older narrator’s incomplete interpretation, and the understanding reached only during the final arc.
 - **CANON:** By the opening, the narrator knows his old conventional conspiracy model no longer fits but has not yet formed the atemporal noospheric explanation.
 - **PROVISIONAL:** The physical novel written in 2026 is itself a noospheric intervention needed in 2048.
@@ -288,8 +292,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 ## Revised era boundaries and strand progression
 
 - **CANON:** The early era spans 1989 through the end of the 1989–2001 world.
-- **CANON:** The middle era spans the post-2001 world through the threshold of the neural-company acquisition around 2028.
-- **CANON:** The late era spans the neural-interface project, the growth of the memory layer, and the 2048 crisis.
+- **CANON:** The middle era spans the post-2001 world through the neural-company acquisition and earliest bespoke music-feedback experiments around 2025–2026.
+- **CANON:** The late era spans the public maturation of the neural project, the growth of the memory layer, and the 2048 crisis.
 - **CANON:** The uneven temporal spacing is intentional. Youth is narrated through dense change; established adulthood through larger jumps; the final crisis compresses again.
 - **CANON:** Each era has an independent trilogy arc:
   - early: belonging found, fractured, abandoned;
@@ -337,10 +341,12 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Technology chronology
 
-- **CANON:** Before 2026, all depicted technology must already exist in recognizable real-world form or be a conservative use of then-existing systems.
-- **CANON:** The speculative neural and cognitive technology belongs to the late era.
+- **CANON:** Before 2026, depicted technology must already exist in recognizable real-world form or be a conservative, expensive, bespoke use of then-existing systems.
+- **CANON:** Private neural-company acquisition, assistive work, and crude music-feedback experiments may begin before 2026. Portable public products, scalable memory infrastructure, and widespread cognitive mediation remain later developments.
 - **CANON:** Pieter does not found the neural-interface company. He acquires a major stake or control after its founders demonstrate promising signal-extraction prototypes.
-- **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies Pieter's own latent social-emotional processing.
+- **PROVISIONAL:** The music device is the first successful personal application: a visible, unique, closed-loop instrument that sonifies Pieter's own latent nonverbal timing and relational processing.
+- **PROVISIONAL:** Music shifts attentional balance rather than carrying semantic content. Pieter's language-dominant cognition yields enough foreground for latent timing, pattern, and relational change to become salient; he still supplies every interpretation.
+- **PROVISIONAL:** Once publicly visible, the device acquires the nickname **the Buffer**, probably through a joke about Pieter pausing or “buffering” before answering.
 - **CANON:** The music device and memory device use related engineering methods but address different cognitive functions.
 - **CANON:** The music device is personal, transient, nonverbal, ambiguous, and not itself the source of the tragedy.
 - **CANON:** It genuinely improves Pieter's timing, attention, social participation, and capacity for intimacy, but it does not provide another person's meaning or create closeness by itself.

@@ -5,8 +5,8 @@
 | Strand | Book I | Book II | Book III |
 |---|---|---|---|
 | Early, 1989–2001 | belonging found | belonging fractures | belonging abandoned |
-| Middle, 2002–2028 | power gained | prophecy conspiracy investigated | AI/neural origins and archive reinterpreted |
-| Late, 2028–2048 | connection created | transformation contested | control surrendered |
+| Middle, 2002–2028 | power gained; neural acquisition and first private feedback work begin | prophecy conspiracy investigated | AI/neural origins and archive reinterpreted |
+| Late, 2028–2048 | connection matures and becomes infrastructure | transformation contested | control surrendered |
 
 ## World endings
 
@@ -20,9 +20,9 @@
 
 | Date | Capability | Constraint |
 |---|---|---|
-| before 2026 | real-world computing, networks, AI, semantic search | no invented mature neural or memory tech |
-| 2026–2028 | real/near-term neural prototypes | limited signal extraction only |
-| 2028–2033 | P's personal music device | private, ambiguous, visible, closed-loop |
+| before 2025 | real-world computing, networks, AI, semantic search | no invented mature neural or memory tech |
+| 2025–2026 | acquisition, assistive prototypes, crude music feedback | conservative, bespoke, expensive, non-invasive, unreliable |
+| 2026–2033 | P's personal music device | private at first; ambiguous, visible, closed-loop; public maturation later |
 | 2032–2038 | deliberate silent-articulation capture | speech-motor input; explicit confirmation; distinct from music |
 | 2036–2042 | persistent autobiographical memory and implanted speech planning | AI inference, retrieval, eroding commitment boundary |
 | 2040–2045 | latent semantic sharing | cross-language, machine-native geometry |

@@ -108,7 +108,7 @@ Dates remain provisional unless marked canon.
 
 ## Late era — 2028–2048
 
-### 2028–2033 — music device
+### 2025–2033 — acquisition and music device
 - **PROVISIONAL:** Person-specific neural and physiological feedback is sonified into P's private motif grammar.
 - **PROVISIONAL:** The hardware is visible and publicly recognizable as part of P's identity.
 - **CANON:** It accesses P's own latent processing rather than interpreting other people for him.
@@ -140,7 +140,7 @@ Dates remain provisional unless marked canon.
 
 ### 2048 — third ending
 - **CANON:** P believes he caused the transformation.
-- **BOOK I END:** Amsterdam Centraal shows extraordinary connected coordination and structural exclusion together. It ends Pieter's ability to deny the pattern; he accepts that his technology is involved before he understands the mechanism.
+- **BOOK I END:** Pieter reconstructs Amsterdam Centraal after the fact. The crowd's coordination echoes Berlin but appears to have crossed into agency: individuals remain present while their individuality is assimilated into a larger pattern. A known plea is heard but made non-causal. Pieter's architecture creates the weakness; an unidentified actor sharpens it and leaves an impossible authorization trace. Both Pieter and the reader may understand this as the third ending.
 - **BOOK II:** Pieter stops ratification at Gdańsk, then discovers that his intervention was forecast; the deeper mystery appears to involve knowledge originating beyond the present.
 - **BOOK III:** stable future messages are ruled out; Pieter detects emergent agency, traces slower historical predecessors, and confronts the possibility that individuals remain free while becoming components of higher-order intelligence; future humanity becomes an unborn attractor in his unconfirmed model; the novel and film become counter-pattern.
 - **CANON:** P destroys operational spellweaving knowledge and buys the film rights.

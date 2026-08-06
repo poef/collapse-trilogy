@@ -71,7 +71,7 @@ Pieter acquires rather than founds the neural-interface company. The founders re
 
 The late movement must receive the most sustained dramatic space:
 
-- ordinary music already changes Pieter's timing and attention;
+- ordinary music shifts the attentional balance away from Pieter's language-dominant cognition and gives latent nonverbal timing more foreground;
 - the first prototype fails embarrassingly;
 - a genuine personal success lets him arrive in time while leaving meaning unresolved;
 - public success makes the mediated Pieter appear fixed;
@@ -88,7 +88,13 @@ Connected strangers resolve a civic and transport disruption with astonishing hu
 
 People and demands the shared representation cannot contain are not attacked. They are compassionately simplified, mistranslated, or routed around. Pieter sees that the system is beginning to decide what can become collectively legible and actionable.
 
-Amsterdam Centraal is not the first Janus hint or necessarily the causal start of the third ending. It is the first manifestation Pieter can no longer explain away. The civic boon remains real, structural exclusion becomes operationally visible, and Pieter knows technology he helped create is materially involved before he knows how. This delivers responsibility before causation and turns a long ambiguous investigation into Book II's active crisis.
+Pieter is probably not physically present. At approximately seventy-six, he reconstructs Amsterdam Centraal through recordings, witness feeds, system logs, and a sequence model after the decisive moment is over.
+
+Connected strangers resolve a civic crisis with astonishing humanity and speed. Pieter first recognizes the distributed crowd motion from Berlin. Then he sees the inversion: in 1989 the crowd opened a world; here the pattern routes around an intelligible but weakly represented plea and closes one. The individuals remain locally free and recognizable, but their individuality has been assimilated into a larger pattern that appears to act through them.
+
+Pieter's architecture contains the real weakness. An unidentified actor sharpens it through legitimate crisis-convergence, salience, confidence, corroboration, propagation, or authorization mechanisms. The plea is correctly heard and recorded but stripped of causal force. The audit ends in a valid but impossible authorization identity.
+
+The reader should accept Amsterdam as the promised third ending. Do not qualify that inference in Book One. The impossible trace turns the long cold case into Book II's active conspiracy while leaving Pieter responsible for the mechanism used.
 
 ## Full-length planning references
 

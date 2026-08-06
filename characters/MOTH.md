@@ -66,6 +66,16 @@ One preserved item is the real 2025 paper *Unfixing the Real: Relational Ontolog
 
 The paper must not be made into a hidden source text or explained as prophecy. Its uncanniness comes from being real, publicly findable, and close enough to the trilogy's relational ontology that a reader may suspect an elaborate planted joke. The archive record should remain dry; Moth's preservation supplies the only emphasis. See `research/UNFIXING-THE-REAL-5293203.md`.
 
+## Provisional Book Two opening
+
+Book Two may open from Moth's viewpoint.
+
+The purpose is to prove that purposeful conspiracy activity exists without explaining who she serves or what Amsterdam meant. She may preserve a trace, verify an outcome, notice Pieter moving, decide what he may find, or expose one clue while protecting another.
+
+Do not let her internal narration solve her allegiance. Keep open whether she caused Amsterdam, observed it, failed to prevent it, serves Janus, opposes Janus, or preserves an independent third position.
+
+**Status: OPTION, not canon.**
+
 ## Book progression
 
 ### Book I

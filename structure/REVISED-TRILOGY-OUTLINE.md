@@ -99,9 +99,9 @@ Nadia, an archivist and documentary researcher, helps P trace the story's public
 - **Strand role:** Converts private anomaly into sustained inquiry.
 - **Trilogy role:** Introduces the person best equipped to understand reception, stories, and the later film plan.
 
-## 10. Late era — Neural-interface company, Eindhoven or Amsterdam — 2028
+## 10. Middle/late threshold — Neural-interface company, Eindhoven or Amsterdam — 2025
 
-P buys a controlling stake in a small company led by Amira after it demonstrates reliable extraction of a few person-specific neural states. He does not understand the neuroscience better than its founders; he understands that the prototype points toward an interface nobody else has imagined. He offers capital and his own brain as the most demanding test case. **[NEW working name: Amira; NEW location]**
+P buys a controlling stake in a small company after it demonstrates limited person-specific signal extraction. The early work remains assistive, non-invasive, expensive, and unreliable. He does not understand the neuroscience better than its founders; he understands that the prototype points toward an interface nobody else has imagined. He offers capital and his own brain as the most demanding test case. **[Current Movement IV uses Leila, Noor, Jules, Henk, and Saskia; final cast remains provisional.]**
 
 - **Book role:** Begins the causal chain of the third collapse without making P the universal inventor.
 - **Strand role:** Turns middle-era wealth into late-era connection technology.
@@ -157,11 +157,11 @@ Implanted systems now detect attempted speech and speech planning before users c
 
 ## 17. Late era / Book I ending — Amsterdam Centraal — 2048
 
-A transport and civic disruption is resolved by connected citizens with astonishing speed. People reroute, offer shelter, redistribute medication, and anticipate needs before visible communication. The coordination depends on the technical ancestry Pieter can trace through his acquisition, music research, memory archive, latent semantic network, and anticipatory layer.
+Pieter is probably absent and reconstructs a transport and civic disruption through recordings, witness feeds, and system traces. Connected citizens resolve it with astonishing speed. The movement first recalls Berlin, then reveals an inversion: the crowd-pattern appears to act through people and routes around a known intelligible plea.
 
-Disconnected travellers and demands the shared ontology cannot represent are not attacked. They are compassionately simplified, routed around, or left at the edge of otherwise humane decisions. Pieter cannot yet explain the wider coherence, but he sees that the system has begun deciding what can become collectively legible and actionable.
+The plea is correctly heard and archived but stripped of causal force. Pieter's architecture contains the weakness. An unidentified actor sharpens it through legitimate crisis mechanisms and leaves a valid but impossible authorization trace.
 
-The scene echoes the two-line opening and leaves open whether the third world ending begins here or merely becomes visible here. Pieter accepts that the transformation exists because of choices he drove.
+The scene should persuade Pieter and the reader that this is the third world ending. Do not qualify that reading inside Book One. The impossible trace begins the active conspiracy while leaving Pieter responsible.
 
 - **Book role:** Ends on the genuine boon and structural cost of Pieter's creation.
 - **Strand role:** Connection reaches collapse after the book has shown how it was built.

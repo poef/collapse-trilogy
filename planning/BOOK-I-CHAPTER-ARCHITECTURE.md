@@ -272,20 +272,21 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 # Part III — Connection created
 
-## 46. Acquisition
+## 46. Acquisition — provisionally 2025
 
-- **Status:** CANON DIRECTION / RESEARCH.
-- **Turn:** Pieter buys control or a major stake; the founders retain knowledge, motives, and the ability to oppose him.
+- **Status:** CURRENT DIAGNOSTIC SCENE / CANON DIRECTION.
+- **Turn:** Pieter buys a major stake while preserving the assistive programme, separating its data from the new feedback research, and accepting obligations that do not become moral legitimacy for his own project.
+- **Current artifact:** `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md`.
 
-## 47. The first product
+## 47. Tuesday and the inherited company — 2025
 
-- **Status:** OPEN INVENTION around PROVISIONAL DIRECTION.
-- **Turn:** Pieter and the founder choose a private, ambiguous music interface rather than generic interpretation or command.
+- **Status:** CURRENT DIAGNOSTIC SCENE.
+- **Turn:** the acquisition becomes material through Henk's transport, an uncertifiable replacement board, tacit technician knowledge, and “Tuesday.” The new programme cannot inherit the first programme's legitimacy.
 
-## 48. Ordinary music; ugly prototype
+## 48. Ordinary music; wrong product; ugly prototype — 2025–2026
 
-- **Status:** PROVISIONAL SCENE FAMILY / RESEARCH.
-- **Turn:** ordinary music already helps; the first device is embarrassing, invasive, musically wrong, or useful only in controlled conditions.
+- **Status:** CURRENT DIAGNOSTIC SCENE FAMILY / RESEARCH.
+- **Turn:** Renske notices that ordinary music changes which parts of Pieter's mind occupy the foreground. The team abandons named states for continuous personal musical change. The first device is invasive, musically wrong, and inseparable from artefact and feedback.
 
 ## 49. Arriving in time
 
@@ -301,9 +302,9 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 ## 51. The confident misreading
 
-- **Status:** PROVISIONAL REQUIRED SCENE FAMILY.
-- **Turn:** Pieter trusts modelled timing or interpretation over what a close person chooses to say.
-- **Result:** successful navigation is exposed as distinct from closeness.
+- **Status:** PROTECTED CURRENT DIAGNOSTIC SCENE.
+- **Turn:** Pieter uses a family member's request and procedural distinctions to preserve a consultation after Renske explicitly refuses involvement.
+- **Result:** successful navigation is exposed as distinct from consent and closeness. Protect the full confrontation through “Those are my maybes” and the Buffer's delayed fade.
 
 ## 52. Deliberate silent articulation
 
@@ -348,9 +349,10 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 ## 59. Amsterdam Centraal
 
-- **Status:** LOCKED DIRECTION.
-- **Turn:** connected strangers coordinate care and logistics beautifully while people or demands outside the shared representation are compassionately simplified or routed around.
-- **Ending:** the third ending has begun or become visible; the opening confession is partially decoded; the boon remains real.
+- **Status:** LOCKED LOCATION AND FUNCTION / PROVISIONAL MECHANICS.
+- **Turn:** Pieter reconstructs extraordinary humane coordination after the event. The crowd pattern recalls Berlin, then appears to have acquired agency. A known intelligible plea is correctly recorded but stripped of causal force.
+- **Double cause:** Pieter's architecture contains the weakness; an unidentified actor deliberately sharpens it through legitimate mechanisms and an impossible authorization chain.
+- **Ending:** allow Pieter and the reader to believe this is the third ending. The boon remains real; individuality has become assimilated into a larger pattern. See `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`.
 
 # Review passes
 

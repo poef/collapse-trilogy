@@ -40,11 +40,15 @@ A non-Pieter chapter should briefly create a world in which Pieter is not the pr
 
 Remain overwhelmingly with Pieter. Rare departures create the first cracks in his authority and establish that other lives do not begin when he enters them.
 
-Possible viewpoints include Koen during consequences Pieter does not witness, Renske during the apparent success of the music device, or Leila before Pieter turns her work into part of his destiny.
+The current Movement IV test confirms that a Renske viewpoint can shift the organizing attention without announcing the change. Preserve the brief delayed recognition that Pieter has become the observed object. Future Book I departures should remain rare.
+
+Other possible viewpoints include Koen during consequences Pieter does not witness or Leila before Pieter turns her work into part of his destiny.
 
 ### Book II
 
 Widen selectively. Distributed knowledge suits the conspiracy mystery, and other viewpoints can supply urgency while Pieter pursues interpretation. They should advance separate causal lines rather than rotate through a procedural ensemble.
+
+**Opening option:** begin with Moth performing one purposeful action connected to Amsterdam or its trace. This may confirm that the conspiracy is real before Pieter investigates, but must not explain her allegiance, role, or full aim.
 
 ### Book III
 

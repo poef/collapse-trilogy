@@ -10,15 +10,15 @@
 - **Book II:** law, adulthood, divergent ethics, and P's attempts at control fracture that belonging.
 - **Book III:** the dot-com collapse ends one Web story; 9/11 closes the wider 1989–2001 world. P later converts separation and market success into role and power.
 
-### Middle era: 2002–2028 — power
+### Middle era: 2002–2028 — power and threshold
 
 - **Book I:** P appears after the crash as a financial wizard with wealth and influence.
 - **Book II:** he uses that power to investigate patterns, cases, literature, and apparent conspiracies.
-- **Book III:** the contemporary AI era and neural prototypes show how his pattern research leads him to acquire the company that begins the late-era project.
+- **Book III:** the contemporary AI era and neural prototypes show how his pattern research leads him to acquire the company and begin private feedback work before the late-era project becomes public infrastructure.
 
 ### Late era: 2028–2048 — connection
 
-- **Book I:** P acquires the neural company; the music device, memory device, latent semantic network, and cognitive loop culminate at Amsterdam Centraal, where the third collapse becomes visible.
+- **Book I:** the private neural work begun near the middle/late threshold matures into the music device, memory layer, latent semantic network, and cognitive loop, culminating at Amsterdam Centraal, which appears to be the third ending.
 - **Book II:** P attempts to control the transformation, stops ratification at Gdańsk, and discovers that his resistance was already part of the forecast.
 - **Book III:** he adopts the noosphere as his strongest unproven model, confronts an overwhelmingly strong attractor, discovers only a possible boundary in genuine novelty, destroys the method, and relinquishes authority.
 

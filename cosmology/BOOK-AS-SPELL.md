@@ -263,6 +263,12 @@ The book must not settle the distinction. The physical novel itself becomes part
 contamination by teaching readers to recognize the pattern while withholding the operational
 method.
 
+## Opening voice and reader completion
+
+The two opening lines ultimately belong to Pieter immediately before he casts the spell at the end of Book Three. Book One and Book Two each invite a persuasive earlier placement. The final reading contains those partial meanings rather than correcting them as false.
+
+The spell's participatory form also operates through controlled omission. Technologies such as Pieter's agent, smart glasses, and disappearing interfaces should be constrained enough to infer but not fully specified. Readers complete part of the future from their own assumptions. That imaginative construction is one modest way the artifact recruits participation without certifying any magical effect.
+
 ## Single unresolved ending rule
 
 The practical dissemination mechanism is established before Pieter's final spell is complete. The book then ends on his irreversible act of construction and surrender.

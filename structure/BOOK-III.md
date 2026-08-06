@@ -204,6 +204,14 @@ It does not show:
 
 End before confirmation. The book can know that Pieter completed the spell. It cannot know whether readers complete its outcome.
 
+## Final location of the opening voice
+
+The fixed opening lines finally acquire their complete speaker-position here: Pieter at the end of Book Three, immediately before he casts the book-as-spell.
+
+Book One's Amsterdam reading and Book Two's later apparent reading remain valid partial meanings. The final placement expands “because of me” to include what Pieter has built, enabled, opposed, and is now about to attempt.
+
+He speaks before the spell, not after observing its success. The opening promises responsibility, not outcome.
+
 ## Semantic disappearance
 
 Pieter's final sacrifice is not literal death. He destroys or surrenders the stable continuity by which the shared memory layer can remember, authenticate, model, predict, and authoritatively interpret him.

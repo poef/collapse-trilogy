@@ -205,7 +205,7 @@ remains unnarrated.
 
 All pre-2026 technology must be historically real or a conservative application of available systems.
 
-The speculative neural chain belongs to 2028–2048.
+Private acquisition, assistive work, and crude music-feedback experiments may begin in 2025–2026 as conservative, expensive, bespoke systems. Public maturation, scalable memory infrastructure, and the full cognitive loop belong to the later 2028–2048 arc.
 
 P does not found the neural company; he acquires a major stake or control after prototypes demonstrate signal extraction.
 
