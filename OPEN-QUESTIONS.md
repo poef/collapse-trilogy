@@ -545,7 +545,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ## The Prophecy Conspiracy
 
 - What is the finite suspect list presented to the reader?
-- Which three to five sealed forecasts form the fair-play clue spine?
+- Which three to five provenance-protected forecast fragments, instructions, commitments, or disputed records form the fair-play clue spine?
 - Which prediction fails, and why is that failure more informative than a success?
 - What arbitrary future fact does Cassandra conspicuously fail to provide?
 - Which clues implicate Janus, Recall, finance, religion, and Pieter himself?
@@ -607,24 +607,24 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ## Viewpoint architecture
 
 - Which one or two Book I departures most strongly reveal the first limits of Pieter's account?
-- Which Book II viewpoint supplies urgency without leaking the mystery?
+- How long should Book II remain exclusively with the nameless future Moth before Pieter or other viewpoints re-enter, and which later viewpoints carry independent causal lines rather than merely commenting on her mystery?
 - At what point in Book III does the story begin to escape Pieter formally?
 - Which events are better shown through later consequences than replayed from another angle?
-- Can Moth receive any interior chapter before the apparent solution without unfair concealment?
+- What information is genuinely unavailable to Moth at each stage, so her central viewpoint remains fair without artificial internal concealment?
 - Which full viewpoint candidates fail the admission test because the character would not actually be present?
 
 ## Book II pressure
 
-- What unresolved sealed forecast creates the immediate clock?
+- What unresolved forecast, instruction, contingency, or protocol creates the immediate clock without requiring a sealed-envelope proof device?
 - What technical, institutional, or social settlement becomes irreversible if Pieter waits?
 - Which actions has Janus prepared for before Pieter decides to take them?
 - What personally important life depends on each available intervention?
 - What exact political or evidentiary theory lets Pieter stop ratification at Gdańsk?
 - Which person, movement, or incompatible collective demand exposes the shared ontology's limitation before ratification?
 - How does the personal-veto scene show both the cost of absorbed refusal and the cost of failed coordination?
-- What precise sealed wording or provenance mechanism proves immediately that Pieter's characteristic intervention was forecast?
+- What operationally necessary provenance chain lets Moth prove that fragments or instructions predating Gdańsk already accommodated Pieter's characteristic intervention?
 - Who pays the cost of the victory, and why does that person not exist merely as Pieter's lesson?
-- How quickly after Gdańsk does the archive or ledger reveal the deeper mystery?
+- How long should the political victory breathe before Moth reconstructs the deeper forecast/provenance mystery?
 - What route links Gdańsk to the 2006 forecast, Prague, the ledger, and Janus continuity without becoming an extended denouement?
 
 ## Moth
@@ -771,3 +771,11 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - In the Renske/mother sequence, what circumstance brings the device session to the flat without making the mother's vulnerability feel recruited for the experiment?
 - Which incisive lines in that sequence belong to the characters, and which are the novel polishing the wound too visibly?
 - What formal company name exists beneath the public nickname **the Buffer**?
+
+
+## Book II / Book III formal metaphors
+
+- What should Book II's organizing metaphor be if Book I uses musical movements: files, versions, masks, provenance, layers, reconstruction, or something discovered in the detailed plot?
+- What should Book III's organizing metaphor be, and can the short-story/research-artifact interruptions participate in it rather than merely decorate it?
+- If JASON and Janus remain distinct, what concrete story work does the distinction do that one name cannot?
+- At what point does the nameless woman acquire the name Moth, who gives/claims it, and what changes when she does?

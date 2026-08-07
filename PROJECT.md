@@ -66,6 +66,16 @@ The project also has an explicit **crossover ambition**: broad narrative appeal 
 
 The principal cast does not contain the world. Short signals and brief lives outside the main plot begin as historical documentary texture, become network traffic and conspiracy archive, and may eventually become direct noospheric expression. The reader should first mistake the work for historical fiction before realizing that its form is participating in the cosmology.
 
+## Current trilogy dependency map
+
+Before detailed book planning, use `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional architecture. It organizes the trilogy around irreversible changes to character futures, reader models, and reread meaning rather than enforcing the older equal three-era/nine-act symmetry.
+
+Book II is currently Moth-led: she begins nameless, readers invest in her before familiar Book I characters return, and Pieter enters only when the mystery or later trilogy requires him. Early Janus may have an Anonymous-like porous collective form without the influence being named. The Gdańsk proof should arise from operationally motivated forecast provenance rather than an arbitrary sealed prophecy.
+
+Book III must show Pieter earning operational competence with the phenomenon he models as noospheric: noticing, testing, reproducing, targeting, recognizing the moral cost of control, destroying the powerful technique, and finally using the book as a weaker intervention whose result he cannot own.
+
+Each later book needs its own strong formal metaphor rather than repeating Book I's musical movements.
+
 ## Current philosophical spine
 
 The trilogy now scales one philosophical problem outward across the three books:
@@ -83,6 +93,10 @@ One central candidate is the capacity to affect the whole rather than merely be 
 The form should seek **consequential participation without sovereignty**: affect the reader and perhaps the culture without dictating what the effect must become.
 
 See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
+## Authorial prohibition — responsibility
+
+Do not state or explain as the trilogy's conclusion that every act has consequences, that inaction is itself consequential, or that responsibility therefore cannot be escaped. Let the plots make that pressure visible without resolving the trolley problem. No narrator or privileged character gets to provide the correct answer.
 
 ## Central emotional contradiction
 

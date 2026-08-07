@@ -48,7 +48,7 @@ Other possible viewpoints include Koen during consequences Pieter does not witne
 
 Widen selectively. Distributed knowledge suits the conspiracy mystery, and other viewpoints can supply urgency while Pieter pursues interpretation. They should advance separate causal lines rather than rotate through a procedural ensemble.
 
-**Opening option:** begin with Moth performing one purposeful action connected to Amsterdam or its trace. This may confirm that the conspiracy is real before Pieter investigates, but must not explain her allegiance, role, or full aim.
+**Current Book II direction:** begin with the woman who will later be known as Moth, keeping her nameless until she acquires that pseudonym. Stay with her long enough for the reader to become invested in her and in the forecast mystery before familiar Book I characters return. Book II may then alternate Moth, Pieter, and selected other viewpoints, and may remain mostly Moth's story. Pieter enters only when the mystery or trilogy needs him.
 
 ### Book III
 
@@ -89,7 +89,7 @@ Avoid chapters whose only content is watching or explaining Pieter.
 
 ## Character-specific cautions
 
-- **Moth:** delay interior access until it no longer requires unfair concealment.
+- **Moth:** central Book II interior access is now allowed because her knowledge should genuinely grow with the mystery. Preserve strict narrator fairness; do not hide facts she already knows.
 - **Anke:** no regular viewpoint. Her power comes from a few strong strokes and a life the book does not possess.
 - **Samira:** a viewpoint must concern something she wants, protects, repairs, or refuses; it must not become an experiential report written to settle the argument about connection.
 - **Renske:** show an already-moving life rather than an emotional commentary track on Pieter.
@@ -111,7 +111,7 @@ Do not add explicit mediation cues to prove either device during the current rev
 
 Leaving Pieter's viewpoint must remain an earned rupture, not a rotating feature used to relieve monotony. Admit a non-Pieter chapter only when Pieter's mediation would prevent the event from being truthfully experienced or when another life must carry a causal line he cannot contain.
 
-Do not automatically fill Koen's disappearance, Anke's absence, the repaired years with Renske or other memoir gaps. Some omissions characterize what Pieter retained. Book II may revisit an earlier period only when its conspiracy plot requires that backstory; any reinterpretation of Book I is incidental.
+Do not automatically fill Koen's disappearance, Anke's absence, the repaired years with Renske or other memoir gaps. Some omissions characterize what Pieter retained. Book II may revisit an earlier period when its conspiracy plot requires that backstory. Such returns should also support the deliberate reread architecture: after Book II, Book I should contain newly legible context without being retroactively invalidated.
 
 ## Prose progression
 

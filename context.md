@@ -112,7 +112,7 @@ The mystery must remain fair-play and reader-solvable at the human level, with:
 
 - a finite suspect field;
 - a clue ledger;
-- several sealed forecasts;
+- several forecast fragments, commitments, instructions, or provenance-protected records;
 - at least one failure;
 - at least one provenance dispute;
 - a present clock and approaching fulfilment;
@@ -120,7 +120,7 @@ The mystery must remain fair-play and reader-solvable at the human level, with:
 - personal exposure and cost;
 - a damaging false victory.
 
-The mystery should answer who is coordinating what and how forecasts are used while leaving the ontology open. The strongest apparent answer may still involve information originating beyond the present, but Gdańsk must demonstrate the harder residue: Pieter genuinely defeats the immediate plan and then learns that his intervention was already contained in a sealed forecast.
+The mystery should answer who is coordinating what and how forecasts are used while leaving the ontology open. The strongest apparent answer may still involve information originating beyond the present, but Gdańsk must demonstrate the harder residue: Pieter genuinely defeats the immediate plan and Moth then reconstructs operationally motivated evidence that predates the intervention and already accommodates the shape of his refusal.
 
 ### Book III — Chrysalis
 
@@ -576,3 +576,10 @@ The novel itself may be Pieter’s counter-spell: a shared artefact that remains
 - The concrete black-swan attempt is the book itself. Actual reader discussion, disagreement, criticism, adaptation, memory, and transmission become part of the unresolved intervention.
 - The fictional book is initially obscure and criticized; 2048 recovery does not prove real-world success. End without certifying that the artefact escaped Janus or changed the future.
 - Preserve the anti-authoritarian author-wizard limit: create a possibility without dictating interpretation or claiming the right to guarantee cultural effect.
+
+
+## Current trilogy dependency map — 7 August 2026
+
+Use `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level planning authority before detailed book plans. It preserves Book I's four major turns, rebuilds Book II as a nameless-Moth-first mystery with selective viewpoint widening and operational forecast provenance, and gives Book III an earned progression from anomaly detection to intentional noospheric use and the book-as-spell. The old equal era braid and nine-act matrix are historical/optional scaffolds rather than binding architecture.
+
+Important constraints: early Janus may be Anonymous-like without being named as such; JASON remains only a possible useful distinction; Gdańsk should not rely on a sealed prophecy unless concealment/provenance itself serves the conspiracy; each later book needs a distinct formal metaphor; Book III may use unexplained or labeled research short stories; Janus's inevitability is doctrine rather than fact; and the trilogy must never explicitly explain that action and inaction alike create responsibility.

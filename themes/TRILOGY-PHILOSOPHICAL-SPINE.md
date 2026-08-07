@@ -96,6 +96,14 @@ It is:
 
 The trilogy succeeds philosophically if words such as **agency**, **individual**, **system**, **freedom**, **consent**, **responsibility**, **humanity**, and even **we** have become harder to use naively, while the books have still refused to tell the reader what final position to adopt.
 
+## Authorial prohibition: do not solve responsibility
+
+Never let the narrator, the novel, or a privileged character explain as the trilogy's conclusion that every action has consequences, that refusal or inaction is itself consequential, or that responsibility therefore cannot be escaped.
+
+The books may repeatedly place characters in situations where acting, refusing, waiting, preserving, destroying or abstaining all alter the future. The reader should feel that pressure in the prose and outcomes. Nobody gets to solve the trolley problem for them.
+
+This is a hard restraint. The trilogy investigates responsibility; it does not provide a clean rule for escaping or assigning it.
+
 ## Relationship to existing themes
 
 The following remain important but are subordinate to this wider spine:

@@ -114,6 +114,7 @@
     "structure/THE-PROPHECY-CONSPIRACY.md",
     "structure/TIMELINE.md",
     "structure/TRILOGY.md",
+    "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
     "structure/VIEWPOINT-ARCHITECTURE.md",
     "test/collapse-test-novella-v3-emergent-gods.md",
     "themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md",
@@ -144,5 +145,7 @@
   ],
   "current_artifact": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
-  "current_planning_artifact": "planning/STATUS.md"
+  "current_planning_artifact": "planning/STATUS.md",
+  "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
+  "current_planning_sequence": "trilogy architecture -> detailed Book I plan -> detailed Book II plan -> detailed Book III plan -> prose drafting/revision"
 }

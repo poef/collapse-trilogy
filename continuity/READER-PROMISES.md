@@ -120,9 +120,14 @@ At the end of each act:
 - The two-line opening is not immediately explained. Amsterdam Centraal should feel like a sufficient decoding: both Pieter and the reader may believe it is the third ending. Book Two must not disabuse that reading until at or near its end, when Amsterdam can be revealed as both a real ending and the ignition of a larger one.
 - Samira carries the immediate Amsterdam event in present tense while Pieter is absent. The prose must let the reader perceive the crowd recurrence, causal exclusion, and emotional consequence before Pieter reconstructs or interprets them.
 - The final speaker-position of the opening is Pieter at the end of Book Three immediately before the book-as-spell. Earlier readings remain valid partial meanings.
-- Gdańsk delivers a real political victory before the sealed forecast turns it into a deeper mystery in the same movement.
+- Gdańsk delivers a real political victory before Moth reconstructs pre-existing operational forecast evidence that turns it into a deeper mystery.
 - Moth’s actions become legible through custodial constraints before her motive or allegiance is settled.
 - Janus’s future-collective-intelligence doctrine is introduced as belief, not retroactive fact.
 - Connected dialogue may initially seem incomplete; later encounters with refusers and incompatible people reveal what has been omitted.
 - Book III can remain mapless, but the reader is never denied the local chain from failed explanation to next action.
 
+
+
+## Responsibility remains a problem, not a solved rule
+
+The reader may be placed repeatedly in situations where action, refusal, delay, preservation, destruction, and inaction all carry consequences. The trilogy promises not to convert this into a privileged explanatory maxim. No later revelation will solve the trolley problem or announce a clean escape from responsibility.

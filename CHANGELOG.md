@@ -610,3 +610,23 @@ This update incorporates ideas developed after the initial repository was create
 - Added the chronological mediation-language progression for Movement V.
 - Preserved the accelerated future, ambiguous interface embodiment, `the shared layer` as ordinary terminology, and selected productive irregularities.
 - Kept compression and Tariq expansion as reader-feedback hypotheses rather than automatic revisions.
+
+
+## 2026-08-07 — Trilogy irreversible-turn architecture and Book II/III refinements
+
+### Added
+
+- `structure/TRILOGY-IRREVERSIBLE-TURNS.md`: current provisional dependency map and reread architecture for all three books.
+
+### Changed
+
+- Book II now begins with the future Moth while she is still nameless and may remain mostly her story; viewpoint widens to Pieter and others only where needed.
+- Early Janus may use an Anonymous-like porous collective identity without calling out the influence.
+- JASON/Janus is retained only as an optional distinction between a finite apparatus and a distributed pattern.
+- Replaced the default sealed-forecast Gdańsk proof with operationally motivated forecast fragments, commitments, contingencies, and provenance reconstruction.
+- Book III now explicitly requires Pieter to progress from sensitivity to repeatable and intentional use of noospheric effects before the book-as-spell.
+- Book III may contain labeled or unexplained short-story/research-artifact interruptions.
+- Janus's claim that convergence is inevitable remains doctrine/hypothesis; Pieter may fear it is true but only finds a possible alternative, whose correctness and success remain unknown.
+- Books II and III each require a strong formal metaphor distinct from Book I's musical movements.
+- Added a hard authorial prohibition against explicitly explaining the responsibility trap or resolving the action/inaction trolley problem.
+- Marked the equal era braid and nine-act matrix as historical/optional rather than current trilogy planning authority.

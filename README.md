@@ -32,13 +32,14 @@ The deeper question is which properties of individual human existence must remai
 
 ## Suggested working order
 
-1. Treat `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` as the current Book I prose artifact.
-2. Continue stable-version reader feedback without piecemeal manuscript repair between readers.
-3. Record known Book I continuity debts for the later full-book pass rather than patching them ad hoc.
-4. In that later pass, test Book I against `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`: preserve the collage while creating continuity underneath it, and optimize for hard-to-put-down immersion rather than a fixed length.
-5. Build Book II around the Moth-first forecast mystery, fair-play clue ledger, 2048 pressure clock, and Gdańsk false victory.
-5. Complete first versions of Books II and III before the trilogy-wide structural and kintsugi passes.
-6. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
+1. Treat `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level dependency map and finish pressure-testing that architecture first.
+2. Create a detailed Book I plan against the trilogy dependencies, reread architecture, commercial/continuity aims, and known manuscript strengths and debts. Do not yet rewrite the manuscript.
+3. Create a detailed Book II plan around the nameless-Moth-first mystery, viewpoint rhythm, fair-play clue/provenance ledger, Janus/JASON question, Gdańsk false victory, and Book II's distinct formal metaphor.
+4. Create a detailed Book III plan around its continuous dramatic problem, embedded short-story/research artifacts, Pieter's earned operational noospheric competence, inevitability pressure, final trickster recognition, and Book III's distinct formal metaphor.
+5. Only after all three detailed plans exist, resume major prose drafting/revision so additions to Book I can be double-coded against what Books II and III actually need.
+6. Continue stable-version Book I reader feedback in parallel if useful, but log small issues rather than patching the manuscript piecemeal.
+7. After the complete trilogy exists, perform the trilogy-wide structural and kintsugi passes.
+8. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
 
 ## Status labels
 
@@ -53,6 +54,7 @@ Use these labels throughout the repository:
 
 ## New central reference files
 
+- `structure/TRILOGY-IRREVERSIBLE-TURNS.md` — current provisional trilogy dependency map: irreversible turns, reread transformations, Moth-led Book II, Book III competence curve, formal-metaphor requirements, and authorial prohibitions.
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.

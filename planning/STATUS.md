@@ -36,9 +36,9 @@ The two-line confession appears alone, then cuts directly to Berlin. Pieter find
 
 **Current provisional direction:** open with Moth inside or adjacent to the unnamed JASON-side apparatus. She first encounters implausibly accurate forecasts, later discovers that a machine/system produces them, and encounters competing explanations ranging from extraordinary modelling and hidden intelligence to deliberate steering, a vast self-fulfilling conspiracy, or information from the future.
 
-The human conspiracy is real, but the satisfying mystery reveal is that **it is not in control**. Some sealed forecasts appear already to contain the conspirators' own interventions and attempts to defeat them. Pieter can enter later as part of the mystery rather than as its privileged opening viewpoint. Book II's mystery must not require Amsterdam Centraal information to function.
+The human conspiracy is real, but the satisfying mystery reveal is that **it is not in control**. Operationally motivated forecast fragments, contingencies, commitments, and provenance can already accommodate the conspirators' own interventions and attempts to defeat them. Book II begins with the nameless future Moth and may remain mostly her story; Pieter enters later only where the mystery or trilogy needs him. Book II's mystery must not require Amsterdam Centraal information to function.
 
-Near Gdańsk Pieter genuinely stops ratification, then immediately learns that his characteristic intervention was encoded in a sealed forecast. The political victory becomes an epistemic defeat. The question of agency sharpens: who, if anyone, is acting when no individual or faction contains the whole direction?
+Near Gdańsk Pieter genuinely stops ratification. After the victory has room to breathe, Moth reconstructs prior evidence showing that the apparatus was already behaving as though his characteristic intervention belonged to the route. The political victory becomes an epistemic defeat. The question of agency sharpens: who, if anyone, is acting when no individual or faction contains the whole direction?
 
 ### Book III — Chrysalis
 
@@ -155,3 +155,24 @@ The current ending model treats Pieter's sacrifice as semantic disappearance rat
 - **UNCONFIRMED IS NOT STORED** should register as a psychological and ethical correction as well as a technical rule.
 - Add an autonomy-of-futures guardrail: do not assume preserving options is automatically benevolent, and do not let aggregate usefulness silently confer authority over another person's future.
 - The final counter-spell may widen or reopen possibility but must not replace Janus's convergence with Pieter's preferred predetermined future.
+
+
+## Trilogy irreversible-turn architecture — 7 August 2026
+
+**Status:** PROVISIONAL WORKING SKELETON
+
+The current trilogy-level dependency map is `structure/TRILOGY-IRREVERSIBLE-TURNS.md`. It supersedes the old nine-act matrix and equal-era braid as the planning authority, while retaining them as historical/optional scaffolds.
+
+Current refinements include:
+
+- nameless pre-Moth opening and Moth-led Book II viewpoint rhythm;
+- early Janus with a loose Anonymous-like social form, without naming the influence;
+- optional JASON/Janus distinction only if it earns narrative value;
+- Gdańsk forecast proof through operationally motivated fragments/provenance rather than an authorial sealed-envelope device;
+- distinct formal metaphors required for Books II and III;
+- Book III short-story/research-artifact interruptions as an option;
+- Janus inevitability as doctrine/hypothesis, Pieter's later fear that it may be true, and only a possible alternative;
+- Pieter's earned progression from noospheric sensitivity to repeatable and intentional use, culminating in the book-as-spell;
+- a hard authorial prohibition against explaining the responsibility trap.
+
+Next planning step after this architecture is accepted: detailed Book I plan, then Book II, then Book III, with each plan checked against the irreversible turns and reread dependencies.

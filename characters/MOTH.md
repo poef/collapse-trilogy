@@ -40,6 +40,12 @@ Moth needs a full autobiography independent of Janus. Possible foundations inclu
 
 She must want things unrelated to Pieter and the conspiracy. The pseudonym may outlive identities, but the person carrying it still has work, attachments, fatigue, shame, and limits.
 
+## Early Janus social form
+
+Before Janus acquires institutional weight, its social texture may be loosely recognizable as Anonymous-like without naming the influence: porous membership, a reusable collective identity, contradictory factions, uncertain provenance, shared stylistic markers, and operations that can be claimed or disclaimed by people with no central authority. This is not a hard rule; abandon it if it makes the story less convincing.
+
+That early instability makes Moth's preservation work more consequential. She may eventually be the person who turns an ephemeral identity capable of recurring into a pattern capable of remembering itself.
+
 ## Janus continuity and the archive
 
 Moth's defining action is not merely serving Janus but preserving its discarded states.
@@ -68,19 +74,19 @@ The paper must not be made into a hidden source text or explained as prophecy. I
 
 ## Provisional Book Two opening
 
-Book Two may open from Moth's viewpoint.
+Book Two currently opens with the woman who will later be known as Moth. Before she acquires that name, **keep her nameless**. Do not invent a prior personal name. The absence is part of her mystique.
 
-The purpose is to prove that purposeful conspiracy activity exists without explaining who she serves or what Amsterdam meant. She may preserve a trace, verify an outcome, notice Pieter moving, decide what he may find, or expose one clue while protecting another.
+Stay with her for long enough that the reader becomes invested in her before familiar Book I characters return. She should encounter the forecast apparatus with genuine epistemic limits: she may have access, responsibilities, and institutional familiarity without knowing what the larger structure is or how the forecasts are produced.
 
-Do not let her internal narration solve her allegiance. Keep open whether she caused Amsterdam, observed it, failed to prevent it, serves Janus, opposes Janus, or preserves an independent third position.
+Her internal narration must not preserve mystery through artificial silence. She may be mistaken, skeptical, evasive, or self-deceiving, but the decisive knowledge should genuinely be unavailable to her until she discovers it.
 
-**Status: OPTION, not canon.**
+**Status: PROVISIONAL structural direction, not canon.**
 
 ## Book progression
 
 ### Book I
 
-A peripheral presence around HIP'97 or its aftermath. Interested in preservation, cryptographic continuity, discarded authority, and what remains after publication. Pieter remembers someone keeping records while others celebrate.
+A peripheral presence around HIP'97 or its aftermath. If she appears before acquiring the pseudonym, the prose keeps her nameless. She is interested in preservation, cryptographic continuity, discarded authority, and what remains after publication. Pieter remembers someone keeping records while others celebrate.
 
 ### Book II
 
@@ -96,15 +102,10 @@ The future-sender model fails. Moth must decide what remains of her life when th
 
 She may accept more of the failure than Pieter, or become more dangerous by doubling down. Do not decide this before her autobiography exists.
 
-## Viewpoint restriction
+## Viewpoint fairness
 
-A Moth viewpoint during the central Book II mystery is hazardous. Do not enter her mind while withholding facts she would naturally think about.
+Moth can carry the central Book II mystery because her knowledge now grows with the reader's rather than being fixed behind an artificial veil.
 
-Safe possibilities:
+The fairness rule remains strict: viewpoint characters may be mistaken, evasive, compartmentalized, or self-deceiving, but they may not silently avoid decisive knowledge naturally present in their thought merely to preserve a reveal.
 
-- an early chapter before the later conspiracy exists for her;
-- no Moth viewpoint until after Book II's apparent solution;
-- a Book III chapter after the future-message theory fails;
-- a personal episode in which the concealed mystery genuinely is not her immediate concern.
-
-Viewpoint characters may be mistaken, evasive, or self-deceiving. They may not silently avoid decisive knowledge for the reader's convenience.
+Book II may alternate Moth with Pieter and other characters after the reader has become invested in her, but Moth may remain the dominant viewpoint. Pieter should enter because the mystery or trilogy needs him, not because the series must return to its nominal protagonist.

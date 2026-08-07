@@ -1,5 +1,29 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
+## Operational learning curve
+
+Book III must show Pieter progressing from sensitivity to genuine operational competence. The noosphere (whether or not that name survives in the prose) cannot remain merely a theory he learns. He must acquire the ability to use what he has learned.
+
+The progression should be earned through failures, controls, experiments and moral cost:
+
+> noticing effects → forming hypotheses → testing them → producing repeatable effects → understanding limits → intentionally targeting effects → recognizing the ethical danger of targeting → destroying the powerful form → discovering a weaker, uncontrolled form in the book-as-spell.
+
+By the ending, Pieter can intentionally attempt something he could not do at the beginning of Book III. The book-as-spell is therefore the culmination of acquired practice, not a metaphor pasted onto theory.
+
+## Embedded short stories / research artifacts
+
+Book III may interrupt the main narrative with apparently unconnected short stories or historical episodes. Some can be explicitly labeled as research artifacts; others may simply appear with no immediate explanation.
+
+They must work as stories before they work as evidence. Their later rhyme with prophecy, ritual, art, crowd behavior, religion or semantic intervention should emerge gradually. Do not use them as a catalogue of ideas.
+
+## Inevitability as Janus doctrine
+
+Janus, or factions within it, may carry the belief that the future convergence is inevitable. Let that doctrine be persuasive enough that Pieter gradually becomes afraid they may be right. The novel must not certify the claim. Late in Book III Pieter may find only a possible reason the model is incomplete and only a possible route toward an alternative. The ending never reveals whether his theory or intervention works.
+
+## Formal metaphor requirement
+
+Book III needs a strong organizing metaphor distinct from Book I's movements and whatever Book II adopts. It should grow from the book's actual form—possibly interruptions, artifacts, transformations, ritual structure, or the progressive destabilization of the book itself. Delay the choice until detailed Book III planning.
+
 ## Philosophical role
 
 > **What is freedom worth when the systems that shape history no longer need to take it away?**
@@ -45,7 +69,9 @@ Only very late does he identify a possible limit: a model fixed at one historica
 
 The emotional genre movement must become a genuine horror progression. The future begins as competent and humane, then reveals agency without an agent, historical recurrence without a stable sender, and the possibility that free individual humans are becoming replaceable components of higher-order intelligences.
 
-## Early-era movement: belonging abandoned
+## Historical source pool: early era — belonging abandoned
+
+Book III is not required to braid these source pools as equal narrative strands. Its default form is a continuous late-period problem; earlier material enters when the present investigation, a research artifact, or the reread architecture needs it.
 
 - The dot-com bubble visibly destroys companies, careers, communities, and the optimistic culture of the 1990s.
 - Pieter recognizes the collapse before most people and chooses financial positioning over solidarity.
@@ -54,7 +80,7 @@ The emotional genre movement must become a genuine horror progression. The futur
 - Pieter neither causes nor predicts the attacks.
 - Isolation becomes wealth, authority, and the public identity of financial wizard.
 
-## Middle-era movement: power reinterpreted
+## Historical source pool: middle era — power reinterpreted
 
 - Contemporary AI appears as a small real precursor of semantic mediation.
 - High-dimensional machine representations make cross-language meaning operational while remaining unreadable to unaided humans.
@@ -63,7 +89,7 @@ The emotional genre movement must become a genuine horror progression. The futur
 - Pieter's archive is recognized as an earlier version of the same operation: messy human material mapped into one semantic taxonomy.
 - Pieter reinterprets the music device: its success depended partly on refusing to tell him exactly what another person meant. The first humane instrument left him responsible for the gap the later system tried to eliminate.
 
-## Late-era movement I: the failed future-message theory
+## Present investigation I: the failed future-message theory
 
 - Eva, physicists, mathematicians, or other investigators formalize the Book II hypothesis.
 - A fictional negative theorem rules out stable, completed information travelling into an undecided causal past.
@@ -72,7 +98,7 @@ The emotional genre movement must become a genuine horror progression. The futur
 
 The theorem must not prove the noosphere.
 
-## Late-era movement II: agency without an agent
+## Present investigation II: agency without an agent
 
 Pieter notices contemporary AI-mediated systems behaving strategically without a complete human intention. He creates a search or watch for similar signatures: persistent memory, recruitment and replacement of participants, coordinated adaptation, self-protection, and direction that survives its carriers.
 
@@ -101,7 +127,7 @@ Voluntary refusers know the connected culture and may resent being treated as de
 
 The contrast shows that the system has changed not merely how well people communicate, but what its users consider communication to be.
 
-## Late-era movement III: strange evidence
+## Present investigation III: strange evidence
 
 Pieter turns to modes of knowledge he previously distrusted:
 
@@ -119,7 +145,7 @@ Each route contains its own mundane explanation. None provides a neutral view.
 
 A psychedelic experience may let Pieter experience semantic nearness without ordinary chronology, but it is shaped by pharmacology, expectation, memory, and culture. Science disciplines the experience; it does not certify it.
 
-## Late-era movement IV: the noosphere model
+## Present investigation IV: the noosphere model
 
 Pieter constructs a model in which:
 

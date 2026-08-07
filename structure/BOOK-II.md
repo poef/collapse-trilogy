@@ -6,7 +6,7 @@
 
 Book II should work as a genuine mystery novel **without requiring Pieter's viewpoint or information about Amsterdam Centraal to start the investigation**.
 
-The current provisional opening belongs to **Moth**. She begins inside or adjacent to the institutional machinery that will eventually be understood as the JASON side of events, but neither she nor the reader needs the name or full map at first. She is socially inside the apparatus while remaining epistemically outside its deepest explanation.
+The current provisional opening belongs to the woman who will later be known as **Moth**. Before she acquires that name, keep her nameless; do not invent a prior personal name. She begins inside or adjacent to institutional machinery whose complete structure she does not understand. Neither she nor the reader needs the Janus/JASON name or full map at first. She is socially inside the apparatus while remaining epistemically outside its deepest explanation. Stay with her long enough for the reader to become invested in her before familiar Book I characters return.
 
 The discovery sequence should escalate through increasingly difficult explanations:
 
@@ -16,8 +16,8 @@ The discovery sequence should escalate through increasingly difficult explanatio
 4. Evidence accumulates for a real conspiracy or coordinating structure capable of making some predictions come true.
 5. She discovers that the forecasts originate in a machine or system whose mechanism is not understood consistently even by insiders.
 6. Competing explanations remain live: advanced modelling, hidden intelligence, surveillance, deliberate manufacture of events, a conspiracy whose members mistake participation for control, information from the future, or something stranger.
-7. Cases appear in which the conspirators' own decisions, resistance, or attempts to defeat a forecast were already present in sealed predictions.
-8. Gdańsk becomes the decisive experimental case: Pieter genuinely breaks the apparent causal chain and stops ratification, only to discover that the sealed forecast already contained his intervention.
+7. Cases appear in which the conspirators' own decisions, resistance, or attempts to defeat a forecast were already anticipated by operationally useful forecast fragments, contingencies, or instructions with independently preserved provenance.
+8. Gdańsk becomes the decisive experimental case: Pieter genuinely breaks the apparent causal chain and stops ratification, only for Moth to reconstruct evidence showing that the apparatus was already behaving as though his characteristic refusal belonged to the route.
 
 The mystery must make real progress. Earlier explanations should not simply be discarded as false. The machine predicts; the conspiracy acts; those actions alter events; some predictions are self-fulfilling. The hard remainder is that the apparatus appears already to contain the attempts to fulfil, manipulate, suppress, or defeat it.
 
@@ -47,7 +47,7 @@ Where do the forecasts come from, why do they keep coming true, and who—if any
 
 Book II is a genuine fair-play conspiracy mystery whose human layer can be solved without settling the ontology. Moth begins with operational facts rather than metaphysical explanations. The reader should be able to form and discard increasingly strong hypotheses as evidence accumulates.
 
-The novel may later bring Pieter into the investigation, but he should not arrive as the privileged protagonist who already knows what the mystery means. From Moth's side he can initially appear as another anomaly: a person whose decisions, resistance, or history recur strangely in the forecasts.
+The novel may later bring Pieter and other familiar characters into the investigation, but Pieter should not arrive as the privileged protagonist who already knows what the mystery means. From Moth's side he can initially appear as another anomaly: a person whose decisions, resistance, or history recur strangely in the forecasts. Book II may remain mostly Moth's story. Do not add Pieter merely for Pieter's sake; use him where Book II, Book III, or the trilogy's opening promise actually requires him.
 
 Amsterdam Centraal may eventually matter to the wider trilogy, but Book II's mystery engine must not depend on the reader receiving Pieter's Amsterdam reconstruction or hidden station information at the outset.
 
@@ -76,6 +76,24 @@ That explanation should prove substantially correct—and still insufficient.
 
 **Status: PROVISIONAL structural direction, not canon.**
 
+## Viewpoint rhythm
+
+Book II should begin Moth-led and may remain mostly Moth's story. After the opening has established her as someone the reader wants to follow, widen selectively to Pieter and possibly other characters before the lack of Book I continuity itself becomes a distraction. The alternation should follow independent causal work, not a quota.
+
+A viewpoint character may be wrong, evasive, or self-deceiving, but may not silently avoid decisive knowledge they would naturally think about. Therefore Moth's own knowledge must genuinely grow with the mystery; do not preserve surprise by making her internally omniscient and externally coy.
+
+## Early Janus texture
+
+Early Janus may be loosely modeled on the social form of Anonymous without calling out the influence. Useful features are porous membership, a reusable shared identity, contradictory factions, uncertain provenance, recognizable style, claimed and disclaimed operations, and continuity produced by repetition rather than a stable hierarchy.
+
+This is a soft design influence. Abandon it if the mystery or character work suffers.
+
+If the accidental **JASON / Janus** distinction is retained, let it earn its keep: JASON can be the finite apparatus that routes forecasts and interventions, while Janus is the older distributed identity/pattern no one apparatus contains. Do not back-form an acronym merely to preserve the typo.
+
+## Formal metaphor requirement
+
+Book I has music and movements. Book II needs a comparably strong but different organizing metaphor that grows from its mystery form rather than decorating it. Promising territories include files, versions, masks, provenance, layers, reconstruction, and contradictory evidence. Choose only during detailed Book II planning.
+
 ## Pressure system
 
 Book II needs four pressures operating together.
@@ -88,7 +106,7 @@ The proposed ratification provides the late political horizon. Ratification is i
 
 Once the Gdańsk countdown begins, every scene must consume time, alter tactics, or raise the cost of failure. Do not interrupt it with unrelated historical excursions.
 
-The exact trigger, revised timetable, and sealed forecast wording remain to be designed in the clue ledger.
+The exact trigger, revised timetable, and forecast-provenance mechanism remain to be designed in the clue ledger. Do not rely on a sealed prophecy unless the act of sealing, withholding, verifying, or revealing it serves Janus/JASON's operational goals independently of the author's need to prove foreknowledge.
 
 ### Active opposition
 
@@ -114,12 +132,12 @@ Pieter's theory changes what becomes possible. Naming, exposing, attacking, or r
 
 The mystery becomes a trap when he recognizes that his attempt to solve it may be one of the forecast events.
 
-## Multi-year mystery braid
+## Multi-year evidence braid
 
 The exact braid is now open to redesign around Moth's investigation. It may include:
 
 - Moth's operational present as the main epistemic line;
-- earlier sealed forecasts and disputed provenance;
+- earlier forecast fragments, commitments, instructions, and disputed provenance;
 - the 2006 folder, Prague, the ledger, and fragments of Janus continuity;
 - Pieter's earlier investigations revealed only when they become evidence in Moth's mystery;
 - a later convergence of Moth and Pieter as the ratification/Gdańsk pressure line takes over.
@@ -131,11 +149,11 @@ Do not require the reader to begin from Pieter's 2048 reconstruction or from Ams
 Book II should also reveal the first shadow of agency without an agent. Janus survives changes of membership, contradictory factions preserve compatible direction, democratic or institutional systems produce coherent outcomes without a visible author, and Pieter's resistance becomes useful to the pattern. These signs create dread but must not displace the fair-play mystery. The apparent future-intelligence solution temporarily restores an identifiable adversary.
 
 
-Pieter believes the third collapse can still be redirected through sufficiently precise intervention. His investigation connects a real intergenerational network, Janus, to sealed forecasts, technical standards, financial positioning, religious material, science fiction, crypto-anarchist history, and Recall's development.
+Pieter believes the third collapse can still be redirected through sufficiently precise intervention. His investigation connects a real intergenerational network, Janus, to forecast fragments and provenance chains, technical standards, financial positioning, religious material, science fiction, crypto-anarchist history, and Recall's development.
 
 The conspiracy is real. Its claimed source remains uncertain.
 
-Gdańsk is the false climax. Pieter acts on a defensible theory and genuinely stops ratification. The political victory matters. Almost immediately, however, he discovers that his intervention—including the characteristic method by which he stopped Janus—was already encoded in a sealed forecast. His victory becomes an epistemic defeat and opens the deeper mystery rather than beginning a long denouement.
+Gdańsk is the false climax. Pieter acts on a defensible theory and genuinely stops ratification. The political victory matters. After the victory has had room to register, Moth reconstructs prior forecast fragments, contingencies, instructions, and provenance commitments that only make full sense in light of Pieter's characteristic intervention. His victory becomes an epistemic defeat and opens the deeper mystery rather than beginning a long denouement.
 
 ## Gdańsk false climax and personal veto
 
@@ -147,11 +165,13 @@ Before the confrontation, establish the stakes concretely:
 
 The personal-veto scene is the emotional anchor. It must hold the contradiction rather than resolve it: a non-refusable system is inhuman because it can absorb or override refusal, while a fully refusable system may fail to preserve the care, memory, coordination, and access people built it to provide.
 
-Pieter stops ratification. While the victory is still immediate, Moth's archive or the ledger reveals that his refusal and method were forecast. The mystery changes from “How do we stop Janus?” to “How could the pattern contain Pieter's free choice, and why did stopping Janus fulfil rather than defeat it?”
+Pieter stops ratification. After the victory has been allowed to breathe, Moth's archive or ledger reconstructs evidence that predates the intervention and shows the apparatus already accommodating the shape of his refusal. The mystery changes from “How do we stop Janus?” to “How could the pattern contain Pieter's free choice, and why did stopping Janus fulfil rather than defeat it?”
 
 The post-Gdańsk chapters pursue that question through Moth's archive, the 2006 forecast, Prague, provenance disputes, the ledger, and Janus's continuity.
 
-## Early-era movement: belonging fractures
+## Historical source pool: early era — belonging fractures
+
+These historical source pools are not a requirement to preserve the old equal three-era braid. Use them only when the mystery needs the evidence, relationship history, or reread context.
 
 - The post-HIP hacker community divides under law, work, relationships, and incompatible ethics.
 - Pieter tries to preserve the world that gave him belonging.
@@ -161,10 +181,10 @@ The post-Gdańsk chapters pursue that question through Moth's archive, the 2006 
 - Crypto-anarchist and PGP material introduces publication, discarded control, pseudonymous continuity, and systems that survive creators without making Pieter a cryptographer or prophet.
 - Moth appears first as a keeper of continuity rather than an obvious conspirator.
 
-## Middle-era movement: prophecy investigated
+## Historical source pool: middle era — prophecy investigated
 
 - Pieter and companions assemble heterogeneous evidence rather than a clean dossier.
-- Sealed or independently dated forecasts contain impressive structural accuracy and unreliable detail.
+- Independently dated, committed, distributed, or otherwise provenance-protected forecast material contains impressive structural accuracy and unreliable detail.
 - Some successes collapse under scrutiny: fraud, backdating, copied sources, self-fulfilment, selective preservation, or deliberate staging.
 - A hard residue remains.
 - Janus links financiers, intelligence analysts, protocol designers, occult or religious interpreters, standards work, and people inside later cognitive systems.
@@ -174,7 +194,7 @@ The post-Gdańsk chapters pursue that question through Moth's archive, the 2006 
 - Pieter's archive increasingly gives the supposed organization coherence and may recruit imitators.
 - Moth supplies a path through this material while controlling order, access, and context. The reader should not know whether she is preserving evidence, directing fulfilment, testing Pieter, or trying to break the pattern.
 
-## Late-era movement: transformation contested
+## Late pressure line: transformation contested
 
 - Similar coherence events or ordinary failures of semantic independence spread while the investigation continues.
 - Pieter tests technical, legal, political, and narrative countermeasures.
@@ -213,7 +233,7 @@ Her presence should make Pieter feel observed at the level of character: the con
 
 Do not call attention to the uncanny fit of *Unfixing the Real*. Let the filename, title, and rejection metadata appear among other archive material. The reader who follows the reference should discover the real paper outside the novel.
 
-Do not use a central Moth viewpoint if it would require dishonest omission of decisive knowledge.
+Moth may carry the central viewpoint. Preserve mystery by limiting what she genuinely knows, not by making her silently omit decisive knowledge from her own thoughts.
 
 ## Suspect field
 

@@ -14,6 +14,8 @@ The deeper question is: **Which properties of individual human existence must re
 
 See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
+See also `structure/TRILOGY-IRREVERSIBLE-TURNS.md` for the current dependency map and reread architecture.
+
 ## Core progression
 
 ### Book I — Emergence / The Pattern-Maker
@@ -26,9 +28,9 @@ Reader experience:
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-A fair-play conspiracy mystery provisionally opening from Moth's viewpoint inside or adjacent to the still-unnamed JASON-side apparatus. She encounters forecasts that become too exact to dismiss, discovers a machine whose actual function is disputed, and moves through competing explanations: superior modelling, hidden intelligence, self-fulfilment, deliberate historical steering, a vast conspiracy, or information from the future.
+A fair-play conspiracy mystery opening from the viewpoint of the woman who will later be known as Moth. Before she acquires that name, she remains nameless. The opening stays with her long enough for readers to invest in her before familiar Book I characters return. The novel may then alternate Moth, Pieter, and selected other viewpoints, but it may remain mostly Moth's story; Pieter enters only where the mystery or trilogy needs him. She encounters forecasts that become too exact to dismiss, discovers a machine whose actual function is disputed, and moves through competing explanations: superior modelling, hidden intelligence, self-fulfilment, deliberate historical steering, a vast conspiracy, or information from the future.
 
-The human conspiracy should be real and discoverable. The deeper reveal is that it is **not in control**: sealed forecasts appear already to contain the conspirators' own interventions and attempts at resistance. Pieter can enter later as part of the mystery rather than as its privileged interpreter. Gdańsk remains the decisive false climax: he genuinely stops ratification, then learns that his intervention was itself forecast.
+The human conspiracy should be real and discoverable. Early Janus can loosely resemble an Anonymous-like collective identity—porous membership, uncertain provenance, contradictory factions, recurring style—without naming the influence. If the accidental JASON/Janus distinction earns its keep, JASON can denote a finite human apparatus while Janus denotes the older distributed pattern. The deeper reveal is that the conspiracy is **not in control**. At Gdańsk, proof that Pieter's successful refusal was anticipated should come from operationally motivated forecast provenance—distributed fragments, commitments, instructions, contingencies, and Moth's archive—not from a sealed prophecy used only to prove the author's point.
 
 Reader experience:
 
@@ -36,7 +38,7 @@ Reader experience:
 
 ### Book III — Chrysalis / The Pattern beneath Reality
 
-An occult, scientific, and metaphysical investigation. A negative theorem destroys the future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena. He adopts the noosphere as his strongest model without proving it true, discovers only very late that the present semantic landscape may be incomplete, destroys the targeting knowledge, and constructs a reader-dependent spell whose outcome the trilogy cannot narrate.
+An occult, scientific, and metaphysical investigation driven by one continuous practical problem rather than a tour of ideas. A negative result destroys the simple future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena because each failed model forces the next inquiry. Book III may interrupt itself with short stories or research artifacts—some labeled, some unexplained—that work as stories before they work as evidence. Pieter progresses from sensitivity to hypothesis, experiment, repeatable effect, intentional use, and finally enough operational knowledge to understand why precise control is ethically dangerous. He adopts the noosphere as his strongest model without proving it true, fears Janus may be right about inevitability, discovers only very late a possible limit in the current semantic map, destroys the targeting knowledge, and constructs a reader-dependent spell whose outcome the trilogy cannot narrate.
 
 Reader experience:
 
@@ -50,7 +52,10 @@ Reader experience:
 
 The noosphere is a working explanation, not a confirmed answer.
 
-## Era progression
+## Historical progression available to the books
+
+This table tracks thematic/chronological material that remains available across the trilogy. It no longer requires each book to braid all three eras equally. Book II follows the mystery; Book III is primarily late-period and can admit earlier material as evidence or interruption.
+
 
 | Strand | Dates | Book I | Book II | Book III |
 |---|---|---|---|---|

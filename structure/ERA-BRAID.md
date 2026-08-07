@@ -1,6 +1,8 @@
 # Era braid
 
-**Status: REVISED METHOD**
+The three-era braid remains a useful source of chronology and echoes, but it no longer governs all three books equally. Book II is now Moth-led and mystery-shaped; Book III is primarily a continuous late-period investigation with historical material entering as evidence or short-form interruption. See `structure/TRILOGY-IRREVERSIBLE-TURNS.md`.
+
+**Status: HISTORICAL / OPTIONAL BRAID — SUPERSEDED AS A TRILOGY-WIDE REQUIREMENT**
 
 ## The three independent strands
 
@@ -37,7 +39,7 @@ A later revelation must deepen an earlier scene, never rescue a scene that was p
 All three books are anchored in the same late crisis, but not through identical openings:
 
 - Book I offers only the two-line 2048 confession, then cuts directly to Berlin and reaches Amsterdam Centraal at the ending;
-- Book II opens after Amsterdam Centraal, when a multi-year Janus investigation becomes an active intervention and fight over ratification;
+- Book II opens with the nameless future Moth encountering the forecast apparatus; Amsterdam is not required as the entry point;
 - Book III opens in ontological reversal after the apparent future-source solution.
 
 The emotional and epistemic state changes even when the date is close.

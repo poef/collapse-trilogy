@@ -6,7 +6,7 @@
 
 > **Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?**
 
-Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward. The current provisional route begins from Moth's viewpoint and does not require Pieter's viewpoint or Amsterdam Centraal information to start the mystery.
+Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward. The current provisional route begins with the woman who will later be known as Moth. Keep her nameless until she acquires that pseudonym. Stay with her long enough for the reader to invest in her before widening selectively to Pieter and other viewpoints. The mystery does not require Pieter's viewpoint or Amsterdam Centraal information to start.
 
 The human-level answer should be satisfying and substantial:
 
@@ -24,9 +24,21 @@ Moth should encounter the phenomenon in stages:
 4. a real coordinating structure capable of manufacturing some outcomes;
 5. a machine or system that produces or mediates the forecasts;
 6. competing insider explanations, including future messages;
-7. sealed forecasts that already contain attempts to manipulate or defeat them.
+7. forecast fragments, instructions, contingencies, or commitments whose preserved provenance already accommodates attempts to manipulate or defeat them.
 
 Earlier explanations remain partially true. The mystery deepens by discovering the limit of each explanation rather than replacing every answer with a trick.
+
+## Early Janus social form
+
+Early Janus may be loosely modeled on the social form of Anonymous without naming the influence: porous membership, reusable collective identity, contradictory factions, uncertain provenance, recurring stylistic markers, and actions that can be claimed or disclaimed without a stable hierarchy. This is a soft design influence, not a hard rule.
+
+If **JASON** survives as a separate term, it should denote a finite human/institutional apparatus around forecasts and interventions while **Janus** denotes the larger distributed continuity/pattern. Retain the distinction only if it clarifies the mystery.
+
+## Forecast provenance rule
+
+Do not use sealing merely as an authorial proof that a forecast predates an event. Any concealment, commitment, fragmentation, timestamping, withholding, or later reconstruction must serve an operational need inside the conspiracy: limiting observer effects, compartmentalization, preventing factional rewriting, routing contingencies, or preserving trust across cells.
+
+Moth's archival competence should be what eventually lets the reader know what genuinely existed before Gdańsk.
 
 ## Surface facts
 
@@ -81,7 +93,7 @@ The reader receives the decisive clues before the apparent solution.
 
 Use:
 
-- independently sealed forecasts;
+- independently committed, timestamped, distributed, or otherwise provenance-protected forecast fragments;
 - provenance disputes;
 - prediction failures;
 - incompatible translations;
@@ -103,7 +115,7 @@ Use four interacting pressures:
 - **personal exposure:** every available intervention threatens a life, relationship, dependency, or responsibility that matters independently of the mystery;
 - **interpretive consequence:** naming, publishing, attacking, or resisting the conspiracy can help produce the outcome.
 
-Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then discovers almost immediately that his refusal and method were already encoded in the forecast sequence. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
+Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then Moth reconstructs earlier forecast fragments, contingencies, or instructions showing that the apparatus was already behaving as though his refusal and method belonged to the route. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
 
 Moth initially owns the clue path. She does not need to know the final answer and may herself be discovering how little the surrounding organization understands. Later she may control access and ordering within the archive, and may understand Pieter's predictable refusals well enough to make them part of the route.
 
@@ -111,7 +123,7 @@ Moth initially owns the clue path. She does not need to know the final answer an
 
 Gdańsk must resolve the immediate political problem and rupture the explanatory model at the same moment.
 
-Pieter stops ratification of the Common Deliberative Layer. The victory remains materially real. The system's semantic limitation is not constitutionalized, at least for now. Almost immediately, a sealed forecast, ledger entry, or provenance mechanism demonstrates that Pieter's refusal and the form of his intervention were already part of the expected sequence.
+Pieter stops ratification of the Common Deliberative Layer. The victory remains materially real. The system's semantic limitation is not constitutionalized, at least for now. After the victory has had room to register, Moth uses the ledger/archive to reconstruct pre-existing forecast fragments, contingencies, instructions, or commitments whose provenance was operationally necessary to Janus/JASON and which only become fully legible after Pieter's intervention.
 
 This is not merely “the villain planned to lose.” It shifts the mystery from Janus's programme to the source and nature of the pattern. The post-Gdańsk investigation follows Moth's archive, the 2006 forecast, Prague, the ledger, Janus's continuity, and the question of how a free intervention could become evidence for the prophecy.
 

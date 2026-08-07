@@ -210,3 +210,7 @@ After the full trilogy:
 - ensure later viewpoints enrich rather than invalidate earlier ones;
 - preserve a fuller but incomplete ensemble account;
 - remove any final synthesis that resolves distributed experience into one diagnosis, chronology, or verdict.
+
+## Responsibility trap — authorial prohibition
+
+Do not add explanatory prose stating that every action has consequences, that inaction is itself a choice, or that responsibility is therefore inescapable. The trilogy may make that pressure felt through events, but it must not solve or summarize the trolley problem for the reader.

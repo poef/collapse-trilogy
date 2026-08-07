@@ -451,7 +451,7 @@ recognition becomes possible.
 **Status:** CANON GUARDRAIL
 **Decision:** *The Prophecy Conspiracy* must combine its fair-play intellectual mystery with a present clock, active anticipation by opponents, personal exposure, and consequences when Pieter acts on the wrong interpretation. His investigation may itself be a forecast event.
 **Reason:** The test novella's mystery remains interesting even to a reader who knows the answer, but the archive investigation lacks drama when waiting has no cost.
-**Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. At least one sealed forecast remains unresolved. **Superseded in specificity on 2026-08-03:** the false victory is now Gdańsk, where Pieter genuinely stops ratification and immediately discovers that his intervention was forecast. The exact crisis trigger and forecast wording remain provisional until the clue ledger is built.
+**Consequences:** Amsterdam Centraal begins an unstable transition rather than completing it. **Superseded in specificity on 2026-08-07:** Gdańsk remains the false victory, but forecast proof should now come from operationally motivated fragments, commitments, contingencies, and provenance reconstructed by Moth rather than a sealed forecast used solely as evidentiary proof. The exact crisis trigger and provenance mechanism remain provisional until the clue ledger is built.
 
 ### 2026-08-02 — Moth as keeper of the thread
 
@@ -568,7 +568,7 @@ recognition becomes possible.
 ### 2026-08-03 — Gdańsk is a real political victory and false climax
 
 **Status:** CANON STRUCTURAL DECISION
-**Decision:** Pieter stops ratification at Gdańsk. Almost immediately, a sealed forecast or ledger mechanism reveals that his characteristic intervention was already encoded. The victory remains politically real while becoming an epistemic defeat.
+**Decision:** Pieter stops ratification at Gdańsk. **Updated 2026-08-07:** after the victory is allowed to breathe, Moth reconstructs pre-existing operational forecast fragments, contingencies, instructions, or commitments whose provenance shows the apparatus was already accommodating his characteristic intervention. The victory remains politically real while becoming an epistemic defeat.
 **Reason:** Book II continues too long after Gdańsk for the scene to function as its true climax. The mystery requires an immediate deeper question rather than an extended denouement.
 **Consequences:** The post-Gdańsk investigation asks how Pieter's free refusal could be forecast and why stopping Janus fulfilled the pattern. It follows Moth's archive, the 2006 forecast, Prague, the ledger, provenance disputes, and Janus continuity. Ratification is initially weeks away; a late crisis brings it forward, and every scene after the countdown starts must consume time, change tactics, or raise failure cost.
 
@@ -1118,3 +1118,12 @@ before considering removal.
 
 **Consequences:** During the coordinated Book I revision, use compress/connect/expand rather than generic tightening; test early Pieter/Renske life, recurring old relationships, Janus disturbances, earlier Samira presence, and scene-level pleasures that do not need additional thematic employment. After Book II, Book I should reveal hidden context on reread; after Book III, Books I and II should acquire another larger context. Later books may deepen earlier meanings but may not depend on retroactive lies or deterministic redefinition. See `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
 
+
+
+### 2026-08-07 — Anonymous-like Janus, Moth-led Book II, and responsibility prohibition
+
+**Status:** PROVISIONAL TRILOGY ARCHITECTURE
+
+**Decision:** Adopt `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current dependency map before detailed book planning. Keep the future Moth nameless until she acquires that pseudonym. Let Book II begin with and remain substantially hers, widening to Pieter and other viewpoints only when causally needed. Model early Janus loosely on an Anonymous-like collective identity without naming the influence. Retain JASON as a possible distinct human apparatus only if that distinction earns narrative value. Replace the default sealed-prophecy proof at Gdańsk with operationally motivated forecast fragments, commitments, instructions, contingencies, and provenance preserved by Moth. Require Books II and III to find formal metaphors distinct from Book I's movements. In Book III, show Pieter earning operational noospheric competence and allow short-story/research-artifact interruptions. Let Janus believe in inevitability and Pieter fear it may be true, but never certify inevitability or the success of Pieter's alternative.
+
+**Hard authorial prohibition:** do not explain as a conclusion that every act or refusal has consequences and that responsibility is therefore inescapable. Let choices and outcomes create that pressure without solving the trolley problem for the reader.

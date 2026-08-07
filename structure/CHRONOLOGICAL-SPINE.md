@@ -141,7 +141,7 @@ For each event, preserve:
 ### War over the pattern
 - **Desire:** force a safer future.
 - **Action:** targets systems, factions, narratives, and institutions; stops ratification at Gdańsk through a personal veto.
-- **Change:** the political intervention succeeds, then becomes evidence when its characteristic form is found in a sealed forecast.
+- **Change:** the political intervention succeeds, then becomes evidence when Moth reconstructs prior operational forecast fragments and provenance that already accommodate its characteristic form.
 - **False conclusion:** an already-existing future intelligence is transmitting guidance to Janus.
 - **Later consequence:** Book III rules out the message mechanism while preserving the prophecy evidence.
 
