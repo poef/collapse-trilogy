@@ -358,6 +358,7 @@ Read:
 - `structure/SIGNALS-AND-LIVES.md`
 - `structure/EMBEDDED-CASES.md`
 - `reference/SCENE-BANK.md`
+- `reference/INFLUENCES.md` — conscious influences and design boundaries; especially *The Illuminatus! Trilogy* as a precedent for conspiracy, multiplicity, and the book escaping its apparent boundaries, with *Collapse* distinguished by asking whether sufficiently capable systems can metabolize uncertainty and dissent themselves.
 - archive guidance in `planning/TEST-READING-CONCLUSIONS-2026-08-02.md`
 
 ### Drafting or reviewing chapters

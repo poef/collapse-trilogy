@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-08-07 — Illuminatus influence and post-Discordian boundary
+
+- Expanded `reference/INFLUENCES.md` to record *The Illuminatus! Trilogy* as a major conscious influence rather than a loose resonance.
+- Recorded the deliberate transformation of its boundary-breaking book/reality trick into *Collapse*'s book-as-spell and self-propagating-artifact conceit.
+- Added Operation Mindfuck as a relevant precedent for Pieter's incompatible versions, while preserving the stronger ethical scrutiny around manipulation of collective attention.
+- Added Hagbard Celine as a distant comparison for Pieter's sovereignty/unaccountable-power contradiction.
+- Defined the key divergence: *Illuminatus!* often uses multiplicity and uncertainty against control; *Collapse* asks what happens when sufficiently capable systems can absorb multiplicity, dissent, decentralization, and uncertainty as inputs.
+- Connected the Moth-first Book II mystery to the conspiracy inheritance through the provisional reveal **the conspiracy is real, but it is not in control**.
+- Manuscript prose remains unchanged.
+
 ## 2026-08-07 — Philosophical spine and Moth-first Book II mystery
 
 - Added `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` as the current provisional trilogy-level philosophical reference.
