@@ -284,3 +284,31 @@ The trilogy must never explain as its answer that every action has consequences,
 ### Review question
 
 - Do readers feel the moral pressure of consequential action and inaction without being told what conclusion to draw?
+
+
+## Pre-detailed-planning hostile review
+
+Before detailed book planning resumes, run the current trilogy architecture through `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
+
+The governing test is deliberately simple:
+
+1. does a choice help conduct the intended philosophical inquiry?
+2. does it help keep the reader entertained and compelled to continue?
+
+Everything else is fair game. Do not defend accumulated architecture merely because it is elegant or because substantial work went into it.
+
+Pass One is findings only. Do not brainstorm repairs while identifying weaknesses.
+
+## Anti-puzzle-box guardrail
+
+The reread ambition must remain humane. Aim for **deeper recontextualization of people and choices**, not a machinery reveal in which every object and scene becomes a clue.
+
+Desired reread reaction:
+
+> I understand these people and events differently now.
+
+Undesired reaction:
+
+> Ah, that was clue seventeen.
+
+If a later reveal makes an earlier character feel more like an authorial chess piece, that reveal has probably harmed the novel even if it is clever. Preserve scenes that matter because people were alive, not because the trilogy needs them to unlock later architecture.

@@ -12,9 +12,9 @@
     "HIDDEN AUTHOR KNOWLEDGE"
   ],
   "principal_periods": [
-    "1989–2001",
-    "2002–2028",
-    "2028–2048"
+    "1989\u20132001",
+    "2002\u20132028",
+    "2028\u20132048"
   ],
   "files": [
     "CANON.md",
@@ -26,6 +26,7 @@
     "STYLE-GUIDE.md",
     "WORKFLOW.md",
     "archive/README.md",
+    "archive/REVISED-TRILOGY-OUTLINE-2026-08-03.md",
     "chapters/README.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md",
@@ -74,6 +75,8 @@
     "planning/BOOK-I-EXPANSION-BOARD.md",
     "planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md",
     "planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md",
+    "planning/HOSTILE-TRILOGY-REVIEW-FRAME.md",
+    "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
     "planning/READER-PERSPECTIVE-AUDIT.md",
     "planning/STATUS.md",
     "planning/STRUCTURAL-REVISION-2026-08-01.md",
@@ -90,13 +93,16 @@
     "reference/INFLUENCES.md",
     "reference/SCENE-BANK.md",
     "research/BOOK-I-MOVEMENT-I-SOURCES.md",
+    "research/LOCATION-FIELDWORK.md",
     "research/NEURAL-MEMORY-INTERFACE.md",
+    "research/PHYSICAL-PROVENANCE-CANDIDATES.md",
     "research/RESEARCH-PLAN.md",
     "research/UNFIXING-THE-REAL-5293203.md",
     "scenes/BOOK-I-AMSTERDAM-CENTRAAL.md",
     "scenes/BOOK-I-EMERGENCE.md",
     "scenes/BOOK-I-HACKING.md",
     "scenes/BOOK-I-MAZE.md",
+    "scenes/BOOK-I-PIETER-RENSKE-INTIMACY-CANDIDATE.md",
     "structure/ANTAGONISM-AND-HERO-JOURNEY.md",
     "structure/BOOK-I.md",
     "structure/BOOK-II.md",
@@ -113,9 +119,10 @@
     "structure/SIGNALS-AND-LIVES.md",
     "structure/THE-PROPHECY-CONSPIRACY.md",
     "structure/TIMELINE.md",
-    "structure/TRILOGY.md",
     "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
+    "structure/TRILOGY.md",
     "structure/VIEWPOINT-ARCHITECTURE.md",
+    "test/book-ii-compressed-prototype-v2.md",
     "test/collapse-test-novella-v3-emergent-gods.md",
     "themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md",
     "themes/BELONGING-AND-MEDIATION.md",
@@ -145,7 +152,7 @@
   ],
   "current_artifact": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
-  "current_planning_artifact": "planning/STATUS.md",
+  "current_planning_artifact": "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
   "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
-  "current_planning_sequence": "trilogy architecture -> detailed Book I plan -> detailed Book II plan -> detailed Book III plan -> prose drafting/revision"
+  "current_planning_sequence": "red-team findings -> simplify/prune trilogy architecture -> detailed book plans with pre-book hostile gate -> prose drafting/revision -> post-version hostile rerun"
 }

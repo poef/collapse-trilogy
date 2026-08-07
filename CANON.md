@@ -98,7 +98,8 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Book II — Gdańsk, Janus, and Moth
 
-- **CANON:** Gdańsk is Book II's false climax. Pieter genuinely stops ratification of the Common Deliberative Layer, but almost immediately discovers that his characteristic intervention was already encoded in a sealed forecast.
+- **CANON:** Gdańsk is Book II's false climax. Pieter genuinely stops ratification of the Common Deliberative Layer.
+- **PROVISIONAL:** After the victory has had room to register, Moth reconstructs operationally motivated forecast fragments, commitments, contingencies, or instructions with independently preserved provenance that show the apparatus was already behaving as though Pieter's characteristic intervention belonged to the route. Do not rely on a sealed forecast used only as authorial proof; concealment or commitment must serve Janus/JASON's own operational needs if retained.
 - **CANON:** The Gdańsk result is a political victory and an epistemic defeat. Book II continues by asking how Pieter's apparently free refusal could be forecast and why stopping Janus fulfilled rather than defeated the pattern.
 - **CANON:** Before Gdańsk, the Common Deliberative Layer must be shown producing real ordinary benefit, then translating a concrete incompatible collective demand into a humane but materially different substitute. Pieter recognizes that ratification would constitutionalize the shared ontology's limitation.
 - **CANON:** The Gdańsk personal-veto scene must show both what is lost when refusal can be absorbed or routed around and what is lost when essential coordination can be refused.

@@ -82,6 +82,14 @@ Her internal narration must not preserve mystery through artificial silence. She
 
 **Status: PROVISIONAL structural direction, not canon.**
 
+### Opening prose mode
+
+Use immediate, in-the-moment prose to make the missing name feel natural rather than coy. The reader should first learn her through what she does: preserving failed predictions, checking timestamps, refusing premature publication, noticing mismatched versions, and caring about provenance when everyone else is celebrating.
+
+A strong prototype beat is an apparently successful forecast that predicts an event by **10:13**, followed by the event at **10:17**. Everyone else sees a success. She creates a failure record. The exact incident remains provisional, but the character logic is valuable.
+
+Do not explain the Anonymous-like social structure around early Janus. Let shared handles, contradictory voices, reused keys, uncertain attribution, and claimed/disclaimed operations teach the reader how it works.
+
 ## Book progression
 
 ### Book I

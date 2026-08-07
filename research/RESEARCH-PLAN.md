@@ -258,3 +258,16 @@ Research enough to make the late documentary or live reveal administratively con
 - which technical and legal safeguards P must deliberately destroy or make irrevocable.
 
 The final mechanism should be plausible for 2048, but the article should focus on the humanly legible mystery: the agency has money, rights, lawyers, and active productions, yet nobody is in charge.
+
+
+## Priority: physical provenance and anomalous-history fieldwork
+
+Book II may require real-world material evidence that is harder to retroactively alter than digital archives. Research candidate objects, manuscripts, artworks, inscriptions, photographs and architectural traces before selecting scenes.
+
+See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`. Verify every selected object's real provenance and current location from authoritative sources before drafting. Do not turn famous mysteries into accepted pseudohistory merely because the fictional misreading is convenient.
+
+## Priority: Dutch location fieldwork
+
+Maintain `research/LOCATION-FIELDWORK.md` as a practical register. Amsterdam Centraal and Nijmegen are current high priorities for future infrastructure / 2040s extrapolation. Enschede, the former De Nederlandsche Bank workplace, and Roombeek have unusually strong firsthand source access and should preferentially use that lived knowledge for texture.
+
+Research current infrastructure plans only when detailed plotting makes them relevant; do not let fieldwork availability dictate story location.

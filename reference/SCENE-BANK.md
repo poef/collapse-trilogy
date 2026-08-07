@@ -132,3 +132,15 @@ See `scenes/BOOK-I-HACKING.md`.
 - **Status:** OPTIONAL recurring motif.
 - **Why attractive:** distributed coordination gives Pieter belonging without conversation and lets non-language thought surface.
 - **Guardrail:** ordinary driving, not exceptional action.
+
+
+## New provisional Book I scene candidate
+
+### Pieter / Renske early intimacy
+
+- **Status:** PROVISIONAL / NOT MANUSCRIPT CANON.
+- **Possible placement:** c. 1998, after HIP establishes attraction and before the relationship becomes established background.
+- **Why attractive:** fills a genuine emotional gap in the current life-story continuity; gives intimacy, humour, bodily awkwardness, desire, and a good-period relationship memory before later damage.
+- **Character aim:** Pieter is comfortable living inside his head and less comfortable inside his body. Explicit communication is easier than implication. For a short period he stops watching himself from a distance, then analysis returns.
+- **Guardrail:** do not turn the scene into an emergence/noosphere lecture. Renske must be a desiring participant, not Pieter's instructor.
+- **Working prose:** `scenes/BOOK-I-PIETER-RENSKE-INTIMACY-CANDIDATE.md`.

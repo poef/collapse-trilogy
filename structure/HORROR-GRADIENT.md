@@ -170,3 +170,16 @@ The prose can participate in the gradient:
 - Do not make the old world morally pure because it contained more friction.
 - Keep Book II primarily mystery and Book III progressively horror.
 - Make each escalation emotionally legible before naming its conceptual meaning.
+
+
+## Book III working tonal shorthand
+
+**Fringe-like escalation with cosmic-horror consequences.**
+
+The horror should develop roughly through:
+
+> historical ambiguity → suspicious recurrence → material anomaly → repeatable contemporary effect → intentional use → the possibility that the phenomenon has agency or direction of its own.
+
+Do not equate unexplained with supernatural. Early case files should teach the reader skepticism as often as wonder. The later horror becomes stronger when ordinary explanations have genuinely done useful work and still fail to account for the residue.
+
+Pieter's rising competence is part of the horror gradient. Each successful experiment removes the comfort that the earlier anomalies were merely stories, while leaving the ontology unresolved.

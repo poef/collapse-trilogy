@@ -779,3 +779,16 @@ See `planning/BOOK-I-EXPANSION-BOARD.md`.
 - What should Book III's organizing metaphor be, and can the short-story/research-artifact interruptions participate in it rather than merely decorate it?
 - If JASON and Janus remain distinct, what concrete story work does the distinction do that one name cannot?
 - At what point does the nameless woman acquire the name Moth, who gives/claims it, and what changes when she does?
+
+
+## Pre-red-team unresolved choices — 7 August 2026
+
+Do not settle these before the hostile review unless the review itself requires a decision:
+
+- Does JASON deserve to remain distinct from Janus, or is it needless machinery?
+- Which physical-provenance cases belong in Book II, which in Book III, and which should remain unused?
+- How many Book III case-file interruptions can the novel carry before they become a cabinet of curiosities?
+- What exact formal metaphors replace Book I's movements in Books II and III?
+- How long can Book II preserve the future Moth's nameless viewpoint without becoming coy?
+- Which Dutch station locations are essential enough to justify the emerging station motif, and which should move elsewhere to avoid visible patterning?
+- Does the early Pieter/Renske intimacy candidate earn a place in the eventual Book I plan, and if so where?

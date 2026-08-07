@@ -32,14 +32,16 @@ The deeper question is which properties of individual human existence must remai
 
 ## Suggested working order
 
-1. Treat `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level dependency map and finish pressure-testing that architecture first.
-2. Create a detailed Book I plan against the trilogy dependencies, reread architecture, commercial/continuity aims, and known manuscript strengths and debts. Do not yet rewrite the manuscript.
-3. Create a detailed Book II plan around the nameless-Moth-first mystery, viewpoint rhythm, fair-play clue/provenance ledger, Janus/JASON question, Gdańsk false victory, and Book II's distinct formal metaphor.
-4. Create a detailed Book III plan around its continuous dramatic problem, embedded short-story/research artifacts, Pieter's earned operational noospheric competence, inevitability pressure, final trickster recognition, and Book III's distinct formal metaphor.
-5. Only after all three detailed plans exist, resume major prose drafting/revision so additions to Book I can be double-coded against what Books II and III actually need.
-6. Continue stable-version Book I reader feedback in parallel if useful, but log small issues rather than patching the manuscript piecemeal.
-7. After the complete trilogy exists, perform the trilogy-wide structural and kintsugi passes.
-8. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
+1. Treat `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level dependency map.
+2. Run `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` against that architecture **before adding more scaffolding**. Pass One records weaknesses without repairing them.
+3. Revise / simplify / kill trilogy-level mechanisms that fail the hostile review.
+4. Create a detailed Book I plan against the surviving trilogy dependencies, reread architecture, commercial/continuity aims, and known manuscript strengths and debts. Do not yet rewrite the manuscript.
+5. Create a detailed Book II plan around the nameless-Moth-first mystery, viewpoint rhythm, fair-play clue/provenance ledger, Janus/JASON question, Gdańsk false victory, physical movement, and Book II's distinct formal metaphor.
+6. Create a detailed Book III plan around its continuous dramatic problem, Fringe-like horror escalation, embedded short-story/research artifacts, Pieter's earned operational noospheric competence, inevitability pressure, final trickster recognition, and Book III's distinct formal metaphor.
+7. Only after all three detailed plans exist, resume major prose drafting/revision so additions to Book I can be double-coded against what Books II and III actually need.
+8. Continue stable-version Book I reader feedback in parallel if useful, but log small issues rather than patching the manuscript piecemeal.
+9. After the complete trilogy exists, perform the trilogy-wide structural and kintsugi passes.
+10. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
 
 ## Status labels
 
@@ -65,6 +67,9 @@ Use these labels throughout the repository:
 - `planning/READER-PERSPECTIVE-AUDIT.md` — ethical persuasion and reader-freedom checks.
 - `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` — provisional mass-appeal/literary crossover aim, Book III reader residue, *Matrix* / Culture comparison, and external review questions.
 - `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` — hard-to-put-down Book I target, life-continuity revision logic, hidden hero-to-trickster architecture, reread design, and later falsifiable review questions.
+- `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` — adversarial pre-planning review protocol; philosophy/entertainment tests, hostile reader modes, subtraction/standalone/embarrassment tests, and anti-puzzle-box guardrail.
+- `research/PHYSICAL-PROVENANCE-CANDIDATES.md` — real-world object/place candidates for physical provenance, occult/psychical history, and Book III case-file horror.
+- `research/LOCATION-FIELDWORK.md` — Dutch location research register, current priorities, firsthand-source notes, and the implicit railway-station pattern.
 
 ## Current working title
 

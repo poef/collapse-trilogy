@@ -1,5 +1,18 @@
 # Changelog
 
+
+## 2026-08-07 — Pre-red-team checkpoint
+
+- Added `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` with adversarial reader modes, two governing tests, subtraction/standalone/embarrassment tests, and anti-puzzle-box rule.
+- Added `research/PHYSICAL-PROVENANCE-CANDIDATES.md` for Book II/III material-world investigation and occult/psychical/historical case candidates.
+- Added `research/LOCATION-FIELDWORK.md` with Dutch fieldwork priorities and the implicit railway-station motif.
+- Added `scenes/BOOK-I-PIETER-RENSKE-INTIMACY-CANDIDATE.md` preserving the provisional early relationship scene.
+- Added `test/book-ii-compressed-prototype-v2.md` preserving the second compressed Book II narrative experiment; it is quarry, not planning authority.
+- Sharpened Book II's nameless-Moth opening into an immediate evidence-before-context register and added physical provenance / travel as a mystery tool.
+- Sharpened Book III toward Fringe-like escalation with cosmic-horror consequences and variable-strength case-file interruptions, including Mary Celeste as a candidate.
+- Added explicit pre-red-team status and anti-puzzle-box constraints across project, ambitions, decisions, context, research and open questions.
+- Book I manuscript unchanged.
+
 ## 2026-08-07 — Hard-to-put-down ambition, delayed trickster reveal, and reread tests
 
 - Added `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` as a falsifiable review brief for the trilogy's mass-market/literary ambition.
@@ -630,3 +643,17 @@ This update incorporates ideas developed after the initial repository was create
 - Books II and III each require a strong formal metaphor distinct from Book I's musical movements.
 - Added a hard authorial prohibition against explicitly explaining the responsibility trap or resolving the action/inaction trolley problem.
 - Marked the equal era braid and nine-act matrix as historical/optional rather than current trilogy planning authority.
+
+## 2026-08-07 — First hostile trilogy review recorded as a reusable development gate
+
+### Added
+
+- `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`: dated record of the first adversarial trilogy review, its results, post-review decisions, mitigations, and future retest questions.
+
+### Changed
+
+- `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` is now explicitly a reusable protocol; the first review is marked complete and future reruns should create new dated result files.
+- `WORKFLOW.md` now requires a red-team gate before detailed planning/major drafting of each book and after substantial new manuscript versions.
+- `context.md` now directs future AI collaboration to read and apply the hostile-review protocol and latest dated result as an important project checkpoint.
+- `planning/STATUS.md` records the first review's main risks and the required retest cycle.
+- `DECISIONS.md` records the post-review priorities: individual book questions first, subtract easy answers, keep magic unknowable, prune Book III, allow Pieter to become less mythical, make reread machinery optional, keep the fictional book humble, and prefer mature restraint over cleverness in Ananke.

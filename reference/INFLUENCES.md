@@ -213,3 +213,33 @@ Research on melodic and rhythmic routes into impaired language suggests a cautio
 a function difficult to reach through its usual channel may become more accessible through timing,
 pitch, and rhythm. This is not evidence that music decodes social cognition. Use it only as plausibility
 for an alternate access route, not as a diagnosis or direct clinical precedent for Pieter.
+
+
+## Dan Brown / *Angels & Demons* — propulsion only
+
+Useful craft precedent for Book II, not a thematic or plot template.
+
+Borrow the engine:
+
+- knowledge creates movement;
+- each answer changes the immediate objective;
+- physical locations prevent abstract research from becoming static;
+- chapter endings remain forward-open;
+- partial solutions reward the reader while enlarging the mystery.
+
+Translate the clue trail into **provenance** rather than theatrical riddles: forecast → source → recipient → intervention → contradictory version → physical witness → harder residue.
+
+Do not borrow planted historical puzzles, an omnipotent ancient organization, a hidden mastermind, theatrical murders as clue markers, or a final confession that explains everything. Physical evidence should exist for ordinary historical reasons.
+
+## *Fringe* — Book III escalation
+
+Useful tonal / structural shorthand, not a cosmology template.
+
+Borrow:
+
+- apparently disconnected anomalies gradually revealing shared architecture;
+- strange science becoming more disturbing as investigators learn to operate it;
+- case-level stories that remain entertaining before their larger relation is known;
+- competence increasing the stakes rather than dissolving mystery.
+
+Keep the distinction: *Collapse* should not ultimately provide a fully certified *Fringe*-style cosmology. Repeatable effects can become strong while the ontology remains genuinely disputable.

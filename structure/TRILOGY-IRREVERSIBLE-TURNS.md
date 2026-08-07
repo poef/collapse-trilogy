@@ -164,6 +164,8 @@ Book II begins with the woman who will later be known as Moth.
 
 Until she acquires that name, **she remains nameless**. Do not replace the absence with another personal name.
 
+The prose should initially be immediate and under-contextualized: evidence before explanation. Let the missing name feel natural rather than withheld. A slightly failed but still uncanny forecast is a strong way to establish her: other people celebrate its accuracy; she preserves the mismatch.
+
 She works inside or adjacent to an institutional world whose complete structure she does not understand.
 
 She encounters forecasts.
@@ -471,7 +473,7 @@ Pieter becomes genuinely afraid that they may be right.
 
 ## Turn 12 — The impossible cases begin to rhyme
 
-Pieter's investigation widens because the present problem demands it.
+Pieter's investigation widens because the present problem demands it. The working tonal shorthand is **Fringe-like escalation with cosmic-horror consequences**: cases that first look unrelated begin to expose recurring structures, and learning to reproduce the effect makes the world more frightening rather than safer.
 
 Book III may contain **short stories that interrupt the ordinary narrative flow**.
 

@@ -1,5 +1,15 @@
 # Collapse — project status
 
+## Red-team checkpoint — 2026-08-07
+
+Pass One of the hostile trilogy review is complete. See `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`; reuse `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` before major book planning and after substantial new manuscript versions.
+
+The review strengthened confidence in the **three individual book questions** while identifying several major architecture risks: Book III is overfull; Book II can slip from pattern/causation into assumed agency; Cassandra may do too many jobs; magic/noosphere evidence can accidentally become proof; Moth can become an epistemic instrument; Pieter can become over-mythologized; reread machinery can become a puzzle box; and the fictional *Collapse*/Ananke can become self-important rather than humane.
+
+Current mitigations are provisional but active: prioritize each book's own question over the overarching formulation; escalate by removing easy answers; keep magic less glamorous and genuinely unknowable; prune Book III around its core novel before adding mythology; allow Pieter to become less mythical or less central; treat reread architecture as optional; handle the fictional book with a knowing wink and as an argument for storytelling/plural interpretation rather than authorial importance; and prefer mature restraint over unstoppable cleverness if Ananke survives.
+
+The hostile review is now part of the development cycle, not a one-off critique.
+
 ## Current phase
 
 Book I's current prose artifact is the integrated approximately 80,700-word manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. The five files under `chapters/book-i-test/` are frozen pre-integration diagnostic snapshots retained for provenance and comparison; they are no longer continuity authority.
@@ -176,3 +186,24 @@ Current refinements include:
 - a hard authorial prohibition against explaining the responsibility trap.
 
 Next planning step after this architecture is accepted: detailed Book I plan, then Book II, then Book III, with each plan checked against the irreversible turns and reread dependencies.
+
+
+## Pre-red-team checkpoint — 7 August 2026
+
+**Status:** READY FOR HOSTILE TRILOGY REVIEW
+
+The trilogy is intentionally paused before detailed book planning. The next action is a hostile architecture review, not more yes-and invention. See `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
+
+New material captured since the irreversible-turn snapshot:
+
+- Book II opens in immediate, under-contextualized prose: evidence before context. The future Moth remains nameless for several chapters if possible; the name is acquired only after the reader knows the person.
+- A provisional Book II opening prototype uses a slightly failed forecast (e.g. 10:13 predicted / 10:17 actual) to establish her instinct to preserve failures while others celebrate successes. The exact event remains invention.
+- Book II may use real physical traces as provenance anchors when digital/institutional evidence becomes suspect; the working principle is **history accidentally contains checksums**.
+- `research/PHYSICAL-PROVENANCE-CANDIDATES.md` records Antikythera, Voynich, Piri Reis, Ghent, cathedral marks, Hadewijch, Archimedes, Golden Dawn, psychical cross-correspondences, Hamilton séance records, Hilma af Klint, Emma Kunz and Mary Celeste as research candidates, not canon.
+- Book III's working genre shorthand is **Fringe-like escalation with cosmic-horror consequences**. Case-file interruptions should gradually increase supernatural pressure while keeping cosmology uncertified.
+- `research/LOCATION-FIELDWORK.md` records current Dutch fieldwork priorities and the observed railway-station cluster. Treat stations first as plausible civic/technical nodes and only second as an implicit motif.
+- The early Pieter/Renske intimacy draft is preserved as a provisional Book I scene candidate at `scenes/BOOK-I-PIETER-RENSKE-INTIMACY-CANDIDATE.md`.
+- The top-level red-team criterion is now explicit: does the choice serve the philosophical inquiry, and/or does it keep the reader entertained? Everything else is fair game.
+- Add a hard anti-puzzle-box guardrail: reread value should deepen human meaning rather than convert lived scenes into clue machinery.
+
+Book I manuscript prose remains unchanged in this checkpoint.

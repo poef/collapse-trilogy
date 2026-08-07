@@ -1127,3 +1127,51 @@ before considering removal.
 **Decision:** Adopt `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current dependency map before detailed book planning. Keep the future Moth nameless until she acquires that pseudonym. Let Book II begin with and remain substantially hers, widening to Pieter and other viewpoints only when causally needed. Model early Janus loosely on an Anonymous-like collective identity without naming the influence. Retain JASON as a possible distinct human apparatus only if that distinction earns narrative value. Replace the default sealed-prophecy proof at Gdańsk with operationally motivated forecast fragments, commitments, instructions, contingencies, and provenance preserved by Moth. Require Books II and III to find formal metaphors distinct from Book I's movements. In Book III, show Pieter earning operational noospheric competence and allow short-story/research-artifact interruptions. Let Janus believe in inevitability and Pieter fear it may be true, but never certify inevitability or the success of Pieter's alternative.
 
 **Hard authorial prohibition:** do not explain as a conclusion that every act or refusal has consequences and that responsibility is therefore inescapable. Let choices and outcomes create that pressure without solving the trolley problem for the reader.
+
+
+### 2026-08-07 — Book II opens with evidence before context
+
+**Status:** PROVISIONAL FORMAL DIRECTION
+
+**Decision:** Book II should begin in immediate, under-contextualized prose with the future Moth unnamed. Delay the Moth label until the reader is already invested in her. Let early Janus social form be inferred rather than explained.
+
+**Reason:** This creates a clear register shift from Book I, protects Moth's mystique, and suits the mystery's epistemic structure.
+
+### 2026-08-07 — Physical provenance can drive Book II travel
+
+**Status:** PROVISIONAL RESEARCH DIRECTION
+
+**Decision:** Some mystery steps should require material evidence that is harder to rewrite than digital records. Use real objects and places for ordinary historical reasons, not as a planted scavenger hunt.
+
+**Reason:** This gives Moth physical movement and investigative texture while keeping provenance central.
+
+### 2026-08-07 — Book III horror shorthand
+
+**Status:** PROVISIONAL TONAL DIRECTION
+
+**Decision:** Use **Fringe-like escalation with cosmic-horror consequences** as a planning shorthand. Case files may interrupt the main story and gradually make a supernatural interpretation harder to dismiss, while the ontology remains uncertified.
+
+**Reason:** Book III needs a strong genre identity and genuine disquiet, not merely more philosophical strangeness.
+
+### 2026-08-07 — Pre-red-team review mode
+
+**Status:** ACTIVE PROCESS DECISION
+
+**Decision:** Pause detailed planning and run a hostile trilogy-level review. The two governing tests are philosophical fidelity/depth and reader entertainment/propulsion. Pass One identifies weaknesses without immediately inventing repairs.
+
+**Consequences:** Everything else is fair game, including Ananke, Cassandra, Janus/JASON, trickster structure, case files and reread machinery. Add an anti-puzzle-box rule: later context must deepen human events rather than turn them into clue pieces.
+
+## 2026-08-07 — Red-team review becomes a required development gate
+
+- Preserve the first hostile trilogy review as a dated experiment/result record: `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+- Keep `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` as a reusable protocol rather than overwriting its criteria with the first result.
+- Run the hostile review before detailed planning or major drafting of each book and rerun it after a substantial new manuscript version exists.
+- The two governing tests are: does a choice help conduct the intended philosophical inquiry, and does it help keep the reader entertained and compelled to continue?
+- Give the three individual book questions priority over the later overarching philosophical formulation.
+- Escalate philosophy by removing easy answers step by step rather than by merely increasing conceptual scale.
+- Do not let magic become proven, glamorous, reliable alternate technology; preserve supernatural pressure and unknowability.
+- Prune Book III around its core question before restoring attractive but nonessential mythology or mechanisms.
+- Permit Pieter to become less mythical; hero/trickster and other archetypal overlays are expendable.
+- Treat reread architecture as optional and subordinate to humane first-read character truth.
+- Preserve the fictional *Collapse* because storytelling and plural interpretation are fundamental to the intended inquiry, but handle self-reference with humility and a knowing wink rather than reverence.
+- If Ananke survives, prefer a mature, limited, fallible, participatory design over an unstoppable clever mechanism.

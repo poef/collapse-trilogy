@@ -251,3 +251,12 @@ See:
 The trilogy aims to make a possible post-AI loss of open human possibility vivid in the way durable dystopian fiction gives cultures forms through which to recognize emerging danger.
 
 It does not announce a narrow argument about current agentic AI products. Semantic convergence stands in for a wider family of unknown consequences. Loss of agency, corporate mediation, and invisible action are valid readings within that larger pattern.
+
+
+## Current critical mode
+
+The project is now leaving an extended yes-and brainstorming phase and entering deliberate hostile review before detailed book planning. The review is governed by two tests only: does a choice help express the intended philosophical inquiry, and does it help keep the reader entertained?
+
+Do not preserve devices for architectural elegance alone. In particular, guard against puzzle-box construction: reread depth should come from human recontextualization, not from proving that every detail was secretly machinery.
+
+See `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.

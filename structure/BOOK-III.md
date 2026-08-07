@@ -16,6 +16,16 @@ Book III may interrupt the main narrative with apparently unconnected short stor
 
 They must work as stories before they work as evidence. Their later rhyme with prophecy, ritual, art, crowd behavior, religion or semantic intervention should emerge gradually. Do not use them as a catalogue of ideas.
 
+The case-file sequence should vary in evidentiary strength:
+
+- some resolve or nearly resolve mundanely;
+- some remain historically ambiguous;
+- some contain material details that become harder to reconcile with ordinary explanation once later evidence exists.
+
+Early interruptions may feel like interesting historical oddities. Later ones should make the reader suspect that apparently unrelated cases are manifestations of the same deeper architecture. The form itself may become slightly unsafe: a case may appear without explanation, or contain a distinction the present investigators thought they had invented. Use sparingly.
+
+The **Mary Celeste** is one provisional candidate for an early case: not proof of the supernatural, but a documented causal absence repeatedly filled by later interpretation. See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`.
+
 ## Inevitability as Janus doctrine
 
 Janus, or factions within it, may carry the belief that the future convergence is inevitable. Let that doctrine be persuasive enough that Pieter gradually becomes afraid they may be right. The novel must not certify the claim. Late in Book III Pieter may find only a possible reason the model is incomplete and only a possible route toward an alternative. The ending never reveals whether his theory or intervention works.
@@ -37,6 +47,14 @@ If no future intelligence is sending the prophecies, what produces their directi
 ## Genre promise
 
 Book III moves from conspiracy and hard science into myth, ritual, religious experience, psychedelics, magic, and uncertain ontology.
+
+A useful provisional shorthand is:
+
+> **Fringe-like escalation with cosmic-horror consequences.**
+
+Begin with apparently disconnected anomalies and cases. Gradually reveal recurring structural relations across them. Pieter becomes increasingly competent at reproducing and using the phenomenon; that competence should make the situation **more frightening, not more reassuring**. Knowing how to operate something is not the same as knowing what it is.
+
+The reader should increasingly feel that something genuinely supernatural **may** be behind the evidence even while the novel refuses to certify one cosmology. The pressure toward the supernatural must be earned by surviving skeptical explanations, not by atmosphere alone.
 
 It should become stranger without becoming a catalogue of ideas. Every mode of inquiry must arise because the previous mode failed.
 

@@ -8,6 +8,18 @@ Book II should work as a genuine mystery novel **without requiring Pieter's view
 
 The current provisional opening belongs to the woman who will later be known as **Moth**. Before she acquires that name, keep her nameless; do not invent a prior personal name. She begins inside or adjacent to institutional machinery whose complete structure she does not understand. Neither she nor the reader needs the Janus/JASON name or full map at first. She is socially inside the apparatus while remaining epistemically outside its deepest explanation. Stay with her long enough for the reader to become invested in her before familiar Book I characters return.
 
+### Opening register shift
+
+Book II should announce itself as a different novel through **immediate, under-contextualized, in-the-moment prose**. The reader receives evidence before explanation. Avoid retrospective phrases such as "the woman who would later be called Moth" inside the prose itself. Her namelessness should feel natural because close viewpoint, disposable handles, roles, and immediate action make a formal introduction unnecessary.
+
+A useful opening principle is:
+
+> **Book I begins by telling us the consequence and withholding the cause. Book II begins by giving us the evidence and withholding the context.**
+
+Delay the name **Moth** for several chapters if the novel can sustain it. Let the reader know the person before the label. When the name eventually sticks, it should feel acquired rather than supplied by the narrator.
+
+The prose may broaden as the investigation broadens: logs, documents, annotations, contradictory records, and other viewpoints can enter gradually. Pieter's eventual return can partially restore a familiar Book I register, emphasizing that he is entering Moth's story rather than reclaiming it.
+
 The discovery sequence should escalate through increasingly difficult explanations:
 
 1. Moth encounters forecasts that look like unusually good intelligence or modelling.
@@ -93,6 +105,16 @@ If the accidental **JASON / Janus** distinction is retained, let it earn its kee
 ## Formal metaphor requirement
 
 Book I has music and movements. Book II needs a comparably strong but different organizing metaphor that grows from its mystery form rather than decorating it. Promising territories include files, versions, masks, provenance, layers, reconstruction, and contradictory evidence. Choose only during detailed Book II planning.
+
+## Physical provenance and movement
+
+Do not let Moth's mystery become a sequence of people reading better archives. Some provenance questions should force her into the physical world because certain evidence is difficult to rewrite after the fact.
+
+Useful categories include inscriptions, memorial dates, paint layers, architectural alterations, old photographs, manuscript variants, independently held objects, and material traces whose histories can be verified through unrelated custodians. The dramatic principle is not a planted clue trail but **history accidentally containing checksums**.
+
+This can supply travel and physical investigation with some of the propulsion of a historical conspiracy thriller without imitating a riddle hunt. Famous mysteries may be used, but the famous sensational explanation should often be a false lead while a smaller material fact becomes the real evidentiary problem.
+
+See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`.
 
 ## Pressure system
 

@@ -176,3 +176,45 @@ Ask:
 Use these questions to expose over-control, not to impose a new master pattern. Preserve events that matter because they happened, characters who are wrong without becoming lessons, technical problems that remain technical, and contradictions the trilogy does not finally adjudicate.
 
 Do not manufacture asymmetry as camouflage for deliberate architecture. Kintsugi preserves real history; it is not random damage applied as style.
+
+## 7. Red-team gate before and after each book
+
+Hostile review is now a required development stage, not an occasional cleanup exercise.
+
+### Before detailed planning or major drafting
+
+Read:
+
+- `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`;
+- the most recent dated red-team result, currently `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+
+Then stress-test the book plan before adding more machinery. The two governing tests are:
+
+1. Does the choice help conduct the book's intended philosophical inquiry?
+2. Does it help keep the reader entertained and compelled to continue?
+
+Give priority to the **individual philosophical question of the current book**. The overarching trilogy question is orientation, not a demand for symmetry.
+
+For each book also identify which easy answers are removed, and in what order, until the book reaches a genuinely difficult residue.
+
+### During planning and drafting
+
+Keep the latest red-team findings visible as a failure-mode checklist. In particular, watch for accumulated cleverness, puzzle-box structure, characters becoming thematic instruments, reliable/glamorous magic, expanding explanatory machinery, and mythology that overwhelms the human novel.
+
+Do not respond to every warning by adding another mechanism.
+
+### After a substantial new version
+
+Rerun the hostile review against the actual text. Create a new dated result file rather than overwriting the earlier one.
+
+Compare versions explicitly:
+
+- which risks prose resolved;
+- which risks worsened;
+- which mechanisms proved unnecessary;
+- whether the philosophical question became deeper rather than merely more explicit;
+- whether the novel became more compelling;
+- whether ambiguity remained honest;
+- whether characters became more human or more functional.
+
+A successful earlier red-team pass does not exempt a later version.

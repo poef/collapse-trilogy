@@ -136,13 +136,13 @@ ordinary explanations remain sufficient.
 
 The mode becomes a fair-play prophecy conspiracy mystery.
 
-Sealed forecasts, failed predictions, disputed sources, Janus, Cassandra, finance, religion, and fiction provide a finite puzzle. The apparent solution is access to future knowledge.
+Failed predictions, distributed forecast fragments, disputed provenance, Janus, Cassandra, intervention, finance, religion, and fiction provide a finite human mystery. The apparent late explanation may be access to future knowledge, but the Book II solution is narrower: the conspiracy is real and still does not contain the agency it claims.
 
 ### Book III
 
-The mode becomes occult investigation, hard-SF negative discovery, and cosmic uncertainty.
+The mode becomes occult investigation, hard-SF negative discovery, and cosmic uncertainty: provisionally, **Fringe-like escalation with cosmic-horror consequences**.
 
-Stable backward messages are ruled out. Myth, ritual, religious experience, psychedelics, and apparent magic become necessary because the evidence survives the failed mechanism.
+Stable backward messages are ruled out. Apparently disconnected case files and historical anomalies begin to rhyme. Myth, ritual, religious experience, psychedelics, and apparent magic become necessary because the evidence survives the failed mechanism. Pieter's growing operational competence should increase rather than relieve the horror.
 
 The noosphere is the most powerful synthesis Pieter reaches, not a final authorial answer. The explanation should enlarge the earlier genres without exposing them as fake or forcing one ontology.
 

@@ -20,13 +20,13 @@ The opening promise is:
 
 The trilogy’s possible deep model is that the noosphere is real and the physical world is its crystallized shadow. Apparent magic, prophecy, mystical experience, possession, and meaningful coincidence may result from pressure on which physically possible outcome becomes definite. This is **author-side deep physics, not a final answer the books certify**.
 
-The current provisional trilogy-level philosophical spine scales one problem outward:
+The three **primary** philosophical questions are book-specific and currently outrank any later overarching formulation:
 
 - **Book I:** **Who is responsible when nobody chose the outcome?**
 - **Book II:** **Who is acting when no individual contains the agency?**
 - **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
 
-The deeper question is **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+A later overarching question remains useful as secondary orientation: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. Do not force the three books into symmetry to serve this later formulation. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
 Pieter's attempt to solve the pain of incomplete social access through increasingly powerful semantic mediation remains one of the principal concrete mechanisms, especially in Book I. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent. This belonging/convergence question is no longer the complete trilogy-level philosophical formulation.
 
@@ -55,14 +55,15 @@ For a new conversation or a broad project question, read these files in order:
 
 1. `context.md` — operating context and navigation.
 2. `planning/STATUS.md` — current phase, accepted corrections, and urgent next work.
-3. `CHANGELOG.md` — newest changes first.
-4. `CANON.md` — accepted story facts and constraints.
-5. `DECISIONS.md` — why major choices were made.
-6. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
-7. `PROJECT.md` — project vision, emotional engine, and literary ambition.
-8. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
-9. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
-10. The topic-specific files relevant to the task.
+3. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+4. `CHANGELOG.md` — newest changes first.
+5. `CANON.md` — accepted story facts and constraints.
+6. `DECISIONS.md` — why major choices were made.
+7. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
+8. `PROJECT.md` — project vision, emotional engine, and literary ambition.
+9. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
+10. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
+11. The topic-specific files relevant to the task.
 
 For a narrow task, do not read the entire repository indiscriminately. Use `project-index.json`, headings, filenames, and search terms to locate the small set of authoritative files, then check them against `CANON.md`, `DECISIONS.md`, and `OPEN-QUESTIONS.md`.
 
@@ -93,6 +94,15 @@ Status labels have precise meanings:
 - **HIDDEN AUTHOR KNOWLEDGE** — may guide the deep model but is not stated or proven in the books.
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
+
+
+## Required red-team development gate
+
+The 2026-08-07 hostile trilogy review is an important project checkpoint, not disposable feedback. Its dated findings live in `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`; the reusable protocol lives in `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
+
+Use this gate **before detailed planning or major drafting of each book** and **again after a substantial new version exists**. The goal is to keep the project from drifting back into uncritical yes-and accumulation. The two top-level tests are: does the material deepen the book's intended philosophical inquiry, and does it keep the reader entertained and compelled to continue? Everything else is expendable.
+
+The three individual book questions currently outrank the later overarching formulation. For each book, seek philosophical escalation by removing easy answers until no clean answer remains. Preserve the current mitigations from the first review: magic must not become proven or glamorous; Book III must be pruned around a core novel before adding mythology; Pieter may become less mythical; reread architecture is optional; the fictional *Collapse* should express the human importance of storytelling and plural interpretation rather than authorial self-importance; and Ananke, if retained, should prefer mature restraint over unstoppable cleverness.
 
 ## Current state as of the 2026-08-07 snapshot
 
@@ -583,3 +593,16 @@ The novel itself may be Pieter’s counter-spell: a shared artefact that remains
 Use `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level planning authority before detailed book plans. It preserves Book I's four major turns, rebuilds Book II as a nameless-Moth-first mystery with selective viewpoint widening and operational forecast provenance, and gives Book III an earned progression from anomaly detection to intentional noospheric use and the book-as-spell. The old equal era braid and nine-act matrix are historical/optional scaffolds rather than binding architecture.
 
 Important constraints: early Janus may be Anonymous-like without being named as such; JASON remains only a possible useful distinction; Gdańsk should not rely on a sealed prophecy unless concealment/provenance itself serves the conspiracy; each later book needs a distinct formal metaphor; Book III may use unexplained or labeled research short stories; Janus's inevitability is doctrine rather than fact; and the trilogy must never explicitly explain that action and inaction alike create responsibility.
+
+
+## Pre-red-team checkpoint additions — 7 August 2026
+
+Before detailed planning, use `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` to red-team the trilogy. Its only governing criteria are philosophical fidelity/depth and reader entertainment/propulsion. Pass One identifies weaknesses without repairing them.
+
+Book II's current opening direction is immediate and under-contextualized. The future Moth remains nameless until the reader is invested in her; early Janus is experienced through shared identities and contradictory provenance rather than explained. Some clues should force physical travel because material objects can provide evidence harder to rewrite than institutional archives. See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`.
+
+Book III's current working tonal shorthand is **Fringe-like escalation with cosmic-horror consequences**. Historical/case-file interruptions may move from ordinary ambiguity to recurring structures and harder anomalies while Pieter becomes increasingly able to reproduce and use the phenomenon. The novel should make supernatural interpretation increasingly tempting without certifying it.
+
+Use `research/LOCATION-FIELDWORK.md` for Dutch fieldwork. Amsterdam Centraal and Nijmegen are current future-infrastructure priorities; Enschede / the former De Nederlandsche Bank context / Roombeek have deep firsthand source knowledge. The clustering around railway stations may remain an implicit practical/formal motif, not an explained symbol.
+
+The trilogy explicitly rejects puzzle-box optimization. Later books should make earlier human choices newly legible, not reveal that every scene was secretly a clue.
