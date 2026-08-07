@@ -30,6 +30,10 @@ Book III scales the problem to history and civilization. The frightening endpoin
 
 The question is therefore not simply whether people remain free, but whether their freedom still matters to what the larger organism becomes.
 
+The intended emotional residue is deliberately harder than ordinary dystopia: civilization may not have collapsed at all. It may have **moved up and left individual humans behind**, while leaving them comfortable, loved, legally free, locally autonomous, and perhaps better cared for than before. This should not be framed as obviously bad. The moral difficulty comes from asking whether causal significance matters when most ordinary goods of life remain.
+
+This places Book III in productive discourse with *The Matrix* and Iain M. Banks's Culture without copying either. *The Matrix* makes freedom legibly stolen through deception and imprisonment; the Culture preserves immense personal freedom under vastly superior machine intelligence. *Collapse* should ask a different question: what if no one steals freedom and no discrete ruler needs to govern, because historical agency has migrated into distributed emergent systems?
+
 ## Deeper question
 
 The three books converge on a deeper question:

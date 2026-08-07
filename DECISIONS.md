@@ -15,6 +15,15 @@ Record decisions that materially affect the story. Preserve old entries when rev
 ---
 
 
+### 2026-08-07 — Crossover ambition and Book III reader residue
+
+**Status:** PROVISIONAL
+**Decision:** Aim for a crossover trilogy with both broad narrative appeal and serious literary/philosophical value. Book III should leave the reader with the possibility that civilization has not collapsed but **moved up and left individual humans behind**, while remaining a genuinely good place to live. Individual freedom may remain real even as historical causal agency migrates into distributed higher-order systems.
+
+**Reason:** The philosophical problem becomes harder and more distinctive if the larger civilization is not an obvious prison or villain. This puts Book III in useful conversation with *The Matrix* and the Culture while asking a different question: what is lost when freedom remains but the whole no longer depends meaningfully on individual choice? The same design also has a strong accessible high-concept handle if delivered through characters and genre rather than exposition.
+
+**Consequences:** Do not make the attractive side of the future cosmetic. Preserve real benefits, ordinary life, intimacy, humour, convenience, competence, and local autonomy. Commercial revision should add or strengthen scene-level pleasure and propulsion rather than simplify ideas or mechanically add sex, violence, romance, or thriller devices. Use `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` for later reader/editor/agent review.
+
 ### 2026-08-07 — Trilogy philosophical spine and Moth-first Book II mystery
 
 **Status:** PROVISIONAL

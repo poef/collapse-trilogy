@@ -157,6 +157,9 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON DESIGN RULE:** Increasing human unification and absorption of resistance may be made frighteningly plausible, but the novels must not simply certify their inevitability.
 - **CANON DESIGN RULE:** The trilogy should destabilize categories such as agency, individual, system, freedom, consent, responsibility, humanity, and “we” rather than provide a final philosophical key.
 - **PROVISIONAL:** Pieter's final cultural intervention attempts **consequential participation without sovereignty**: preserve a consequential disturbance without dictating its interpretation. Its morality remains unresolved.
+- **PROVISIONAL:** Book III's target emotional residue is that civilization may have **moved up and left individual humans behind** without becoming an obvious dystopia; lives can remain good while historical agency shifts above human scale.
+- **CANON DESIGN RULE:** The attractive side of higher-order civilization must be real rather than cosmetic. Do not rely on deception, imprisonment, or a single evil controller to make the loss of causal significance morally legible.
+- **CANON DESIGN RULE:** Commercial accessibility should come from character, scene pleasure, genre propulsion, mystery, intimacy, humour, wonder, and consequence rather than simplifying the philosophical core or adding spectacle mechanically.
 
 ## Book I mediation warning
 

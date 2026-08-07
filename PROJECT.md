@@ -58,6 +58,8 @@ The reader should repeatedly revise what kind of book they are reading:
 
 Each genre remains partly true after later reframing.
 
+The project also has an explicit **crossover ambition**: broad narrative appeal and serious literary/philosophical value should reinforce rather than cancel one another. Accessibility should come from scene-level pleasure and propulsion rather than conceptual simplification. Book III in particular should make its higher-order civilization genuinely attractive enough that the reader cannot dismiss the problem as ordinary dystopia. See `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md`.
+
 ## Social field and documentary form
 
 The principal cast does not contain the world. Short signals and brief lives outside the main plot begin as historical documentary texture, become network traffic and conspiracy archive, and may eventually become direct noospheric expression. The reader should first mistake the work for historical fiction before realizing that its form is participating in the cosmology.

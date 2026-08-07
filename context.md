@@ -146,6 +146,8 @@ The current philosophical spine is now recorded in `themes/TRILOGY-PHILOSOPHICAL
 
 Pieter's provisional psychological guide and autonomy-of-futures guardrail are now recorded in `characters/PROTAGONIST.md`, `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`, `structure/TIMELINE.md`, and `drafting/REVISION-CHECKLIST.md`. The progression labels are continuity tools rather than narration or diagnosis.
 
+The project now also records an explicit crossover/reader-effect aim in `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md`. Book III should leave open the possibility that civilization has not collapsed but **moved up and left individual humans behind**, while remaining genuinely attractive and humane. The comparison with *The Matrix* and the Culture is a design/review tool: *Collapse* differs by allowing ordinary freedom to remain while historical agency migrates into distributed emergent systems. Commercial accessibility should come from lived character experience and genre pleasure rather than simplification of the philosophical spine.
+
 
 ### Repository cleanup — 2026-08-07
 

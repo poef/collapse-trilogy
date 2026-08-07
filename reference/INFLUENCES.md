@@ -167,6 +167,18 @@ Keep the distinction:
 - P begins as a trickster who unknowingly builds convergence;
 - the final intervention does not prove the Discordian side morally correct.
 
+## *The Matrix* and the Culture — Book III comparison
+
+These are useful cultural comparison points for Book III rather than templates.
+
+- *The Matrix* makes the loss of agency morally legible through deception, imprisonment, and a false experienced world. Its central freedom problem becomes clearer once the truth is known.
+- Iain M. Banks's Culture preserves extraordinary personal freedom and abundance while superhuman Minds carry much of the consequential civilizational intelligence. The discomfort is not simple oppression.
+- *Collapse* should occupy a harder middle space: people can remain genuinely free in ordinary life while historical agency migrates into distributed emergent systems that no single ruler controls. Civilization may become more humane and capable while individual causal importance declines.
+
+The useful shorthand is **civilization moved up and left us behind**. Do not turn that into a slogan inside the novel. Its force depends on the second half of the thought: this may not be a bad place to live.
+
+The distinction protects Book III from becoming either a simulation-escape story or a simple benevolent-AI utopia/dystopia argument. The question is whether freedom remains enough when a person can be accommodated perfectly without being able to change the whole.
+
 ## Computational demonology boundary
 
 The closest unwanted overlap is with *The Laundry Files*, where computation and destroyed

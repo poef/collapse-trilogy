@@ -146,6 +146,20 @@ Far-future connected humanity therefore ceases to be a conventional antagonist. 
 
 Its timing, plurality, voluntariness, and exact incarnation remain open.
 
+## Target reader effect: civilization moved up
+
+Book III should resist the easy emotional grammar of dystopia. The future can be genuinely humane, comfortable, competent, attractive, and locally free while historical agency migrates above the scale of individual humans.
+
+The desired residue is close to: **civilization moved up and left us behind; not necessarily a bad place to be.** The reader should feel the loss without being handed a villain or a simple argument for resistance. If people remain loved, private, prosperous, creative, and legally free, the question becomes harder: what exactly has disappeared when their choices no longer matter much to the direction of the whole?
+
+This is usefully in discourse with *The Matrix* and the Culture while remaining structurally distinct from both. There is no false world to wake from, and there need not be a sovereign Mind deciding history. The larger agency may be distributed across locally free people, AI systems, institutions, protocols, predictions, and feedback.
+
+Do not make the attractive side cosmetic. The system must solve real problems and deliver real goods, or the philosophical pressure collapses into ordinary anti-authoritarian dystopia.
+
+For crossover accessibility, deliver this problem first through lived experience: relationships, humour, convenience, competence, beauty, frustration, crisis, bodily life, and concrete decisions. The reader need not understand emergence theory to understand that a good life can coexist with diminished causal importance.
+
+See `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md`.
+
 ## Existential horror
 
 The mature danger is not loss of private thought. People remain distinct and may become happier, safer, more capable, and more politically represented. The larger systems become able to perceive, remember, coordinate, and survive without depending on any particular person.

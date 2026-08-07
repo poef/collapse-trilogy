@@ -139,6 +139,10 @@ The current ending model treats Pieter's sacrifice as semantic disappearance rat
 
 ## 2026-08-07 active additions
 
+- Book III now has a provisional target reader residue: civilization may have **moved up and left individual humans behind** while remaining genuinely humane and attractive; avoid obvious-dystopia shortcuts.
+- The project explicitly aims for crossover reach: serious literary/philosophical ambition plus broad narrative pleasure. Accessibility comes from lived character stakes and genre propulsion rather than simplifying the core questions.
+- Use *The Matrix* and the Culture as comparison points for later review, not templates: *Collapse* preserves ordinary freedom while distributed emergent systems may acquire the causal direction of history.
+- `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` contains external review questions and the guardrail against thematic overloading.
 - Pieter's psychological working model is now explicit but provisional: strongly systemizing, literal, emotionally delayed, and inclined to intellectualize difficult situations rather than a character diagnosis.
 - His central interpersonal blind spot is **possibility versus permission / understanding versus authority / care versus justified intervention**.
 - His progression is now overlaid on the chronology: exuberance → corrosion/cynicism → post-cynical irony and construction → incomplete wisdom in 2048.

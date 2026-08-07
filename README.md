@@ -60,6 +60,7 @@ Use these labels throughout the repository:
 - `characters/CHARACTER-LIVES.md` — autobiography-first character design and scene admission rules.
 - `structure/VIEWPOINT-ARCHITECTURE.md` — controlled widening beyond Pieter without losing the trilogy's centre.
 - `planning/READER-PERSPECTIVE-AUDIT.md` — ethical persuasion and reader-freedom checks.
+- `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` — provisional mass-appeal/literary crossover aim, Book III reader residue, *Matrix* / Culture comparison, and external review questions.
 
 ## Current working title
 

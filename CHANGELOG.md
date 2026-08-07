@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-08-07 — Crossover ambition and Book III reader effect
+
+- Added `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` as a provisional review document for the project's dual mass-appeal / literary ambition.
+- Sharpened Book III's desired residue: civilization may have **moved up and left individual humans behind** while remaining genuinely humane, attractive, comfortable, and locally free.
+- Added *The Matrix* and Iain M. Banks's Culture as comparative design points, while distinguishing *Collapse* through distributed emergent historical agency rather than imprisonment or a discrete benevolent ruler.
+- Recorded the commercial principle of **crossover propulsion**: accessibility should come from character, mystery, intimacy, humour, competence, wonder, crisis, and other scene-level pleasures rather than simplifying the philosophical core.
+- Added external review questions for later readers, editors, and agents to test whether the future feels genuinely attractive, whether the loss of causal agency is legible without exposition, and whether the comparison feels productive rather than derivative.
+- Reinforced the guardrail against thematic overloading: not every vivid Pieter trait or scene needs to become another philosophical strand.
+- Manuscript prose remains unchanged.
+
 ## 2026-08-07 — Illuminatus influence and post-Discordian boundary
 
 - Expanded `reference/INFLUENCES.md` to record *The Illuminatus! Trilogy* as a major conscious influence rather than a loose resonance.
