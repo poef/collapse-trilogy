@@ -12,6 +12,8 @@
 - Does apparent magic have a cost, limit, or competing interpretation?
 - Does the future contain ordinary inconvenience?
 - Does the historical period contain more than iconic events?
+- Who owns the unrealized future affected by this choice, and who bears its costs?
+- Is safety, prediction, preservation, coordination, or aggregate welfare being treated as automatic authority over an individual?
 
 ## Interpretive-openness pass
 
@@ -42,6 +44,10 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - Does the character arrive with an off-page life, variable mood, and current pressures?
 - Could the same person be perceptive here and obtuse elsewhere without becoming inconsistent on demand?
 - Does the scene matter to the supporting character, or only to Pieter?
+- When Pieter understands a system, are his **ability to act**, **good reason to act**, and **right to act** kept distinct?
+- Is preserving an option being mistaken for permission to preserve it?
+- Has another person's explicit refusal been reframed as a technical constraint to route around?
+- Does Pieter's current voice and behaviour fit his provisional progression stage for this date?
 
 ## Structure pass
 
@@ -88,6 +94,7 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - [ ] Before the very late turn, does the current attractor still feel cosmically inevitable?
 - [ ] Is the late alternative unreachable from the model's historical position rather than merely assigned a low probability?
 - [ ] Does the final spell resolve Pieter's act without confirming the reader-dependent outcome?
+- [ ] Does the counter-spell preserve or reopen possibility without quietly substituting Pieter's preferred predetermined future?
 - [ ] Does the convergence danger remain concrete without being reduced to an explicit political lecture?
 - [ ] Would the scene still matter if the reader rejected Pieter’s cosmology?
 

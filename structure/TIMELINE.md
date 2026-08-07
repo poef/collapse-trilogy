@@ -2,6 +2,18 @@
 
 Dates remain provisional unless marked canon.
 
+## Pieter psychological progression overlay
+
+**PROVISIONAL REVISION GUIDE:** use this alongside the event chronology. Exact turning scenes may move, but later drafting should not let Pieter's voice or ethical posture jump freely between stages.
+
+- **1989–1997 — exuberance:** curiosity, play, belonging, transgression, confidence that understanding a constructed boundary helps liberate people from it. HIP'97 is the emotional summit.
+- **1998–2002 — exuberance under corrosion:** builder authority, unequal leverage, money, and relational consequences accumulate; the dot-com collapse and 9/11 break the future his optimism assumed.
+- **2002–late 2010s — cynicism:** institutional absurdity becomes predictable; sharp humour and accurate negative judgment protect him from disappointment while status isolates him further.
+- **late 2010s–2047 — post-cynical irony / construction:** he increasingly distinguishes people from their bad actions and builds alternatives rather than only diagnosing failure. He still confuses careful modelling with justified intervention; Renske's refusal and later confirmation rules push against this.
+- **2048 — wisdom, incomplete:** he learns that interpretation and preservation have ethical limits and that some opacity belongs to other people. His final act tries to reopen possibility while surrendering the right to guarantee or author the result.
+
+Do not use the labels in narration. They are continuity tools for changes in voice, posture, humour, risk, power, social timing, and tolerance for ambiguity.
+
 ## 1970s–1988
 
 ### c. 1972

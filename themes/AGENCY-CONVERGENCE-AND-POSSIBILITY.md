@@ -122,6 +122,38 @@ Temporal participants may create concepts, distinctions, and commitments for whi
 
 The trilogy should keep this possibility hidden until very late in Book III so that inevitability retains its cosmic-horror force.
 
+## Ownership of unrealized futures
+
+**PROVISIONAL ETHICAL GUARDRAIL — not a doctrine the trilogy must prove.**
+
+A recurring underlying question is:
+
+> **Does a person own their unrealized futures?**
+
+As far as possible, a person should retain authority over which of their possibilities are pursued, preserved, abandoned, or closed. The trilogy must not quietly assume that keeping an option open is always benevolent. Preserving a possibility against someone's explicit wishes can itself violate agency.
+
+The principle is intentionally difficult rather than clean. Futures are entangled:
+
+- family and friends may bear consequences;
+- dependants may have legitimate claims;
+- institutions and societies may face shared risks and costs;
+- future people may have moral standing;
+- connected or emergent intelligences may claim that present choices determine whether they can exist at all.
+
+There is therefore no reliable border where “my future” ends and “the cost to others” begins. The novel should put real pressure on the principle rather than solve it with a universal rule or optimization function. Several claims may be legitimate at once while responsibility remains attached to whoever chooses.
+
+This is central to Pieter's personal error. He tends to treat preserved optionality as care and sufficient understanding as grounds for intervention. His maturation requires learning that:
+
+- possibility is not permission;
+- understanding is not authority;
+- accurate representation is not ownership;
+- preserving an option can be coercive;
+- aggregate benefit does not automatically erase an individual's claim over their own future.
+
+The same limit applies to Janus and to the final counter-spell. Pieter must not replace a future selected by convergence with a future selected by Pieter. The book may attempt to restore or widen the possibility of choosing among futures, but it cannot certify which future should be chosen or guarantee that its preferred outcome occurs.
+
+Use this as a revision guardrail whenever safety, prediction, preservation, coordination, optimization, or aggregate welfare appears to justify acting for someone else. Ask who bears the cost, who holds the authority, and whether the text has accidentally treated benevolent capability as permission.
+
 ## Post-cynic agency
 
 Pieter's mature alternative to control is not more accurate condemnation. He learns that negative feedback rarely produces the change it demands and that a bad action does not exhaust the identity of the person who performed it.

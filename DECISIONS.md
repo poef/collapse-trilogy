@@ -1073,3 +1073,15 @@ before considering removal.
 **Decision:** Pieter recognizes in the aftermath that the crisis selection architecture descends from his work on preserving non-dominated outcomes and allowing policy to choose among them.
 **Reason:** A familiar, respectable optimization principle can explain how Samira's valid meaning remains preserved but powerless.
 **Consequences:** Do not explain it before or during the event. The hidden intervention changes convergence timing or weights, not the underlying moral structure.
+
+### 2026-08-07 — Provisional Pieter psychology and ownership of futures
+
+**Status:** PROVISIONAL GUIDE
+**Decision:** Use a provisional psychological model in which Pieter is strongly systemizing, literal, emotionally delayed, and inclined to intellectualize moral and relational difficulty. His deepest recurring blind spot is confusing possibility with permission, understanding with authority, and care with justified intervention. Treat autistic-coded/alexithymic readings as external interpretive lenses, not diagnoses the book must state.
+**Reason:** The model unifies existing Book I behaviour, the Renske conflict, the memory confirmation rule, Amsterdam's optimization failure, and the trilogy's larger convergence problem without reducing Pieter to emotional coldness or a clinical category.
+**Consequences:** Track his timeline progression explicitly as exuberance → cynicism → post-cynical irony/construction → incomplete wisdom in 2048. Preserve **UNCONFIRMED IS NOT STORED** as an ethical and psychological correction. During revision, distinguish Pieter's ability to act, reasons for acting, and authority to act.
+
+**Status:** PROVISIONAL THEMATIC GUARDRAIL
+**Decision:** Be consciously aware of a latent autonomy-of-futures theme: as far as possible, people retain authority over the unrealized futures that belong to them, including the right to close possibilities others would prefer to preserve. Do not turn this into a simple doctrine because futures are entangled with family, dependants, institutions, society, future people, and emergent entities.
+**Reason:** The theme is already present in Renske, agency, prediction, memory, Janus, convergence, and the book-as-spell ending. Making it explicit as a guardrail helps prevent benevolent systems logic from silently violating the trilogy's own concern with agency.
+**Consequences:** Do not assume preserving options is automatically benevolent or that aggregate usefulness confers moral authority. The final counter-spell may attempt to reopen or preserve possible futures but must not replace Janus's predetermined future with Pieter's preferred predetermined future.

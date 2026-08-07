@@ -24,7 +24,7 @@ Book I now reaches Amsterdam Centraal in prose. Samira carries the immediate pre
 
 ### Book I — Emergence
 
-The two-line confession appears alone, then cuts directly to Berlin. Pieter finds belonging, becomes a rebel and builder, experiences the corrosive effects of prolonged partial success, appears after the dot-com collapse as a financial wizard, acquires the neural company, and develops the music and memory systems. Book I ends when he reconstructs Amsterdam Centraal and believes he has witnessed the third ending: the civic boon remains real, a known plea has lost causal force, the crowd-pattern appears to possess agency, and a hidden actor has made Pieter's own weakness decisive. The book should show optimism hardening toward cynicism, not yet resolving into post-cynic wisdom.
+The two-line confession appears alone, then cuts directly to Berlin. Pieter finds belonging, becomes a rebel and builder, experiences the corrosive effects of prolonged partial success, appears after the dot-com collapse as a financial wizard, acquires the neural company, and develops the music and memory systems. Book I ends when he reconstructs Amsterdam Centraal and believes he has witnessed the third ending: the civic boon remains real, a known plea has lost causal force, the crowd-pattern appears to possess agency, and a hidden actor has made Pieter's own weakness decisive. The book should show exuberance hardening through corrosion and cynicism into the beginnings of post-cynical construction, not yet resolving into wisdom.
 
 ### Book II — Agency / The Prophecy Conspiracy
 
@@ -51,7 +51,7 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 - Raster/CMS and PDF explanation should be compressed; financial mechanics should remain clear and substantial;
 - retrospective Pieter may understand words and mechanisms without having lived inside their consequences;
 - supporting characters have variable psychology, overlapping competence, and off-page lives rather than stable thematic departments;
-- Pieter's long arc is optimism → prolonged partial success → cynicism → post-cynic constructive action;
+- Pieter's provisional long arc is exuberance → cynicism → post-cynical irony/construction → wisdom, with exact turning scenes kept soft but timeline placement tracked explicitly;
 - pre-2026 technology must be real or conservative;
 - Pieter acquires rather than founds the neural company;
 - music and memory devices remain distinct;
@@ -128,3 +128,13 @@ The current ending model treats Pieter's sacrifice as semantic disappearance rat
 - Amsterdam Centraal has provisional double causation and an impossible authorization trace;
 - Book Two may open with Moth to confirm purposeful conspiracy activity without explaining it;
 - the opening two lines ultimately belong to Pieter immediately before the Book Three spell.
+
+
+## 2026-08-07 active additions
+
+- Pieter's psychological working model is now explicit but provisional: strongly systemizing, literal, emotionally delayed, and inclined to intellectualize difficult situations rather than a character diagnosis.
+- His central interpersonal blind spot is **possibility versus permission / understanding versus authority / care versus justified intervention**.
+- His progression is now overlaid on the chronology: exuberance → corrosion/cynicism → post-cynical irony and construction → incomplete wisdom in 2048.
+- **UNCONFIRMED IS NOT STORED** should register as a psychological and ethical correction as well as a technical rule.
+- Add an autonomy-of-futures guardrail: do not assume preserving options is automatically benevolent, and do not let aggregate usefulness silently confer authority over another person's future.
+- The final counter-spell may widen or reopen possibility but must not replace Janus's convergence with Pieter's preferred predetermined future.

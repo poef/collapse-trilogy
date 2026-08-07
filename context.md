@@ -22,6 +22,10 @@ The trilogy’s possible deep model is that the noosphere is real and the physic
 
 The central human contradiction comes first: Pieter tries to solve the pain of incomplete social access by building increasingly powerful forms of semantic mediation. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent.
 
+Pieter's current psychological model is provisional rather than canonical. He is strongly systemizing, literal, emotionally delayed, and prone to intellectualization. He often loves through maintenance and preservation, but his deepest blind spot is **confusing possibility with permission, understanding with authority, and care with justified intervention**. Track his timeline progression explicitly as exuberance → cynicism → post-cynical irony/construction → incomplete wisdom in 2048. Diagnostic vocabulary such as autistic-coded or alexithymic may help critique the character but should not be treated as an in-text diagnosis.
+
+A related provisional ethical guardrail asks whether a person owns their unrealized futures. Do not silently equate preserving options with benevolence. Futures are entangled with other people and institutions, so the trilogy should pressure the question rather than solve it, but modelling, prediction, safety, aggregate welfare, or technical capability must not automatically become authority over another person's future. The final counter-spell may preserve or reopen choice; it must not substitute Pieter's preferred predetermined future for Janus's.
+
 The book should seduce emotionally before it convinces intellectually. It must remain possible to reject Pieter’s cosmology and still see the technological and social danger.
 
 ## Repository source and freshness
@@ -81,7 +85,7 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
-## Current state as of the 2026-08-06 snapshot
+## Current state as of the 2026-08-07 snapshot
 
 The project now has a complete integrated Book I working manuscript and continues to use earlier test novellas as diagnostic source material rather than canonical prose.
 
@@ -124,6 +128,10 @@ The music device changes attentional salience rather than conveying meaning; **t
 Amsterdam Centraal now exists in diagnostic prose and in `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`. Samira carries the immediate present-tense event while Pieter is absent; the prose leaves the Berlin echo and apparent agency shift for the reader. Pieter reconstructs the mechanism afterward and finds evidence that an unidentified actor deliberately sharpened a weakness in his own architecture. Book One allows the reader to believe this is the third ending. Near Book Two's end, Amsterdam may be revealed as the event that set a larger ending into motion.
 
 The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell. A Moth viewpoint remains an option for Book Two's opening.
+
+### 2026-08-07 additions
+
+Pieter's provisional psychological guide and autonomy-of-futures guardrail are now recorded in `characters/PROTAGONIST.md`, `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`, `structure/TIMELINE.md`, and `drafting/REVISION-CHECKLIST.md`. The progression labels are continuity tools rather than narration or diagnosis.
 
 ### Highest-priority work
 

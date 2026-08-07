@@ -53,15 +53,59 @@ Consequences:
 - other people’s attachment to imperfect structures can look irrational;
 - the costs of crossing fall disproportionately on people without his mobility.
 
+## Provisional psychological guide
+
+**PROVISIONAL, REVISABLE LENS — not diagnosis or fixed canon.**
+
+Pieter is strongly systemizing, literal, and emotionally delayed. He tends to notice structures, causal chains, rules, exceptions, and technical affordances before he notices what he feels or what another person is implying. Social understanding often arrives by reconstruction after the moment; emotion may arrive after the action that produced it. This can read as autistic-coded and somewhat alexithymic, but the novel should show the pattern rather than diagnose him.
+
+His characteristic defence is **intellectualization**. When something becomes emotionally, morally, or relationally difficult, his first move is to turn it into a tractable system: identify the constraints, preserve the options, find the failure mode, redesign the route. This is both gift and danger.
+
+He is not emotionally cold. He often loves through maintenance:
+
+- fixing what breaks;
+- preserving continuity;
+- remembering dependencies and obligations;
+- making systems survivable;
+- keeping future options available for people he cares about.
+
+The danger is that maintenance can become control. His deepest interpersonal blind spot is:
+
+> **confusing possibility with permission, understanding with authority, and care with justified intervention.**
+
+The flaw is dangerous precisely because it grows from real virtues. Pieter can have good intentions, accurate models, and a genuine capacity to help while still crossing a boundary that was not his to cross. An explicit refusal is not merely another constraint to route around. Preserving a possibility on someone else's behalf can itself violate their agency.
+
+A major maturation step is learning that ambiguity can deserve to remain ambiguity. The later rule **UNCONFIRMED IS NOT STORED** is therefore psychological as well as technical: the fact that he can model, reconstruct, preserve, or act on uncertainty does not grant him the right to do so. Another person may have a right not to be fully modelled.
+
+This becomes a civilization-scale tragedy when Pieter externalizes his own compensatory habits. His systems inherit his virtues—coordination, memory, distributed intelligence, preservation of evidence, resistance to arbitrary authority—but also his characteristic error: a person can be acknowledged with extraordinary accuracy and still be converted into one variable among many.
+
+Use this diagnostic question in later revision:
+
+> **Whenever Pieter intervenes because he understands a system, does the novel distinguish clearly enough between his ability to act, his good reason to act, and his right to act?**
+
 ## Moral and psychological progression
 
 Pieter's development is not innocence → error → patience. Core traits persist, but their balance changes through repeated partial success.
 
-### 1989 — discovery and youthful optimism
+### Progression map across the timeline
+
+This map is provisional and should guide voice, humour, posture, appetite for systems, relation to power, and tolerance for ambiguity. Do not force a scene to advertise its stage; the progression should become legible in retrospect.
+
+| Period | Dominant stage | What it should feel like |
+| --- | --- | --- |
+| **1989–1997** | **Exuberance** | Open, curious, playful, transgressive, hungry for belonging; systems look liberating because constructed boundaries can be crossed. HIP'97 is the emotional high point. |
+| **1998–2002** | **Exuberance under corrosion** | Builder confidence and real success begin producing authority, asymmetry, private leverage, and relational damage. The dot-com collapse and 9/11 do not instantly make him cynical, but they break the world in which his optimism made sense. |
+| **2002–late 2010s** | **Cynicism** | Dry humour hardens; institutional absurdity becomes predictable; being right becomes armour. He increasingly stands outside systems while also gaining power inside them. Exact scene-level turning points remain open. |
+| **late 2010s–2047** | **Post-cynical irony / construction** | He sees that people are more than their worst actions and that condemnation rarely produces repair. He builds alternatives and prostheses rather than merely exposing failure, but still overestimates what careful systems are entitled to decide. The Renske confrontation and the confirmation rule are important corrective blows, not instant enlightenment. |
+| **2048** | **Wisdom, still incomplete** | He begins accepting boundaries on interpretation and control. His final act attempts to preserve or reopen possibility without claiming the right to select the resulting future. Wisdom does not mean certainty, serenity, or vindication. |
+
+Book I should therefore carry Pieter from exuberance through corrosion and cynicism into the beginnings of post-cynical construction, **not** all the way to settled wisdom. Book II should complicate his belief that better models restore agency. Book III should make relinquishment of interpretive and causal control the late culmination rather than a newly introduced virtue.
+
+### 1989 — discovery and youthful optimism / exuberance
 
 Crosses a personal or political boundary for curiosity, loyalty, or courage. He is socially uncertain but still open, earnest, excitable, and surprised by what the world can become. He assumes that seeing a mechanism clearly can help people change it.
 
-### Early 1990s — rebel confidence
+### Early 1990s — rebel confidence / exuberance
 
 Learns that rules can be bypassed and that technical ability creates status. He becomes playful, transgressive, competitive, and more willing to believe that a constructed boundary has lost its moral authority. He argues, boasts, improvises, and treats opposition as evidence that someone has failed to understand the system.
 
@@ -77,13 +121,13 @@ His projects work enough to prove change possible but not enough to transform th
 
 Repeated partial success hardens frustration into cynicism rather than patience. Dry humour becomes sharper and more defensive. Cynicism feels like wisdom because it predicts institutional absurdity, but it increasingly protects him from disappointment and lets him stand outside failures he helped produce.
 
-### Later career — post-cynic construction
+### Later career — post-cynical irony and construction
 
 He does not return to innocence. He learns that a foolish action does not define a foolish person, and that behaviour may arise from incentives, fear, fatigue, identity, and obligations outside his view. Accurate negative feedback rarely produces the change it demands. He increasingly builds examples, hospitable structures, and alternatives rather than trying to condemn people into agreement.
 
 This is a change in perception before it is a method. In action it becomes visible as constructive demonstration rather than moral self-description.
 
-### 2048 — open possibility without control
+### 2048 — wisdom as open possibility without control
 
 Faces a world where his deepest value has been realized in a form that excludes him and may dissolve the separateness he wanted others to cross. His final act no longer attempts to deliver the correct answer. He constructs conditions under which readers may create something he cannot formulate, command, or know to have succeeded.
 

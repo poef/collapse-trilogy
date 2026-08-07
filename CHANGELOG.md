@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-08-07 — Pieter psychology and autonomy-of-futures guardrail
+
+- Added a provisional, explicitly non-diagnostic psychological guide for Pieter: systemizing, literal, emotionally delayed, prone to intellectualization, and caring through maintenance.
+- Defined his central recurring blind spot as **possibility versus permission, understanding versus authority, and care versus justified intervention**.
+- Mapped the long-form character progression onto the chronology: exuberance → corrosion/cynicism → post-cynical irony/construction → incomplete wisdom in 2048.
+- Reframed **UNCONFIRMED IS NOT STORED** as a psychological and ethical maturation beat as well as a technical constraint.
+- Added the provisional question **Does a person own their unrealized futures?** as an ethical guardrail inside the existing agency/convergence theme, with explicit recognition of entangled costs and competing claims.
+- Added revision checks to prevent preservation, prediction, safety, coordination, or aggregate welfare from silently becoming permission to override individual agency.
+- Preserved the ending constraint that Pieter may reopen possibility but may not replace Janus's future with his own predetermined answer.
+- Updated context, status, timeline, decisions, revision checklist, and project metadata; manuscript prose remains unchanged.
+
 ## 2026-08-06 — Book I feedback revision map
 
 - Preserved the first full external critique at `planning/feedback/BOOK-I-EXTERNAL-CRITIQUE-2026-08-06.md`.
