@@ -185,8 +185,11 @@ Hostile review is now a required development stage, not an occasional cleanup ex
 
 Read:
 
+- `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`;
 - `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`;
 - the most recent dated red-team result, currently `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+
+Before adding structure, identify the current book's easy answers and the intended order in which the story makes them insufficient. The target is not maximum escalation but the **simplest dramatic form that leaves a harder residue**.
 
 Then stress-test the book plan before adding more machinery. The two governing tests are:
 
@@ -205,7 +208,9 @@ Do not respond to every warning by adding another mechanism.
 
 ### After a substantial new version
 
-Rerun the hostile review against the actual text. Create a new dated result file rather than overwriting the earlier one.
+First rerun the philosophical provenance check: which easy answers did the prose actually remove, which did it accidentally restore, and did any machine, conspiracy, villain, cosmology, or magical mechanism simplify the book's central question?
+
+Then rerun the hostile review against the actual text. Create a new dated result file rather than overwriting the earlier one.
 
 Compare versions explicitly:
 

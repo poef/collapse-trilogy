@@ -1175,3 +1175,22 @@ before considering removal.
 - Treat reread architecture as optional and subordinate to humane first-read character truth.
 - Preserve the fictional *Collapse* because storytelling and plural interpretation are fundamental to the intended inquiry, but handle self-reference with humility and a knowing wink rather than reverence.
 - If Ananke survives, prefer a mature, limited, fallible, participatory design over an unstoppable clever mechanism.
+
+
+## Philosophical provenance and answer-removal ladder — 8 August 2026
+
+**Status:** CURRENT PROJECT COMPASS
+
+The three primary book questions are now explicitly grounded in the agency argument that began in *The Appocalypse*. The essay's weaker/concrete form asks how useful AI mediation can absorb human agency and create dependency, while still admitting architectural answers such as portable user-controlled context, replaceability, inspectability, open standards, explicit permissions, and limits on gatekeeping.
+
+The trilogy scales beyond those answers rather than replacing them with a single master thesis:
+
+- Book I removes the satisfactory chooser: **Who is responsible when nobody chose the outcome?**
+- Book II removes the satisfactory contained actor: **Who is acting when no individual contains the agency?**
+- Book III removes the easy tyranny/coercion solution: **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+Development principle: escalate by removing easy answers until only a genuinely difficult residue remains. The later overarching question is secondary and must not force artificial symmetry.
+
+The private noosphere model is only internal consistency scaffolding. If the novel presents it as the authoritative solution, that is a bug. Magic must remain less glamorous, less controllable, and more unknowable than a solved technology.
+
+Before and after substantial work on a book, reread `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` alongside the hostile-review gate.

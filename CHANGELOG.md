@@ -1,3 +1,17 @@
+## 2026-08-08 — Philosophical provenance and escalation ladder
+
+### Added
+
+- `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`: records *The Appocalypse* as the concrete origin of the trilogy's agency problem and traces the scaling from useful AI delegation to shared/emergent higher-order agency.
+
+### Changed
+
+- Made the three book-specific philosophical questions explicitly primary over the later overarching formulation.
+- Defined the trilogy's philosophical escalation as **removing easy answers step by step** rather than merely increasing scale or mythology.
+- Added a required provenance check before and after substantial work on each book, alongside the hostile red-team gate.
+- Reaffirmed that the private noosphere model is internal consistency scaffolding only; treating it as the novel's authoritative solution is a bug.
+- Updated `context.md`, `WORKFLOW.md`, `DECISIONS.md`, `planning/STATUS.md`, and `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` to keep this development rule visible.
+
 # Changelog
 
 

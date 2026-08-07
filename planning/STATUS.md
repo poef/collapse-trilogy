@@ -207,3 +207,12 @@ New material captured since the irreversible-turn snapshot:
 - Add a hard anti-puzzle-box guardrail: reread value should deepen human meaning rather than convert lived scenes into clue machinery.
 
 Book I manuscript prose remains unchanged in this checkpoint.
+
+
+## Philosophical provenance checkpoint — 8 August 2026
+
+The intellectual origin of the three book questions is now recorded in `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`. It traces the progression from *The Appocalypse*'s concrete AI-mediation/agency problem to the trilogy's harder emergent-system problem.
+
+This is now a required companion to the red-team gate. Before substantial work on a new book, identify the easy answers available to its central question and the intended dramatic order in which they become insufficient. After a short version or major rewrite, test what the prose actually removed and whether any new machine, conspiracy, cosmology, or magical explanation accidentally made the question easier.
+
+The three book-specific questions remain primary. The overarching trilogy question is secondary orientation only. The private noosphere model remains hidden author scaffolding, never the novel's certified solution.

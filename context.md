@@ -26,7 +26,7 @@ The three **primary** philosophical questions are book-specific and currently ou
 - **Book II:** **Who is acting when no individual contains the agency?**
 - **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
 
-A later overarching question remains useful as secondary orientation: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. Do not force the three books into symmetry to serve this later formulation. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+A later overarching question remains useful as secondary orientation: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. Do not force the three books into symmetry to serve this later formulation. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` and `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`.
 
 Pieter's attempt to solve the pain of incomplete social access through increasingly powerful semantic mediation remains one of the principal concrete mechanisms, especially in Book I. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent. This belonging/convergence question is no longer the complete trilogy-level philosophical formulation.
 
@@ -45,7 +45,7 @@ At the start of any substantial task, locate the freshest available copy of the 
 3. Treat remembered project context as orientation only when it conflicts with repository files.
 4. State the repository snapshot date when it matters. Read `project-index.json`, the top of `CHANGELOG.md`, and the newest dated file in `planning/` to determine freshness.
 
-The repository archive current when this file was last updated has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-06**. A later GitHub checkout or ZIP supersedes that snapshot.
+The repository archive current when this file was last updated has one top-level directory named `collapse-trilogy-main/` and a recorded update date of **2026-08-08**. A later GitHub checkout or ZIP supersedes that snapshot.
 
 Do not invent a GitHub URL, branch, commit hash, or repository state that is not present in the available source.
 
@@ -55,15 +55,16 @@ For a new conversation or a broad project question, read these files in order:
 
 1. `context.md` — operating context and navigation.
 2. `planning/STATUS.md` — current phase, accepted corrections, and urgent next work.
-3. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
-4. `CHANGELOG.md` — newest changes first.
-5. `CANON.md` — accepted story facts and constraints.
-6. `DECISIONS.md` — why major choices were made.
-7. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
-8. `PROJECT.md` — project vision, emotional engine, and literary ambition.
-9. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
-10. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
-11. The topic-specific files relevant to the task.
+3. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
+4. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+5. `CHANGELOG.md` — newest changes first.
+6. `CANON.md` — accepted story facts and constraints.
+7. `DECISIONS.md` — why major choices were made.
+8. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
+9. `PROJECT.md` — project vision, emotional engine, and literary ambition.
+10. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
+11. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
+12. The topic-specific files relevant to the task.
 
 For a narrow task, do not read the entire repository indiscriminately. Use `project-index.json`, headings, filenames, and search terms to locate the small set of authoritative files, then check them against `CANON.md`, `DECISIONS.md`, and `OPEN-QUESTIONS.md`.
 
@@ -96,6 +97,14 @@ Status labels have precise meanings:
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
 
+## Required philosophical provenance check
+
+Before substantial work on a new book, and again after a short version, major draft, or structural rewrite, read `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`. This is a required project compass alongside the red-team gate.
+
+The trilogy grew from *The Appocalypse*'s concrete problem of useful AI mediation absorbing human agency. The novels deliberately scale that problem beyond the essay's comparatively tractable remedies. Their philosophical progression should work by **pulling the ladder of easy answers up behind them**: Book I removes the satisfactory chooser, Book II removes the satisfactory higher-order actor, and Book III removes the familiar tyranny/coercion answer while preserving the possibility that the higher-order system is genuinely useful and humane.
+
+Do not let later architecture replace this progression with a master cosmology. In particular, the private noosphere model exists only to provide internal consistency. If it becomes the solution offered by the novel, treat that as a bug.
+
 ## Required red-team development gate
 
 The 2026-08-07 hostile trilogy review is an important project checkpoint, not disposable feedback. Its dated findings live in `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`; the reusable protocol lives in `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
@@ -104,7 +113,7 @@ Use this gate **before detailed planning or major drafting of each book** and **
 
 The three individual book questions currently outrank the later overarching formulation. For each book, seek philosophical escalation by removing easy answers until no clean answer remains. Preserve the current mitigations from the first review: magic must not become proven or glamorous; Book III must be pruned around a core novel before adding mythology; Pieter may become less mythical; reread architecture is optional; the fictional *Collapse* should express the human importance of storytelling and plural interpretation rather than authorial self-importance; and Ananke, if retained, should prefer mature restraint over unstoppable cleverness.
 
-## Current state as of the 2026-08-07 snapshot
+## Current state as of the 2026-08-08 snapshot
 
 The project now has a complete integrated Book I working manuscript. Earlier movement snapshots and test novellas are retained only as provenance/diagnostic source material and are not current continuity authority.
 

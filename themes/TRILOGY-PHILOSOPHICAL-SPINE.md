@@ -34,6 +34,15 @@ The intended emotional residue is deliberately harder than ordinary dystopia: ci
 
 This places Book III in productive discourse with *The Matrix* and Iain M. Banks's Culture without copying either. *The Matrix* makes freedom legibly stolen through deception and imprisonment; the Culture preserves immense personal freedom under vastly superior machine intelligence. *Collapse* should ask a different question: what if no one steals freedom and no discrete ruler needs to govern, because historical agency has migrated into distributed emergent systems?
 
+
+## Intellectual provenance and the ladder of removed answers
+
+The three book questions did not originate as an abstract trilogy schema. They grew out of the concrete agency problem first developed in the essay *The Appocalypse*: useful AI mediation can absorb more of the path between human intention and action precisely because delegation works. The essay still admits architectural and political remedies such as portability, inspectability, replaceability, open standards, user-controlled context, and limits on gatekeeping.
+
+The trilogy deliberately scales the problem beyond those remedies. Book I removes the easy answer of a satisfactory chooser to blame; Book II removes the easy answer that a discoverable higher-order actor or conspiracy must contain the agency; Book III removes the familiar answer that the threat is simply coercion or tyranny. The progression should therefore deepen by **removing easy answers step by step until no clean answer remains**, not merely by increasing scale, spectacle, mythology, or explanatory machinery.
+
+This history and its development tests are recorded in `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`. That file should be consulted before and after substantial work on each new book.
+
 ## Deeper question
 
 The three books converge on a deeper question:

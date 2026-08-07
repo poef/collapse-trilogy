@@ -2,7 +2,7 @@
   "project": "Collapse",
   "working_title": "Collapse",
   "created": "2026-07-30",
-  "updated": "2026-08-07",
+  "updated": "2026-08-08",
   "status_labels": [
     "CANON",
     "PROVISIONAL",
@@ -12,9 +12,9 @@
     "HIDDEN AUTHOR KNOWLEDGE"
   ],
   "principal_periods": [
-    "1989\u20132001",
-    "2002\u20132028",
-    "2028\u20132048"
+    "1989–2001",
+    "2002–2028",
+    "2028–2048"
   ],
   "files": [
     "CANON.md",
@@ -135,6 +135,7 @@
     "themes/PREMATURE-CRYSTALLIZATION.md",
     "themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md",
     "themes/THEMES.md",
+    "themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md",
     "themes/TRILOGY-PHILOSOPHICAL-SPINE.md",
     "themes/WIZARD-MOTIF.md",
     "world/2048.md",
@@ -154,5 +155,5 @@
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
   "current_planning_artifact": "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
   "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
-  "current_planning_sequence": "red-team findings -> simplify/prune trilogy architecture -> detailed book plans with pre-book hostile gate -> prose drafting/revision -> post-version hostile rerun"
+  "current_planning_sequence": "philosophical provenance check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> post-version provenance + hostile rerun"
 }
