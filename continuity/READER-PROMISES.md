@@ -81,6 +81,14 @@ At the end of each act:
 - The noosphere remains a serious explanatory possibility, not a certified fact.
 - A sceptical, psychological, political, technological, or unknown-physics reading remains available through the ending.
 
+## Reread promises
+
+- Book II should make parts of Book I newly legible without revealing that Book I lied. Janus traces, interventions, and apparent coincidences should gain context that was present but unavailable on first reading.
+- Book III should reclassify both earlier books again, especially Pieter's apparent hero-shaped life and Book II's models of conspiracy and agency.
+- Later revelations may enlarge causal context but must not erase the original emotional truth of Renske, Amsterdam, Gdańsk, or other local events.
+- The reader should be able to discover fair hidden context on reread rather than merely notice ornamental foreshadowing.
+- The full hero-to-trickster recognition belongs late in Book III. Book I may feel heroic; Amsterdam destabilizes that reading; Book II makes Pieter's position outside the system increasingly untenable.
+
 ## Prose and form promises
 
 - Hard timeframe changes are visibly marked.

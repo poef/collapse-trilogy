@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-08-07 — Hard-to-put-down ambition, delayed trickster reveal, and reread tests
+
+- Added `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` as a falsifiable review brief for the trilogy's mass-market/literary ambition.
+- Defined the Book I commercial target as **hard to put down**, not merely fast, and explicitly removed the current approximately 80,700-word length as a ceiling when expansion buys lived experience and attachment.
+- Added a **compress / connect / expand** revision model: compress case-study/process repetition, connect desires and consequences across vignettes, and expand human texture rather than conceptual density.
+- Recorded likely Book I tests including early Pieter/Renske intimacy and good years, recurring friendships, small Janus disturbances, earlier ordinary Samira presence, and more scene-level pleasure without thematic overloading.
+- Sharpened the hero/trickster timing: Book I should feel substantially hero-shaped, Amsterdam destabilizes that reading, Book II makes outside-the-system agency increasingly untenable, and only late Book III should permit Pieter's full trickster recognition near the book-as-spell reveal.
+- Added the trilogy reread ambition: Book II should make hidden Book I context legible; Book III should reclassify both earlier books again; later revelations must deepen rather than invalidate earlier emotional and causal truth.
+- Added external-reader tests for continuity, attachment, propulsion, hero/trickster perception, and reread fairness.
+- Updated project vision, Book I structure, revision principles, reader promises, status, context, README, decisions, hero/trickster structure, and project index.
+- Manuscript prose remains unchanged.
+
 ## 2026-08-07 — Crossover ambition and Book III reader effect
 
 - Added `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` as a provisional review document for the project's dual mass-appeal / literary ambition.

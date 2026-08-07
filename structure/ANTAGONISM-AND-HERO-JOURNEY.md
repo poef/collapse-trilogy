@@ -94,20 +94,35 @@ It is:
 
 > We mistook transformation for restoration.
 
+## Timing of the reinterpretation
+
+The full trickster recognition belongs **late in Book III**, close to the book-as-spell reveal. Do not spend it at Amsterdam.
+
+Book I should still feel substantially hero-shaped on first reading. Amsterdam destabilizes the heroic reading by converting repeated competence and useful boons into causal responsibility, but Pieter need not yet understand the recurring mythic role he has occupied.
+
+Book II deepens the instability: Pieter discovers that resistance, investigation, and attempts to defeat a larger pattern can themselves become part of that pattern. He increasingly loses the fantasy of standing outside the system, but the trilogy still need not name the trickster role.
+
+Only Book III should permit the fuller retrospective recognition: Pieter has repeatedly crossed boundaries, carried knowledge and capabilities across them, opened access, changed rules, preserved possibilities, and altered what futures were reachable. The relevant realization is not “I failed my heroic mission” but closer to **“I finally understood what role I had actually been playing.”**
+
+The book-as-spell is then the mature completion of that role: consequential intervention without control over the final interpretation.
+
 ## Moral progression
 
 ### Book I
 
-P believes the world contains barriers clever people can overcome.
+P believes the world contains barriers clever people can overcome. The opening confession is read primarily as causal responsibility for the systems that culminate in Amsterdam.
 
 ### Book II
 
-P believes the world is controlled by hidden pattern-makers he can expose.
+P believes the world is controlled by hidden pattern-makers he can expose, then discovers that his own resistance may be one of the ways the larger pattern changes itself.
 
 ### Book III
 
-P realizes he is one of the pattern-makers, and there is no position outside the pattern
-from which he can repair it cleanly.
+P realizes he is one of the pattern-makers, and there is no position outside the pattern from which he can repair it cleanly. The opening confession can finally widen from responsibility for one catastrophe into recognition of his recurring role across a lifetime.
+
+## Reread function
+
+The hero/trickster architecture should participate in the trilogy's larger reread design. After Book II, Book I's scattered anomalies and interventions should acquire new context. After Book III, Books I and II should be newly legible as the life and work of a boundary-crossing trickster. Later revelations must reclassify earlier events without invalidating their original emotional or causal truth.
 
 ## Messiah pattern without chosen-one resolution
 

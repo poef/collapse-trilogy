@@ -12,6 +12,14 @@ When these principles create tension, apply them in this order:
 
 The governing distinction is therefore not **long versus concise**, but **generative experience versus interpretive control**. HIP should be given room to produce impressions the author, narrator and reader may not yet be able to formulate. Revision should remove attempts to settle those impressions, not the conditions that made them possible.
 
+## Hard to put down, not merely fast
+
+The commercial/literary target is a long novel that feels continuous enough to become **hard to put down**. Do not impose the current manuscript length as a ceiling. A longer Book I is justified when added material makes Pieter's life feel observed and lived, carries desire or consequence across the existing vignette structure, or makes later losses hurt more.
+
+Use **compress / connect / expand** rather than a generic tightening pass: compress repeated case-study and process material; connect relationships, desires, mysteries, and consequences across time jumps; expand ordinary human experience, intimacy, humour, pleasure, embodiment, friendship, and recurrence. New words should mostly buy life rather than additional themes or explanation.
+
+For commercial propulsion, repeatedly ask **What does the reader want to happen next?** and **If the reader did not care about technology, what are they reading this chapter for?** See `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
+
 ## Prime formal constraint — interpretive openness
 
 Meaning must emerge from the prose; the narration must not collapse it into an authorized interpretation.

@@ -82,6 +82,12 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 - Pieter's final arc carries an understated messiah/sacrifice pattern without becoming a chosen-one story or explicit allegory;
 - sacrifice proves commitment, not correctness.
 
+## Current crossover and reread ambition
+
+Book I's later coordinated revision should preserve its selected-memory/vignette form while creating a stronger continuous life underneath it. The target is **hard to put down**, not merely fast. The manuscript may become longer when added material buys attachment, recurring relationships, ordinary lived texture, embodied experience, unresolved desire, or mystery rather than more conceptual density.
+
+The trilogy also now has an explicit reread ambition: Book II should provide enough hidden context that rereading Book I changes its meaning without revealing that Book I lied; Book III should perform the same operation on both earlier books. The full hero-to-trickster recognition belongs late in Book III, near the book-as-spell reveal. See `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
+
 ## Most urgent next work
 
 1. Continue the author's read and collect outside responses to the integrated approximately 80,700-word manuscript without making piecemeal revisions between readers.

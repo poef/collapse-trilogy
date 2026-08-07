@@ -58,7 +58,9 @@ The reader should repeatedly revise what kind of book they are reading:
 
 Each genre remains partly true after later reframing.
 
-The project also has an explicit **crossover ambition**: broad narrative appeal and serious literary/philosophical value should reinforce rather than cancel one another. Accessibility should come from scene-level pleasure and propulsion rather than conceptual simplification. Book III in particular should make its higher-order civilization genuinely attractive enough that the reader cannot dismiss the problem as ordinary dystopia. See `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md`.
+The same rule applies across books: later volumes should **reclassify rather than invalidate** earlier ones. Book II should make hidden context in Book I newly legible on rereading; Book III should repeat the operation across both earlier books. The desired retrospective feeling is “it was there, but I did not yet have the context,” not “the author changed the rules.”
+
+The project also has an explicit **crossover ambition**: broad narrative appeal and serious literary/philosophical value should reinforce rather than cancel one another. Accessibility should come from scene-level pleasure and propulsion rather than conceptual simplification. The target is not simply a fast book but a long book that becomes **hard to put down** because the reader inhabits one continuous life and carries unfinished relationships, desires, mysteries, and consequences across the formal jumps. Book I may grow beyond its current length when added pages buy attachment and lived experience rather than more ideas. Book III in particular should make its higher-order civilization genuinely attractive enough that the reader cannot dismiss the problem as ordinary dystopia. See `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` and `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
 
 ## Social field and documentary form
 

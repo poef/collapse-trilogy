@@ -100,6 +100,16 @@ In a separate aftermath, Pieter reconstructs the event through recordings, witne
 
 The reader should accept Amsterdam as the promised third ending. Do not qualify that inference in Book One. The impossible trace turns the long cold case into Book II's active conspiracy while leaving Pieter responsible for the mechanism used.
 
+## Later commercial/life-continuity revision target
+
+The integrated manuscript currently retains a useful collage/vignette quality, but the later full-book pass should create stronger **continuity beneath the selected episodes**. The goal is not to make the book conventionally fast or to reduce it to a thriller. The goal is to make a potentially long life novel hard to put down because the reader carries unfinished relationships, desires, consequences, and mysteries across the time jumps.
+
+Do not treat approximately 80,700 words as a ceiling. Compress repeated case-study/process material, especially where the company history begins to demonstrate patterns already understood, but allow the book to grow if added pages make the reader live with Pieter long enough for Amsterdam to hurt more. Likely material to test includes early Pieter/Renske intimacy and good years, recurring old friendships, small Janus disturbances, an earlier ordinary Samira appearance, and more human texture that does not need thematic employment.
+
+Book I may use a hidden hero-shaped journey as load-bearing structure: Pieter appears to be an outsider becoming initiate, builder, successful problem-solver, bringer of useful boons, and eventual elder expert. Amsterdam should destabilize that reading without completing the trickster reinterpretation. Reserve the full realization of Pieter's recurring boundary-crossing role for Book III.
+
+See `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` and `structure/ANTAGONISM-AND-HERO-JOURNEY.md`.
+
 ## Full-length planning references
 
 - `planning/BOOK-I-EXPANSION-BOARD.md` — governing expansion plan and readiness gates.

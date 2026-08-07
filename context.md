@@ -148,6 +148,8 @@ Pieter's provisional psychological guide and autonomy-of-futures guardrail are n
 
 The project now also records an explicit crossover/reader-effect aim in `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md`. Book III should leave open the possibility that civilization has not collapsed but **moved up and left individual humans behind**, while remaining genuinely attractive and humane. The comparison with *The Matrix* and the Culture is a design/review tool: *Collapse* differs by allowing ordinary freedom to remain while historical agency migrates into distributed emergent systems. Commercial accessibility should come from lived character experience and genre pleasure rather than simplification of the philosophical spine.
 
+`planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` records the broader commercial/literary ambition. Book I should remain a selected-memory collage while gaining enough continuity underneath the vignettes to feel like one life and one unfinished journey. “Hard to put down” is the target, not “fast”; length may grow when new pages buy attachment and lived experience rather than more ideas. The hero-shaped journey should remain hidden load-bearing structure, with Amsterdam destabilizing it and the full trickster reinterpretation reserved for late Book III. Each later book should retrospectively reclassify the earlier books without revealing that they lied: Book II makes hidden Book I context legible; Book III changes how both Books I and II can be read.
+
 
 ### Repository cleanup — 2026-08-07
 

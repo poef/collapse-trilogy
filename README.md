@@ -35,7 +35,8 @@ The deeper question is which properties of individual human existence must remai
 1. Treat `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` as the current Book I prose artifact.
 2. Continue stable-version reader feedback without piecemeal manuscript repair between readers.
 3. Record known Book I continuity debts for the later full-book pass rather than patching them ad hoc.
-4. Build Book II around the multi-year Janus investigation, fair-play clue ledger, 2048 pressure clock, and Gdańsk false victory.
+4. In that later pass, test Book I against `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`: preserve the collage while creating continuity underneath it, and optimize for hard-to-put-down immersion rather than a fixed length.
+5. Build Book II around the Moth-first forecast mystery, fair-play clue ledger, 2048 pressure clock, and Gdańsk false victory.
 5. Complete first versions of Books II and III before the trilogy-wide structural and kintsugi passes.
 6. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
 
@@ -61,6 +62,7 @@ Use these labels throughout the repository:
 - `structure/VIEWPOINT-ARCHITECTURE.md` — controlled widening beyond Pieter without losing the trilogy's centre.
 - `planning/READER-PERSPECTIVE-AUDIT.md` — ethical persuasion and reader-freedom checks.
 - `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` — provisional mass-appeal/literary crossover aim, Book III reader residue, *Matrix* / Culture comparison, and external review questions.
+- `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` — hard-to-put-down Book I target, life-continuity revision logic, hidden hero-to-trickster architecture, reread design, and later falsifiable review questions.
 
 ## Current working title
 
