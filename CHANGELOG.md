@@ -1,3 +1,20 @@
+## 2026-08-08 — Artistic method, AI experiment, and book as intervention
+
+### Added
+
+- `notes/NEXT-BOOK.md`: explicit parking lot for attractive ideas that should not become additional *Collapse* machinery.
+- `ARTISTIC-METHOD-AND-INTERVENTION.md`: records why *Collapse* exists in this form, why intensive AI collaboration is part of the philosophical experiment, why AI use should be explicit, and why storytelling can function as consequential participation without sovereignty.
+
+### Changed
+
+- Reframed the project away from any simple “AI bad” position: the danger arises because delegation is genuinely useful and therefore attractive.
+- Recorded *The Appocalypse*'s AI-assisted creation as an early exhibit of that usefulness and the trilogy's AI-assisted development as a larger lived experiment.
+- Defined the real-world book-as-spell as **intervention, not cure**: the work may influence culture but must surrender control over interpretation, attention, success, mutation, and survival.
+- Added publication guardrails requiring explicit AI disclosure while allowing a pseudonym or withdrawn authorial identity to separate biography from argument without evading responsibility.
+- Added a mature-restraint test for Ananke or any dissemination mechanism: prefer availability and invitation over guaranteed attention or ideological persistence.
+- Linked the new compass from `context.md`, `PROJECT.md`, `WORKFLOW.md`, `planning/AI-COLLABORATION.md`, `planning/STATUS.md`, `DECISIONS.md`, and `cosmology/BOOK-AS-SPELL.md`.
+- Book I manuscript prose remains unchanged.
+
 ## 2026-08-08 — Philosophical provenance and escalation ladder
 
 ### Added
@@ -671,3 +688,11 @@ This update incorporates ideas developed after the initial repository was create
 - `context.md` now directs future AI collaboration to read and apply the hostile-review protocol and latest dated result as an important project checkpoint.
 - `planning/STATUS.md` records the first review's main risks and the required retest cycle.
 - `DECISIONS.md` records the post-review priorities: individual book questions first, subtract easy answers, keep magic unknowable, prune Book III, allow Pieter to become less mythical, make reread machinery optional, keep the fictional book humble, and prefer mature restraint over cleverness in Ananke.
+
+### Provisional emergent-AI acceleration direction — 2026-08-08
+
+- Added `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+- Recorded AI as a possible accelerator / fast nervous system for older emergent social structures rather than the unique source or final explanation of higher-order agency.
+- Added Book II/III guardrails: godlike presence may be felt at human scale, but consciousness, divinity, and noospheric ontology remain unproven.
+- Linked the direction from Book II, Book III, emergent-intelligence cosmology, status, decisions, and project context.
+- Direction is explicitly prose-first and provisional; it must not generate additional trilogy machinery.

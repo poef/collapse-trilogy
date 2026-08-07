@@ -10,6 +10,16 @@ Current mitigations are provisional but active: prioritize each book's own quest
 
 The hostile review is now part of the development cycle, not a one-off critique.
 
+## Artistic-method checkpoint — 2026-08-08
+
+`ARTISTIC-METHOD-AND-INTERVENTION.md` now records a core reason for the trilogy to exist in its present form and to be made in its present way. *The Appocalypse* was itself AI-generated after discourse as an exhibit of current usefulness; *Collapse* extends that experiment by being developed through intensive AI collaboration rather than taking an anti-AI position from outside the technology.
+
+The working claim is deliberately harder: AI and other mediating systems may be useful enough that people rationally embrace them even as successful delegation transfers agency upward. The creative process has already reproduced a small version of that tension: AI has been extremely useful while also making it easy to accumulate persuasive architecture, harden earlier context, and delegate judgment. The hostile review and prose-first workflow are current mitigations, not evidence that the tool should be rejected.
+
+The metafictional ending is now governed by **intervention, not cure**. The real-world implication should be that storytelling allows consequential participation without sovereignty: a story can enter shared culture while remaining open to refusal, disagreement, mutation, misreading, failure, and forgetting. The project must not imply that its author or this particular novel possesses privileged historical importance. AI use should be disclosed. A pseudonym or withdrawn author identity may separate biography from argument but must not conceal method or evade responsibility.
+
+Any future Ananke/dissemination design should be judged by mature restraint rather than technical cleverness: prefer availability and invitation over guaranteed attention, and preserve genuine failure modes.
+
 ## Current phase
 
 Book I's current prose artifact is the integrated approximately 80,700-word manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. The five files under `chapters/book-i-test/` are frozen pre-integration diagnostic snapshots retained for provenance and comparison; they are no longer continuity authority.
@@ -216,3 +226,14 @@ The intellectual origin of the three book questions is now recorded in `themes/P
 This is now a required companion to the red-team gate. Before substantial work on a new book, identify the easy answers available to its central question and the intended dramatic order in which they become insufficient. After a short version or major rewrite, test what the prose actually removed and whether any new machine, conspiracy, cosmology, or magical explanation accidentally made the question easier.
 
 The three book-specific questions remain primary. The overarching trilogy question is secondary orientation only. The private noosphere model remains hidden author scaffolding, never the novel's certified solution.
+
+## 2026-08-08 provisional emergent-AI direction
+
+- In Books II and III, test in prose whether shared AI mediation can make an older form of higher-order emergent behaviour **fast enough to be felt at human scale**.
+- Religions, institutions, states, markets, and other durable structures remain possible slow precedents, not proof of literal emergent gods.
+- AI is provisionally an accelerant / nervous-system analogy, not the final explanation.
+- The resulting presence may feel godlike because it can remember, coordinate, adapt, and preserve itself while no individual can meaningfully address or influence the whole.
+- Do not certify consciousness, divinity, the noosphere, or a single emergent actor. Book II must still ask what counts as agency; Book III must still ask what freedom means when higher-order systems shape history.
+- Explore this later through the short Book II and Book III prose versions rather than adding new architecture now.
+
+See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.

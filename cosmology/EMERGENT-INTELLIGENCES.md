@@ -150,6 +150,14 @@ This difference supplies the existential escalation:
 
 That formulation is author-side scaffolding, not necessarily final prose.
 
+## Provisional acceleration hypothesis
+
+A direction to test in Books II and III is that AI may not create higher-order emergence so much as change its **bandwidth and response time**. Older religions, states, markets, institutions, languages, and ideologies can exhibit persistent, adaptive, self-preserving patterns, but their sensing, memory, and action are slow and lossy because they travel through human intermediaries. Shared AI mediation can provide persistent memory, rapid modelling, continuous feedback, personalized coordination, and direct infrastructure access.
+
+This may make a higher-order pattern fast enough for humans to experience its apparent presence within a crisis, conversation, or lifetime. Author-side shorthand: *AI may give an old kind of emergent structure a nervous system fast enough for us to notice it noticing us.*
+
+Do not treat that shorthand as ontology. The books must preserve the possibility that these are only analogous social dynamics, not one literal class of conscious beings. See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
 ## Relation to the noosphere
 
 Emergent intelligence does not prove the noosphere.

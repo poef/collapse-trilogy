@@ -26,6 +26,8 @@ The three **primary** philosophical questions are book-specific and currently ou
 - **Book II:** **Who is acting when no individual contains the agency?**
 - **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
 
+A current **provisional Book II/III direction** is that AI may not uniquely create higher-order emergence; it may make older institution/religion-like emergent behaviour faster, more integrated, and perceptible at human scale. A shared mediation layer can be explored as a nervous-system analogy for patterns that previously acted only across generations. The result may feel godlike because humans can experience its apparent memory, adaptation, and self-preservation while remaining unable to address or influence a single controlling mind. This is not ontology: do not prove consciousness, divinity, or the noosphere. Test it in prose, not by adding architecture. See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
 A later overarching question remains useful as secondary orientation: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. Do not force the three books into symmetry to serve this later formulation. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` and `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`.
 
 Pieter's attempt to solve the pain of incomplete social access through increasingly powerful semantic mediation remains one of the principal concrete mechanisms, especially in Book I. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent. This belonging/convergence question is no longer the complete trilogy-level philosophical formulation.
@@ -55,16 +57,17 @@ For a new conversation or a broad project question, read these files in order:
 
 1. `context.md` — operating context and navigation.
 2. `planning/STATUS.md` — current phase, accepted corrections, and urgent next work.
-3. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
-4. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
-5. `CHANGELOG.md` — newest changes first.
-6. `CANON.md` — accepted story facts and constraints.
-7. `DECISIONS.md` — why major choices were made.
-8. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
-9. `PROJECT.md` — project vision, emotional engine, and literary ambition.
-10. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
-11. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
-12. The topic-specific files relevant to the task.
+3. `ARTISTIC-METHOD-AND-INTERVENTION.md` — why the trilogy exists, why it is made through intensive AI collaboration, and why story itself may function as a non-sovereign intervention. Treat this as a core project compass.
+4. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
+5. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+6. `CHANGELOG.md` — newest changes first.
+7. `CANON.md` — accepted story facts and constraints.
+8. `DECISIONS.md` — why major choices were made.
+9. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
+10. `PROJECT.md` — project vision, emotional engine, and literary ambition.
+11. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
+12. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
+13. The topic-specific files relevant to the task.
 
 For a narrow task, do not read the entire repository indiscriminately. Use `project-index.json`, headings, filenames, and search terms to locate the small set of authoritative files, then check them against `CANON.md`, `DECISIONS.md`, and `OPEN-QUESTIONS.md`.
 
@@ -80,7 +83,7 @@ Use this hierarchy when sources differ:
 6. **Topic-specific reference files** for detailed implementation.
 7. **Structural outlines** for the current provisional arrangement of material.
 8. **`OPEN-QUESTIONS.md`** as unresolved material, never as established fact.
-9. **`notes/INBOX.md` and `reference/SCENE-BANK.md`** as unclassified or unplaced material.
+9. **`notes/INBOX.md` and `reference/SCENE-BANK.md`** as unclassified or unplaced material. `notes/NEXT-BOOK.md` is a deliberate parking lot for attractive ideas that should not be added to *Collapse*.
 10. **`archive/`, `test/`, and frozen `chapters/book-i-test/` snapshots** are provenance/reference only. Never use them to override the integrated manuscript or current planning state.
 
 Do not silently resolve conflicts. Report the conflicting passages, infer the likely newer direction only when dates and decision records support it, and update all affected files when the author confirms a resolution.
@@ -96,6 +99,16 @@ Status labels have precise meanings:
 
 An articulate AI suggestion is not canon. Promotion to canon requires an explicit author decision.
 
+
+## Required artistic-method check
+
+`ARTISTIC-METHOD-AND-INTERVENTION.md` is a core project compass. Read it before major decisions about AI collaboration, publication form, anonymity, the book-as-spell, dissemination, or the trilogy's real-world purpose.
+
+The project does not argue that AI is bad and should therefore be refused. It deliberately uses AI intensively because the philosophical danger begins in usefulness: delegation can absorb agency precisely because delegation works. The method of making *Collapse* is therefore part of the inquiry. AI use and provenance should be disclosed; the process must remain capable of changing the thesis rather than merely generating support for it.
+
+The book's self-referential ending is defensible only as **intervention rather than cure**. The relevant real-world claim is not that *Collapse* is a uniquely important book that will change history, but that storytelling is one way an individual can introduce consequential difference into shared human cognition while surrendering control over interpretation and outcome. Preserve voluntary participation, plural readings, the possibility of failure and forgetting, and authorial humility. A dissemination mechanism that guarantees attention or ideological uptake is a warning sign rather than an achievement.
+
+Authorial withdrawal or a pseudonym may separate biography from argument, but must not conceal AI use or evade responsibility for the finished work.
 
 ## Required philosophical provenance check
 

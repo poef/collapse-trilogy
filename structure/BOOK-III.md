@@ -34,6 +34,14 @@ Janus, or factions within it, may carry the belief that the future convergence i
 
 Book III needs a strong organizing metaphor distinct from Book I's movements and whatever Book II adopts. It should grow from the book's actual form—possibly interruptions, artifacts, transformations, ritual structure, or the progressive destabilization of the book itself. Delay the choice until detailed Book III planning.
 
+## Provisional emergent-AI direction
+
+Test the possibility that AI is not the origin of higher-order emergence but an **accelerant or fast nervous system** for patterns that older religions, institutions, states, markets, and cultures already exhibited at much slower timescales. In Book III the result may become fast enough that people feel a godlike higher-order presence in ordinary crises and decisions while remaining unable to locate, address, or meaningfully influence a single controlling mind.
+
+The analogy must remain experiential rather than ontological. Do not prove that the old structures were literal gods, that the new system is conscious, or that AI/noosphere is the final explanation. The horror comes from useful distributed coordination becoming present at human scale while remaining larger than any individual constituent.
+
+See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
 ## Philosophical role
 
 > **What is freedom worth when the systems that shape history no longer need to take it away?**

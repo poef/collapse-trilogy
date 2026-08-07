@@ -1194,3 +1194,32 @@ Development principle: escalate by removing easy answers until only a genuinely 
 The private noosphere model is only internal consistency scaffolding. If the novel presents it as the authoritative solution, that is a bug. Magic must remain less glamorous, less controllable, and more unknowable than a solved technology.
 
 Before and after substantial work on a book, reread `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` alongside the hostile-review gate.
+
+## Artistic method, AI-assisted experiment, and intervention — 8 August 2026
+
+**Decision: CURRENT PROJECT COMPASS.**
+
+- Treat the intensive use of AI in making *Collapse* as part of the project's artistic and philosophical method, not merely as a production shortcut.
+- The originating essay *The Appocalypse* was itself AI-generated after a discourse session as a practical exhibit of AI's usefulness.
+- Reject a simple “AI bad, therefore refuse AI” framing. The central danger is that useful delegation can absorb or relocate agency precisely because it works and remains attractive.
+- Allow the lived AI-assisted process to alter the thesis if experience contradicts earlier assumptions; do not use the collaboration merely to manufacture support for a fixed conclusion.
+- Be explicit in publication that the trilogy was made with substantial AI assistance. Preserve provenance without requiring sentence-by-sentence attribution.
+- Treat the book-as-spell as **intervention rather than cure**. The real-world claim is about storytelling and plural interpretation as forms of consequential participation without sovereignty, not about the special historical importance of *Collapse* or its author.
+- Preserve voluntary engagement, disagreement, parody, mutation, misreading, failure, forgetting, and the absence of a canonical interpretation as legitimate outcomes.
+- Judge Ananke or any dissemination mechanism by mature restraint: availability is preferable to manufactured attention; limits and failure modes may be ethically necessary.
+- A pseudonym or withdrawn authorial identity may help separate biography from argument and reduce personality-centred interpretation, but it must not conceal AI use or evade responsibility for the finished work.
+- Keep a knowing, self-deflating quality around the fictional *Collapse* so the metafiction does not treat its own importance as sacred.
+
+See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
+
+## Provisional emergent-AI acceleration direction — 8 August 2026
+
+**Status:** PROVISIONAL; TEST IN PROSE.
+
+- Explore the possibility that AI does not uniquely create higher-order emergent agency, but makes older forms of emergent social/institutional behaviour faster, more integrated, more adaptive, and more perceptible at human scale.
+- Older religions, gods, states, markets, institutions, languages, and ideologies may provide slow analogues without being declared literal conscious entities.
+- A shared AI mediation layer may function as a nervous-system analogy: persistent memory, rapid modelling, high-bandwidth coordination, continuous feedback, and direct action can make a larger pattern feel present within human events.
+- The apparent presence may feel godlike while remaining unaddressable and difficult for individuals to influence; do not turn it into a speaking deity, a solved AI supermind, or proof of the noosphere.
+- This direction must strengthen the existing Book II and III questions rather than add a new architectural mechanism. Test it in the compressed prose versions first.
+
+See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.

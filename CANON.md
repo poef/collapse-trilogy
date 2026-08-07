@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-06
+Last updated: 2026-08-08
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -32,7 +32,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** His activity becomes morally ambiguous and financially useful.
 - **CANON:** He converts illicit or grey-market experience, money, and infrastructure into a legitimate technology venture.
 - **CANON:** He rises with the startup economy and becomes wealthy and influential, but not famous or central to public mythology.
-- **CANON:** His underlying archetype is the trickster, though the narrative initially presents a hero-shaped journey.
+- **PROVISIONAL:** Hero/trickster language may remain a useful literary undertow, but the trilogy does not need to prove an archetypal reinterpretation. If it mythologizes Pieter or creates puzzle-box pressure, cut it.
 - **CANON:** His social awkwardness and desire for belonging contribute materially to the third world ending.
 - **CANON:** He helps create or enable a direct human–AI–Web connection.
 - **CANON:** He cannot fully participate in the resulting connected state.
@@ -54,7 +54,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **PROVISIONAL AUTHOR MODEL:** The noosphere may be more fundamental than physical reality, with physical history as a crystallized survivor of unresolved possibility.
 - **CANON:** Mystical and psychedelic experiences can suggest semantic relations outside ordinary chronology, but their interpretation remains culturally, psychologically, and pharmacologically fallible.
 - **CANON:** Book III may mathematically rule out stable completed information travelling backward into an undecided past. This negative result does not prove the noosphere.
-- **CANON:** Prophecy, ritual, apparent magic, and operational spellweaving must remain compatible with unknown physics, psychology, rhetoric, self-fulfilment, institutional leverage, selection effects, AI-imposed semantic geometry, or several mechanisms at once.
+- **CANON:** Prophecy, ritual, and apparent magic must remain compatible with unknown physics, psychology, rhetoric, self-fulfilment, institutional leverage, selection effects, AI-imposed semantic geometry, or several mechanisms at once. Any apparent technique remains context-bound and epistemically incomplete; the trilogy must not establish a reliable supernatural technology.
 - **CANON:** Conscious Time and emergent godlike entities remain background depth rather than settled foreground facts.
 - **CANON:** The story will not neatly solve every mystery.
 - **CANON:** Apparent magic must remain physically constrained and retain ordinary causal explanations.
@@ -299,7 +299,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 - **CANON:** The trilogy does not require one continuous villain; each book needs active human opposition, systemic incentives, and a deeper misunderstood pattern.
 - **CANON:** In Pieter’s Book III model, far-future humanity functions as an unborn attractor or emergent pressure rather than a conventionally malicious antagonist.
-- **CANON:** The hero-shaped journey is gradually revealed as a trickster's journey.
+- **PROVISIONAL:** A hero-shaped reading may later acquire trickster resonance, but this reinterpretation is optional and must not be imposed if Pieter is stronger as a less mythical character.
 - **PROVISIONAL:** Pieter's wizard identity forms a three-book sequence: LPMud wizard, financial or market “wizard,” and finally a person acting as a noospheric wizard without objective confirmation that his model is true.
 - **CANON:** The final action may resolve, but the moral and philosophical judgment must remain open.
 - **CANON:** Readers should be able to form incompatible defensible conclusions about Pieter's intervention.
@@ -391,29 +391,26 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Book II ends with the apparent discovery that a real conspiracy receives knowledge originating beyond the present.
 - **CANON:** Book III rules out stable messages from an existing future intelligence and allows Pieter to reinterpret the evidence as an unborn attractor, without proving that model.
 - **CANON:** For most of Book III the attractor must feel cosmically inevitable. Very late, Pieter identifies only a possible limit: a model can represent only futures reachable from its historical position, and an exceptional event may alter that reachability.
-- **CANON:** Pieter buys the film or adaptation rights to the obscure 2026 novel and commits his remaining wealth to keeping it in cultural circulation through adaptation.
-- **CANON:** Pieter destroys his private operational theories, models, calibration data, case mappings, and methods for targeted noospheric spellweaving.
-- **CANON:** The broad insight may survive in fictional and contradictory form, but the reproducible method must not.
-- **CANON:** An economically autonomous AI production entity may own the treasury, adaptation rights, and an irreversible mandate to commission incompatible versions of the work. Its existence must be revealed within the final movement, before the reader-dependent spell is complete, not in a documentary epilogue after it.
-- **CANON:** The production entity has no living human controller, beneficiary, administrative key, or authoritative interpretation capable of terminating or settling its mandate.
-- **CANON:** The entity can continue dissemination attempts but cannot guarantee reading, participation, genuine novelty, or cosmological success.
+- **PROVISIONAL:** Pieter may acquire rights or resources needed to place the obscure 2026 novel back into circulation, but adaptation and large-scale persistence machinery are not required if a simpler intervention better preserves humility and voluntary participation.
+- **PROVISIONAL:** Pieter may destroy private theories, models, calibration data, or targeting methods if the story develops them; any such act must not retroactively certify a reliable supernatural technology.
+- **PROVISIONAL:** If a dangerous targeting practice emerges, broad insight may survive in fictional and contradictory form while reproducibility remains absent, incomplete, or deliberately lost.
+- **OPTION:** An autonomous or semi-autonomous dissemination mechanism may survive if needed, but the mature ending should prefer availability, invitation, limits, and genuine failure modes over an irreversible mechanism that manufactures cultural persistence.
+- **OPTION:** Earlier designs removed every controller, beneficiary, and termination key. This is no longer protected: some form of limitation, expiry, dependency, or ordinary failure may better express mature restraint.
+- **CANON:** No dissemination mechanism may guarantee reading, attention, agreement, participation, genuine novelty, or cosmological success.
 - **CANON:** Pieter does not literally die as the sacrificial resolution. He removes himself as authoritative interpreter and sacrifices stable identity, continuity, recognition, and addressability within the shared semantic and memory layer. The exact degree of remaining physical and local social presence is still provisional.
 - **CANON:** The obscure 2026 novel is initially criticized, neglected, and culturally minor. Its recovery in 2048 gives Pieter material for an attempted counter-spell but does not prove that the real or fictional artefact will achieve sufficient attention.
 - **CANON:** The book itself is the concrete black-swan attempt. Its text, contradictory provenance, adaptations, criticism, annotation, memory, and reader participation may alter which futures become reachable.
 - **CANON:** Pieter's final book/spell is performative rather than propositional. He cannot state the new idea; he can only arrange conditions in which readers may create something neither he nor the model can specify.
 - **CANON:** The plot may incorporate actual readers through ordinary interpretation, disagreement, doubt, retelling, adaptation, and transmission. It must not declare any reader chosen, morally successful, or responsible for completing the spell.
 - **CANON:** The trilogy resolves Pieter's choice, sacrifice, destruction of the method, and completion of the attempt. It ends before confirming whether readers participate sufficiently, whether the artefact escapes or is absorbed by Janus, whether reachability changes, or what humanity becomes.
-- **CANON:** The autonomous entity retains a quiet irony: in trying to prevent one AI-mediated collapse, Pieter may have created the seed of a more conventional autonomous-agent catastrophe, but this irony cannot displace the unresolved reader-dependent ending.
+- **OPTION:** A dissemination mechanism may retain a quiet irony about reproducing the agency problem, but the ending need not preserve an autonomous-agent catastrophe merely because the irony is clever.
 
 ## Messiah pattern and sacrificial undertow
 
-- **CANON:** Pieter's final arc carries an understated messianic and sacrificial pattern, but he is not a divinely chosen figure and the trilogy is not a direct Christian allegory.
-- **CANON:** The pattern should work like a deep literary undertow: readers may recognize hidden knowledge, warning, followers, betrayal, sacrifice, disappearance, disputed teachings, and a posthumous institution without the narrative explicitly identifying the scheme.
-- **CANON:** Pieter does not consciously announce or perform the role of Messiah. Other people, institutions, and later interpretations create much of the role around his absence.
-- **CANON:** The sacrifice proves irreversible commitment, not moral correctness. It must not absolve Pieter or confirm that his diagnosis and intervention were right.
-- **CANON:** Pieter cannot know whether sacrifice is intrinsically potent, culturally potent because humanity recognizes the form, or evidence that his noospheric theory has been contaminated by inherited stories.
-- **CANON:** The autonomous production entity and Pieter's absent authorship may structurally resemble a posthumous church or succession mechanism, but the prose never states that analogy.
-- **CANON:** Secular, psychological, technological, religious, and noospheric readings of the pattern must remain simultaneously available.
+- **OPTION:** Messianic, sacrificial, wizard, hero, or trickster resonances may remain as light literary undertows, especially when they are tongue-in-cheek or generated by other people's interpretations. None is required architecture.
+- **CANON:** Pieter is not a divinely chosen figure and the trilogy is not a direct Christian allegory.
+- **CANON:** Any irreversible personal cost can prove commitment but never moral correctness, and must not absolve Pieter or confirm his diagnosis.
+- **CANON:** Secular, psychological, technological, religious, and noospheric readings should remain available wherever mythic resonance survives.
 
 ## Era texture, uneven futures, and cognitive diversity
 

@@ -8,7 +8,7 @@ The trilogy follows one man through three world endings:
 - **2001:** 9/11 and the closing of the post-Cold-War future; the preceding dot-com crash ends the first imagined Web but not the world;
 - **2048:** a transformation he helped set in motion.
 
-Pieter Vos appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
+Pieter Vos remains the trilogy's principal continuity figure, but earlier hero/trickster and messianic readings are now optional literary undertows rather than architecture the books must prove. The character should remain more human than mythical.
 
 ## Current philosophical scale
 
@@ -19,6 +19,14 @@ The trilogy provisionally scales one problem outward:
 - **Book III:** What is freedom worth when the systems that shape history no longer need to take it away?
 
 The deeper question is which properties of individual human existence must remain **causally meaningful** inside the larger organism. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
+## Artistic method
+
+The trilogy is deliberately being made through intensive AI collaboration while examining the danger of useful mediation absorbing human agency. This is part of the experiment, not a hidden production shortcut. The work should be explicit about AI assistance while preserving the author's responsibility for the finished artefact.
+
+The metafictional book-as-spell is governed by **intervention, not cure**: storytelling can introduce consequential difference into shared culture without controlling how that difference is interpreted, rejected, changed, or forgotten. The project must not imply that this particular book or its author possesses privileged historical importance.
+
+See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 
 ## Repository principles
 
@@ -32,16 +40,16 @@ The deeper question is which properties of individual human existence must remai
 
 ## Suggested working order
 
-1. Treat `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional trilogy-level dependency map.
-2. Run `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` against that architecture **before adding more scaffolding**. Pass One records weaknesses without repairing them.
-3. Revise / simplify / kill trilogy-level mechanisms that fail the hostile review.
-4. Create a detailed Book I plan against the surviving trilogy dependencies, reread architecture, commercial/continuity aims, and known manuscript strengths and debts. Do not yet rewrite the manuscript.
-5. Create a detailed Book II plan around the nameless-Moth-first mystery, viewpoint rhythm, fair-play clue/provenance ledger, Janus/JASON question, Gdańsk false victory, physical movement, and Book II's distinct formal metaphor.
-6. Create a detailed Book III plan around its continuous dramatic problem, Fringe-like horror escalation, embedded short-story/research artifacts, Pieter's earned operational noospheric competence, inevitability pressure, final trickster recognition, and Book III's distinct formal metaphor.
-7. Only after all three detailed plans exist, resume major prose drafting/revision so additions to Book I can be double-coded against what Books II and III actually need.
-8. Continue stable-version Book I reader feedback in parallel if useful, but log small issues rather than patching the manuscript piecemeal.
+1. Read `ARTISTIC-METHOD-AND-INTERVENTION.md`, `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`, and the latest hostile-review result before substantial work on a new book.
+2. Do not add new architectural tricks or backstory machinery by default. Park attractive nonessential ideas for a later project rather than feeding them into the trilogy.
+3. Use prose as the principal design tool for Books II and III. Iterate the short/compressed Book II until its mystery, characters, progression, and philosophical pressure work on the page.
+4. Immediately repeat the same process for Book III, first finding the simplest dramatic form that preserves its difficult question.
+5. Expand either book toward full length only after both short versions have acceptable dramatic structures.
+6. Treat the private noosphere model as internal consistency scaffolding only. If it becomes the novel's solution, that is a bug.
+7. After each substantial version, rerun the artistic-method check, philosophical provenance/answer-removal check, and hostile review against the prose itself.
+8. Continue Book I reader feedback and later revision as a coordinated pass rather than piecemeal optimization.
 9. After the complete trilogy exists, perform the trilogy-wide structural and kintsugi passes.
-10. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
+10. Keep canon, continuity, chronology, current status, and provenance synchronized whenever a decision is promoted or superseded.
 
 ## Status labels
 
@@ -56,6 +64,7 @@ Use these labels throughout the repository:
 
 ## New central reference files
 
+- `ARTISTIC-METHOD-AND-INTERVENTION.md` — core project rationale: AI-assisted creation as lived experiment, explicit provenance, storytelling as non-sovereign intervention, authorial withdrawal, and mature limits on dissemination.
 - `structure/TRILOGY-IRREVERSIBLE-TURNS.md` — current provisional trilogy dependency map: irreversible turns, reread transformations, Moth-led Book II, Book III competence curve, formal-metaphor requirements, and authorial prohibitions.
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
@@ -70,6 +79,7 @@ Use these labels throughout the repository:
 - `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` — adversarial pre-planning review protocol; philosophy/entertainment tests, hostile reader modes, subtraction/standalone/embarrassment tests, and anti-puzzle-box guardrail.
 - `research/PHYSICAL-PROVENANCE-CANDIDATES.md` — real-world object/place candidates for physical provenance, occult/psychical history, and Book III case-file horror.
 - `research/LOCATION-FIELDWORK.md` — Dutch location research register, current priorities, firsthand-source notes, and the implicit railway-station pattern.
+- `notes/NEXT-BOOK.md` — parking lot for attractive nonessential ideas so they do not inflate the trilogy.
 
 ## Current working title
 

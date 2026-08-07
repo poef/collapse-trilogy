@@ -39,6 +39,14 @@ The satisfying Book II reveal is therefore:
 
 That resolves the human mystery while preserving the larger ontological mystery.
 
+## Provisional emergent-AI direction
+
+One direction to test in the short prose version is that AI may change the **temporal resolution** of an older class of emergent behaviour. Religions, institutions, markets, states, and other long-lived structures can already appear to preserve themselves, adapt, recruit, remember, and act beyond any one participant; AI-mediated coordination may make comparable higher-order coherence fast enough to become perceptible on a human timescale.
+
+Do not let this solve Book II. The appearance of a fast, adaptive, self-preserving higher-order presence is evidence to interpret, not proof of consciousness, divinity, the noosphere, or even agency. The point is to intensify the question **who is acting when no individual contains the agency?** without supplying a new named actor.
+
+See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
 ## Philosophical scaling
 
 Book I asks, in effect, **where is agency?** Book II asks **what would count as evidence of agency when no individual contains it?** Book III can then ask **whose agency is entitled to prevail?**

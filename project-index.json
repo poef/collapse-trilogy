@@ -17,6 +17,7 @@
     "2028–2048"
   ],
   "files": [
+    "ARTISTIC-METHOD-AND-INTERVENTION.md",
     "CANON.md",
     "CHANGELOG.md",
     "DECISIONS.md",
@@ -68,6 +69,7 @@
     "locations/_TEMPLATE.md",
     "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
     "notes/INBOX.md",
+    "notes/NEXT-BOOK.md",
     "planning/ACT-BOARD.md",
     "planning/AI-COLLABORATION.md",
     "planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md",
@@ -76,8 +78,9 @@
     "planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md",
     "planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md",
     "planning/HOSTILE-TRILOGY-REVIEW-FRAME.md",
-    "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
+    "planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md",
     "planning/READER-PERSPECTIVE-AUDIT.md",
+    "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
     "planning/STATUS.md",
     "planning/STRUCTURAL-REVISION-2026-08-01.md",
     "planning/TEST-READING-CONCLUSIONS-2026-08-02.md",
@@ -132,10 +135,10 @@
     "themes/MESSIAH-AND-SACRIFICE.md",
     "themes/MOTIFS.md",
     "themes/PHASE-CHANGE.md",
+    "themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md",
     "themes/PREMATURE-CRYSTALLIZATION.md",
     "themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md",
     "themes/THEMES.md",
-    "themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md",
     "themes/TRILOGY-PHILOSOPHICAL-SPINE.md",
     "themes/WIZARD-MOTIF.md",
     "world/2048.md",
@@ -155,5 +158,6 @@
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
   "current_planning_artifact": "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
   "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
-  "current_planning_sequence": "philosophical provenance check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> post-version provenance + hostile rerun"
+  "current_planning_sequence": "artistic-method check -> philosophical provenance check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> post-version method + provenance + hostile rerun",
+  "current_project_compass": "ARTISTIC-METHOD-AND-INTERVENTION.md"
 }

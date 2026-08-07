@@ -80,13 +80,13 @@ No AI-generated implementation becomes canon merely because it is articulate.
 
 Promotion to canon requires an explicit author decision.
 
-## Present-day AI analogue
+## Present-day AI experiment
 
-The real collaboration process demonstrates a small version of the novel's danger: an AI can
-turn vague possibilities into convincing coherent forms quickly.
+The collaboration process is deliberately part of the project's philosophical experiment. The project uses AI intensively because the danger under examination begins in usefulness rather than hostility: the tool is valuable enough to invite more delegation. The process should therefore experience the benefits at full strength while watching what judgment, possibility, or agency becomes easier to hand over.
 
-Use this as private authorial pressure, not as a reason to insert explicit contemporary
-commentary.
+The 2026-08-07 hostile review provided an important practical result: AI collaboration had helped generate more clever architecture than the trilogy needed. The response is not to conceal or reject the tool, but to govern its use through red-team review, pruning, prose-first testing, explicit provenance, and deliberate authorial rejection of persuasive implementations.
+
+This is private authorial pressure and public production provenance, not a reason to turn the novels into explicit contemporary commentary. See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 
 When developing prophecy, Babel, magic, or the ending:
 
@@ -98,7 +98,7 @@ When developing prophecy, Babel, magic, or the ending:
 
 ## Publication disclosure and ensemble credit
 
-The published trilogy should include a brief acknowledgement or epigraph that:
+The published trilogy should be explicit that it was made with substantial AI assistance. This is part of the work's artistic method as well as a provenance obligation. The exact disclosure language remains open. At minimum, the published trilogy should include a brief acknowledgement or epigraph that:
 
 - thanks the creative ensemble;
 - lightly but clearly states that ChatGPT participated in the creative process;
@@ -127,4 +127,4 @@ Successful AI-assisted prose need not be overwritten to hide the process. Revisi
 
 The project consciously treats cultural artefacts as a kind of magic: stories can change what people recognize, imagine, discuss, repeat, and do. This ambition is constrained by an anti-authoritarian rule. The book may create a possibility but may not claim the right to settle interpretation, guarantee influence, or certify its own success.
 
-A pseudonym may support the work's distributed-authorship design and provide ordinary personal shelter. Do not recast fear or shelter as heroic self-sacrifice.
+A pseudonym may support the work's distributed-authorship design, reduce biography as a privileged interpretive shortcut, and provide ordinary personal shelter. It must not be used to hide the AI-assisted method or evade responsibility for the finished work. Do not recast fear or shelter as heroic self-sacrifice.

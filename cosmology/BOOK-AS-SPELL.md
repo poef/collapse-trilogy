@@ -89,6 +89,16 @@ Publishing under an undisclosed alias may support the formal uncertainty around 
 
 Avoid fabricating claims that the novel is genuinely supernatural. Ambiguity should arise from the work and its publication history, not from deceptive marketing.
 
+## Real-world artistic guardrail
+
+The project may use the novel itself as an analogue of the fictional intervention, but the claim must remain modest. *Collapse* is not presented as a uniquely important book that will save or redirect humanity. The relevant idea is that **storytelling can introduce consequential difference into shared human cognition while surrendering control over interpretation and outcome**.
+
+The real work is explicitly AI-assisted. That fact strengthens the experiment only if it is disclosed and remains open to changing the project's conclusions. Authorial withdrawal may reduce biography as a shortcut for dismissing the premise, but cannot be used to hide provenance or responsibility.
+
+Any fictional dissemination mechanism should preserve the possibility of refusal, reinterpretation, cultural failure, and forgetting. If it guarantees attention, agreement, or persistence so strongly that future people cannot meaningfully decline the intervention, it reproduces the sovereignty problem the ending is meant to confront.
+
+See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
+
 ## Anti-gimmick test
 
 The metafiction works only if:

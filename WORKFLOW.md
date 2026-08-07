@@ -185,6 +185,7 @@ Hostile review is now a required development stage, not an occasional cleanup ex
 
 Read:
 
+- `ARTISTIC-METHOD-AND-INTERVENTION.md`;
 - `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`;
 - `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`;
 - the most recent dated red-team result, currently `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
@@ -204,7 +205,7 @@ For each book also identify which easy answers are removed, and in what order, u
 
 Keep the latest red-team findings visible as a failure-mode checklist. In particular, watch for accumulated cleverness, puzzle-box structure, characters becoming thematic instruments, reliable/glamorous magic, expanding explanatory machinery, and mythology that overwhelms the human novel.
 
-Do not respond to every warning by adding another mechanism.
+Do not respond to every warning by adding another mechanism. If a new idea is attractive but nonessential, put it in `notes/NEXT-BOOK.md` instead of integrating it.
 
 ### After a substantial new version
 
@@ -223,3 +224,19 @@ Compare versions explicitly:
 - whether characters became more human or more functional.
 
 A successful earlier red-team pass does not exempt a later version.
+
+## 8. Artistic-method check
+
+Before a major decision about publication, AI collaboration, author identity, the book-as-spell, or any dissemination mechanism, reread `ARTISTIC-METHOD-AND-INTERVENTION.md`.
+
+Check that:
+
+- the project is still exploring the danger from inside AI's usefulness rather than becoming a simple anti-AI warning;
+- AI assistance remains visible in provenance and is allowed to change the thesis rather than merely support it;
+- the book remains an intervention rather than a claimed cure;
+- storytelling and plural interpretation, not the special importance of this particular author or artefact, carry the metafictional argument;
+- criticism, refusal, reinterpretation, mutation, failure, and forgetting remain possible;
+- any dissemination system preserves access or opportunity rather than manufacturing attention or agreement;
+- anonymity or pseudonymity separates biography from argument without concealing method or accountability.
+
+A final mechanism that becomes less clever because it accepts limits may be a better expression of the project's mature position.

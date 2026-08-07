@@ -58,7 +58,7 @@ The reader should repeatedly revise what kind of book they are reading:
 
 Each genre remains partly true after later reframing.
 
-The same rule applies across books: later volumes should **reclassify rather than invalidate** earlier ones. Book II should make hidden context in Book I newly legible on rereading; Book III should repeat the operation across both earlier books. The desired retrospective feeling is “it was there, but I did not yet have the context,” not “the author changed the rules.”
+Later volumes may **reclassify rather than invalidate** earlier events where that arises naturally, but reread architecture is optional. Do not turn lived scenes into clue machinery merely to reward retrospective decoding. Human recontextualization matters more than puzzle-box satisfaction.
 
 The project also has an explicit **crossover ambition**: broad narrative appeal and serious literary/philosophical value should reinforce rather than cancel one another. Accessibility should come from scene-level pleasure and propulsion rather than conceptual simplification. The target is not simply a fast book but a long book that becomes **hard to put down** because the reader inhabits one continuous life and carries unfinished relationships, desires, mysteries, and consequences across the formal jumps. Book I may grow beyond its current length when added pages buy attachment and lived experience rather than more ideas. Book III in particular should make its higher-order civilization genuinely attractive enough that the reader cannot dismiss the problem as ordinary dystopia. See `planning/CROSSOVER-AND-BOOK-III-READER-EFFECT.md` and `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
 
@@ -72,9 +72,23 @@ Before detailed book planning, use `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as 
 
 Book II is currently Moth-led: she begins nameless, readers invest in her before familiar Book I characters return, and Pieter enters only when the mystery or later trilogy requires him. Early Janus may have an Anonymous-like porous collective form without the influence being named. The Gdańsk proof should arise from operationally motivated forecast provenance rather than an arbitrary sealed prophecy.
 
-Book III must show Pieter earning operational competence with the phenomenon he models as noospheric: noticing, testing, reproducing, targeting, recognizing the moral cost of control, destroying the powerful technique, and finally using the book as a weaker intervention whose result he cannot own.
+Book III may let Pieter become more capable at recognizing or interacting with anomalous effects, but magic must remain less glamorous, context-bound, and unknowable rather than becoming a reliable supernatural technology. Pieter may also become less central if another viewpoint gives the novel a stronger human form.
 
-Each later book needs its own strong formal metaphor rather than repeating Book I's musical movements.
+Earlier plans for distinct formal metaphors, hero/trickster reinterpretation, and other architectural rhymes are optional. Keep them only if they strengthen the prose without making the trilogy feel over-designed.
+
+## Why the project exists in this form
+
+*Collapse* does not begin from the claim that AI is bad and should therefore be rejected. The philosophical danger begins in **usefulness**: people rationally delegate more because mediation works, and the accumulation of successful delegation can move consequential agency away from the individual without requiring hostility or coercion.
+
+The trilogy is therefore being made through deliberately intensive AI collaboration. This is part of the artistic experiment rather than a hidden production shortcut. The process should experience the benefits being described, watch for the associated loss or transfer of judgment, and remain willing to revise the thesis when the lived collaboration contradicts it. AI use should be disclosed rather than disguised.
+
+Fiction is the appropriate form because the hardest version of the problem should survive architectural, political, and technical remedies. The reader needs to inhabit a contradiction that has no clean doctrinal answer. Story also provides one possible non-sovereign response: an individual can introduce something into shared culture and then lose control over how it is interpreted, rejected, adapted, forgotten, or changed.
+
+The metafictional book-as-spell should therefore mean **intervention, not cure**. Its real-world analogue is not “this novel will save or change humanity,” but “storytelling and plural interpretation are fundamental ways humans participate in the shared world.” The possibility that the book fails, disappears, is mocked, or means something unintended is part of the ethical form.
+
+A pseudonym or withdrawn authorial identity may support this posture by separating biography from argument, but it must not conceal the AI-assisted method or evade responsibility for publication choices.
+
+See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 
 ## Current philosophical spine
 
@@ -203,14 +217,7 @@ without understanding the form that will crystallize.
 
 ## Sacrifice and inherited form
 
-P's final act acquires the shape of an ancient messiah and sacrifice story without making him a
-chosen figure. The pattern should remain an undertow: hidden knowledge, warning, divided
-companions, disappearance, surviving text, and a posthumous institution.
-
-The trilogy does not decide whether P deliberately uses that form, is recruited by it through the
-noosphere, or mistakes a culturally inherited redemption story for physical necessity.
-
-His sacrifice makes the intervention impossible to recall. It does not make him right.
+Earlier drafts gave Pieter's final act a messianic or sacrificial undertow. That remains optional rather than load-bearing architecture. If mythic framing makes Pieter feel more like an archetype than a person, reduce or remove it. Any irreversible cost can demonstrate commitment without proving correctness.
 
 ## Literary-philosophical ambition
 
@@ -253,10 +260,10 @@ The trilogy aims to make a possible post-AI loss of open human possibility vivid
 It does not announce a narrow argument about current agentic AI products. Semantic convergence stands in for a wider family of unknown consequences. Loss of agency, corporate mediation, and invisible action are valid readings within that larger pattern.
 
 
-## Current critical mode
+## Current development mode
 
-The project is now leaving an extended yes-and brainstorming phase and entering deliberate hostile review before detailed book planning. The review is governed by two tests only: does a choice help express the intended philosophical inquiry, and does it help keep the reader entertained?
+The first hostile review is complete and remains a reusable gate. The project now avoids adding new architectural cleverness by default and uses **prose as the preferred design mechanism** for Books II and III: iterate a short Book II until it works, then do the same for Book III, then expand.
 
-Do not preserve devices for architectural elegance alone. In particular, guard against puzzle-box construction: reread depth should come from human recontextualization, not from proving that every detail was secretly machinery.
+The review is governed by two tests: does a choice help express the intended philosophical inquiry, and does it help keep the reader entertained? Do not preserve devices for architectural elegance alone. Guard especially against puzzle-box construction, reliable/glamorous magic, mythologizing Pieter, and Book III idea accumulation.
 
-See `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
+See `ARTISTIC-METHOD-AND-INTERVENTION.md`, `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`, and `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
