@@ -1,6 +1,6 @@
 # Convergence and possibility
 
-**Status: CENTRAL PHILOSOPHICAL ENGINE**
+**Status: CENTRAL SUBTHEME / BOOK I PHILOSOPHICAL ENGINE**
 
 ## Governing tension
 
@@ -27,9 +27,11 @@ Separateness can:
 
 It also causes isolation, conflict, exclusion, cruelty, and waste.
 
-The central question is not meant to have a clean answer:
+At the level of mediation, belonging, and Book I in particular, this question is not meant to have a clean answer:
 
 > Is incomplete mutual understanding a human defect, or a condition of freedom, love, and novelty?
+
+This is **not** the current trilogy-level philosophical spine. See `TRILOGY-PHILOSOPHICAL-SPINE.md` for the larger responsibility → agency → causal-freedom progression.
 
 ## Convergence versus disorder
 

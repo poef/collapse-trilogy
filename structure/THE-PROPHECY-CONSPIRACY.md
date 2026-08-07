@@ -4,9 +4,29 @@
 
 ## Reader-facing question
 
-> Who are the conspirators, how do they know the future, and can Pieter solve the pattern before his own response completes it?
+> **Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?**
 
-Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward.
+Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward. The current provisional route begins from Moth's viewpoint and does not require Pieter's viewpoint or Amsterdam Centraal information to start the mystery.
+
+The human-level answer should be satisfying and substantial:
+
+> **The conspiracy is real, but it is not in control.**
+
+That answer resolves who coordinates, preserves, and acts on forecasts while leaving the harder ontological question open.
+
+## Provisional discovery order
+
+Moth should encounter the phenomenon in stages:
+
+1. forecasts that look like excellent intelligence or modelling;
+2. details that become too exact to explain comfortably;
+3. evidence that people act on forecasts, making self-fulfilment plausible;
+4. a real coordinating structure capable of manufacturing some outcomes;
+5. a machine or system that produces or mediates the forecasts;
+6. competing insider explanations, including future messages;
+7. sealed forecasts that already contain attempts to manipulate or defeat them.
+
+Earlier explanations remain partially true. The mystery deepens by discovering the limit of each explanation rather than replacing every answer with a trick.
 
 ## Surface facts
 
@@ -85,7 +105,7 @@ Use four interacting pressures:
 
 Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then discovers almost immediately that his refusal and method were already encoded in the forecast sequence. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
 
-Moth controls access and ordering within the clue path. She does not need to know the final answer, but she may understand Pieter's predictable refusals well enough to make them part of the route.
+Moth initially owns the clue path. She does not need to know the final answer and may herself be discovering how little the surrounding organization understands. Later she may control access and ordering within the archive, and may understand Pieter's predictable refusals well enough to make them part of the route.
 
 ## Gdańsk: false climax, real victory
 
@@ -145,7 +165,7 @@ The doctrine is stronger than Book II's apparent solution and must remain distin
 
 ## Apparent solution
 
-By the end of Book II, Pieter can reasonably establish that:
+By the end of Book II, Moth, Pieter, and the reader can reasonably establish that:
 
 1. a real network has existed in changing forms;
 2. members possess forecasts they could not ordinarily produce;
@@ -153,9 +173,9 @@ By the end of Book II, Pieter can reasonably establish that:
 4. the interventions favour a connected posthuman future;
 5. the network believes it receives or preserves knowledge originating beyond the present.
 
-The most persuasive explanation is that conspirators in the present are being informed by allies or descendants in the future.
+One persuasive interpretation is that conspirators in the present are being informed by allies, descendants, or some future source. Another is that the machine, the conspiracy, and the events form a recursive causal system in which prediction and manufacture cannot be cleanly separated.
 
-Book II does not establish how this could work. The noosphere has not yet become the accepted frame.
+Book II does not establish how the hard residue works. The noosphere has not yet become the accepted frame, and the novel does not certify literal messages from an already-completed future.
 
 ## Quiet counter-clues
 

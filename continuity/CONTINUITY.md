@@ -71,3 +71,18 @@ The dates, locations, Tariq, and exact mechanics remain provisional. The widenin
 - Book III's negative theorem rules out stable completed backward messages.
 - No later scene may retroactively make Book II's noosphere ignorance dishonest.
 - The noosphere remains a model Pieter adopts under pressure, not a fact the continuity ledger treats as reader-confirmed.
+## Deferred Book I continuity debts — 2026-08-07
+
+**Status: KNOWN; INTENTIONALLY NOT PATCHED DURING THE CURRENT READER ROUND.**
+
+These items should be handled together in the later full Book I continuity/ordering pass, not as isolated reader-version edits:
+
+- **1997 employment fossil:** HIP narration refers to “the university department where I worked” although Pieter is already employed by the predecessor web company.
+- **Saskia name collision:** an unrelated-seeming Saskia appears in the 1992 student group and again in the later neural programme; decide whether to rename one or deliberately connect them. Current planning does **not** treat Saskia as an alias for Renske.
+- **Refuge geography:** the 2047 opacity hearing is headed Rotterdam and naturally reads as establishing a refuge at Rotterdam Centraal, while the June/October 2048 sequence uses the same refuge/key/call-point history at Amsterdam Centraal. Current architecture intends the refuge to be Amsterdam Centraal; repair geography in the full pass.
+- **2019 retrospective wording:** “We spent the next five years explaining it” slightly overshoots the following 2023 chapter. This is legal retrospective narration but may be softened if it distracts.
+- **Henk recollection check:** Pieter's 2043 recollection foregrounds Henk's pre-acquisition/2025 role despite Henk's later participation. Preserve if it reads as ageing/retrieval texture; clarify if readers read it as authorial forgetting.
+- **Noor/Samira chronology check:** coherent as written, but make the later adult relationship clearly distinct from Noor's earlier presence in Leila's professional world if readers infer an unintended childhood/mentor continuity.
+
+The distributed Janus backstory is a separate structural task, not a continuity typo: the 2023 recognition currently assumes more prior reader-facing history than Book I yet contains. Do not solve that with a local exposition patch.
+

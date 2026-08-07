@@ -1,5 +1,21 @@
 # Themes
 
+## Current trilogy philosophical spine
+
+The trilogy now scales one problem outward across three books:
+
+- **Book I:** **Who is responsible when nobody chose the outcome?**
+- **Book II:** **Who is acting when no individual contains the agency?**
+- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+The deeper question is:
+
+> **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
+
+In particular, preserve the possibility that genuine agency requires **the capacity to affect the whole rather than merely be accommodated by it**.
+
+This is the current provisional trilogy-level philosophical spine. The themes below remain active ways of dramatizing it, not competing replacements for it. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Belonging and separateness
 
 The protagonist wants to solve the pain of not being understood or included. His solution may make deep mutual perception possible while changing the meaning of privacy, solitude, misinterpretation, and individual identity.

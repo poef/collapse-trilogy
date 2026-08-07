@@ -94,7 +94,7 @@ For each event, preserve:
 - **False conclusion:** better representation merely reveals pre-existing meaning.
 - **Later consequence:** he underestimates how representation selects and shapes meaning.
 
-### Neural-company acquisition, 2028
+### Neural-company acquisition, 2025
 - **Desire:** gain access to cognition that does not reach him in time.
 - **Action:** buys control of a promising neural-interface company.
 - **Change:** his private need becomes an institutional research direction.

@@ -147,12 +147,24 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Signals and Lives preserve messy, incomplete, contradictory source material. Repetition belongs mainly to Pieter’s archival taxonomy, not to every source document.
 - **CANON:** The compressed test novellas are structural diagnostics, not prose templates or canon.
 
-## Underlying warning
+## Provisional trilogy philosophical spine
+
+- **PROVISIONAL:** Book I asks **Who is responsible when nobody chose the outcome?**
+- **PROVISIONAL:** Book II asks **Who is acting when no individual contains the agency?**
+- **PROVISIONAL:** Book III asks **What is freedom worth when the systems that shape history no longer need to take it away?**
+- **PROVISIONAL:** The deeper trilogy question is **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
+- **PROVISIONAL:** A central candidate is the capacity to affect the whole rather than merely be accommodated by it.
+- **CANON DESIGN RULE:** Increasing human unification and absorption of resistance may be made frighteningly plausible, but the novels must not simply certify their inevitability.
+- **CANON DESIGN RULE:** The trilogy should destabilize categories such as agency, individual, system, freedom, consent, responsibility, humanity, and “we” rather than provide a final philosophical key.
+- **PROVISIONAL:** Pieter's final cultural intervention attempts **consequential participation without sovereignty**: preserve a consequential disturbance without dictating its interpretation. Its morality remains unresolved.
+
+## Book I mediation warning
 
 - **CANON:** Loss of agency under agentic AI and corporate mediation is one valid interpretation, not the novel’s explicit political thesis.
-- **CANON:** The broader danger is premature closure of human possibility through systems that interpret, coordinate, and act too successfully.
+- **CANON:** Within the mediation strand, the broader danger is premature closure of human possibility through systems that interpret, coordinate, and act too successfully.
 - **CANON:** This warning must remain legible even if the noosphere does not exist.
 - **CANON:** The connection system stands in for unknown second-, third-, and later-order effects of a post-AI world, not only current product trajectories.
+- **CANON DESIGN RULE:** This strand supports the trilogy-level responsibility → agency → causal-freedom spine; it does not replace it.
 
 ## Working title
 
@@ -169,7 +181,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** This trait contributes to his skill at seeing structural patterns, exploiting failing systems, and anticipating outcomes.
 - **CANON:** Before the neural project, Pieter uses contemporary AI as an external semantic prosthesis: a way to give a system vague impressions and search for concepts or patterns he cannot yet name.
 - **CANON:** The later memory system combines that semantic-search experience with engineering lessons from the personal music device; neither precursor alone is the transformative infrastructure.
-- **CANON:** The primary thematic conflict is social and psychological: belonging without absorption, and understanding without erasing irreducible difference.
+- **CANON:** Book I's primary social and psychological conflict is belonging without absorption, and understanding without erasing irreducible difference. This is an important route into, not the complete statement of, the trilogy-level philosophical spine.
 - **CANON:** Accurate information, timely response, and successful coordination are not automatically equivalent to intimacy or understanding.
 - **CANON:** The AI warning is secondary but real: when AI becomes the medium through which people understand themselves and one another, experiences it cannot translate may struggle to remain socially real.
 - **CANON:** The danger does not require malicious AI. It follows from helpful interpretation, normalization, and semantic convergence working too well.

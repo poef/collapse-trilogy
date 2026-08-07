@@ -2,36 +2,79 @@
 
 **Structural role:** Control / the war over the pattern
 
+## Current provisional mystery spine
+
+Book II should work as a genuine mystery novel **without requiring Pieter's viewpoint or information about Amsterdam Centraal to start the investigation**.
+
+The current provisional opening belongs to **Moth**. She begins inside or adjacent to the institutional machinery that will eventually be understood as the JASON side of events, but neither she nor the reader needs the name or full map at first. She is socially inside the apparatus while remaining epistemically outside its deepest explanation.
+
+The discovery sequence should escalate through increasingly difficult explanations:
+
+1. Moth encounters forecasts that look like unusually good intelligence or modelling.
+2. Several come true with uncomfortable specificity.
+3. She learns that people act on the forecasts, making self-fulfilment and deliberate steering plausible.
+4. Evidence accumulates for a real conspiracy or coordinating structure capable of making some predictions come true.
+5. She discovers that the forecasts originate in a machine or system whose mechanism is not understood consistently even by insiders.
+6. Competing explanations remain live: advanced modelling, hidden intelligence, surveillance, deliberate manufacture of events, a conspiracy whose members mistake participation for control, information from the future, or something stranger.
+7. Cases appear in which the conspirators' own decisions, resistance, or attempts to defeat a forecast were already present in sealed predictions.
+8. Gdańsk becomes the decisive experimental case: Pieter genuinely breaks the apparent causal chain and stops ratification, only to discover that the sealed forecast already contained his intervention.
+
+The mystery must make real progress. Earlier explanations should not simply be discarded as false. The machine predicts; the conspiracy acts; those actions alter events; some predictions are self-fulfilling. The hard remainder is that the apparatus appears already to contain the attempts to fulfil, manipulate, suppress, or defeat it.
+
+The satisfying Book II reveal is therefore:
+
+> **The conspiracy is real, but it is not in control.**
+
+That resolves the human mystery while preserving the larger ontological mystery.
+
+## Philosophical scaling
+
+Book I asks, in effect, **where is agency?** Book II asks **what would count as evidence of agency when no individual contains it?** Book III can then ask **whose agency is entitled to prevail?**
+
+This mystery progression is distinct from, but supports, the trilogy's broader philosophical scale:
+
+- Book I: responsibility without a chooser;
+- Book II: agency without an individual agent;
+- Book III: freedom without causal significance.
+
+See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Dramatic question
 
-Who are the conspirators, how do they know the future, and can Pieter understand the evidence before his own response completes the prophecy?
+Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?
 
 ## Genre promise
 
-Book II is a genuine fair-play conspiracy mystery under present pressure. Its investigation is distributed across years rather than beginning at Amsterdam Centraal. The 2048 line turns a long ambiguous cold case into an active crisis; historical chapters reveal earlier forecasts, failed theories, Prague, Moth's archive, and prior attempts to identify or oppose Janus.
+Book II is a genuine fair-play conspiracy mystery whose human layer can be solved without settling the ontology. Moth begins with operational facts rather than metaphysical explanations. The reader should be able to form and discard increasingly strong hypotheses as evidence accumulates.
 
-For most of Book II, both Pieter and the reader may believe Amsterdam was the completed third ending. The hidden clock is that Amsterdam set a larger ending into motion. Do not reveal that extension until at or near Book II's end.
+The novel may later bring Pieter into the investigation, but he should not arrive as the privileged protagonist who already knows what the mystery means. From Moth's side he can initially appear as another anomaly: a person whose decisions, resistance, or history recur strangely in the forecasts.
+
+Amsterdam Centraal may eventually matter to the wider trilogy, but Book II's mystery engine must not depend on the reader receiving Pieter's Amsterdam reconstruction or hidden station information at the outset.
 
 The reader should be able to:
 
 - compare a finite suspect field;
 - inspect heterogeneous evidence;
+- distinguish forecast from intervention and self-fulfilment;
 - notice recurring limits in the prophecies;
-- reject several explanations;
-- anticipate the apparent solution before Pieter confirms it;
-- understand why waiting, investigating, and acting all carry costs.
+- reject several explanations for good reasons;
+- discover a real human conspiracy;
+- understand why that conspiracy still fails to explain the hard residue;
+- experience Gdańsk as a genuine political victory and a devastating epistemic defeat.
 
 Do not make the investigation merely a chase through increasingly strange revelations, but do not let it remain an intellectual archive exercise either.
 
-## Provisional opening option — Moth
+## Moth's opening position
 
-Book Two may open from Moth's viewpoint before returning to Pieter.
+Moth should own the mystery before Pieter becomes central to it.
 
-The opening should prove purposeful conspiracy activity without explaining it. Moth acts rather than thinks exposition: she may preserve a trace, verify Amsterdam's result, decide what Pieter is allowed to find, notice that he has begun moving, or shape his route through the evidence.
+She may already have clearance, responsibilities, access to selected forecasts, or a role in preserving and routing information without understanding the whole structure. Compartmentalization lets her encounter the apparatus from within while remaining unsure what it is.
 
-Keep open whether she caused Amsterdam, observed it, failed to prevent it, serves Janus, opposes Janus, or protects an independent third position. The reader knows both sides exist; the cat-and-mouse game is real even while allegiance and purpose remain obscure.
+Her default stance can be practical and skeptical. A claim that the machine sends messages from the future should initially sound like institutional mythology around a classified predictive system. The conspiracy explanation can later appear more rational: the forecasts come true because powerful actors make them come true.
 
-**Status: OPTION, not canon.**
+That explanation should prove substantially correct—and still insufficient.
+
+**Status: PROVISIONAL structural direction, not canon.**
 
 ## Pressure system
 
@@ -39,9 +82,9 @@ Book II needs four pressures operating together.
 
 ### Clock
 
-Amsterdam Centraal is the end of denial, not the beginning of Janus. It appears to be the third ending, but connection has crossed a threshold rather than stabilized. A valid but impossible authorization trace indicates that an actor inside the system deliberately made Pieter's existing weakness decisive. Pieter already possesses years of disputed evidence; the station is the first operational manifestation that makes the cold case an active crisis. Temporary interoperability, emergency coordination, and semantic alignment are becoming permanent.
+The Common Deliberative Layer and its proposed ratification can provide the late political horizon once Pieter and the public-scale stakes enter the book. Book II no longer requires Amsterdam Centraal to start the mystery or make it active. Moth can encounter forecasts, institutional compartments, and the machine-side evidence independently. Amsterdam may remain relevant later as one event in the larger pattern, but it is not the reader's required entry point.
 
-The Common Deliberative Layer and its proposed ratification provide the political horizon. Ratification is initially weeks away, leaving space for the Janus investigation, Moth's archive, the 2006 forecast, Prague, the ledger, and provenance disputes. Near Gdańsk, a crisis or political manoeuvre abruptly brings the decision forward and starts the hard countdown.
+The proposed ratification provides the late political horizon. Ratification is initially weeks away, leaving space for the Janus investigation, Moth's archive, the 2006 forecast, Prague, the ledger, and provenance disputes. Near Gdańsk, a crisis or political manoeuvre abruptly brings the decision forward and starts the hard countdown.
 
 Once the Gdańsk countdown begins, every scene must consume time, alter tactics, or raise the cost of failure. Do not interrupt it with unrelated historical excursions.
 
@@ -73,12 +116,15 @@ The mystery becomes a trap when he recognizes that his attempt to solve it may b
 
 ## Multi-year mystery braid
 
-Book II should alternate or otherwise braid:
+The exact braid is now open to redesign around Moth's investigation. It may include:
 
-- a 2048 present line beginning immediately after Amsterdam Centraal, where consequences accelerate and ratification supplies a political horizon;
-- earlier investigations across multiple years, including the 2006 folder, Prague, sealed forecasts, failed explanations, Moth's archive, and previous interventions Pieter believed had contained part of Janus.
+- Moth's operational present as the main epistemic line;
+- earlier sealed forecasts and disputed provenance;
+- the 2006 folder, Prague, the ledger, and fragments of Janus continuity;
+- Pieter's earlier investigations revealed only when they become evidence in Moth's mystery;
+- a later convergence of Moth and Pieter as the ratification/Gdańsk pressure line takes over.
 
-The reader should gradually discover that Pieter has pursued the pattern for years. Amsterdam Centraal does not ask “Does Janus exist?” It asks what Janus has become, how the forecasts work, why opposition strengthens the pattern, and how Pieter's technology became part of its route.
+Do not require the reader to begin from Pieter's 2048 reconstruction or from Amsterdam Centraal. The reader should gradually discover both the age of the pattern and Pieter's prior relationship to it.
 
 ## Arc
 

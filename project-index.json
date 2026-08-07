@@ -25,6 +25,7 @@
     "README.md",
     "STYLE-GUIDE.md",
     "WORKFLOW.md",
+    "archive/README.md",
     "chapters/README.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md",
     "chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md",
@@ -107,7 +108,6 @@
     "structure/IRC-LOG-CHAPTERS.md",
     "structure/NINE-ACT-MATRIX.md",
     "structure/OPENING-AND-NARRATOR.md",
-    "structure/REVISED-TRILOGY-OUTLINE.md",
     "structure/SIGNALS-AND-LIVES.md",
     "structure/THE-PROPHECY-CONSPIRACY.md",
     "structure/TIMELINE.md",
@@ -124,6 +124,7 @@
     "themes/PHASE-CHANGE.md",
     "themes/PREMATURE-CRYSTALLIZATION.md",
     "themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md",
+    "themes/TRILOGY-PHILOSOPHICAL-SPINE.md",
     "themes/THEMES.md",
     "themes/WIZARD-MOTIF.md",
     "world/2048.md",
@@ -140,6 +141,6 @@
     "world/TECHNOLOGY.md"
   ],
   "current_artifact": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md",
-  "current_artifact_status": "Integrated approximately 79,000-word Book I revision across five movements; accepted post-Movement-V decisions applied while Amsterdam Centraal remains protected",
-  "current_planning_artifact": "planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md"
+  "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
+  "current_planning_artifact": "planning/STATUS.md"
 }

@@ -448,7 +448,6 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 ### Early-era relationships
 
 - What exact personal objective brings P to Berlin in 1989?
-- Who is the working equivalent of Marten, Rik, and Els after names and biographies are tested? Saskia and Renske are currently distinct provisional characters.
 - What makes HIP'97 the emotional high point rather than only historical colour?
 - What concrete action by P fractures the hacker group or harms someone trying to leave?
 - How does the early relationship fail through timing and choice rather than diagnosis?
@@ -492,7 +491,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 
 ### Neural company and music device
 
-- What real 2026–2028 prototype convinces P to invest?
+- Which real or conservatively combined 2024–2025 capabilities make the 2025 assistive demonstration and acquisition convincing?
 - Who founded the company, and what do they want independently of him?
 - What makes P's music hardware unmistakably visible?
 - Does anyone else hear part of its output?

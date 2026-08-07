@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-08-07 — Philosophical spine and Moth-first Book II mystery
+
+- Added `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` as the current provisional trilogy-level philosophical reference.
+- Established the three-book scale: **responsibility without a chooser → agency without an individual agent → freedom without causal significance**.
+- Defined the deeper question: **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
+- Recorded the capacity to affect the whole rather than merely be accommodated by it as a central candidate for meaningful agency.
+- Reclassified incomplete mutual understanding / convergence as an important subtheme and Book I philosophical engine rather than the trilogy's single governing question.
+- Added the artistic test that the trilogy should destabilize the reader's starting categories without supplying a final interpretive key.
+- Added **consequential participation without sovereignty** as the provisional formal logic of Pieter's final book-as-spell, while preserving the unresolved moral question of his right to force continued cultural remembrance.
+- Reworked Book II's preferred architecture around a Moth-first forecast mystery that does not require Pieter's viewpoint or Amsterdam Centraal information to begin.
+- Established the escalation from accurate forecasts → self-fulfilment/steering → machine → real conspiracy → hard residue, with the human-level reveal **the conspiracy is real, but it is not in control**.
+- Preserved Gdańsk as a genuine political victory followed immediately by epistemic defeat when Pieter's resistance is found inside a sealed forecast.
+- Updated trilogy structure, Book II structure, canon/provisional records, status, context, README, themes, decisions, and project index. Manuscript prose remains unchanged.
+
+## 2026-08-07 — Repository authority and stale-planning cleanup
+
+- Made the integrated approximately 80,700-word / 67-chapter Book I manuscript the explicit current prose/continuity artifact; movement test files are now frozen provenance snapshots rather than competing current drafts.
+- Corrected live planning/research references that still placed the neural acquisition in 2027–2028; the acquisition is 2025, crude feedback begins 2025–2026, while the broad 2028 late-era boundary remains a narrative partition.
+- Marked the older decision that assigned the entire neural arc to 2028–2048 as superseded in part, preserving its history while making the current 2025 threshold unambiguous.
+- Retired stale alias/name-normalization instructions: live names are Anke, Eva, Koen, Renske, and Leila; older Els/Marten/Rik/Amira aliases are historical only.
+- Recorded that Saskia is not a Renske alias and that the manuscript's duplicated Saskia name is a known deferred continuity debt.
+- Added a deferred Book I continuity ledger covering the 1997 employment fossil, Saskia collision, Rotterdam/Amsterdam refuge geography, 2019 wording, Henk recollection, Noor/Samira chronology, and the separate distributed-Janus structural task.
+- Archived the superseded rough trilogy outline so its retired names, dates, and scene order cannot silently override current planning.
+- Updated README, context, status, historical-period notes, open questions, chronology, research notes, drafting control, and project index. Manuscript prose remains unchanged.
+
 ## 2026-08-07 — Pieter psychology and autonomy-of-futures guardrail
 
 - Added a provisional, explicitly non-diagnostic psychological guide for Pieter: systemizing, literal, emotionally delayed, prone to intellectualization, and caring through maintenance.

@@ -66,11 +66,11 @@ EEG and MEG research continues to improve, but unconstrained single-word or cont
 
 ## Plot-device development path
 
-### 2027–2028: acquisition prototype
+### 2025: acquisition prototype
 
-The company P invests in can already distinguish a few person-specific attempted actions or states. This is near-term assistive neurotechnology, not a memory reader.
+The company P invests in can already distinguish a few person-specific attempted actions or states using conservative, expensive, person-specific assistive methods. This is near-term assistive neurotechnology, not a memory reader.
 
-### 2028–2033: music instrument
+### 2025–2033: music instrument
 
 The personal music device follows a different route. It uses neural and physiological patterns associated with P's social-emotional timing and feeds them back as a private musical grammar. It is transient and does not create linguistic records.
 

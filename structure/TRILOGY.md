@@ -2,6 +2,18 @@
 
 **Status: REVISED PROVISIONAL ARCHITECTURE**
 
+## Philosophical scale
+
+The current provisional trilogy spine scales one problem outward:
+
+- **Book I:** **Who is responsible when nobody chose the outcome?**
+- **Book II:** **Who is acting when no individual contains the agency?**
+- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+The deeper question is: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A key candidate is the capacity to affect the whole rather than merely be accommodated by it.
+
+See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Core progression
 
 ### Book I — Emergence / The Pattern-Maker
@@ -14,11 +26,13 @@ Reader experience:
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-A fair-play conspiracy mystery. Pieter and the reader investigate a real network whose eerily accurate forecasts appear to come from the future. At Gdańsk he genuinely stops ratification, then learns that his intervention was itself forecast. The political victory opens the deeper mystery of Moth’s archive, Janus continuity, and the apparent source beyond the present.
+A fair-play conspiracy mystery provisionally opening from Moth's viewpoint inside or adjacent to the still-unnamed JASON-side apparatus. She encounters forecasts that become too exact to dismiss, discovers a machine whose actual function is disputed, and moves through competing explanations: superior modelling, hidden intelligence, self-fulfilment, deliberate historical steering, a vast conspiracy, or information from the future.
+
+The human conspiracy should be real and discoverable. The deeper reveal is that it is **not in control**: sealed forecasts appear already to contain the conspirators' own interventions and attempts at resistance. Pieter can enter later as part of the mystery rather than as its privileged interpreter. Gdańsk remains the decisive false climax: he genuinely stops ratification, then learns that his intervention was itself forecast.
 
 Reader experience:
 
-> Who are the conspirators, how do they know the future, and can Pieter solve the pattern before his response completes it?
+> Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?
 
 ### Book III — Chrysalis / The Pattern beneath Reality
 

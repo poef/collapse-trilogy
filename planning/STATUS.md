@@ -2,13 +2,7 @@
 
 ## Current phase
 
-Book I now has five current movements and an integrated approximately 79,000-word manuscript in `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`:
-
-- Movement I: approximately 18,200 words in `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`;
-- Movement II: approximately 15,700 words, ending on the immediate-documentary 9/11 scene;
-- Movement III: approximately 17,800 words, with the financial-wizard profile after the LARP and `Signals nobody can use` corrected to 2025;
-- Movement IV: approximately 14,100 words, from the 2025 acquisition negotiation through the protected 2033 Renske confrontation;
-- Movement V: approximately 12,800 words, from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+Book I's current prose artifact is the integrated approximately 80,700-word manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. The five files under `chapters/book-i-test/` are frozen pre-integration diagnostic snapshots retained for provenance and comparison; they are no longer continuity authority.
 
 The 6 August integrated revision applies all accepted decisions made since Movement V's first complete draft: classified chapter metadata, the `No ticket, no service` callback, the SunOS advisory timing repair, station-name consistency, the revised non-Pieter prose of `The shared account`, working-group orientation in `Before the words`, and the Pareto-frontier recognition in `The record`. Amsterdam Centraal itself remains unchanged and protected.
 
@@ -20,6 +14,18 @@ Movement III is provisionally complete. Do not reopen it broadly before the full
 
 Book I now reaches Amsterdam Centraal in prose. Samira carries the immediate present-tense event while Pieter is absent; the scene does not explain its Berlin resonance or larger meaning. In the aftermath, Pieter reconstructs how his architecture made Samira's correctly understood plea procedurally non-causal and finds that an unidentified actor sharpened the active profile through a valid but impossible authorization trace. The reader should believe this is the third ending until at least the end of Book II.
 
+## Current philosophical spine
+
+The current provisional three-book scale is:
+
+- **Book I:** **Who is responsible when nobody chose the outcome?**
+- **Book II:** **Who is acting when no individual contains the agency?**
+- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+The deeper question is **Which properties of individual human existence must remain causally meaningful inside the larger organism?** In particular, preserve the possibility that meaningful agency requires the capacity to affect the whole rather than merely be accommodated by it.
+
+The older incomplete-mutual-understanding / convergence formulation remains an important Book I mechanism and subtheme but is no longer the trilogy-level philosophical spine. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Current structural spine
 
 ### Book I — Emergence
@@ -28,9 +34,11 @@ The two-line confession appears alone, then cuts directly to Berlin. Pieter find
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-Pieter investigates a real network with eerily accurate forecasts while ratification of the Common Deliberative Layer approaches. Near Gdańsk the deadline is abruptly brought forward. Pieter genuinely stops ratification, then immediately learns that his characteristic intervention was encoded in a sealed forecast. The political victory becomes an epistemic defeat and opens the deeper investigation into Moth's archive, the 2006 forecast, Prague, the ledger, Janus continuity, and the apparent source beyond the present.
+**Current provisional direction:** open with Moth inside or adjacent to the unnamed JASON-side apparatus. She first encounters implausibly accurate forecasts, later discovers that a machine/system produces them, and encounters competing explanations ranging from extraordinary modelling and hidden intelligence to deliberate steering, a vast self-fulfilling conspiracy, or information from the future.
 
-The question of agency sharpens: does the model know choices, predict pressures, recruit resistance, or mistake the current semantic landscape for all possible futures?
+The human conspiracy is real, but the satisfying mystery reveal is that **it is not in control**. Some sealed forecasts appear already to contain the conspirators' own interventions and attempts to defeat them. Pieter can enter later as part of the mystery rather than as its privileged opening viewpoint. Book II's mystery must not require Amsterdam Centraal information to function.
+
+Near Gdańsk Pieter genuinely stops ratification, then immediately learns that his characteristic intervention was encoded in a sealed forecast. The political victory becomes an epistemic defeat. The question of agency sharpens: who, if anyone, is acting when no individual or faction contains the whole direction?
 
 ### Book III — Chrysalis
 
@@ -76,13 +84,12 @@ Connected dialogue remains unnaturally efficient and initially appears to omit t
 
 ## Most urgent next work
 
-1. Continue the author's read and collect outside responses to the integrated approximately 79,000-word manuscript without making piecemeal revisions between readers.
-2. Test the new orientation metadata, the revised `The shared account`, the mediation-language progression and the Pareto-frontier aftermath as experiments rather than settled improvements.
-3. Preserve the Movement IV confrontation and Amsterdam's event-before-explanation form. Amsterdam Centraal itself is protected.
-4. Keep compression and Tariq expansion as hypotheses until several readers identify the underlying experience.
-5. Apply the Movement I repair TODO only when the broader feedback map establishes its priority.
-6. After Book I works as a unit, begin Book II's multi-year clue ledger, 2048 clock, 2006 folder, Prague sequence, Moth archive, prior interventions, Gdańsk false victory, and optional Moth opening.
-7. Defer retroactive conspiracy seeds, general gap-filling, wider temporal-pattern application, final interface rendering and kintsugi repair until the appropriate firing points.
+1. Continue the author's read and collect outside responses to the integrated approximately 80,700-word manuscript without making piecemeal revisions between readers.
+2. Keep the known Book I continuity debts logged but untouched until the planned full-book pass.
+3. Preserve the Movement IV confrontation and Amsterdam's event-before-explanation form unless substantive reader feedback identifies a failure.
+4. After the feedback round, perform one coordinated Book I continuity/ordering pass rather than local repairs.
+5. Then design Book II around Moth's forecast mystery: first impossible forecast, competing hypotheses, machine reveal, conspiracy reveal, hard residue, Pieter's later entry, clue ledger, and Gdańsk false victory; fit the 2006 folder, Prague, ledger, Janus history, and any Amsterdam material only where the mystery requires them.
+6. Defer final interface rendering and trilogy-wide kintsugi repair until the appropriate firing points.
 
 ## Accepted test-reading conclusions
 
@@ -126,7 +133,7 @@ The current ending model treats Pieter's sacrifice as semantic disappearance rat
 - private acquisition and crude feedback work may begin before 2026;
 - Movement IV's full Renske confrontation is protected;
 - Amsterdam Centraal has provisional double causation and an impossible authorization trace;
-- Book Two may open with Moth to confirm purposeful conspiracy activity without explaining it;
+- Book Two provisionally opens with Moth, who owns the forecast mystery before Pieter becomes central; the mystery does not require Amsterdam information to begin;
 - the opening two lines ultimately belong to Pieter immediately before the Book Three spell.
 
 

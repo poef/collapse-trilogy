@@ -45,7 +45,7 @@ Isolation becomes power; power becomes investigation; investigation leads toward
 - CCC events, hacker camps, EMF, hackerspaces, and makerspaces;
 - the rise of contemporary AI systems;
 - the publication and obscure afterlife of the 2026 novel;
-- the neural startup P eventually acquires.
+- the neural startup P acquires in 2025 and the earliest bespoke feedback work.
 
 ### Narrative function
 
@@ -63,8 +63,8 @@ Connection created, fought over, and surrendered.
 
 ### Principal settings
 
-- the acquired neural-interface company;
-- P's private music device;
+- maturation of the acquired neural-interface company after the 2025 threshold;
+- P's private music device as it develops from bespoke experiment into a recognizable system;
 - clinics, homes, relationships, and institutions built around memory sharing;
 - the machine-native semantic network;
 - public inquiries, disconnected communities, and connected civic systems;

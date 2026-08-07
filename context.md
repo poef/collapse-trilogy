@@ -20,7 +20,15 @@ The opening promise is:
 
 The trilogy’s possible deep model is that the noosphere is real and the physical world is its crystallized shadow. Apparent magic, prophecy, mystical experience, possession, and meaningful coincidence may result from pressure on which physically possible outcome becomes definite. This is **author-side deep physics, not a final answer the books certify**.
 
-The central human contradiction comes first: Pieter tries to solve the pain of incomplete social access by building increasingly powerful forms of semantic mediation. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent.
+The current provisional trilogy-level philosophical spine scales one problem outward:
+
+- **Book I:** **Who is responsible when nobody chose the outcome?**
+- **Book II:** **Who is acting when no individual contains the agency?**
+- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+The deeper question is **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A particularly important candidate is the capacity to affect the whole rather than merely be accommodated by it. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
+Pieter's attempt to solve the pain of incomplete social access through increasingly powerful semantic mediation remains one of the principal concrete mechanisms, especially in Book I. The technology genuinely helps people. Its deepest success may also erase the right to remain partly unknown, unfinished, contradictory, or capable of becoming something the shared system cannot yet represent. This belonging/convergence question is no longer the complete trilogy-level philosophical formulation.
 
 Pieter's current psychological model is provisional rather than canonical. He is strongly systemizing, literal, emotionally delayed, and prone to intellectualization. He often loves through maintenance and preservation, but his deepest blind spot is **confusing possibility with permission, understanding with authority, and care with justified intervention**. Track his timeline progression explicitly as exuberance → cynicism → post-cynical irony/construction → incomplete wisdom in 2048. Diagnostic vocabulary such as autistic-coded or alexithymic may help critique the character but should not be treated as an in-text diagnosis.
 
@@ -71,6 +79,7 @@ Use this hierarchy when sources differ:
 7. **Structural outlines** for the current provisional arrangement of material.
 8. **`OPEN-QUESTIONS.md`** as unresolved material, never as established fact.
 9. **`notes/INBOX.md` and `reference/SCENE-BANK.md`** as unclassified or unplaced material.
+10. **`archive/`, `test/`, and frozen `chapters/book-i-test/` snapshots** are provenance/reference only. Never use them to override the integrated manuscript or current planning state.
 
 Do not silently resolve conflicts. Report the conflicting passages, infer the likely newer direction only when dates and decision records support it, and update all affected files when the author confirms a resolution.
 
@@ -87,7 +96,7 @@ An articulate AI suggestion is not canon. Promotion to canon requires an explici
 
 ## Current state as of the 2026-08-07 snapshot
 
-The project now has a complete integrated Book I working manuscript and continues to use earlier test novellas as diagnostic source material rather than canonical prose.
+The project now has a complete integrated Book I working manuscript. Earlier movement snapshots and test novellas are retained only as provenance/diagnostic source material and are not current continuity authority.
 
 ### Book I — Emergence
 
@@ -97,7 +106,9 @@ The opening places the two-line confession alone, then cuts directly to **Berlin
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-Book II needs the largest structural redesign. Pieter investigates a real network with eerily accurate forecasts. The mystery must become fair-play and reader-solvable, with:
+Book II's current provisional redesign begins from **Moth's viewpoint** inside or adjacent to the still-unnamed JASON-side apparatus. She encounters forecasts that are implausibly accurate, then learns that a machine/system produces them. Competing explanations include advanced modelling, hidden intelligence, self-fulfilling intervention, a vast conspiracy that controls events, participation in such a conspiracy, and information from the future. The human conspiracy should prove real while the deeper reveal is that **it is not in control**. Pieter can enter later as part of the mystery rather than as its privileged opening interpreter, and the mystery must not depend on Amsterdam Centraal information to begin.
+
+The mystery must remain fair-play and reader-solvable at the human level, with:
 
 - a finite suspect field;
 - a clue ledger;
@@ -109,7 +120,7 @@ Book II needs the largest structural redesign. Pieter investigates a real networ
 - personal exposure and cost;
 - a damaging false victory.
 
-The apparent answer at the end of Book II is that the group has access to information originating beyond the present. Pieter’s own intervention may complete part of a forecast.
+The mystery should answer who is coordinating what and how forecasts are used while leaving the ontology open. The strongest apparent answer may still involve information originating beyond the present, but Gdańsk must demonstrate the harder residue: Pieter genuinely defeats the immediate plan and then learns that his intervention was already contained in a sealed forecast.
 
 ### Book III — Chrysalis
 
@@ -121,29 +132,38 @@ His final arc carries an understated messiah and sacrifice pattern. Sacrifice pr
 
 ### 2026-08-06 additions
 
-Book I now has five integrated movements totalling approximately 79,000 words, plus a clean manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. Movement V carries the separate memory layer from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
+Book I now has five integrated movements totalling approximately 80,700 words, plus a clean manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. Movement V carries the separate memory layer from deliberate silent articulation through Samira's Amsterdam Centraal crisis and Pieter's aftermath reconstruction.
 
 The music device changes attentional salience rather than conveying meaning; **the Buffer** is its provisional public nickname. Pieter's early AI agent and phone-to-smart-glasses progression remain implicit so the reader participates in constructing the future.
 
 Amsterdam Centraal now exists in diagnostic prose and in `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`. Samira carries the immediate present-tense event while Pieter is absent; the prose leaves the Berlin echo and apparent agency shift for the reader. Pieter reconstructs the mechanism afterward and finds evidence that an unidentified actor deliberately sharpened a weakness in his own architecture. Book One allows the reader to believe this is the third ending. Near Book Two's end, Amsterdam may be revealed as the event that set a larger ending into motion.
 
-The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell. A Moth viewpoint remains an option for Book Two's opening.
+The fixed opening lines ultimately belong to Pieter at the end of Book Three immediately before he casts the book-as-spell. Book Two now provisionally opens from Moth's viewpoint; this remains revisable, but it is the preferred structural direction rather than merely one optional opening.
 
 ### 2026-08-07 additions
 
+The current philosophical spine is now recorded in `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` and supersedes the older use of incomplete mutual understanding / convergence as the single trilogy-level question. Those remain important subthemes. Book II now has a provisional Moth-first mystery architecture in which forecasts lead to a machine, a real conspiracy, and finally the recognition that the conspiracy is not in control.
+
 Pieter's provisional psychological guide and autonomy-of-futures guardrail are now recorded in `characters/PROTAGONIST.md`, `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`, `structure/TIMELINE.md`, and `drafting/REVISION-CHECKLIST.md`. The progression labels are continuity tools rather than narration or diagnosis.
+
+
+### Repository cleanup — 2026-08-07
+
+The live chronology now consistently places the neural threshold/acquisition in **2025**, with crude private feedback work beginning in 2025–2026; the broad 2002–2028 / 2028–2048 era braid remains a narrative partition rather than the acquisition date. Retired working names Els, Marten, Rik, and Amira are historical only; the live names are Anke, Eva, Koen, and Leila. `Saskia` is not a Renske alias.
+
+Known small Book I continuity faults are logged in `continuity/CONTINUITY.md` and intentionally left in the manuscript until the coordinated full Book I pass after the current reader round.
 
 ### Highest-priority work
 
 The current priority list is maintained in `planning/STATUS.md`. At this snapshot, the most urgent areas are:
 
-1. Continue the author and outside-reader feedback round on the integrated approximately 79,000-word manuscript.
-2. Evaluate reorientation metadata, viewpoint release, mediation-language progression, Tariq attachment and the Pareto-frontier aftermath without assuming compression is required.
-3. Preserve Amsterdam Centraal, the Movement IV confrontation and the current `The red mug` handoff unless substantive feedback identifies a failure.
-4. Once Book I works, build Book II’s suspect field, forecasts, clue ledger, pressure system, Gdańsk false victory, and optional Moth opening.
+1. Continue the author and outside-reader feedback round on the integrated approximately 80,700-word manuscript without changing the shared reader version piecemeal.
+2. Keep the known continuity/ordering debts in `continuity/CONTINUITY.md` until that feedback round is complete.
+3. Then perform one coordinated Book I continuity and ordering pass, preserving Amsterdam Centraal and the Movement IV confrontation unless feedback demonstrates a substantive failure.
+4. Build Book II’s Moth-first forecast mystery: first impossible forecast, machine discovery, competing explanations, real conspiracy, hard residue, Pieter’s later entry, clue ledger, pressure system, and Gdańsk false victory.
 5. Use earlier-period Book II chapters only for backstory the conspiracy plot needs; do not turn them into a general reframing of Book I.
 6. Define the negative time-information theorem used in Book III without presenting it as accepted present-day physics.
-7. Defer kintsugi repair and broad retroactive conspiracy planting until the complete trilogy exists.
+7. Defer trilogy-wide kintsugi repair until the complete first version of all three books exists.
 
 Always reopen `planning/STATUS.md` before acting on this list; it is expected to change.
 
@@ -234,25 +254,27 @@ Read:
 
 Read:
 
-- `structure/REVISED-TRILOGY-OUTLINE.md`
+- `structure/TRILOGY.md`
+- `structure/BOOK-I.md`
+- `structure/BOOK-II.md`
+- `structure/BOOK-III.md`
 - `structure/CHRONOLOGICAL-SPINE.md`
 - `structure/ERA-BRAID.md`
 - `structure/NINE-ACT-MATRIX.md`
 - `structure/GENRE-MAP.md`
 - `structure/VIEWPOINT-ARCHITECTURE.md`
 
-`structure/REVISED-TRILOGY-OUTLINE.md` is detailed but still an outline, not canon merely because it is specific.
+The former detailed rough trilogy outline has been moved to `archive/` because its scene order, dates, and working names are superseded. Recover ideas from it only deliberately.
 
 ### Individual books
 
-Read:
+Read the relevant live book file:
 
 - `structure/BOOK-I.md`
 - `structure/BOOK-II.md`
 - `structure/BOOK-III.md`
-- the corresponding section of `structure/REVISED-TRILOGY-OUTLINE.md`
 
-For Book II also read `structure/THE-PROPHECY-CONSPIRACY.md`.
+Then use `structure/CHRONOLOGICAL-SPINE.md`, `structure/ERA-BRAID.md`, and `structure/TIMELINE.md` for cross-book chronology. For Book II also read `structure/THE-PROPHECY-CONSPIRACY.md`.
 
 ### Opening and narrator
 
@@ -417,7 +439,7 @@ Do not update `CANON.md` unless the author explicitly accepts the choice.
 Check:
 
 - the relevant `structure/BOOK-*.md` file;
-- `structure/REVISED-TRILOGY-OUTLINE.md`;
+- `structure/TRILOGY.md` when the change crosses book boundaries;
 - `structure/CHRONOLOGICAL-SPINE.md`;
 - `structure/ERA-BRAID.md`;
 - `structure/TIMELINE.md`;

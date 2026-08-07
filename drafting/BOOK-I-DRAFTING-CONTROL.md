@@ -173,8 +173,9 @@ The following order is established even where exact years remain provisional:
 - **After the crash:** the public financial-wizard persona begins. The early-2000s LARP may occur here.
 - **c. 2004 onward:** optional second Web investment; site-building platform; BV, investors, hardware detour, court and lawyer corridor; closed-platform lesson.
 - **Later middle era:** Pieter leaves the first company; Renske leaves later; communications-company reconstruction attempt; motorway and Spanish cathedral; weak-signal laboratory and Nadia archive.
-- **By 2028:** neural threshold and acquisition.
-- **2028–2048:** music, deliberate memory, semantic sharing, institutions, incompatibility, anticipatory cognition, Amsterdam Centraal.
+- **2025:** neural threshold and acquisition.
+- **2025–2033:** crude private feedback develops into the music-device corridor.
+- **2033–2048:** deliberate memory, semantic sharing, institutions, incompatibility, anticipatory cognition, Amsterdam Centraal.
 
 Do not pull the 2004 platform/investor history backward to finance the dot-com bet. Pieter's first investment capital comes from a deliberately fictional retained reserve or other reviewed early source.
 

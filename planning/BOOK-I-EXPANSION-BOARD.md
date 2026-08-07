@@ -92,7 +92,7 @@ The expansion process must not silently decide:
 - whether the socially attuned colleague, brilliant colleague, numbers-oriented partner, communications mentor, and security specialists remain separate characters or composites;
 - the final timing and form of Pieter's exit from the first company;
 - the exact reason Renske leaves or whether she later returns to the music-device arc;
-- the final neural-company founder name while `Leila` / `Amira` remains inconsistent;
+- any change to the current neural-company founder name **Leila** without an explicit cast revision;
 - which optional cathedral, LARP, motorway, and business scenes survive into the manuscript;
 - anything that materially restructures Books II or III.
 
@@ -262,15 +262,11 @@ Before uninterrupted drafting, complete or recover prose biographies and offstag
 
 The early-company roles may merge only after biographies reveal that one believable life can carry both functions.
 
-## Name-normalization blocker
+## Current name normalization
 
-Resolve only after biographies are tested:
+The live Book I cast uses **Anke, Eva, Koen, Renske, and Leila**. The older working aliases **Els, Marten, Rik, and Amira** are retired and must not be reintroduced from superseded outlines.
 
-- Els / Anke;
-- Marten / Eva;
-- Rik / Koen;
-- Saskia / Renske;
-- Amira / Leila.
+`Saskia` is not an alias for Renske in the current manuscript. The name is presently reused for two apparently unrelated minor characters (1992 and the later neural programme); that collision is a known continuity debt deliberately deferred to the full Book I pass.
 
 # Readiness gates
 

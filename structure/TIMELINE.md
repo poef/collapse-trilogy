@@ -108,10 +108,11 @@ Do not use the labels in narration. They are continuity tools for changes in voi
 - **PROVISIONAL:** P uses increasingly capable AI to search semantic relations across his archive.
 - **CANON:** The 2026 novel is published and receives contradictory reception.
 
-### 2026–2028 — neural opportunity
-- **PROVISIONAL:** An existing neural company demonstrates limited signal extraction and translation.
+### 2025–2026 — neural opportunity and acquisition
+- **PROVISIONAL:** An existing neural company demonstrates limited, calibrated assistive signal extraction and translation in 2025.
 - **CANON:** P buys a major stake or control rather than founding it.
 - **PROVISIONAL:** His motive combines personal social access, pattern research, and recognition of a major technology transition.
+- **CANON:** Crude private music-feedback experiments begin in 2025–2026; scalable memory infrastructure remains later.
 
 ### Middle-era interface transition
 - **CANON DESIGN RULE:** Physical tools migrate into computers, smartphones, cloud accounts, social platforms, and separate applications at different rates.

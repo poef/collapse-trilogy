@@ -1,5 +1,11 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
+## Philosophical role
+
+> **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+Book III asks whether individual freedom remains meaningful when people retain local choice and identity but lose the capacity to alter the causal direction of higher-order systems. The deeper test is which properties of individual existence must remain causally significant inside the larger organism.
+
 ## Dramatic question
 
 If no future intelligence is sending the prophecies, what produces their direction—and can Pieter preserve open possibilities without imposing another final answer?

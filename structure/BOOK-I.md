@@ -1,5 +1,11 @@
 # Book I — Emergence / The Pattern-Maker
 
+## Philosophical role
+
+> **Who is responsible when nobody chose the outcome?**
+
+Book I explores responsibility for beneficial systems whose collective consequences emerge without any person choosing the final outcome. The belonging, mediation, and premature-closure themes are the concrete route into this larger question.
+
 ## Dramatic question
 
 Can Pieter turn the structures that once let him belong into systems that help people understand one another without making the representation more authoritative than the person?

@@ -14,6 +14,18 @@ Record decisions that materially affect the story. Preserve old entries when rev
 
 ---
 
+
+### 2026-08-07 — Trilogy philosophical spine and Moth-first Book II mystery
+
+**Status:** PROVISIONAL
+**Decision:** The trilogy's current philosophical scale is **Book I: who is responsible when nobody chose the outcome?; Book II: who is acting when no individual contains the agency?; Book III: what is freedom worth when the systems that shape history no longer need to take it away?** The deeper question is which properties of individual human existence must remain causally meaningful inside the larger organism, especially the capacity to affect the whole rather than merely be accommodated by it. Book II provisionally opens from Moth's viewpoint with increasingly impossible forecasts, then a machine, then a real conspiracy whose actions explain part but not all of the forecasts. The satisfying human-level reveal is **the conspiracy is real, but it is not in control**.
+
+**Reason:** This scales Book I's unintended-systemic-outcome problem into agency and then historical causal relevance without prematurely answering the ontology. Moth can carry a genuine fair-play mystery without requiring Pieter's viewpoint or Amsterdam Centraal information. The mystery can resolve who does what while preserving the larger question of what, if anything, is acting through the recursive prediction/intervention system.
+
+**Consequences:** The older incomplete-mutual-understanding / convergence formulation remains active as a Book I mechanism and subtheme but no longer serves as the trilogy's single governing philosophical question. Book II's earlier Pieter-led, post-Amsterdam opening architecture is superseded as the preferred direction, though its clue material, Janus history, political pressure, and Gdańsk false victory remain available. Pieter's final book-as-spell should attempt consequential participation without sovereignty and remain morally unresolved.
+
+**Supersedes:** The earlier use of incomplete mutual understanding / convergence as the trilogy-level philosophical engine, and the preferred Book II opening that required Pieter's post-Amsterdam viewpoint.
+
 ### 2026-07-30 — Three world endings
 
 **Status:** CANON
@@ -340,10 +352,11 @@ recognition becomes possible.
 
 ### 2026-08-01 — Late era owns the complete neural-technology arc
 
-**Status:** CANON
-**Decision:** Place the music device, deliberate silent-articulation capture, reconstructed memory, implanted speech-planning detection, AI retrieval, latent semantic sharing, and cognitive-loop integration in the 2028–2048 late era.
-**Reason:** The story must not introduce technology before it plausibly exists, and the whole chain is the direct cause of the third collapse.
-**Consequences:** Book I's late-era thread carries the complete causal arc; Books II and III revisit choices and implications rather than pretending the technology was unknown. **Partly superseded on 2026-08-06:** acquisition and crude private music-feedback work may begin in 2025–2026; public maturation and the scalable memory chain remain later.
+**Status:** SUPERSEDED IN PART 2026-08-06
+**Historical decision:** Place the complete music, memory, semantic-sharing, and cognitive-loop chain in the 2028–2048 late era.
+**Current rule:** The broad 2028–2048 strand still carries the maturation of connection into infrastructure, but the neural threshold/acquisition occurs in **2025** and crude private music-feedback work begins in **2025–2026**. Deliberate memory infrastructure and the later semantic/cognitive chain remain later developments.
+**Reason:** The original rule protected plausibility and kept the third-collapse causal chain together; Movement IV showed that conservative, expensive, bespoke private work could plausibly begin earlier without importing mature future technology into the present.
+**Consequences:** Do not infer an acquisition date of 2028 from the era boundary. Use the 2025 chronology in the live timeline and manuscript.
 
 ### 2026-08-01 — P acquires rather than founds the neural company
 

@@ -62,6 +62,24 @@ Each genre remains partly true after later reframing.
 
 The principal cast does not contain the world. Short signals and brief lives outside the main plot begin as historical documentary texture, become network traffic and conspiracy archive, and may eventually become direct noospheric expression. The reader should first mistake the work for historical fiction before realizing that its form is participating in the cosmology.
 
+## Current philosophical spine
+
+The trilogy now scales one philosophical problem outward across the three books:
+
+1. **Book I — responsibility:** **Who is responsible when nobody chose the outcome?**
+2. **Book II — agency:** **Who is acting when no individual contains the agency?**
+3. **Book III — causal freedom:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+
+The deeper question is:
+
+> **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
+
+One central candidate is the capacity to affect the whole rather than merely be accommodated by it. The trilogy should make increasingly unified, higher-order systems feel plausible and difficult to resist without declaring their victory literally inevitable.
+
+The form should seek **consequential participation without sovereignty**: affect the reader and perhaps the culture without dictating what the effect must become.
+
+See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Central emotional contradiction
 
 The protagonist tries to solve the pain of social exclusion by building a missing channel of belonging. The invention works, but its deepest success threatens the capacity for irreducible difference.
@@ -112,7 +130,9 @@ He learns to cultivate this state and may begin seeking situations in which it b
 valuable. This drive leads toward hacking, failing systems, market collapse, conspiracy,
 pattern recognition, and eventually the invention at the centre of 2048.
 
-## Thematic hierarchy
+## Belonging and mediation scale
+
+This remains a major concrete route through the philosophical spine, especially in Book I, rather than the governing hierarchy of the whole trilogy:
 
 1. **Personal:** What does it mean to belong when belonging does not come instinctively?
 2. **Social:** Can people understand one another without absorbing or normalizing one another?

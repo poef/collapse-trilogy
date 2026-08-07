@@ -10,6 +10,16 @@ The trilogy follows one man through three world endings:
 
 Pieter Vos appears to follow a hero’s journey. Beneath that pattern, he is becoming a trickster: a boundary-crosser who steals, translates, liberates, destabilizes, and finally opens a passage between human minds, AI, the Web, and the noosphere.
 
+## Current philosophical scale
+
+The trilogy provisionally scales one problem outward:
+
+- **Book I:** Who is responsible when nobody chose the outcome?
+- **Book II:** Who is acting when no individual contains the agency?
+- **Book III:** What is freedom worth when the systems that shape history no longer need to take it away?
+
+The deeper question is which properties of individual human existence must remain **causally meaningful** inside the larger organism. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+
 ## Repository principles
 
 1. **The author remains the author.** These documents support invention, continuity, critique, and revision. They should not prescribe prose.
@@ -22,12 +32,12 @@ Pieter Vos appears to follow a hero’s journey. Beneath that pattern, he is bec
 
 ## Suggested working order
 
-1. Resolve the immediate 2048 conflict.
-2. Write prose autobiographies for the principal recurring cast before fixing their scene functions.
-3. Define the protagonist’s hacker-to-founder venture.
-4. Give each book its own dramatic question and ending.
-5. Build a provisional chapter map.
-6. Draft Book I while maintaining the continuity and reader-promise files.
+1. Treat `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` as the current Book I prose artifact.
+2. Continue stable-version reader feedback without piecemeal manuscript repair between readers.
+3. Record known Book I continuity debts for the later full-book pass rather than patching them ad hoc.
+4. Build Book II around the multi-year Janus investigation, fair-play clue ledger, 2048 pressure clock, and Gdańsk false victory.
+5. Complete first versions of Books II and III before the trilogy-wide structural and kintsugi passes.
+6. Keep canon, continuity, chronology, and current-status files synchronized whenever a decision is promoted or superseded.
 
 ## Status labels
 
@@ -45,6 +55,7 @@ Use these labels throughout the repository:
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.
+- `themes/TRILOGY-PHILOSOPHICAL-SPINE.md` — current provisional responsibility → agency → causal-freedom scale and the book-as-intervention paradox.
 - `themes/MESSIAH-AND-SACRIFICE.md` — the understated sacrificial pattern, its noospheric ambiguity, and the rule against explicit allegory.
 - `characters/CHARACTER-LIVES.md` — autobiography-first character design and scene admission rules.
 - `structure/VIEWPOINT-ARCHITECTURE.md` — controlled widening beyond Pieter without losing the trilogy's centre.
@@ -61,13 +72,11 @@ The title does not expose the noosphere as the trilogy's possible deep explanati
 
 ## Current test-reading guidance
 
-The latest structural lessons are collected in:
+For the active Book I reader round, start with:
 
-- `planning/TEST-READING-CONCLUSIONS-2026-08-05.md`
-- `planning/TEST-READING-CONCLUSIONS-2026-08-04.md`
-- `structure/THE-PROPHECY-CONSPIRACY.md`
-- `drafting/PROSE-AND-FORM.md`
-- `cosmology/NOOSPHERE-AMBIGUITY.md`
-- `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`
+- `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`
+- `planning/BOOK-I-FEEDBACK-REVISION-MAP-2026-08-06.md`
+- `planning/STATUS.md`
+- `continuity/CONTINUITY.md` for explicitly deferred continuity debts.
 
-The compressed novellas are external experiments, not canonical manuscript files.
+Older dated test-reading conclusions remain useful history, but they do not override later accepted revisions. The compressed novellas and frozen movement snapshots are experiments/provenance, not canonical manuscript files.
