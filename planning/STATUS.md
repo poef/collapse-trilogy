@@ -308,3 +308,12 @@ See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
 ## Current prose test
 
 `test/book-ii-compressed-prototype-v4.md` is the current compressed prose-first test of Book II. It is deliberately non-authoritative and invents connective machinery as quarry. Evaluate whether the redesigned mystery spine now carries enough suspense, ordinary future life, emotional consequence, Gdańsk payoff, and final category break before promoting any implementation details.
+
+
+## 2026-08-08 late — Book II compressed-prototype synthesis
+
+**Current planning authority:** `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`.
+
+Compressed prototypes v2–v5 are retained in `test/` and summarized in `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`. They have now done their main job: test the causal logic. Do **not** expand v5 chapter-for-chapter. The next detailed Book II work should restore mystery duration, physical movement, mysterious people, competing hypotheses, and situated evidence while preserving the proven causal ladder.
+
+Current strongest sequence: Amsterdam forensics → ordinary hypotheses → Janus becomes the only bounded actor that fits → “It can't” → autonomy catastrophe without Pieter → post-event settlement/inquiry → Janus proven compliant → human conspiracy → distributed agency → Janus ancestry → Threadkeeper recognition and provenance gap → Pieter/Janus inheritance → Gdańsk genuine victory → relief → residue → 2026 *Collapse* as impossible artifact.

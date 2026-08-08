@@ -855,3 +855,16 @@ Book I manuscript prose remains unchanged.
 - Added open design questions for how concrete provenance reveals the inheritance in prose.
 
 Book I manuscript prose remains unchanged.
+
+
+## 2026-08-08 — Book II prototype synthesis and current spine
+
+- Preserved compressed Book II prototypes v2–v5 in `test/` and added `test/README.md`.
+- Added `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md` recording what each prototype established and exposed.
+- Added `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md` as the current preferred Book II sequence.
+- Made mystery pacing explicit: ordinary alternatives must live before Janus becomes the only bounded actor that fits; “It can't” follows, not precedes, that convergence.
+- Recorded that early Amsterdam forensics should avoid explaining pre-authorization before the historical catastrophe/settlement reveal.
+- Recorded physical-propulsion rules for Book II: mysterious people, action, travel, and situated evidence; information distance is cheap in 2048, so travel should usually mean something cannot be reduced to connected data.
+- Recorded a person living outside Recall as a strong candidate for showing 2048 through absence.
+- Kept Threadkeeper digital/personal rather than requiring a contrived physical provenance artifact.
+- Preserved Gdańsk as a genuine victory and the 2026 physical *Collapse* as the preferred impossible-artifact ending.

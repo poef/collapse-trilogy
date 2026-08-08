@@ -549,8 +549,8 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - Which prediction fails, and why is that failure more informative than a success?
 - What arbitrary future fact does Cassandra conspicuously fail to provide?
 - Which clues implicate Janus, Recall, finance, religion, and Pieter himself?
-- What exact evidence makes the future-information solution persuasive at the end of Book II?
-- Which counter-clues become obvious only after Book III rules out stable backward messages?
+- What exact post-Gdańsk residue remains irritating without becoming proof of backward information or cancelling the victory?
+- Which errors, divergences, or unused possibilities in the 2026 *Collapse* keep it from becoming a perfect prophecy?
 - Who is the human face of the conspiracy, and what do they personally want?
 
 ## Noosphere ambiguity
@@ -617,15 +617,15 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 
 - What unresolved forecast, instruction, contingency, or protocol creates the immediate clock without requiring a sealed-envelope proof device?
 - What technical, institutional, or social settlement becomes irreversible if Pieter waits?
-- Which actions has Janus prepared for before Pieter decides to take them?
+- Which post-Gdańsk preparations or prerequisites fit Pieter's changed outcome too well while remaining individually ordinary?
 - What personally important life depends on each available intervention?
 - What exact political or evidentiary theory lets Pieter stop ratification at Gdańsk?
 - Which person, movement, or incompatible collective demand exposes the shared ontology's limitation before ratification?
 - How does the personal-veto scene show both the cost of absorbed refusal and the cost of failed coordination?
-- What operationally necessary provenance chain lets Moth prove that fragments or instructions predating Gdańsk already accommodated Pieter's characteristic intervention?
+- What ordinary but collectively unsettling causal lineage keeps the aftermath from resolving cleanly after Gdańsk?
 - Who pays the cost of the victory, and why does that person not exist merely as Pieter's lesson?
 - How long should the political victory breathe before Moth reconstructs the deeper forecast/provenance mystery?
-- What route links Gdańsk to the 2006 forecast, Prague, the ledger, and Janus continuity without becoming an extended denouement?
+- What investigative route leads from post-Gdańsk residue to the 2026 *Collapse* without becoming an extended denouement or author-arranged scavenger hunt?
 
 ## Moth
 
@@ -659,7 +659,7 @@ Questions remain open until an answer is explicitly promoted to canon. Some shou
 - What replaces feeds, follower counts, public posting, and platform virality as everyday status and validation?
 - How does news travel when human-facing advertising and browsing have declined?
 - Which characters deliberately perform manual acts, and what do those acts mean to them?
-- What exact chain of custody makes each important Janus paper forecast evidentially difficult to fake?
+- Which evidence genuinely needs physical or independent provenance, and which should remain native to the connected 2048 information world?
 - Which part of the paper-archive protocol prevents digitization without making security implausibly perfect?
 
 ## Psychological diversity
@@ -823,3 +823,18 @@ Do not settle these before the hostile review unless the review itself requires 
 - What is the first passage or structural correspondence that makes Pieter stop treating the book as coincidence?
 - Does the final Book II scene end on discovery, recognition, first reading, or one specific impossible correspondence?
 - How much of Janus's future-selector doctrine should remain live when the artifact appears, rather than being replaced by a new neat theory?
+
+## Book II latest prototype synthesis — 2026-08-08
+
+- What sequence of **scene-sized** hypotheses lets human conspiracy, statistical coincidence, compromised mediation, covert operators, static preparation, and autonomous Janus each feel plausible before being rejected or absorbed?
+- What exactly do Pieter and Moth know about Janus at first contact, and how does the reader learn it without being epistemically left behind?
+- Which early Amsterdam forensic terms should remain phenomenological until the catastrophe/settlement chapter gives them historical meaning?
+- Which mysterious people give the conspiracy faces, and which of them are lying, frightened, mistaken, protective, opportunistic, or genuinely dangerous?
+- Which leads require travel because the evidence is irreducibly situated rather than merely because the plot wants a new city?
+- Who lives outside Recall, why did they choose that life, what do they uniquely know, and how does their absence from Recall make ordinary 2048 visible?
+- Which buildings, manuscripts, paintings, machines, or other unique objects are genuinely necessary, if any? Avoid multiplying physical artifacts.
+- How does Moth's investigative competence differ from Pieter's system intuition so neither becomes exposition support for the other?
+- How long can the full novel sustain the “Janus must be autonomous” hypothesis before Pieter's “It can't” without frustrating the reader?
+- What exact Threadkeeper ancestry path is discoverable digitally, and what part of Pieter's own causal provenance remains missing after authorship is no longer in doubt?
+- Which ordinary human moment lets the Gdańsk victory breathe before residue returns?
+- What exact physical provenance is enough to establish that the final copy of *Collapse* truly existed in 2026 without turning the ending into forensic exposition?

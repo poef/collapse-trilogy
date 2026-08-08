@@ -1,6 +1,8 @@
 # Book II redesign — the widening boundary of agency
 
-**Status: PREFERRED STRUCTURAL SPINE, PROVISIONAL IN SCENE EXECUTION**
+**Status: IMPORTANT REDESIGN ANCESTOR — SUPERSEDED AS CURRENT SEQUENCING BY `BOOK-II-CURRENT-SPINE-2026-08-08.md`**
+> **Current sequencing note:** Subsequent compressed-prototype testing materially changed the mystery pacing and physical investigation. Use `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md` for the preferred present sequence and `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md` for why. This file remains useful for the widening-boundary-of-agency argument.
+
 
 This redesign incorporates the retained-human-authority safety history, the earlier autonomy catastrophe, the Moth-first mystery, Gdańsk, the stronger second reading of **“because of me”**, and the need for Book II to hand Book III a substantially larger problem than the one it began with.
 

@@ -102,3 +102,8 @@ For the active Book I reader round, start with:
 - `continuity/CONTINUITY.md` for explicitly deferred continuity debts.
 
 Older dated test-reading conclusions remain useful history, but they do not override later accepted revisions. The compressed novellas and frozen movement snapshots are experiments/provenance, not canonical manuscript files.
+
+
+### Current Book II development
+
+Use `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md` for the current preferred Book II sequence and `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md` for lessons from compressed prototypes v2–v5. The prototypes in `test/` are experiment records, not pacing authority.

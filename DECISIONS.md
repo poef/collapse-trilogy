@@ -1322,3 +1322,18 @@ Pieter must discover this inheritance before Gdańsk. The discovery adds a direc
 
 **Reason:** Institutional responsibility alone leaves the second “because of me” intellectually strong but emotionally distant. Direct inheritance makes Pieter's conflict with Janus intimate while preserving the trilogy's central question about where an individual's agency and identity end inside a higher-order system.
 
+
+
+## 2026-08-08 — Book II prototype lessons become current spine
+
+**Status:** CURRENT STRUCTURAL DECISION; SCENE IMPLEMENTATION REMAINS PROVISIONAL.
+
+Preserve compressed Book II prototypes v2–v5 as development evidence rather than overwriting them. Their current synthesis is `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`; the preferred present sequence is `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`.
+
+The full Book II must not inherit the prototypes' compressed hypothesis turnover. Amsterdam forensics should let ordinary explanations live before Janus gradually becomes the only bounded actor that fits; only then does Pieter's “It can't” earn the catastrophe/history reveal. Early forensics should avoid prematurely explaining settlement concepts such as pre-authorization. After the historical reveal, Janus must be found compliant before the investigation can widen toward distributed human–AI agency.
+
+Threadkeeper appears only through Janus ancestry. Pieter's memory and digital history are sufficient to establish that it was his; the mystery is the missing causal provenance around why he made the crucial design choice.
+
+Book II also requires physical propulsion: mysterious people, opposition, travel, suspense, and situated evidence. Because 2048 collapses information distance, journeys should normally be motivated by people, places, objects, tacit memory, or material provenance that cannot be reduced to connected data. A person living outside Recall is a strong candidate because Recall becomes visible through its absence.
+
+Gdańsk remains a genuine victory with emotional breathing room. Post-victory residue stays irritating rather than dispositive. The preferred ending candidate remains discovery of a physically credible 2026 copy of *Collapse*, an impossible artifact that changes the category of the mystery and hands Book III the question “How can this book exist?” Do not explain the Book III bibliographic paradox.

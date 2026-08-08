@@ -1,5 +1,7 @@
 # Book II — Agency / The Prophecy Conspiracy
 
+> **Current structural authority (8 Aug 2026):** `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`. The compressed prose tests are evidence, not pacing templates; see `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`. Where older sections below conflict with the current spine, the current spine wins.
+
 **Structural role:** Control / the war over the pattern
 
 ## Current preferred mystery spine
@@ -181,6 +183,16 @@ Useful categories include inscriptions, memorial dates, paint layers, architectu
 This can supply travel and physical investigation with some of the propulsion of a historical conspiracy thriller without imitating a riddle hunt. Famous mysteries may be used, but the famous sensational explanation should often be a false lead while a smaller material fact becomes the real evidentiary problem.
 
 See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`.
+
+## Investigation propulsion and situated evidence
+
+Book II must not become an archive-room proof. The full mystery should spend time inside competing hypotheses and translate each major hypothesis into a **person, institution, place, object, conflict, or danger**. Suspicious humans and real conspirators are required even though no conspirator ultimately contains the whole plan.
+
+In 2048 information distance is cheap. Travel should therefore usually signal that the next relevant fact is irreducibly situated: tacit human memory, a person outside Recall, a building, an original object, material provenance, or context that was never recorded. This provides geographical thriller propulsion without a planted clue hunt. Threadkeeper itself does not require a contrived physical proof-object; Pieter's recognition and memory are already meaningful provenance.
+
+Craft test: **if three consecutive chapters could happen with Pieter and Moth sitting in the same room, something is probably wrong.**
+
+See `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`.
 
 ## Pressure system
 
