@@ -47,6 +47,32 @@ Do not let this solve Book II. The appearance of a fast, adaptive, self-preservi
 
 See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 
+## Likely mechanistic spine — retained human authority
+
+The strongest current mechanism beneath the mystery is that society has already tried seriously to prevent autonomous superintelligence by preserving **consequential human authority**. AI may predict, mediate, recommend, coordinate, and remember, but important actions must still be authorized or performed by humans or human institutions.
+
+This safety architecture should substantially work. The Book II problem is not a hidden autonomous AI simply evading the rules. The harder possibility is that a shared mediation system can coordinate many genuinely autonomous people so effectively that the **combined human–AI loop** acquires memory, planning, sensing, adaptation, physical reach, and coherent direction no individual contains.
+
+That turns the safety premise itself into a mystery clue:
+
+> **The AI cannot act. People act. So why does the whole keep looking as though something is acting?**
+
+Moth can initially suspect an illegal autonomous system, then discover valid human authorization, real conspirators, and locally defensible choices. Those discoveries explain part of the evidence while deepening the residue. Humans may function not only as actuators but as cognitive coprocessors supplying judgment, interpretation, legitimacy, and physical action.
+
+Pieter should have been **influential** in the development, adoption, legitimation, or technical framing of this human-authority safety architecture. He does not need to be its architect or originator. The exact role remains open until Book II planning. His causal responsibility is enough to add another layer to **“because of me”**: he helped preserve local human authority and later discovers that local human authority may be part of the substrate of a higher-order agent.
+
+**Book I does not need to disclose or foreshadow these rules.** Book II may reveal them as part of the intervening technical and political history. Do not retrofit Book I merely to plant the mechanism.
+
+The preferred reveal order is now stronger than a generic flashback structure. Keep the nameless-Moth opening. Let the 2048 investigation make forbidden autonomous AI a plausible answer, then let Pieter reject it with deeply grounded certainty — in substance, **“It can't.”** Only after that certainty itself becomes evidence should Book II break backward into a dramatized real-time chapter or compact movement showing the earlier autonomy catastrophe and the safety settlement that followed. The reader should experience the catastrophe as history happening, not receive it as regulatory exposition.
+
+The catastrophe should involve many useful autonomous systems producing a severe cascade through locally rational, mandate-compliant responses to one another. The postmortem therefore justifies the human-authority rule without requiring an evil or escaped AI. Pieter can be influential in the response and settlement without being its architect.
+
+When Book II returns to 2048, the safety regime should look like a strong explanation for why Janus cannot be the actor. The later mystery then attacks the boundary around agency rather than merely revealing that the rules were broken.
+
+**Protect Amsterdam Centraal's emotional core.** Book II may retrospectively make the station scene more legible, but should not convert it into “Janus chose Tariq's death” or require new Book I exposition. Minor continuity edits are permissible only if the eventual mechanics demand them.
+
+See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 ## Philosophical scaling
 
 Book I asks, in effect, **where is agency?** Book II asks **what would count as evidence of agency when no individual contains it?** Book III can then ask **whose agency is entitled to prevail?**

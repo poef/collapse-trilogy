@@ -28,6 +28,32 @@ Moth should encounter the phenomenon in stages:
 
 Earlier explanations remain partially true. The mystery deepens by discovering the limit of each explanation rather than replacing every answer with a trick.
 
+## Likely safety spine beneath the mystery
+
+A strong current mechanism is that the future has deliberately constrained consequential autonomous AI. AI may model, forecast, mediate, recommend, and coordinate, but important actions remain human-authorized or human-performed.
+
+The rules should substantially work. This gives Moth a powerful early hypothesis to test: perhaps the uncanny coordination proves that somebody has built an illegal autonomous system. Instead, audit trails and witnesses repeatedly show real human decisions. Some of those humans are conspirators. Many are not. Their choices can remain locally sensible and genuinely voluntary.
+
+The mystery residue is therefore compositional: the **human–AI loop** may possess capabilities no participant contains even though every important local action satisfies the human-authority rule.
+
+This strengthens rather than replaces the existing answer:
+
+> **The conspiracy is real, but it is not in control.**
+
+Pieter was influential in shaping or legitimizing this safety boundary but need not have invented it. Book II can reveal that history when it becomes evidence; Book I does not need to foreshadow it.
+
+### Certainty before explanation
+
+Do not begin Book II with the historical disaster that produced the safety boundary. Preserve the Moth-first opening and let the reader first encounter the rule as part of the mystery. A useful hinge is Pieter's refusal to accept forbidden autonomous AI as the explanation: **“It can't.”** The line or its equivalent should carry more certainty than the reader initially understands.
+
+Only after that certainty matters should the novel move backward into a full real-time historical chapter or short movement. Show a pre-2048 cascade in which multiple autonomous systems, acting within legitimate mandates and reacting to one another at machine speed, produce severe harm. No single rogue system needs to exist; the catastrophe is compelling precisely because local correctness composes into global disaster.
+
+Pieter's later influence on the human-authority settlement can be shown in or after this material, but he is one consequential participant among many. Returning to the 2048 mystery, the settlement should temporarily resolve the easy suspicion: the relevant machines really are constrained. The new residue is why the compliant whole still behaves as though it possesses agency.
+
+Do not let this historical reveal steal the emotional or causal meaning of Amsterdam Centraal. On reread, Amsterdam may become evidence that the safety architecture's human actuators are functioning exactly as designed, but the station tragedy must remain an emergent aggregate outcome rather than a retrospective direct command from Janus.
+
+See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 ## Early Janus social form
 
 Early Janus may be loosely modeled on the social form of Anonymous without naming the influence: porous membership, reusable collective identity, contradictory factions, uncertain provenance, recurring stylistic markers, and actions that can be claimed or disclaimed without a stable hierarchy. This is a soft design influence, not a hard rule.

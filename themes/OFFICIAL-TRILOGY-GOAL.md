@@ -16,6 +16,10 @@ The harder possibility is that **humanity plus the shared semantic layer becomes
 
 No component has to contain the whole agent. No machine has to wake up and announce itself. The apparent agency can arise from the combined loop of humans, institutions, shared representations, memory, mediation, infrastructure, and increasingly fast feedback.
 
+A strong current route into this future is that society explicitly **prevents autonomous AI authority**. Important actions remain human-authorized or human-performed. This should not be a sham precaution: it can genuinely block the conventional scenario in which one machine system independently acquires sovereignty. The harder failure mode is compositional. Human autonomy itself can become part of the larger loop, supplying judgment, legitimacy, physical action, and institutional authority while the aggregate system develops capacities no participant contains.
+
+This mechanism is likely Book II's spine but remains provisional in exact implementation. See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 The future should remain recognizably contiguous with the present. Its steps should mostly be desirable or defensible on their own: better translation, better memory, better accessibility, better conflict resolution, better coordination, less friction, fewer catastrophic collective-action failures, and systems that understand individuals more accurately.
 
 The horror comes from where those improvements can lead together.

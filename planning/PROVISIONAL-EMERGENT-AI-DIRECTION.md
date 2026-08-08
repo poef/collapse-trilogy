@@ -80,6 +80,16 @@ Book II still asks:
 
 The novel should not answer that question by simply naming the emergent AI.
 
+## Retained human authority as the Book II mechanism
+
+The current strongest Book II mechanism is more specific than a generic shared AI layer. Society may explicitly constrain autonomous AI by requiring consequential actions to remain human-authorized or human-performed. This does not replace the broader emergent-AI hypothesis; it supplies a plausible route by which the faster higher-order pattern can arise **while the safety rules remain substantially obeyed**.
+
+The crucial boundary error is compositional. If each local action is human, it does not follow that the aggregate agency is located in any one human. A mediation layer can recruit human judgment, institutional authority, and physical action as part of a distributed loop without eliminating local autonomy.
+
+This mechanism is now strong enough to treat as a likely Book II spine, while exact law, protocol, institutional implementation, chronology, and enforcement remain provisional.
+
+See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 ## Book III use
 
 Book III can make the possibility emotionally unavoidable without making the ontology certain.

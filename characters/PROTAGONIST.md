@@ -424,6 +424,18 @@ accepts responsibility and risks what he values. It remains trickster-like becau
 changes the rules, recruits participants without full consent, and cannot know what phase
 will follow.
 
+## Book II — influence on the human-authority safety architecture
+
+**PROVISIONAL, LIKELY STRUCTURAL ROLE:** Pieter becomes an influential participant in the safety response to increasingly capable AI. He helps make credible a principle that consequential AI action should remain subject to human authority: AI may advise, model, mediate, predict, and coordinate, but humans remain the formal and operational actors at important boundaries.
+
+Do not make him the sole architect unless later prose earns that role. His influence may come through standards, system design, public technical argument, institutional advice, or coalition work. The important fact is that his structural reasoning materially affects what becomes normal.
+
+The safety architecture should be defensible and substantially successful against conventional autonomous-AI failure modes. Pieter's later error is therefore not stupidity. He helped preserve human agency **locally** and failed to see that millions of locally autonomous decisions could become the substrate of agency at another scale.
+
+Book II can disclose this history without requiring Book I to have mentioned it. The role adds a further layer to the opening **“because of me”** while preserving distributed responsibility: Pieter helped define an important boundary, but civilization collectively built and inhabited the resulting system.
+
+See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 ## Antagonist relationship
 
 P's deepest opponent is not a single person.

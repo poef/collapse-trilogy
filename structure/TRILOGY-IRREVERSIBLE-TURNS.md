@@ -279,6 +279,24 @@ Ambiguous forecasts matter.
 
 The hard residue survives methodological scrutiny.
 
+### The machine is constrained by design
+
+A crucial part of the Book II investigation is that the surrounding civilization has already tried to prevent the obvious autonomous-AI catastrophe. Consequential AI authority is constrained; real human authorization remains present at important boundaries.
+
+Moth's investigation should therefore repeatedly find evidence that the rules were followed. This weakens the easy answer that a secret autonomous system simply seized control. The harder possibility is that the mediation/forecasting system can coordinate human decision-makers so that the **combined loop** behaves coherently without any one component containing the whole agent.
+
+Pieter was influential in shaping or legitimizing this safety architecture, though not necessarily its architect. Book II may reveal that history when it becomes causally useful; Book I need not plant it in advance.
+
+### The reader learns why only after Pieter is certain
+
+Keep this history out of the Book II opening. The Moth-led mystery should first make forbidden autonomous AI a plausible answer. Pieter then rejects that answer with a confidence whose source has not yet been shown. When the investigation forces the issue, break into a dramatized historical chapter or compact movement showing the earlier autonomy catastrophe: useful systems, legitimate mandates, machine-speed interaction, severe aggregate harm, and no necessary rogue actor.
+
+The resulting settlement should genuinely constrain consequential machine autonomy. Returning to the present, that fact narrows the mystery rather than solving it. The question becomes how a compliant human-authorized network can still display coherent higher-order behaviour.
+
+This later reveal may deepen Amsterdam Centraal retrospectively but must not rewrite its emotional core or turn it into a direct Janus execution.
+
+See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
 ### What becomes irreversible
 
 The reader can no longer dismiss everything as conspiracy.

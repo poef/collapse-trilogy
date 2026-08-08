@@ -1,3 +1,18 @@
+## 2026-08-08 — Book II retained-human-authority spine
+
+### Added
+
+- `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`: records the likely Book II mechanism in which serious restrictions on consequential autonomous AI preserve local human authority while enabling a distributed human–AI loop to acquire higher-order agency.
+
+### Changed
+
+- Made the anti-autonomy safety architecture a very likely Book II spine while keeping exact law, standards, institutions, protocols, dates, and enforcement provisional.
+- Pieter is influential in shaping or legitimizing the safety architecture but is not required to be its architect or originator, adding a further layer to **“because of me”** without concentrating responsibility in him.
+- Explicitly removed any requirement to retrofit or foreshadow the mechanism in Book I; Book II may disclose it as intervening history.
+- Strengthened the mystery path from suspected forbidden autonomy → valid human authorization → real conspiracy → distributed-agency residue.
+- Preserved Gdańsk as a real political victory and epistemic defeat; its exact relation to the safety architecture remains open for the clue ledger.
+- Updated Book II structure, prophecy-conspiracy design, trilogy irreversible turns, Pieter's provisional role, emergent-AI planning, trilogy goal, status, context, decisions, and project index. Book I manuscript prose remains unchanged.
+
 ## 2026-08-08 — Artistic method, AI experiment, and book as intervention
 
 
@@ -746,5 +761,18 @@ Book I manuscript prose remains unchanged.
 - Reinforced Book III's explicit trolley-problem debate while preserving moral non-neutrality and authorial restraint.
 - Added a wisdom-over-cleverness pass to the revision checklist and required-read workflow.
 - Updated context, status, decisions, and project index so future AI collaboration encounters these guardrails before new crystallization.
+
+Book I manuscript prose remains unchanged.
+
+## 2026-08-08 — Book II autonomy-catastrophe reveal order
+
+### Changed
+
+- Preserved the nameless-Moth opening rather than moving Book II's historical AI catastrophe to the front.
+- Established the preferred reveal sequence: forbidden autonomous AI becomes a plausible mystery answer; Pieter rejects it with deeply grounded “it can't” certainty; only later does the novel dramatize the earlier catastrophe and safety settlement in real time.
+- Defined the catastrophe's current functional shape as a severe cascade produced by useful autonomous systems making locally rational, mandate-compliant decisions at machine speed, without requiring a rogue superintelligence.
+- Clarified that the resulting human-authority safety architecture genuinely solves the conventional autonomy problem before its compositional blind spot becomes visible.
+- Kept Pieter influential in the settlement but not necessarily its architect.
+- Protected Amsterdam Centraal's emotional core and reaffirmed that Book I needs no new anti-autonomy exposition. Minor later continuity changes remain permissible only if the eventual mechanics require them.
 
 Book I manuscript prose remains unchanged.

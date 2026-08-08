@@ -14,6 +14,14 @@ Record decisions that materially affect the story. Preserve old entries when rev
 
 ---
 
+### 2026-08-08 — Book II likely spine: retained human authority creates distributed agency
+
+**Status:** PROVISIONAL — VERY LIKELY BOOK II SPINE
+**Decision:** Book II should provisionally build its agency mystery around a serious safety architecture that prevents consequential autonomous AI action by retaining human authorization and action at important boundaries. The architecture substantially works against the obvious autonomous-superintelligence scenario. The harder failure mode is compositional: shared AI mediation coordinates many genuinely autonomous humans and institutions so that the combined loop can exhibit memory, planning, adaptation, physical reach, and coherent direction no individual contains. Pieter is influential in creating, legitimizing, or technically shaping this safety architecture, but need not be its architect or originator. Book I does not need to mention or foreshadow the rule; Book II may disclose it as later history.
+
+**Reason:** This supplies a concrete mechanism for Book II's question **who is acting when no individual contains the agency?**, strengthens the conspiracy mystery by allowing valid human authorization and a real conspiracy to coexist with unexplained aggregate coherence, gives Pieter a causal role in the trilogy's progression, deepens **“because of me”** without assigning him sole responsibility, and creates a clean route into Book III's higher-order Humanity. The safety response becomes tragic because it can be intelligent, defensible, and successful on its own terms while drawing the relevant agency boundary at the wrong scale.
+
+**Consequences:** Do not solve the plot with a secret illegal autonomous AI or generic mind control. Preserve real local human autonomy and locally sensible choices. Moth may initially suspect forbidden autonomy and then find that the rules are being followed. Keep the exact legislation, protocols, standards, institutions, dates, enforcement, Pieter role, and relation to Gdańsk open until the Book II short prose and clue ledger earn them. Gdańsk may block an apparent formal concentration of authority while leaving the deeper distributed topology intact. See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
 
 ### 2026-08-07 — Crossover ambition and Book III reader residue
 
@@ -1260,3 +1268,13 @@ See `themes/OFFICIAL-TRILOGY-GOAL.md`.
 **Trolley consequence:** Book III may explicitly invoke the trolley problem while debating Ananke. It articulates that action, refusal, delay, and abstention all participate in causation, but neither Pieter nor the authors may use the analogy to certify a morally correct intervention.
 
 **Reason:** The trilogy is vulnerable to becoming overdesigned. Recurring motifs and explicit philosophy are useful only when they deepen lived consequence. Wisdom is allowed to be less symmetrical, less technically clever, and more unresolved. See `drafting/WISDOM-OVER-CLEVERNESS.md`, `cosmology/BABEL.md`, and `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
+### 2026-08-08 — Reveal the autonomy catastrophe after Pieter's certainty
+
+**Decision:** Preserve the nameless-Moth opening for Book II. Do not open with the historical catastrophe that produced the retained-human-authority AI-safety settlement. Let forbidden autonomous AI become a plausible explanation inside the 2048 mystery, then let Pieter reject it with unusually grounded certainty — in substance, “It can't.” Only when the provenance of that certainty becomes causally important should Book II break backward into a dramatized real-time chapter or compact movement showing the earlier catastrophe and the settlement that followed.
+
+The catastrophe should arise from multiple useful autonomous systems making locally defensible, mandate-compliant decisions and reacting to one another at machine speed until they produce severe aggregate harm. It should not require an evil or escaped superintelligence. Society therefore learns a reasonable lesson and builds a safety architecture that substantially works: consequential authority remains human. Pieter is influential in shaping, legitimizing, or implementing that response, but need not be its architect.
+
+**Consequences:** Returning to 2048, the safety architecture should temporarily strengthen Pieter's “it can't” answer before the mystery exposes its compositional blind spot: local human authority can itself become part of a distributed higher-order agent. Protect Amsterdam Centraal's existing emotional core. Book II may make the scene more legible on reread, and the impossible authorization trace may eventually receive minor mechanical refinement, but Book I requires no new exposition and Amsterdam must never collapse into “Janus directly chose Tariq's death.”
+
+**Reason:** This preserves Book II as a mystery, earns the absence of conventional autonomous AI in the future world, gives Pieter's certainty emotional and historical provenance, and makes the safety solution genuinely good at the problem it was designed to solve before revealing that the relevant boundary around agency was incomplete.

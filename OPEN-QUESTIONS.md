@@ -792,3 +792,16 @@ Do not settle these before the hostile review unless the review itself requires 
 - How long can Book II preserve the future Moth's nameless viewpoint without becoming coy?
 - Which Dutch station locations are essential enough to justify the emerging station motif, and which should move elsewhere to avoid visible patterning?
 - Does the early Pieter/Renske intimacy candidate earn a place in the eventual Book I plan, and if so where?
+
+## Book II autonomy catastrophe and safety settlement — 2026-08-08
+
+- What concrete domain or interlocking domains produce the autonomy catastrophe: finance, logistics, power, communications, transport, infrastructure security, or another combination?
+- What initial shock is survivable in isolation but becomes catastrophic because each autonomous system's rational defensive response becomes another system's emergency signal?
+- How much human harm is required to make the later settlement politically durable without turning the event into the defining apocalypse of the century?
+- What exact evidence in the postmortem demonstrates that the important systems remained substantially within mandate?
+- Which part of the response makes Pieter influential without making him the sole architect of the settlement?
+- What technical/legal principle operationalizes consequential human authority without reducing humans to ceremonial approval buttons?
+- What later mediation improvements remove enough human latency that the compliant network recovers superhuman coordination while preserving local autonomy?
+- At what point in Moth's investigation does Pieter say, in substance, “It can't,” and what evidence finally earns the backward historical chapter?
+- How much of the post-catastrophe standards/political response belongs inside the real-time historical section versus later investigation?
+- Does Amsterdam's impossible authorization trace ultimately terminate in a valid human authority path whose global causal origin is inexplicable, and if so what minimal Book I continuity edit would be needed?

@@ -114,7 +114,7 @@ The trilogy also now has an explicit reread ambition: Book II should provide eno
 2. Keep the known Book I continuity debts logged but untouched until the planned full-book pass.
 3. Preserve the Movement IV confrontation and Amsterdam's event-before-explanation form unless substantive reader feedback identifies a failure.
 4. After the feedback round, perform one coordinated Book I continuity/ordering pass rather than local repairs.
-5. Then design Book II around Moth's forecast mystery: first impossible forecast, competing hypotheses, machine reveal, conspiracy reveal, hard residue, Pieter's later entry, clue ledger, and Gdańsk false victory; fit the 2006 folder, Prague, ledger, Janus history, and any Amsterdam material only where the mystery requires them.
+5. Then design Book II around Moth's forecast mystery and the likely retained-human-authority safety spine: first impossible forecast, suspicion of forbidden autonomy, valid human authorization, competing hypotheses, machine reveal, conspiracy reveal, hard distributed-agency residue, Pieter's later entry and prior influence on the safety architecture, clue ledger, and Gdańsk false victory; fit the 2006 folder, Prague, ledger, Janus history, and any Amsterdam material only where the mystery requires them.
 6. Defer final interface rendering and trilogy-wide kintsugi repair until the appropriate firing points.
 
 ## Accepted test-reading conclusions
@@ -230,6 +230,8 @@ The three book-specific questions remain primary. The overarching trilogy questi
 ## 2026-08-08 provisional emergent-AI direction
 
 - In Books II and III, test in prose whether shared AI mediation can make an older form of higher-order emergent behaviour **fast enough to be felt at human scale**.
+- The strongest current Book II mechanism is a retained-human-authority safety architecture: consequential AI autonomy is deliberately constrained, yet the combined human–AI loop may become the higher-order agent. Treat this as a very likely Book II spine while keeping implementation details provisional.
+- Pieter is influential in shaping or legitimizing that safety architecture, but need not be its architect. Book I requires no new foreshadowing; Book II can disclose the history when the mystery needs it.
 - Religions, institutions, states, markets, and other durable structures remain possible slow precedents, not proof of literal emergent gods.
 - AI is provisionally an accelerant / nervous-system analogy, not the final explanation.
 - The resulting presence may feel godlike because it can remember, coordinate, adapt, and preserve itself while no individual can meaningfully address or influence the whole.
@@ -260,7 +262,7 @@ See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 **This section supersedes older next-work lists where they conflict.**
 
 1. Read and critique `test/book-ii-compressed-prototype-v2.md` as a reader.
-2. Iterate Book II in compressed prose until Moth, the mystery, the agency question, and the ending work as a short novel without needing additional architectural machinery.
+2. Iterate Book II in compressed prose using the retained-human-authority mechanism as the likely spine until Moth, the mystery, the agency question, and the ending work as a short novel; keep exact safety-law/standards implementation open and resist adding unrelated machinery.
 3. Immediately write and iterate a compressed Book III around `themes/OFFICIAL-TRILOGY-GOAL.md`, pruning everything that does not strengthen the simplest dramatic form.
 4. Only after both short versions have acceptable structure and progression should either book be expanded.
 5. New attractive but nonessential concepts go to `notes/NEXT-BOOK.md`.
@@ -285,3 +287,14 @@ See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
 - Babel is a current cross-book motif, but exact execution remains prose-first. Preferred progression: **Book I ordinary programming-language analogy → Book II cultural/artistic resonance → Book III explicit ethical Babel metaphor**. This is not a clue chain and should not be mechanically symmetrical.
 - Book III may explicitly discuss the trolley problem around Ananke. It removes the fantasy of morally neutral abstention but does not supply the correct track. Pieter and the authors remain morally non-privileged.
 - Read the wisdom guardrail alongside the red-team findings before crystallizing new motifs, mythic structure, Ananke mechanics, or Book III explanation.
+
+## 2026-08-08 Book II autonomy-catastrophe reveal order
+
+- Keep the nameless-Moth opening; do **not** start Book II by explaining the anti-autonomy settlement.
+- Let the 2048 investigation make forbidden autonomous AI a plausible answer, then give Pieter a deeply grounded **“It can't”** position before revealing why he trusts the boundary.
+- Later, use a full real-time historical chapter or compact movement to dramatize the catastrophe that made consequential autonomous AI politically and technically unacceptable.
+- Current catastrophe shape: multiple useful, mandate-compliant autonomous systems react to one another at machine speed and compose into severe harm; no rogue superintelligence is required.
+- Pieter is influential in the response/safety settlement, not necessarily its architect.
+- The settlement genuinely works against conventional autonomous machine authority; Book II's residue is the higher-order agency of the compliant human–AI loop.
+- Treat Amsterdam Centraal's emotional core as protected. No Book I exposition is required; later continuity edits should be minor and only if mechanics demand them.
+- The exact catastrophe domain, date, casualty scale, jurisdictional response, and Pieter's specific role remain open.
