@@ -244,7 +244,7 @@ If making it wiser makes it technologically less ingenious, that is a feature ra
 
 The review strengthened rather than weakened the existing prohibition.
 
-Never turn the novels' pressure into an explicit answer that every act has consequences, that inaction is also consequential, and therefore responsibility is inescapable. The story may repeatedly put characters where no clean action exists. It must not solve the trolley problem for the reader.
+Never turn the novels' pressure into an authoritatively correct answer that every act has consequences, that inaction is also consequential, and therefore responsibility is inescapable. The story may repeatedly put characters where no clean action exists, and Book III characters may explicitly call the dilemma trolley-like. The work itself must not solve it for the reader.
 
 ## Robust elements after Pass One
 

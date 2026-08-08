@@ -41,6 +41,14 @@ The governing distinction is:
 
 > Pieter can complete the spell, but he cannot complete its outcome.
 
+## No neutral outside position
+
+By the time Pieter considers the book-as-spell or Ananke, he may explicitly recognize the problem as trolley-like: every available action preserves, closes, or creates different futures, including refusal to intervene.
+
+This does not make intervention morally correct. It removes only the fantasy that abstention confers innocence. The book may stage direct argument about this point, but neither Pieter nor the authors become the moral referee. The final act must remain defensible and condemnable.
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
 ## Moral ambiguity
 
 The protagonist uses readers without informed consent in order to preserve their right not to be absorbed without consent.

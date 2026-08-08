@@ -121,6 +121,14 @@ It can also preserve:
 
 The trilogy must not solve this tradeoff. It should leave open whether plurality is more humane, merely differently dangerous, or something humanity might knowingly choose to surrender.
 
+## Moral non-neutrality at the final choice
+
+The Babel intervention does not become ethically clean merely because it is weaker than a sovereign counter-spell. Pieter cannot occupy a neutral position outside the future he is trying to influence. Acting, refusing, delaying, preserving, and destroying all leave different trajectories in place.
+
+Book III may make this trolley-like structure explicit in dialogue and argument. It must not use the analogy to certify Pieter's final decision. The authors possess no privileged moral answer either. The ending should remain seriously open to the judgment that Pieter acted wisely, acted paternalistically, chose the least bad option, repeated his characteristic mistake, or intervened against a danger that was never inevitable.
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
 ## What the ending must not certify
 
 The ending must leave unresolved:

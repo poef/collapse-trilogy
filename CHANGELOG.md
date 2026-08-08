@@ -1,5 +1,22 @@
 ## 2026-08-08 — Artistic method, AI experiment, and book as intervention
 
+
+## 2026-08-08 — Moral non-neutrality and authorial restraint
+
+### Added
+
+- `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`: current ethical guardrail for Ananke, the trolley problem, and the absence of privileged authorial moral standing.
+
+### Changed
+
+- Clarified the earlier trolley-problem prohibition: Book III characters may explicitly name and debate the dilemma; what remains prohibited is converting it into the trilogy's authoritative moral answer.
+- Recorded that Pieter may act with acknowledged moral contamination while remaining plausibly wrong.
+- Added a moral-authority pass to workflow and revision checks, including the requirement that serious readers remain free to defend or condemn the final intervention.
+- Extended the same restraint to any afterword or AI-generated interpretation: neither may become a hidden moral referee.
+
+Book I manuscript prose remains unchanged.
+
+
 ### Added
 
 - `notes/NEXT-BOOK.md`: explicit parking lot for attractive ideas that should not become additional *Collapse* machinery.

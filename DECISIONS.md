@@ -1126,7 +1126,7 @@ before considering removal.
 
 **Decision:** Adopt `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current dependency map before detailed book planning. Keep the future Moth nameless until she acquires that pseudonym. Let Book II begin with and remain substantially hers, widening to Pieter and other viewpoints only when causally needed. Model early Janus loosely on an Anonymous-like collective identity without naming the influence. Retain JASON as a possible distinct human apparatus only if that distinction earns narrative value. Replace the default sealed-prophecy proof at Gdańsk with operationally motivated forecast fragments, commitments, instructions, contingencies, and provenance preserved by Moth. Require Books II and III to find formal metaphors distinct from Book I's movements. In Book III, show Pieter earning operational noospheric competence and allow short-story/research-artifact interruptions. Let Janus believe in inevitability and Pieter fear it may be true, but never certify inevitability or the success of Pieter's alternative.
 
-**Hard authorial prohibition:** do not explain as a conclusion that every act or refusal has consequences and that responsibility is therefore inescapable. Let choices and outcomes create that pressure without solving the trolley problem for the reader.
+**Hard authorial prohibition:** do not explain as the trilogy's authoritative conclusion that every act or refusal has consequences and that responsibility is therefore inescapable. Book III characters may explicitly debate or name the trolley-like structure around Ananke; neither they nor the authors may convert that debate into the correct moral answer.
 
 
 ### 2026-08-07 — Book II opens with evidence before context
@@ -1240,3 +1240,12 @@ See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 - If the tests fail, revise the story rather than simply explaining the intended message more explicitly.
 
 See `themes/OFFICIAL-TRILOGY-GOAL.md`.
+
+
+## Moral non-neutrality and no authorial moral privilege — 8 August 2026
+
+**Status:** CURRENT ETHICAL / AUTHORIAL GUARDRAIL
+
+**Decision:** Book III may explicitly articulate the trolley-like structure surrounding Ananke: intervention, refusal, delay, and inaction can all alter the future, so Pieter cannot obtain innocence merely by abstaining. This does not certify intervention as correct. Pieter may act with acknowledged moral contamination, uncertainty, and no mandate from future humanity. The authors possess no more privileged moral standing than Pieter; constructing the dilemma, publishing the work, or choosing the final action does not make any interpretation morally authoritative.
+
+**Consequences:** Preserve serious reader freedom to defend or condemn Pieter's final choice. No narrator, afterword, author statement, or AI-generated interpretation may function as a hidden moral referee. Ananke, if retained, should be limited, fallible, voluntarily propagated, and capable of failure. Update earlier 'do not explain the trolley problem' language to distinguish explicit character debate from prohibited authorial resolution. See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.

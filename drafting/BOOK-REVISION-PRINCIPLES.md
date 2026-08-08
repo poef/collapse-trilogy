@@ -213,4 +213,4 @@ After the full trilogy:
 
 ## Responsibility trap — authorial prohibition
 
-Do not add explanatory prose stating that every action has consequences, that inaction is itself a choice, or that responsibility is therefore inescapable. The trilogy may make that pressure felt through events, but it must not solve or summarize the trolley problem for the reader.
+Do not add explanatory prose that presents 'every action has consequences' or 'inaction is itself a choice' as the trilogy's final moral rule. Characters may explicitly discuss the trolley-like structure when dramatically appropriate. The trilogy may make that pressure felt and argued over, but it must not solve the trolley problem for the reader.

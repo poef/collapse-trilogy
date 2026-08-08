@@ -772,15 +772,15 @@ The metaphor should help organize the reading experience without becoming anothe
 
 # AUTHORIAL PROHIBITION — RESPONSIBILITY
 
-**Do not explain the responsibility trap.**
+**Do not solve the responsibility trap.**
 
-Never have the novel, narrator or a privileged character state as the trilogy's answer that every action has consequences, that refusal or inaction is itself consequential, or that responsibility therefore cannot be escaped.
+Never have the novel, narrator, privileged character, or authorial afterword state as the trilogy's correct answer that every action has consequences, that refusal or inaction is itself consequential, or that responsibility therefore cannot be escaped.
 
-The story may repeatedly place characters where acting, refusing, waiting, destroying, preserving or abstaining all alter the available future.
+The story may repeatedly place characters where acting, refusing, waiting, destroying, preserving or abstaining all alter the available future. Book III characters may explicitly identify or debate the trolley-like structure around Ananke when the drama earns it.
 
-The prose may make the pressure inescapable.
+The prose and argument may make the pressure inescapable.
 
-Nobody gets to solve it for the reader.
+Nobody gets to turn it into the correct verdict for the reader.
 
 Treat it like the trolley problem: the point is not to discover the clean correct answer.
 

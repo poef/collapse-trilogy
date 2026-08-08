@@ -279,7 +279,7 @@ Leave some conceptual territory unused. The author may wish to write other books
 
 ## Authorial prohibition — do not solve the responsibility trap
 
-The trilogy must never explain as its answer that every action has consequences, that not acting is itself consequential, or that responsibility is therefore inescapable. The plots may make this impossible to ignore, but the narrator and characters must not resolve it into doctrine. Treat the pressure like the trolley problem: no clean answer is owed.
+The trilogy must never explain as its answer that every action has consequences, that not acting is itself consequential, or that responsibility is therefore inescapable. Characters may explicitly identify or debate the trolley-like structure when the story earns it, especially around Ananke; what they may not do is resolve it into authorial doctrine. No clean answer is owed.
 
 ### Review question
 

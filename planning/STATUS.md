@@ -192,10 +192,10 @@ Current refinements include:
 - distinct formal metaphors required for Books II and III;
 - Book III short-story/research-artifact interruptions as an option;
 - Janus inevitability as doctrine/hypothesis, Pieter's later fear that it may be true, and only a possible alternative;
-- Pieter's earned progression from noospheric sensitivity to repeatable and intentional use, culminating in the book-as-spell;
-- a hard authorial prohibition against explaining the responsibility trap.
+- Pieter may develop increasing practical sensitivity to anomalous/noospheric-looking effects, but magic must remain unproven, non-glamorous, context-dependent, and never become a reliable alternate technology;
+- a hard authorial prohibition against turning the responsibility trap into the trilogy's correct moral answer; explicit Book III debate of its trolley-like structure is allowed.
 
-Next planning step after this architecture is accepted: detailed Book I plan, then Book II, then Book III, with each plan checked against the irreversible turns and reread dependencies.
+Current development proceeds prose-first: iterate the compressed Book II until its dramatic structure works, then do the same for Book III, and expand only after both short versions survive review. New architectural cleverness goes to `notes/NEXT-BOOK.md` unless the present story truly requires it.
 
 
 ## Pre-red-team checkpoint — 7 August 2026
@@ -266,3 +266,14 @@ See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 5. New attractive but nonessential concepts go to `notes/NEXT-BOOK.md`.
 6. Keep the noosphere private: it may enforce internal consistency but must never become the novel's certified solution.
 7. Use the red-team and official-goal tests against prose versions rather than treating planning documents as proof of success.
+
+
+## Moral non-neutrality / authorial restraint — 8 August 2026
+
+- Book III may explicitly discuss the trolley-like structure of Ananke: acting and abstaining both leave consequences, so there is no morally neutral outside position.
+- This is not the trilogy's answer. Pieter may choose and still be wrong. The authors have no privileged moral standing from constructing the dilemma.
+- Preserve serious reader freedom to defend or condemn the final intervention. No narrator, afterword, or AI interpretation becomes the hidden correct verdict.
+- Ananke, if retained, must remain morally contaminated, limited, fallible, and capable of failure.
+- Re-run the moral-authority pass after each substantial Book III version and before finalizing any afterword.
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.

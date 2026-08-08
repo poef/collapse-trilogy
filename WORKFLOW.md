@@ -256,3 +256,19 @@ During development ask:
 - Are the costs of plurality still visible?
 
 After a substantial complete version, run the blind AI theme test and open-ended human dread test described in `themes/OFFICIAL-TRILOGY-GOAL.md`. Record the result as evidence, just as with the hostile-review gate.
+
+
+## 10. Moral-authority check
+
+Before finalizing a substantial Book III version, the book-as-spell, Ananke, or the afterword, reread `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
+Explicit trolley-problem discussion is allowed when it makes the characters' dilemma more concrete. What is prohibited is authorial resolution. Test that:
+
+- action and inaction both have consequences without being declared morally equivalent;
+- Pieter can act without becoming correct by narrative fiat;
+- serious readers can defend or condemn the final intervention;
+- no narrator, afterword, or AI-generated summary functions as the hidden moral referee;
+- Ananke retains limits, moral contamination, and real failure modes;
+- responsibility remains while sovereignty is relinquished.
+
+If the prose fails this check, redistribute arguments and consequences through character and story. Do not repair it by adding a concluding moral explanation.

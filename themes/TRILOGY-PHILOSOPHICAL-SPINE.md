@@ -107,11 +107,11 @@ The trilogy succeeds philosophically if words such as **agency**, **individual**
 
 ## Authorial prohibition: do not solve responsibility
 
-Never let the narrator, the novel, or a privileged character explain as the trilogy's conclusion that every action has consequences, that refusal or inaction is itself consequential, or that responsibility therefore cannot be escaped.
+Never let the narrator, the novel, a privileged character, or the authors explain as the trilogy's correct conclusion that every action has consequences, that refusal or inaction is itself consequential, or that responsibility therefore cannot be escaped.
 
-The books may repeatedly place characters in situations where acting, refusing, waiting, preserving, destroying or abstaining all alter the future. The reader should feel that pressure in the prose and outcomes. Nobody gets to solve the trolley problem for them.
+The books may repeatedly place characters in situations where acting, refusing, waiting, preserving, destroying or abstaining all alter the future. In Book III, characters may explicitly debate this trolley-like structure when deciding whether to intervene. The reader should feel the pressure in the prose, argument, and outcomes. Nobody gets to solve the trolley problem for them.
 
-This is a hard restraint. The trilogy investigates responsibility; it does not provide a clean rule for escaping or assigning it.
+This is a hard restraint. The trilogy investigates responsibility; it does not provide a clean rule for escaping or assigning it, and constructing the dilemma grants the authors no privileged moral standing.
 
 ## Relationship to existing themes
 

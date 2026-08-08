@@ -110,7 +110,7 @@ See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
 ## Authorial prohibition — responsibility
 
-Do not state or explain as the trilogy's conclusion that every act has consequences, that inaction is itself consequential, or that responsibility therefore cannot be escaped. Let the plots make that pressure visible without resolving the trolley problem. No narrator or privileged character gets to provide the correct answer.
+Do not state or explain as the trilogy's conclusion that every act has consequences, that inaction is itself consequential, or that responsibility therefore cannot be escaped. Characters may explicitly debate the trolley-like structure when the story earns it, especially around Ananke. No narrator, privileged character, author, or afterword gets to provide the correct answer.
 
 ## Central emotional contradiction
 

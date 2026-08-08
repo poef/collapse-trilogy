@@ -145,6 +145,18 @@ For the real-world artistic gesture, and ideally for its fictional analogue, the
 
 The possibility of failure is not merely an implementation weakness. It may be an ethical requirement.
 
+## No privileged moral referee
+
+The project must not confuse the ability to construct a dilemma with authority to resolve it.
+
+Book III may explicitly articulate the trolley-like structure around Ananke: intervention changes the system, refusal leaves another trajectory in place, and no available move is morally uncontaminated. This can be discussed directly by characters. What the work must not do is elevate that observation into a final moral theorem or use it to prove that Pieter's choice is correct.
+
+Pieter may act because he accepts that there is no neutral outside position. He remains responsible for acting, and his reasons remain contestable. The authors occupy the same position at the level of the artifact: publishing *Collapse* is itself an intervention, but constructing the problem grants no special moral standing over readers or future interpretation.
+
+The trilogy should therefore permit serious disagreement about the final act. A reader may regard it as wisdom, paternalism, necessary risk, repetition of Pieter's flaw, or action based on a false model. The work should make those judgments richer, not settle them.
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
 ## Consequential participation without sovereignty
 
 This phrase now names both a fictional problem and an artistic method.

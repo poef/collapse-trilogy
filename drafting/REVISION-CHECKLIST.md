@@ -192,6 +192,20 @@ Apply `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` whenever a scene depends on p
 - How many endings use a resonant object or aphoristic clasp? Which could stop inside continuing life?
 - Has variation become artificial damage applied merely to disguise architecture?
 
+## Moral-authority pass
+
+Especially for Book III and the ending:
+
+- may characters name the trolley-like dilemma explicitly without turning it into doctrine?
+- do action, refusal, delay, and inaction all remain consequential without being declared morally equivalent?
+- does Pieter act for serious reasons while remaining plausibly wrong?
+- can an intelligent reader condemn Ananke without being contradicted by the narrative?
+- can another intelligent reader defend it without being rewarded as the uniquely correct reader?
+- has any narrator, afterword, AI summary, or authorial aside become a moral referee?
+- does the final intervention preserve responsibility, limitation, failure, and relinquished control?
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
 ## Verification schedule
 
 After the first complete version of each book:

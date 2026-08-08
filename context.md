@@ -59,15 +59,16 @@ For a new conversation or a broad project question, read these files in order:
 2. `planning/STATUS.md` — current phase, accepted corrections, and urgent next work.
 3. `ARTISTIC-METHOD-AND-INTERVENTION.md` — why the trilogy exists, why it is made through intensive AI collaboration, and why story itself may function as a non-sovereign intervention. Treat this as a core project compass.
 4. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
-5. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
-6. `CHANGELOG.md` — newest changes first.
-7. `CANON.md` — accepted story facts and constraints.
-8. `DECISIONS.md` — why major choices were made.
-9. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
-10. `PROJECT.md` — project vision, emotional engine, and literary ambition.
-11. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
-12. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
-13. The topic-specific files relevant to the task.
+5. `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md` — current ethical guardrail for Ananke, the trolley problem, and the rule that neither Pieter nor the authors possess a privileged moral answer.
+6. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+7. `CHANGELOG.md` — newest changes first.
+8. `CANON.md` — accepted story facts and constraints.
+9. `DECISIONS.md` — why major choices were made.
+10. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
+11. `PROJECT.md` — project vision, emotional engine, and literary ambition.
+12. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
+13. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
+14. The topic-specific files relevant to the task.
 
 For a narrow task, do not read the entire repository indiscriminately. Use `project-index.json`, headings, filenames, and search terms to locate the small set of authoritative files, then check them against `CANON.md`, `DECISIONS.md`, and `OPEN-QUESTIONS.md`.
 
@@ -117,6 +118,14 @@ Before substantial work on a new book, and again after a short version, major dr
 The trilogy grew from *The Appocalypse*'s concrete problem of useful AI mediation absorbing human agency. The novels deliberately scale that problem beyond the essay's comparatively tractable remedies. Their philosophical progression should work by **pulling the ladder of easy answers up behind them**: Book I removes the satisfactory chooser, Book II removes the satisfactory higher-order actor, and Book III removes the familiar tyranny/coercion answer while preserving the possibility that the higher-order system is genuinely useful and humane.
 
 Do not let later architecture replace this progression with a master cosmology. In particular, the private noosphere model exists only to provide internal consistency. If it becomes the solution offered by the novel, treat that as a bug.
+
+## Required moral-non-neutrality check
+
+`themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md` is a current ethical guardrail, especially for Book III, Ananke, the book-as-spell, and any afterword.
+
+Characters may explicitly identify the trolley-like structure of the problem: action, refusal, delay, and inaction can all change the future. The prohibition is not against naming the dilemma; it is against converting it into the novel's moral theorem. Pieter may choose. The authors may construct and publish the intervention. Neither thereby acquires privileged moral standing.
+
+When revising the ending, test whether intelligent readers can both defend and condemn Pieter's choice without either reading being invalidated by a narrator, afterword, or hidden authorial verdict. Preserve responsibility, moral contamination, and consequential participation without sovereignty.
 
 ## Required red-team development gate
 
