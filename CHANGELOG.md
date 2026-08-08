@@ -881,3 +881,4 @@ Book I manuscript prose remains unchanged.
 - Recorded a person living outside Recall as a strong candidate for showing 2048 through absence.
 - Kept Threadkeeper digital/personal rather than requiring a contrived physical provenance artifact.
 - Preserved Gdańsk as a genuine victory and the 2026 physical *Collapse* as the preferred impossible-artifact ending.
+- Added `planning/BOOK-II-TRUST-AND-EPISTEMIC-COMPRESSION.md` as a provisional philosophical rendering for full-length Book II: Recall relocates rather than eliminates trust, and Janus may steer authentic cognition through salience, timing, context and closure rather than falsifying memory.

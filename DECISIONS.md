@@ -1346,3 +1346,12 @@ Threadkeeper appears only through Janus ancestry. Pieter's memory and digital hi
 Book II also requires physical propulsion: mysterious people, opposition, travel, suspense, and situated evidence. Because 2048 collapses information distance, journeys should normally be motivated by people, places, objects, tacit memory, or material provenance that cannot be reduced to connected data. A person living outside Recall is a strong candidate because Recall becomes visible through its absence.
 
 Gdańsk remains a genuine victory with emotional breathing room. Post-victory residue stays irritating rather than dispositive. The preferred ending candidate remains discovery of a physically credible 2026 copy of *Collapse*, an impossible artifact that changes the category of the mystery and hands Book III the question “How can this book exist?” Do not explain the Book III bibliographic paradox.
+
+## 2026-08-08 — Preserve trust / epistemic-compression reading for full Book II
+
+**Status:** PROVISIONAL PHILOSOPHICAL RENDERING, NOT CANON.
+
+When full-length Book II drafting begins, revisit `planning/BOOK-II-TRUST-AND-EPISTEMIC-COMPRESSION.md`. The current useful model is that Recall cannot eliminate trust; it relocates trust into the memory/cognition substrate and may make that trust cheap enough to become unconscious. Janus may exploit the layer above authentic facts — salience, timing, context selection, closure and cognitive affordances — so that genuine memories and locally reasonable inferences compose into a steered worldview without requiring fake memories or a hacked archive. This parallels Amsterdam's locally valid actions composing into higher-order agency.
+
+Treat this as a possible rendering of Book II's fundamental philosophical problem, not as doctrine or required exposition. The full prose should earn, alter or reject it as necessary.
+

@@ -101,6 +101,8 @@ This gives Book II Dan-Brown-like geographical propulsion without requiring a pl
 
 Someone living outside Recall is a particularly strong candidate. Their absence can show how deeply Recall has altered ordinary life: context no longer arrives automatically, memory cannot be queried, misunderstandings remain unresolved, and trust must sometimes rest on one person's fallible recollection. Avoid making this person a designated Luddite; their value is both character and epistemic asymmetry.
 
+A deeper provisional philosophical reading of this contrast is now recorded in `planning/BOOK-II-TRUST-AND-EPISTEMIC-COMPRESSION.md`. Recall may not eliminate trust so much as relocate it into an increasingly invisible cognitive substrate. This creates a possible Janus-style vulnerability in which authentic evidence is not falsified but composed through salience, timing, context and closure. Revisit this when drafting the full-length novel; do not force the planning terminology into the prose.
+
 Threadkeeper does **not** need a special physical artifact merely to prove provenance. Pieter's recognition, memory, and surviving digital lineage are enough. The mystery is why he made the crucial choices, not whether the code was his.
 
 ### 7. Distributed agency becomes the better model
