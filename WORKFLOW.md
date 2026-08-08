@@ -186,6 +186,7 @@ Hostile review is now a required development stage, not an occasional cleanup ex
 Read:
 
 - `ARTISTIC-METHOD-AND-INTERVENTION.md`;
+- `drafting/WISDOM-OVER-CLEVERNESS.md`;
 - `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`;
 - `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`;
 - the most recent dated red-team result, currently `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
@@ -202,6 +203,8 @@ Give priority to the **individual philosophical question of the current book**. 
 For each book also identify which easy answers are removed, and in what order, until the book reaches a genuinely difficult residue.
 
 ### During planning and drafting
+
+Keep `drafting/WISDOM-OVER-CLEVERNESS.md` beside the current prose. Prefer the simplest dramatic form that lets a character live through the difficult truth; do not add callbacks, mythic architecture, or formal symmetry merely because they are available.
 
 Keep the latest red-team findings visible as a failure-mode checklist. In particular, watch for accumulated cleverness, puzzle-box structure, characters becoming thematic instruments, reliable/glamorous magic, expanding explanatory machinery, and mythology that overwhelms the human novel.
 

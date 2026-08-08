@@ -58,17 +58,18 @@ For a new conversation or a broad project question, read these files in order:
 1. `context.md` — operating context and navigation.
 2. `planning/STATUS.md` — current phase, accepted corrections, and urgent next work.
 3. `ARTISTIC-METHOD-AND-INTERVENTION.md` — why the trilogy exists, why it is made through intensive AI collaboration, and why story itself may function as a non-sovereign intervention. Treat this as a core project compass.
-4. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
-5. `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md` — current ethical guardrail for Ananke, the trolley problem, and the rule that neither Pieter nor the authors possess a privileged moral answer.
-6. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
-7. `CHANGELOG.md` — newest changes first.
-8. `CANON.md` — accepted story facts and constraints.
-9. `DECISIONS.md` — why major choices were made.
-10. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
-11. `PROJECT.md` — project vision, emotional engine, and literary ambition.
-12. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
-13. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
-14. The topic-specific files relevant to the task.
+4. `drafting/WISDOM-OVER-CLEVERNESS.md` — current craft guardrail: prefer lived truth and consequence over elegant architecture, closed loops, and visible design.
+5. `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md` — origin of the three book questions and the required “remove the easy answers” escalation. Re-read before and after substantial work on a new book.
+6. `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md` — current ethical guardrail for Ananke, the trolley problem, and the rule that neither Pieter nor the authors possess a privileged moral answer.
+7. `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` and the newest dated red-team result — required adversarial checkpoint before major book planning and after substantial new manuscript versions. The first completed result is `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+8. `CHANGELOG.md` — newest changes first.
+9. `CANON.md` — accepted story facts and constraints.
+10. `DECISIONS.md` — why major choices were made.
+11. `OPEN-QUESTIONS.md` — unresolved choices that must not be silently treated as settled.
+12. `PROJECT.md` — project vision, emotional engine, and literary ambition.
+13. `STYLE-GUIDE.md` — effects to preserve and failure modes to avoid.
+14. `WORKFLOW.md` and `planning/AI-COLLABORATION.md` — collaboration modes and maintenance rules.
+15. The topic-specific files relevant to the task.
 
 For a narrow task, do not read the entire repository indiscriminately. Use `project-index.json`, headings, filenames, and search terms to locate the small set of authoritative files, then check them against `CANON.md`, `DECISIONS.md`, and `OPEN-QUESTIONS.md`.
 
@@ -647,3 +648,13 @@ The late future should make plausible a near-universal shared semantic/mediation
 The final Babel/book intervention should not solve or disprove this attractor. Its mature aim is to preserve the **possibility of non-convergence** by keeping irreducible plurality, incompatible interpretations, and the possibility of fracture culturally alive. A plural future may contain multiple overlapping and shifting emergent entities and may be more conflictual, inefficient, and dangerous. Do not certify it as better.
 
 At the end of major versions, test this goal against the prose rather than the notes: use blind AI theme summaries and open-ended human reader questions about dread, plausibility, and the meaning of the ending. Failed tests are revision evidence, not an invitation to explain the thesis more directly.
+
+
+## Wisdom over cleverness / Babel / trolley guardrail — 8 August 2026
+
+**Status: CURRENT DRAFTING / REVISION GUARDRAIL.**
+
+- Prefer wisdom over cleverness: cleverness asks how a device can pay off; wisdom asks what truth a scene lets someone live through. Cleverness closes loops and advertises design; wisdom accepts unresolved consequence. See `drafting/WISDOM-OVER-CLEVERNESS.md`.
+- Carry Babel consciously across the trilogy without turning it into puzzle-box foreshadowing: Book I may use the plurality of programming languages as an ordinary analogy; Book II may encounter Babel through art/material culture with an independent scene function; Book III may explicitly debate the Babel curse as a metaphor for preserving irreducible plurality. See `cosmology/BABEL.md`.
+- Book III may explicitly name the trolley problem around Ananke. The point is no neutral moral ground, not a correct answer. Pieter acts without becoming morally certified, and the authors have no privileged moral standing. See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+- These are examples of the same discipline: motif and philosophy may become explicit only when the lived story has earned them. If a connection mainly rewards the designer, simplify it.

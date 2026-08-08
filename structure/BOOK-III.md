@@ -12,6 +12,18 @@ The final Babel/book intervention must not solve this condition. It attempts onl
 
 **Pruning rule:** any Book III mechanism, case, magical idea, historical parallel, mythic overlay, or formal device that does not strengthen this human story or the book's central freedom question is expendable.
 
+## Babel and the trolley dilemma
+
+Book III may finally discuss both metaphors consciously. They do different work.
+
+**Babel** names the possibility that perfect mutual translation and semantic convergence may carry a cost: humanity can become coherent enough to behave as one higher-order entity. Pieter's final intervention does not try to restore ignorance or manufacture conflict. It tries only to preserve the possibility that irreducible plurality, incompatible interpretation, fracture, and multiple higher-order formations remain possible. Author-side shorthand: **do not make division impossible.**
+
+**The trolley problem** names the moral contamination of intervening at all. Building Ananke changes the system; refusing to build it leaves another trajectory in place. Delay, abstention, destruction, publication, and withdrawal also have consequences. Characters may name and argue this explicitly, but neither Pieter nor the authors receive a privileged moral answer.
+
+The two metaphors should meet only after the dramatic problem has earned them: Babel asks what kind of future may remain possible; the trolley problem asks what right Pieter has to interfere with that possibility.
+
+See `cosmology/BABEL.md` and `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
 ## Anomalous practice without solved magic
 
 Book III may let Pieter become more experienced at provoking, recognizing, or working around anomalous effects, but **magic must not become a proven alternate technology**.

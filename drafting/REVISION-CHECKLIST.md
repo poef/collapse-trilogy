@@ -15,6 +15,19 @@
 - Who owns the unrealized future affected by this choice, and who bears its costs?
 - Is safety, prediction, preservation, coordination, or aggregate welfare being treated as automatic authority over an individual?
 
+## Wisdom-over-cleverness pass
+
+Read `drafting/WISDOM-OVER-CLEVERNESS.md`.
+
+- Does this scene deepen lived human consequence, or mainly demonstrate design?
+- Would the scene still deserve to exist if its later callback or payoff disappeared?
+- Is a motif opening meaning or functioning as a planted clue?
+- Has symmetry become more important than character, accident, or cost?
+- Is the technically cleverest solution less mature than a simpler, limited, fallible one?
+- Is the reader being asked to feel a consequence or congratulate the architecture?
+- For Babel, does each recurrence work locally before gaining later resonance?
+- For the trolley dilemma, are characters allowed to argue explicitly while the work refuses to certify the correct moral track?
+
 ## Interpretive-openness pass
 
 - What lived, material or temporal experience must remain for meaning to arise?

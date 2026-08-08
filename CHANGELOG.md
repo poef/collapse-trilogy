@@ -731,3 +731,20 @@ This update incorporates ideas developed after the initial repository was create
 - Added the official-goal validation step to workflow, context, status, decisions, artistic method, Babel, book-as-spell, and trilogy review tests.
 
 Book I manuscript prose remains unchanged.
+
+
+## 2026-08-08 — Wisdom over cleverness; Babel and trolley motif guardrails
+
+### Added
+
+- `drafting/WISDOM-OVER-CLEVERNESS.md`: current craft guardrail prioritizing lived consequence over visible design.
+
+### Changed
+
+- Reframed Babel as a conscious cross-book motif rather than a noospheric clue sequence: ordinary programming-language analogy in Book I, cultural/artistic resonance in Book II, explicit ethical metaphor in Book III.
+- Added the motif guidance to Book I, Book II, Book III, `themes/MOTIFS.md`, and `cosmology/BABEL.md`.
+- Reinforced Book III's explicit trolley-problem debate while preserving moral non-neutrality and authorial restraint.
+- Added a wisdom-over-cleverness pass to the revision checklist and required-read workflow.
+- Updated context, status, decisions, and project index so future AI collaboration encounters these guardrails before new crystallization.
+
+Book I manuscript prose remains unchanged.

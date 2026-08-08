@@ -120,6 +120,7 @@ See `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md` and `structure/ANTAGONISM-A
 
 ## Optional biographical motifs
 
+- **Programming languages / Babel:** in a natural technical conversation, someone may ask why programmers keep inventing languages instead of creating one perfect language. Pieter can observe that different languages make different ideas easier to express. Keep it ordinary, funny or practical at first-read scale; do not signal later significance.
 - **Canterbury Cathedral:** music, movement, and architecture tune attention.
 - **Dans der Dageraad:** social role-play creates usable participation and authenticity risk.
 - **Spanish cathedral:** durable collective meaning is embodied across generations.

@@ -1249,3 +1249,14 @@ See `themes/OFFICIAL-TRILOGY-GOAL.md`.
 **Decision:** Book III may explicitly articulate the trolley-like structure surrounding Ananke: intervention, refusal, delay, and inaction can all alter the future, so Pieter cannot obtain innocence merely by abstaining. This does not certify intervention as correct. Pieter may act with acknowledged moral contamination, uncertainty, and no mandate from future humanity. The authors possess no more privileged moral standing than Pieter; constructing the dilemma, publishing the work, or choosing the final action does not make any interpretation morally authoritative.
 
 **Consequences:** Preserve serious reader freedom to defend or condemn Pieter's final choice. No narrator, afterword, author statement, or AI-generated interpretation may function as a hidden moral referee. Ananke, if retained, should be limited, fallible, voluntarily propagated, and capable of failure. Update earlier 'do not explain the trolley problem' language to distinguish explicit character debate from prohibited authorial resolution. See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
+
+## Wisdom over cleverness; Babel progression; trolley restraint — 8 August 2026
+
+**Decision:** Adopt **wisdom over cleverness** as a current drafting/revision hierarchy. Cleverness asks how a motif, structure, reveal, or mechanism can pay off; wisdom asks what truth a scene lets someone live through. Do not preserve elegant connections primarily because they display design.
+
+**Babel consequence:** Keep a conscious Babel reference in each book only insofar as it arises naturally in prose. Preferred progression: Book I can use a programming-language conversation in which Pieter observes that different languages make different ideas easier to express; Book II can encounter Babel through an artwork or other material-cultural object with a genuine first-read function; Book III may explicitly discuss the Babel curse as the metaphor for preserving irreducible plurality. The pattern is ordinary analogy → cultural resonance → explicit ethical metaphor, not clue → clue → reveal. Exact number and placement remain flexible.
+
+**Trolley consequence:** Book III may explicitly invoke the trolley problem while debating Ananke. It articulates that action, refusal, delay, and abstention all participate in causation, but neither Pieter nor the authors may use the analogy to certify a morally correct intervention.
+
+**Reason:** The trilogy is vulnerable to becoming overdesigned. Recurring motifs and explicit philosophy are useful only when they deepen lived consequence. Wisdom is allowed to be less symmetrical, less technically clever, and more unresolved. See `drafting/WISDOM-OVER-CLEVERNESS.md`, `cosmology/BABEL.md`, and `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.

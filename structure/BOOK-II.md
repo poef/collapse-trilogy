@@ -220,9 +220,15 @@ These historical source pools are not a requirement to preserve the old equal th
 - Janus links financiers, intelligence analysts, protocol designers, occult or religious interpreters, standards work, and people inside later cognitive systems.
 - PGP, cypherpunk ideas, digital-cash proposals, Satoshi's unresolved absence, and autonomous systems look like a deliberate lineage of irreversible institutions.
 - Science fiction appears to anticipate needs and social structures before the relevant technologies exist.
-- Babel appears as a recurring signature, doctrine, or destination.
+- A historically grounded Babel artwork, manuscript, installation, architectural reference, or similar cultural object may enter because the provenance investigation genuinely requires it. Its local artistic, historical, emotional, or evidentiary function comes first; it is not a planted clue.
 - Pieter's archive increasingly gives the supposed organization coherence and may recruit imitators.
 - Moth supplies a path through this material while controlling order, access, and context. The reader should not know whether she is preserving evidence, directing fulfilment, testing Pieter, or trying to break the pattern.
+
+### Babel motif restraint
+
+Book II may deepen the Babel motif through material culture rather than through a conspiracy that conveniently uses Babel as its logo. Moth can encounter an artwork or object whose history stages unity, fragmentation, translation, hubris, or incompatible meanings. The encounter must still be worth reading if Book III never names a Babel curse.
+
+Do not let Pieter or Moth decode Babel into the novel's hidden ontology. The Book II question remains agency, not the solution to Babel.
 
 ## Late pressure line: transformation contested
 

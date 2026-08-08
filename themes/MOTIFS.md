@@ -124,7 +124,9 @@ Forms:
 
 - confused communication that produces a shared political reality;
 - code and technical language crossing borders;
+- the plurality of programming languages and the ideas each makes easier to express;
 - CERN and the universal Web;
+- artworks and cultural retellings of the Tower of Babel;
 - invented universal languages;
 - catalogues of all knowledge;
 - platforms coordinating civilization;
@@ -132,11 +134,13 @@ Forms:
 - protective fragmentation;
 - one story producing many meanings.
 
-Reveal order:
+Cross-book progression:
 
-1. imagery;
-2. conspiracy evidence;
-3. ontology.
+1. **Book I — ordinary analogy:** a natural programming-language discussion can establish Pieter's intuition that different languages make different ideas easier to express. It must work as software talk first.
+2. **Book II — cultural resonance:** Moth may encounter a Babel artwork or other historically grounded cultural object with an independent first-read function. It is not clue number two.
+3. **Book III — explicit ethical metaphor:** characters may consciously discuss the Babel curse when confronting perfect semantic mediation, plurality, and the final intervention.
+
+The progression is ordinary analogy → cultural resonance → explicit ethical metaphor, not clue → clue → reveal. Do not force mechanical symmetry.
 
 ## Wizard
 

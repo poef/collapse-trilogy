@@ -12,9 +12,9 @@
     "HIDDEN AUTHOR KNOWLEDGE"
   ],
   "principal_periods": [
-    "1989\u20132001",
-    "2002\u20132028",
-    "2028\u20132048"
+    "1989–2001",
+    "2002–2028",
+    "2028–2048"
   ],
   "files": [
     "ARTISTIC-METHOD-AND-INTERVENTION.md",
@@ -61,6 +61,7 @@
     "drafting/BOOK-I-MOVEMENT-II-BRIEF.md",
     "drafting/BOOK-I-MOVEMENT-V-BRIEF.md",
     "drafting/BOOK-REVISION-PRINCIPLES.md",
+    "drafting/WISDOM-OVER-CLEVERNESS.md",
     "drafting/CHAPTER-TEMPLATE.md",
     "drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md",
     "drafting/PROSE-AND-FORM.md",
@@ -160,8 +161,10 @@
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
   "current_planning_artifact": "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
   "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
-  "current_planning_sequence": "artistic-method check -> philosophical provenance check -> official trilogy-goal check -> moral-non-neutrality check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> blind AI theme + human dread validation -> post-version hostile rerun",
+  "current_planning_sequence": "artistic-method check -> wisdom-over-cleverness check -> philosophical provenance check -> official trilogy-goal check -> moral-non-neutrality check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> blind AI theme + human dread validation -> post-version hostile rerun",
   "current_project_compass": "ARTISTIC-METHOD-AND-INTERVENTION.md",
   "current_trilogy_goal": "themes/OFFICIAL-TRILOGY-GOAL.md",
-  "current_moral_guardrail": "themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md"
+  "current_moral_guardrail": "themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md",
+  "current_craft_guardrail": "drafting/WISDOM-OVER-CLEVERNESS.md",
+  "current_babel_motif": "cosmology/BABEL.md"
 }

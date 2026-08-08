@@ -1,6 +1,6 @@
 # Babel as a noospheric form
 
-**Status: PROVISIONAL CENTRAL MOTIF**
+**Status: CURRENT CROSS-BOOK MOTIF; EXECUTION REMAINS PROSE-FIRST**
 
 ## Not literal history
 
@@ -89,15 +89,15 @@ semantically adjacent to every attempt at:
 Babel carries both the attraction and the warning. This internal contradiction may be why
 the myth remains powerful enough to resist semantic collapse.
 
-## Reveal sequence
+## Cross-book motif progression
 
-1. **Book I:** Babel-like forms appear as ordinary imagery and history.
-2. **Book II:** P interprets recurrences as evidence of transmission, an ancient order, or
-   deliberate signalling.
-3. **Book III:** he recognizes Babel as a recurrent noospheric attractor and possible
-   incarnation of future pressure.
+Babel should recur consciously, but not as puzzle-box foreshadowing. Each appearance must have a first-read reason to exist.
 
-The recognition should retrospectively change scenes across all three eras.
+1. **Book I — ordinary analogy.** In a natural programming discussion, someone can object to the proliferation of programming languages and ask why nobody simply designs one perfect language. Pieter can answer, in his own idiom, that different languages make different ideas easier to express. The observation should work completely at the level of software; its broader relevance to natural language, thought, culture, and semantic plurality is available rather than announced.
+2. **Book II — cultural/artistic resonance.** Moth may encounter an artwork, manuscript, installation, architectural object, or other historically grounded Babel reference because the investigation genuinely takes her there. Its local function comes first: evidence, material history, emotional response, or a dispute about translation and incompatible meanings. It must not feel like clue number two.
+3. **Book III — explicit ethical metaphor.** Only after the future problem has become legible should characters consciously discuss the Babel curse as a possible metaphor for preserving irreducible plurality against a humanity that can otherwise metabolize every disagreement into one semantic whole.
+
+The progression is **ordinary analogy → cultural resonance → explicit ethical metaphor**, not clue → clue → reveal. Do not force exactly one reference per book or make the motif mechanically symmetrical.
 
 ## Relationship to the novel
 

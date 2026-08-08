@@ -277,3 +277,11 @@ See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 - Re-run the moral-authority pass after each substantial Book III version and before finalizing any afterword.
 
 See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
+
+## Wisdom / Babel / trolley drafting guardrail — 8 August 2026
+
+- Added `drafting/WISDOM-OVER-CLEVERNESS.md` as a required drafting/revision check. The hierarchy is now explicit: lived human truth and consequence outrank elegant architecture, symmetry, callbacks, or closed loops.
+- Babel is a current cross-book motif, but exact execution remains prose-first. Preferred progression: **Book I ordinary programming-language analogy → Book II cultural/artistic resonance → Book III explicit ethical Babel metaphor**. This is not a clue chain and should not be mechanically symmetrical.
+- Book III may explicitly discuss the trolley problem around Ananke. It removes the fantasy of morally neutral abstention but does not supply the correct track. Pieter and the authors remain morally non-privileged.
+- Read the wisdom guardrail alongside the red-team findings before crystallizing new motifs, mythic structure, Ananke mechanics, or Book III explanation.
