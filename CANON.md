@@ -90,6 +90,7 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON:** Main chapters use recurring place-and-date headings. They begin as reliable documentary anchors and may become rarely and meaningfully unstable later.
 - **CANON:** The first-person narrator is writing while living through the final 2048 arc, not after all revelations are complete.
 - **CANON:** The two opening lines ultimately belong to Pieter at the end of Book III immediately before he casts the book-as-spell. Book I and Book II each provide plausible partial locations for the voice; the final reading expands rather than invalidates them.
+- **CANON:** At the end of Book II, Pieter first encounters those two lines as text in the physical 2026 novel *Collapse*, reproduced **byte-for-byte identically** to Book I. Before that artifact discovery he must not consciously remember, think, say, dream, or recover the lines through Recall. Book III may later make the voice fully his; Book II must not explain the bibliographic/causal paradox.
 - **CANON:** Early narration has three distinct knowledge levels: the young protagonist’s experience, the older narrator’s incomplete interpretation, and the understanding reached only during the final arc.
 - **CANON:** By the opening, the narrator knows his old conventional conspiracy model no longer fits but has not yet formed the atemporal noospheric explanation.
 - **PROVISIONAL:** The physical novel written in 2026 is itself a noospheric intervention needed in 2048.

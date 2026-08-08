@@ -172,6 +172,8 @@ Book II may end on an impossible **artifact**: a book whose relation to the hist
 
 At the level of form, this is also a conscious fourth-wall category break: Pieter is holding the same kind of object the reader is holding.
 
+When Pieter reaches the opening of the physical 2026 novel, the two lines must be **byte-for-byte identical to the opening lines of Book I**. Do not soften them into an echo or paraphrase. Before this discovery, Pieter must not consciously remember, think, say, dream, or recover those lines through Recall. The underlying responsibility can accumulate; the words themselves remain unavailable until the artifact supplies them.
+
 Do **not** explain how Book III can exist if Pieter has already read *Collapse*. Do not wink at the bibliographic paradox, redact a convenient third volume, or build mechanical rules around it. Proceed as though the objection is not privileged.
 
 Book III inherits the larger question:

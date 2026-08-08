@@ -82,6 +82,28 @@ The prototype also compresses away too much of the actual novel:
 - a person living outside Recall is a particularly promising way to make 2048 visible through the **absence** of its normal mediation;
 - travel is most justified when the connected future reaches something irreducibly situated: tacit human memory, a building, a unique object, material provenance, or unrecorded context.
 
+## Prototype v6 — current experiment
+
+`test/book-ii-compressed-prototype-v6.md`
+
+**Status: RESULTS PENDING READER FEEDBACK.** Do not promote scene inventions merely because they appear in this version.
+
+### What this version is testing
+
+- whether wrong-but-plausible explanations can survive long enough to become actual mystery rather than compressed eliminations;
+- whether Amsterdam can generate Janus through a chain of human suspects, static-plan hypotheses, audit evidence, and physical investigation;
+- whether “It can't” lands only after autonomous Janus is the sole bounded explanation left;
+- whether the Cascade and later compliance audit recontextualize rather than pre-explain the safety architecture;
+- whether mysterious people, travel, access loss, false suspects, and situated evidence provide thriller propulsion without generic assassination plots;
+- whether a person outside Recall can make 2048 visible through absence and provide meaningful epistemic asymmetry;
+- whether Threadkeeper works when discovered only through Janus ancestry, with Pieter himself providing authorship provenance and the missing *reason* remaining the mystery;
+- whether Gdańsk can remain a genuine emotional victory before residue resumes;
+- whether the physical 2026 *Collapse* can end Book II as the final impossible artifact and fourth-wall category break.
+
+### Locked continuity test inside v6
+
+The two opening lines of Book I do not enter Pieter's conscious memory, dialogue, dreams, or Recall before the final artifact scene. When they appear in the physical 2026 novel, they are reproduced exactly.
+
 ## Current synthesis
 
 The prototypes have converged on a clearer Book II progression:

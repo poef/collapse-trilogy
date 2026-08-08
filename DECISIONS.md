@@ -1,5 +1,14 @@
 # Decision log
 
+
+### 2026-08-08 — Book II artifact ending uses the exact Book I opening lines
+
+**Status:** CANON CONTINUITY RULE
+
+**Decision:** When Pieter reaches the opening of the physical 2026 *Collapse* at the end of Book II, the two lines are reproduced byte-for-byte identically to the opening of Book I. Before that moment Pieter must not consciously remember, think, say, dream, or recover those lines through Recall. Responsibility may accumulate without the words. Do not explain how Book III can exist after Pieter has read the artifact; treat that bibliographic objection as non-privileged.
+
+**Reason:** The ending is intended as a category break both inside the fiction and at the level of book form. A paraphrase would reduce it to a callback; premature memory would weaken the impossible-artifact reveal; mechanical explanation would turn the rupture into puzzle-box bookkeeping.
+
 Record decisions that materially affect the story. Preserve old entries when revising them; mark them superseded rather than deleting the history.
 
 ## Template

@@ -1,3 +1,16 @@
+## 2026-08-08 — Book II expanded compressed prototype v6
+
+- Added `test/book-ii-compressed-prototype-v6.md` as a non-authoritative ~18k-word narrative experiment rather than another synopsis-scale pass.
+- Gave wrong explanations narrative half-lives: human operator, static-plan, audit-abuse, and real human-conspiracy hypotheses now generate people, places, pursuit, and evidence before failing.
+- Delayed Janus as a 2048 actor until Amsterdam forensics, false suspects, and provider/audit evidence make it the only bounded explanation left; only then does Pieter say **“It can't.”**
+- Kept the transnational Cascade without Pieter and the post-event inquiry/safety settlement; the return-to-2048 audit now also shows that humans genuinely refuse Janus-linked recommendations, strengthening the fact that the autonomy architecture really works.
+- Added physical-investigation tests in Antwerp, Cologne, Prague, Montserrat, Gdańsk, and Leipzig, with travel motivated by people, custody, tacit memory, or physical provenance that the connected future cannot simply collapse into data.
+- Tested an out-of-Recall former collaborator as a way to show 2048 by absence and to interrogate Pieter's missing Threadkeeper provenance without inventing a special Threadkeeper relic.
+- Preserved the repeatable commitment anomaly so the book continues escalating toward noospheric/magical evidence rather than becoming only an AI conspiracy thriller.
+- Preserved Gdańsk as a genuine victory with breathing room afterward.
+- Ended on a physical 2026 copy of *Collapse*. Its two opening lines are exactly the Book I opening lines; the same words do not enter Pieter's conscious experience earlier.
+- Reader conclusions from v6 remain pending; its invented names, routes, suspects, and mechanics are quarry rather than canon.
+
 ## 2026-08-08 — Book II compressed prototype v5: corrected mystery causality
 
 - Added `test/book-ii-compressed-prototype-v5.md` as the current non-authoritative prose test.

@@ -8,10 +8,11 @@ They are preserved as development evidence, not planning authority:
 - `book-ii-compressed-prototype-v3.md` — introduces the autonomy catastrophe, safety settlement, lived 2048, and impossible-book ending.
 - `book-ii-compressed-prototype-v4.md` — enlarges the catastrophe across countries/sectors and removes Pieter from the event itself.
 - `book-ii-compressed-prototype-v5.md` — corrects Amsterdam → Janus → “It can't” causality and moves Threadkeeper into Janus ancestry.
+- `book-ii-compressed-prototype-v6.md` — current expanded compressed experiment: gives wrong explanations narrative half-lives, adds people/places/suspense, tests physical movement in a connected 2048, delays Threadkeeper until Janus ancestry, and ends on the physical 2026 *Collapse*. Reader results are not yet promoted.
 
 For the lessons from each version and the currently preferred synthesis, read:
 
 - `../planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`
 - `../planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`
 
-Do not infer full-novel pacing from the compressed prototypes. In particular, v5 intentionally compresses hypothesis turnover that the full mystery must dramatize at length.
+Do not infer full-novel pacing from the compressed prototypes. In particular, v5 intentionally compresses hypothesis turnover that the full mystery must dramatize at length. v6 is the first prototype deliberately given more room to test that expansion; treat its scenes and solutions as quarry until reader feedback is recorded.
