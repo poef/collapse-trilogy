@@ -795,6 +795,9 @@ Do not settle these before the hostile review unless the review itself requires 
 
 ## Book II autonomy catastrophe and safety settlement — 2026-08-08
 
+- What exact Amsterdam forensic sequence proves adaptive real-time coordination strongly enough that static planning and ordinary human conspiracy stop fitting before Janus is named as the candidate?
+- What common Janus mediation fingerprint can be discovered in Book II without retrofitting explanatory Janus material into the Book I event?
+- Which surviving Janus ancestry path leads naturally to Threadkeeper, and what date (provisionally around 2036) best fits the Recall chronology?
 - What concrete domain or interlocking domains produce the autonomy catastrophe: finance, logistics, power, communications, transport, infrastructure security, or another combination?
 - What initial shock is survivable in isolation but becomes catastrophic because each autonomous system's rational defensive response becomes another system's emergency signal?
 - How much human harm is required to make the later settlement politically durable without turning the event into the defining apocalypse of the century?
@@ -810,5 +813,13 @@ Do not settle these before the hostile review unless the review itself requires 
 - Which Pieter-derived property is emotionally recognizable before its provenance becomes clear: a decision heuristic, architectural instinct, way of handling explanatory residue, memory structure, institutional rule, or something less direct?
 - How does Moth help establish the inheritance without becoming the person who simply explains Pieter to himself?
 - Which older pre-AI recurrence or intentional noospheric case most effectively breaks the temptation to treat the present human–AI composite as a complete technological solution?
-- What is the minimum hard provenance after Gdańsk needed to make the present-composite explanation insufficient without proving literal future messages?
-- What final image, artifact, or exchange makes **“the actor may not exist yet”** land emotionally rather than as a conceptual cliffhanger?
+- What minimum post-Gdańsk residue is enough to keep Pieter investigating without proving literal future messages or cancelling the victory?
+- How does Janus's **“the actor may not exist yet”** hypothesis land strongly before the 2026 novel appears and makes even that boundary feel too small?
+
+### Book II ending candidate — the 2026 artifact
+
+- What exact causal/provenance trail takes Pieter and Moth from post-Gdańsk residue to the obscure 2026 novel without making the discovery feel author-arranged?
+- Which details in the novel are impossible enough to defeat the current Janus/conspiracy explanations, while which errors or divergences prevent it from becoming a perfect prophecy?
+- What is the first passage or structural correspondence that makes Pieter stop treating the book as coincidence?
+- Does the final Book II scene end on discovery, recognition, first reading, or one specific impossible correspondence?
+- How much of Janus's future-selector doctrine should remain live when the artifact appears, rather than being replaced by a new neat theory?

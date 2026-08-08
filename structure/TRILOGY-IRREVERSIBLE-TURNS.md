@@ -307,11 +307,11 @@ The strongest local answer is:
 
 ---
 
-## Turn 9 — Gdańsk: Pieter wins, and the actor moves into the future
+## Turn 9 — Gdańsk: Pieter wins, and the residue survives
 
-The hardest forecast provenance refuses to fit the present-composite explanation.
+Older recurrence and provenance residue refuse to fit completely inside the present-composite explanation.
 
-Some evidence can still be explained by extraordinary modelling of Pieter, self-fulfilment, adaptive routing, conspiracy, selective preservation or Moth's own participation. The remaining fragments must survive serious attempts to reduce them to those mechanisms.
+Some evidence can still be explained by extraordinary modelling of Pieter, self-fulfilment, adaptive routing, conspiracy, selective preservation or Moth's own participation. The remaining anomalies must survive serious attempts to reduce them to those mechanisms without becoming proof that Pieter's future choice was already known.
 
 Janus factions increasingly interpret the residue through a doctrine: a future collective intelligence selects, stabilizes or otherwise favours histories that produce it. This is belief, not confirmed cosmology.
 
@@ -361,15 +361,17 @@ And:
 
 > **A human–AI composite can act without an autonomous AI, but the present composite may not be the largest relevant agent.**
 
-### Strongest remaining hypothesis / Book III handoff
+### Strong late hypothesis / preferred Book III handoff
 
-The strongest remaining Book II hypothesis becomes that transformed future humanity — or another future collective descended from the present system — is somehow constraining or informing the histories from which it can emerge.
-
-The actor has moved again.
+Janus's strongest late Book II hypothesis can still be that transformed future humanity — or another future collective descended from the present system — is somehow constraining or informing the histories from which it can emerge.
 
 > **The actor may not exist yet.**
 
-Book III begins by taking this apparent future antagonist seriously enough to attack the completed-sender/backward-message model. When that model fails but the prophecies, recurrences, magic-like effects and historical pressure remain, the relevant scale can rise from a future actor to the shape of reachable possibility itself.
+But the preferred ending candidate does not let this become closure. After Gdańsk's genuine victory, irritating historical residue leads to the obscure 2026 novel *Collapse*. The artifact's impossible relation to later events becomes the actual cliff edge:
+
+> **How can this book exist?**
+
+Book III begins by testing future-sender and future-selector explanations against the artifact. When simple versions fail but the book, prophecies, recurrences, magic-like effects and historical pressure remain, the relevant scale can rise from a future actor to the shape of reachable possibility itself.
 
 ---
 

@@ -36,15 +36,17 @@ The second answer is a real human conspiracy. Janus/JASON participants deliberat
 
 This creates the deliberate second reading of **“because of me.”** Pieter helped preserve human agency locally and thereby contributed to the topology through which distributed higher-order agency could emerge. In addition, some real cognitive or structural part of Janus causally descends from him. His safety work was not foolish and did not simply fail; it solved one real problem while drawing the boundary around agency at the wrong scale. Pieter's inheritance inside Janus makes that structural responsibility personal without making him Janus's sole creator.
 
-Older recurrence, anomalous provenance and increasingly intentional noospheric practice keep the technological answer from becoming complete. At Gdańsk Pieter deliberately tries to break the route and genuinely stops ratification. Moth then reconstructs prior operational evidence that already accommodates the shape of his refusal. The conspiracy is real but not in control; the present composite is agent-like but still not large enough to explain the hardest evidence.
+Older recurrence, anomalous provenance and increasingly intentional noospheric practice keep the technological answer from becoming complete. At Gdańsk Pieter deliberately tries to break the route and genuinely stops ratification. The victory stands. Its aftermath leaves irritating but individually explainable residue: the changed outcome is accommodated too smoothly, and some prerequisites appear older than the systems supposedly doing the accommodating.
 
-The strongest remaining hypothesis becomes that a future collective intelligence is selecting or stabilizing histories from which it can emerge. Book II ends with the apparent scale jump:
+Janus's doctrine that a future collective intelligence selects or stabilizes histories from which it can emerge becomes a serious late hypothesis, but the **best current ending candidate** refuses to let that hypothesis close the book. Following the residue leads Pieter and Moth to the obscure failed 2026 novel *Collapse*. The artifact is disturbingly accurate and structurally intimate while also wrong in meaningful ways. It cannot be reduced to a deterministic prophecy or comfortably explained by the conspiracy models built so far.
 
-> **The actor may not exist yet.**
+Book II therefore ends by changing the category of the mystery:
+
+> **How can this book exist?**
 
 Reader experience:
 
-> Who is acting — the machine, the conspirators, the human–AI whole, or something that only exists in the future?
+> We solved who was acting. Why does an artifact from 2026 appear to know the shape of what happened?
 
 ### Book III — Chrysalis / The Pattern beneath Reality
 
@@ -57,7 +59,7 @@ Reader experience:
 ## Epistemic progression
 
 - **Book I:** patterns can be perceived and influenced, and aggregate systems can produce responsibility without a chooser.
-- **Book II:** the apparent actor widens from forbidden machine autonomy to a real conspiracy, then to a present human–AI composite, and finally to an apparent future collective intelligence.
+- **Book II:** the apparent actor widens from forbidden machine autonomy to a real conspiracy and then to a present human–AI composite; Gdańsk leaves residue, Janus proposes a future collective, and the 2026 novel finally turns the problem from location of agency toward causal direction and semantic time.
 - **Book III:** the completed future sender disappears as an explanation while the future-shaped pressure remains, forcing the inquiry toward attractors, magic-like participation, and the noosphere as an unproven model.
 
 The noosphere is a working explanation, not a confirmed answer.

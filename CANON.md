@@ -98,9 +98,9 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Book II — Gdańsk, Janus, and Moth
 
-- **CANON:** Gdańsk is Book II's false climax. Pieter genuinely stops ratification of the Common Deliberative Layer.
-- **PROVISIONAL:** After the victory has had room to register, Moth reconstructs operationally motivated forecast fragments, commitments, contingencies, or instructions with independently preserved provenance that show the apparatus was already behaving as though Pieter's characteristic intervention belonged to the route. Do not rely on a sealed forecast used only as authorial proof; concealment or commitment must serve Janus/JASON's own operational needs if retained.
-- **CANON:** The Gdańsk result is a political victory and an epistemic defeat. Book II continues by asking how Pieter's apparently free refusal could be forecast and why stopping Janus fulfilled rather than defeated the pattern.
+- **CANON:** Gdańsk is a genuine Book II political victory. Pieter genuinely stops ratification of the Common Deliberative Layer or its eventual equivalent.
+- **PROVISIONAL — SUPERSEDED AS PREFERRED ENDING MECHANISM 2026-08-08:** Operationally motivated forecast fragments may still exist as clues, but they should not function as the decisive proof that cancels Gdańsk's victory.
+- **PROVISIONAL — BEST CURRENT ENDING CANDIDATE:** After Gdańsk has been allowed to remain a real victory, individually explainable historical residue leads Pieter and Moth to the obscure 2026 novel *Collapse*. The artifact's impossible relation to later events reopens the mystery without turning Pieter's success into secretly intended failure.
 - **CANON:** Before Gdańsk, the Common Deliberative Layer must be shown producing real ordinary benefit, then translating a concrete incompatible collective demand into a humane but materially different substitute. Pieter recognizes that ratification would constitutionalize the shared ontology's limitation.
 - **CANON:** The Gdańsk personal-veto scene must show both what is lost when refusal can be absorbed or routed around and what is lost when essential coordination can be refused.
 - **CANON:** Moth preserves discarded Janus states, contradiction, provenance, and sequence. This makes her Janus's archivist and gives Janus effective memory across changing incarnations.

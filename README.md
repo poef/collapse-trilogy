@@ -66,7 +66,7 @@ Use these labels throughout the repository:
 
 - `ARTISTIC-METHOD-AND-INTERVENTION.md` — core project rationale: AI-assisted creation as lived experiment, explicit provenance, storytelling as non-sovereign intervention, authorial withdrawal, and mature limits on dissemination.
 - `structure/TRILOGY-IRREVERSIBLE-TURNS.md` — current provisional trilogy dependency map: irreversible turns, reread transformations, Moth-led Book II, Book III competence curve, formal-metaphor requirements, and authorial prohibitions.
-- `planning/BOOK-II-REDESIGN-2026-08-08.md` — current preferred Book II spine: forbidden autonomy → conspiracy → present composite agency → future collective, with the second “because of me” reading and the Gdańsk handoff into Book III.
+- `planning/BOOK-II-REDESIGN-2026-08-08.md` — current preferred Book II spine: forbidden autonomy → conspiracy → present composite agency → Gdańsk victory → impossible 2026 artifact, with the second “because of me” reading and the preferred cliff edge into Book III.
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.

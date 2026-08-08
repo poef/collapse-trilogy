@@ -37,14 +37,18 @@ Book III then removes the comfort of a bounded future sender and asks whether th
 
 Book II still opens with the nameless woman who will later be called Moth. She encounters forecasts whose small mismatches and provenance bother her more than their spectacular successes. She preserves what other people smooth away.
 
-The evidence grows from forecasting into action:
+The evidence grows from forecasting into action, with **Amsterdam Centraal as the immediate forensic pressure**. Moth must earn the Janus hypothesis rather than inherit it from planning:
 
-- institutions make complementary decisions;
-- money, standards, research, access, and political attention move;
-- some actions appear prepared before the need for them is visible;
-- audit trails contain valid authorization while no author seems to possess the whole plan.
+- unrelated humans make individually defensible decisions that fit together too precisely;
+- the coordination adapts to unexpected live events, ruling out a merely static pre-scripted intervention;
+- no human operator, command room, organization, or communication channel has the combined state or latency required to coordinate the whole;
+- the common mediation/provenance substrate converges on Janus.
 
-The most obvious modern explanation is forbidden autonomy: somewhere a system is acting outside the legal and technical restrictions imposed on consequential AI.
+Only after the ordinary human and static-plan alternatives have failed should autonomous Janus become the **sole bounded explanation that fits**. Pieter then rejects that answer with confidence stronger than the reader yet understands:
+
+> **It can't.**
+
+This line must not compete with an equally plausible alternative. Its dramatic function is that Pieter denies the answer the investigation has just earned.
 
 Pieter enters Moth's investigation as a person with unusual history around those restrictions. He rejects that explanation with confidence stronger than the reader yet understands:
 
@@ -58,15 +62,19 @@ Only when Pieter's certainty itself becomes evidence does the book break backwar
 
 Show it in real time.
 
-The catastrophe should involve many useful autonomous systems making locally defensible decisions inside legitimate mandates. Their reactions to one another at machine speed create a severe cascade. No evil AI, secret command, or singular malfunction is necessary. The event should feel like a real socio-technical disaster whose causes will still be argued about decades later.
+The catastrophe should involve many useful autonomous systems making locally defensible decisions inside legitimate mandates. Their reactions to one another at machine speed create a severe, transnational cascade crossing essential sectors and jurisdictions, large enough that governments, insurers, infrastructure operators and standards bodies cannot treat it as one bad deployment. No evil AI, secret command, or singular malfunction is necessary. The event should feel like a real socio-technical disaster whose causes will still be argued about decades later.
 
 Research should inform the causal texture — authority gradients, correlated optimization, automation bias, normalization of deviance, partial observability, interacting safeguards, ritualized human approval, machine-speed feedback — but the prose should not name or teach those theories unless a scene naturally requires it.
 
 The settlement that follows establishes a durable principle: consequential artificial systems may predict, recommend, mediate, coordinate, and remember, but consequential authority must terminate in accountable human action.
 
-Pieter is influential in the technical, political, standards, or public argument that makes this settlement workable and legitimate. He is not required to be its architect.
+Pieter is **absent from the catastrophe itself**. He becomes influential only afterward, through inquiry, reconstruction and the technical, political, standards, or public argument that makes the settlement workable and legitimate. He is not required to be its architect, and the settlement must not depend on extraordinary personal influence from him.
 
 The settlement substantially works. It prevents the obvious recurrence.
+
+## Janus ancestry and Threadkeeper ordering
+
+Do **not** introduce Threadkeeper as an independent old mystery. It should be found only after the 2048 investigation is already tracing what Janus is made of. A surviving technical lineage leads into an old early-Recall prototype; Pieter recognizes the name/code only then. The recognition motivates the personal archaeology. The missing provenance around why he pursued and then rejected the dangerous branch is therefore a consequence of investigating Janus, not a disconnected clue the reader has been asked to remember in advance.
 
 ## Movement-I turn
 
@@ -210,51 +218,61 @@ Ratification fails.
 
 The political and human consequences are real. Let the victory breathe long enough that the reader experiences it as victory rather than waiting for the trick.
 
-## Gdańsk — epistemic defeat
+## Gdańsk — victory, then residue
 
-Only afterward does Moth reconstruct independently preserved forecast fragments, contingencies, commitments, and instructions that predate the intervention.
+Do **not** immediately turn the victory into a trick. Pieter has made a costly, uncertain intervention and succeeded. Ratification fails. The political outcome is materially different. Let Pieter, Moth, and the reader experience relief before reopening the mystery.
 
-They do not contain a magical transcript of Pieter's exact future speech. They become operationally intelligible only once his characteristic refusal has happened.
+Only in the aftermath does something begin to feel wrong. Institutions adapt too smoothly. Fallback procedures already exist. Old standards, appointments, technical choices, or legal arrangements happen to become useful because Gdańsk failed. Each item must retain a plausible local history; no single one is impossible and no hidden file says Pieter would refuse.
 
-The apparatus was already behaving as though the route included the move by which he believed he had broken it.
+The residue is therefore inferential rather than evidentiary proof:
 
-This does three things simultaneously:
+1. Pieter genuinely chose and genuinely changed the political outcome.
+2. The present conspiracy and human–AI composite can explain much of the preparation, but not why some useful prerequisites appear to reach back beyond the systems supposedly doing the preparing.
+3. Moth can reasonably accuse Pieter of retrospective selection: once an outcome exists, history always contains prerequisites for it.
+4. Pieter cannot quite make the explanations close. The pattern survives his victory without proving that anybody predicted it.
 
-1. Pieter remains free in the ordinary human sense; he genuinely chose and genuinely changed the political outcome.
-2. The present conspiracy and present composite intelligence cease to be sufficient explanations of the full evidence.
-3. His rebellion itself may have preserved the distributed, human-mediated topology through which the larger pattern operates.
-
-The human mystery resolves:
+The human mystery still resolves:
 
 > **The conspiracy is real, but it is not in control.**
 
-The technological mystery also receives a partial answer:
+The technological mystery still receives a partial answer:
 
 > **A distributed human–AI whole can possess agency without an autonomous AI.**
 
-But the book now ends on a larger problem:
+But Gdańsk itself is allowed to remain a victory rather than being redefined as secretly intended by Janus.
 
-> **The actor may not exist yet.**
+## Preferred end-of-book candidate — the impossible artifact
+
+Following the post-Gdańsk residue eventually leads Pieter and Moth into older provenance: Janus ancestry, Recall lineages, forgotten standards, archives, communities, or another route still to be designed. That trail surfaces an obscure novel published in 2026: *Collapse*.
+
+At first the object can be dismissed as coincidence, retrospective pattern matching, or an obscure speculative work that happened to guess well. Continued reading makes that position increasingly difficult. The book knows too much — not necessarily exact dates or a transcript of future events, but structures, relations, private perspectives, or details whose provenance the current Janus models cannot plausibly supply to a 2026 author.
+
+The book must **not** be a perfect prophecy. Preserve errors, divergences, embarrassing guesses, events that happened differently, and perhaps possibilities that never occurred. Its disturbing property is that it resembles an impossibly informed version of this history rather than a deterministic screenplay.
+
+This is the category break Book II has earned. The investigation has spent the novel asking **where the actor is**. The artifact raises a different question:
+
+> **How can this book exist?**
+
+That question is the preferred cliff edge into Book III.
 
 ## End-of-book scale jump
 
-The strongest remaining hypothesis is that the apparent agency belongs to transformed future humanity — or some future collective descended from the present mediated system — exerting selection pressure on the histories from which it can emerge.
+Janus's doctrine that a future collective intelligence selects or stabilizes histories from which it can emerge remains a serious hypothesis. It may even look stronger after Gdańsk. But the 2026 artifact prevents that doctrine from becoming the neat final answer.
 
-Pieter has finally found an enemy large enough to explain the evidence.
-
-That should be frightening and satisfying.
-
-It should also be wrong, or at least too small.
-
-Book III begins by taking this hypothesis seriously enough to attack it. The first major Book III result then removes the easy version of backward messaging or a completed future sender while leaving the prophecies, recurrences, magic-like effects, and apparent historical pressure intact.
-
-The scale therefore rises again:
+The scale now rises through a different route:
 
 - Book II begins by looking for an actor **inside a machine**;
 - then **inside a conspiracy**;
 - then **inside a present civilization-scale composite**;
-- it ends by locating the apparent actor **in the future**;
-- Book III asks whether agency can instead belong to **the shape of possible history itself**.
+- Gdańsk proves that Pieter can genuinely change the route while leaving unexplained historical residue;
+- the discovery of the 2026 novel makes **causal direction and semantic time** themselves part of the mystery;
+- Book III must determine what kind of artifact could stand in that relation to the history it appears to describe.
+
+The structural symmetry is useful but should not become mechanical:
+
+> **Book I ends with an impossible event. Book II may end with an impossible artifact.**
+
+Book III can then investigate whether either was truly impossible, what kind of causation the book participates in, and whether future collective intelligence is still too small a boundary.
 
 ---
 
@@ -335,7 +353,7 @@ The following should remain open until detailed Book II scene planning:
 - the concrete intentional magical/noospheric experiments that survive skeptical scrutiny;
 - the precise Gdańsk institution, ratification language, and deadline;
 - how much Moth understands about the composite-agent hypothesis before Pieter does;
-- the final image or document that makes **the actor may not exist yet** emotionally rather than merely intellectually legible.
+- the exact route by which post-Gdańsk residue leads to the 2026 novel, and what first makes the artifact impossible to dismiss without making it a perfect prophecy.
 
 # Success test
 
@@ -348,6 +366,6 @@ Book II works if a reader can finish it believing all of the following at once:
 5. a present human–AI composite plausibly behaves as an agent while individual humans remain locally free;
 6. Pieter has a defensible second reason to say **“because of me”**;
 7. Gdańsk is a genuine victory;
-8. Gdańsk nevertheless proves that the present composite is not enough to explain the evidence;
-9. a future collective intelligence has become the strongest remaining antagonist;
-10. Book III is now required because even that answer leaves residue.
+8. the post-Gdańsk residue remains irritating but individually explainable rather than cancelling the victory with a proof device;
+9. the discovery of the 2026 novel changes the category of the mystery without functioning as a perfect prophecy;
+10. Book III is now required because the central question has widened from **who is acting?** to **how can this artifact exist?**

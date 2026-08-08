@@ -1,4 +1,41 @@
+## 2026-08-08 — Book II compressed prototype v5: corrected mystery causality
+
+- Added `test/book-ii-compressed-prototype-v5.md` as the current non-authoritative prose test.
+- Rebuilt the 2048 investigation so Amsterdam Centraal first yields adaptive, cross-domain coordination; ordinary human operators and static preplanning are ruled out before Janus becomes the only plausible bounded actor.
+- Moved Pieter's **“It can't”** to the point where it rejects the explanation the evidence has actually earned.
+- Kept the transnational Cascade and Pieter's post-event inquiry role from v4.
+- Made the return to 2048 prove Janus substantially compliant, forcing the agency boundary to widen instead of revealing a secret rule violation.
+- Reordered the human conspiracy and Janus ancestry work so Threadkeeper is discovered only while tracing Janus's technical lineage; Pieter recognizes it then and only then encounters the missing provenance around his own early Recall choices.
+- Corrected Threadkeeper's provisional age to a plausible mid-2030s Recall-era prototype rather than a 2010s system.
+- Preserved Gdańsk as a real victory and the 2026 *Collapse* as the final category break.
+- Superseded the earlier current-order requirement that Amsterdam merely end years of active Pieter/Janus investigation; older Janus history and camouflage remain available.
+
+## 2026-08-08 — Book II compressed prototype v4: catastrophe scale and Pieter decentered
+
+- Added `test/book-ii-compressed-prototype-v4.md` as the current non-authoritative prose test.
+- Expanded the autonomy catastrophe from a primarily Rotterdam-scale emergency into a transnational, multi-sector cascade with enough human and economic consequence to make broad regulatory, insurance, standards and treaty convergence plausible.
+- Removed Pieter from the real-time catastrophe entirely. He first enters the historical thread afterward by reconstructing the failure and contributing one influential systems insight to a much larger post-catastrophe settlement.
+- Reframed the eventual “worldwide ban” as convergent liability, insurance, authorization, infrastructure, procurement and legal constraints rather than one implausible global law.
+- Preserved the core failure model: locally compliant systems and safeguards can compose into globally unsafe behaviour without a rogue AI or single failed component.
+- Updated the current Book II safety/redesign planning notes to make Pieter's absence from the event and the catastrophe's transnational scale explicit.
+
+## 2026-08-08 — Book II compressed prototype v3
+
+- Added `test/book-ii-compressed-prototype-v3.md` as a non-authoritative prose test of the redesigned Book II spine.
+- The prototype tests the nameless-Moth opening and delayed naming, lived 2048 future texture, Pieter's “It can't” response, a real-time autonomy cascade, the post-catastrophe human-authority settlement, a provisional discarded-Recall ancestry for Janus, distributed human–AI agency, repeatable commitment anomalies under skeptical pressure, Gdańsk as a genuine victory, post-victory residue, and the discovery of the 2026 *Collapse* as the final category break.
+- All newly invented dates, institutions, catastrophe mechanics, technical lineages, and connective scenes remain quarry unless separately promoted.
+
 ## 2026-08-08 — Book II redesign: widening the boundary of agency
+
+## 2026-08-08 — Preferred Book II ending candidate: impossible 2026 artifact
+
+- Preserved Gdańsk as a genuine political and emotional victory rather than immediately cancelling it with forecast proof.
+- Reframed the aftermath as irritating but individually explainable residue.
+- Made discovery/first serious reading of the obscure 2026 novel *Collapse* the best current Book II ending candidate.
+- Moved the preferred first substantive discovery of the novel from Book III to the Book II cliff edge; Book III now investigates what kind of artifact it is.
+- Preserved the book's imperfections and divergences so it enlarges the mystery rather than functioning as a literal prophecy.
+- Recorded the structural symmetry: Book I ends on an impossible event; Book II may end on an impossible artifact.
+
 
 ### Added
 
@@ -818,4 +855,3 @@ Book I manuscript prose remains unchanged.
 - Added open design questions for how concrete provenance reveals the inheritance in prose.
 
 Book I manuscript prose remains unchanged.
-

@@ -29,15 +29,15 @@ The discovery sequence should escalate through increasingly difficult explanatio
 5. She discovers that the forecasts originate in a machine or system whose mechanism is not understood consistently even by insiders.
 6. Competing explanations remain live: advanced modelling, hidden intelligence, surveillance, deliberate manufacture of events, a conspiracy whose members mistake participation for control, information from the future, or something stranger.
 7. Cases appear in which the conspirators' own decisions, resistance, or attempts to defeat a forecast were already anticipated by operationally useful forecast fragments, contingencies, or instructions with independently preserved provenance.
-8. Gdańsk becomes the decisive experimental case: Pieter genuinely breaks the apparent causal chain and stops ratification, only for Moth to reconstruct evidence showing that the apparatus was already behaving as though his characteristic refusal belonged to the route.
+8. Gdańsk becomes the decisive experimental case: Pieter genuinely breaks the apparent causal chain and stops ratification. The victory stands. In the aftermath, individually explicable preparations and older prerequisites fit the changed outcome too well, creating residue rather than proof; following that residue becomes the route toward the 2026 novel.
 
 The mystery must make real progress. Earlier explanations should not simply be discarded as false. The machine predicts; the conspiracy acts; those actions alter events; some predictions are self-fulfilling. The hard remainder is that the apparatus appears already to contain the attempts to fulfil, manipulate, suppress, or defeat it.
 
-The satisfying Book II reveal is therefore:
+The satisfying human-level Book II reveal is therefore:
 
 > **The conspiracy is real, but it is not in control.**
 
-That resolves the human mystery while preserving the larger ontological mystery.
+That resolves the human mystery while preserving the larger ontological mystery. The current best ending candidate then changes the category of the mystery: after Gdańsk's real victory and a period of irritating residue, Pieter and Moth discover the obscure 2026 novel *Collapse*. The artifact is structurally and privately accurate in ways their Janus theories cannot explain, but imperfect enough not to become a literal prophecy. Book II can therefore close not on a solved future-message mechanism but on **how can this book exist?**
 
 ## Provisional emergent-AI direction
 
@@ -63,7 +63,9 @@ Pieter should have been **influential** in the development, adoption, legitimati
 
 **Book I does not need to disclose or foreshadow these rules.** Book II may reveal them as part of the intervening technical and political history. Do not retrofit Book I merely to plant the mechanism.
 
-The preferred reveal order is now stronger than a generic flashback structure. Keep the nameless-Moth opening. Let the 2048 investigation make forbidden autonomous AI a plausible answer, then let Pieter reject it with deeply grounded certainty — in substance, **“It can't.”** Only after that certainty itself becomes evidence should Book II break backward into a dramatized real-time chapter or compact movement showing the earlier autonomy catastrophe and the safety settlement that followed. The reader should experience the catastrophe as history happening, not receive it as regulatory exposition.
+The preferred reveal order is now stronger than a generic flashback structure. Keep the nameless-Moth opening. **Amsterdam Centraal should first become a forensic coordination problem.** Moth reconstructs adaptive recommendations across unrelated human decisions, eliminates a static pre-scripted intervention and any human operator with the required combined state/latency, and traces the shared mediation substrate toward Janus. Only when autonomous Janus is the sole bounded explanation that fits should Pieter reject it with deeply grounded certainty — in substance, **“It can't.”** Only after that contradiction itself becomes evidence should Book II break backward into a dramatized real-time chapter or compact movement showing the earlier autonomy catastrophe and the safety settlement that followed. The reader should experience the catastrophe as history happening, not receive it as regulatory exposition.
+
+After the return to 2048, the audit should establish that Janus did **not** secretly cross the autonomy boundary. The safety architecture substantially holds. That failure of the obvious explanation motivates the human-conspiracy search and later composite-agent hypothesis. **Threadkeeper enters only during Janus ancestry work**: the investigation follows a surviving component/technique backward until Pieter recognizes his abandoned early Recall prototype.
 
 The catastrophe should involve many useful autonomous systems producing a severe cascade through locally rational, mandate-compliant responses to one another. The postmortem therefore justifies the human-authority rule without requiring an evil or escaped AI. Pieter can be influential in the response and settlement without being its architect.
 
@@ -91,17 +93,15 @@ Pieter discovers this before Gdańsk. His refusal there therefore targets someth
 
 Do not let this become a complete technological solution. Older cases, repeated forms, intentional noospheric practice, and hard provenance residue should increasingly show that the same structural problem may predate modern AI. The believer/skeptic pressure must remain active.
 
-### Movement III — The future selector
+### Movement III — The future selector and the impossible artifact
 
-The present composite explains much of Janus but cannot explain the hardest forecast provenance. Pieter uses Gdańsk as a genuine attempt to break the route and successfully stops ratification. After the victory breathes, Moth reconstructs prior operational evidence that already accommodated the shape of his refusal.
+The present composite explains much of Janus but cannot explain all of the older recurrence and provenance residue. Pieter uses Gdańsk as a genuine attempt to break the route and successfully stops ratification. The victory breathes and remains real. Only afterward do individually explainable preparations and older prerequisites fit the changed outcome too smoothly.
 
-The human-level solution remains **the conspiracy is real, but it is not in control**. The present-day agency solution also remains partly true: a human–AI composite can act without an autonomous AI. But the scale rises again because the present composite is no longer sufficient. The strongest remaining Book II hypothesis becomes Janus's doctrine that a future collective intelligence selects or stabilizes the histories from which it can emerge.
-
-Book II should end with the frightening possibility:
+The human-level solution remains **the conspiracy is real, but it is not in control**. The present-day agency solution also remains partly true: a human–AI composite can act without an autonomous AI. Janus interprets the remaining residue through its doctrine that a future collective intelligence selects or stabilizes the histories from which it can emerge:
 
 > **The actor may not exist yet.**
 
-Book III can then begin from an apparent future antagonist and remove that comfort by attacking the completed-sender/backward-message model while leaving the recurrence, prophecy, magic-like effects, and historical pressure intact.
+That is a strong hypothesis, not the final reveal. The preferred ending candidate follows the residue further until Pieter and Moth discover the obscure 2026 novel *Collapse*. Its impossible relation to later history leaves even the future-selector hypothesis provisional and hands Book III a larger question: **how can this book exist?**
 
 See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
@@ -239,11 +239,12 @@ Book II should escalate by repeatedly finding an actor and then discovering that
 1. **Forbidden autonomous AI** explains the apparent coordination until Pieter's certainty and the historical catastrophe reveal show why consequential machine autonomy is strongly constrained.
 2. **A real human conspiracy** explains deliberate steering, self-fulfilment and many forecast successes, but not the persistence of compatible direction across factions, refusals and changing membership.
 3. **A present human–AI composite agent** becomes the strongest operational model. The system can acquire higher-order memory, sensing, planning and reach while every consequential local act remains genuinely human. This is where Pieter's second **“because of me”** reading becomes unavoidable.
-4. **The future-selector hypothesis** becomes necessary only after the hardest provenance survives the present-agent explanation. Gdańsk is the decisive experiment: Pieter genuinely breaks the apparent political route, yet Moth's preserved evidence shows the apparatus already behaving as though his characteristic refusal belonged to it.
+4. **The future-selector hypothesis** becomes a serious late model after the hardest residue survives the present-agent explanation. Gdańsk is the decisive experiment: Pieter genuinely breaks the apparent political route; the aftermath fits too cleanly without proving that his refusal was known in advance.
+5. **The impossible artifact** becomes the preferred final escalation when following that residue surfaces the 2026 novel *Collapse*, which neither the present-agent model nor the future-selector doctrine can comfortably explain.
 
 The conspiracy remains real throughout. Earlier explanations should be nested rather than discarded. The Book II solution is humanly satisfying but ontologically destabilizing: **the conspiracy is real, but it is not in control; the present distributed intelligence is real enough to matter, but it may not be the largest relevant agent.**
 
-Book II ends by handing Book III an apparent antagonist at a larger scale: transformed future humanity or another future collective whose existence seems to constrain its own history. Book III must then test and partially dismantle that model rather than merely escalating it again.
+Book II's preferred ending hands Book III something stranger than a single larger antagonist: the 2026 novel *Collapse* as an impossible artifact. A future collective intelligence remains a serious hypothesis, but Book III must ask what causal relation could make the artifact possible and whether a future actor is itself still too small a boundary.
 
 ## Gdańsk false climax and personal veto
 
@@ -255,9 +256,9 @@ Before the confrontation, establish the stakes concretely:
 
 The personal-veto scene is the emotional anchor. It must hold the contradiction rather than resolve it: a non-refusable system is inhuman because it can absorb or override refusal, while a fully refusable system may fail to preserve the care, memory, coordination, and access people built it to provide.
 
-Pieter stops ratification. After the victory has been allowed to breathe, Moth's archive or ledger reconstructs evidence that predates the intervention and shows the apparatus already accommodating the shape of his refusal. The mystery changes from “How do we stop Janus?” to “How could the pattern contain Pieter's free choice, and why did stopping Janus fulfil rather than defeat it?”
+Pieter stops ratification. After the victory has been allowed to breathe, the aftermath begins to fit too cleanly without offering a smoking gun: fallback structures, prior decisions and older prerequisites become useful precisely because the ratification failed, yet each has an ordinary local explanation.
 
-The post-Gdańsk chapters pursue that question through Moth's archive, the 2006 forecast, Prague, provenance disputes, the ledger, and Janus's continuity.
+The post-Gdańsk chapters pursue that residue through Moth's archive, the 2006 forecast, Prague, provenance disputes, the ledger, Janus's continuity, and older lineages. The best current ending candidate is that this trail reaches the obscure 2026 novel *Collapse*.
 
 ## Historical source pool: early era — belonging fractures
 

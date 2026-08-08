@@ -21,7 +21,7 @@ The three-era braid remains a useful source of chronology and echoes, but it no 
 ### Late era: 2028–2048 — connection
 
 - **Book I:** the private neural work begun near the middle/late threshold matures into the music device, memory layer, latent semantic network, and cognitive loop, culminating at Amsterdam Centraal, which appears to be the third ending.
-- **Book II:** P attempts to control the transformation, stops ratification at Gdańsk, and discovers that his resistance was already part of the forecast.
+- **Book II:** P attempts to control the transformation and genuinely stops ratification at Gdańsk. The aftermath leaves unexplained residue, and the preferred ending follows that residue to the impossible 2026 novel *Collapse*.
 - **Book III:** he adopts the noosphere as his strongest unproven model, confronts an overwhelmingly strong attractor, discovers only a possible boundary in genuine novelty, destroys the method, and relinquishes authority.
 
 ## Section test

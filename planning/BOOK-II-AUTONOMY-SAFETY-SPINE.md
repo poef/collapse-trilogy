@@ -42,7 +42,7 @@ The retained-human-authority mechanism now performs one precise job inside a lar
 
 - **Movement I:** forbidden autonomous AI becomes a plausible explanation; Pieter's **“It can't”** certainty triggers the historical catastrophe reveal; the reader learns that the anti-autonomy settlement is real and substantially effective.
 - **Movement II:** valid human authorization stops being reassurance and becomes evidence. The complete human–AI loop emerges as a plausible higher-order agent. Pieter recognizes the second Book II meaning of **“because of me.”**
-- **Movement III:** Gdańsk shows that this present composite still cannot explain all forecast provenance, forcing the apparent actor upward into Janus's future-collective hypothesis.
+- **Movement III:** Gdańsk is a genuine victory. Its aftermath leaves residue the present composite cannot fully explain; the preferred ending follows that residue to the impossible 2026 novel, while Janus's future-collective doctrine remains a live but insufficient hypothesis.
 
 See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
@@ -103,7 +103,7 @@ The catastrophe should remain arguable after the fact. Several safeguards can ha
 
 ## Historical catastrophe and reveal order
 
-The retained-human-authority settlement should be **earned by a real historical catastrophe**, not adopted because the novel needs a convenient rule. The current strongest shape is a cascade in which many ordinary autonomous systems make locally defensible decisions inside their mandates, react to one another at machine speed, and jointly produce severe human and economic harm. No rogue superintelligence is required; the postmortem can truthfully find that the systems substantially did what they were authorized to do.
+The retained-human-authority settlement should be **earned by a real historical catastrophe**, not adopted because the novel needs a convenient rule. The current strongest shape is a transnational cascade in which many ordinary autonomous systems make locally defensible decisions inside their mandates, react to one another at machine speed, and jointly produce severe human and economic harm across several essential sectors and jurisdictions. No rogue superintelligence is required; the postmortem can truthfully find that the systems substantially did what they were authorized to do.
 
 The catastrophe should teach society a powerful, reasonable, but incomplete lesson:
 
@@ -121,7 +121,7 @@ The preferred sequence is:
 2. The possibility of forbidden autonomous AI becomes a plausible explanation.
 3. Pieter rejects it with unusual certainty: in substance, **“It can't.”**
 4. The reader initially receives the certainty before its provenance.
-5. When the investigation makes that certainty causally important, Book II breaks backward into a full real-time historical chapter or compact movement showing the earlier autonomy catastrophe and, where useful, Pieter's participation in the response that followed.
+5. When the investigation makes that certainty causally important, Book II breaks backward into a full real-time historical chapter or compact movement showing the earlier autonomy catastrophe. Pieter should **not** be present in the real-time catastrophe; history must not bend around him. He enters only afterward through inquiry, reconstruction, standards work, or the broader response.
 6. The chapter should dramatize the event rather than summarize a regulatory history. The political/technical settlement can then be shown emerging from consequence.
 7. Returning to 2048, the safety architecture becomes a strong answer to the mystery for a time. Later evidence exposes its compositional blind spot.
 
@@ -129,7 +129,7 @@ This preserves Book II as a mystery. The historical chapter should **deepen an a
 
 ### Pieter's certainty
 
-Pieter's “it can't” position should have emotional as well as technical provenance. He has seen what autonomous machine-speed action can do and was involved enough in the settlement that followed to trust the boundary deeply. His later recognition should therefore cost him something: not merely “the regulation had a loophole,” but **a good architecture he helped defend solved the problem it was built to solve while hiding a different scale of agency**.
+Pieter's “it can't” position should have emotional as well as technical provenance. He has studied and reconstructed what autonomous machine-speed action did, and was involved enough in the settlement that followed to trust the boundary deeply. He need not have witnessed the catastrophe itself. His later recognition should therefore cost him something: not merely “the regulation had a loophole,” but **a good architecture he helped defend solved the problem it was built to solve while hiding a different scale of agency**.
 
 Keep his exact historical role open. He remains influential, not necessarily the architect.
 
@@ -236,4 +236,4 @@ The route into that future is therefore not failure to preserve human agency.
 
 It is the possibility that **human agency was preserved locally and composed into something larger**.
 
-Book II should then deliberately outrun this mechanism. Gdańsk leaves the present composite unable to explain the hardest provenance and makes a future collective intelligence the strongest remaining hypothesis. Book III begins from that larger apparent actor and asks whether even **future intelligence** is too small a boundary — whether the relevant pressure belongs instead to the structure of reachable possibility, the noosphere, or some still-unresolved relation between meaning and history.
+Book II should then deliberately outrun this mechanism. Gdańsk leaves the present composite unable to explain all of the residue without cancelling Pieter's genuine victory. In the preferred ending candidate, tracing that residue surfaces the obscure 2026 novel *Collapse* as an impossible artifact. Janus's future-collective doctrine remains one serious explanation, but Book III begins from the larger problem of how such an artifact can exist and whether even **future intelligence** is too small a boundary — whether the relevant pressure belongs instead to the structure of reachable possibility, the noosphere, or some still-unresolved relation between meaning and history.

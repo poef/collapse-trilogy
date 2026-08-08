@@ -70,7 +70,7 @@ The principal cast does not contain the world. Short signals and brief lives out
 
 Before detailed book planning, use `structure/TRILOGY-IRREVERSIBLE-TURNS.md` as the current provisional architecture. It organizes the trilogy around irreversible changes to character futures, reader models, and reread meaning rather than enforcing the older equal three-era/nine-act symmetry.
 
-Book II is currently Moth-led: she begins nameless, readers invest in her before familiar Book I characters return, and Pieter enters only when the mystery or later trilogy requires him. Early Janus may have an Anonymous-like porous collective form without the influence being named. The Gdańsk proof should arise from operationally motivated forecast provenance rather than an arbitrary sealed prophecy.
+Book II is currently Moth-led: she begins nameless, readers invest in her before familiar Book I characters return, and Pieter enters only when the mystery or later trilogy requires him. Early Janus may have an Anonymous-like porous collective form without the influence being named. Gdańsk should remain a genuine victory. Operational forecast provenance may remain as clue material, but the preferred ending should not turn it into decisive proof; the current best candidate follows post-Gdańsk residue to the impossible 2026 novel *Collapse*.
 
 Book III may let Pieter become more capable at recognizing or interacting with anomalous effects, but magic must remain less glamorous, context-bound, and unknowable rather than becoming a reliable supernatural technology. Pieter may also become less central if another viewpoint gives the novel a stronger human form.
 

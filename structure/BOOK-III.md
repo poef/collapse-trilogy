@@ -1,16 +1,16 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
-## Book II handoff — the apparent actor has moved into the future
+## Book II handoff — an impossible artifact
 
-Book II should now end with a stronger apparent solution than generic “future information.” The present conspiracy is real, and the present human–AI composite is agent-like, but Gdańsk leaves the hardest forecast provenance unexplained. Janus's strongest remaining doctrine is therefore that a **future collective intelligence** selects or stabilizes the histories from which it can emerge.
+The preferred Book II ending no longer hands Book III only an apparent future antagonist. Gdańsk remains a genuine victory; its aftermath leaves residue; and following that residue surfaces the obscure 2026 novel *Collapse*. The artifact is too structurally and privately accurate to fit comfortably inside the Janus/conspiracy models, but too imperfect to function as a deterministic transcript.
 
-Pieter enters Book III with an antagonist large enough to fight: transformed future humanity, or some descendant collective, appears to be the missing centre of agency. Book III should take that model seriously enough that defeating it would seem to solve the trilogy.
+Pieter enters Book III with a harder problem: **how can this book exist?** Janus's doctrine that a future collective intelligence selects or stabilizes histories remains one serious candidate explanation, and Book III should take it seriously enough to attack rather than dismiss it.
 
-The first major conceptual victory of Book III is then negative: the easy completed-sender/backward-message model fails. Stable arbitrary information from a fully formed future knower is not what the evidence demonstrates.
+A major conceptual victory of Book III can still be negative: the easy completed-sender/backward-message model fails. Stable arbitrary information from a fully formed future knower is not what the evidence demonstrates, and the book's discrepancies may be part of why.
 
-But the prophecies, recurrences, magic-like effects, and apparent historical pressure remain. The scale therefore rises again. Book III asks whether the relevant “agency” belongs not to a future individual or collective at all, but to an attractor, the structure of reachable possibility, a noospheric relation between meanings across time, or something the available categories still fail to capture.
+But the artifact, prophecies, recurrences, magic-like effects, and apparent historical pressure remain. The scale therefore rises again. Book III asks whether the relevant “agency” belongs not to a future individual or collective at all, but to an attractor, the structure of reachable possibility, a noospheric relation between meanings across time, or something the available categories still fail to capture.
 
-The transition should feel like losing an enemy, not gaining an answer.
+The transition should feel like losing an enemy while the impossible object remains on the table.
 
 ## Primary goal — make benevolent convergence frightening
 
@@ -123,7 +123,7 @@ The stable compass is Pieter's practical problem: what can be stopped, what must
 
 ## Arc
 
-The early era reveals the moral turn by which Pieter stopped trying to belong and profited from the second collapse. The middle era reinterprets AI mediation, semantic vectors, the obscure 2026 novel, and the neural company. The late era proves the Book II time-message theory impossible, then searches for an explanation that can hold the surviving prophecy evidence.
+The early era reveals the moral turn by which Pieter stopped trying to belong and profited from the second collapse. The middle era reinterprets AI mediation, semantic vectors, the obscure 2026 novel discovered at the end of Book II, and the neural company. Book III begins by asking what kind of artifact the novel is and how it can stand in such a relation to later history. The late era must rule out overly simple time-message or completed-future-sender theories while preserving the anomalous evidence.
 
 Pieter adopts the noosphere as his strongest working model. The trilogy never objectively confirms that he is right.
 
@@ -148,7 +148,7 @@ Book III is not required to braid these source pools as equal narrative strands.
 
 - Contemporary AI appears as a small real precursor of semantic mediation.
 - High-dimensional machine representations make cross-language meaning operational while remaining unreadable to unaided humans.
-- The 2026 novel appears, fails to settle into one accepted reading, and accumulates contradictory reception.
+- The 2026 novel, discovered as Book II closes, is investigated as an impossible artifact; its failed reception and contradictory readings become evidence rather than a late reveal.
 - Real neural prototypes and silent-articulation systems lead Pieter to acquire the company later seen in Book I.
 - Pieter's archive is recognized as an earlier version of the same operation: messy human material mapped into one semantic taxonomy.
 - Pieter reinterprets the music device: its success depended partly on refusing to tell him exactly what another person meant. The first humane instrument left him responsible for the gap the later system tried to eliminate.
@@ -278,7 +278,7 @@ The final intervention must be weaker and more human: story, plurality, interpre
 
 ## The existing book and sacrifice
 
-- Pieter discovers that the 2026 novel already carries a durable pattern of incompatible interpretation.
+- Pieter discovers that the already-found 2026 novel carries a durable pattern of incompatible interpretation, shifting it from impossible evidence toward a possible intervention.
 - Its absurdity and apparent literary failure should remain visible.
 - He cannot know whether it is prophecy, coincidence, influence, or a pattern he creates by treating it as such.
 - He acquires the adaptation rights and commits his wealth.

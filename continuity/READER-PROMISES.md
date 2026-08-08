@@ -20,7 +20,7 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | Are the documentary fragments being assembled by someone? | Book I | Book III | connect social collage to distributed authorship | OPEN |
 | Is 2171 a forecast or an attractor? | Book II or III | End | remain partly ambiguous | OPEN |
 | Why do chapter headings become unreliable? | first deviation | Book II–III | noospheric adjacency and book mechanism | OPEN |
-| Does the book exist inside the story? | subtle early clues | Book III | reveal physical 2026 artefact | PROVISIONAL |
+| Does the book exist inside the story? | subtle early clues | Book II ending candidate | reveal physical 2026 artefact as an impossible object | PROVISIONAL |
 | What does reading the book do? | subtle formal clues | End | strengthens counter-pattern | PROVISIONAL |
 | Who wrote the book? | publication form / writer traces | End | distributed authorship | PROVISIONAL |
 | Is the narrator reliable? | Opening | End | sincere but knowledge-limited | OPEN |
@@ -52,7 +52,7 @@ At the end of each act:
 | Did he predict the market or help cause it? | Book I–II | Book II–III | detection and creation remain entangled | OPEN |
 | What parts of a person are absent from the memory archive? | Book I | Trilogy | emotional and cognitive consequences deepen | OPEN |
 | Can complete shared memory remain intimacy rather than absorption? | Book I | Trilogy | no single answer | OPEN |
-| Why did the 2026 novel appear to fail? | Book III | End | obscurity and incompatible reading may be functional | OPEN |
+| Why did the 2026 novel appear to fail? | Book II ending / Book III | End | obscurity and incompatible reading may be functional | OPEN |
 
 | Why does Babel recur without traceable transmission? | Book I–II | late Book III | recurrent noospheric form / future attractor | OPEN |
 | Are the magical cases evidence, coincidence, or creations of P's archive? | Book I–II | never fully singular | several explanations remain true | OPEN |
@@ -120,7 +120,7 @@ At the end of each act:
 - The two-line opening is not immediately explained. Amsterdam Centraal should feel like a sufficient decoding: both Pieter and the reader may believe it is the third ending. Book Two must not disabuse that reading until at or near its end, when Amsterdam can be revealed as both a real ending and the ignition of a larger one.
 - Samira carries the immediate Amsterdam event in present tense while Pieter is absent. The prose must let the reader perceive the crowd recurrence, causal exclusion, and emotional consequence before Pieter reconstructs or interprets them.
 - The final speaker-position of the opening is Pieter at the end of Book Three immediately before the book-as-spell. Earlier readings remain valid partial meanings.
-- Gdańsk delivers a real political victory before Moth reconstructs pre-existing operational forecast evidence that turns it into a deeper mystery.
+- Gdańsk delivers a real political victory. Its aftermath leaves irritating but individually explainable residue; the preferred ending candidate follows that residue to the impossible 2026 novel rather than cancelling the victory with a forecast-proof device.
 - Moth’s actions become legible through custodial constraints before her motive or allegiance is settled.
 - Janus’s future-collective-intelligence doctrine is introduced as belief, not retroactive fact.
 - Connected dialogue may initially seem incomplete; later encounters with refusers and incompatible people reveal what has been omitted.

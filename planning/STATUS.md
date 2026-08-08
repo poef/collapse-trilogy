@@ -60,9 +60,9 @@ The catastrophe is a historical hinge, not the whole spine. It should show usefu
 
 Back in 2048, valid human authorization becomes the next mystery rather than reassurance. Moth discovers a real Janus/JASON conspiracy, but no faction contains the whole direction. The strongest present-day answer becomes the complete human–AI loop: AI supplies memory, prediction and routing; humans supply judgement, authority, legitimacy and action. This earns Book II's second reading of **“because of me”** in two linked senses: Pieter helped preserve local human agency and thereby helped create a topology in which distributed higher-order agency could emerge; and **some real cognitive or structural part of Janus descends from Pieter himself**. The exact inheritance mechanism remains open, but the causal inheritance is canon. His safety work solved a real problem while drawing the agency boundary at the wrong scale. Pieter discovers the personal inheritance before Gdańsk, making his refusal there a confrontation with something partly descended from him rather than a wholly external enemy.
 
-Older recurrence and increasingly strong anomalous/noospheric evidence prevent this technological answer from becoming complete. At Gdańsk Pieter acts with the new understanding and genuinely stops ratification. After the victory breathes, Moth reconstructs prior operational evidence already accommodating the shape of his refusal. The conspiracy is real but not in control; the present composite is agent-like but still insufficient to explain the hardest provenance.
+Older recurrence and increasingly strong anomalous/noospheric evidence prevent this technological answer from becoming complete. At Gdańsk Pieter acts with the new understanding and genuinely stops ratification. The victory must remain emotionally real. Only afterward does irritating residue accumulate: preparations and historical prerequisites accommodate the changed outcome too cleanly, while each remains individually explainable and therefore incapable of proving that Pieter's refusal was forecast.
 
-Book II ends by scaling the apparent actor upward again. Janus's future-selector doctrine becomes the strongest remaining hypothesis: a future collective intelligence may be selecting or stabilizing histories from which it can emerge. The handoff to Book III is: **the actor may not exist yet.**
+**Preferred Book II ending candidate:** tracing that residue leads Pieter and Moth to the obscure failed 2026 novel *Collapse*. Its mixture of structural accuracy, selected private or otherwise unavailable detail, and meaningful discrepancies makes it harder to explain than the Janus/conspiracy models built so far without turning it into a perfect prophecy. Book II should end on the discovery or first serious reading of this impossible artifact. Janus's future-selector doctrine remains an important hypothesis, but the handoff to Book III becomes the larger question: **how can this book exist?**
 
 See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
@@ -120,7 +120,7 @@ The trilogy also now has an explicit reread ambition: Book II should provide eno
 2. Keep the known Book I continuity debts logged but untouched until the planned full-book pass.
 3. Preserve the Movement IV confrontation and Amsterdam's event-before-explanation form unless substantive reader feedback identifies a failure.
 4. After the feedback round, perform one coordinated Book I continuity/ordering pass rather than local repairs.
-5. Then design Book II around Moth's forecast mystery and the likely retained-human-authority safety spine: first impossible forecast, suspicion of forbidden autonomy, valid human authorization, competing hypotheses, machine reveal, conspiracy reveal, hard distributed-agency residue, Pieter's later entry and prior influence on the safety architecture, clue ledger, and Gdańsk false victory; fit the 2006 folder, Prague, ledger, Janus history, and any Amsterdam material only where the mystery requires them.
+5. Then design Book II around the corrected mystery chain: Amsterdam forensics establishes adaptive coordination, rules out ordinary human/static-plan explanations and makes Janus the only plausible bounded actor; Pieter's **“It can't”** triggers the historical catastrophe/safety reveal; the 2048 audit proves Janus compliant; a real human conspiracy explains part but not all of the direction; Janus ancestry leads to Threadkeeper and Pieter's missing provenance; the composite-agent hypothesis widens the actor again; Gdańsk remains a real victory before the 2026 artifact breaks the category.
 6. Defer final interface rendering and trilogy-wide kintsugi repair until the appropriate firing points.
 
 ## Accepted test-reading conclusions
@@ -131,7 +131,7 @@ The trilogy also now has an explicit reread ambition: Book II should provide eno
 - Pieter closes the put-warrant position before 9/11;
 - the dot-com crash ends early-Web optimism but is not itself a world ending;
 - 9/11 is the second world ending and may become Movement II’s immediate-documentary final scene;
-- Amsterdam Centraal ends denial after years of Janus investigation rather than beginning the mystery;
+- Amsterdam Centraal now serves as the immediate forensic problem that earns Janus as the leading 2048 explanation; older Janus history may predate it, but the earlier “years of active Janus investigation before Amsterdam” requirement is superseded;
 - Renske's anger is relational and practical, rooted in a shared future changed without discussion;
 - the real multi-tenant/proprietary-module transition is dramatically stronger than the licence-server invention;
 - closing chimes, character idiolect, and confrontation shape are too uniform;
@@ -194,7 +194,7 @@ Current refinements include:
 - nameless pre-Moth opening and Moth-led Book II viewpoint rhythm;
 - early Janus with a loose Anonymous-like social form, without naming the influence;
 - optional JASON/Janus distinction only if it earns narrative value;
-- Gdańsk forecast proof through operationally motivated fragments/provenance rather than an authorial sealed-envelope device;
+- the exact post-Gdańsk residue and trail that leads to the 2026 novel without becoming another authorial proof device;
 - distinct formal metaphors required for Books II and III;
 - Book III short-story/research-artifact interruptions as an option;
 - Janus inevitability as doctrine/hypothesis, Pieter's later fear that it may be true, and only a possible alternative;
@@ -304,3 +304,7 @@ See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
 - The settlement genuinely works against conventional autonomous machine authority; Book II's residue is the higher-order agency of the compliant human–AI loop.
 - Treat Amsterdam Centraal's emotional core as protected. No Book I exposition is required; later continuity edits should be minor and only if mechanics demand them.
 - The exact catastrophe domain, date, casualty scale, jurisdictional response, and Pieter's specific role remain open.
+
+## Current prose test
+
+`test/book-ii-compressed-prototype-v4.md` is the current compressed prose-first test of Book II. It is deliberately non-authoritative and invents connective machinery as quarry. Evaluate whether the redesigned mystery spine now carries enough suspense, ordinary future life, emotional consequence, Gdańsk payoff, and final category break before promoting any implementation details.

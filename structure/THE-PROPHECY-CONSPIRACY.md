@@ -61,13 +61,15 @@ The mystery should now be designed around four increasingly large candidate acto
 1. **forbidden autonomous AI** — plausible because the coordination looks machine-like, then ruled out as the complete explanation when the retained-human-authority regime is shown to hold;
 2. **the human conspiracy** — real and causally important, but unable to account for compatible direction across factions, refusals and organizational discontinuity;
 3. **the present human–AI composite** — the strongest operational explanation for current higher-order agency, and the point at which Pieter acquires the second reading of **“because of me”**;
-4. **a future collective intelligence** — the strongest remaining Book II hypothesis after Gdańsk shows that present agency does not exhaust the forecast provenance.
+4. **a future collective intelligence** — a strong late Book II hypothesis after Gdańsk shows that present agency does not exhaust the residue, but not the final answer; the preferred ending candidate then introduces the 2026 novel as an artifact none of the current theories comfortably explains.
 
 Each answer must remain partly true. Do not structure the book as a series of gotchas in which the previous explanation becomes meaningless.
 
 The final Book II scale jump should be emotionally legible as:
 
 > **The actor may not exist yet.**
+
+This remains a serious hypothesis, not the preferred final Book II reveal. The current best ending candidate goes one step stranger by surfacing the 2026 novel *Collapse* and asking **how can this book exist?**
 
 See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
@@ -158,7 +160,7 @@ Use four interacting pressures:
 - **personal exposure:** every available intervention threatens a life, relationship, dependency, or responsibility that matters independently of the mystery; before Gdańsk Pieter also learns that some real part of Janus descends from him, so opposing it is no longer opposition to a wholly external system;
 - **interpretive consequence:** naming, publishing, attacking, or resisting the conspiracy can help produce the outcome.
 
-Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then Moth reconstructs earlier forecast fragments, contingencies, or instructions showing that the apparatus was already behaving as though his refusal and method belonged to the route. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
+Pieter's defensible victory occurs at Gdańsk: he genuinely stops ratification and materially changes the political route. Do not immediately negate this with proof that the apparatus predicted his exact refusal. Instead, the aftermath contains preparations and historical prerequisites that fit the changed outcome too smoothly while remaining individually explainable. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
 
 Moth initially owns the clue path. She does not need to know the final answer and may herself be discovering how little the surrounding organization understands. Later she may control access and ordering within the archive, and may understand Pieter's predictable refusals well enough to make them part of the route.
 
@@ -230,9 +232,10 @@ By the end of Book II, Moth, Pieter, and the reader can reasonably establish sev
 2. members possess and act on forecasts, sometimes making them self-fulfilling;
 3. consequential autonomous AI is genuinely constrained rather than secretly ubiquitous;
 4. the present human–AI mediation loop can nevertheless behave as a higher-order agent while individual humans remain locally free;
-5. that present agent explains much of the coordination but not the hardest preserved forecast provenance;
-6. Gdańsk shows that Pieter's genuine refusal changes the political outcome while earlier operational evidence already accommodates the shape of that refusal;
-7. Janus therefore interprets the remaining residue as selection or pressure from a future collective intelligence.
+5. that present agent explains much of the coordination but not all of the older recurrence and provenance residue;
+6. Gdańsk shows that Pieter's genuine refusal changes the political outcome while the aftermath still fits too cleanly to close the mystery;
+7. Janus interprets the remaining residue as selection or pressure from a future collective intelligence;
+8. the preferred ending candidate then surfaces the 2026 novel *Collapse*, an artifact that leaves even that explanation insufficient.
 
 The Book II human solution is still:
 
@@ -244,7 +247,9 @@ The Book II agency solution is now:
 
 The Book II cliff edge is larger:
 
-> **The present system may not be the largest relevant agent. The actor may not exist yet.**
+> **The present system may not be the largest relevant agent.**
+
+Janus can interpret that residue as evidence that **the actor may not exist yet**. The preferred final escalation, however, is the discovery of the 2026 novel: an impossible artifact that leaves even the future-selector explanation provisional.
 
 The novel does not certify literal backward messages from an already completed future. It ends with that model as the strongest remaining target for Book III, not as solved cosmology.
 
