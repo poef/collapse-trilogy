@@ -158,13 +158,17 @@ Hidden intervention may have affected conditions. It may have sharpened a vulner
 
 # BOOK II — AGENCY
 
+Book II's governing structural move is a **widening boundary around the actor**. Each turn finds a real explanation, then discovers that it does not contain enough agency to explain the remaining evidence.
+
+See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
+
 ## Turn 5 — The nameless woman encounters a forecast that should not exist
 
 Book II begins with the woman who will later be known as Moth.
 
 Until she acquires that name, **she remains nameless**. Do not replace the absence with another personal name.
 
-The prose should initially be immediate and under-contextualized: evidence before explanation. Let the missing name feel natural rather than withheld. A slightly failed but still uncanny forecast is a strong way to establish her: other people celebrate its accuracy; she preserves the mismatch.
+The prose is immediate and under-contextualized: evidence before explanation. A slightly failed but still uncanny forecast is a strong opening because other people celebrate the accuracy while she preserves the mismatch.
 
 She works inside or adjacent to an institutional world whose complete structure she does not understand.
 
@@ -172,15 +176,11 @@ She encounters forecasts.
 
 At first they look like exceptional intelligence.
 
-Then one forecast contains something whose accuracy cannot comfortably be explained by the information available when it was produced.
+Then one contains something whose accuracy or operational usefulness cannot comfortably be explained by the information available when it was produced.
 
 ### What becomes irreversible
 
-She can no longer treat the forecasts simply as good analysis.
-
-She begins preserving provenance and contradictory versions rather than accepting institutional explanations.
-
-This eventually contributes to her becoming Moth.
+Moth can no longer treat the forecasts simply as good analysis. She begins preserving provenance, failed versions, contradictory records, and details other people smooth away.
 
 ### Reader engine
 
@@ -188,218 +188,188 @@ This eventually contributes to her becoming Moth.
 
 ### Viewpoint principle
 
-Let the opening belong to her for long enough that readers become invested in her as a protagonist before familiar Book I characters return. After that, Book II may alternate Moth, Pieter and selected other viewpoints when each carries an independent causal line.
-
-Book II may remain mostly Moth's story. Do not add Pieter merely because he is the trilogy's protagonist. Bring him in only when his presence is needed by the mystery, by Book III, or by the trilogy's opening promise.
+Let the opening belong to her for long enough that readers become invested in her before familiar Book I characters return. Book II may remain mostly Moth's story.
 
 ---
 
-## Turn 6 — The conspiracy is real
+## Turn 6 — The conspiracy is real, and forbidden autonomy becomes plausible
 
 Moth discovers that people act on the forecasts.
 
-Money moves.
-
-Research programmes are favoured or abandoned.
-
-Standards shift.
-
-People are recruited.
-
-Institutions are nudged.
-
-Events are sometimes deliberately pushed toward predicted outcomes.
+Money moves. Research programmes are favoured or abandoned. Standards shift. People are recruited. Institutions are nudged. Some predicted outcomes are deliberately manufactured.
 
 There really is a conspiracy.
 
+At the same time, the coordination increasingly resembles something an autonomous machine might produce. Decisions appear complementary across organizations; preparations predate visible need; no human author seems to possess the whole plan.
+
+In the 2048 political and technical world, consequential autonomous AI is strongly constrained. This makes illegal autonomy a plausible thriller answer rather than an everyday assumption: perhaps the system has escaped the boundary everyone believes exists.
+
+Pieter eventually enters Moth's investigation and rejects this explanation with confidence whose provenance the reader has not yet been shown:
+
+> **It can't.**
+
 ### Early Janus form
 
-Early Janus should feel loosely recognizable to readers familiar with Anonymous without ever naming or explaining that influence.
-
-Useful properties include:
-
-- no clean membership boundary;
-- a shared identity anyone can claim;
-- contradictory factions;
-- operations and statements with uncertain provenance;
-- recognizable recurring style or signatures;
-- continuity created by imitation, memory and repeated use rather than a stable command hierarchy.
-
-Do not force this model if it harms the story.
-
-### Possible JASON / Janus distinction
-
-If the accidental distinction proves useful:
-
-- **JASON** may denote a finite human or institutional apparatus that handles forecasts, routing and interventions;
-- **Janus** may denote the older distributed identity or pattern that no single faction contains.
-
-Do not invent an acronym merely to justify JASON. Keep the distinction only if it earns narrative value.
+Early Janus can remain porous and Anonymous-like: no clean membership boundary, contradictory factions, shared identity, uncertain provenance, recurring style, operations claimed and disclaimed. If the JASON/Janus distinction earns its keep, JASON may name a finite apparatus while Janus names the broader distributed identity or pattern.
 
 ### What becomes irreversible
 
-The straightforward supernatural explanation temporarily becomes less necessary.
-
-The forecasts may come true because people are making them come true.
-
-The reader receives a substantial mystery solution.
+The reader has two substantial actors to investigate: a real conspiracy and a possible forbidden machine actor behind it.
 
 ### New reader question
 
-> **If the conspiracy manufactures the future, who is really controlling whom?**
+> **If the conspiracy manufactures some forecasts, what is coordinating the conspiracy?**
 
 ---
 
-## Turn 7 — The machine exists, but explanation fractures
+## Turn 7 — “It can't”: the catastrophe explains the rule, and the rule holds
 
-Moth eventually reaches the system that produces or mediates the forecasts.
+Pieter's certainty becomes causally important enough that Book II breaks backward into the earlier autonomy catastrophe.
 
-It is real.
+Do not summarize it as regulatory history. Show the event in real time.
 
-The discovery does not solve the mystery.
+Many useful autonomous systems make locally defensible decisions inside legitimate mandates. Their reactions to one another at machine speed produce a severe cascade. The exact domain remains open, but the causal texture should resemble a mature socio-technical disaster: interacting safeguards, partial models, correlated optimization, authority and incentive effects, timing, accumulated exceptions, and locally rational defensive action.
 
-Different people sincerely believe incompatible explanations:
+No evil superintelligence or singular malfunction is required.
 
-- advanced modelling;
-- privileged intelligence;
-- hidden surveillance;
-- physical anomaly;
-- self-fulfilling coordination;
-- information from the future;
-- divination or magic;
-- a vast conspiracy pretending not to understand its own machinery.
+The post-catastrophe settlement draws a hard lesson: consequential artificial systems may model, predict, recommend, mediate, coordinate and remember, but consequential authority must terminate in accountable humans or human institutions.
 
-Some forecasts can be explained by manipulation.
+Pieter is influential in making that settlement technically or politically credible. He is not required to be its architect.
 
-Some cannot.
-
-Failed forecasts matter.
-
-Ambiguous forecasts matter.
-
-The hard residue survives methodological scrutiny.
-
-### The machine is constrained by design
-
-A crucial part of the Book II investigation is that the surrounding civilization has already tried to prevent the obvious autonomous-AI catastrophe. Consequential AI authority is constrained; real human authorization remains present at important boundaries.
-
-Moth's investigation should therefore repeatedly find evidence that the rules were followed. This weakens the easy answer that a secret autonomous system simply seized control. The harder possibility is that the mediation/forecasting system can coordinate human decision-makers so that the **combined loop** behaves coherently without any one component containing the whole agent.
-
-Pieter was influential in shaping or legitimizing this safety architecture, though not necessarily its architect. Book II may reveal that history when it becomes causally useful; Book I need not plant it in advance.
-
-### The reader learns why only after Pieter is certain
-
-Keep this history out of the Book II opening. The Moth-led mystery should first make forbidden autonomous AI a plausible answer. Pieter then rejects that answer with a confidence whose source has not yet been shown. When the investigation forces the issue, break into a dramatized historical chapter or compact movement showing the earlier autonomy catastrophe: useful systems, legitimate mandates, machine-speed interaction, severe aggregate harm, and no necessary rogue actor.
-
-The resulting settlement should genuinely constrain consequential machine autonomy. Returning to the present, that fact narrows the mystery rather than solving it. The question becomes how a compliant human-authorized network can still display coherent higher-order behaviour.
-
-This later reveal may deepen Amsterdam Centraal retrospectively but must not rewrite its emotional core or turn it into a direct Janus execution.
-
-See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+Returning to 2048, Moth verifies the uncomfortable fact: **the safety architecture substantially works.** Important actions really do have human authorization. The obvious rogue-AI explanation fails.
 
 ### What becomes irreversible
 
-The reader can no longer dismiss everything as conspiracy.
+The reader can no longer explain Book II by discovering one secret autonomous system that broke the rules.
 
-The conspiracy has itself become part of the evidence.
+The safety architecture itself becomes evidence.
+
+### New reader question
+
+> **If the AI cannot act and the humans really are acting, why does the whole still look like an agent?**
 
 ---
 
-## Turn 8 — Moth discovers that preservation creates continuity
+## Turn 8 — The human machine: agency appears in the organization of actors
 
-Moth's archive becomes large enough for a new fact to become visible.
+Moth follows the human chain.
 
-The organization she has been documenting is not as continuous as later participants believe.
+The conspirators have real motives, make real choices, disagree, defect, improvise, refuse and sometimes work at cross-purposes. No faction contains a complete global plan. Yet compatible direction survives personnel changes, exposure, local defeats and contradictory beliefs.
 
-Names recur.
+The strongest present-day explanation becomes the complete mediated loop:
 
-Methods recur.
+- AI provides persistent memory, prediction, routing, synthesis and observation;
+- humans provide judgement, interpretation, legal authority, legitimacy, novelty and physical action;
+- consequences return as new observations;
+- the whole adapts faster than any participant can model it.
 
-People imitate old decisions.
+Humans are not puppets or ceremonial approval buttons. Their autonomy is real. It is part of the mechanism.
 
-Contradictory factions all claim provenance.
+### Moth's preservation creates continuity
 
-Historical versions have been discarded, rewritten and rediscovered.
+Moth's archive of discarded versions, failed predictions and contradictory factions becomes large enough to reveal that Janus is less historically continuous than its participants believe. By preserving states that would otherwise disappear, she may also give the distributed pattern a better memory of itself.
 
-Moth has preserved the discarded states.
+She has not merely documented the agent. Her defensible act of preservation may have become one component of its continuity.
 
-For the first time, the larger pattern can remember what it used to be.
+### Pieter's second “because of me”
+
+Pieter recognizes that the anti-autonomy architecture did not fail. It solved the problem it was designed to solve while helping create the topology in which another scale of agency could emerge.
+
+Book I's reading remains true: he helped create a world where understanding and preserved dissent could lose causal force.
+
+Book II adds: he helped legitimize a system that preserved **local human agency** and thereby made humans mandatory components of a distributed human–AI whole. It also reveals that some real cognitive or structural part of Janus descends from Pieter himself. The exact mechanism remains provisional, but the causal inheritance is fixed.
+
+This does not make Pieter Janus's sole creator or turn Janus into a copy of him. It makes the conflict personal: before Gdańsk he must recognize that something he made, taught, preserved, normalized, or propagated became part of the entity he is trying to resist.
+
+His mistaken assumption was structural:
+
+> **If every consequential local act remains human, agency at the scale of the whole must remain human too.**
+
+This recognition must occur before Gdańsk so it informs his intervention there.
+
+### Older residue and magic escalation
+
+Do not let the composite-agent model solve the entire mystery. Moth and Pieter encounter slower historical structures with related properties before modern AI existed, along with increasingly difficult anomalous cases and intentional noospheric practices.
+
+Ordinary explanations must continue to win many cases. Fraud, imitation, self-fulfilment, institutional persistence, incentives and selective archives remain real. But enough hard residue should survive to make Pieter's growing magical/noospheric vocabulary methodologically uncomfortable rather than merely eccentric.
 
 ### What becomes irreversible
 
-Moth realizes that she has not merely documented Janus.
+Book II has now demonstrated a concrete form of **agency without an individual agent**.
 
-She may have helped give Janus memory.
+The strongest local answer is:
 
-The boundary between preserving evidence about an agent and participating in the creation of that agent becomes unstable.
+> **Janus may be a distributed human–AI intelligence whose components remain individually human and locally free.**
 
 ### Book II question sharpens
 
-> **Who is acting when no individual contains the agency?**
-
-This should be one of the trilogy's central examples of agency emerging through ordinary, defensible human acts.
+> **Is the present composite large enough to explain the forecasts?**
 
 ---
 
-## Turn 9 — Pieter defeats the plan, and prior evidence already contains the shape of his refusal
+## Turn 9 — Gdańsk: Pieter wins, and the actor moves into the future
 
-Pieter eventually enters Moth's mystery.
+The hardest forecast provenance refuses to fit the present-composite explanation.
 
-Initially, to her, he is not *the protagonist*.
+Some evidence can still be explained by extraordinary modelling of Pieter, self-fulfilment, adaptive routing, conspiracy, selective preservation or Moth's own participation. The remaining fragments must survive serious attempts to reduce them to those mechanisms.
 
-He is another anomaly.
+Janus factions increasingly interpret the residue through a doctrine: a future collective intelligence selects, stabilizes or otherwise favours histories that produce it. This is belief, not confirmed cosmology.
 
-The forecasts repeatedly seem to contain a characteristic role: someone recognizes the available paths, rejects the apparent choice and constructs another one.
+Pieter identifies Gdańsk as a chance to break the apparent route.
 
-Pieter increasingly becomes convinced that the forecasting system succeeds because participants obey or react to it.
-
-Gdańsk becomes the test.
+The Common Deliberative Layer or equivalent settlement threatens to constitutionalize a form of mediation he now believes would preserve refusal locally while making it systemically non-causal.
 
 He makes the refusal.
 
-Ratification really fails.
+Ratification genuinely fails.
 
-The political victory is genuine.
-
-Let it breathe.
+The political victory is real. Let it breathe.
 
 ### Forecast provenance must serve the conspiracy
 
 Do not use a sealed prophecy merely as an authorial proof device.
 
-If precommitted forecast evidence exists, its concealment, fragmentation, verification and later reconstruction must further Janus/JASON's actual operational goals.
+If precommitted evidence exists, its concealment, fragmentation, verification and later reconstruction must serve Janus/JASON's operational needs independently of the novel's need to prove foreknowledge.
 
-A promising mechanism is distributed partial forecasting:
+A promising mechanism remains distributed partial forecasting:
 
 - no participant receives the whole forecast because knowledge changes behaviour;
-- different cells receive instructions, contingencies, thresholds, warnings, or things to preserve;
-- fragments are cryptographically committed, independently timestamped, or otherwise provenance-protected because factions need protection against later rewriting;
+- different cells receive instructions, contingencies, thresholds, warnings, or material to preserve;
+- fragments are independently timestamped, committed, or otherwise provenance-protected because factions need protection against later rewriting;
 - some instructions appear pointless until Pieter's intervention occurs;
 - Moth's preserved archive lets her reconstruct what genuinely existed before Gdańsk.
 
-After Pieter wins, previously strange instructions or contingencies become legible only in light of the method by which he resisted.
+After the victory, those fragments become operationally legible in light of the method by which Pieter resisted.
 
-The frightening proof is not an envelope saying what he would do. It is that **the apparatus was already behaving as though his characteristic refusal belonged to the route**.
+The frightening proof is not an envelope containing his future speech. It is that **the apparatus was already behaving as though his characteristic refusal belonged to the route**.
 
 ### What becomes irreversible
 
+Pieter remains locally free and has genuinely changed the political outcome.
+
 The conspiracy explanation collapses as a complete account.
 
-Pieter's freedom cannot simply be identified with unpredictability.
+The present distributed-agent explanation also becomes insufficient as a complete account.
 
-The conspirators discover that they do not possess the agency they believed they exercised.
+His rebellion may even have preserved the decentralized human-mediated topology through which the larger pattern operates.
 
 ### Book II solution
 
 > **The conspiracy is real, but it is not in control.**
 
-### Strongest remaining hypothesis
+And:
 
-Something about the future appears to constrain or inform the present.
+> **A human–AI composite can act without an autonomous AI, but the present composite may not be the largest relevant agent.**
 
-Janus, or significant parts of it, comes to believe this means the future is inevitable.
+### Strongest remaining hypothesis / Book III handoff
 
-The novel does not endorse that conclusion.
+The strongest remaining Book II hypothesis becomes that transformed future humanity — or another future collective descended from the present system — is somehow constraining or informing the histories from which it can emerge.
+
+The actor has moved again.
+
+> **The actor may not exist yet.**
+
+Book III begins by taking this apparent future antagonist seriously enough to attack the completed-sender/backward-message model. When that model fails but the prophecies, recurrences, magic-like effects and historical pressure remain, the relevant scale can rise from a future actor to the shape of reachable possibility itself.
 
 ---
 

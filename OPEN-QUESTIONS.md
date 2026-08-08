@@ -805,3 +805,10 @@ Do not settle these before the hostile review unless the review itself requires 
 - At what point in Moth's investigation does Pieter say, in substance, “It can't,” and what evidence finally earns the backward historical chapter?
 - How much of the post-catastrophe standards/political response belongs inside the real-time historical section versus later investigation?
 - Does Amsterdam's impossible authorization trace ultimately terminate in a valid human authority path whose global causal origin is inexplicable, and if so what minimal Book I continuity edit would be needed?
+- Where exactly does Movement I end: on the historical settlement itself, or only after Moth verifies in 2048 that the retained-human-authority rule genuinely holds?
+- What concrete provenance lets Pieter discover before Gdańsk that some real cognitive or structural part of Janus descends from him, without reducing the reveal to a copied mind, upload, or explanatory confession?
+- Which Pieter-derived property is emotionally recognizable before its provenance becomes clear: a decision heuristic, architectural instinct, way of handling explanatory residue, memory structure, institutional rule, or something less direct?
+- How does Moth help establish the inheritance without becoming the person who simply explains Pieter to himself?
+- Which older pre-AI recurrence or intentional noospheric case most effectively breaks the temptation to treat the present human–AI composite as a complete technological solution?
+- What is the minimum hard provenance after Gdańsk needed to make the present-composite explanation insufficient without proving literal future messages?
+- What final image, artifact, or exchange makes **“the actor may not exist yet”** land emotionally rather than as a conceptual cliffhanger?

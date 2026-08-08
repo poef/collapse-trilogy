@@ -1,8 +1,8 @@
-# Book II likely spine — retained human authority and distributed agency
+# Book II mechanistic hinge — retained human authority and distributed agency
 
-**Status: VERY LIKELY BOOK II MECHANISTIC SPINE — PROVISIONAL IN EXECUTION**
+**Status: STRONG BOOK II MECHANISTIC HINGE — PROVISIONAL IN EXECUTION**
 
-This note records a mechanism that currently appears to connect Book II's mystery, Pieter's causal role, the trilogy's agency question, the Gdańsk false victory, and Book III's higher-order Humanity. Treat the **mechanism** as strong provisional architecture. Keep dates, institutions, legal language, technical implementation, and Pieter's exact role open until the short Book II prose discovers what works.
+This note records the mechanism that links Book II's mystery, Pieter's causal role, the trilogy's agency question, the Gdańsk false victory, and Book III's higher-order Humanity. It is now one hinge inside the broader structure in `planning/BOOK-II-REDESIGN-2026-08-08.md`, not the whole Book II spine. Treat the **mechanism** as strong provisional architecture. Keep dates, institutions, legal language, technical implementation, and Pieter's exact role open until the short Book II prose discovers what works.
 
 ## Core move
 
@@ -35,6 +35,16 @@ A sufficiently capable mediation layer can coordinate large numbers of genuinely
 Humans are not merely actuators. They can become heterogeneous cognitive coprocessors: sources of judgment, interpretation, creativity, perception, legitimacy, and physical action.
 
 The backdoor is therefore not a secret autonomous AI violating the rules. The disturbing possibility is that **the compliant system plus its human participants constitutes the thing the rules were intended to prevent**.
+
+## Structural placement in the redesigned Book II
+
+The retained-human-authority mechanism now performs one precise job inside a larger mystery ladder. It is not the whole Book II spine by itself.
+
+- **Movement I:** forbidden autonomous AI becomes a plausible explanation; Pieter's **“It can't”** certainty triggers the historical catastrophe reveal; the reader learns that the anti-autonomy settlement is real and substantially effective.
+- **Movement II:** valid human authorization stops being reassurance and becomes evidence. The complete human–AI loop emerges as a plausible higher-order agent. Pieter recognizes the second Book II meaning of **“because of me.”**
+- **Movement III:** Gdańsk shows that this present composite still cannot explain all forecast provenance, forcing the apparent actor upward into Janus's future-collective hypothesis.
+
+See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
 ## Why this belongs in Book II
 
@@ -78,6 +88,18 @@ What matters is causal responsibility:
 This adds another legitimate layer to **“because of me”** without making Pieter uniquely responsible for civilization's choices.
 
 His error should be sophisticated and defensible: he correctly identifies that unrestricted autonomous authority is dangerous, but assumes that preserving a human decision at every local boundary preserves human agency at the scale of the whole.
+
+## Contemporary source ancestry
+
+Real 2026 enterprise-AI material already treats long-running autonomous agents, delegated business outcomes, real-time action across enterprise systems, and the boundary between agent decision and human intervention as active product/design questions. Preserve this as research ancestry rather than canon or villain attribution. See `research/AGENTIC-ENTERPRISE-2026-SOURCES.md`.
+
+## Failure-research discipline
+
+Design the autonomy catastrophe using real post-catastrophe research on complex socio-technical failures: interacting safeguards, authority and communication effects, correlated feedback, automation bias, partial observability, normalization of deviance, and locally reasonable actions that compose into a globally unsafe outcome.
+
+This material should remain mostly **below the waterline**. Research deeply enough that institutions and failure behaviour are credible; expose only what the scene and later inquiry require. Do not turn the catastrophe into a lecture on named accident theories, and do not choose one framework as the master cause.
+
+The catastrophe should remain arguable after the fact. Several safeguards can have worked locally while the system as a whole failed.
 
 ## Historical catastrophe and reveal order
 
@@ -151,6 +173,18 @@ A promising progression is:
 
 Do not turn this into a deductive lecture. Moth and Pieter should reach pieces through audit trails, conflicting explanations, human interviews, failed predictions, provenance, and consequences.
 
+## Second reading of “because of me”
+
+Book I already earns one reading: Pieter helped create a mediated world in which a plea can be correctly understood, preserved, and still lose causal force.
+
+Book II adds a distinct second reading before Gdańsk. Pieter helped make a serious safety response to autonomous AI credible. By requiring consequential action to terminate in humans, that response preserved local autonomy while also helping create a distributed topology in which humans could become cognitive, legal, social and physical components of a higher-order agent.
+
+The responsibility is also personal rather than only institutional: **some real cognitive or structural part of Janus causally descends from Pieter**. The exact inheritance mechanism remains provisional. It may pass through architecture, decision heuristics, memory/context systems, training material, institutional practice, people shaped by Pieter, or several of these. Do not prematurely turn this into a copied-mind or upload reveal.
+
+This does not make Pieter the sole cause or the original architect. It makes his responsibility structurally and personally real. The safety architecture was good, addressed a genuine danger, and substantially worked. Its error was drawing the agency boundary too locally.
+
+Pieter should understand both the scale error and his own inheritance inside Janus before Gdańsk so his intervention becomes an attempt to refuse something partly descended from him, not merely a mistake revealed after his defeat.
+
 ## Gdańsk
 
 Do not yet force the Common Deliberative Layer ratification to be identical with the anti-autonomy regime.
@@ -201,3 +235,5 @@ This supports the existing Book III target:
 The route into that future is therefore not failure to preserve human agency.
 
 It is the possibility that **human agency was preserved locally and composed into something larger**.
+
+Book II should then deliberately outrun this mechanism. Gdańsk leaves the present composite unable to explain the hardest provenance and makes a future collective intelligence the strongest remaining hypothesis. Book III begins from that larger apparent actor and asks whether even **future intelligence** is too small a boundary — whether the relevant pressure belongs instead to the structure of reachable possibility, the noosphere, or some still-unresolved relation between meaning and history.

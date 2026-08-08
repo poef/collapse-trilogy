@@ -271,3 +271,55 @@ See `research/PHYSICAL-PROVENANCE-CANDIDATES.md`. Verify every selected object's
 Maintain `research/LOCATION-FIELDWORK.md` as a practical register. Amsterdam Centraal and Nijmegen are current high priorities for future infrastructure / 2040s extrapolation. Enschede, the former De Nederlandsche Bank workplace, and Roombeek have unusually strong firsthand source access and should preferentially use that lived knowledge for texture.
 
 Research current infrastructure plans only when detailed plotting makes them relevant; do not let fieldwork availability dictate story location.
+## Priority: agentic enterprise and the pre-2048 autonomy catastrophe
+
+Use `research/AGENTIC-ENTERPRISE-2026-SOURCES.md` as the starting source register.
+
+Research enough to distinguish contemporary capability/marketing from fictional extrapolation:
+
+- enterprise agents with persistent state, memory, tool access, and delegated outcomes;
+- agent-to-agent and agent-to-enterprise-system coordination;
+- machine-speed transaction and control loops;
+- real examples of interacting automated systems amplifying one another;
+- legal and technical meanings of human oversight, human authorization, autonomous action, and accountability;
+- agent identity, delegated credentials, payment mandates, and audit trails;
+- cross-domain cascade mechanisms linking finance, logistics, energy, security, communications, or procurement.
+
+The fictional catastrophe should not require a malicious or conscious AI. Prefer a mechanism in which useful systems remain substantially mandate-compliant while locally rational autonomous responses compose into severe aggregate harm.
+
+Do not use current vendor material as proof that such a catastrophe is inevitable. Its value is historical and conceptual: it documents that autonomy, delegated business outcomes, long-running agents, real-time action, and agentic enterprise infrastructure were already explicit commercial goals in 2026.
+
+
+## Priority: anti-autonomy precursors and complex-system failure research
+
+Before fixing the catastrophe or the post-catastrophe settlement, research two complementary historical strands.
+
+### Attempts to preserve human authority
+
+Look for current and historical work on:
+
+- meaningful human control rather than ceremonial human presence;
+- human oversight and intervention requirements;
+- AI control, monitoring, and containment when alignment cannot be assumed;
+- agent identity, credentials, authorization, and accountable principals;
+- loss-of-control governance and operational thresholds;
+- sector-specific restrictions on autonomous high-consequence action.
+
+The purpose is not to discover one real-world movement that already holds the fictional doctrine. The useful ancestry may be fragmented across regulators, safety researchers, standards groups, identity/authorization work, and earlier autonomous-weapons debates. A later catastrophe can plausibly cause those strands to crystallize into a stronger rule.
+
+### How safeguards fail in real socio-technical systems
+
+Study post-catastrophe analyses in which sensible processes and safeguards existed but the total system still failed through interaction. Relevant mechanisms include:
+
+- authority gradients and inhibited challenge;
+- communication ambiguity and incompatible mental models;
+- normalization of deviance;
+- automation bias and ritualized oversight;
+- correlated optimization and machine-speed feedback;
+- partial observability;
+- safeguards whose interaction creates a new failure mode;
+- locally rational defensive actions that become globally destabilizing.
+
+Use historical cases to understand failure texture, not to transplant incidents into the novel. No single named failure theory should become **the cause** of the fictional catastrophe.
+
+**Research rule:** research deeply enough that the world behaves correctly; expose only what the story needs. Most of this material should remain below the waterline.

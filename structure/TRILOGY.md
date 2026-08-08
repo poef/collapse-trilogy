@@ -28,13 +28,23 @@ Reader experience:
 
 ### Book II — Agency / The Prophecy Conspiracy
 
-A fair-play conspiracy mystery opening from the viewpoint of the woman who will later be known as Moth. Before she acquires that name, she remains nameless. The opening stays with her long enough for readers to invest in her before familiar Book I characters return. The novel may then alternate Moth, Pieter, and selected other viewpoints, but it may remain mostly Moth's story; Pieter enters only where the mystery or trilogy needs him. She encounters forecasts that become too exact to dismiss, discovers a machine whose actual function is disputed, and moves through competing explanations: superior modelling, hidden intelligence, self-fulfilment, deliberate historical steering, a vast conspiracy, or information from the future.
+A fair-play conspiracy mystery opening from the viewpoint of the woman who will later be known as Moth. The book repeatedly finds an actor and then discovers that the boundary around that actor is too small.
 
-The human conspiracy should be real and discoverable. Early Janus can loosely resemble an Anonymous-like collective identity—porous membership, uncertain provenance, contradictory factions, recurring style—without naming the influence. If the accidental JASON/Janus distinction earns its keep, JASON can denote a finite human apparatus while Janus denotes the older distributed pattern. The deeper reveal is that the conspiracy is **not in control**. At Gdańsk, proof that Pieter's successful refusal was anticipated should come from operationally motivated forecast provenance—distributed fragments, commitments, instructions, contingencies, and Moth's archive—not from a sealed prophecy used only to prove the author's point.
+The first candidate is a forbidden autonomous AI. Pieter rejects that answer with unexplained certainty; only later does a dramatized historical autonomy catastrophe reveal why consequential machine authority was severely constrained and why Pieter helped make the retained-human-authority settlement credible. Returning to 2048, Moth confirms that the rule substantially holds.
+
+The second answer is a real human conspiracy. Janus/JASON participants deliberately act on forecasts and manufacture some predicted outcomes, but no faction contains the whole direction. The strongest present-day explanation becomes the complete human–AI loop: AI supplies memory, prediction and routing; humans supply judgement, authority, legitimacy and physical action. Agency appears in the organization of actors while the people inside it remain locally free.
+
+This creates the deliberate second reading of **“because of me.”** Pieter helped preserve human agency locally and thereby contributed to the topology through which distributed higher-order agency could emerge. In addition, some real cognitive or structural part of Janus causally descends from him. His safety work was not foolish and did not simply fail; it solved one real problem while drawing the boundary around agency at the wrong scale. Pieter's inheritance inside Janus makes that structural responsibility personal without making him Janus's sole creator.
+
+Older recurrence, anomalous provenance and increasingly intentional noospheric practice keep the technological answer from becoming complete. At Gdańsk Pieter deliberately tries to break the route and genuinely stops ratification. Moth then reconstructs prior operational evidence that already accommodates the shape of his refusal. The conspiracy is real but not in control; the present composite is agent-like but still not large enough to explain the hardest evidence.
+
+The strongest remaining hypothesis becomes that a future collective intelligence is selecting or stabilizing histories from which it can emerge. Book II ends with the apparent scale jump:
+
+> **The actor may not exist yet.**
 
 Reader experience:
 
-> Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?
+> Who is acting — the machine, the conspirators, the human–AI whole, or something that only exists in the future?
 
 ### Book III — Chrysalis / The Pattern beneath Reality
 
@@ -46,9 +56,9 @@ Reader experience:
 
 ## Epistemic progression
 
-- **Book I:** patterns can be perceived and influenced.
-- **Book II:** a real conspiracy appears to possess future knowledge.
-- **Book III:** the future knowledge came from no demonstrated future knower.
+- **Book I:** patterns can be perceived and influenced, and aggregate systems can produce responsibility without a chooser.
+- **Book II:** the apparent actor widens from forbidden machine autonomy to a real conspiracy, then to a present human–AI composite, and finally to an apparent future collective intelligence.
+- **Book III:** the completed future sender disappears as an explanation while the future-shaped pressure remains, forcing the inquiry toward attractors, magic-like participation, and the noosphere as an unproven model.
 
 The noosphere is a working explanation, not a confirmed answer.
 
@@ -65,15 +75,13 @@ This table tracks thematic/chronological material that remains available across 
 
 ## Opening-line progression
 
-The fixed two-line opening is spoken from the final threshold of Book Three, immediately before Pieter casts the book-as-spell.
+The opening confession should acquire three increasingly large but compatible meanings:
 
-Each book temporarily appears to locate it elsewhere:
+1. **After Book I:** Amsterdam appears to be the third ending. Pieter helped build the mediation architecture under which a correctly understood plea could lose causal force.
+2. **After Book II:** Gdańsk and the autonomy history become another convincing speaker-position. Pieter helped legitimize a safety architecture that preserved local human authority and helped create the topology of distributed human–AI agency; some real part of Janus also descends from him; and his attempts to oppose that system have themselves become part of its causal history.
+3. **At Book III's end:** the lines finally belong immediately before the book-as-spell. “Because of me” includes what Pieter built, what he helped constrain, what his resistance enabled, and the irreversible intervention he is about to attempt.
 
-- Book I: after Amsterdam Centraal;
-- Book II: after the prophecy conspiracy's false victory and deeper revelation;
-- Book III: the actual final threshold.
-
-Earlier interpretations remain valid partial meanings rather than misdirection to be discarded.
+Earlier readings remain true partial meanings rather than decoys.
 
 ## Formal progression
 
@@ -113,7 +121,7 @@ Ideas migrate between characters as experience changes them. No person permanent
 Pieter remains the gravitational centre while the camera widens:
 
 - Book I is overwhelmingly Pieter, with rare departures that reveal the first limits of his account.
-- Book II uses selective other viewpoints to show distributed knowledge, present consequences, and urgency.
+- Book II is Moth-led and widens selectively to Pieter and others when they carry independent causal work; distributed viewpoint should reinforce the book's agency question rather than become a quota.
 - Book III increasingly allows the story to escape him. A documentary reveal exposes what he built, but the final spell escapes every narrator because its outcome depends on readers outside the text.
 
 Anke remains a deliberate exception: mostly offstage, without a regular viewpoint, she suggests a whole life through a few strong emotional strokes.

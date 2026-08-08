@@ -1,5 +1,17 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
+## Book II handoff — the apparent actor has moved into the future
+
+Book II should now end with a stronger apparent solution than generic “future information.” The present conspiracy is real, and the present human–AI composite is agent-like, but Gdańsk leaves the hardest forecast provenance unexplained. Janus's strongest remaining doctrine is therefore that a **future collective intelligence** selects or stabilizes the histories from which it can emerge.
+
+Pieter enters Book III with an antagonist large enough to fight: transformed future humanity, or some descendant collective, appears to be the missing centre of agency. Book III should take that model seriously enough that defeating it would seem to solve the trilogy.
+
+The first major conceptual victory of Book III is then negative: the easy completed-sender/backward-message model fails. Stable arbitrary information from a fully formed future knower is not what the evidence demonstrates.
+
+But the prophecies, recurrences, magic-like effects, and apparent historical pressure remain. The scale therefore rises again. Book III asks whether the relevant “agency” belongs not to a future individual or collective at all, but to an attractor, the structure of reachable possibility, a noospheric relation between meanings across time, or something the available categories still fail to capture.
+
+The transition should feel like losing an enemy, not gaining an answer.
+
 ## Primary goal — make benevolent convergence frightening
 
 Book III's primary dramatic/philosophical target is now `themes/OFFICIAL-TRILOGY-GOAL.md`.

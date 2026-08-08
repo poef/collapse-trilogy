@@ -1,3 +1,32 @@
+## 2026-08-08 — Book II redesign: widening the boundary of agency
+
+### Added
+
+- `planning/BOOK-II-REDESIGN-2026-08-08.md`: preferred Book II structural spine organized around **forbidden autonomous AI → real human conspiracy → present human–AI composite → apparent future collective intelligence**.
+
+### Changed
+
+- Recast the autonomy catastrophe as a historical hinge that kills the easiest rogue-AI explanation rather than as Book II's sole spine.
+- Made Pieter's second reading of **“because of me”** explicit and placed it before Gdańsk: he helped legitimize the retained-human-authority safety architecture whose successful local safeguards also help create the topology of distributed higher-order agency.
+- Strengthened Moth's role as the driver of epistemic progress and preservation/provenance rather than a camera for Pieter's discoveries.
+- Reframed the middle of Book II around the present human–AI composite as a genuine agency answer while preserving older recurrence and stronger anomalous/noospheric evidence that the technological explanation cannot absorb.
+- Preserved Gdańsk as a genuine political victory and sharpened its epistemic reversal: prior operational evidence already accommodates Pieter's refusal, so the present composite is not a sufficient total explanation.
+- Strengthened the Book III handoff. Book II ends with Janus's future-selector doctrine as the strongest remaining hypothesis — **“the actor may not exist yet”** — and Book III begins by dismantling the easy completed-future-sender model while leaving future-shaped pressure intact.
+- Updated Book II structure, prophecy-conspiracy design, trilogy irreversible turns, opening-line progression, Book III handoff, trilogy overview, philosophical spine, status, context, reader promises, decisions, open questions, README, and project index.
+- Book I manuscript prose and Amsterdam Centraal remain unchanged.
+
+## 2026-08-08 — Agentic-enterprise source register
+
+### Added
+
+- `research/AGENTIC-ENTERPRISE-2026-SOURCES.md`: clean source register for the author-supplied YouTube lead and primary 2026 Google material on enterprise agents, delegated business outcomes, long-running autonomy, real-time systems of action, governance, and the human/agent decision boundary.
+
+### Changed
+
+- Added the agentic-enterprise/autonomy-catastrophe thread to the research plan.
+- Linked the Book II autonomy-safety spine to contemporary source ancestry while keeping vendor material explicitly non-canon and non-villainous.
+- Preserved a strict distinction between source claim, author-side inference, and fictional extrapolation.
+
 ## 2026-08-08 — Book II retained-human-authority spine
 
 ### Added
@@ -776,3 +805,17 @@ Book I manuscript prose remains unchanged.
 - Protected Amsterdam Centraal's emotional core and reaffirmed that Book I needs no new anti-autonomy exposition. Minor later continuity changes remain permissible only if the eventual mechanics require them.
 
 Book I manuscript prose remains unchanged.
+
+## 2026-08-08 — Pieter as causal ancestor of Janus
+
+### Changed
+
+- Made it canon that some real cognitive or structural part of Janus causally descends from Pieter rather than merely resembling or modelling him.
+- Kept the exact inheritance mechanism provisional; explicitly avoided committing to a copied mind, upload, or single hidden module.
+- Required Pieter to discover the inheritance before Gdańsk so his refusal there carries direct personal as well as political and philosophical stakes.
+- Strengthened Book II's second **“because of me”** reading: Pieter helped shape the safety topology and is also, in a real distributed sense, one of Janus's ancestors.
+- Preserved Pieter's limited responsibility: he is not Janus's sole architect, and Janus remains a distributed emergent entity.
+- Added open design questions for how concrete provenance reveals the inheritance in prose.
+
+Book I manuscript prose remains unchanged.
+

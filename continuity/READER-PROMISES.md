@@ -5,7 +5,7 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | Promise / question | Created | Expected horizon | Planned treatment | Status |
 |---|---|---|---|---|
 | What is the third world ending? | Opening line | Trilogy | progressive partial reveal | OPEN |
-| How was it because of him? | Opening line | Book II–III | moral and technical answer | OPEN |
+| How was it because of him? | Opening line | Book II–III | Book I: mediation architecture makes refusal non-causal; Book II: Pieter also helped legitimize the human-authority topology through which distributed agency emerges; Book III: final intervention/book-as-spell enlarges the meaning again | OPEN |
 | Why is this book being written now? | opening / early capstones | Book III | narration is an intervention during the crisis | OPEN |
 | Can readers create something the model cannot represent? | very late Book III | beyond the book | deliberately unknowable from inside the text | DELIBERATELY UNRESOLVED |
 | Why can he not participate? | Book I | Book I–II | personal and technical answer | OPEN |
@@ -28,7 +28,7 @@ Track questions the text deliberately creates. A promise can be answered, transf
 | Does sacrifice make P's intervention true or only irreversible? | Book III | End | commitment is proven; correctness is not | DELIBERATELY UNRESOLVED |
 | Is the autonomous agency preserving his purpose or manufacturing a posthumous doctrine? | late Book III reveal | never confirmed | incompatible readings continue | DELIBERATELY UNRESOLVED |
 
-| Is there a conspirator at the centre of Janus? | Book II | Book III | apparent future director gives way to agency without an agent | OPEN |
+| Is there a conspirator at the centre of Janus? | Book II | Book II–III | real conspiracy has no sufficient centre; present composite agency then gives way to an apparent future collective, which Book III destabilizes | OPEN |
 | Are people becoming a hivemind? | Book II–III | Book III | no; individuality persists while higher-order agency emerges | DELIBERATELY REFRAMED |
 | Can a person remain free while becoming systemically irrelevant? | Book III | End | embodied through refusal, substitution, and emergent political action | OPEN |
 | Are gods, religions, science, states, and AIs the same kind of being? | Book III | never singularly answered | structural resemblance without certified ontology | DELIBERATELY UNRESOLVED |

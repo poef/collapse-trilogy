@@ -129,10 +129,17 @@ These are ways the deeper question becomes concrete. They are not interchangeabl
 
 ## Relationship to the Book II mystery spine
 
-The provisional mystery/agency progression is a separate structural layer:
+Book II now operationalizes the philosophical question by repeatedly widening the boundary around the apparent actor:
 
-- **Book I:** where is agency?
-- **Book II:** what would count as evidence of agency?
-- **Book III:** whose agency is entitled to prevail?
+- **forbidden autonomous AI:** agency appears to reside in a machine;
+- **real human conspiracy:** agency appears to reside in coordinating people;
+- **present human–AI composite:** agency appears to reside in the organization of locally autonomous actors;
+- **future collective intelligence:** after Gdańsk, the strongest remaining hypothesis relocates agency into a future that may be shaping the route by which it becomes reachable.
 
-That progression should support, not replace, the philosophical scale of **responsibility → agency → causal freedom**.
+Each answer must explain real evidence and remain partly true. The mystery deepens by discovering the insufficiency of a boundary, not by declaring the previous answer fake.
+
+This progression also carries the second reading of **“because of me.”** Pieter helped preserve local human authority after a real autonomy catastrophe, and that good safety architecture helped create the topology in which higher-order distributed agency could emerge. Some real cognitive or structural part of Janus also causally descends from Pieter, making the scale error personally inherited rather than merely institutional. The tragedy is therefore not simple technical failure; it is a scale error in the location of agency combined with the discovery that Pieter is one of the distributed entity's real ancestors.
+
+Book III then removes the comfort of the final Book II boundary. If the completed future sender cannot account for the evidence, the question moves from **which actor?** toward whether apparent agency belongs to attractors, reachable possibility, noospheric structure, or another category still unavailable to the characters.
+
+This structural ladder supports, rather than replaces, the philosophical scale of **responsibility → agency → causal freedom**.

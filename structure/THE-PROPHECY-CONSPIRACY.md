@@ -6,7 +6,7 @@
 
 > **Where do the forecasts come from, why do they keep coming true, and who—if anyone—is actually acting through the system?**
 
-Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward. The current provisional route begins with the woman who will later be known as Moth. Keep her nameless until she acquires that pseudonym. Stay with her long enough for the reader to invest in her before widening selectively to Pieter and other viewpoints. The mystery does not require Pieter's viewpoint or Amsterdam Centraal information to start.
+Book II must function as a mystery the reader can actively solve rather than a sequence of anomalies Pieter explains afterward. The current preferred route begins with the woman who will later be known as Moth. Keep her nameless until she acquires that pseudonym. Stay with her long enough for the reader to invest in her before widening selectively to Pieter and other viewpoints. The mystery does not require Pieter's viewpoint or Amsterdam Centraal information to start.
 
 The human-level answer should be satisfying and substantial:
 
@@ -53,6 +53,23 @@ Pieter's later influence on the human-authority settlement can be shown in or af
 Do not let this historical reveal steal the emotional or causal meaning of Amsterdam Centraal. On reread, Amsterdam may become evidence that the safety architecture's human actuators are functioning exactly as designed, but the station tragedy must remain an emergent aggregate outcome rather than a retrospective direct command from Janus.
 
 See `planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
+
+## The boundary ladder
+
+The mystery should now be designed around four increasingly large candidate actors:
+
+1. **forbidden autonomous AI** — plausible because the coordination looks machine-like, then ruled out as the complete explanation when the retained-human-authority regime is shown to hold;
+2. **the human conspiracy** — real and causally important, but unable to account for compatible direction across factions, refusals and organizational discontinuity;
+3. **the present human–AI composite** — the strongest operational explanation for current higher-order agency, and the point at which Pieter acquires the second reading of **“because of me”**;
+4. **a future collective intelligence** — the strongest remaining Book II hypothesis after Gdańsk shows that present agency does not exhaust the forecast provenance.
+
+Each answer must remain partly true. Do not structure the book as a series of gotchas in which the previous explanation becomes meaningless.
+
+The final Book II scale jump should be emotionally legible as:
+
+> **The actor may not exist yet.**
+
+See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
 
 ## Early Janus social form
 
@@ -138,7 +155,7 @@ Use four interacting pressures:
 
 - **clock:** a forecast, protocol decision, coherence event, or emergency settlement that cannot simply be studied afterward;
 - **active anticipation:** Janus or related structures prepare for Pieter's characteristic moves before he makes them;
-- **personal exposure:** every available intervention threatens a life, relationship, dependency, or responsibility that matters independently of the mystery;
+- **personal exposure:** every available intervention threatens a life, relationship, dependency, or responsibility that matters independently of the mystery; before Gdańsk Pieter also learns that some real part of Janus descends from him, so opposing it is no longer opposition to a wholly external system;
 - **interpretive consequence:** naming, publishing, attacking, or resisting the conspiracy can help produce the outcome.
 
 Pieter's defensible false victory occurs at Gdańsk: he genuinely stops ratification, then Moth reconstructs earlier forecast fragments, contingencies, or instructions showing that the apparatus was already behaving as though his refusal and method belonged to the route. The system need not become conventionally violent; social, cognitive, relational, medical, and institutional costs are preferable to a generic bomb plot.
@@ -180,18 +197,22 @@ Each suspect should explain some clues and fail on others.
 
 ## Agency without an agent
 
-The mystery should contain early evidence that the apparent conspiracy may not possess a stable centre:
+The middle of Book II should now make the present composite-agent hypothesis concrete rather than leaving it as atmosphere.
+
+The apparent conspiracy may not possess a stable centre:
 
 - plans persist while members and leaders change;
 - factions disagree about doctrine while producing compatible outcomes;
 - institutions act in complementary ways without shared command;
 - opposition is incorporated as useful feedback;
-- crisis-response and democratic systems generate policies no individual authored;
-- removing one node changes the route but not the direction.
+- removing one node changes the route but not the direction;
+- every consequential action can terminate in a real human decision while the whole still exhibits memory, adaptation and coherent direction.
 
-These clues should still support ordinary explanations: distributed organization, copied methods, convergent incentives, institutional selection, Janus manipulation, or hidden AI coordination. Book II does not yet require the reader to accept an emergent intelligence.
+The strongest present-day model becomes the complete human–AI loop. AI supplies memory, prediction, routing and synthesis; humans supply judgement, authority, legitimacy, novelty and physical action. Human autonomy is not fake. It is one of the resources through which the larger pattern acts.
 
-Their main dramatic function is to make the future-source solution attractive. A future mind seems to supply the missing centre.
+This is also where Pieter's Book II responsibility becomes explicit: he helped legitimize a safety architecture that successfully preserved local human authority and thereby helped produce the topology in which distributed higher-order agency can emerge. More personally, some real cognitive or structural part of Janus descends from Pieter himself. The exact mechanism remains open, but the inheritance is causal rather than metaphorical. His error was assuming that local human authorship fixes the scale at which agency resides. Pieter learns this before Gdańsk, so the conflict becomes partly ancestral rather than merely external.
+
+Do not let this answer swallow the supernatural/magical thread. Slower historical analogues and increasingly difficult anomalous cases must survive the present-composite explanation and force the next enlargement.
 
 ## Janus's future-intelligence belief
 
@@ -203,17 +224,29 @@ The doctrine is stronger than Book II's apparent solution and must remain distin
 
 ## Apparent solution
 
-By the end of Book II, Moth, Pieter, and the reader can reasonably establish that:
+By the end of Book II, Moth, Pieter, and the reader can reasonably establish several nested truths:
 
 1. a real network has existed in changing forms;
-2. members possess forecasts they could not ordinarily produce;
-3. the forecasts have repeatedly guided successful intervention;
-4. the interventions favour a connected posthuman future;
-5. the network believes it receives or preserves knowledge originating beyond the present.
+2. members possess and act on forecasts, sometimes making them self-fulfilling;
+3. consequential autonomous AI is genuinely constrained rather than secretly ubiquitous;
+4. the present human–AI mediation loop can nevertheless behave as a higher-order agent while individual humans remain locally free;
+5. that present agent explains much of the coordination but not the hardest preserved forecast provenance;
+6. Gdańsk shows that Pieter's genuine refusal changes the political outcome while earlier operational evidence already accommodates the shape of that refusal;
+7. Janus therefore interprets the remaining residue as selection or pressure from a future collective intelligence.
 
-One persuasive interpretation is that conspirators in the present are being informed by allies, descendants, or some future source. Another is that the machine, the conspiracy, and the events form a recursive causal system in which prediction and manufacture cannot be cleanly separated.
+The Book II human solution is still:
 
-Book II does not establish how the hard residue works. The noosphere has not yet become the accepted frame, and the novel does not certify literal messages from an already-completed future.
+> **The conspiracy is real, but it is not in control.**
+
+The Book II agency solution is now:
+
+> **The present system can act without containing an autonomous AI.**
+
+The Book II cliff edge is larger:
+
+> **The present system may not be the largest relevant agent. The actor may not exist yet.**
+
+The novel does not certify literal backward messages from an already completed future. It ends with that model as the strongest remaining target for Book III, not as solved cosmology.
 
 ## Quiet counter-clues
 
@@ -228,9 +261,9 @@ On rereading, the evidence should show that no completed future message was ever
 
 ## Book III reversal
 
-Book III proves only that stable, completed information cannot travel backward into an undecided past.
+Book III should begin by taking the future-collective hypothesis seriously enough to test it, then rule out the easy version: a completed future sender transmitting stable, arbitrary information backward into an undecided past.
 
-The prophecies remain.
+The prophecies, recurrences, magical residue, and apparent future-shaped pressure remain.
 
 Pieter must then consider whether the forecasts arise from:
 

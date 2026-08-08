@@ -15,14 +15,14 @@ Do not place an immediate Amsterdam 2048 crisis scene between the confession and
 
 Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. Samira carries the immediate event while Pieter is absent; he reconstructs it afterward and sees enough to believe he has witnessed the promised third ending. An impossible authorization trace leaves causation unresolved and opens Book Two.
 
-Book II opens directly in the ongoing 2048 crisis with P attempting to intervene, while gradually revealing that his investigation and conflict with Janus extend across many earlier years.
+Book II opens in 2048 from the viewpoint of the nameless woman who will later be known as Moth. Pieter enters later, after the mystery has acquired its own momentum. The book gradually reveals both the older Janus investigation and the post-catastrophe safety history that makes his later certainty — in substance, “It can't” — meaningful.
 
 Book III opens after the apparent discovery that Janus receives knowledge originating beyond the present.
 
 The reader should repeatedly relocate the voice:
 
 1. **After Book I:** Amsterdam appears to be the third ending and the natural moment of confession.
-2. **After Book II:** the conspiracy, forecast, and false victory provide another convincing apparent location.
+2. **After Book II:** Gdańsk and the revealed autonomy-safety history provide another convincing apparent location. “Because of me” now also means Pieter helped legitimize the architecture that preserved local human authority and thereby contributed to the substrate of distributed higher-order agency; even his attempt to correct that mistake appears inside the route.
 3. **At Book III's end:** the lines are finally understood as Pieter speaking immediately before he casts the book-as-spell.
 
 The earlier readings are partial rather than false. The final placement expands “because of me” without confirming the spell's outcome.

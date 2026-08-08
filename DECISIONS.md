@@ -14,6 +14,17 @@ Record decisions that materially affect the story. Preserve old entries when rev
 
 ---
 
+### 2026-08-08 — Book II preferred spine: widen the boundary around the actor
+
+**Status:** PROVISIONAL — PREFERRED BOOK II STRUCTURE
+**Decision:** Redesign Book II as a Moth-led fair-play mystery that repeatedly finds a real actor and then discovers that the chosen boundary is too small. The preferred progression is **forbidden autonomous AI → real human conspiracy → present human–AI composite → apparent future collective intelligence**. The autonomy catastrophe is a historical hinge that rules out the easiest rogue-AI answer; it is not the book's opening or its sole spine. Pieter's second reading of **“because of me”** lands before Gdańsk: he helped legitimize a safety architecture that preserved local human authority and thereby contributed to the topology through which distributed higher-order agency could emerge. Gdańsk remains a genuine political victory, after which Moth's preserved operational provenance shows that the route already accommodated the shape of Pieter's refusal. Book II ends with Janus's future-selector doctrine as the strongest remaining hypothesis: **the actor may not exist yet.**
+
+**Reason:** This turns the new AI-safety material into a mystery engine rather than additional exposition, gives Book II a clean escalation of agency at increasing scales, makes the second opening-line reading emotionally and causally earned, preserves the real conspiracy and Gdańsk false climax, and hands Book III a larger apparent antagonist that Book III can then dismantle into the noosphere/attractor problem. It also leaves room for Book II's required magical/noospheric evidence: the present composite explains current coordination but cannot explain older recurrence or the hardest provenance.
+
+**Consequences:** Preserve the nameless-Moth opening; delay the historical catastrophe until Pieter's **“It can't”** certainty becomes evidence; show rather than lecture the catastrophe; keep the safety regime substantially effective; make human local autonomy real; place Pieter's second responsibility recognition before Gdańsk; let older and intentional anomalous cases survive the technological explanation; end Book II on the future-collective hypothesis without certifying literal backward messages. See `planning/BOOK-II-REDESIGN-2026-08-08.md`.
+
+**Supersedes:** No core decision. It organizes and strengthens the 2026-08-08 retained-human-authority spine and the 2026-08-07 Moth-first mystery into one preferred Book II progression.
+
 ### 2026-08-08 — Book II likely spine: retained human authority creates distributed agency
 
 **Status:** PROVISIONAL — VERY LIKELY BOOK II SPINE
@@ -1278,3 +1289,14 @@ The catastrophe should arise from multiple useful autonomous systems making loca
 **Consequences:** Returning to 2048, the safety architecture should temporarily strengthen Pieter's “it can't” answer before the mystery exposes its compositional blind spot: local human authority can itself become part of a distributed higher-order agent. Protect Amsterdam Centraal's existing emotional core. Book II may make the scene more legible on reread, and the impossible authorization trace may eventually receive minor mechanical refinement, but Book I requires no new exposition and Amsterdam must never collapse into “Janus directly chose Tariq's death.”
 
 **Reason:** This preserves Book II as a mystery, earns the absence of conventional autonomous AI in the future world, gives Pieter's certainty emotional and historical provenance, and makes the safety solution genuinely good at the problem it was designed to solve before revealing that the relevant boundary around agency was incomplete.
+
+## 2026-08-08 — Pieter is causally part of Janus
+
+**Decision:** Make it canon that some real cognitive or structural part of Janus causally descends from Pieter. This is not merely thematic resemblance, Janus modelling him from the outside, or Pieter's broad institutional influence. Something Pieter made, taught, preserved, normalized, or propagated becomes an actual ingredient of Janus. Keep the exact mechanism provisional and resist the easy copied-mind/upload solution unless later prose earns it.
+
+Pieter must discover this inheritance before Gdańsk. The discovery adds a direct personal layer to Book II's second reading of **“because of me”**: he helped shape the retained-human-authority safety settlement, and part of the intelligence now exploiting that topology is also his descendant. Gdańsk therefore becomes a deliberate refusal of something partly his, without making Pieter Janus's sole architect or cancelling Janus's distributed nature.
+
+**Consequences:** Use the reveal to increase emotional rather than merely explanatory stakes. A useful progression is that Pieter first interprets familiar reasoning as Janus studying or modelling him, then discovers causal inheritance. Preserve Book I's Janus camouflage-name history without adding new Book I exposition solely to prepare this reveal. Do not make every recognizably Pieter-like feature in Janus proof of inheritance; the reveal needs concrete provenance in Book II.
+
+**Reason:** Institutional responsibility alone leaves the second “because of me” intellectually strong but emotionally distant. Direct inheritance makes Pieter's conflict with Janus intimate while preserving the trilogy's central question about where an individual's agency and identity end inside a higher-order system.
+
