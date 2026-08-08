@@ -316,3 +316,17 @@ The intended cultural object is reproducible enough to persist and plural enough
 Its unknowability does not come from withholding a secret solution. It comes from the impossibility of observing the total field of interpretations and consequences attached to it.
 
 Pieter removes his own authoritative identity so the system cannot settle the artefact through a final appeal to intention. Responsibility remains; the authorial key does not.
+
+## Official intervention target — possibility, not cure
+
+The book-as-spell is now governed by `themes/OFFICIAL-TRILOGY-GOAL.md`.
+
+Its mature aim is **not** to defeat an emergent Humanity, restore individual sovereignty, or force a plural future. It attempts only to keep open the possibility that complete semantic convergence is not inevitable.
+
+The artifact does this, if it does anything, by entering culture as something that can sustain incompatible serious interpretations. It tries to make the value of irreducible plurality itself available to future discourse without requiring one canonical meaning.
+
+The intervention must therefore retain genuine failure modes. It may be ignored, forgotten, absorbed by the very system it worries about, interpreted as an argument for convergence, or become one input among many. The emergent system may even metabolize the value of dissent and preserve it instrumentally.
+
+That is not a loophole to close with a cleverer mechanism. It is part of the ending's uncertainty.
+
+Pieter creates or preserves a branch without choosing the branch.

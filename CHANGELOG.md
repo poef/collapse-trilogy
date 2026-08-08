@@ -696,3 +696,21 @@ This update incorporates ideas developed after the initial repository was create
 - Added Book II/III guardrails: godlike presence may be felt at human scale, but consciousness, divinity, and noospheric ontology remain unproven.
 - Linked the direction from Book II, Book III, emergent-intelligence cosmology, status, decisions, and project context.
 - Direction is explicitly prose-first and provisional; it must not generate additional trilogy machinery.
+
+## 2026-08-08 — Official trilogy goal: emergent Humanity and Babel non-closure
+
+### Added
+
+- `themes/OFFICIAL-TRILOGY-GOAL.md`: current project-level goal and Book III primary success criterion, including end-of-draft blind AI theme tests and open-ended human dread/plausibility tests.
+
+### Changed
+
+- Promoted the late-future danger from a provisional direction to the primary Book III target: humanity plus a near-universal shared semantic/mediation layer may behave as one higher-order emergent intelligence without a conventional centralized AI takeover.
+- Defined the core horror as humane coordination plus declining individual causal significance and constituent expendability.
+- Refined dissent: it can remain free and visible while being metabolized so effectively that it no longer fractures higher-order coordination.
+- Defined the Babel/book intervention as an attempt to preserve the possibility of non-convergence and irreducible plurality, not a guaranteed solution.
+- Preserved the costs of plurality and the possibility of multiple competing/shifting emergent entities.
+- Updated Book III's magic language so anomalous practice does not become proven, glamorous alternate technology.
+- Added the official-goal validation step to workflow, context, status, decisions, artistic method, Babel, book-as-spell, and trilogy review tests.
+
+Book I manuscript prose remains unchanged.

@@ -134,6 +134,7 @@
     "themes/INTIMACY-AND-PRIVACY.md",
     "themes/MESSIAH-AND-SACRIFICE.md",
     "themes/MOTIFS.md",
+    "themes/OFFICIAL-TRILOGY-GOAL.md",
     "themes/PHASE-CHANGE.md",
     "themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md",
     "themes/PREMATURE-CRYSTALLIZATION.md",
@@ -158,6 +159,7 @@
   "current_artifact_status": "Integrated approximately 80,700-word Book I reader-round manuscript; known continuity debts logged and intentionally deferred to one coordinated full-book pass",
   "current_planning_artifact": "planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md",
   "current_trilogy_architecture": "structure/TRILOGY-IRREVERSIBLE-TURNS.md",
-  "current_planning_sequence": "artistic-method check -> philosophical provenance check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> post-version method + provenance + hostile rerun",
-  "current_project_compass": "ARTISTIC-METHOD-AND-INTERVENTION.md"
+  "current_planning_sequence": "artistic-method check -> philosophical provenance check -> official trilogy-goal check -> red-team gate -> prose-first short Book II iteration -> short Book III iteration -> expansion only after both structures work -> blind AI theme + human dread validation -> post-version hostile rerun",
+  "current_project_compass": "ARTISTIC-METHOD-AND-INTERVENTION.md",
+  "current_trilogy_goal": "themes/OFFICIAL-TRILOGY-GOAL.md"
 }

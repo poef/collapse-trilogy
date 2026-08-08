@@ -252,3 +252,15 @@ Read this note together with:
 - `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`;
 - `cosmology/BOOK-AS-SPELL.md`;
 - `WORKFLOW.md`.
+
+## The intervention now has a concrete but non-sovereign target
+
+The current Book III hypothesis gives the artistic method a more specific final pressure without turning the book into a cure.
+
+If a near-universal shared semantic layer allows humanity to behave as one higher-order emergent intelligence, the artifact's role is not to prescribe the correct social order. It is to place into culture an experience of **irreducible plurality**: one shared story that can support incompatible serious readings and cannot be exhausted by one authoritative interpretation.
+
+The real-world and fictional intervention therefore try to preserve the possibility that semantic convergence is not inevitable. They do not guarantee it, and they do not claim that plurality is painless or morally pure.
+
+This is another reason authorial withdrawal, explicit AI provenance, contradictory interpretation, and genuine failure/forgetting matter. The work should demonstrate participation without claiming semantic sovereignty.
+
+See `themes/OFFICIAL-TRILOGY-GOAL.md`.

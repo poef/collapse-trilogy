@@ -628,3 +628,13 @@ Book III's current working tonal shorthand is **Fringe-like escalation with cosm
 Use `research/LOCATION-FIELDWORK.md` for Dutch fieldwork. Amsterdam Centraal and Nijmegen are current future-infrastructure priorities; Enschede / the former De Nederlandsche Bank context / Roombeek have deep firsthand source knowledge. The clustering around railway stations may remain an implicit practical/formal motif, not an explained symbol.
 
 The trilogy explicitly rejects puzzle-box optimization. Later books should make earlier human choices newly legible, not reveal that every scene was secretly a clue.
+
+## Official trilogy goal and final validation
+
+Treat `themes/OFFICIAL-TRILOGY-GOAL.md` as a **current project-level goal**, especially for Book III. It does not replace the three book-specific philosophical questions.
+
+The late future should make plausible a near-universal shared semantic/mediation layer through which **humanity plus the layer** can behave as a higher-order emergent intelligence without requiring a conventional centralized AI superintelligence. The horror is that the world may remain humane, free, efficient, and attentive to individuals while those individuals become increasingly like constituents of a larger organism: valued locally, sometimes sacrificable for the whole, and unable to redirect the scale at which history is being made.
+
+The final Babel/book intervention should not solve or disprove this attractor. Its mature aim is to preserve the **possibility of non-convergence** by keeping irreducible plurality, incompatible interpretations, and the possibility of fracture culturally alive. A plural future may contain multiple overlapping and shifting emergent entities and may be more conflictual, inefficient, and dangerous. Do not certify it as better.
+
+At the end of major versions, test this goal against the prose rather than the notes: use blind AI theme summaries and open-ended human reader questions about dread, plausibility, and the meaning of the ending. Failed tests are revision evidence, not an invitation to explain the thesis more directly.

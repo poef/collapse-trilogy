@@ -312,3 +312,16 @@ Undesired reaction:
 > Ah, that was clue seventeen.
 
 If a later reveal makes an earlier character feel more like an authorial chess piece, that reveal has probably harmed the novel even if it is clever. Preserve scenes that matter because people were alive, not because the trilogy needs them to unlock later architecture.
+
+## Official trilogy-goal test
+
+The current project-level success criterion is `themes/OFFICIAL-TRILOGY-GOAL.md`.
+
+At the end of substantial drafting and revision, do not assume the intended theme survived. Test the actual prose.
+
+1. Give the books to AI systems without project notes or author explanation and ask open-ended questions about the trilogy's themes, Book III's source of horror, the future it fears, and the apparent purpose of the ending.
+2. Ask human readers, before revealing the intended interpretation, whether they felt dread or lasting unease, where it came from, which future possibility disturbed them, whether the path from the present felt plausible, and what they thought the final intervention was trying to do.
+3. Do not require project vocabulary. Spontaneous recognition of the problem matters more than exact terminology.
+4. If the tests fail, treat that as revision evidence. Do not repair failure by simply explaining the intended thesis more directly.
+
+The desired reader experience is a future that remains attractive and recognizably possible while raising the fear that humanity plus a shared semantic layer can become a higher-order agent whose constituent individuals remain free yet lose meaningful causal influence over the whole. The final Babel intervention should feel like an uncertain attempt to preserve non-closure, not a demonstrated solution.

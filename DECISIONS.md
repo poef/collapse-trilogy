@@ -1223,3 +1223,20 @@ See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 - This direction must strengthen the existing Book II and III questions rather than add a new architectural mechanism. Test it in the compressed prose versions first.
 
 See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
+## Official trilogy goal: emergent Humanity and Babel non-closure — 8 August 2026
+
+**Status: CURRENT PROJECT GOAL / BOOK III PRIMARY SUCCESS CRITERION.**
+
+- Make the culminating danger a plausible near-universal shared semantic/mediation layer through which humanity plus the layer can behave as one higher-order emergent intelligence without a conventional centralized AI takeover.
+- Keep the future genuinely attractive and humane; the horror is loss of causal significance and constituent expendability, not simple oppression.
+- Allow dissent to remain expressible and understood. The harder danger is that the shared layer can metabolize difference so efficiently that dissent ceases to fracture or redirect the higher-order whole.
+- Keep AI as accelerant/high-bandwidth substrate, not certified final explanation. Older religions and institutions remain possible slow analogues; no literal emergent gods are proven.
+- Make Pieter's Babel/book intervention attempt only to preserve the possibility that semantic convergence is not inevitable.
+- Prefer the formulation **“do not make division impossible”** over “make humanity disagree.”
+- Allow a possible plural outcome of multiple overlapping, competing, splitting, merging, and shifting emergent entities, while preserving its costs: misunderstanding, faction, inefficiency, conflict, and war.
+- Do not reveal whether the convergence attractor is real, whether the intervention works, or whether plurality is better.
+- After substantial completed versions, use blind AI thematic summaries and open-ended human-reader dread/plausibility questions to test whether the prose actually conveys the intended problem.
+- If the tests fail, revise the story rather than simply explaining the intended message more explicitly.
+
+See `themes/OFFICIAL-TRILOGY-GOAL.md`.

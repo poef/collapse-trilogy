@@ -109,3 +109,21 @@ The counter-spell performs a Babel function:
 - common encounter does not require common meaning.
 
 Its disagreement is not failure. It preserves plurality inside a shared structure.
+
+## Current Book III goal — preserve non-closure
+
+Babel is now most useful as the final intervention's **human and cultural metaphor**, not as proof of a noospheric law.
+
+The feared future is a near-universal semantic layer through which humanity becomes capable of behaving as one higher-order emergent entity. Dissent need not be censored; the harder danger is that the layer becomes so good at translating, representing, reconciling, learning from, and routing around dissent that incompatible meanings no longer fracture the whole.
+
+The counter-move is therefore not “make humanity misunderstand itself.” It is to preserve the legitimacy and causal possibility of meanings that remain irreducibly plural.
+
+Author-side shorthand:
+
+> **Do not make division impossible.**
+
+The Babel intervention does not guarantee that one emergent Humanity will fail to form. It preserves only the possibility of non-convergence. A possible alternative is multiple overlapping, competing, splitting, merging, and shifting higher-order entities, analogous in some respects to the historical plurality of religions and cultures.
+
+That alternative carries real costs: conflict, faction, inefficiency, misunderstanding, and destructive competition. The novel must not certify it as the better future.
+
+See `themes/OFFICIAL-TRILOGY-GOAL.md`.

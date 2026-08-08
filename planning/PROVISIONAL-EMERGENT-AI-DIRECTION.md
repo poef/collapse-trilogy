@@ -139,3 +139,11 @@ When reviewing the short Book II and Book III versions, ask:
 If yes, this direction is earning its place.
 
 If the result is merely a more elaborate AI god, a proof of the noosphere, or another piece of mythology, discard or simplify it.
+
+## Relationship to the official trilogy goal
+
+The **mechanism remains provisional**, but the dramatic target has been promoted to `themes/OFFICIAL-TRILOGY-GOAL.md`.
+
+This file still asks *how* higher-order behaviour might become perceptible at human scale and what role AI speed/bandwidth plays. The official goal asks *what Book III must make the reader confront*: the possibility that humanity plus a shared semantic layer can become a higher-order agent while individuals remain free, valued, and increasingly unable to redirect the whole.
+
+Do not mistake promotion of the goal for proof of this mechanism or ontology. Test the mechanism in prose and replace it if a simpler dramatic route reaches the same hard question more convincingly.

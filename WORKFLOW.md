@@ -240,3 +240,19 @@ Check that:
 - anonymity or pseudonymity separates biography from argument without concealing method or accountability.
 
 A final mechanism that becomes less clever because it accepts limits may be a better expression of the project's mature position.
+
+## 9. Official trilogy-goal validation
+
+Before substantial Book III work, after each short Book III version, and after major trilogy revision, reread `themes/OFFICIAL-TRILOGY-GOAL.md`.
+
+During development ask:
+
+- Does the future become frightening through useful, humane coordination rather than an easy evil-AI scenario?
+- Have the easy answers been removed rather than merely renamed?
+- Can dissent remain present while becoming less able to fracture or redirect the higher-order whole?
+- Does the individual-as-constituent horror appear through lived consequences?
+- Is AI an accelerant / high-bandwidth substrate rather than the certified ultimate explanation?
+- Does the Babel intervention preserve possibility and plurality without guaranteeing success?
+- Are the costs of plurality still visible?
+
+After a substantial complete version, run the blind AI theme test and open-ended human dread test described in `themes/OFFICIAL-TRILOGY-GOAL.md`. Record the result as evidence, just as with the hostile-review gate.

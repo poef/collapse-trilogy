@@ -237,3 +237,32 @@ The three book-specific questions remain primary. The overarching trilogy questi
 - Explore this later through the short Book II and Book III prose versions rather than adding new architecture now.
 
 See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
+
+## Official trilogy / Book III goal — 8 August 2026
+
+**Status: CURRENT PROJECT GOAL.**
+
+`themes/OFFICIAL-TRILOGY-GOAL.md` now defines the primary end-state the trilogy should dramatize and later test.
+
+- The feared future is not a conventional AI takeover but humanity plus a near-universal semantic/mediation layer behaving as one higher-order emergent intelligence.
+- The future should remain useful, humane, free, and plausible enough that easy dystopian answers fail.
+- Individuals may remain heard and valued while becoming sacrificable constituents with little ability to redirect the whole.
+- Dissent may remain present but be metabolized so effectively that it no longer fractures higher-order coordination.
+- Pieter's Babel/book intervention attempts only to preserve the possibility that total semantic convergence is not inevitable.
+- A possible alternative is a shifting ecology of multiple emergent entities, with real costs including faction, misunderstanding, inefficiency, and conflict.
+- No outcome is certified: convergence may be unreal, inevitable, avoidable, preferable, or changed not at all by the intervention.
+- Validate the finished prose through blind AI theme summaries and open-ended human dread/plausibility questions before explaining the intended thesis.
+
+**Immediate process implication:** keep Book III pruning around this core. New mythology or mechanisms that do not strengthen this dramatic problem go to `notes/NEXT-BOOK.md` or are cut.
+
+## Current prose-first sequence — 8 August 2026
+
+**This section supersedes older next-work lists where they conflict.**
+
+1. Read and critique `test/book-ii-compressed-prototype-v2.md` as a reader.
+2. Iterate Book II in compressed prose until Moth, the mystery, the agency question, and the ending work as a short novel without needing additional architectural machinery.
+3. Immediately write and iterate a compressed Book III around `themes/OFFICIAL-TRILOGY-GOAL.md`, pruning everything that does not strengthen the simplest dramatic form.
+4. Only after both short versions have acceptable structure and progression should either book be expanded.
+5. New attractive but nonessential concepts go to `notes/NEXT-BOOK.md`.
+6. Keep the noosphere private: it may enforce internal consistency but must never become the novel's certified solution.
+7. Use the red-team and official-goal tests against prose versions rather than treating planning documents as proof of success.

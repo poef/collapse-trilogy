@@ -1,14 +1,28 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
-## Operational learning curve
+## Primary goal — make benevolent convergence frightening
 
-Book III must show Pieter progressing from sensitivity to genuine operational competence. The noosphere (whether or not that name survives in the prose) cannot remain merely a theory he learns. He must acquire the ability to use what he has learned.
+Book III's primary dramatic/philosophical target is now `themes/OFFICIAL-TRILOGY-GOAL.md`.
 
-The progression should be earned through failures, controls, experiments and moral cost:
+The simplest version of the future is stronger than a conventional AI takeover: serious safeguards against a centralized superintelligence can succeed, while **humanity plus a near-universal shared semantic/mediation layer** nevertheless begins to behave as one higher-order emergent intelligence.
 
-> noticing effects → forming hypotheses → testing them → producing repeatable effects → understanding limits → intentionally targeting effects → recognizing the ethical danger of targeting → destroying the powerful form → discovering a weaker, uncontrolled form in the book-as-spell.
+The world should work beautifully enough that the problem cannot be dismissed as obvious tyranny. People may remain free, heard, cared for, and able to dissent locally while becoming less able to alter the direction of the whole. Dissent itself may be translated, represented, learned from, and metabolized so effectively that it ceases to fracture higher-order coordination.
 
-By the ending, Pieter can intentionally attempt something he could not do at the beginning of Book III. The book-as-spell is therefore the culmination of acquired practice, not a metaphor pasted onto theory.
+The final Babel/book intervention must not solve this condition. It attempts only to preserve the possibility that semantic convergence is not inevitable by keeping irreducible plurality culturally alive. A possible alternative is not restored individual sovereignty but a messier ecology of multiple overlapping and shifting emergent entities, with all the conflict and inefficiency that entails.
+
+**Pruning rule:** any Book III mechanism, case, magical idea, historical parallel, mythic overlay, or formal device that does not strengthen this human story or the book's central freedom question is expendable.
+
+## Anomalous practice without solved magic
+
+Book III may let Pieter become more experienced at provoking, recognizing, or working around anomalous effects, but **magic must not become a proven alternate technology**.
+
+The useful progression is qualitative rather than a clean power ladder:
+
+> noticing effects → forming hypotheses → trying interventions → seeing suggestive recurrences and failures → learning contextual limits → becoming tempted to treat the pattern as controllable → recognizing the ethical danger of that belief → abandoning precise control → choosing a weaker cultural intervention whose meaning and outcome he cannot own.
+
+Some attempts may appear repeatable within a narrow context; others should fail, drift, or admit ordinary causal explanations. No experiment should force the reader to accept the noosphere or supernatural causation as the novel's certified ontology.
+
+By the ending Pieter may know **how to participate in a pattern better than before** without knowing what the pattern is. The book-as-spell is therefore not the final demonstration of wizard power. It is his retreat from sovereignty: an attempt to influence culture through an artifact whose interpretation and downstream effect he cannot control.
 
 ## Embedded short stories / research artifacts
 
@@ -226,26 +240,17 @@ Pieter's opposition may be another useful internal function. His archive, warnin
 
 See `structure/HORROR-GRADIENT.md`.
 
-## Magic and operational danger
+## Magic, temptation, and the danger of control
 
-Pieter develops a practical targeting method through intent, recognition, repetition, social participation, and irreversible commitment.
+Pieter may develop techniques that seem to increase the likelihood or coherence of semantic effects through intent, recognition, repetition, participation, commitment, persuasion, expectation, networks, and institutions.
 
-Its effects must remain compatible with ordinary causation, persuasion, expectation, network effects, and institutional leverage.
+The evidence must remain untidy. Apparent success can coexist with failure, ordinary causal pathways, observer effects, self-fulfilment, selective interpretation, and mechanisms the characters cannot isolate.
 
-Operational success does not prove ontology.
+The danger is therefore not that Pieter becomes a reliable reality-programmer. It is that he becomes **confident enough to target people, identities, meanings, or futures as though he understands the mechanism**. The ethical threshold can be real even while the ontology remains uncertain.
 
-The method becomes dangerous because it can deliberately foreclose identities, meanings, and futures under either interpretation.
+If he destroys notes, models, calibrations, provenance, or augmented memories, the act should represent refusal of precise foreclosure and of his own claim to mastery—not proof that he had discovered a reproducible supernatural recipe.
 
-Pieter destroys:
-
-- notes;
-- models;
-- case calibrations;
-- backups;
-- provenance chains;
-- the augmented memories required to reconstruct the method.
-
-The novel preserves broad insight but not a reproducible recipe.
+The final intervention must be weaker and more human: story, plurality, interpretation, and voluntary cultural transmission.
 
 ## The existing book and sacrifice
 
