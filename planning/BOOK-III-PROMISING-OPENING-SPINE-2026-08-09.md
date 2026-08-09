@@ -4,6 +4,9 @@
 
 **Date:** 9 August 2026
 
+
+> **Prototype checkpoint — 9 August 2026:** this route has now been exercised across a complete compressed narrative in `test/book-iii-compressed-prototype-v1.md`. Treat the prototype as evidence, not authority. See `planning/BOOK-III-PROTOTYPE-V1-TEST-NOTES-2026-08-09.md` for initial diagnostic observations and the external-critique questions.
+
 This note preserves the current best route into Book III after the Book II impossible-artifact ending. It deliberately covers only the opening/escalation spine. Do **not** force the remaining required Book III beats into it yet. The next structural test is whether the rest of the novel can grow naturally from this model without becoming too neat, over-explained, or deterministic.
 
 ## Core handoff
@@ -112,6 +115,22 @@ He should encounter mostly bad evidence:
 Moth should be very good at demolishing these.
 
 But residues remain. The useful historical cases are not necessarily precise predictions. They may be wrong in particulars while persistently right in form, become legible only after events, alter behaviour merely by being known, or rely on recurring practices across otherwise incompatible traditions.
+
+## Literature as a causal laboratory
+
+**Strong working direction:** literature should become one of the subjects Pieter explicitly investigates, not merely one of the trilogy's hidden influences.
+
+The embedded *Collapse* is structurally uncanny but historically divergent. This gives Pieter a reason to ask whether some representations of the future are important not because they forecast events accurately, but because they enter culture and help make certain futures thinkable, recognizable, buildable, or resistible.
+
+*2001: A Space Odyssey*, especially the film, is a strong candidate for an explicit case. Its value is not calendar accuracy. It is the possibility that a work can be wrong in narrative particulars while being strikingly right about technological direction, human-machine relations, and failure modes, and can then influence scientists and engineers who participate in building later futures. Exact historical claims require source verification before manuscript use.
+
+This gives Pieter a non-supernatural precedent for the embedded *Collapse*: **prediction and participation need not be cleanly separable**.
+
+The film's deliberate interpretive opacity is also relevant. A culturally durable work need not supply one authorized explanation of itself. That supports the existing Ananke / book-as-spell principle that the artifact should preserve incompatible serious interpretations rather than optimize one semantic state.
+
+The fourth-wall consequence should remain mostly implicit. Pieter becomes a reader whose interpretation changes the causal history of the book he is reading. The real reader is simultaneously one participant in the later interpretation of *Collapse*. The novel need not directly tell the reader this.
+
+See `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md` and `cosmology/PROPHECY-AND-SCIENCE-FICTION.md`.
 
 ## From historical practice to experiment
 

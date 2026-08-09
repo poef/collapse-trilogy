@@ -323,3 +323,19 @@ Study post-catastrophe analyses in which sensible processes and safeguards exist
 Use historical cases to understand failure texture, not to transplant incidents into the novel. No single named failure theory should become **the cause** of the fictional catastrophe.
 
 **Research rule:** research deeply enough that the world behaves correctly; expose only what the story needs. Most of this material should remain below the waterline.
+
+## Book III — literature as causal participation
+
+**Status:** OPEN RESEARCH DEBT FOR COMPRESSED/FULL BOOK III WORK
+
+Before using *2001: A Space Odyssey* or comparable works as explicit evidence in Pieter's investigation:
+
+- identify the author's long-held book/source on the influence of *2001* on later scientists and engineers;
+- verify specific documented examples of influence on engineering, spaceflight culture, interfaces, AI imagination, or technical vocabulary;
+- distinguish direct testimony / traceable influence from later resemblance and retrospective myth-making;
+- research the design history of HAL's contradictory mission demands and secrecy obligation before drawing modern AI parallels;
+- collect a small comparison set of fiction that became operational vocabulary, design aspiration, warning, or cultural model;
+- include counterexamples where celebrated “predictions” are mostly selection bias, loose analogy, or post-hoc interpretation;
+- research deliberate interpretive opacity in *2001* only insofar as it helps explain long-lived plural interpretation; do not reduce Kubrick/Clarke to a simple ambiguity thesis.
+
+Use research deeply enough that Pieter's historical inquiry behaves correctly; expose only cases that earn scene-level work.

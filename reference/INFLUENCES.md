@@ -14,6 +14,31 @@ Questions for this project:
 - Which forms of agency disappear because fewer people miss them?
 - What criticism sounds cruel because the system helps so many?
 
+## *2001: A Space Odyssey*
+
+**Status:** strong Book III influence and likely explicit historical case, especially the film.
+
+Useful elements:
+
+- a technically serious imagined future that became part of later technological culture;
+- a work can be wrong about chronology and narrative particulars while being powerful about technological direction and implication;
+- HAL as a failure shaped by incompatible demands rather than a simple evil-machine template;
+- the feedback loop between technical possibility, artistic representation, cultural imagination, and later engineering;
+- deliberate refusal to exhaust the work's meaning through explanation;
+- decades of reinterpretation as history changes.
+
+Book III use:
+
+Pieter may investigate *2001* not as proof of supernatural prophecy but as evidence that the line between **predicting a future** and **participating in the production of that future** can be causally messy. The case can help him stop treating factual divergence in the embedded *Collapse* as simple disproof. A work may get events wrong while getting the shape, direction, or failure pressure uncannily right.
+
+The opacity precedent also matters for Ananke and the book-as-spell: a shared artifact can remain culturally active precisely while supporting incompatible serious readings. Do not claim that ambiguity by itself creates influence or magical force.
+
+Author-side recursive resonance: *2001* is part of the real creative ancestry of *Collapse*, which may then place *2001* inside the fiction as evidence that art can enter the causal ancestry of later art and technology. Leave this unpointed-at.
+
+Research before prose: identify and verify the author's long-held source on *2001*'s influence on scientists and engineers; distinguish documented influence from retrospective resemblance.
+
+Do not borrow: monolith imagery, HAL's plot function, the Star Child, specific cosmic mechanics, or Kubrick/Clarke's explanatory ambiguity as a stylistic template. The relevance is functional, not imitative.
+
 ## *The Illuminatus! Trilogy*
 
 Robert Shea and Robert Anton Wilson's trilogy is a major conscious influence on *Collapse*. The

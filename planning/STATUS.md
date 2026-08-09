@@ -20,6 +20,20 @@ The metafictional ending is now governed by **intervention, not cure**. The real
 
 Any future Ananke/dissemination design should be judged by mature restraint rather than technical cleverness: prefer availability and invitation over guaranteed attention, and preserve genuine failure modes.
 
+## Book III compressed prototype v1 — 2026-08-09
+
+`test/book-iii-compressed-prototype-v1.md` now provides the first complete compressed narrative test of the current Book III direction. It is explicitly diagnostic rather than planning authority. The pass tests the divergent embedded *Collapse*, Recall subtraction, progressively older continuity substrates, *2001* / literature as causal participation, prophecy and experimental practice, noosphere-before-name, the bounded future sender, the possible-history attractor, the humane-convergence freedom problem, a real Recall-dismantling temptation, and a modest reader-dependent book-as-intervention ending.
+
+Initial author-side evidence is recorded in `planning/BOOK-III-PROTOTYPE-V1-TEST-NOTES-2026-08-09.md`; cold reader/model results remain pending. Notably, v1 does not require semantic disappearance or the old named Ananke machinery, and it does not require Babel as the explicit Book III metaphor. The ethical function behind dark magic does arise naturally through Pieter's ability to knowingly fragment Recall and thereby foreclose other people's futures. Do not treat these absences/presences as final decisions until external critique.
+
+## Book III literature / prophecy direction — 2026-08-09
+
+The current Book III opening spine has gained a strong working literary route. The embedded 2026 *Collapse* is not the same text the real reader is reading after its exact opening; its historical divergences become evidence rather than continuity errors. Pieter can use the book adversarially, then widen the inquiry from one impossible artifact into prophecy and literature as causal participation.
+
+*2001: A Space Odyssey*, especially the film, is now a strong candidate for explicit use as a real historical precedent: not because it got a literal 2001 right, but because a representation can be chronologically wrong while shaping technological imagination, engineering aspiration, human-machine vocabulary, and later reinterpretation. Exact influence claims remain a research debt before prose. Its deliberate opacity also supports the existing Ananke / protected-ambiguity direction: a consequential artifact need not dictate one interpretation.
+
+This makes the fourth-wall break substantive. Pieter is a reader whose interpretation changes the causal history of the artifact he reads; the real reader is likewise one participant in *Collapse*'s later interpretation. Do not point at that symmetry or certify reader participation as cosmological success. See `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`.
+
 ## Current phase
 
 Book I's current prose artifact is the integrated approximately 80,700-word manuscript at `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md`. The five files under `chapters/book-i-test/` are frozen pre-integration diagnostic snapshots retained for provenance and comparison; they are no longer continuity authority.

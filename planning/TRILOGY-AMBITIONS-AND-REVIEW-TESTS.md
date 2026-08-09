@@ -266,6 +266,42 @@ If only the second succeeds, the trilogy risks becoming an accomplished philosop
 
 The ambition is to achieve both.
 
+## Responsibility without sovereignty — finished-trilogy review check
+
+This is **backstage review language**, not language the novels should promote as their thesis. The finished books must never state the governing rule itself as doctrine, slogan, privileged narration, or final philosophical answer.
+
+### Review question
+
+Do the finished books make it clearly legible, **without ever stating the rule itself**, that being responsible for creating, influencing, understanding, or being causally implicated in another person, system, or emergent agent does not automatically grant the right to control its choices or determine its future?
+
+Test this at several scales:
+
+- between individuals;
+- between institutions or systems and individuals;
+- between humanity and whatever genuinely emergent collective or noospheric agency may arise from shared consciousness.
+
+The principle is **not passive non-interference**. Responsibility may require action, governance, intervention, warning, repair, resistance, refusal, or accepting consequences. The constraint is that responsibility, superior knowledge, causal authorship, greater capability, or fear of consequences do not by themselves create sovereignty.
+
+The reverse must also remain true. Recognizing collective or emergent agency must not automatically justify overriding the agency of the individuals who constitute it. No scale of agency receives automatic moral supremacy over another.
+
+The books should therefore dramatize both:
+
+- the consequences of violating this principle; and
+- the genuine difficulty and cost of honoring it when refusing control is itself consequential.
+
+The earlier **“do not close possible futures”** intuition remains useful as one practical consequence of this deeper principle, not as the principle itself.
+
+### Pass condition
+
+Readers can perceive a coherent moral intent through choices, conflicts, consequences, partial formulations, and competing arguments, while remaining free to disagree with Pieter, dispute where agency begins and ends, or formulate the underlying philosophy differently.
+
+The trilogy fails this check if it:
+
+- states the governing rule as doctrine;
+- implies that responsibility grants dominion;
+- treats superior understanding or causal implication as sufficient authority to decide for others; or
+- resolves the tension by automatically privileging either individual or collective agency at every scale.
+
 ## Scope discipline
 
 Do not respond to every successful scene-level idea by promoting it into a new theme. Pieter's embodiment, sex, crisis focus, humour, driving, LARP, friendships, and ordinary pleasures may resonate with the established architecture without requiring explicit philosophical employment.

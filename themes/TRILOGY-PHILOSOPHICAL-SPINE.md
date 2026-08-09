@@ -69,9 +69,13 @@ The trilogy itself should attempt a form of agency compatible with the value it 
 
 > **consequential participation without sovereignty.**
 
+At the broader ethical level, the useful backstage formulation is **responsibility without sovereignty**: being responsible for creating, influencing, understanding, or being causally implicated in another agent or system does not by itself grant the right to control that agent or determine its future. This applies upward and downward across scales. Individual agency is not automatically subordinate to collective agency, and recognition of a genuinely emergent collective does not make humanity its property; equally, humanity's causal role in producing an emergent agency would not automatically make that agency humanity's property.
+
+This is not a rule of passive non-interference. Responsibility may demand action, governance, repair, warning, resistance, or consequential participation. The limit is the inference from **I am responsible / I understand / I caused this** to **therefore I am entitled to decide for everyone involved**. The older “do not close possible futures” principle is one consequence of this deeper constraint.
+
 To affect the whole need not mean forcing the whole to obey. A person may introduce a difference that the larger system cannot absorb without itself becoming meaningfully different, while relinquishing control over what that difference eventually means or produces.
 
-This is a possible answer enacted by the form, not a doctrine stated by the text.
+**Do not state this governing rule in the fiction.** It is author/reviewer vocabulary. The novels should make it legible through choices, conflicts, costs, consequences, and incomplete formulations while preserving room for readers to disagree about the rule, its limits, and even whether this is the best account of what Pieter learns.
 
 ## The book as a test case
 

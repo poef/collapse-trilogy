@@ -1,5 +1,12 @@
 # Collapse project context for AI collaboration
 
+
+## Book III current development — 9 August 2026
+
+The current preferred Book III development artifact is `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md`. A strong working extension is recorded in `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`: the divergent embedded *Collapse* drives adversarial testing; Recall becomes an early subtraction target; literature and prophecy become investigated causal classes; *2001: A Space Odyssey* is a likely explicit precedent for fiction participating in later technological imagination while remaining literally inaccurate; historical practices then lead toward experimentally experienced noospheric effects before the noosphere is named. The bounded future-sender theory must receive a real narrative half-life before becoming insufficient; the cosmic-horror target remains that the impossible explanation gradually becomes the simplest one left.
+
+The fourth-wall break is now treated as substantive rather than decorative. Pieter is a reader whose interpretation changes the history of the artifact he reads; real readers likewise participate in the later cultural interpretation of *Collapse*. Do not directly instruct readers that they are completing a spell or certify any real-world effect. Deliberate protected ambiguity, with *2001* as one precedent, remains relevant to Ananke and the final intervention.
+
 This file is the compact operating context for working on the **Collapse** trilogy with an AI assistant. It is intended to be added as a persistent project source and to point the assistant toward the current repository rather than replacing it.
 
 The repository is the authoritative working record. This file explains how to locate the right material, determine what is current, preserve ambiguity, make coordinated edits, and return repository ZIPs that are easy to review and commit.
@@ -128,7 +135,7 @@ Do not let later architecture replace this progression with a master cosmology. 
 
 Characters may explicitly identify the trolley-like structure of the problem: action, refusal, delay, and inaction can all change the future. The prohibition is not against naming the dilemma; it is against converting it into the novel's moral theorem. Pieter may choose. The authors may construct and publish the intervention. Neither thereby acquires privileged moral standing.
 
-When revising the ending, test whether intelligent readers can both defend and condemn Pieter's choice without either reading being invalidated by a narrator, afterword, or hidden authorial verdict. Preserve responsibility, moral contamination, and consequential participation without sovereignty.
+When revising the ending, test whether intelligent readers can both defend and condemn Pieter's choice without either reading being invalidated by a narrator, afterword, or hidden authorial verdict. Preserve responsibility, moral contamination, and consequential participation without sovereignty. The deeper backstage review formulation is **responsibility without sovereignty**: causal implication, knowledge, capability, or responsibility do not automatically confer the right to control another agent or determine its future, at either individual or emergent-collective scale. Never state that rule as the novel's doctrine; make the intent legible through action and consequence. The full finished-trilogy check is in `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`.
 
 ## Required red-team development gate
 

@@ -1,3 +1,14 @@
+## 2026-08-09 — Book III literature, prophecy, and participant-reader direction
+
+- Added `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md` as a strong working direction rather than hard canon.
+- Promoted literature from background influence to a possible investigated causal phenomenon in Book III: Pieter asks whether representations of possible futures can become part of the ancestry of what later gets built.
+- Made *2001: A Space Odyssey*, especially the film, a strong candidate for explicit historical use while recording source verification as a research debt.
+- Recorded the distinction between literal prediction and causal participation: a work may be historically wrong in particulars while right about technological direction, pressure, or failure mode.
+- Connected *2001*'s deliberate interpretive opacity to the existing protected-ambiguity / Ananke direction without treating ambiguity as automatically magical.
+- Strengthened the fourth-wall logic: Pieter's reading of the embedded *Collapse* changes its causal history, while real readers likewise participate in the later interpretation of the real work. Do not explain or certify that participation on the page.
+- Linked this direction into the promising Book III opening spine and prophecy/science-fiction cosmology note.
+- No manuscript prose changed.
+
 ## 2026-08-08 — Book II expanded compressed prototype v6
 
 - Added `test/book-ii-compressed-prototype-v6.md` as a non-authoritative ~18k-word narrative experiment rather than another synopsis-scale pass.
@@ -898,3 +909,32 @@ Book I manuscript prose remains unchanged.
 - Explicitly deferred fitting Babel, Ananke, dark magic, the final spell and all other existing Book III beats into this model until a later structural test.
 
 No manuscript prose was changed.
+
+## 2026-08-09 — Book III compressed prototype v1
+
+### Added
+
+- `test/book-iii-compressed-prototype-v1.md`: first complete compressed Book III narrative test (~16,000 words).
+- `planning/BOOK-III-PROTOTYPE-V1-TEST-NOTES-2026-08-09.md`: diagnostic aims, initial author-side observations, known compression artifacts, and cold-reader questions.
+
+### Changed
+
+- Expanded `test/README.md` to treat compressed narrative tests across Books II and III.
+- Linked the prototype checkpoint from the Book III promising opening spine and project status.
+- Kept Book III legacy elements evidentiary rather than obligatory: v1 naturally generates the ethical foreclosure function behind dark magic but does not require semantic disappearance, an explicit Babel metaphor, or the old named Ananke implementation.
+- Kept the final dissemination function modest and non-sovereign in v1: availability and adaptation are possible; attention and interpretation remain uncontrolled.
+
+Book I manuscript prose remains unchanged.
+
+## 2026-08-09 — Responsibility without sovereignty review check
+
+### Changed
+
+- Added a finished-trilogy review check for the backstage principle **responsibility without sovereignty**.
+- Required the books to make the moral intent legible without ever stating the governing rule as doctrine.
+- Clarified that responsibility, causal authorship, superior knowledge, capability, or fear do not by themselves create sovereignty over another agent's choices or future.
+- Applied the tension at both individual and emergent-collective scales without automatically privileging either.
+- Reframed “do not close possible futures” as one practical consequence of the deeper principle rather than the trilogy's headline moral rule.
+
+Book I manuscript prose remains unchanged.
+

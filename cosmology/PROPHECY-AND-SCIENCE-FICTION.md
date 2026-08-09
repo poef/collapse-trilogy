@@ -1,6 +1,6 @@
 # Prophecy and science fiction
 
-**Status: MYSTERY GUIDE AND PROVISIONAL DEEP MODEL**
+**Status: MYSTERY GUIDE; LITERATURE-AS-PARTICIPATION IS A STRONG WORKING BOOK III DIRECTION**
 
 ## Book II: prophecy as evidence
 
@@ -80,6 +80,18 @@ A work can function as:
 - **nucleation seed:** giving scattered intuitions a shared structure.
 
 These functions do not require supernatural causation.
+
+## Literature as causal participation
+
+Book III should now treat this as more than an analogy. Pieter can investigate real cases where a representation of a possible future became part of the cultural and technical ancestry of what followed.
+
+The key distinction is between **prediction** and **participation**. A work can be wrong about dates and events while still supplying images, vocabulary, design targets, warnings, categories, or failure models that later people act through. In such a case the work did not merely foresee a future; it became one causal input into that future.
+
+*2001: A Space Odyssey*, especially the film, is a strong candidate for explicit use because it can plausibly serve as a historically grounded example of this loop. Treat exact claims about influence on scientists, engineers, interfaces, spaceflight, or AI culture as research obligations until verified. HAL is relevant primarily as a structurally interesting failure under incompatible demands, not as proof that 1960s fiction predicted modern AI in detail.
+
+The film is also useful as a precedent for **protected ambiguity**. Its cultural force does not depend on one settled explanation of its final meaning. This supports the Book III / Ananke principle that an artifact can be highly structured, causally consequential, and still leave interpretation distributed among readers.
+
+See `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`.
 
 ## Literature as evidence
 

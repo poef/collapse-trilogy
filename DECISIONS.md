@@ -1,5 +1,29 @@
 # Decision log
 
+### 2026-08-09 — Responsibility without sovereignty is a backstage review principle
+
+**Status:** PROVISIONAL — STRONG MORAL / REVISION GUARDRAIL
+
+**Decision:** Use **responsibility without sovereignty** as backstage authorial and review language for the trilogy's mature moral direction, while never stating it or an equivalent governing rule as doctrine inside the fiction. The intended ethical pressure is that responsibility for creating, influencing, understanding, or being causally implicated in another person, system, or emergent agent does not automatically create a right to control its choices or determine its future. The principle applies across scales and in both directions: emergent collective agency does not automatically trump individual agency, and humanity does not automatically own any genuinely emergent agency arising from shared consciousness. “Do not close possible futures” remains one practical consequence rather than the full rule.
+
+**Reason:** This formulation unifies moral material already latent in Books I and II and gives Book III a more mature ethical problem than simple preservation of future possibility. It also fits the intended ending: Pieter must remain responsible enough to act while relinquishing any claim to determine the outcome. Stating the rule directly in the novels would itself over-determine interpretation and contradict the artistic method.
+
+**Consequences:** Add a finished-trilogy review check to `planning/TRILOGY-AMBITIONS-AND-REVIEW-TESTS.md`. Characters may state local pieces, objections, or competing formulations, but no narrator or privileged character should synthesize them into the governing doctrine. Test both the costs of violating the principle and the costs of honoring it when non-control has consequences. Preserve intelligent disagreement about where agency begins, what responsibilities attach to it, and when intervention is justified.
+
+---
+
+### 2026-08-09 — Book III treats literature as causal evidence
+
+**Status:** PROVISIONAL — STRONG WORKING DIRECTION
+
+**Decision:** Book III should provisionally let the impossible embedded *Collapse* drive Pieter toward investigating prophecy and literature as causal phenomena. The embedded book remains structurally uncanny but historically divergent and functions as an unreliable hypothesis generator rather than a script. Pieter asks not only which works predicted the future but which representations became part of the causal ancestry of what followed. *2001: A Space Odyssey*, especially the film, is a strong candidate for explicit use because it offers a plausible real-world case of technological imagination feeding back into later scientific and engineering culture while remaining wrong in many literal particulars. Its deliberate interpretive opacity also supplies a precedent for the trilogy's protected-ambiguity / Ananke direction.
+
+**Reason:** This takes the Book II fourth-wall break seriously rather than treating it as spectacle. It gives Pieter a grounded bridge from the impossible artifact to prophecy, then to historical practice and noospheric experiment. It also makes reader participation part of the same distributed causal model: the later meaning and effect of a work exist across heterogeneous interpretation rather than inside one authoritative text or authorial intention.
+
+**Consequences:** The embedded *Collapse* must differ from the trilogy the real reader is reading after the exact shared opening. Literature references belong in prose only when their historical effect teaches Pieter something he needs. Verify *2001* influence claims before manuscript use. Do not explain to readers that their interpretation “completes the spell”; participation remains ordinary, voluntary, heterogeneous, and unresolved. Treat this as a strong direction to test in the compressed Book III prototype, not as hard canon. See `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`.
+
+---
+
 
 ### 2026-08-08 — Book II artifact ending uses the exact Book I opening lines
 
