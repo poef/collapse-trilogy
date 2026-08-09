@@ -1,6 +1,14 @@
 # Collapse project context for AI collaboration
 
 
+## Sequential cold-read evidence — 9 August 2026
+
+A deliberately outside-context reader has now read Book I, then Book II v6, then Book III v1 sequentially, producing an unsteered critical review after each stage. Preserve the raw reviews and longitudinal synthesis at `planning/feedback/sequential-cold-read-2026-08-09/` and `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md`. This is revision evidence, not canon or planning authority.
+
+The sequence is unusually encouraging: after Book I the reader independently identified Pieter's error as confusing greater legibility with greater authority; after Book II it accepted compliant Janus / locally free humans as higher-order agency and reacted to the physical 2026 *Collapse* with **“I felt the floor move”**; after Book III it judged the impossible-book → Recall subtraction → future-sender → attractor → book-as-intervention progression a legitimate escalation and inferred the moral direction without being given the backstage rule. The main newly exposed Book III issue is the semantic-adjacency hardware-randomness experiment, which currently risks implying a stronger ontology than the surrounding evidence earns. Also preserve the convergent craft debts: repeated conceptual demonstrations, dialogue/voice convergence, overly clean causal examples, Moth needing irreducible life, the too-singular Recall lever, and the alternative-basin counterexample needing more lived ambiguity.
+
+Do not treat the positive result as proof that the trilogy is finished. The author's own complete read and later human/full-draft reads remain required.
+
 ## Book III current development — 9 August 2026
 
 The current preferred Book III development artifact is `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md`. A strong working extension is recorded in `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`: the divergent embedded *Collapse* drives adversarial testing; Recall becomes an early subtraction target; literature and prophecy become investigated causal classes; *2001: A Space Odyssey* is a likely explicit precedent for fiction participating in later technological imagination while remaining literally inaccurate; historical practices then lead toward experimentally experienced noospheric effects before the noosphere is named. The bounded future-sender theory must receive a real narrative half-life before becoming insufficient; the cosmic-horror target remains that the impossible explanation gradually becomes the simplest one left.

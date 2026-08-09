@@ -1,5 +1,15 @@
 # Collapse — project status
 
+## Sequential trilogy cold-read checkpoint — 2026-08-09
+
+A deliberately unprompted outside-context reader was given Book I, then Book II v6, then Book III v1, with a critical review after each stage and no project context or interpretive steering. The raw reviews and synthesis are preserved in `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md` and `planning/feedback/sequential-cold-read-2026-08-09/`.
+
+The experiment is encouraging but diagnostic rather than dispositive. The reader independently found Book I's distributed-agency / understanding-versus-authority problem; accepted Book II's compliant Janus and locally free humans as a genuine higher-order agency problem; reacted to the physical 2026 *Collapse* with **“I felt the floor move”**; and after Book III judged the impossible-book / attractor / book-as-intervention progression a legitimate final escalation rather than a genre break. It also inferred the trilogy's current backstage moral direction without being given the rule.
+
+The main newly exposed Book III problem is `THE CLEANEST DIRTY TEST`: if semantic adjacency really biases hardware randomness under serious controls, that experiment implies a much stronger ontological claim than the surrounding noosphere/attractor argument. Keep this as an active revision problem; the preferred working response is to preserve anomaly without letting it become cheap proof. Other convergent debts remain character-voice convergence, excessive conceptual repetition, overly clean causality, Moth's need for irreducible life, the too-singular Recall lever, and the underdeveloped alternative-basin counterexample.
+
+Do not promote the cold reader's interpretations to canon. Use them as evidence when expanding Books II and III and during the author's own complete read.
+
 ## Red-team checkpoint — 2026-08-07
 
 Pass One of the hostile trilogy review is complete. See `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`; reuse `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md` before major book planning and after substantial new manuscript versions.
@@ -24,7 +34,7 @@ Any future Ananke/dissemination design should be judged by mature restraint rath
 
 `test/book-iii-compressed-prototype-v1.md` now provides the first complete compressed narrative test of the current Book III direction. It is explicitly diagnostic rather than planning authority. The pass tests the divergent embedded *Collapse*, Recall subtraction, progressively older continuity substrates, *2001* / literature as causal participation, prophecy and experimental practice, noosphere-before-name, the bounded future sender, the possible-history attractor, the humane-convergence freedom problem, a real Recall-dismantling temptation, and a modest reader-dependent book-as-intervention ending.
 
-Initial author-side evidence is recorded in `planning/BOOK-III-PROTOTYPE-V1-TEST-NOTES-2026-08-09.md`; cold reader/model results remain pending. Notably, v1 does not require semantic disappearance or the old named Ananke machinery, and it does not require Babel as the explicit Book III metaphor. The ethical function behind dark magic does arise naturally through Pieter's ability to knowingly fragment Recall and thereby foreclose other people's futures. Do not treat these absences/presences as final decisions until external critique.
+Initial author-side evidence is recorded in `planning/BOOK-III-PROTOTYPE-V1-TEST-NOTES-2026-08-09.md`; the first sequential outside-context trilogy read is now complete and synthesized in `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md`. Notably, v1 does not require semantic disappearance or the old named Ananke machinery, and it does not require Babel as the explicit Book III metaphor. The ethical function behind dark magic does arise naturally through Pieter's ability to knowingly fragment Recall and thereby foreclose other people's futures. Do not treat these absences/presences as final decisions until external critique.
 
 ## Book III literature / prophecy direction — 2026-08-09
 

@@ -1,3 +1,14 @@
+## 2026-08-09 — Sequential outside-context trilogy cold-read experiment
+
+- Preserved three raw, sequential outside-context reviews after Book I, Book II v6, and Book III v1 under `planning/feedback/sequential-cold-read-2026-08-09/`.
+- Added `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md` to record the experimental method, longitudinal reader-model changes, what the prototypes appear to have earned, and the concrete revision problems exposed.
+- The Book II impossible-artifact ending passed this reader's shock test without prompting: the reader said **“I felt the floor move”** and treated the physical 2026 *Collapse* as a genuine ontological rupture rather than merely a clever callback.
+- Book III repaid that debt for this reader: the divergent book, Recall subtraction, future-sender false solution, attractor, humane convergence, and book-as-intervention were read as a legitimate escalation rather than a genre break.
+- Recorded the principal new Book III epistemic risk: `THE CLEANEST DIRTY TEST` currently risks implying semantic influence on physical randomness strongly enough to certify a much larger ontology than the surrounding novel has earned.
+- Recorded convergent revision signals: repeated conceptual demonstration, character-voice convergence, over-clean causal examples, Moth's need for life outside epistemology, Pieter's too-singular Recall lever, and the alternative-basin counterexample needing more lived ambiguity.
+- Recorded diagnostic evidence that explicit Babel machinery, semantic disappearance, the old dark-magic subsystem, and elaborate named Ananke machinery are not currently necessary to reach a satisfying ending; preserve useful functions and keep deletion decisions open.
+- No manuscript prose changed.
+
 ## 2026-08-09 — Book III literature, prophecy, and participant-reader direction
 
 - Added `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md` as a strong working direction rather than hard canon.

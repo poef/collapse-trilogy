@@ -1,9 +1,11 @@
 # Book III prototype v1 — test notes
 
 **Date:** 9 August 2026  
-**Status:** diagnostic notes; reader results pending.
+**Status:** diagnostic notes; first sequential cold-reader experiment completed.
 
 `test/book-iii-compressed-prototype-v1.md` is the first complete compressed narrative test of Book III. It is development evidence, not manuscript or planning authority.
+
+The first outside-context sequential reader result is recorded in `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md`, with the three raw reviews preserved under `planning/feedback/sequential-cold-read-2026-08-09/`. The result supports the core spine while exposing one major epistemological problem: the semantic-adjacency / hardware-randomness test currently risks carrying stronger ontological force than the rest of the argument has earned.
 
 ## What this pass is testing
 
