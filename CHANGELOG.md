@@ -882,3 +882,19 @@ Book I manuscript prose remains unchanged.
 - Kept Threadkeeper digital/personal rather than requiring a contrived physical provenance artifact.
 - Preserved Gdańsk as a genuine victory and the 2026 physical *Collapse* as the preferred impossible-artifact ending.
 - Added `planning/BOOK-II-TRUST-AND-EPISTEMIC-COMPRESSION.md` as a provisional philosophical rendering for full-length Book II: Recall relocates rather than eliminates trust, and Janus may steer authentic cognition through salience, timing, context and closure rather than falsifying memory.
+
+
+## 2026-08-09 — Book III promising opening spine
+
+### Added
+
+- Added `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md` as a deliberately incomplete development spine for the opening/escalation of Book III.
+- Made the embedded 2026 *Collapse* diverge from the trilogy the reader is reading after the identical opening lines; it functions as an adversarial hypothesis generator rather than a cheat-sheet.
+- Made Recall subtraction/dismantling a major early investigation, with partial success exposing progressively older substrates of distributed cognition across institutions, writing, ritual, language, culture, civilization and humanity.
+- Added prophecy research and experimental emulation of historical practices as the preferred prose route into noospheric effects, with the phenomenon experienced before the term is introduced.
+- Required the bounded future-sender/retrocausal-message hypothesis to receive a serious narrative half-life before evidence makes it insufficient.
+- Preserved the target escalation from crowd → network → society → civilization → possible histories, with cosmic dread arising because the impossible explanation gradually becomes the simplest one left.
+- Recorded the target reader response before Pieter names the future-attractor hypothesis: **“Oh no. Don't say it.”**
+- Explicitly deferred fitting Babel, Ananke, dark magic, the final spell and all other existing Book III beats into this model until a later structural test.
+
+No manuscript prose was changed.

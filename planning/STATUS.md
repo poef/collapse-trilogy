@@ -201,7 +201,9 @@ Current refinements include:
 - Pieter may develop increasing practical sensitivity to anomalous/noospheric-looking effects, but magic must remain unproven, non-glamorous, context-dependent, and never become a reliable alternate technology;
 - a hard authorial prohibition against turning the responsibility trap into the trilogy's correct moral answer; explicit Book III debate of its trolley-like structure is allowed.
 
-Current development proceeds prose-first: iterate the compressed Book II until its dramatic structure works, then do the same for Book III, and expand only after both short versions survive review. New architectural cleverness goes to `notes/NEXT-BOOK.md` unless the present story truly requires it.
+Current development now treats compressed Book II v6 as a sufficient structural test to freeze temporarily while Book III is tested in the same way. Before full-length expansion, build and externally critique a compressed Book III, then test Books I–III together as a trilogy. New architectural cleverness goes to `notes/NEXT-BOOK.md` unless the present story truly requires it.
+
+The preferred opening/escalation route for that Book III test is now preserved in `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md`. It is deliberately incomplete: the embedded 2026 *Collapse* differs from the reader's trilogy and acts as an adversarial hypothesis generator; Pieter tests Recall as a major enabling substrate for Janus/Amsterdam and attempts subtraction or dismantling; the phenomenon survives through progressively older civilizational substrates; prophecy and historical practice become experimental routes into anomalous effects; the noosphere is experienced before named; a bounded future sender is investigated seriously and found insufficient; only then does an attractor across possible histories become thinkable. The remaining Book III beats have not yet been forced into this model.
 
 
 ## Pre-red-team checkpoint — 7 August 2026

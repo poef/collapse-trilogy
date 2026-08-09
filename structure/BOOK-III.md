@@ -1,5 +1,7 @@
 # Book III — Chrysalis / The Pattern beneath Reality
 
+> **Current development note (9 August 2026):** `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md` preserves the preferred experiential route into Book III: the divergent embedded *Collapse* as adversarial hypothesis generator; Recall subtraction/dismantling; prophecy investigation and experimental practice; noosphere experienced before named; serious future-sender hypothesis; and gradual escalation toward civilization, possible histories and an attractor. This is promising rather than complete. Do not yet force all existing Book III beats into it.
+
 ## Book II handoff — an impossible artifact
 
 The preferred Book II ending no longer hands Book III only an apparent future antagonist. Gdańsk remains a genuine victory; its aftermath leaves residue; and following that residue surfaces the obscure 2026 novel *Collapse*. The artifact is too structurally and privately accurate to fit comfortably inside the Janus/conspiracy models, but too imperfect to function as a deterministic transcript.
