@@ -1,3 +1,51 @@
+### 2026-08-09 — Finish the author trilogy read before Book II v7
+
+**Decision:** Continue reading the existing trilogy before producing the next Book II revision. Record structural, continuity, viewpoint, genre, and epistemic problems as active revision input without patching the compressed prototype during the read.
+
+**Reason:** The author's sequential read is already exposing issues distinct from the outside-context cold reader's findings. Revising Book II now would optimize against a moving target and destroy the chance to experience the current trilogy as a whole.
+
+**Consequences:** Treat `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md` as the active post-checkpoint revision ledger. Build one coherent Book II revision after the complete read.
+
+### 2026-08-09 — Book III must not experimentally certify the noosphere
+
+**Decision:** Remove the current semantic-classification / hardware-randomness result from Book III's cleanest dirty test. Do not let a repeatable laboratory result establish that meaning directly biases physical randomness.
+
+**Reason:** The experiment collapses the intended ontological ambiguity. It turns the noosphere from Pieter's powerful interpretation into effectively demonstrated new physics, weakens Moth's skepticism, contaminates earlier coincidences, and makes the impossible 2026 book less singular.
+
+**Consequences:** Book II may prove unexpected agency. Book III may accumulate evidence difficult to explain conventionally, but the novel itself must not prove what reality ultimately is. Failed, weak, socially mediated, or non-load-bearing experiments remain available.
+
+### 2026-08-09 — Janus scale of valuation precedes scale of being
+
+**Decision:** In Book II, make the Janus-associated moral worldview legible as a species-scale **valuation** problem without establishing a literal humanity-as-organism ontology. Human participants may sincerely treat humanity as a higher-order whole whose continuity and aggregate welfare can outweigh one local tragedy. Amsterdam is compatible with that scale not because Tariq's death served a tactical objective but because the death can be judged an acceptable local cost inside a system optimizing aggregate safety and continuity.
+
+**Reason:** This answers the missing Janus motivation without turning Janus into a hidden planner or leaking Book III ontology backward. It makes the Janus case morally serious under ordinary materialist assumptions.
+
+**Consequences:** Let the investigation fail to find a clean local beneficiary and shift toward the question, **"At what scale does Amsterdam look reasonable?"** Book III may later ask whether organism language was more than metaphor.
+
+### 2026-08-09 — No emergent-entity interior viewpoints
+
+**Decision:** Never give Janus, the noosphere, a future attractor, or any other emergent entity a literal interior viewpoint, bounded voice, or person-like psychology.
+
+**Reason:** Direct anthropomorphism would settle the ontology and make the implied emergent shape smaller and less frightening. The reader should construct the possible organism from constituent behaviour, institutional traces, memory, coordination, and incompatible human interpretations.
+
+**Consequences:** Human viewpoints from inside the Janus conspiracy are allowed and encouraged where useful. Different insiders may disagree about what Janus is. None becomes the privileged answer.
+
+### 2026-08-09 — Progressive viewpoint decentralisation is a trilogy-level form
+
+**Decision:** Treat the Pieter-heavy compressed prototypes as compression artifacts rather than viewpoint templates. Book I remains overwhelmingly Pieter; Book II substantially breaks his monopoly; Book III widens further so important events happen beyond his perception; the narrative then contracts back toward Pieter near the final book-as-spell attempt.
+
+**Reason:** Pieter's diminishing epistemic privilege can formally accompany the trilogy's discovery of higher-order agency. Other viewpoints also give supporting characters independent lives and protect the work from becoming the consciousness through which the thesis thinks itself.
+
+**Consequences:** This is a direction, not a quota or smooth graph. Non-Pieter chapters must still possess local stories and causal necessity. Returning to Pieter at the end marks his limited part, not restored sovereignty.
+
+### 2026-08-09 — Book II may contain a sincere Janus-insider utopian genre rupture
+
+**Decision:** Consider a substantial human Janus-conspiracy viewpoint that initially reads as optimistic near-future social fiction / competence fiction. Let the system genuinely work well and improve the viewpoint character's life. Do not seed authorial ominous tells merely to reassure the reader.
+
+**Reason:** A sincere utopian interlude makes Janus much harder to dismiss from an easy moral position and can perform the same kind of epistemic genre rupture that Neer performs in Book I without imitating fantasy.
+
+**Consequences:** The horror, if it emerges, should come from the system's ability to preserve refusal and difference while efficiently routing around them or metabolising them into the whole. The reader should be allowed to think, **"I would actually like to live here."**
+
 # Decision log
 
 ### 2026-08-09 — Responsibility without sovereignty is a backstage review principle

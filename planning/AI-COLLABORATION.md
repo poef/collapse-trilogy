@@ -128,3 +128,30 @@ Successful AI-assisted prose need not be overwritten to hide the process. Revisi
 The project consciously treats cultural artefacts as a kind of magic: stories can change what people recognize, imagine, discuss, repeat, and do. This ambition is constrained by an anti-authoritarian rule. The book may create a possibility but may not claim the right to settle interpretation, guarantee influence, or certify its own success.
 
 A pseudonym may support the work's distributed-authorship design, reduce biography as a privileged interpretive shortcut, and provide ordinary personal shelter. It must not be used to hide the AI-assisted method or evade responsibility for the finished work. Do not recast fear or shelter as heroic self-sacrifice.
+
+## Conversation archive as construction provenance — 9 August 2026
+
+The human–AI conversations that materially constructed *Collapse* should themselves be preserved in or alongside the Git repository as part of the work's provenance. They are not ancillary notes. Commits show **what** changed; the conversations often show **why**, including rejected routes, emergent discoveries, later reinterpretations, and moments where neither participant began with the final structure in mind.
+
+Preferred repository shape:
+
+- `provenance/conversations/` — reviewed chronological public transcripts relevant to construction;
+- `provenance/README.md` — inclusion, redaction and normalization policy;
+- planning and decision files may link back to the relevant transcript where useful;
+- keep untouched source exports privately as the authoritative raw archive and optionally freeze/hash them.
+
+Public provenance does **not** require publishing the author's complete personal ChatGPT history. Remove irrelevant private material before anything enters public Git. Prefer visible redaction markers such as `[REDACTED — personal discussion unrelated to construction of Collapse]` over rewriting the surrounding conversation into a cleaner history.
+
+Do not ever commit an unredacted private export temporarily and plan to delete it later; Git history persists.
+
+For publication stance, prefer **maximum construction provenance and minimum interpretive sovereignty**. The author can own choices, sources, process and responsibility while refusing to certify a single correct interpretation of Janus, the attractor, the ending, or the book's cultural effect. AI collaboration can be described accurately as producing emergent properties and discoveries without claiming a literal conscious third author.
+
+## Author identity versus interpretive authority — 9 August 2026
+
+Do not conflate anonymity with refusal of interpretive sovereignty. An identifiable author can expose construction provenance, accept responsibility for choices, and still decline to certify the correct meaning of the work.
+
+If anonymity or a pseudonym is considered, use the test:
+
+> **If all recursive benefits disappeared, would anonymity still feel right?**
+
+Avoid turning anonymity into a puzzle, persona, ARG, or promised reveal. A conspicuous absence can become a stronger author-shaped cultural object than an ordinary named author. If anonymity is chosen, prefer it to be boring.

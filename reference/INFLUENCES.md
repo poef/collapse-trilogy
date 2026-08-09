@@ -268,3 +268,17 @@ Borrow:
 - competence increasing the stakes rather than dissolving mystery.
 
 Keep the distinction: *Collapse* should not ultimately provide a fully certified *Fringe*-style cosmology. Repeatable effects can become strong while the ontology remains genuinely disputable.
+
+## Influence-review guardrail — 9 August 2026
+
+For every major predecessor, ask:
+
+> **Where does *Collapse* merely inherit a predecessor's problem, and where does it change the conditions enough that the predecessor's answer no longer works?**
+
+A healthy influence supplies an earlier state of the problem. *Collapse* should earn its use of that ancestry by removing or changing assumptions so that the predecessor's solution becomes insufficient. If the later work only updates furniture, vocabulary, technology, or setting while preserving both problem and answer, the influence has become homage rather than productive ancestry.
+
+Current examples:
+
+- *Brave New World*: preserve genuine human desires and refusals; ask whether a benevolent adaptive system can still make them causally marginal.
+- *Illuminatus!*: preserve real conspirators and epistemic instability; ask what happens when uncertainty itself can be metabolised by coordination rather than simply destabilising it.
+- *The Dispossessed*: preserve institutions built for freedom; ask what happens when institutions do not merely ossify but continuously adapt to criticism and resistance.

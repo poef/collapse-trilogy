@@ -234,3 +234,18 @@ After the full trilogy:
 - ensure later viewpoints enrich rather than invalidate earlier ones;
 - preserve a fuller but incomplete ensemble account;
 - remove any final synthesis that resolves distributed experience into one diagnosis, chronology, or verdict.
+
+## Post-cold-read embodiment and opacity pass — 9 August 2026
+
+- When the philosophy moves, does somebody have to risk, lose, surrender, misunderstand, forgive, refuse, or live with something because of it?
+- Does the scene merely improve Pieter's model, or does the idea leave a bruise?
+- Does each major supporting character have an independent centre of gravity beyond the argument they carry?
+- Can the character still surprise the system, narrator, or reader model built to understand them?
+- Has the novel become too semantically efficient: every objection anticipated, every detail useful, every failure informative, every line quotable?
+- Is there genuine intellectual waste, silence, accident, failed translation, or an experiment that teaches nothing?
+- Has a character named a formal pattern merely because the novel created it? Could the reader be trusted to see it without character commentary?
+- For each unresolved question, has the reader learned why a clean answer is unavailable?
+- Is an ordinary mystery being protected as "opacity" when it really requires a causal or provenance payoff?
+- Does the scene preserve at least one serious interpretation the author does not quietly ridicule?
+- In Book III, has mystery technique accidentally promised a hidden correct ontological answer?
+- Would the darker reading — that higher-order agency is producing willing constituents rather than liberation — remain textually possible without becoming privileged?

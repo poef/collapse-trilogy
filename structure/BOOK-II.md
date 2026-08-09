@@ -1,6 +1,6 @@
 # Book II — Agency / The Prophecy Conspiracy
 
-> **Current structural authority (8 Aug 2026):** `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`. The compressed prose tests are evidence, not pacing templates; see `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`. Where older sections below conflict with the current spine, the current spine wins.
+> **Current structural authority:** `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md`, with post-cold-read and author-read refinements in `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md`. The compressed prose tests are evidence, not pacing templates; see `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`. Where older sections below conflict with the current spine, the current spine wins.
 
 **Structural role:** Control / the war over the pattern
 

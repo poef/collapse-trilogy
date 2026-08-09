@@ -22,6 +22,13 @@ Raw reviews are preserved verbatim in:
 - `planning/feedback/sequential-cold-read-2026-08-09/BOOK-II-COLD-REVIEW.md`
 - `planning/feedback/sequential-cold-read-2026-08-09/BOOK-III-COLD-REVIEW.md`
 
+After all three unprompted reviews were safely captured, two targeted follow-up answers were also preserved verbatim:
+
+- `planning/feedback/sequential-cold-read-2026-08-09/FOLLOW-UP-01-WHAT-IS-THE-TRILOGY-ABOUT.md`
+- `planning/feedback/sequential-cold-read-2026-08-09/FOLLOW-UP-02-RETROSPECTIVE-REINTERPRETATION.md`
+
+The follow-ups are **not part of the unprompted cold-read phase**. They are post-experiment interrogation of a reader model that had already seen all three books. They are therefore useful for retrospective integrity checks, but should not be confused with spontaneous first-pass evidence.
+
 This file records the longitudinal result and the revision problems exposed by the sequence.
 
 ---
@@ -286,6 +293,74 @@ It is **not proof** that the architecture will survive full-length Books II and 
 
 ---
 
+## Targeted follow-up results after the cold-read sequence
+
+These questions were asked **only after** the three unprompted reviews were complete, so they could not contaminate the sequential reading experiment. They are useful as diagnostic evidence about the trilogy's retrospective moral and causal integrity.
+
+### Follow-up 1 — what the trilogy is ultimately about
+
+Without being supplied the project's backstage formulation, the reader described the trilogy as being about:
+
+> **how to remain morally responsible inside systems no one controls, when your actions matter far beyond anything you intended.**
+
+Its final synthesis was:
+
+> **How to act responsibly when you are powerful enough to change the pattern, never powerful enough to control it, and never innocent enough to pretend you are outside it.**
+
+This is strong evidence that the current books can support an interpretation close to the backstage principle **responsibility without sovereignty** without stating that rule. The reader also generated its own adjacent vocabulary — “constituents,” “the right to remain unresolved,” “a politics of surprise,” and the value of reconstruction cost between minds — which is desirable evidence that the text is not forcing one authorized philosophical formulation.
+
+### Follow-up 2 — retrospective reinterpretation test
+
+The reader supplied a particularly useful general rule:
+
+> **A good reinterpretation says, “That was true, but it was only one scale of the phenomenon.” A bad reinterpretation says, “What you thought mattered in that earlier book didn't really cause anything.”**
+
+It judged the current Book III prototype mostly to perform the good kind of reinterpretation, but identified three ways a stronger final ontology could retroactively damage Books I and II.
+
+#### Retrospective failure mode 1 — Gdańsk becomes fake
+
+**Failure condition:** the attractor becomes authorially or causally inevitable in a way that makes Gdańsk only apparent turbulence on a predetermined route.
+
+Gdańsk must remain a real contingent victory. It changes history, closes a route, creates consequences and opens possibilities that would not otherwise exist. Book III may show that it did not defeat every route into a broader class of future, but it must not reveal that the choice was causally decorative.
+
+Useful backstage distinction:
+
+> **Gdańsk did not defeat history. It changed history.**
+
+#### Retrospective failure mode 2 — Amsterdam becomes fake
+
+**Failure condition:** semantic, noospheric, retrocausal or future-attractor forces become the true cause of Amsterdam, demoting Book I's institutional tragedy into evidence of a deeper cosmic mechanism.
+
+Amsterdam's sufficient causes must remain the humanly built architecture, timings, certification rules, authorizations, incentives and local decisions established in Books I and II. The attractor may explain why Amsterdam is *interesting* to later investigators; it must not explain why Amsterdam *happened*.
+
+The system remains frightening because humane, locally defensible coordination can still produce Tariq's death without requiring a hidden metaphysical hand.
+
+#### Retrospective failure mode 3 — Pieter's responsibility becomes fake
+
+**Failure condition:** Pieter's key ideas, especially Threadkeeper's distributed-causal-context move, are revealed to have arrived because a future form “needed” him to invent them.
+
+Pieter may rediscover older civilizational patterns and his missing provenance may remain mysterious, but his choices must remain genuinely his. Unexplained ancestry must not become exculpatory destiny. He is responsible precisely because his action mattered without making him the sovereign author of the whole outcome.
+
+### Refined treatment of inevitability
+
+The first failure mode does **not** mean Book III should avoid inevitability. The current preferred emotional trajectory is almost the opposite. Pieter, Moth and others should be allowed to reach genuine despair: every intervention they can imagine may appear to change the route while leaving the same broad higher-order future reachable. Recall can be weakened and civilization rebuilds memory. Gdańsk can close one route and others appear. The attractor may become the most frighteningly economical explanation available.
+
+The ending should **not** resolve this despair by proving that Pieter can force another destination or by producing a guaranteed alternative basin. Instead, the final revelation concerns what Pieter is actually entitled and able to preserve: future agents' authority to encounter representations of possible outcomes, interpret them differently, argue over them, revise them, and make their own informed decisions.
+
+Thus apparent inevitability may remain live. What the ending removes is Pieter's warrant for treating any one interpretation or destination as already sovereign over future people. The book-as-intervention places another structured possibility into culture while relinquishing control over uptake, interpretation and effect.
+
+A useful backstage formulation is:
+
+> **Patterns can exceed us without making our choices unreal.**
+
+And, more precisely for the ending:
+
+> Once future agents retain genuine interpretive and decision-making agency, Pieter can no longer justify treating any particular future as inevitable — even if he cannot prove the attractor false.
+
+This preserves the required despair while protecting the reality of Gdańsk, Amsterdam and Pieter's responsibility. It also keeps the final spell aligned with responsibility without sovereignty: act, accept implication, and refuse ownership of the result.
+
+---
+
 ## Future review checklist derived from this experiment
 
 When revising or expanding the books, explicitly re-test:
@@ -300,7 +375,11 @@ When revising or expanding the books, explicitly re-test:
 - Does Book III first test cultural ancestry / ordinary causal participation before escalating to future-sender or noospheric hypotheses?
 - Are anomalous experiments suggestive without becoming cheap proof of new physics?
 - Does the future-sender model get a real narrative half-life before becoming insufficient?
-- Does the attractor preserve Gdańsk's contingency and ordinary human freedom?
+- Can the characters experience the attractor as potentially inevitable without the novel making earlier choices causally decorative?
+- Does Gdańsk visibly change history even if it does not eliminate every route toward a broader form?
+- Does Amsterdam remain fully caused by its human/institutional architecture rather than retrospectively requiring noospheric or retrocausal causation?
+- Do Pieter's key choices and inventions remain genuinely his even where their provenance is incomplete?
+- Does the ending preserve future agents' interpretive and decision-making authority rather than reveal a guaranteed escape route?
 - Does the humane system remain genuinely beneficial enough that destruction is morally difficult?
 - Is any Recall-breaking intervention distributed enough to fit the trilogy's own power model?
 - Is the alternative basin lived, costly and ambiguous rather than inserted as thesis proof?
@@ -309,3 +388,8 @@ When revising or expanding the books, explicitly re-test:
 - Does the final book/spell act without guaranteeing interpretation, uptake or success?
 - Can a cold reader still infer the trilogy's moral direction without the novel stating “responsibility without sovereignty” or an equivalent rule?
 
+---
+
+## Later follow-up synthesis
+
+Further interrogation of the already-exposed reader model and the author's subsequent Book II read occurred after this file's original checkpoint. Those conclusions are consolidated in `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md`. They are not part of the unprompted cold-read phase and must not be retroactively treated as such.

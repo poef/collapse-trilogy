@@ -1,5 +1,7 @@
 # Book II current spine — mystery, movement, and category breaks
 
+> **Post-read authority note — 9 Aug 2026:** preserve this file as the main sequence map, but apply `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md` to the next revision. The compressed v6 prose remains unchanged during the author's current trilogy read.
+
 **Status: CURRENT PREFERRED BOOK II SPINE — PROVISIONAL IN SCENE EXECUTION**
 
 This document supersedes earlier Book II sequencing where it conflicts. The compressed prototypes remain experiments, not pacing templates. See `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`.
@@ -206,3 +208,17 @@ Book III inherits the larger question:
 - Exact political mechanism and personal cost of the Gdańsk victory.
 - Exact residue that motivates continued inquiry without cancelling victory.
 - Exact provenance trail to the 2026 *Collapse* and which correspondences are impossible versus wrong.
+
+## Author-read refinements pending the next revision — 9 August 2026
+
+Do not apply these as line edits until the author completes the current trilogy read.
+
+- **Amsterdam / Janus:** investigate motive at the wrong scale first. Human Janus participants may value humanity as a higher-order whole; do not give Amsterdam a tactical hidden motive or establish literal higher-order ontology in Book II.
+- **Cascade:** remove the pre-flashback incident summary; hard cut from Pieter's `"It can't"` into locally experienced disaster, then immediately reconstruct the cross-system feedback in the after-action inquiry, then show doctrine, then return to the interrupted present.
+- **Autonomous Janus:** the reveal works. Expand resistance and duration rather than redesigning the logic.
+- **Mystery ladder:** protect `who is Janus? → what is Janus? → Threadkeeper`.
+- **Viewpoint:** expand beyond Pieter substantially. Consider a human Janus-conspiracy insider with a sincere local life and independent moral centre.
+- **Genre:** test a sincere utopian/competence-fiction Janus-insider interlude and a disaster-fiction Cascade sequence.
+- **Prague:** add only the missing reason Marek refuses mediated substantive conversation; preserve the existing uncanny interruption.
+- **Continuity:** rename Noor Bakker; fix Pieter's 2048 age; convert Mara's second "reveal" into recognition; use Galerie Ravenstein rather than BOZAR Passage.
+- **Mystery technique:** preserve lines like `"Now I know what else it connects"` that let the detective get there a beat before the reader without immediately cashing out the answer.

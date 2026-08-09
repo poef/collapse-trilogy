@@ -124,3 +124,28 @@ Alternative viewpoints may admit sensory excess, unresolved emotion, simultaneit
 ## Metadata and breach
 
 Brief orientation metadata may accompany reconstructed or classified chapters. Omit it from formal ruptures that escape the memoir/Recall container, including the Berlin opening, the LARP chapter, `Turn on the television`, and `Amsterdam Centraal`.
+
+## Post-cold-read refinement — 9 August 2026
+
+The compressed Book II and III prototypes overconcentrate Pieter because he carries the shortest route through the intellectual plot. Do not preserve that economy in the full novels.
+
+Refined formal direction:
+
+> **Book I: Pieter largely owns the camera.  
+> Book II: the camera becomes contested.  
+> Book III: the story increasingly proceeds without him.  
+> The ending returns closely to Pieter only for the limited act that remains his.**
+
+The widening should not be mechanically smooth. Some movements may unexpectedly stay with Pieter; some secondary viewpoints may vanish; a minor character may own a chapter because that is where the story actually is.
+
+A strong Book II candidate is a **human participant inside the Janus conspiracy**. Such a chapter may show what Janus-aligned coordination feels like from inside without supplying a Janus POV. Let insiders disagree about whether Janus is an institution, a species-scale governance project, a future collective intelligence, or only a useful organisational metaphor.
+
+### Hard prohibition: emergent-entity interiority
+
+Never give Janus, the noosphere, an attractor, or another emergent entity a literal first-person or close-third interior. The trilogy may show constituent experience and infer collective shape; it must not anthropomorphise the shape into a bounded character.
+
+The reader constructing the implied entity is stronger and more frightening than the prose showing it.
+
+### End-state contraction
+
+Near the end of Book III, viewpoint may contract back toward Pieter. This must not read as restoration of protagonist sovereignty. The previous widening should have established that history, interpretation, and other lives exceed him. The final close viewpoint means only: **this is the part he can still choose and be answerable for.**

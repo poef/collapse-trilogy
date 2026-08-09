@@ -84,3 +84,11 @@ His sacrifice proves commitment, not correctness.
 The ideal response is:
 
 > I do not know whether Pieter was right about the noosphere. I do know that the systems and choices he feared had become real, and that the book could not settle what readers might still create afterward.
+
+## Laboratory evidence must not settle the ontology — 9 August 2026
+
+Do not give Book III a repeatable experiment in which semantic classification, commitment, or interpretation directly biases hardware randomness or another physical process in a way ordinary ontology cannot seriously accommodate.
+
+Such a result would not merely support Pieter's model; it would establish that meaning has direct causal purchase on physics and would collapse the reader's alternative explanations. The current semantic/randomness box result is therefore a planned cut.
+
+Experiments may fail, produce weak anomalies, depend on human/institutional mediation, or remain compatible with multiple causal stories. The impossible 2026 artifact and other hard residues should remain singular problems, not members of an already-certified paranormal science.

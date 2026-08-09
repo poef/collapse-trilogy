@@ -1,3 +1,26 @@
+## 2026-08-09 — Post-cold-read synthesis and Book II author-read checkpoint
+
+- Added `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md` consolidating later cold-reader lessons and the author's current Book II sequential-read findings.
+- Deferred Book II v7 until the author's complete trilogy read is finished; prototypes remain unchanged during the pass.
+- Promoted the Book III semantic/hardware-randomness experiment from "major risk" to a planned substantive cut because it certifies too much ontology.
+- Added craft guardrails for emotional embodiment (**the philosophy should leave a bruise**), character remainder, intellectual waste, reader-owned formal patterns, productive opacity, and preserving a viable darker reading.
+- Added the Janus **scale of valuation before scale of being** distinction and the requirement that Amsterdam need no tactical Janus motive.
+- Added the Cascade sequence rule **experience → reconstruction → doctrine** and protected the mystery ladder **who → what → Threadkeeper**.
+- Strengthened progressive viewpoint decentralisation while prohibiting literal emergent-entity POVs.
+- Added a sincere utopian/competence-fiction viewpoint from a human Janus-conspiracy participant as a strong Book II genre-shift candidate; Cascade may temporarily operate as disaster fiction.
+- Logged Book II continuity/location repairs: Noor Bakker name collision, Pieter's age, Mara's duplicate reveal, BOZAR Passage → Galerie Ravenstein, and the missing pre-Prague reason for in-person travel.
+- Added human–AI conversation archiving as formal construction provenance, with reviewed/redacted public transcripts and private authoritative raw exports.
+- Updated standing Book II, viewpoint, genre, continuity, open-question, AI-collaboration and status documents to point at the new checkpoint.
+- No manuscript or compressed prototype prose changed.
+
+## 2026-08-09 — Sequential cold-read retrospective integrity follow-up
+
+- Preserved two post-experiment follow-up answers alongside the three sequential cold reviews: the reader's unprompted trilogy-level thematic synthesis and its retrospective reinterpretation audit.
+- Added three Book III retrospective failure modes to `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md`: do not make Gdańsk fake through causal inevitability; do not make Amsterdam fake by making stronger ontology its true cause; do not make Pieter's responsibility fake by turning his key choices into destiny required by the future.
+- Clarified that **apparent inevitability remains desirable** as Book III's emotional low point. The ending need not prove another destination; it preserves future agents' authority to reinterpret represented futures and make their own decisions.
+- Added the backstage integrity formulation **“Patterns can exceed us without making our choices unreal.”**
+- No manuscript prose changed.
+
 ## 2026-08-09 — Sequential outside-context trilogy cold-read experiment
 
 - Preserved three raw, sequential outside-context reviews after Book I, Book II v6, and Book III v1 under `planning/feedback/sequential-cold-read-2026-08-09/`.

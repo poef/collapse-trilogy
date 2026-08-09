@@ -338,3 +338,9 @@ The intervention must therefore retain genuine failure modes. It may be ignored,
 That is not a loophole to close with a cleverer mechanism. It is part of the ending's uncertainty.
 
 Pieter creates or preserves a branch without choosing the branch.
+
+## Representation is also an intervention — 9 August 2026
+
+The final book is not ethically clean merely because it cannot force one interpretation. Pieter is representing other people and using their lives as material in an intervention intended to enter culture. Some represented people may be dead, absent, or unable to correct the version that survives.
+
+Do not turn this into a self-exonerating metafictional trial. Let the tension remain visible enough that the ending cannot claim "weak dissemination" solved every sovereignty problem. The book's restraint lies in limiting coercion and relinquishing outcome, not in becoming harmless.

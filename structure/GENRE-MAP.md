@@ -157,3 +157,37 @@ The large-scale genre progression should remain legible even as each book contai
 | III | cosmic horror / future humanity | the pattern exceeds the human scale and understanding may be dangerous | scale does not erase meaning; excessive shared meaning threatens generative difference |
 
 Honour each contract enough that refusal of an easy answer feels earned rather than evasive.
+
+## Book II internal genre ruptures — 9 August 2026
+
+Book II should not remain tonally uniform merely because conspiracy mystery is its dominant contract. A contained genre shift can make the mystery stronger if the alternate genre reveals a truth the conspiracy frame obscures.
+
+### Cascade as disaster fiction
+
+When the historical autonomy cascade is shown, let the lived sequence temporarily behave like an ensemble disaster novel. Local participants know only their immediate emergencies. Do not give the section the hindsight of the later incident investigation. The mystery mode returns in the after-action reconstruction, which discovers the higher-order feedback pattern.
+
+Preferred formal sequence:
+
+> **experience → reconstruction → doctrine**
+
+### Janus insider as sincere utopian / competence fiction
+
+A stronger Neer-like rupture may come from a human participant active inside the Janus conspiracy. For a substantial section, let 2048 feel like optimistic social science fiction:
+
+- coordination works;
+- bureaucracy hurts less;
+- expertise arrives where needed;
+- refusals are respected;
+- systems remember;
+- preventable waste and harm decline;
+- the viewpoint character may genuinely flourish.
+
+Do not poison the register with ominous tells. Let the reader sincerely desire parts of this world before recognising its Janus alignment.
+
+The moral pressure is stronger if the system's disturbing property is not coercion but **successful accommodation**: difference can be preserved while being routed around, objection can improve the model, and local tragedy can be absorbed at a larger scale.
+
+### Mystery contract boundary
+
+Book II may use classic detective moves such as letting Pieter or Moth reach a conclusion a beat before the prose explains it. The line **"Now I know what else it connects"** is a good example: the reader is invited to solve the connection too.
+
+Use this convention cautiously in Book III. Detective form implies that a hidden correct answer exists and will eventually be recovered. Book III's ontological questions should not make that promise.

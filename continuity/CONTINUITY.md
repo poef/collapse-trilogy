@@ -86,3 +86,13 @@ These items should be handled together in the later full Book I continuity/order
 
 The distributed Janus backstory is a separate structural task, not a continuity typo: the 2023 recognition currently assumes more prior reader-facing history than Book I yet contains. Do not solve that with a local exposition patch.
 
+
+## Deferred Book II continuity and location debts — 9 August 2026
+
+**Status: KNOWN; DO NOT PATCH DURING THE CURRENT AUTHOR READ.**
+
+- **Noor Bakker collision:** Book I already contains a substantial Noor. Rename the unrelated Book II regulator unless a later strong reason deliberately connects them.
+- **Pieter age fossil:** `"I am seventy." / "Almost."` is inconsistent with the established 2048 age. Pieter is seventy-six. Rewrite or remove the joke.
+- **Mara double reveal:** Pavel already identifies Mara in Spain and says she left Recall. The later roster search must not rediscover those facts. It should reveal that the already-known Mara was connected to the relevant Recall work / six-minute gap, making Pavel's referral click into place.
+- **BOZAR Passage:** replace the misleading/invented `BOZAR PASSAGE` label with **Galerie Ravenstein / Ravensteingalerij**, the real covered shopping arcade/passage near BOZAR and Brussels-Central. Individual 2048 tenants may be invented.
+- **Prague travel:** mature long-distance communication makes travel require motivation. Preferred light repair: Marek refuses substantive discussion over mediated channels and requires physical presence. Preserve the existing Prague interruption, whose uncanny timing already supplies the conspiracy/horror effect. Do not add a second elaborate provenance mechanism merely to justify the trip.

@@ -838,3 +838,34 @@ Do not settle these before the hostile review unless the review itself requires 
 - What exact Threadkeeper ancestry path is discoverable digitally, and what part of Pieter's own causal provenance remains missing after authorship is no longer in doubt?
 - Which ordinary human moment lets the Gdańsk victory breathe before residue returns?
 - What exact physical provenance is enough to establish that the final copy of *Collapse* truly existed in 2026 without turning the ending into forensic exposition?
+
+## Post-cold-read / Book II author-read questions — 9 August 2026
+
+### Janus valuation and insider life
+
+- Which human Janus participant can carry a substantial viewpoint without becoming a spokesperson for the author's thesis?
+- What does that person want that has nothing to do with explaining Janus?
+- Which part of Janus-aligned 2048 life should the reader genuinely prefer to Pieter's alternative?
+- What ordinary conflict demonstrates species-scale valuation without requiring anyone to invoke literal higher-order ontology?
+- Where do Janus insiders disagree about what "Janus" names?
+- Which refusal is respected procedurally yet becomes causally negligible because the system routes around it?
+
+### Genre rupture
+
+- Can the Janus-insider section sustain sincere utopian/competence-fiction pleasure without hidden ominous tells?
+- At what point does the reader discover the viewpoint character's Janus allegiance, and does that recognition reframe rather than invalidate the preceding section?
+- Which Cascade viewpoints create a convincing disaster-fiction experience before the later inquiry reconstructs the pattern?
+- Which Cascade fragment remains narratively messy or irrelevant enough to prevent the event from looking designed as a systems lesson?
+
+### Viewpoint decentralisation
+
+- Which Book II events should Pieter not witness at all?
+- Which Book III sequence becomes stronger if the reader knows more than Pieter without any single alternative viewpoint owning the truth?
+- At what point near the end of Book III should the camera contract back toward Pieter, and how does the novel prevent that return from feeling like restored sovereignty?
+
+### Productive opacity
+
+- For every major unanswered question, has the reader learned why a clean answer may be unavailable?
+- Which currently mysterious question actually has an ordinary causal/provenance answer and therefore must be paid off?
+- Does the bicycle-bell/private-detail anomaly remain harder than Pieter's eventual theory rather than becoming comfortable evidence for it?
+- Where can an experiment simply fail to teach anything?
