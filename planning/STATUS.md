@@ -51,11 +51,16 @@ The opening two lines remain in place **on notice**. Do not protect them from la
 
 The existing Book I manuscript and all drafted scenes are **sacrificial quarry** during the rebuild. Do not patch them linearly to fit the reset. First establish the continuous story; then recover useful prose.
 
+## Current working stress test
+
+`planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md` now exercises the first reset pass against existing quarry. It identifies a provisional accumulated conflict spine, runs a first plain-language story test and reader-payoff ladder, and currently prefers testing one continuous early company rather than resetting Pieter into a second platform company. This is **not planning authority** and may fail under biography/source-firewall review.
+
 ## Immediate next work
 
-1. Build the early/middle period as a sequence of human conflicts and consequences.
-2. Build relationship trajectories for the most important recurring characters.
-3. Test which characters plausibly come to trust, resist or qualify future modelling for independent reasons.
-4. Rerun the continuous plain-language story test.
-5. Build a reader promise/payoff ladder across the decades.
-6. Only after those pass, identify natural irreversible breaks and reconsider form/volume count.
+1. Stress-test the one-company corridor against source fictionalization and character lives.
+2. Choose which early-company colleague besides Koen remains important enough to carry history through Pieter's exit.
+3. Build Koen's and Renske's independent offstage trajectories through the middle decades.
+4. Test Samira, Leila and Koen as independently motivated users/critics of future modelling.
+5. Rebuild Amsterdam's causal chain without requiring the old distributed-agency/credential anomaly.
+6. Then run a keep/merge/remove pass over existing manuscript quarry.
+7. Only after the continuous story survives those tests, identify natural irreversible breaks and reconsider form/volume count.

@@ -25,6 +25,8 @@ Treat the project as one continuous story for now. Exact trilogy form, book boun
 
 Existing manuscript prose, scenes and prototypes are sacrificial quarry.
 
+Current working stress test: `planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md`. It reorganizes existing quarry around accumulated human conflict without changing the reset's authority.
+
 ## Main current human work
 
 - Give Pieter's early/middle life conflict and stakes before mature AI.

@@ -1,3 +1,13 @@
+## 2026-08-10 — Continuous-story human spine v1
+
+- Added `planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md` as a non-authoritative stress test under the continuous-story reset.
+- Reorganized existing quarry around accumulating human conflicts: Koen's refusal, the living-room company, shared scarcity/private market asymmetry, Pieter's exit, Renske's departure, Sidetone, the neural/music payoff and the 2033 confirmation boundary.
+- Identified **one accumulating early company** as the stronger current simplification to test against the existing two-company manuscript route; this remains provisional.
+- Ran a first continuous plain-language story test and reader promise/payoff ladder without restoring book boundaries.
+- Tested Janus/future modelling as an intensification of the human conflict rather than a replacement for it.
+- Demoted the Amsterdam dead-company credential anomaly from assumed continuity; Amsterdam can work under the reset through legitimate predictive/institutional pressure.
+- Updated `context.md` and `planning/STATUS.md` to point to the new working stress test and next decisions.
+
 ## 2026-08-10 — Framing-resistance protocol
 
 ## 2026-08-10 — Continuous-story reset
