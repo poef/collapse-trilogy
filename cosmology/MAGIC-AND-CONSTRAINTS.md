@@ -1,3 +1,5 @@
+**STATUS UPDATE — NON-LOAD-BEARING QUARRY:** Magic no longer needs to be proven real or operational. Retain only cases that work as human drama or belief-mediated causality.
+
 # Apparent magic and constraints
 
 **Status: DEEP MODEL, MOSTLY HIDDEN**

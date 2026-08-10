@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL QUARRY AFTER 10 AUGUST CONTINUOUS-STORY RESET.** See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` for current authority.
+
 # Trilogy ambitions and later review tests
 
 **Status: PROVISIONAL DESIGN / REVIEW BRIEF**
@@ -99,7 +101,7 @@ Pieter repeatedly brings back boons. The boons genuinely work. But each boon cha
 
 Do **not** let Pieter fully understand at the end of Book I that he has been functioning as the trickster rather than the hero. Amsterdam should destabilize the heroic reading, not complete its reinterpretation.
 
-The fixed opening line can deepen across the trilogy:
+The then-fixed opening line was intended to deepen across the trilogy; it is now on notice and must re-earn this function:
 
 ### Book I reading
 
@@ -324,7 +326,7 @@ The trilogy must never explain as its answer that every action has consequences,
 
 ## Pre-detailed-planning hostile review
 
-Before detailed book planning resumes, run the current trilogy architecture through `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`.
+Before detailed book planning resumes, the continuous story must pass the reset tests in `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`. This older trilogy review frame remains useful quarry afterward.
 
 The governing test is deliberately simple:
 

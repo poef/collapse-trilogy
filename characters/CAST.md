@@ -1,3 +1,5 @@
+**CURRENT CAST RULE — 10 August 2026:** During the continuous-story rebuild, no character is retained to fill a thematic slot. Major recurring characters need independent lives and accumulated relationship history. For each, test what they shared with Pieter, what became irreversible even after understanding, and what independent path later allows them to surprise him. Do not pre-sort characters into Pieter versus Janus camps.
+
 # Principal cast planning
 
 **Status: WORKING CAST. Names marked [NEW] are placeholders.**
@@ -116,6 +118,8 @@ Current diagnostic biography:
 - carries the Amsterdam Centraal event and refuses a reconstruction of Tariq's final minutes.
 
 Samira must want, protect, repair, and refuse things not arranged as evidence for either side. Preserve her humour, professional ambition, love, family, irritation, and independent work. She is a constitutional dissident within connection, not a convert to Pieter's position.
+
+**Open Book II test, not canon:** investigate whether Samira is the person who concludes before Amsterdam that Janus's future-model is accurate enough to deserve epistemic weight even while humans retain formal authority. This can create a serious break with Pieter's autonomy principle and make Amsterdam more devastating if the system remains broadly accurate while her plea for Tariq is non-causal. Do not make her a Janus convert, make her personally responsible for Tariq, or let grief neatly prove Pieter right. Compare this use against Leila, Koen and Noor before selecting it.
 
 ## Neural researcher and chosen family — **Noor** [PROVISIONAL]
 

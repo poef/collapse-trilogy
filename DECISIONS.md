@@ -1517,3 +1517,24 @@ When full-length Book II drafting begins, revisit `planning/BOOK-II-TRUST-AND-EP
 
 Treat this as a possible rendering of Book II's fundamental philosophical problem, not as doctrine or required exposition. The full prose should earn, alter or reject it as necessary.
 
+
+
+## 2026-08-10 — Continuous-story reset and restored first principle
+
+**Decision:** Reopen the trilogy form, book boundaries, nine-act allocation, volume titles, responsibility→agency→causal-freedom spine, emergent-Humanity/Babel destination, operational magic, and fixed book-as-spell ending. Treat the project as one continuous story until its human causal/emotional structure is strong enough to reveal natural breaks.
+
+**Decision:** Restore premature semantic / ontological collapse as the current central concern: useful representations can become causal before people, meanings, relationships, cultures or futures have finished becoming.
+
+**Decision:** Existing prose and outlines are sacrificial quarry during the rebuild.
+
+**Decision:** The two opening lines remain provisionally retained but are on notice; the story must not be distorted to preserve them.
+
+**Decision:** Reframe Janus provisionally around future modelling and predictive authority. Distributed agency remains an available interpretation, not a required proof target.
+
+**Decision:** Future technology earns page space only through human condition, relationship, conflict, emotional consequence, stakes, or necessary action.
+
+**Decision:** Major relationships must have independent trajectories and accumulated irreversible history. Do not pre-sort characters into Pieter/Janus camps.
+
+**Decision:** Publishing *Collapse* remains a strong candidate ending, not a fixed endpoint.
+
+See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.

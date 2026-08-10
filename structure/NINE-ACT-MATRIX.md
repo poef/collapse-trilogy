@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL QUARRY:** The nine-act / trilogy matrix is no longer a constraint.
+
 # Nine-act matrix
 
 **Status: HISTORICAL / OPTIONAL SCAFFOLD — NOT THE CURRENT TRILOGY DEPENDENCY MAP**

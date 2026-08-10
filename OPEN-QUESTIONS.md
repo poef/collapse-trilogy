@@ -1,5 +1,58 @@
 # Open questions
 
+## CURRENT RESET QUESTIONS — 10 August 2026
+
+These questions take precedence over older open-question inventories below. Do not solve them by restoring superseded trilogy architecture.
+
+### Continuous human story
+
+- What concrete conflicts make Pieter's early/middle life compelling before mature AI arrives?
+- Which attempts to preserve belonging through explicit structure succeed technically while changing or failing to recreate the lived thing Pieter valued?
+- What reader-facing desires and partial payoffs carry the story across the decades?
+- Can the whole story be described compellingly without the terms emergence, agency, noosphere, prophecy, attractor, or ontological collapse?
+
+### Relationships
+
+- Which recurring characters actually matter enough to carry long emotional history?
+- For each: what did they once share with Pieter, what became irreversible even after understanding, and what independent life later lets them surprise him?
+- Who plausibly trusts, resists, qualifies or ignores future modelling for reasons arising from their own life rather than a required philosophical role?
+- Does Samira remain the strongest candidate for a painful disagreement over predictive authority, or does the rebuilt relationship history point elsewhere?
+
+### Janus / future modelling
+
+- Does Janus intensify the central human problem strongly enough to remain a major plotline?
+- How does predictive knowledge gain practical authority without formal sovereignty?
+- What genuine benefits make reliance on forecasts ethically difficult to reject?
+- How do forecasts become inputs to the systems they model?
+- Which apparent distributed-agency effects remain useful as interpretation rather than required proof?
+
+### Amsterdam
+
+- What exact human/technical chain makes Tariq the sole death while preserving the system's genuine civic success?
+- How does Amsterdam pay off earlier relationship history rather than merely demonstrate a concept?
+- How does Samira's experience remain devastating without punishing her for a prior belief?
+
+### Recovered book / late story
+
+- Does the impossible 2026 artifact remain the strongest escalation once the continuous human story is rebuilt?
+- What ordinary explanations can the fellowship genuinely rule in/out without turning the novel into a puzzle box?
+- How do long-running real interventions create apparent convergence beyond model circularity?
+- What remains unknown because the map is not the terrain?
+- What final action emerges from the completed story? Publishing *Collapse* remains only a candidate.
+
+### Form
+
+- After the continuous story passes, where are its natural irreversible breaks?
+- How many books, if any, do those breaks imply?
+- Do the existing three titles still fit those naturally discovered volumes?
+- Do the two opening lines survive all five tests?
+
+---
+
+## INHERITED / HISTORICAL OPEN QUESTIONS
+
+The material below predates the continuous-story reset. It remains quarry. Re-promote questions individually if the rebuilt story makes them relevant.
+
 Questions remain open until an answer is explicitly promoted to canon. Some should remain unanswered inside the published books even when the author chooses a private answer.
 
 ## Highest priority
@@ -889,6 +942,10 @@ Do not settle these before the hostile review unless the review itself requires 
 - What factual historical replay data and visualization design make the game-engine sequence convincing while keeping compression/model-artifact objections alive?
 - What Book II human rupture can equal or exceed Amsterdam's emotional force without simply repeating another beloved-character death?
 - Which relationship or character has earned a narrative promise strong enough that betrayal, departure, transformation, moral injury or another loss would genuinely violate reader expectation?
+- Is **Samira** the strongest person to cross Pieter's epistemic line before Amsterdam by arguing that Janus's demonstrably more accurate future-model deserves serious decision weight?
+- Can Samira sincerely hold the distinction "Janus informs; humans decide," while Pieter argues that sufficiently accurate prediction makes that sovereignty increasingly ceremonial?
+- If Samira takes this position, can Amsterdam devastate it without reducing Tariq's death to punishment, making Samira personally responsible, or simply proving Pieter right?
+- Would **Leila, Koen or Noor** carry the same rupture more powerfully or with fewer structural costs?
 
 ### Book II archive / recovered text
 

@@ -1,3 +1,5 @@
+**STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry until the continuous story earns a first volume boundary.
+
 # Book I — Emergence / The Pattern-Maker
 
 ## Philosophical role

@@ -1,3 +1,5 @@
+**STATUS UPDATE — INTERPRETIVE QUARRY:** Higher-order agency may remain an interpretation, but the story no longer needs to prove emergent Humanity or gods as its destination.
+
 # Emergent intelligences
 
 > **10 August 2026 allocation note:** the principal dramatic investigation of distributed memory and agency-at-scale now belongs in **Book II — Agency**. Book III inherits this as established conceptual ground and focuses its new investigation on the impossible artifact / apparent prophecy problem. Any older Book III-specific allocation below is superseded where it conflicts.

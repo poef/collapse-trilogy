@@ -1,3 +1,5 @@
+**STATUS UPDATE — CANDIDATE / QUARRY:** Publishing *Collapse* and book-as-intervention remain attractive possibilities, not the fixed ending or proven cosmology.
+
 # The book as counter-spell
 
 **Status: PROVISIONAL CENTRAL MECHANISM**

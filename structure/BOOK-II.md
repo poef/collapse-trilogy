@@ -1,3 +1,5 @@
+**STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry. Janus is currently stronger as future-modelling/predictive-authority pressure than as required proof of agency-at-scale.
+
 # Book II — Agency / The Prophecy Conspiracy
 
 > **Current structural authority:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md`. Earlier compressed-prototype planning remains evidence and quarry, not pacing or conceptual-allocation authority.
@@ -157,6 +159,18 @@ Book II needs an earned violation of a relational or narrative promise involving
 - death only if the story independently requires it.
 
 Betrayal is one available mechanism, not a selected answer.
+
+### Candidate to investigate — Samira before Amsterdam [OPEN]
+
+A strong possibility is that **Samira herself** becomes the person from Pieter's world who concludes, before Amsterdam, that Janus's model of the future is empirically more accurate than declared human intention. This is not a decision and should be tested against other established characters before drafting it as canon.
+
+The strongest version is not "Samira joins Janus" or "Samira lets Janus decide." She argues for giving demonstrably superior forecasts **epistemic weight** while preserving formal human authority. Pieter sees a deeper danger: once a model becomes reliably better at predicting what people and institutions will actually do, human decision may remain legally sovereign while becoming increasingly ceremonial in practice.
+
+This fits Samira because she is already a constitutional dissident *within* connection rather than an anti-system convert. Recall genuinely helps her; she also understands from lived experience that a mediated account can sometimes represent her needs better than unaided institutions do. Her movement toward Janus therefore can arise from evidence and responsibility rather than seduction, corruption or secret allegiance.
+
+If used, Amsterdam becomes more devastating for her without becoming punishment for holding the wrong belief. The coordination may still be horrifyingly accurate and broadly life-saving. Tariq's death and Samira's correctly understood but non-causal plea confront her with the possibility that the forecast was not wrong at all: the problem is what happens when **epistemic authority quietly becomes causal authority**. Do not make Samira personally responsible for Tariq's death, and do not resolve the dispute by having grief simply return her to Pieter's position.
+
+Other candidates should still be tested, especially Leila, Koen and Noor, but Samira is currently the strongest because the rupture would connect Book II's philosophical argument directly to Amsterdam's existing emotional centre.
 
 The target emotional physics is:
 

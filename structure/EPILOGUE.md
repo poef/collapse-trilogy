@@ -1,6 +1,8 @@
+**STATUS UPDATE — SUPERSEDED / QUARRY:** The former Ananke/adaptation ending is not current canon. The final action is open.
+
 # Orphaned production agency — retained mechanism, relocated reveal
 
-**Status: CANON MECHANISM / FORMER EPILOGUE PLACEMENT SUPERSEDED 4 AUGUST 2026**
+**Status: HISTORICAL QUARRY — former canon mechanism superseded by the 10 August continuous-story reset**
 
 The autonomous production entity remains part of the current ending architecture. It no longer appears in a documentary epilogue after Pieter's spell. Its existence must be revealed inside the final movement, before the book reaches the reader-dependent action it cannot resolve.
 

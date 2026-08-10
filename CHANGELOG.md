@@ -1,3 +1,23 @@
+## 2026-08-10 — Framing-resistance protocol
+
+## 2026-08-10 — Continuous-story reset
+
+- Restored premature semantic / ontological collapse as the central concern.
+- Reopened trilogy form, volume boundaries/titles, nine-act symmetry, old philosophical spine and fixed ending machinery.
+- Marked all existing prose/outlines sacrificial quarry pending story rebuild.
+- Put the two opening lines on notice rather than protecting them.
+- Reframed Janus around future modelling / predictive authority; distributed agency is no longer a required proof target.
+- Made relationships, early/middle conflict and reader-payoff continuity the next structural work.
+- Made future technology conditional on human consequence/stakes rather than speculative interest.
+- Demoted magic, noosphere, emergent Humanity, Babel, Ananke and book-as-spell mechanics to quarry/options.
+- Added `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` as current planning authority.
+
+
+- Added a selective framing-resistance rule to `WORKFLOW.md`.
+- For consequential branching questions, collaborators should identify hidden assumptions that materially narrow the search space, propose a less constraining formulation, and then continue without turning every exchange into a debate.
+- Added an elegance safeguard: before endorsing an unusually elegant high-consequence proposal, test at least one materially different framing.
+- This operationalizes the project concern that questions themselves can induce premature ontological collapse.
+
 ## 2026-08-10 — Author-read restructure: agency moves to Book II, prophecy focuses Book III
 
 ### Added
@@ -993,4 +1013,13 @@ Book I manuscript prose remains unchanged.
 - Reframed “do not close possible futures” as one practical consequence of the deeper principle rather than the trilogy's headline moral rule.
 
 Book I manuscript prose remains unchanged.
+## 2026-08-10 — Book II rupture candidate
 
+### Added
+
+- Added an **open, non-canonical** Book II rupture candidate: Samira may conclude before Amsterdam that Janus's demonstrably superior future-model deserves epistemic weight while humans retain formal authority.
+- Framed the intended conflict as epistemic authority versus nominal human sovereignty, not secret allegiance or villainy.
+- Preserved the guardrail that Amsterdam may make this disagreement personally devastating without proving Samira wrong or making her responsible for Tariq's death.
+- Added Leila, Koen and Noor as comparison candidates before the role is selected.
+
+Book I manuscript prose remains unchanged.

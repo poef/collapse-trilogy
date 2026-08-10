@@ -1,3 +1,5 @@
+**STATUS UPDATE — PRIVATE QUARRY:** Deep physics may support internal consistency but is not required foreground truth and must not become a forced solution.
+
 # Deep physics
 
 **Status: SPECULATIVE AUTHOR MODEL, NOT NARRATIVE PROOF**

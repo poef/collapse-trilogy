@@ -109,6 +109,29 @@ After a major crystallization, record:
 3. Is the new texture evidence, or merely persuasive detail?
 4. Should the choice become canon, remain provisional, or be returned to incubation?
 
+### Framing resistance at consequential branches
+
+Treat a question as a proposed search frame, not automatically as an established premise. Questions can contain hidden ontologies: they may assume that a betrayal exists, that a character must fill a particular function, that a mystery has a specific class of answer, or that an intervention succeeds in a particular way. A locally strong answer inside the wrong frame can prematurely close better possibilities.
+
+Do a brief framing check when accepting the question's assumptions could materially constrain:
+
+- trilogy or book architecture;
+- a major character's role, allegiance, fate, or emotional function;
+- a climax or irreversible turn;
+- the interpretation or resolution of a central mystery;
+- cosmology, ontology, or thematic conclusion;
+- a decision likely to be promoted into canon or to constrain substantial later work.
+
+When such an assumption is still genuinely open, briefly identify it before proceeding:
+
+**Framing check:** this question assumes [premise]. A less constraining question is [broader question].
+
+Then continue the analysis from the broader frame where useful. Do not stop for confirmation unless genuinely necessary.
+
+Do not perform framing resistance routinely for local prose choices, reversible experiments, factual questions, premises already deliberately adopted, or cases where the alternative framing would have negligible consequences. The purpose is not habitual disagreement; it is selective resistance at consequential branching points.
+
+As an additional safeguard, when a high-consequence proposal feels unusually elegant, generate at least one materially different framing before endorsing it. Elegance is evidence of fit, not proof that the framing is correct.
+
 ## Chronology and scene preservation
 
 Use `structure/CHRONOLOGICAL-SPINE.md` to preserve causality.
@@ -275,3 +298,19 @@ Explicit trolley-problem discussion is allowed when it makes the characters' dil
 - responsibility remains while sovereignty is relinquished.
 
 If the prose fails this check, redistribute arguments and consequences through character and story. Do not repair it by adding a concluding moral explanation.
+
+
+## Continuous-story reset protocol — 10 August 2026
+
+Until the reset is explicitly closed:
+
+1. **Do not outline by volume first.** Treat all material as one continuous story.
+2. **All prose is sacrificial.** Never defend a scene merely because it already exists or is admired.
+3. **People before concepts.** Follow desires, conflicts, relationships and consequences before allocating philosophical work.
+4. **Technology admission test.** Interesting future technology is insufficient; require human consequence, relationship, conflict, stakes or necessary action.
+5. **Theme admission test.** An idea enters only if it improves drama, emotional resonance or stakes; intellectual elegance alone is not enough.
+6. **Scale resistance.** Do not enlarge the novel's mandate merely to make an unresolved problem fit a neater model. The trilogy/novel is allowed to leave residue and point toward another work.
+7. **Opening on notice.** Do not protect the two opening lines from structural evidence.
+8. **Ending open.** Do not reverse-engineer the story toward publishing *Collapse* or another preferred metafictional mechanism.
+9. **Plain-language story test.** Before restoring book boundaries, describe the whole story without conceptual nouns and verify desire, conflict, payoff, consequence and irreversible change.
+10. **Reader-reward ladder.** Long-range mystery is not enough; track intermediate desire → attempt → payoff → consequence → larger question.

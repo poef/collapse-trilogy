@@ -1,3 +1,5 @@
+**STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry. The impossible artifact, future representations and modelling remain promising; the final intervention is open.
+
 # Book III — Chrysalis
 
 > **Current structural authority:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md`. The 9 August compressed prototype and opening-spine files remain experimental evidence, not current conceptual-allocation authority.

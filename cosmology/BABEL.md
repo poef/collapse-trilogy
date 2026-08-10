@@ -1,3 +1,5 @@
+**STATUS UPDATE — MOTIF / QUARRY:** Babel is not the prescribed solution. Reuse only if the rebuilt story earns the resonance.
+
 # Babel as a noospheric form
 
 **Status: CURRENT CROSS-BOOK MOTIF; EXECUTION REMAINS PROSE-FIRST**

@@ -1,3 +1,5 @@
+**STATUS UPDATE — SUPERSEDED AS CURRENT AUTHORITY:** This 10 August restructure is now historical quarry. The later continuous-story reset reopens the trilogy form and conceptual allocation. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+
 # Trilogy restructure after author read — 10 August 2026
 
 **Status:** PROVISIONAL — CURRENT STRUCTURAL AUTHORITY FOR THE NEXT OUTLINE PASS
@@ -122,6 +124,16 @@ The emotional physics should resemble what makes Tariq work:
 > attachment → narrowing options / apparent inevitability → desperate hope for escape → irreversible loss or violation → experience through someone the reader already loves
 
 Betrayal is one option because it weaponizes agency rather than removing it, but it is not yet selected.
+
+#### Open rupture candidate: Samira's epistemic break with Pieter
+
+Investigate whether **Samira** is the established character who, before Amsterdam, concludes that Janus's representations of likely futures deserve more epistemic weight than Pieter is willing to grant them. This remains a **candidate, not a locked plot decision**.
+
+The useful disagreement is not "Janus should rule." Samira may insist that humans retain formal authority while also arguing that knowingly ignoring a much more accurate model is irresponsible. Pieter fears that sufficiently reliable prediction turns consultation into de facto authority even when the legal decision remains human.
+
+This route would make Amsterdam doubly devastating for Samira: Tariq dies inside a coordination pattern that may still have been accurately modelled and broadly successful. Her plea is understood and preserved but does not become causally decisive. The tragedy should not prove Samira foolish or make her causally guilty for Tariq; ideally she discovers something harder—that the model can be right and the resulting order still be intolerable.
+
+Compare Samira against **Leila, Koen and Noor** before selecting the role.
 
 ### Gdańsk
 

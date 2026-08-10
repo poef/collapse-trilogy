@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL QUARRY AFTER 10 AUGUST CONTINUOUS-STORY RESET.** See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` for current authority.
+
 # Chronological causal spine
 
 **Status: REVISED PROVISIONAL**
@@ -159,7 +161,7 @@ For each event, preserve:
 
 ## 10 August 2026 — chronology superseding note
 
-The dated material above remains useful, but the current trilogy restructure changes how later chronology is allocated across books.
+The dated material above remains useful quarry. The 10 August continuous-story reset now reopens later chronology and all book allocation.
 
 ### Book II may begin much earlier
 

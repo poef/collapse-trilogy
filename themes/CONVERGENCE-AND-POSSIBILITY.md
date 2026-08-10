@@ -31,7 +31,7 @@ At the level of mediation, belonging, and Book I in particular, this question is
 
 > Is incomplete mutual understanding a human defect, or a condition of freedom, love, and novelty?
 
-This is **not** the current trilogy-level philosophical spine. See `TRILOGY-PHILOSOPHICAL-SPINE.md` for the larger responsibility → agency → causal-freedom progression.
+**Status update — 10 Aug 2026:** this is quarry, and the former responsibility → agency → causal-freedom spine has also been superseded. See `PREMATURE-CRYSTALLIZATION.md` and `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 
 ## Convergence versus disorder
 

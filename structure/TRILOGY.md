@@ -1,3 +1,5 @@
+**STATUS UPDATE — STRUCTURE REOPENED:** Treat this as historical/quarry material. The project is temporarily one continuous story; trilogy form must be re-earned. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+
 # Trilogy structure
 
 **Status:** REVISED PROVISIONAL ARCHITECTURE — 10 AUGUST 2026

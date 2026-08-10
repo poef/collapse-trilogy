@@ -1,6 +1,6 @@
 # Premature crystallization
 
-**Status: CENTRAL THEMATIC AND PROCESS REFERENCE**
+**Status: CURRENT CENTRAL THEMATIC AND PROCESS REFERENCE — 10 August 2026 reset**
 
 ## The lure
 
@@ -85,16 +85,13 @@ Possible signs in 2048:
 - institutions require mediated representations before recognizing a claim as real;
 - the connected can explain dissent perfectly but cannot preserve the state from which it arose.
 
-## Counter-pattern
+## Possible counter-patterns — not yet an ending
 
-The book-as-spell may work because literature synchronizes readers without making their
-interpretations identical.
+The current story has **not** earned a fixed countermeasure. Publishing a novel, art, plural interpretation, deliberate uncertainty, or other cultural interventions may eventually matter because they can enter shared discourse without dictating one interpretation.
 
-A successful counter-pattern should not transmit a proposition. It should sustain a
-contradiction, emotional tension, or image that different minds complete differently.
+Do not assume the answer is “the book-as-spell.” That remains a candidate from an earlier architecture.
 
-The aim is not permanent vagueness. It is preserving plurality long enough for genuinely
-new forms to crystallize.
+The stronger guardrail is negative: do not replace a prematurely closed future with Pieter's preferred finished future. Preserve room for outcomes the present does not yet know how to describe.
 
 
 ## From interpretation to action
@@ -113,3 +110,16 @@ Keep two related scales distinct:
 - **premature ontological collapse:** a civilization's shared ontology becomes so effective that unfinished persons, resistant differences, and category-breaking futures lose room to develop.
 
 The second does not require identical opinions or loss of private thought. People may remain recognizably themselves while the systems connecting them continually translate novelty into forms the whole can already use.
+
+
+## Emotional value before description
+
+Some of the strongest human cases occur before AI. A person can live inside a friendship, community, culture or relationship, know that it matters profoundly, and still be unable to state which properties create its value. A later explicit reconstruction can identify many ingredients correctly and still fail to recreate the lived configuration.
+
+This matters because representation is not equivalent to possession of the generative conditions. The story should use this as emotional experience, not as a proposition to explain.
+
+## Question-induced collapse
+
+Questions are themselves part of the environment that generates answers. A consequential question can import categories, contrasts and assumptions that narrow what becomes easy to think next. Mature AI practice may therefore include preserving untyped observations, exposing prompt presuppositions, adversarially reframing questions, and deliberately waiting before asking for completion.
+
+Initially this should appear as ordinary professional texture. Its thematic significance can grow later.

@@ -1,10 +1,12 @@
+**STATUS UPDATE — HISTORICAL QUARRY AFTER 10 AUGUST CONTINUOUS-STORY RESET.** See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` for current authority.
+
 # Post-cold-read synthesis and Book II author read
 
 > **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is now the current structural authority. This file remains valuable prototype/review evidence but is superseded where it conflicts with the longer Book II / agency-at-scale and prophecy-focused Book III restructure.
 
 
 **Date:** 9 August 2026  
-**Status:** ACTIVE REVISION INPUT — do not patch prototype prose during the author's current trilogy read
+**Status update — 10 Aug 2026:** historical revision evidence / quarry. The continuous-story reset now governs new planning.
 
 This checkpoint collects lessons learned after `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md` was last updated. It combines later interrogation of the cold reader with the author's own sequential read of Book II compressed prototype v6.
 

@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL QUARRY:** Do not patch this outline. The continuous-story reset supersedes its book allocation. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+
 # Revised trilogy outline
 
 **Status:** PROVISIONAL — CURRENT CROSS-BOOK OUTLINE AFTER AUTHOR READ, 10 AUGUST 2026

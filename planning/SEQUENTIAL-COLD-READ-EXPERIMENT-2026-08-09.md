@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL TEST EVIDENCE:** This records the 9 August architecture test; its conclusion that the then-current trilogy was legible does not bind the 10 August continuous-story reset.
+
 # Sequential cold-read experiment — Books I → II → III
 
 **Date:** 9 August 2026  
