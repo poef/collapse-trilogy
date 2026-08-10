@@ -153,3 +153,42 @@ Pieter helps design the responsibility boundary.
 This is not a reproduction of the author's traceable founding history. Its structural purpose
 is to connect legal fracture to wider networked belonging and to establish Pieter's recurring
 belief that a formal interface can protect an informal core.
+
+## 10 August 2026 — emotional-continuity and next-generation revision
+
+**Status:** PROVISIONAL — HIGH-PRIORITY FULL-BOOK REVISION TARGET
+
+The author read identifies a clearer Book I problem: strong local emotional scenes do not yet form a sufficiently continuous emotional story across the decades.
+
+The next coordinated revision should therefore test every movement boundary for **carried consequence** rather than adding a new thesis-shaped relationship wound.
+
+Diagnostic:
+
+> **The emotional state at the end of each movement should be causally necessary to the emotional state at the beginning of the next.**
+
+Ask at each major jump:
+
+- what does Pieter now want or fear because of what just happened?
+- what relationship, loss or unfinished desire still exerts pressure?
+- what has become emotionally unavailable?
+- does the next movement use that changed state or quietly reset him?
+
+Likely existing material includes belonging and community loss, Renske, friendship, public persona, money and power changing rooms around Pieter, usefulness as a route into belonging, and later isolation.
+
+### Samira and Tariq enter earlier
+
+Samira and Tariq need substantially more runway before Amsterdam.
+
+The target is not merely reader sympathy. Tariq should acquire enough recurring page presence, work, humour, agency, relationships and unfinished future that the reader unconsciously classifies him as part of the continuing cast. Ideally he crosses at least one structural or temporal boundary with the reader before his death.
+
+Avoid death flags and scenes that exist only to prepare Amsterdam.
+
+Samira should become a continuing emotional/viewpoint presence earlier as well, so Amsterdam does not require the reader to transfer emotional attention into a late-arriving viewpoint.
+
+Current casualty continuity remains **one death: Tariq**.
+
+### Book I seeds for later books
+
+Do not insert a future fellowship member merely because Book III needs a specialist. First perform the character-name/age/expertise audit and prefer younger characters already present—especially Samira, Leila, Noor where plausible—or characters introduced naturally in Book II.
+
+Book I's job is to provide Book II with the lived concepts of emergence, distributed coordination, mediation, persistent context and unchosen system-level consequence. It should not explicitly teach agency-at-scale; that is Book II's problem.

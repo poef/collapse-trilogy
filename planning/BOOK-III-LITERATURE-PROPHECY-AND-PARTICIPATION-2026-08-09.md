@@ -1,5 +1,8 @@
 # Book III — literature, prophecy, and reader participation
 
+> **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is the current allocation authority. Preserve the material below as quarry, but agency-at-scale now belongs primarily to Book II and Book III should use prophecy / performative futures as its central new investigation.
+
+
 **Status:** strong working direction; not hard canon and still subject to the later Book III structural test.
 
 **Date:** 9 August 2026

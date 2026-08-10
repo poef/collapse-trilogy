@@ -20,6 +20,8 @@ The trilogy provisionally scales one problem outward:
 
 The deeper question is which properties of individual human existence must remain **causally meaningful** inside the larger organism. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
+**Current dramatic allocation (10 August 2026):** Book II now earns agency-at-scale and distributed memory; Book III inherits those concepts and focuses its new investigation on the impossible 2026 artifact, apparent prophecy, and whether sustained attempts can alter the future it appears to imply. See `planning/TRILOGY-RESTRUCTURE-2026-08-10.md`.
+
 ## Artistic method
 
 The trilogy is deliberately being made through intensive AI collaboration while examining the danger of useful mediation absorbing human agency. This is part of the experiment, not a hidden production shortcut. The work should be explicit about AI assistance while preserving the author's responsibility for the finished artefact.
@@ -42,9 +44,9 @@ See `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 
 1. Read `ARTISTIC-METHOD-AND-INTERVENTION.md`, `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`, and the latest hostile-review result before substantial work on a new book.
 2. Do not add new architectural tricks or backstory machinery by default. Park attractive nonessential ideas for a later project rather than feeding them into the trilogy.
-3. Use prose as the principal design tool for Books II and III. Iterate the short/compressed Book II until its mystery, characters, progression, and philosophical pressure work on the page.
-4. Immediately repeat the same process for Book III, first finding the simplest dramatic form that preserves its difficult question.
-5. Expand either book toward full length only after both short versions have acceptable dramatic structures.
+3. Before another compressed-prose pass, use the 10 August restructure to map Book I emotional continuity, the expanded Book II chronology/agency-at-scale spine, and Book III's fellowship/conceptual landings.
+4. Use prose as the principal validation tool once those causal chains are clear. The older compressed Book II/III versions remain quarry and test evidence, not structures to patch linearly.
+5. Expand toward full length when the books' human arcs, conceptual handoffs, and dramatic questions work on the page; do not let a short calendar-time constraint force conceptual progress into dialogue.
 6. Treat the private noosphere model as internal consistency scaffolding only. If it becomes the novel's solution, that is a bug.
 7. After each substantial version, rerun the artistic-method check, philosophical provenance/answer-removal check, and hostile review against the prose itself.
 8. Continue Book I reader feedback and later revision as a coordinated pass rather than piecemeal optimization.
@@ -65,8 +67,11 @@ Use these labels throughout the repository:
 ## New central reference files
 
 - `ARTISTIC-METHOD-AND-INTERVENTION.md` — core project rationale: AI-assisted creation as lived experiment, explicit provenance, storytelling as non-sovereign intervention, authorial withdrawal, and mature limits on dissemination.
-- `structure/TRILOGY-IRREVERSIBLE-TURNS.md` — current provisional trilogy dependency map: irreversible turns, reread transformations, Moth-led Book II, Book III competence curve, formal-metaphor requirements, and authorial prohibitions.
-- `planning/BOOK-II-REDESIGN-2026-08-08.md` — current preferred Book II spine: forbidden autonomy → conspiracy → present composite agency → Gdańsk victory → impossible 2026 artifact, with the second “because of me” reading and the preferred cliff edge into Book III.
+- `structure/REVISED-TRILOGY-OUTLINE.md` — compact current cross-book outline after the 10 August author-read restructure.
+- `structure/TRILOGY-IRREVERSIBLE-TURNS.md` — retained dependency/provenance map; superseded where it conflicts with the 10 August restructure.
+- `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` — current cross-book structural authority after the author read: Book I emotional continuity, long Book II / Janus history and agency-at-scale, prophecy-focused Book III, fellowship, long failed interventions, and model-mediated future world.
+- `planning/CHARACTER-NAME-AUDIT-2026-08-10.md` — next editorial audit for name collisions, near-collisions, age/generation, aliases, and plausible later-character reuse.
+- `planning/BOOK-II-REDESIGN-2026-08-08.md` — retained historical Book II redesign evidence; superseded where it conflicts with the 10 August restructure.
 - `structure/OPENING-AND-NARRATOR.md` — opening contract, chapter headings, and narrator knowledge layers.
 - `world/CONNECTION-AND-CONVERGENCE.md` — the humane invention, its benefits, and its concealed danger.
 - `cosmology/BOOK-AS-SPELL.md` — the 2026/2048 causal loop, reader participation, writer character, and moral cost.
@@ -104,6 +109,8 @@ For the active Book I reader round, start with:
 Older dated test-reading conclusions remain useful history, but they do not override later accepted revisions. The compressed novellas and frozen movement snapshots are experiments/provenance, not canonical manuscript files.
 
 
-### Current Book II development
+### Current trilogy development
 
-Use `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md` for the current preferred Book II sequence and `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md` for lessons from compressed prototypes v2–v5. The prototypes in `test/` are experiment records, not pacing authority.
+Use `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md` for the current cross-book direction. The 8–9 August Book II/III planning files and compressed prototypes remain evidence and quarry, not current pacing or conceptual-allocation authority.
+
+The next structural work is: Book I emotional-continuity mapping and earlier Samira/Tariq integration; expanded Book II chronology with agency-at-scale and a missing human rupture; Book III fellowship / conceptual-landings design around the single impossible-artifact / prophecy problem.

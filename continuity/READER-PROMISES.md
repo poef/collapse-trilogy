@@ -131,3 +131,44 @@ At the end of each act:
 ## Responsibility remains a problem, not a solved rule
 
 The reader may be placed repeatedly in situations where action, refusal, delay, preservation, destruction, and inaction all carry consequences. The trilogy promises not to convert this into a privileged explanatory maxim. No later revelation will solve the trolley problem or announce a clean escape from responsibility.
+
+## 10 August 2026 — conceptual handoff and emotional promises
+
+### Cross-book conceptual handoff
+
+The trilogy now makes an explicit craft promise:
+
+> **Each book provides the concepts the next book needs in order to show its central problem and earn its climax.**
+
+- Book I must let the reader *experience* emergence, distributed coordination, persistent context and unchosen system-level outcomes.
+- Book II inherits those and makes agency-at-scale / distributed memory visible without requiring a hidden central commander.
+- Book III inherits both and can therefore focus on the impossible artifact, apparent prophecy, performative futures and attempts to alter the future.
+
+If a later book must stop to teach a foundational concept its predecessor was supposed to provide, inspect the earlier book before adding exposition.
+
+### Conceptual landing promise
+
+A concept is not considered delivered merely because the explanatory sentence exists.
+
+For every major Book III transition the reader should be able to see:
+
+1. what the characters believed before;
+2. what happened on the page;
+3. what changed in their model;
+4. why the next action follows.
+
+Major realizations should usually be forced by an attempt, result, failure, artifact or consequence rather than Pieter and Moth talking themselves into a conclusion.
+
+### Book II emotional promise
+
+Book II currently lacks a human rupture with emotional force comparable to Amsterdam. The novel promises to earn one through a continuing character or relationship rather than relying on Gdańsk's causal paradox alone. The mechanism remains open.
+
+### Book III fellowship promise
+
+The small fellowship should become a continuing intimate human unit over years. The story does **not** promise conventional “who survives?” stakes inside that group. Do not kill fellowship members merely to make the global stakes personal; their continued life is how the reader feels those stakes.
+
+### Pieter full-life promise
+
+By the end of Book III, the reader should feel they have accompanied Pieter through a full human life—youth, belonging, love, work, mistakes, power, grief, aging, ordinary pleasure, responsibility and closure—not merely through the trilogy's philosophical machinery.
+
+His final costly choice should ideally produce both **“no, you don't need to do that”** and **“I'm proud of him.”**

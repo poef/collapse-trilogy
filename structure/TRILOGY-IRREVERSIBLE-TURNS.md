@@ -1,5 +1,8 @@
 # Collapse — trilogy architecture of irreversible turns
 
+> **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md` are now the current cross-book structural authority. This dependency map remains valuable provenance and constraint material but is superseded where it assigns agency-at-scale primarily to Book III, compresses Book II around Amsterdam, or treats the 9 August Book III escalation as current.
+
+
 **Status: PROVISIONAL ARCHITECTURE BEFORE DETAILED BOOK PLANNING**
 
 This document is the current trilogy-level dependency map. It does not impose an act count or require equal structural symmetry between books.

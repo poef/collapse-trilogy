@@ -156,3 +156,25 @@ For each event, preserve:
 - **Action:** destroys notes, models, backups, calibration, and his own authority; commits wealth to contradictory adaptation; disappears.
 - **Change:** the pattern survives without the method or canonical interpreter.
 - **Cost:** P cannot revise, control, or know whether it worked.
+
+## 10 August 2026 — chronology superseding note
+
+The dated material above remains useful, but the current trilogy restructure changes how later chronology is allocated across books.
+
+### Book II may begin much earlier
+
+Book II can start with Moth's 2001 forecast encounter and inhabit a long Janus history across the middle and late eras. The earlier statement that Amsterdam alone makes the cold case operationally active is no longer sufficient as planning authority. Amsterdam should instead become the most painful climax of a struggle that has already existed for years.
+
+Book II may overlap late Book I from Moth, Janus-insider, Samira or other necessary viewpoints. This is a lived parallel chronology, not explanatory backfill.
+
+### Agency-at-scale moves into Book II
+
+Historical predecessors, distributed memory, accelerated historical replay and the higher-order composite-agent investigation should now be substantially earned before the 2026 artifact ending.
+
+### Book III extends beyond 2048
+
+Do not constrain Book III to the immediate 2048 aftermath. The current preferred direction allows a decade or more into the 2050s/60s so interventions can mature, apparently succeed, spread and later fail or converge by other routes.
+
+Pieter can remain active into his eighties under modestly advanced future medicine.
+
+The exact end year remains OPEN.

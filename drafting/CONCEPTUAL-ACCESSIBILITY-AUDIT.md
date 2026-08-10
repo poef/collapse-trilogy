@@ -289,11 +289,11 @@ Pieter learned to see where unstable systems were moving and to create patterns 
 
 ### Book II
 
-The prophecies were not fake, and the conspiracy had genuinely shaped events. Pieter correctly found the pattern but wrongly concluded that an intentional future intelligence had sent it back.
+The conspiracy was real, but it was not the whole actor. People remained free and the safety rules largely worked, yet the combined human–AI–institutional system still developed memory, adaptation and direction no individual controlled. Then an old physical book appeared to know the shape of their lives in a way that none of those explanations could contain.
 
 ### Book III
 
-The future could not be sending completed messages into the past. Yet the recurring direction remained. Pieter acted on a model that might explain it, knowing that neither sacrifice nor apparent success could prove he was right.
+The old book looked like prophecy. The group discovered that representations of futures can themselves help cause futures, then spent years trying to make the book's disturbing outcome fail. They changed many things, sometimes for years, but related structures kept reappearing by other routes. Pieter finally chose an intervention he could not control or know would work.
 
 These are not final summaries or jacket copy. They are accessibility checks. If the books cannot be described this way without importing specialist concepts, the underlying experience has not yet been dramatized sufficiently.
 
@@ -364,3 +364,38 @@ The trilogy should remain demanding. The demand should come from attending close
 > A reader may miss the philosophy and still receive a complete tragedy and a fair mystery.
 
 > Whenever the book warns against premature semantic closure, its own explanations must leave the reader room to think.
+
+## Cross-book handoff policy — 10 August 2026
+
+The accessibility audit now applies one level earlier than the scene.
+
+> **Each book must provide the concepts the next book needs in order to show its central problem and earn its climax.**
+
+This means:
+
+- Book I should make emergence, distributed coordination, mediation, persistent context and unchosen aggregate outcomes *felt* before Book II needs agency-at-scale.
+- Book II should make distributed memory, higher-order coordination and agency-at-scale *felt* before Book III needs to investigate the impossible artifact and attempts to alter its future.
+- Book III should not spend its first half rebuilding concepts the reader should already own.
+
+When a later book needs an explanatory paragraph for a foundational concept, first ask whether the preceding book failed to dramatize the prerequisite.
+
+## Conceptual landing test — 10 August 2026
+
+For every major change in the investigation, explicitly record during planning:
+
+1. **Before:** what do the characters and reader currently think?
+2. **Event:** what happens on the page that pressures that model?
+3. **Landing:** what can a non-specialist reader now say in ordinary language that they could not say before?
+4. **Next action:** why does the new understanding make the following experiment, journey, argument or intervention necessary?
+
+Presence of the right sentence in prose does not count as a landing if the event that earns it is too compressed to register.
+
+### Special Book III warning
+
+Do not jump from **“the recovered book looks like prophecy”** to **“let us test whether we can influence the future.”** The reader must first see a concrete case where a representation of a future enters the causal chain because people or institutions act around it. Only then can the group reasonably ask whether that effect can be measured or manipulated.
+
+The governing dramatic rhythm for difficult concepts is:
+
+> **question → attempt → expectation → result → disagreement → revised model**
+
+Dialogue should interpret evidence after something happens rather than substitute for the thing happening.

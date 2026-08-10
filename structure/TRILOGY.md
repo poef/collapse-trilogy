@@ -1,129 +1,166 @@
 # Trilogy structure
 
-**Status: REVISED PROVISIONAL ARCHITECTURE**
+**Status:** REVISED PROVISIONAL ARCHITECTURE — 10 AUGUST 2026
+
+**Current planning authority:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md`.
+
+## Governing handoff policy
+
+> **Each book must provide the concepts the next book needs in order to show its central problem and earn its climax.**
+
+The transfer is experiential rather than terminological. Later books should be able to *use* concepts the reader has already lived through instead of pausing to rebuild their foundations.
 
 ## Philosophical scale
 
-The current provisional trilogy spine scales one problem outward:
+- **Book I — Emergence:** **Who is responsible when nobody chose the outcome?**
+- **Book II — Agency:** **Who is acting when no individual contains the agency?**
+- **Book III — Chrysalis:** **If the impossible artifact is prophecy, can a future shaped by higher-order agency still be changed?**
 
-- **Book I:** **Who is responsible when nobody chose the outcome?**
-- **Book II:** **Who is acting when no individual contains the agency?**
-- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
-
-The deeper question is: **Which properties of individual human existence must remain causally meaningful inside the larger organism?** A key candidate is the capacity to affect the whole rather than merely be accommodated by it.
-
-See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
-
-See also `structure/TRILOGY-IRREVERSIBLE-TURNS.md` for the current dependency map and reread architecture.
+The deeper trilogy question remains which properties of individual human existence must remain causally meaningful inside systems larger than any one person.
 
 ## Core progression
 
-### Book I — Emergence / The Pattern-Maker
+### Book I — Emergence
 
-A historical coming-of-age story framed by the two-line 2048 confession and ending at Amsterdam Centraal. Pieter finds belonging, discovers that he can perceive and influence patterns, emerges wealthy from the second collapse, acquires the neural company, develops the music and memory systems, and sees their genuine civic boon become inseparable from structural exclusion.
+A long life novel from Berlin to Amsterdam. Pieter finds belonging through shared systems, turns belonging into infrastructure, gains power and status, and helps build increasingly humane mediation and memory systems.
 
-Reader experience:
+The late book increasingly shows those systems through people who live inside them, especially Samira and Tariq. Amsterdam delivers the core Book I contradiction: extraordinary distributed coordination can be genuinely humane while still producing an intolerable outcome nobody consciously chose.
 
-> How did Pieter become capable of causing this?
+**Reader inheritance for Book II:** emergence, distributed coordination, persistent context, locally reasonable action producing globally unchosen consequences, and responsibility without a single chooser.
 
-### Book II — Agency / The Prophecy Conspiracy
+### Book II — Agency
 
-A fair-play conspiracy mystery opening from the viewpoint of the woman who will later be known as Moth. The book repeatedly finds an actor and then discovers that the boundary around that actor is too small.
+A conspiracy mystery with a longer historical runway. Moth's story may begin as early as 2001; Janus becomes an old problem before Amsterdam. Pieter and others have years of resistance, regulation, misunderstanding, partial victories and relationships inside the struggle.
 
-The first candidate is a forbidden autonomous AI. Pieter rejects that answer with unexplained certainty; only later does a dramatized historical autonomy catastrophe reveal why consequential machine authority was severely constrained and why Pieter helped make the retained-human-authority settlement credible. Returning to 2048, Moth confirms that the rule substantially holds.
+The investigation widens the apparent actor:
 
-The second answer is a real human conspiracy. Janus/JASON participants deliberately act on forecasts and manufacture some predicted outcomes, but no faction contains the whole direction. The strongest present-day explanation becomes the complete human–AI loop: AI supplies memory, prediction and routing; humans supply judgement, authority, legitimacy and physical action. Agency appears in the organization of actors while the people inside it remain locally free.
+> forbidden autonomous AI → real human conspiracy → composite human–AI–institutional loop → agency at scale
 
-This creates the deliberate second reading of **“because of me.”** Pieter helped preserve human agency locally and thereby contributed to the topology through which distributed higher-order agency could emerge. In addition, some real cognitive or structural part of Janus causally descends from him. His safety work was not foolish and did not simply fail; it solved one real problem while drawing the boundary around agency at the wrong scale. Pieter's inheritance inside Janus makes that structural responsibility personal without making him Janus's sole creator.
+Book II now owns the major investigation of distributed memory and higher-order agency. Historical predecessors and a factual accelerated-history / game-engine replay can make the phenomenon visible without certifying consciousness or ontology.
 
-Older recurrence, anomalous provenance and increasingly intentional noospheric practice keep the technological answer from becoming complete. At Gdańsk Pieter deliberately tries to break the route and genuinely stops ratification. The victory stands. Its aftermath leaves irritating but individually explainable residue: the changed outcome is accommodated too smoothly, and some prerequisites appear older than the systems supposedly doing the accommodating.
+Amsterdam is the most painful human wound in a long struggle, not its origin. Book II still needs a separate major human rupture; Gdańsk's epistemic reversal cannot supply all the emotion by itself.
 
-Janus's doctrine that a future collective intelligence selects or stabilizes histories from which it can emerge becomes a serious late hypothesis, but the **best current ending candidate** refuses to let that hypothesis close the book. Following the residue leads Pieter and Moth to the obscure failed 2026 novel *Collapse*. The artifact is disturbingly accurate and structurally intimate while also wrong in meaningful ways. It cannot be reduced to a deterministic prophecy or comfortably explained by the conspiracy models built so far.
+Gdańsk remains a genuine victory. Later evidence shows that Pieter's successful resistance was already accommodated by the pattern.
 
-Book II therefore ends by changing the category of the mystery:
+The final category break comes when Janus's attempted digital suppression of an obscure 2026 novel creates a Streisand effect. Moth and Pieter retrieve a banal archival print copy and discover that its altered narrative has the same structural bones as their lives.
+
+**Reader inheritance for Book III:** agency-at-scale, distributed memory, attractor-like recurrence, and the difficulty of locating an outside position from which to control the whole.
+
+### Book III — Chrysalis
+
+Book III has one new primary problem:
 
 > **How can this book exist?**
 
-Reader experience:
+Pieter and Moth assemble a small younger interdisciplinary fellowship and give them the artifact with the brief:
 
-> We solved who was acting. Why does an artifact from 2026 appear to know the shape of what happened?
+> **Find a way this can exist.**
 
-### Book III — Chrysalis / The Pattern beneath Reality
+After ordinary explanations are attacked, someone explicitly names the category: apparent prophecy.
 
-An occult, scientific, and metaphysical investigation driven by one continuous practical problem rather than a tour of ideas. A negative result destroys the simple future-message mechanism, but the prophecies remain. Pieter turns to myth, ritual, religion, psychedelics, magic, and uncertain semantic phenomena because each failed model forces the next inquiry. Book III may interrupt itself with short stories or research artifacts—some labeled, some unexplained—that work as stories before they work as evidence. Pieter progresses from sensitivity to hypothesis, experiment, repeatable effect, intentional use, and finally enough operational knowledge to understand why precise control is ethically dangerous. He adopts the noosphere as his strongest model without proving it true, fears Janus may be right about inevitability, discovers only very late a possible limit in the current semantic map, destroys the targeting knowledge, and constructs a reader-dependent spell whose outcome the trilogy cannot narrate.
+The group then discovers the mechanism that earns the next step: representations of futures can themselves enter causal chains because people and institutions act around them. The central reframing becomes:
 
-Reader experience:
+> **Maybe the book did not only predict this future. Maybe its existence helped produce it.**
 
-> What can look like intention before an intending future exists, and what can still be changed?
+The book can span a decade or more. Interventions genuinely change trajectories for a while; years later related structures reappear through different routes. The attractor is therefore *experienced as accumulated failure to make the future stay changed*, not introduced as a separate lecture.
+
+The fellowship persists as the intimate human frame while stakes expand beyond individual lives. Late Book III increasingly proceeds without Pieter, then contracts toward him for the limited choice that remains his.
+
+Pieter's final intervention is a story whose interpretation and outcome he cannot own. A possible later personal sacrifice is leaving Recall and joining Mara in Spain rather than literal death, but that remains an option.
+
+## Conceptual escalation
+
+### Book I provides Book II with
+
+- emergence without a commander;
+- distributed coordination;
+- persistent context and mediation;
+- local freedom plus global unintended consequence;
+- the possibility of responsibility without a sovereign chooser.
+
+### Book II provides Book III with
+
+- distributed memory beyond individual lifetimes;
+- higher-order coordination;
+- agency-at-scale as a serious functional category;
+- attractor-like recurrence;
+- the failure of a simple bounded-actor model;
+- the difficulty of standing outside the system one is trying to change.
+
+### Book III adds
+
+- the impossible artifact;
+- apparent prophecy as a named research category;
+- performative futures: representations can become causes;
+- long-running attempts to alter the future;
+- the limits of control and the value of weak, non-sovereign intervention.
 
 ## Epistemic progression
 
-- **Book I:** patterns can be perceived and influenced, and aggregate systems can produce responsibility without a chooser.
-- **Book II:** the apparent actor widens from forbidden machine autonomy to a real conspiracy and then to a present human–AI composite; Gdańsk leaves residue, Janus proposes a future collective, and the 2026 novel finally turns the problem from location of agency toward causal direction and semantic time.
-- **Book III:** the completed future sender disappears as an explanation while the future-shaped pressure remains, forcing the inquiry toward attractors, magic-like participation, and the noosphere as an unproven model.
+- **Book I:** patterns can be real and consequential without being chosen.
+- **Book II:** apparently agentic direction can exist at a scale larger than any constituent actor without requiring a hidden commander.
+- **Book III:** if a representation of the future appears to precede and participate in that history, explanation and intervention become entangled.
 
-The noosphere is a working explanation, not a confirmed answer.
-
-## Historical progression available to the books
-
-This table tracks thematic/chronological material that remains available across the trilogy. It no longer requires each book to braid all three eras equally. Book II follows the mystery; Book III is primarily late-period and can admit earlier material as evidence or interruption.
-
-
-| Strand | Dates | Book I | Book II | Book III |
-|---|---|---|---|---|
-| Early | 1989–2001 | belonging found | belonging fractures | belonging abandoned |
-| Middle | 2002–2028 | power and wizard reputation | prophecy investigated | origins and archive reinterpreted |
-| Late | 2028–2048 | connection created and collapse caused | transformation contested | explanation destabilized and control surrendered |
-
-## Opening-line progression
-
-The opening confession should acquire three increasingly large but compatible meanings:
-
-1. **After Book I:** Amsterdam appears to be the third ending. Pieter helped build the mediation architecture under which a correctly understood plea could lose causal force.
-2. **After Book II:** Gdańsk and the autonomy history become another convincing speaker-position. Pieter helped legitimize a safety architecture that preserved local human authority and helped create the topology of distributed human–AI agency; some real part of Janus also descends from him; and his attempts to oppose that system have themselves become part of its causal history.
-3. **At Book III's end:** the lines finally belong immediately before the book-as-spell. “Because of me” includes what Pieter built, what he helped constrain, what his resistance enabled, and the irreversible intervention he is about to attempt.
-
-Earlier readings remain true partial meanings rather than decoys.
+The noosphere remains a strong possible model, not a confirmed answer.
 
 ## Formal progression
 
-- Geography and chronology begin broad and contract toward Amsterdam and 2048.
-- Documentary material increases as Pieter loses exclusive authority over the story.
-- Early dialogue is socially incomplete; late connected dialogue becomes unnaturally efficient, with omitted premises made visible when connected people speak to refusers or incompatible people.
-- Signals and Lives place unruly source material beside Pieter's increasingly standardized taxonomy.
-- A late documentary reveal temporarily removes the narrative from Pieter's voice to expose the dissemination mechanism, then the final reader-dependent spell ends without an outside authority.
+> **Book I: Pieter largely owns the camera.**  
+> **Book II: the camera becomes contested.**  
+> **Book III: the story increasingly proceeds without him.**
 
-## Moral progression
+This progression mirrors both his aging and the trilogy's movement from individual to distributed agency.
 
-- **Creation:** Pieter discovers that he can make patterns consequential.
-- **Control:** he tries to determine which pattern wins.
-- **Surrender:** he acts while relinquishing control over the final meaning.
+More viewpoints must not create a sprawling ensemble. Reuse established younger characters when biography makes that plausible; keep Book III's fellowship small and emotionally intimate.
 
-His final movement carries an understated messianic shape: dangerous knowledge, warning, divided companions, sacrifice, disappearance, a surviving text, and a posthumous mechanism.
+## Emotional progression
 
-This is structural resonance rather than proof of election or righteousness.
+The books should not all seek the same kind of pain.
 
-## Central warning
+- **Book I — inevitability and loss:** Tariq is a continuing character and then is gone. The system works remarkably well and still cannot restore him.
+- **Book II — violation of an earned human promise:** betrayal, separation, transformation, moral injury or another rupture still to be selected. Gdańsk then adds epistemic defeat.
+- **Book III — voluntary relinquishment:** the reader should want Pieter not to make the final costly choice and simultaneously feel proud that he can.
 
-Loss of agency under agentic AI is one contemporary reading of a broader danger: premature closure of human possibility through systems that interpret and act too successfully.
+The trilogy's final emotional goal is the sense of having accompanied Pieter through a **full human life**, not merely through a sequence of ideas and crises.
 
-The trilogy should remain relevant even if the next post-AI catastrophe looks unlike current products.
+## Opening-line progression
 
-The noosphere enlarges this warning but is not required for it.
+The fixed confession continues to accumulate compatible meanings:
 
+1. **Book I:** Amsterdam appears to be the third ending. Pieter helped build the mediation architecture under which a correctly understood plea lost causal force.
+2. **Book II:** Pieter also helped shape the safety and mediation topology through which higher-order agency became possible, and his attempts to resist it entered its causal history.
+3. **Book III:** the lines finally belong immediately before Pieter's final intervention. “Because of me” includes what he built, what he constrained, what his resistance enabled, and what he is now choosing to release.
 
-## Character architecture
+Earlier readings remain true partial meanings rather than decoys.
 
-The emotional plot is not a delivery mechanism for the cosmology. Major characters have prose autobiographies, offstage chronologies, multiple independent arcs, and relationships beyond Pieter. Their lives may obstruct thematically elegant scenes or cause them to miss decisive events.
+## Recovered book rule
 
-Ideas migrate between characters as experience changes them. No person permanently owns scepticism, faith, technological optimism, privacy, access, or resistance.
+The physical 2026 *Collapse* is not an exact transcript of the trilogy. It must not use the present cast's real names or identify Pieter, Koen, Renske, etc. literally.
 
-## Viewpoint widening
+Rule:
 
-Pieter remains the gravitational centre while the camera widens:
+> **same bones, different skin**
 
-- Book I is overwhelmingly Pieter, with rare departures that reveal the first limits of his account.
-- Book II is Moth-led and widens selectively to Pieter and others when they carry independent causal work; distributed viewpoint should reinforce the book's agency question rather than become a quota.
-- Book III increasingly allows the story to escape him. A documentary reveal exposes what he built, but the final spell escapes every narrator because its outcome depends on readers outside the text.
+The exact two-line opening remains the fixed shared point required by the existing continuity decision. Elsewhere the book contains different names, altered dates, changed places, omissions, distortions and mismatches. The uncanny effect comes from accumulating structural and emotional correspondences that survive hostile sampling.
 
-Anke remains a deliberate exception: mostly offstage, without a regular viewpoint, she suggests a whole life through a few strong emotional strokes.
+The archive is banal. Janus's subtle suppression of digital discoverability leads Moth to the independently accessioned print copy through a Streisand effect; nobody guards or reveres it.
+
+## Future-world progression
+
+The later world becomes increasingly model-mediated. Humans across professions increasingly shape the causal environments that generate artifacts rather than making every artifact directly.
+
+Software exposes provenance from intent through design, requirements, features, implementation and tests. Medicine, science, law, policy, architecture and education rely on increasingly high-fidelity executable models. These models can themselves display emergent behavior and enter recursive feedback with the reality they represent.
+
+This future should be lived in scenes, not explained in lectures.
+
+See `world/TECHNOLOGY.md`.
+
+## Moral and ontological guardrails
+
+- no emergent entity receives literal interior viewpoint or bounded psychology;
+- archetypes are retrospective diagnostics, not character-design templates;
+- Book III's fellowship is not killed for conventional stakes;
+- the recovered book does not certify one ontology;
+- no clean experiment proves semantic meaning directly biases physical randomness;
+- Pieter's final action is intervention, not cure;
+- the trilogy ends without proving the future changed, the noosphere exists, or the reader completed a spell.

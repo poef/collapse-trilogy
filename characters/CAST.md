@@ -278,3 +278,44 @@ For every recurring character, establish:
 - changes in these patterns over decades.
 
 Avoid one-to-one diagnostic casting. Similar behaviours can arise from different lives, and named conditions do not determine a complete personality.
+
+## 10 August 2026 — later-generation reuse and fellowship
+
+The revised trilogy architecture gives Books II and III more elapsed time and more viewpoint ownership outside Pieter. Prefer **continuing lives** over a fresh expert cast.
+
+### Book I / II runway
+
+Samira and Tariq should enter materially earlier than the current Amsterdam-heavy placement. Tariq in particular must acquire enough independent page life that the reader expects him to continue. Do not treat extra Tariq scenes as foreshadowing; give him work, humour, irritation, relationships, ordinary desire and an unfinished future.
+
+### Book III fellowship
+
+Pieter and Moth may assemble a small younger interdisciplinary fellowship around the recovered *Collapse* with the brief **“Find a way this can exist.”**
+
+Use this hierarchy when choosing members:
+
+1. established younger characters whose later lives plausibly bring them to the problem;
+2. characters introduced naturally in the expanded Book II who later continue into Book III;
+3. new characters only where a genuinely missing expertise / life position remains.
+
+Do not fill the group with Pieter's age peers. By late Book III he should be visibly old among people who inherited systems his generation helped build.
+
+Potential established candidates must be tested, not assumed:
+
+- **Samira:** powerful emotional continuity through Recall, Amsterdam and Tariq; must have a plausible later reason to join beyond being the victim/witness;
+- **Leila:** technical and institutional history with Recall may fit some later work depending on age and life trajectory;
+- **Noor:** possible only if biography, age and expertise genuinely fit; do not bend her career to satisfy the ensemble;
+- future Book II characters may be stronger than any current Book I candidate.
+
+The fellowship should remain small and intimate. Members may overlap in expertise and disagree about method. Do not turn them into “the historian,” “the modeller,” “the ethicist,” etc. as complete identities.
+
+**Hard stakes constraint:** do not kill fellowship members merely to manufacture danger. Their continued lives are part of Book III's emotional architecture.
+
+### Name audit
+
+Before expanding the later cast, complete `planning/CHARACTER-NAME-AUDIT-2026-08-10.md`.
+
+Known collision: the Book III prototype's **Noor Avellan** conflicts with the established Noor. Default to rename unless deliberately making them the same person with explicit continuity.
+
+### Archetype policy
+
+Archetypal analysis remains diagnostic only. Do not revise a character toward a named mythic role because a reader identified a resonance.

@@ -15,9 +15,9 @@ Do not place an immediate Amsterdam 2048 crisis scene between the confession and
 
 Book I opens with the two-line frame and goes directly to Berlin. Later sections enter the late era and culminate at Amsterdam Centraal. Samira carries the immediate event while Pieter is absent; he reconstructs it afterward and sees enough to believe he has witnessed the promised third ending. An impossible authorization trace leaves causation unresolved and opens Book Two.
 
-Book II opens in 2048 from the viewpoint of the nameless woman who will later be known as Moth. Pieter enters later, after the mystery has acquired its own momentum. The book gradually reveals both the older Janus investigation and the post-catastrophe safety history that makes his later certainty — in substance, “It can't” — meaningful.
+Book II opens from the viewpoint of the nameless woman who will later be known as Moth and may begin as early as her 2001 forecast encounter. Pieter enters later, after the mystery and Moth's own life have acquired momentum. The book can inhabit a long Janus history before Amsterdam rather than treating all earlier material as flashback. The post-catastrophe safety history still makes Pieter's later certainty — in substance, “It can't” — meaningful.
 
-Book III opens after the apparent discovery that Janus receives knowledge originating beyond the present.
+Book III opens after Pieter and Moth recover the impossible physical 2026 *Collapse*. The inherited question is no longer simply whether Janus receives future information but **how can this artifact exist?**
 
 The reader should repeatedly relocate the voice:
 

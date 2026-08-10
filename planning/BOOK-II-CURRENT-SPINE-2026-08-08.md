@@ -1,5 +1,8 @@
 # Book II current spine — mystery, movement, and category breaks
 
+> **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is now the current structural authority. This file remains valuable prototype/review evidence but is superseded where it conflicts with the longer Book II / agency-at-scale and prophecy-focused Book III restructure.
+
+
 > **Post-read authority note — 9 Aug 2026:** preserve this file as the main sequence map, but apply `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md` to the next revision. The compressed v6 prose remains unchanged during the author's current trilogy read.
 
 **Status: CURRENT PREFERRED BOOK II SPINE — PROVISIONAL IN SCENE EXECUTION**

@@ -270,3 +270,77 @@ Each removal creates a vulnerability: invisible selection, dependency, loss of p
 Visible gadgets remain for specialist, medical, legacy, poor, resistant, ceremonial, and failure conditions. Pieter's music device remains conspicuous because it is personal, limited, and legible rather than seamless.
 
 See `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
+
+## Model-mediated society — 10 August 2026
+
+**Status:** PROVISIONAL — STRONG FUTURE-WORLD DIRECTION
+
+By the later decades of *Collapse*, AI has changed more than interface convenience or labour speed. Across many professions, humans increasingly stop producing artifacts directly and instead **shape, constrain, audit and modify the environments that generate them**.
+
+The future should not be explained through “AI made software disappear” exposition. Let the reader notice that nobody called a programmer.
+
+### Software provenance and archaeology
+
+A mature software system may preserve an explicit causal chain such as:
+
+> intent → design → requirements → features → implementation → tests
+
+At any artifact, a person can ask:
+
+> **Why is this here?**
+
+and follow the chain backward toward the human or institutional intent, assumption or constraint that produced it.
+
+To change the system, people increasingly modify an upstream cause, regenerate downstream artifacts and rerun validation rather than manually editing implementation.
+
+Humans therefore work on **the environment that builds the code**.
+
+This produces a new profession or practice: **software archaeology**. Old, damaged, adversarial or provenance-poor systems may still have source code, binaries and tests while lacking the ancestry of decisions modern engineers consider essential. Archaeology reconstructs why the system came to contain what it contains.
+
+The trilogy may use this directly in Janus/Threadkeeper ancestry work and in the historical replay engine.
+
+### Rapid generated tools
+
+A research group can repurpose or radically change a simulation tool in hours or days because implementation is generated from explicit intent, invariants, data contracts and tests.
+
+The bottleneck moves from code production to **forming intent precisely enough that the generated artifact means what the humans think they asked for**.
+
+Include occasional AI–human misunderstandings for humour. The system should often have implemented the instruction faithfully in a technically valid but socially or practically absurd interpretation. Avoid generic “AI is stupid” jokes; the joke is that human language and goals were underspecified.
+
+### Medicine and executable bodies
+
+Later medicine may depend on high-fidelity executable models of individual bodies. Many candidate treatments can be designed, stress-tested and compared in simulation before exposing a patient to them.
+
+This does not eliminate uncertainty or human trials completely, but it can shift their role and greatly improve prevention, individualized treatment and healthy function in old age.
+
+Use this lightly to support an active Pieter in his eighties. Ordinary references to model-guided treatment, routine repairs, continuous adjustment or surprisingly mundane interventions are preferable to a longevity lecture.
+
+The models themselves can surprise clinicians. A sufficiently detailed immune, metabolic or cardiovascular model may display emergent behavior nobody explicitly encoded, creating a small-scale version of the trilogy's larger agency problem.
+
+### Other professions
+
+The same shift can appear in:
+
+- **science:** humans specify hypotheses, admissible evidence, confounders, falsification criteria and experimental constraints while generated systems create analyses and instruments;
+- **law:** humans specify intended allocation of risk, jurisdictional constraints, unacceptable outcomes and precedent boundaries while generated agreements preserve provenance;
+- **architecture:** designers work through use, material, cost, aesthetic, accessibility and environmental constraints while systems generate and continuously test designs;
+- **policy:** institutions define aims, rights, constraints and failure conditions while implementation variants are generated and simulated;
+- **education:** teachers increasingly design learning environments, diagnosis, difficulty and social conditions rather than producing every explanation or exercise by hand.
+
+Do not turn these into a catalogue in prose. Scatter them through work people actually do.
+
+### Models as part of the world they model
+
+The broader future becomes increasingly dependent on models detailed enough to surprise their makers.
+
+A medical model, city simulation, market model, historical reconstruction or institutional model can exhibit emergent behavior even when every local component is understood.
+
+Models also enter recursive feedback loops:
+
+> models represent the world → people act through those models → actions change the world → models update from the changed world
+
+This supports a core future-world tension:
+
+> **local causal legibility, global emergent opacity**
+
+A person may be able to trace why a particular clause, route, treatment, software feature or policy exists while nobody can identify a single decision that produced the behavior of the whole.

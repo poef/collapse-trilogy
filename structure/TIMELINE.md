@@ -172,3 +172,38 @@ Do not use the labels in narration. They are continuity tools for changes in voi
 - **2043–2048 — CANON DIRECTION:** intent infrastructure becomes ordinary in highly integrated settings; manual zones and legacy layers remain.
 
 See `world/COMMUNICATION-AND-MEDIATION-ECOLOGY.md`.
+
+## 10 August 2026 — provisional post-2048 extension
+
+**Status:** PROVISIONAL — SUPERSEDES ANY ASSUMPTION THAT BOOK III ENDS CLOSE TO 2048
+
+### 2001 onward — Moth / Janus parallel history
+
+Book II may begin as early as Moth's 2001 forecast encounter and then revisit selected later years. Janus should have a long history before Amsterdam rather than emerging only from the station forensics.
+
+### 2048 — Amsterdam remains singular wound
+
+Tariq remains the sole actual death in the current Amsterdam continuity. For Book II, Amsterdam becomes the human wound inside a longer Janus struggle.
+
+### 2048–early 2050s — Gdańsk and artifact discovery
+
+Exact dates remain open. Gdańsk should occur after enough lived Book II time for its victory to feel like the culmination of a sustained struggle. The physical 2026 *Collapse* is recovered after Janus's failed digital suppression creates a provenance anomaly worth following.
+
+### 2050s–2060s+ — Book III fellowship and attempts
+
+Book III may span a decade or more. Use selective jumps that preserve one sustained investigation while allowing:
+
+- artifact/provenance attacks;
+- explicit naming of apparent prophecy;
+- research into performative futures;
+- interventions that initially work;
+- institutional adoption and ordinary-life consequences;
+- later convergence / substitution by different routes;
+- fellowship relationships to acquire years of history;
+- Pieter to age visibly while remaining active.
+
+The exact final year remains OPEN.
+
+### Late Book III — Pieter's closure
+
+Pieter releases the book-as-intervention without proof of outcome. **OPTION:** he then leaves Recall and joins Mara in Spain, allowing a period of ordinary life after significance rather than literal martyrdom.

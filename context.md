@@ -1,6 +1,25 @@
 # Collapse project context for AI collaboration
 
 
+## Current structural authority — 10 August 2026
+
+The author's full-trilogy read has now produced a structural reset larger than a Book II v7 patch. **Read `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `structure/REVISED-TRILOGY-OUTLINE.md` before relying on the 8–9 August compressed-prototype spines.** Those older files remain evidence and quarry but are superseded where they conflict.
+
+Current cross-book policy:
+
+> **Each book must provide the concepts the next book needs in order to show its central problem and earn its climax.**
+
+Current allocation:
+
+- **Book I — Emergence:** strengthen emotional continuity across time jumps; introduce Samira and Tariq earlier; let the reader live emergence, distributed coordination, mediation and unchosen system-level consequence.
+- **Book II — Agency:** start earlier and inhabit a long Janus history; move distributed memory / agency-at-scale / historical higher-order coordination here; Amsterdam is the most painful climax of an existing struggle; Gdańsk remains a real victory plus epistemic defeat; the suppressed 2026 book is recovered through a banal archive / Streisand-effect provenance trail.
+- **Book III — Chrysalis:** inherit agency-at-scale rather than reteaching it; use one central problem — how can the impossible artifact exist, and if it is prophecy, can its disturbing future be changed? Use a small persistent younger interdisciplinary fellowship and enough calendar time, potentially a decade or more, for interventions to apparently work and later fail or converge.
+
+Book III requires an explicit conceptual-landings map. Major understanding should usually come from attempts, artifacts, fieldwork, failures and consequences rather than Pieter and Moth talking themselves to conclusions. The fellowship's opening brief is **“Find a way this can exist.”** Do not kill fellowship members merely to manufacture stakes.
+
+The later future is now provisionally more model-mediated: humans increasingly shape the causal environments that generate software, treatments, policies and other artifacts; executable models become pervasive and can themselves show emergent behavior. See `world/TECHNOLOGY.md`.
+
+
 ## Sequential cold-read evidence — 9 August 2026
 
 A deliberately outside-context reader has now read Book I, then Book II v6, then Book III v1 sequentially, producing an unsteered critical review after each stage. Preserve the raw reviews and longitudinal synthesis at `planning/feedback/sequential-cold-read-2026-08-09/` and `planning/SEQUENTIAL-COLD-READ-EXPERIMENT-2026-08-09.md`. This is revision evidence, not canon or planning authority.
@@ -9,9 +28,11 @@ The sequence is unusually encouraging: after Book I the reader independently ide
 
 Do not treat the positive result as proof that the trilogy is finished. The author's own complete read and later human/full-draft reads remain required.
 
-## Book III current development — 9 August 2026
+## Previous Book III compressed-development checkpoint — 9 August 2026
 
-The current preferred Book III development artifact is `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md`. A strong working extension is recorded in `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`: the divergent embedded *Collapse* drives adversarial testing; Recall becomes an early subtraction target; literature and prophecy become investigated causal classes; *2001: A Space Odyssey* is a likely explicit precedent for fiction participating in later technological imagination while remaining literally inaccurate; historical practices then lead toward experimentally experienced noospheric effects before the noosphere is named. The bounded future-sender theory must receive a real narrative half-life before becoming insufficient; the cosmic-horror target remains that the impossible explanation gradually becomes the simplest one left.
+> **Superseded where it conflicts with the 10 August restructure above.**
+
+The 9 August preferred Book III development artifact was `planning/BOOK-III-PROMISING-OPENING-SPINE-2026-08-09.md`. A strong working extension was recorded in `planning/BOOK-III-LITERATURE-PROPHECY-AND-PARTICIPATION-2026-08-09.md`: the divergent embedded *Collapse* drives adversarial testing; Recall becomes an early subtraction target; literature and prophecy become investigated causal classes; *2001: A Space Odyssey* is a likely explicit precedent for fiction participating in later technological imagination while remaining literally inaccurate; historical practices then lead toward experimentally experienced noospheric effects before the noosphere is named. The bounded future-sender theory must receive a real narrative half-life before becoming insufficient; the cosmic-horror target remains that the impossible explanation gradually becomes the simplest one left.
 
 The fourth-wall break is now treated as substantive rather than decorative. Pieter is a reader whose interpretation changes the history of the artifact he reads; real readers likewise participate in the later cultural interpretation of *Collapse*. Do not directly instruct readers that they are completing a spell or certify any real-world effect. Deliberate protected ambiguity, with *2001* as one precedent, remains relevant to Ananke and the final intervention.
 
@@ -39,7 +60,7 @@ The three **primary** philosophical questions are book-specific and currently ou
 
 - **Book I:** **Who is responsible when nobody chose the outcome?**
 - **Book II:** **Who is acting when no individual contains the agency?**
-- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+- **Book III:** **How can the impossible artifact exist, and if it is prophecy, can its disturbing future be changed?**
 
 A current **provisional Book II/III direction** is that AI may not uniquely create higher-order emergence; it may make older institution/religion-like emergent behaviour faster, more integrated, and perceptible at human scale. A shared mediation layer can be explored as a nervous-system analogy for patterns that previously acted only across generations. The result may feel godlike because humans can experience its apparent memory, adaptation, and self-preservation while remaining unable to address or influence a single controlling mind. This is not ontology: do not prove consciousness, divinity, or the noosphere. Test it in prose, not by adding architecture. See `planning/PROVISIONAL-EMERGENT-AI-DIRECTION.md`.
 
@@ -311,6 +332,8 @@ Read:
 
 Read:
 
+- `planning/TRILOGY-RESTRUCTURE-2026-08-10.md`
+- `structure/REVISED-TRILOGY-OUTLINE.md`
 - `structure/TRILOGY.md`
 - `structure/BOOK-I.md`
 - `structure/BOOK-II.md`

@@ -96,3 +96,43 @@ The distributed Janus backstory is a separate structural task, not a continuity 
 - **Mara double reveal:** Pavel already identifies Mara in Spain and says she left Recall. The later roster search must not rediscover those facts. It should reveal that the already-known Mara was connected to the relevant Recall work / six-minute gap, making Pavel's referral click into place.
 - **BOZAR Passage:** replace the misleading/invented `BOZAR PASSAGE` label with **Galerie Ravenstein / Ravensteingalerij**, the real covered shopping arcade/passage near BOZAR and Brussels-Central. Individual 2048 tenants may be invented.
 - **Prague travel:** mature long-distance communication makes travel require motivation. Preferred light repair: Marek refuses substantive discussion over mediated channels and requires physical presence. Preserve the existing Prague interruption, whose uncanny timing already supplies the conspiracy/horror effect. Do not add a second elaborate provenance mechanism merely to justify the trip.
+
+## 10 August 2026 — author-read continuity additions
+
+### Amsterdam casualty count
+
+**CURRENT CONTINUITY:** Tariq is the sole actual death in the Amsterdam Centraal event.
+
+Book I's audit is explicit that the primary station has no deaths and that Tariq is the one unresolved person below / possible death. Book II also treats the death in the singular.
+
+The Book III compressed prototype contains plural drift such as “people died” / “every death and near-death.” Treat those as prototype continuity errors unless a future deliberate retcon changes Books I and II. Current preference is **do not retcon**: one singular loss against an otherwise highly successful system is stronger.
+
+Counterfactual simulations may of course contain different casualty distributions.
+
+### Recovered 2026 book
+
+The physical 2026 *Collapse* must not identify Pieter, Koen, Renske or other present-day characters by their real names and must not function as an exact transcript of Book I.
+
+Current rule:
+
+> **same bones, different skin**
+
+The exact two-line opening remains the fixed shared point required by the existing continuity decision. Elsewhere expect altered names, dates, locations, events, omissions and distortions. The disturbing effect comes from accumulating structural, emotional, verbal and biographical correspondences, not literal identity.
+
+Pieter and Moth should actively test the resemblance by selecting arbitrary passages. Many passages can miss. The pattern survives enough hostile sampling to remain uncanny.
+
+### Archive logic
+
+The archive copy is not specially guarded or revered.
+
+Moth becomes interested because Janus has subtly suppressed, degraded or made unreliable the book's digital discoverability/provenance. The suppression creates a Streisand effect: she initially infers only that somebody considers the book important.
+
+She seeks an independently accessioned physical copy because the digital record is suspect. Ordinary closed-stack / supervised-reading procedure is sufficient. Nobody at the institution needs prior knowledge of the book's significance.
+
+### Duplicate Noor
+
+The Book III compressed prototype's **Noor Avellan** collides with the established Noor connected to Samira and Tariq.
+
+Default: rename the Book III character. If a later outline deliberately makes them the same person, the biographical continuity and emotional recognition must be explicit.
+
+See `planning/CHARACTER-NAME-AUDIT-2026-08-10.md`.

@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-08
+Last updated: 2026-08-10
 
 This file contains decisions already accepted in discussion. It should remain short and authoritative. Details may live elsewhere.
 
@@ -392,9 +392,9 @@ This file contains decisions already accepted in discussion. It should remain sh
 
 ## Far future, book, film, and sacrifice
 
-- **CANON:** Book II ends with the apparent discovery that a real conspiracy receives knowledge originating beyond the present.
-- **CANON:** Book III rules out stable messages from an existing future intelligence and allows Pieter to reinterpret the evidence as an unborn attractor, without proving that model.
-- **CANON:** For most of Book III the attractor must feel cosmically inevitable. Very late, Pieter identifies only a possible limit: a model can represent only futures reachable from its historical position, and an exceptional event may alter that reachability.
+- **PROVISIONAL CURRENT:** Book II ends by recovering the physically ordinary but causally impossible 2026 novel *Collapse*. Janus's attempted digital suppression helps lead Moth to the independently accessioned print copy. The artifact changes the mystery from “who is acting?” to **“how can this book exist?”**
+- **PROVISIONAL CURRENT:** Book II should substantially earn agency-at-scale, distributed memory, and attractor-like recurrence before the artifact ending so Book III does not need to reteach them.
+- **PROVISIONAL CURRENT:** Book III investigates the artifact as apparent prophecy and spends real elapsed time trying to change the future it appears to imply. The attractor should be felt through repeated long-running interventions that genuinely alter details yet later converge toward related structural outcomes; this remains evidence, not proof of destiny.
 - **PROVISIONAL:** Pieter may acquire rights or resources needed to place the obscure 2026 novel back into circulation, but adaptation and large-scale persistence machinery are not required if a simpler intervention better preserves humility and voluntary participation.
 - **PROVISIONAL:** Pieter may destroy private theories, models, calibration data, or targeting methods if the story develops them; any such act must not retroactively certify a reliable supernatural technology.
 - **PROVISIONAL:** If a dangerous targeting practice emerges, broad insight may survive in fictional and contradictory form while reproducibility remains absent, incomplete, or deliberately lost.
@@ -426,3 +426,24 @@ This file contains decisions already accepted in discussion. It should remain sh
 - **CANON DESIGN RULE:** Social media does not simply vanish. Its needs and functions become continuous mediated social presence, including new forms of validation, status, inclusion, and invisible exclusion.
 - **CANON:** The Janus archive appears as physical paper in 2048 because physical originals preserve provenance, order, gaps, and ambiguity outside live semantic indexing. Paper is not inherently secure; controlled unmediated access is required.
 - **CANON METHOD:** Pieter is not the only psychologically distinctive major character. Character autobiographies must develop different cognitive engines without assigning diagnostic labels as thematic functions.
+
+## Accepted policies and current structural constraints — 10 August 2026
+
+- **CANON CRAFT POLICY:** Each book must provide the concepts the next book needs in order to **show its central problem and earn its climax**. The handoff is experiential, not merely terminological.
+- **CANON CRAFT POLICY:** Archetypal readings are retrospective diagnostics only. Do not design, revise, or strengthen characters to fit named archetypes.
+- **PROVISIONAL CURRENT:** Book I's next coordinated revision must strengthen emotional continuity across movements by carrying consequences, relationships, losses and changed possibilities through the time jumps rather than resetting Pieter.
+- **PROVISIONAL CURRENT:** Samira and Tariq enter materially earlier. Tariq must feel like continuing cast with independent life and unfinished future before Amsterdam; do not design him backward from his death.
+- **CANON CONTINUITY:** Tariq is the sole actual death in the current Amsterdam Centraal event. Prototype references to multiple actual deaths are continuity errors unless deliberately retconned later.
+- **PROVISIONAL CURRENT:** Book II begins substantially earlier than Amsterdam and inhabits a long Janus history. Amsterdam is the most painful human climax of an existing struggle, not the origin of the problem.
+- **PROVISIONAL CURRENT:** Book II owns the major investigation of agency-at-scale. Book III inherits that conceptual work and focuses on the impossible artifact, apparent prophecy, performative futures and attempts to alter the future.
+- **PROVISIONAL CURRENT:** Book III may span a decade or more. Improved later medicine may keep Pieter active into his eighties without requiring rejuvenation fantasy.
+- **PROVISIONAL CURRENT:** Book III uses a small intimate younger interdisciplinary fellowship around Pieter and Moth. Prefer returning established characters when biography makes that plausible; do not create a sprawling expert ensemble.
+- **CANON BOOK III CONSTRAINT:** Do not kill members of the fellowship merely to manufacture stakes. Their continued lives are the human frame through which civilization-scale stakes and Pieter's final choice are felt.
+- **CANON CONTINUITY:** The recovered 2026 *Collapse* must not literally name Pieter, Koen, Renske or otherwise identify the present cast by their real names. Outside the exact fixed two-line opening, its force comes from **same bones, different skin**: altered names, facts, dates, omissions and distortions with accumulating structural correspondences.
+- **CANON CONTINUITY:** The archive copy is not specially guarded. Moth follows an anomaly created by Janus's subtle digital suppression / degradation of the book, and seeks a banal independently accessioned print copy because digital provenance is unreliable.
+- **PROVISIONAL CURRENT:** Pieter and Moth read the archive copy side by side and adversarially sample random passages to test whether the uncanny correspondence survives; many passages may miss. Preserve the absurd-horror tone.
+- **CANON CRAFT POLICY:** Major conceptual changes in Book III need explicit **landings**. Presence of an explanatory sentence is insufficient; the reader must be shown what happened, what model changed, and why the next action follows.
+- **PROVISIONAL CURRENT:** Book III's prophecy research must explicitly earn the mechanism **future representation → human/institutional reaction → action → changed future** before experiments on influencing future outcomes appear.
+- **PROVISIONAL WORLD DIRECTION:** Later society increasingly operates through high-fidelity executable models and AI-generated artifacts with causal provenance back to human intent. Humans shift from directly making outputs toward shaping, auditing and changing the environments that generate them.
+- **OPTION:** After releasing the final book/intervention, Pieter may leave Recall and join Mara in Spain rather than literally disappear from physical life. If used, this is relinquishment of continuous machine legibility, not erasure of history or escape from the noosphere.
+- **CANON EMOTIONAL AIM:** Book III should close with the feeling of having accompanied Pieter through a full human life. His final costly choice should ideally evoke both **“no, you don't need to do that”** and **“I'm proud of him.”**

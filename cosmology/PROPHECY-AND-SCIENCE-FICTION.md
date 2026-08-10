@@ -1,39 +1,44 @@
 # Prophecy and science fiction
 
-**Status: MYSTERY GUIDE; LITERATURE-AS-PARTICIPATION IS A STRONG WORKING BOOK III DIRECTION**
+**Status: MYSTERY GUIDE; UPDATED FOR 10 AUGUST 2026 TRILOGY RESTRUCTURE**
 
-## Book II: prophecy as evidence
+## Book II: forecasts, self-fulfilment, and the category break
 
-Book II treats prophecy as a practical mystery.
+Book II remains full of forecasts, but its principal conceptual job is now **agency at scale**, not the final theory of prophecy.
 
-A real network repeatedly acts on forecasts that appear too accurate for their date and provenance.
+Moth and Pieter can establish that:
 
-Predictions are strongest about:
+- forecasts are sometimes extraordinarily useful;
+- people and institutions act on them;
+- some predicted outcomes are partly manufactured or self-fulfilling;
+- the conspiracy is real but does not contain the whole direction;
+- the larger human–AI–institutional loop can behave coherently without a bounded commander.
 
-- direction;
-- constraint;
-- role;
-- instability;
-- technologies that will become necessary;
-- actions that favour a broad outcome.
+Gdańsk then demonstrates that even successful resistance can be accommodated by the larger pattern.
 
-They are weakest about:
+The recovered 2026 *Collapse* ends Book II by changing the category of the mystery. The question is no longer only **who is acting?** but **how can this artifact exist?**
 
-- arbitrary facts;
-- exact dates;
-- precise identities;
-- completed future institutions;
-- details unrelated to the apparent destination.
+## Book III: apparent prophecy becomes the central problem
 
-Pieter and the reader may reasonably conclude that the conspirators have access to future knowledge.
+Book III should explicitly name the recovered artifact as looking like **prophecy** before widening into historical prophetic material. Naming the category does not certify supernatural foresight; it tells the reader what kind of anomaly the fellowship is now comparing.
 
-## Book III: the sender disappears
+The fellowship's first task is to break ordinary explanations: fabrication, leakage, hidden authorship, Janus manipulation, coincidence, overfitting, cultural transmission and other causal routes.
 
-A negative theorem rules out stable completed information being transmitted into an undecided past.
+Before any experiment on influencing the future, the book must dramatize a mechanism:
 
-The forecasts remain.
+> **representation of a future → interpretation / reaction → commitment or avoidance → action → persistence → changed future**
 
-Possible explanations include:
+The crucial reframing is:
+
+> **Maybe the book did not only predict the future. Maybe its existence helped produce it.**
+
+Only after a concrete historical or contemporary case makes that mechanism visible should the fellowship test whether represented, published or committed futures have different downstream effects.
+
+Early results should often be mundane: lobbying, self-fulfilment, institutional lock-in, cultural persistence, design influence. This ordinary causality is the foundation that makes any later anomalous residue interesting.
+
+Book III may still seriously examine and reject simple stable-message / completed-future-sender models, but that negative result is no longer the novel's only route into prophecy and should not be used as a substitute for the performative-causation bridge.
+
+Possible explanations remain:
 
 - self-fulfilment;
 - selective preservation;
@@ -43,7 +48,7 @@ Possible explanations include:
 - a strong unresolved attractor;
 - a real noospheric substrate.
 
-Pieter's model says prophecy perceives a shape rather than a completed record. The trilogy does not certify that model.
+The trilogy does not certify one of these as the final ontology.
 
 ## Why prophecy is imprecise
 

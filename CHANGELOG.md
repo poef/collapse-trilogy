@@ -1,3 +1,25 @@
+## 2026-08-10 — Author-read restructure: agency moves to Book II, prophecy focuses Book III
+
+### Added
+
+- `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` as the current structural synthesis after the author read.
+- `planning/CHARACTER-NAME-AUDIT-2026-08-10.md` for the planned trilogy-wide name/reuse audit.
+- the cross-book policy that each volume must provide the concepts the next volume needs to show its problem and earn its climax.
+- the model-mediated society / software archaeology future-world direction.
+
+### Changed
+
+- moved the principal investigation of agency-at-scale, distributed memory and accelerated historical emergence into Book II.
+- refocused Book III on the impossible artifact, apparent prophecy, performative futures and long attempts to alter the future.
+- expanded the possible calendar span of Books II and III; Book III may run a decade or more into Pieter's eighties.
+- strengthened progressive viewpoint decentralisation and added a small persistent younger interdisciplinary fellowship for Book III.
+- made Book I emotional continuity, earlier Samira/Tariq presence and Tariq-as-continuing-cast high-priority revision targets.
+- fixed Amsterdam continuity at one actual death, Tariq, unless deliberately retconned.
+- replaced the guarded-archive implication with a banal archive reached through Janus's digital suppression / Streisand effect.
+- constrained the recovered book to “same bones, different skin” rather than literal names or transcript-level identity, while retaining the exact fixed opening lines.
+- added a conceptual-landings rule: important changes in understanding must be shown and causally earn the next action.
+- made archetypal analysis diagnostic only, not a character-design method.
+
 ## 2026-08-09 — Post-cold-read synthesis and Book II author-read checkpoint
 
 - Added `planning/POST-COLD-READ-AND-BOOK-II-AUTHOR-READ-2026-08-09.md` consolidating later cold-reader lessons and the author's current Book II sequential-read findings.

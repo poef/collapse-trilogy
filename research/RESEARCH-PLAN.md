@@ -339,3 +339,28 @@ Before using *2001: A Space Odyssey* or comparable works as explicit evidence in
 - research deliberate interpretive opacity in *2001* only insofar as it helps explain long-lived plural interpretation; do not reduce Kubrick/Clarke to a simple ambiguity thesis.
 
 Use research deeply enough that Pieter's historical inquiry behaves correctly; expose only cases that earn scene-level work.
+
+## 10 August 2026 — intergenerational memory and model-mediated society
+
+### Intergenerational disaster memory
+
+**Purpose:** support Book II's agency-at-scale / distributed-memory investigation with a real case where a community preserves actionable knowledge beyond the lifetimes of the original witnesses.
+
+**Strong candidate:** Japanese tsunami-memory traditions, including the distinction between oral / memorial warnings and unusually high physical flood defenses. Verify exact villages, dates, barrier heights, casualty claims, and what evidence supports transmission across generations before manuscript use. Do not merge separate historical examples into one composite factual claim.
+
+**Desired story function:** the reader should recognize that **a community can remember something none of its living members personally remembers**. The example matters because it is real, not because it proves a noospheric theory.
+
+Also compare other well-documented intergenerational disaster-warning traditions if useful. Prefer primary or scholarly sources.
+
+### Model-mediated professions
+
+**Purpose:** ground the later-world direction in plausible professional evolution rather than generic “AI everywhere” extrapolation.
+
+Research questions:
+
+- What current software/provenance practices already support intent → design/requirements → implementation → tests traceability, and what would need to mature for regeneration from upstream intent to become ordinary?
+- Which current digital-twin / mechanistic / patient-specific modelling approaches plausibly point toward much richer executable-body models by the 2050s/60s?
+- Which fields already treat model outputs as inputs that change the system being modelled, creating recursive feedback?
+- What professional roles are likely to shift from direct artifact production toward constraint-setting, audit, provenance and environment design?
+
+Use present-day research only as grounding. The future world remains fictional and should be shown through ordinary practice rather than technology lectures.

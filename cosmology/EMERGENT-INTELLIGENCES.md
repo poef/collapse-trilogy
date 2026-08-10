@@ -1,5 +1,8 @@
 # Emergent intelligences
 
+> **10 August 2026 allocation note:** the principal dramatic investigation of distributed memory and agency-at-scale now belongs in **Book II — Agency**. Book III inherits this as established conceptual ground and focuses its new investigation on the impossible artifact / apparent prophecy problem. Any older Book III-specific allocation below is superseded where it conflicts.
+
+
 **Status: CENTRAL AUTHOR-SIDE MODEL; READER-FACING INTERPRETATION REMAINS UNRESOLVED**
 
 ## Amsterdam Centraal threshold

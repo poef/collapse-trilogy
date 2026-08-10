@@ -1,5 +1,8 @@
 # Post-cold-read synthesis and Book II author read
 
+> **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is now the current structural authority. This file remains valuable prototype/review evidence but is superseded where it conflicts with the longer Book II / agency-at-scale and prophecy-focused Book III restructure.
+
+
 **Date:** 9 August 2026  
 **Status:** ACTIVE REVISION INPUT — do not patch prototype prose during the author's current trilogy read
 

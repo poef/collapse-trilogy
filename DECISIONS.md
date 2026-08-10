@@ -1,3 +1,93 @@
+### 2026-08-10 — Each book must earn the next book's problem and climax
+
+**Status:** CANON CRAFT POLICY
+
+**Decision:** Each volume must provide, through lived scenes and consequences, the concepts the following volume needs in order to *show* its central problem and earn its climax. The handoff is experiential rather than merely terminological.
+
+**Reason:** The Book III prototype currently asks the reader to absorb too many fundamental concepts at once. Moving conceptual groundwork earlier makes the trilogy cumulative and lets later books dramatize rather than re-explain.
+
+**Consequences:** Book I earns emergence/distributed coordination; Book II inherits that and earns agency-at-scale/distributed memory; Book III inherits both and focuses its new work on the impossible artifact, apparent prophecy, performative futures and attempts to alter the future. If a later book needs to reteach a foundational concept, inspect the preceding book first.
+
+### 2026-08-10 — Agency-at-scale moves to Book II; Book III becomes the prophecy problem
+
+**Status:** PROVISIONAL — CURRENT TRILOGY ARCHITECTURE
+
+**Decision:** Book II should substantially establish agency-at-scale, distributed memory, historical higher-order coordination and attractor-like recurrence. Book III should no longer independently run a second large investigation into agency-at-scale. Its primary problem is **how can the impossible 2026 artifact exist; if it is prophecy, can its disturbing future be changed?**
+
+**Reason:** The current Book III prototype is testing two different things without giving the reader a clear reason for both. The prophecy/artifact investigation is already a complete novel-scale question. Agency-at-scale belongs naturally in *Agency* and provides the conceptual language Book III needs.
+
+**Consequences:** Historical replay, intergenerational memory and the widening of Janus beyond a bounded actor move primarily into Book II. Book III can use a long span of failed interventions to make the attractor felt rather than separately teaching it. See `planning/TRILOGY-RESTRUCTURE-2026-08-10.md`.
+
+### 2026-08-10 — Extend Book II and Book III in calendar time
+
+**Status:** PROVISIONAL — STRONG STRUCTURAL DIRECTION
+
+**Decision:** Start Book II materially earlier and inhabit the long Janus struggle before Amsterdam. Allow Book III to span a decade or more if needed.
+
+**Reason:** Temporal compression forces understanding into Pieter/Moth dialogue and makes experiments resolve before consequences can propagate. The attractor becomes dramatically convincing only if interventions can apparently work, spread, and fail or converge years later.
+
+**Consequences:** Moth's Book II history may begin as early as 2001; Amsterdam becomes the most painful climax of an existing Janus conflict. Book III may continue into the 2050s/60s+, with ordinary advances in medicine keeping Pieter active into his eighties. Exact dates remain open.
+
+### 2026-08-10 — Book III uses a small persistent fellowship
+
+**Status:** PROVISIONAL STRUCTURE WITH CANON STAKES CONSTRAINT
+
+**Decision:** Pieter and Moth assemble a small intimate interdisciplinary group of younger researchers and give them the recovered text with the concrete brief **“Find a way this can exist.”** Prefer returning younger characters where plausible; distribute expertise rather than making Pieter and Moth polymaths. Do not kill fellowship members merely to manufacture stakes.
+
+**Reason:** The fellowship makes experiments legible through disagreement and action, gives Book III a durable emotional core, supports progressive viewpoint decentralisation, and lets horrible realizations occur between people the reader cares about. By this stage the stakes have moved beyond the fate of any single life; killing a fellowship member would narrow the book back toward conventional peril.
+
+**Consequences:** Keep the core small, avoid RPG-party specialisation, let the group persist for years, and let late Book III proceed without Pieter for meaningful stretches. Their continued lives become the emotional witnesses to Pieter's final choice.
+
+### 2026-08-10 — Recovered book uses banal archive, Streisand suppression, and “same bones, different skin”
+
+**Status:** CANON CONTINUITY / PROVISIONAL SCENE FORM
+
+**Decision:** Janus subtly suppresses or degrades the obscure 2026 novel's digital discoverability/provenance, which is what makes Moth investigate it. She seeks an independently accessioned print copy because the digital record is suspect. The archive is banal and nobody guards the book. The recovered text does not literally name Pieter, Koen, Renske or the current cast and does not reproduce their lives exactly. Outside the fixed exact opening lines, use **same bones, different skin**.
+
+**Reason:** A guarded relic advertises significance and creates an unnecessary conspiracy question. Exact names or transcript-level correspondence would collapse too much ontological ambiguity. Subtle suppression creates a natural Streisand effect and makes physical provenance matter without mystifying paper.
+
+**Consequences:** Pieter and Moth can read side by side, initially debunking the match and then using random/adversarial sampling to see whether the pattern disappears. Allow plenty of misses. Preserve dry absurd-horror as methodological skepticism gives way to unease.
+
+### 2026-08-10 — Book I must carry emotional consequence across its time jumps
+
+**Status:** PROVISIONAL — HIGH-PRIORITY REVISION TARGET
+
+**Decision:** Treat Book I's lack of a continuous emotional story as a clear revision problem. Strengthen continuity by making each movement inherit unresolved emotional consequences from the previous movement rather than inventing a new central wound. Introduce Samira and Tariq materially earlier so they become part of the reader's assumed continuing cast before Amsterdam.
+
+**Reason:** Book I currently has strong emotional islands while its conceptual causality is more continuous than its relational causality. Tariq's death will land harder if the reader has already projected him into the future rather than recognizing him as a late victim.
+
+**Consequences:** At each movement boundary ask what is no longer emotionally possible because of what just happened. Give Tariq independent work, humour, relationships and unfinished future without death flags. Samira should become a continuing emotional/viewpoint presence earlier. Tariq remains the sole actual Amsterdam death.
+
+### 2026-08-10 — Conceptual landings must be dramatized
+
+**Status:** CANON CRAFT POLICY
+
+**Decision:** For every important change in the characters' model, especially in Book III, require a visible conceptual landing: what they believed before, what happened, what changed, and why the next action follows. Major understanding should usually be forced by something the characters attempted, observed, failed at, or suffered—not by Pieter and Moth talking themselves into the conclusion.
+
+**Reason:** The Book III prototype contains propositions the author already understands from planning discussions but a first-time human reader can easily miss. Presence in prose is not equivalent to reader comprehension.
+
+**Consequences:** The prophecy-to-experiment transition must explicitly dramatize that a represented future can enter a causal chain because people act around it before the characters test whether future representations can alter outcomes. Maintain a conceptual-landings map during Book III outlining.
+
+### 2026-08-10 — Model-mediated society becomes a strong future-world direction
+
+**Status:** PROVISIONAL — STRONG WORLD DESIGN
+
+**Decision:** Later society increasingly depends on high-fidelity executable models and AI-generated artifacts with causal provenance back to human intent. Across professions, humans shift from directly producing outputs toward shaping, constraining, auditing and changing the environments that generate them.
+
+**Reason:** This creates a more developed and distinctive future than generic ubiquitous AI and naturally reinforces the trilogy's interest in models, provenance, emergence and feedback.
+
+**Consequences:** Software work can expose intent → design → requirements → features → implementation → tests and support “software archaeology.” Medicine can use individual-body models to stress-test treatments and plausibly keep old Pieter active. Similar transformations can appear in science, law, architecture, policy and education. Show the change through ordinary work, rapid tool regeneration and occasional AI–human misunderstandings rather than exposition.
+
+### 2026-08-10 — Archetypes remain diagnostic only
+
+**Status:** CANON CRAFT POLICY
+
+**Decision:** Use archetypal readings only as retrospective diagnostics. Do not design, revise or strengthen characters to fit named archetypes.
+
+**Reason:** Existing archetypal resonances are useful because they emerged from repeated character function. Turning them into a revision programme would make the architecture visible and risk reducing characters to roles.
+
+**Consequences:** If a character becomes too completely legible as one archetype, treat that as a warning to recover human irregularity. Do not add Hermes traits to Elias, Ariadne traits to Renske, Fool traits to Koen, etc. merely because a reader can see those patterns.
+
 ### 2026-08-09 — Finish the author trilogy read before Book II v7
 
 **Decision:** Continue reading the existing trilogy before producing the next Book II revision. Record structural, continuity, viewpoint, genre, and epistemic problems as active revision input without patching the compressed prototype during the read.

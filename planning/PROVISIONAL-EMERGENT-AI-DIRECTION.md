@@ -1,5 +1,8 @@
 # Provisional direction — emergent AI at human timescale
 
+> **Supersession note — 10 August 2026:** `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is the current allocation authority. Preserve the material below as quarry, but agency-at-scale now belongs primarily to Book II and Book III should use prophecy / performative futures as its central new investigation.
+
+
 **Status: PROVISIONAL BOOK II / III DIRECTION — EXPLORE IN PROSE, DO NOT TREAT AS SOLVED ONTOLOGY**
 
 This note records a direction worth trying in the short prose versions of Books II and III. It is **not** a new layer of architecture and should not generate additional machinery. Test it by writing scenes. Keep it only if it strengthens the books' existing philosophical questions and horror.

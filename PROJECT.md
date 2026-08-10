@@ -108,6 +108,10 @@ The form should seek **consequential participation without sovereignty**: affect
 
 See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
+### 10 August 2026 dramatic allocation refinement
+
+The philosophical pressure above remains useful, but the current **dramatic** allocation is cleaner: Book II must earn agency-at-scale strongly enough that Book III does not need to teach it again. Book III's new central problem is **how can the impossible 2026 artifact exist, and if it is prophecy, can the disturbing future it implies be changed?** See `planning/TRILOGY-RESTRUCTURE-2026-08-10.md`.
+
 ## Authorial prohibition — responsibility
 
 Do not state or explain as the trilogy's conclusion that every act has consequences, that inaction is itself consequential, or that responsibility therefore cannot be escaped. Characters may explicitly debate the trolley-like structure when the story earns it, especially around Ananke. No narrator, privileged character, author, or afterword gets to provide the correct answer.
@@ -136,9 +140,9 @@ The trilogy's horror progression is:
 
 The new entities arise first through useful systems—care, climate response, logistics, democratic mediation, shared memory, and crisis prevention. Their early purposes are continuity, legibility, coordination, and reduced fragmentation. These are humane aims, which is why the danger cannot be solved by exposing an evil controller.
 
-Pieter first notices agency without an agent in modern mediated systems. His search then returns slower historical structures such as religion, gods, science, states, markets, languages, and institutions. Their resemblance remains suggestive rather than proof that they share one ontology.
+Book II should make agency without an agent directly legible inside modern mediated systems and then test slower historical structures such as religions, states, markets, languages, institutions, and communities with intergenerational memory. Their resemblance remains suggestive rather than proof that they share one ontology.
 
-Book II contains the shadow of this horror inside a fair-play conspiracy mystery. Book III removes the apparent future director and lets the dread mature.
+Book II therefore earns the agency-at-scale language inside a fair-play conspiracy mystery. Book III inherits that understanding and lets the dread mature through the impossible-artifact / prophecy problem and years of apparently futile attempts to alter the future.
 
 ## Metafictional purpose
 

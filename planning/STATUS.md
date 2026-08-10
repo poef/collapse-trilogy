@@ -1,3 +1,38 @@
+## 2026-08-10 — Author-read structural reset
+
+The author read has produced a larger restructuring than a Book II v7 patch. `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` is now the current planning authority for the next outline pass.
+
+### Current structural direction
+
+- **Book I:** preserve the long-life / emergence architecture but strengthen emotional continuity across movement boundaries. Introduce Samira and Tariq materially earlier so Amsterdam takes a continuing person rather than a late victim. Tariq remains the sole actual Amsterdam death.
+- **Book II:** start earlier and inhabit a long Janus history; Moth remains a major viewpoint. Move the principal investigation of distributed memory and agency-at-scale here. Amsterdam becomes the most painful climax of an existing struggle. Gdańsk remains a genuine victory plus epistemic defeat. Book II still needs a separate human rupture with Tariq-level emotional force. End on the banal archival recovery of the digitally suppressed 2026 *Collapse*.
+- **Book III:** inherit emergence and agency-at-scale rather than reteaching them. Use one primary problem: how can the impossible artifact exist, and if it is prophecy, can its disturbing future be changed? Assemble a small persistent younger interdisciplinary fellowship. Allow a decade or more for interventions to apparently work and later converge or fail.
+
+### Current craft policies
+
+- each book must provide the concepts the next book needs to **show its problem and earn its climax**;
+- major conceptual changes require scene-level landings, not merely explanatory sentences;
+- important Book III understanding should usually arise from attempts, results, fieldwork, artifacts, failures and consequences rather than Pieter/Moth dialogue;
+- archetypal analysis is diagnostic only; do not design characters toward archetypes;
+- progressive viewpoint decentralisation tracks Pieter's aging; more viewpoints must not create a sprawling cast.
+
+### Current Book III human frame
+
+Pieter and Moth give a small fellowship the recovered text with the brief **“Find a way this can exist.”** Prefer established younger characters where plausible. Do not kill fellowship members to manufacture stakes. Their continued life is the intimate human frame while the scale expands.
+
+### Future-world direction
+
+Later society increasingly runs through executable models and generated artifacts with causal provenance back to human intent. Humans work on the environments that build software, treatments, policies and other outputs. Add software archaeology, rapid generated research tools, model-mediated medicine, and occasional AI–human misunderstanding as lived world texture.
+
+### Most urgent next work
+
+1. Finish this repository synchronization and use `structure/REVISED-TRILOGY-OUTLINE.md` as the compact current cross-book outline.
+2. Build the full character-name / age / reuse audit; resolve the duplicate Noor in the Book III prototype.
+3. Map Book I's movement-boundary emotional continuity and decide how early Samira/Tariq should enter.
+4. Design the expanded Book II chronology, Moth/Janus history, agency-at-scale scenes, and the missing human rupture before producing another prose prototype.
+5. Build the Book III fellowship from plausible continuing characters and create the conceptual-landings map before detailed scene work.
+6. Treat compressed Book II/III prototypes as quarry and test evidence, not structures to patch linearly.
+
 ## 2026-08-09 — Post-cold-read synthesis and Book II author-read checkpoint
 
 The author's own sequential read is now the active review pass. Do **not** build Book II v7 until the current trilogy read is complete; record problems and likely repairs without patching the compressed prototypes unless a defect blocks later reading.
@@ -98,7 +133,10 @@ The deeper question is **Which properties of individual human existence must rem
 
 The older incomplete-mutual-understanding / convergence formulation remains an important Book I mechanism and subtheme but is no longer the trilogy-level philosophical spine. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
 
-## Current structural spine
+## Superseded 9 August structural spine — retained for provenance
+
+> **Superseded where it conflicts with `planning/TRILOGY-RESTRUCTURE-2026-08-10.md`.** The 10 August reset moves agency-at-scale into Book II, starts Book II earlier, and refocuses Book III on the impossible artifact / prophecy problem.
+
 
 ### Book I — Emergence
 
@@ -183,7 +221,7 @@ The trilogy also now has an explicit reread ambition: Book II should provide eno
 - Pieter closes the put-warrant position before 9/11;
 - the dot-com crash ends early-Web optimism but is not itself a world ending;
 - 9/11 is the second world ending and may become Movement II’s immediate-documentary final scene;
-- Amsterdam Centraal now serves as the immediate forensic problem that earns Janus as the leading 2048 explanation; older Janus history may predate it, but the earlier “years of active Janus investigation before Amsterdam” requirement is superseded;
+- **SUPERSEDED 2026-08-10:** Amsterdam remains a decisive forensic problem, but the long-Janus-history requirement is restored and strengthened; Book II should inhabit years of struggle before Amsterdam rather than treating the station as the origin of the active problem;
 - Renske's anger is relational and practical, rooted in a shared future changed without discussion;
 - the real multi-tenant/proprietary-module transition is dramatically stronger than the licence-server invention;
 - closing chimes, character idiolect, and confrontation shape are too uniform;

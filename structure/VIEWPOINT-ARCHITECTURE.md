@@ -149,3 +149,33 @@ The reader constructing the implied entity is stronger and more frightening than
 ### End-state contraction
 
 Near the end of Book III, viewpoint may contract back toward Pieter. This must not read as restoration of protagonist sovereignty. The previous widening should have established that history, interpretation, and other lives exceed him. The final close viewpoint means only: **this is the part he can still choose and be answerable for.**
+
+## 10 August 2026 — age, time and fellowship refinement
+
+The progressive decentralisation rule is now tied more explicitly to Pieter's aging and to the longer calendar spans under consideration.
+
+> **Book I teaches the reader to love Pieter.**  
+> **Book II teaches the reader that the story belongs to other people too.**  
+> **Book III teaches the reader that the world will continue without him.**
+
+### Book I
+
+Remain strongly Pieter-centred, but begin transferring emotional ownership before Amsterdam. Samira and Tariq should enter early enough to become continuing people rather than late functional roles. A late Samira viewpoint can therefore feel like inheritance rather than interruption.
+
+### Book II
+
+Use substantially more viewpoint chapters over the longer Janus history. Moth owns her own life and investigation; Pieter may be absent for long stretches. Selected younger or Janus-aligned human viewpoints can carry consequences, policy fights, experiments and relationships that Pieter cannot contain.
+
+The goal is **more viewpoint ownership, not a larger procedural cast**.
+
+### Book III
+
+Use a small intimate fellowship as the main human carrier of the expanding investigation. Reuse younger established characters where plausible. Distribute expertise and discovery across them so Pieter and Moth do not become universal experts.
+
+The fellowship should persist for years and accumulate shared history. Important realizations can belong to different members, and substantial late sections may proceed without Pieter.
+
+Do not kill fellowship members to manufacture stakes. Their continued presence makes the eventual Pieter-focused ending more emotional because the reader has people who will go on living after his part is complete.
+
+### Generational effect
+
+Avoid filling the fellowship with Pieter's age peers. Pieter should increasingly be visibly old among people who inherited systems his generation built. The younger characters may experience Recall, generated software and model-mediated institutions as ordinary reality while Pieter remembers when they were choices.

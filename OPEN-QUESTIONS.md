@@ -869,3 +869,64 @@ Do not settle these before the hostile review unless the review itself requires 
 - Which currently mysterious question actually has an ordinary causal/provenance answer and therefore must be paid off?
 - Does the bicycle-bell/private-detail anomaly remain harder than Pieter's eventual theory rather than becoming comfortable evidence for it?
 - Where can an experiment simply fail to teach anything?
+
+## Author-read restructure questions — 10 August 2026
+
+### Book I emotional continuity and seeding
+
+- At each movement boundary, what has become emotionally unavailable to Pieter because of what happened before?
+- Which existing relationships and consequences can carry the emotional story without manufacturing a thesis-shaped central wound?
+- How early must Samira appear for Amsterdam to feel like continuation rather than viewpoint transfer?
+- How early must Tariq appear, and which independent work / relationship / unfinished-future beats make the reader classify him as continuing cast without death flags?
+- Does Book I need to seed any additional younger future character, or can Book II introduce everyone the later fellowship still needs?
+
+### Book II long span and emotional rupture
+
+- What is the exact Book II calendar span, and which years deserve sustained inhabitation rather than retrospective summary?
+- What did Pieter, Moth and others already believe Janus was before Amsterdam?
+- Which victories or containment attempts let the reader experience Janus as an old problem rather than a newly discovered one?
+- Which concrete historical / distributed-memory cases best make agency-at-scale visible without overclaiming ontology?
+- What factual historical replay data and visualization design make the game-engine sequence convincing while keeping compression/model-artifact objections alive?
+- What Book II human rupture can equal or exceed Amsterdam's emotional force without simply repeating another beloved-character death?
+- Which relationship or character has earned a narrative promise strong enough that betrayal, departure, transformation, moral injury or another loss would genuinely violate reader expectation?
+
+### Book II archive / recovered text
+
+- What exact digital suppression pattern makes Moth notice *Collapse* without already knowing why it matters?
+- Which banal archive and accession path best preserve physical provenance without creating a guarded-relic trope?
+- Which mismatches in the recovered book are strong enough to preserve “same bones, different skin” while preventing transcript-level certainty?
+- How many hostile/random passage tests should Pieter and Moth perform before the scene becomes uncanny rather than repetitive?
+
+### Book III fellowship
+
+- Which established younger characters plausibly belong in the fellowship by profession, biography and relationship—not convenience?
+- Which one or two competencies genuinely require new characters?
+- What are the fellowship members' independent lives and stakes across a decade or more?
+- Which recurring joke, habit, disagreement or ritual lets the reader feel years accumulating without domestic subplot bloat?
+- Which Book III events should occur entirely outside Pieter's viewpoint?
+
+### Book III prophecy and conceptual landings
+
+- Which concrete prophecy/forecast case best dramatizes **representation → reaction/commitment → action → changed future** before any experiment follows?
+- At what exact moment does someone say, in substance, **“this looks like prophecy”**?
+- What result first earns the reframing **“maybe the book did not only predict the future; maybe it helped produce it”**?
+- Which early experiments resolve mundanely as lobbying, self-fulfilment, institutional commitment or cultural persistence?
+- Which interventions can genuinely appear to work for years before related structures return by another route?
+- What genuine counterexamples prevent the attractor from becoming determinism?
+- What anomalous residue, if any, remains after ordinary causal mechanisms have been seriously exhausted?
+
+### Pieter's late life
+
+- How long does Book III run, and how old is Pieter at the final intervention?
+- What ordinary advances in medicine keep him active without turning longevity into a subplot?
+- What good years, pleasures, losses and ordinary changes make the ending feel like closure of a full life rather than only plot resolution?
+- Does Pieter leave Recall after releasing the book, and if so what exactly does he surrender and retain?
+- If he joins Mara in Spain, how much life after significance belongs on the page before the trilogy ends?
+
+### Future-world models
+
+- Which professions deserve on-page examples of humans shaping artifact-generating environments rather than making outputs directly?
+- What exactly counts as “software archaeology” in Janus/Threadkeeper work?
+- How much causal provenance does mature generated software preserve, and how can that provenance itself be manipulated or lost?
+- How detailed can individual-body medical models plausibly become by the 2050s/60s without turning the future into handwaving?
+- Which AI–human misunderstanding scenes can show the new workflow while remaining funny because the human request was underspecified rather than because the AI is incompetent?

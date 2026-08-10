@@ -24,7 +24,7 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 | semantic participation | intent, recognition, repetition, and commitment aligning people and events around a noospheric form | author model / later theory | historical–2048 | CANON MODEL |
 | dark magic | deliberate foreclosure of possible meanings, identities, and futures | later theory | various | CANON MODEL |
 | Babel form | recurrent pattern of universal language, collective ascent, and protective fragmentation | P / author model | all eras | PROVISIONAL |
-| attractor | broad noospheric form shared by many possible physical futures | scientific / later theory | Book III | CANON MODEL |
+| attractor | broad form toward which many different implementations or historical routes appear to converge; noospheric interpretation remains optional | scientific / later theory | Books II–III | CANON MODEL |
 | crystallized past | the irreversible sequence of physical survivors after alternatives collapse | scientific / narrator | Book III | CANON MODEL |
 | noospheric wizard | person who understands how meaning, participation, and commitment bias collapse | private / late | Book III | PROVISIONAL TERM |
 
@@ -32,7 +32,10 @@ Do not create future terminology merely to decorate the setting. Add terms only 
 
 | social prosthesis | planning term for the music device as an aid to timely social access that does not itself create intimacy | planning / researchers? | late era | PROVISIONAL |
 
-| emergent intelligence | higher-order agent constituted through many human and AI-mediated processes without a single controlling mind | planning / later theory | Book III | CANON CONCEPT |
+| emergent intelligence | higher-order agent constituted through many human and AI-mediated processes without a single controlling mind | planning / later theory | Books II–III | CANON CONCEPT |
 | democratic substrate | planning term for continuous issue-specific mandates, delegation, and AI-mediated policy synthesis | planning / public term TBD | late era | PROVISIONAL |
 | agency without an agent | observable strategic direction without an identifiable complete author or controller | Pieter / investigation | Books II–III | PROVISIONAL TERM |
 | glider | Game of Life pattern that travels while its component cells appear and disappear in place; early image for emergence | university scene / planning | Book I | PROVISIONAL MOTIF |
+
+| software archaeology | reconstruction of why an older or provenance-poor generated software system contains particular decisions when its causal intent/design chain is damaged or missing | engineers / researchers | 2040s–2060s+ | PROVISIONAL TERM |
+| model-mediated society | planning term for a future in which humans increasingly shape, audit and change executable models / generation environments rather than directly producing every artifact | planning | 2040s–2060s+ | PROVISIONAL |

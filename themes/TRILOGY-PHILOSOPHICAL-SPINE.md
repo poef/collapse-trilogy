@@ -147,3 +147,19 @@ This progression also carries the second reading of **“because of me.”** Pie
 Book III then removes the comfort of the final Book II boundary. If the completed future sender cannot account for the evidence, the question moves from **which actor?** toward whether apparent agency belongs to attractors, reachable possibility, noospheric structure, or another category still unavailable to the characters.
 
 This structural ladder supports, rather than replaces, the philosophical scale of **responsibility → agency → causal freedom**.
+
+## 10 August 2026 — dramatic allocation refinement
+
+The philosophical scale above remains useful, but the current outline now separates **philosophical pressure** from **which book must do the explanatory work**.
+
+Craft policy:
+
+> **Each book must provide the concepts the next book needs in order to show its central problem and earn its climax.**
+
+Accordingly:
+
+- Book I should make emergence and distributed consequence experientially available;
+- Book II should make agency-at-scale and distributed memory experientially available;
+- Book III should inherit both and focus its new dramatic problem on the impossible artifact, apparent prophecy, performative futures and whether sustained intervention can alter the disturbing future.
+
+Book III may still pressure the older causal-freedom question, but it should do so through the prophecy/future-change story rather than through a second independent lecture or investigation into higher-order agency.
