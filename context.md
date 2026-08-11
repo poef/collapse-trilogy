@@ -10,15 +10,17 @@ Read in this order:
 2. `CANON.md`
 3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
 4. `planning/LARGE-LIFE-FAST-BOOK-COMPRESSION-TEST-2026-08-11.md`
-5. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-6. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`
-7. `planning/CLAUDE-LARGE-LIFE-FAST-BOOK-REVIEW-2026-08-11.md`
-8. `planning/STATUS.md`
-9. `themes/THEMES.md`
-10. `themes/PREMATURE-CRYSTALLIZATION.md`
-11. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
-12. `PROJECT.md`
-13. `WORKFLOW.md`
+5. `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`
+6. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+7. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`
+8. `planning/CLAUDE-LARGE-LIFE-FAST-BOOK-REVIEW-2026-08-11.md`
+9. `planning/STATUS.md`
+10. `themes/THEMES.md`
+11. `themes/PREMATURE-CRYSTALLIZATION.md`
+12. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
+13. `PROJECT.md`
+14. `WORKFLOW.md`
+
 
 ## Central concern
 
@@ -55,7 +57,9 @@ Existing manuscript prose, scenes and prototypes are sacrificial quarry.
 
 Recall is now a major lived movement, not background technology. Seed it through Pieter's music/context experiments, then let Renske, Leila, Samira, Noor and Tariq materially change what it becomes. Show it saving or substantially improving named people's lives.
 
-Tariq dies later in a mature-infrastructure event after enough independent life that the death takes a person rather than a mechanism. Exact event/location remain open; Amsterdam Centraal is quarry rather than fixed current authority. His death creates a real fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from grief and causal explanation.
+**Current Samira/Recall density result:** Samira should first enter during early controlled Recall research with Tariq already part of her life. Early Recall is session-bound and improves through repeated visits before limited home use. Interleave ordinary Samira/Tariq scenes so her life does not become a demonstration of the technology. Pieter's important home visit comes only after Recall has genuinely entered her home/life.
+
+Tariq dies later only after enough independent life that the death takes a person rather than a mechanism. His profession is currently open again; railway/manual-fallback material is provisional quarry until his sibling life is solid. Exact event/location remain open; Amsterdam Centraal is quarry rather than fixed current authority. His death creates a real fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from grief and causal explanation.
 
 ## Late story
 
@@ -80,6 +84,6 @@ Operational magic, objective noosphere, emergent Humanity/gods, Babel as solutio
 
 ## Next work when resumed
 
-Use Samira and Tariq as the next emotional stress test and discover density experimentally rather than deciding it in advance. First make Tariq real as Samira's brother without using his death, infrastructure/fallback symbolism, JASON or Pieter's investigation. In parallel, build materially different Pieter–Samira relationship histories and test their later emotional consequences.
+Resume from `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`. The next experiment is the early Samira/Recall period in compressed prose: multiple controlled visits, incremental improvement/failure, transition to limited home use, and ordinary-life interruptions. Then reconnect it to the promising Pieter/Samira friendship sequence and observe where more room is actually needed.
 
-Do not yet resolve the first ordinary JASON conflict unless the character/work chronology demands it. The archival-preservation/creator-rights route remains promising but undecided. Use the *Hunt for Red October* influence only for research propulsion and contested interpretation, not to make the whole novel Clancy-dense or Pieter uniquely right.
+Do not yet resolve Tariq's profession/death mechanism or the first ordinary JASON conflict. Railway/manual-fallback material and the archival-preservation/creator-rights route remain provisional/undecided. Use the *Hunt for Red October* influence only for research propulsion and contested interpretation, not to make the whole novel Clancy-dense or Pieter uniquely right.

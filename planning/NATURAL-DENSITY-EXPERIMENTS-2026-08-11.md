@@ -161,3 +161,12 @@ A favourable review is evidence about what the reviewer noticed, not proof that 
 The compressed version has survived its first structural stress test, but **compression has not beaten the roomy alternative**. The external review did not receive an equally developed roomy version and therefore cannot support that comparison.
 
 The current task is to use Samira and Tariq—the pre-existing emotional stress test of the novel—to discover how much narrative room the book actually needs.
+
+
+## Late 11 August — first prose-density result
+
+A compressed prose pass through Samira/Tariq/Pieter produced a concrete result: the **friendship can plausibly survive a dense early period followed by large gaps, but early Recall cannot yet be compressed to a single introduction plus home troubleshooting**.
+
+The early Samira/Recall period currently wants a denser island containing repeated controlled research visits, incremental gains/failures, and an earned transition to limited home use. Interleave ordinary Samira/Tariq life so Samira never becomes merely evidence for Recall's success.
+
+This is the first positive evidence for **variable density**, not proof that variable density is the global answer. See `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.

@@ -153,13 +153,16 @@ Do not make Leila both the person who teaches Pieter every ethical constraint an
 
 ### Minimum on-page history currently required
 
-1. **professional/technical encounter:** Samira matters because of the work, and Pieter risks seeing her as evidence;
-2. **Recall success in her actual life:** she is active, funny, difficult, ambitious or otherwise specifically herself while Recall helps;
-3. **a later encounter not primarily about validating Recall:** Pieter learns/cares about something in Samira's life that has no need to prove his invention worthwhile;
-4. **evidence of mutual familiarity/affection before Tariq dies;**
-5. **post-Tariq interaction in which Samira can reject Pieter's transformation of grief into explanation.**
+1. **Samira enters early Recall in her own story:** she arrives at controlled research sessions with an already-existing life and relationship with Tariq; Pieter is not yet the person who reveals her to the reader.
+2. **incremental Recall period:** repeated visits show temporary benefit, failure, iteration and Samira's active judgment; early Recall is session-bound.
+3. **earned transition to limited home use:** Recall must become part of Samira's actual environment before Pieter visits her there.
+4. **Pieter home visit / wrong problem:** he assumes an unresolved gap needs reconstruction; Samira does not. Pieter is the visitor in Samira and Tariq's established space.
+5. **sharp conflict that survives:** Pieter makes a Recall problem worse; Samira is genuinely angry; they continue working without treating disagreement as relational rupture and eventually discover they enjoy talking beyond the work.
+6. **friendship escapes Recall:** unnecessary shared time and at least one personal conversation make clear that Samira chooses Pieter for reasons independent of the technology.
+7. **later reunion after a large gap:** intermittent contact is enough; an ordinary opportunity to meet restores their rhythm without a formal catch-up.
+8. **post-Tariq interaction in which Samira can reject Pieter's transformation of grief into explanation.**
 
-The exact number of scenes is not fixed, but the shift from 1 to 3 **must not be summary-only**.
+The exact number of scenes is not fixed. The first prose test suggests **one dense Recall/friendship period followed by large gaps** is more plausible than either full roominess or maximal compression for this relationship.
 
 ### Productive gaps
 
@@ -185,8 +188,11 @@ This is currently the most likely place where “large life, fast book” could 
 
 - siblings;
 - Tariq is older;
-- he has independent infrastructure competence and practical concerns;
-- he sees Recall genuinely improve Samira's life;
+- sibling mischief is central to their relationship: teasing, provocation, fake positions, retaliation and shorthand built across years;
+- Tariq notices Samira's needs but refuses to treat her as delicate or lesser; he helps without turning help into her identity;
+- an old younger-sibling accommodation pattern may exist beneath the affection: Samira is often assumed to be the flexible one until accumulated small costs eventually require explicit pushback;
+- he sees Recall genuinely improve Samira's life and can welcome losing some accidental role as her external continuity anchor;
+- Tariq's profession is **not yet fixed**; railway/manual-fallback material is provisional quarry until his life exists independently of the death mechanism;
 - his later death must arise from his own work/obligation/judgment;
 - Pieter does not know him well.
 
@@ -196,9 +202,10 @@ The **reader** needs more Tariq than Pieter does.
 
 At least:
 
-1. one Samira/Tariq scene or substantial shared sequence before Tariq becomes thematically associated with manual fallback;
-2. one later contact showing Tariq's own work/life and how he relates to Samira as an adult, not only as protector;
-3. enough unfinished future around him that death removes a life rather than closes an argument.
+1. early Recall-period contact in which Tariq is already simply Samira's brother and helps her navigate continuity without delicacy;
+2. one or more ordinary Samira/Tariq scenes with no infrastructure/death function (a competitive generated couch-game night is a strong current candidate);
+3. a later beat showing the sibling relationship has aged and been renegotiated rather than frozen in youthful teasing;
+4. enough unfinished future around him that death removes a life and an evolving relationship rather than closes an argument.
 
 These scenes do not need Pieter present.
 
@@ -206,7 +213,7 @@ These scenes do not need Pieter present.
 
 - exact early sibling history;
 - Tariq's partner/family/friends;
-- railway versus broader infrastructure profession;
+- profession/life outside Samira remains open; railway/infrastructure is only one quarry candidate;
 - death mechanism/date.
 
 ### Compression danger

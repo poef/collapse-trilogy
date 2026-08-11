@@ -1062,3 +1062,14 @@ The current five objections are a useful inventory of moral pressure, not a requ
 **YES — promising interpretation, not canon mechanism.**
 
 Selection bias across a huge population of imagined futures can make one later text appear uncannily predictive. Preserve this as an author-side ordinary explanation; do not explain it merely to secure plausibility. See `planning/PREDICTIVE-BOOK-SELECTION-BIAS-OPTION-2026-08-11.md`.
+
+
+## Samira / Recall density questions — late 11 August 2026
+
+- How many controlled Recall visits are needed before the move to limited home use feels earned?
+- Which small improvements/failures should be shown so Recall changes Samira's life incrementally rather than by montage or proclamation?
+- Where should the ordinary generated-game night fall relative to the first home-use period?
+- What is the exact practical reason Pieter later visits Samira's home, while preserving the “unknown is not automatically a problem” disagreement?
+- Which details of Pieter/Samira encounters 2–4 survive once the early Recall progression is expanded?
+- What is Tariq's actual profession/life once developed independently of the death mechanism? Railway infrastructure remains quarry, not a decision.
+- At what later point does the younger-sibling accommodation pattern between Samira and Tariq become emotionally explicit, and what specific accumulated costs trigger the renegotiation?

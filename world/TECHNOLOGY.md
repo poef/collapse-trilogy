@@ -344,3 +344,18 @@ This supports a core future-world tension:
 > **local causal legibility, global emergent opacity**
 
 A person may be able to trace why a particular clause, route, treatment, software feature or policy exists while nobody can identify a single decision that produced the behavior of the whole.
+
+
+## Generated games as protocols — 11 August 2026
+
+**Status:** PROVISIONAL — STRONG ORDINARY-FUTURE DIRECTION
+
+As implementation and content generation become cheap, games need not remain fixed software products. A plausible long arc is:
+
+> fixed game product → generated game instance → shareable game protocol / recipe
+
+A group can describe the kind of game it wants and have an AI instantiate it immediately. Players may combine controllers with voice instructions that modify obstacles, conditions or mechanics within agreed rules. Good generated rulesets can be saved, forked and shared; some may become cultural hits without a conventional developer or publisher deliberately creating the final implementation.
+
+For competitive social play, preserve a common legible reality. AI may respond richly to explicit player conduct/instructions, but invisible personalized difficulty or secret rule changes can undermine the pleasure of knowing who actually outplayed, sabotaged or betrayed whom.
+
+Use this worldbuilding incidentally. A current Samira/Tariq scene candidate is a four-player generated couch game with short rounds, shared course-building and abundant sabotage, socially descended from the grammar of games such as *Worms* or *Ultimate Chicken Horse*. The scene is about siblings/friends first; do not cash the collaboratively-built environment in as an explicit metaphor for the novel.

@@ -1118,3 +1118,21 @@ No manuscript prose was changed.
 - Updated workflow/context/status/relationship map/open questions/decisions accordingly.
 
 No manuscript prose was changed.
+
+
+## 2026-08-11 — late Samira / Recall notebook checkpoint
+
+### Added
+
+- `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`: consolidated tonight's Samira/Tariq/Pieter discoveries, early Recall density findings, generated-game worldbuilding, Pieter autobiographical quarry, and restart point.
+- `test/samira-recall-compressed-prose-probe-2026-08-11.md`: preserved the useful compressed prose pass as diagnostic quarry, explicitly marked incomplete because it skips repeated Recall visits/home-use transition.
+- `world/TECHNOLOGY.md`: provisional generated-games-as-protocols direction.
+
+### Changed
+
+- `characters/CAST.md`: Tariq is now defined first as Samira's older brother; railway/manual-fallback biography demoted to provisional quarry.
+- `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`: expanded Samira/Recall/Pieter progression and sibling-aging requirements.
+- `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`: recorded first prose evidence for a denser early Recall island inside a potentially variable-density novel.
+- `planning/STATUS.md`, `context.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, and `project-index.json`: refreshed restart state.
+
+No manuscript prose was promoted or changed. The compressed prose generated in discussion remains experiment/quarry; the repository preserves the conclusions it earned.

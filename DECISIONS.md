@@ -1606,3 +1606,20 @@ Use models such as Claude for targeted adversarial readings and blind comparison
 **Decision type: INTERPRETIVE OPTION — promising, not canon**
 
 A later *Collapse* that appears frighteningly predictive may be compatible with ordinary selection bias across a very large population of books and imagined futures. This preserves non-magical ambiguity and does not restore the superseded recovered-2026-book causal bootstrap.
+
+
+## 2026-08-11 — Samira / Recall density and relationship checkpoint
+
+**Status:** CURRENT WORKING STORY/CRAFT DECISIONS; exact scenes and mechanics remain provisional.
+
+**Decision:** Introduce Samira on page during early controlled Recall research with Tariq already part of her life. Early Recall is unfinished and session-bound; show repeated visits and incremental gains/failures before limited home use. Pieter's important home visit must occur only after home use has been introduced and earned.
+
+**Decision:** Interleave Recall-development scenes with ordinary Samira life. A generated competitive couch-game night with Tariq/friends is a strong candidate ordinary-life scene, but it is not Samira's introduction and must remain worthwhile without its worldbuilding function.
+
+**Decision:** Define Tariq first through the sibling relationship: mischievous, unsentimental help, refusal to treat Samira as delicate, an inherited older-sibling blind spot around Samira being the flexible/accommodating one, and a relationship that changes across decades. Demote railway/manual-fallback profession material to provisional quarry until Tariq works as a person even if he never dies.
+
+**Decision:** The strongest current Pieter/Samira density shape is one naturally dense early period created by Recall work, followed by sparse contact and easy reunions. Their friendship grows through explicit correction, sharp disagreement that does not imply rupture, unnecessary shared time, play/complicity, and personal conversations outside Recall. Pieter's unusual understanding of Samira means learning not to substitute his model for her, not achieving perfect insight.
+
+**Craft finding:** the first compressed prose pass supports variable density: the relationship can survive large jumps, while early Recall improvement needs more lived intermediate steps.
+
+See `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.

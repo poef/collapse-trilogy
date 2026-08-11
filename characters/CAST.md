@@ -107,19 +107,28 @@ Do not make her secretly responsible for convergence or merely the voice of the 
 
 ## Connected user and rights designer — **Samira Ochoa** [PROVISIONAL]
 
-Current diagnostic biography:
+Current human/story core:
 
-- Leila's daughter, born provisionally in 2013;
-- can retain facts, people, procedures, and feeling while days do not reliably become episodes she can later inhabit;
-- adopts Recall because it lets her keep a promise to Noor without pretending to restore biological memory;
-- develops a career finding people whom universal civic systems quietly exclude;
-- uses shared memory in love and household life, then negotiates its limits during separation;
-- develops the right to opacity after discovering that Recall can construct a synthetic autobiographical memory;
-- survives Tariq's later death and refuses to let his death be reduced to whatever causal theory Pieter most needs; exact event/location remain open.
+- lives with a continuity/memory impairment that does not erase facts, people, procedures or feeling but can make episodes and context difficult to carry forward; exact diagnosis/specification remains open;
+- enters on page during early controlled Recall research with an already-existing life and Tariq already established as her older brother;
+- early Recall is session-bound and improves through repeated visits before limited home use;
+- is intelligent, funny, autonomous and capable of leaving uncertainty unresolved rather than treating every unknown as a problem;
+- autonomy is costly but not a performance requirement: accepting help, delegating, depending on others or refusing reconstruction can all be choices that remain hers;
+- develops a real friendship with Pieter during one dense early period, then remains in intermittent contact across large gaps; Pieter's unusual understanding of her is corrigible rather than complete;
+- later survives Tariq's death and refuses to let his life become whatever causal theory Pieter most needs.
 
-Samira must want, protect, repair, and refuse things not arranged as evidence for either side. Preserve her humour, professional ambition, love, family, irritation, and independent work. She is a constitutional dissident within connection, not a convert to Pieter's position.
+Strong inherited candidates that must still re-earn inclusion:
 
-**Status update — overruled as current character route:** do not assign Samira the old clean “trusted person aligns with Janus” function. The stronger current plan lets Tariq's death fracture the cast through incompatible grief, responsibility and evidence. Samira may accept some JANUS evidence and reject other implications, but her conclusions must arise from her own life with Recall, opacity, Noor and Tariq rather than from a required defection beat.
+- later right-to-opacity work and resistance to synthetic authoritative autobiography;
+- a career identifying people excluded by universal civic systems;
+- Noor as close friend/partner/former partner/chosen family;
+- the green notebook and related opacity material.
+
+**Not current requirements:** Leila being Samira's mother, a 2013 birth year, the exact old medical specification, or the old clean “trusted person aligns with Janus” function.
+
+Samira must want, protect, repair, enjoy and refuse things that are not arranged as evidence for Recall or either side of the later systemic argument. Preserve ordinary life, humour, love, irritation, ambition, family and wasted time.
+
+**11 August 2026 density result:** alternate Recall-development scenes with ordinary Samira life. The early Recall period now appears to want a denser island: repeated controlled visits, small gains/failures, and an earned move to home use before Pieter's important home visit.
 
 ## Neural researcher and chosen family — **Noor** [PROVISIONAL]
 
@@ -133,19 +142,20 @@ Current diagnostic biography:
 
 Her age, family, work trajectory, and exact relationship chronology require review against Movement IV.
 
-## Railway maintenance engineer — **Tariq Ochoa** [NEW PROVISIONAL]
+## Samira's older brother — **Tariq Ochoa** [PROVISIONAL]
 
-Samira's older brother in the current continuous-story rebuild.
+Current human core:
 
-Current story contact:
+- funny, mischievous, competent and deliberately irritating to Samira in a way that treats her as a full sibling rather than someone delicate;
+- helps with continuity gaps when useful, without turning himself into her caretaker or making assistance solemn;
+- has decades of sibling shorthand, fake argumentative positions, practical jokes and retaliatory escalation;
+- can still share an inherited older-brother blind spot: Samira may become the family member expected to accommodate because she historically can, until accumulated small concessions finally hurt enough to require explicit renegotiation;
+- sees Recall genuinely improve Samira's life and can welcome losing some accidental role as her external continuity anchor;
+- the relationship itself ages: teasing changes form, adult disagreements acquire real stakes, gaps are allowed, and both must revise old models of the other.
 
-- works inside physical railway infrastructure and uses ordinary mediation without deep cognitive integration;
-- preserves paper maps, manual routes, old radios, a hardwired telephone, and an east service refuge because modelled completeness repeatedly fails at the edge;
-- is funny, competent, irritating, and interested in practical maintenance rather than ideological refusal;
-- forces connected participants to restore premises their shared layer has omitted;
-- later dies in a mature-infrastructure event after acting physically because of the specific work, obligations and judgement he has acquired; exact place/mechanism remain open.
+**Profession/status correction — 11 August 2026:** railway maintenance, manual maps/keys/radios and related infrastructure material are now **provisional quarry, not Tariq's defining current biography**. Do not return to his death mechanism or profession until he works as Samira's brother even in a version where he never dies.
 
-High risk: Tariq may still feel designed backward from his death. The current story keeps the death because it gives the later fracture irreversible human weight, but the mechanism must be derived from Tariq's actual profession, responsibility and choices. The surrounding system should genuinely save others; his death must not prove “manual fallback good” or make him a martyr for the correct thesis.
+The current story still expects Tariq to die later because the death gives the later fracture irreversible human weight. The death must eventually arise from the actual profession, obligations and judgement of the person developed here. Pieter should know Tariq only lightly; the reader and Samira know him much better.
 
 
 ## Ensemble rule — facets, variability, and off-page life

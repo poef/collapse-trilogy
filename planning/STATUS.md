@@ -75,13 +75,14 @@ The next development step is **not** to choose roomy versus compressed by argume
 
 Priority order:
 
-1. Treat Samira and Tariq as the deliberate emotional stress test of the book.
-2. Develop Tariq first as Samira's brother while temporarily banning his death, infrastructure failure, manual-fallback symbolism, JASON and Pieter's investigation from the exercise.
-3. Build incompatible Pieter–Samira relationship histories (roomy / compressed / variable-density) and test the same later post-Tariq moment against them.
-4. Test the final publication objections as distributed lived reactions, not automatically a five-person council scene.
-5. Continue the JASON investigation design using research-as-action craft, while guarding against Pieter becoming the uniquely correct analyst.
-6. Resolve Pieter's first ordinary JASON conflict only when character/work chronology supports it; the archival-preservation/creator-rights route remains promising, not decided.
-7. Natural book boundaries remain deferred.
+1. Continue the Samira/Tariq emotional stress test from `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.
+2. Build the **early Samira / Recall progression in compressed prose**: repeated controlled visits, incremental gains/failures, and an earned move to limited home use.
+3. Interleave ordinary Samira/Tariq life (the generated couch-game scene is a strong candidate) so Samira is never merely evidence for Recall.
+4. Reconnect that denser island to the promising Pieter/Samira sequence: wrong-problem home visit → sharp conflict that survives → unnecessary time/trivial conspiracy → unresolved personal conversation → sparse later reunion.
+5. Keep Tariq's profession/death mechanism banned until his sibling life works independently; railway/manual-fallback material is provisional quarry.
+6. Test the final publication objections as distributed lived reactions, not automatically a five-person council scene.
+7. Return to JASON investigation design only after this human/Recall island is strong enough; the archival-preservation route remains promising, not decided.
+8. Natural book boundaries remain deferred.
 
 ## 11 August 2026 — large life, fast book compression test
 
@@ -108,3 +109,11 @@ The useful findings are:
 The working development method is now **natural-density experimentation** rather than a commitment to compression. See `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.
 
 The current authoring-process insight is also important: AI makes branching and counterfactual drafting cheap enough that old advice built around expensive alternate drafts may no longer be optimal. Human attention and judgment are now the scarce resource. Generate alternatives only when comparison can answer a consequential craft question.
+
+## 11 August 2026 late checkpoint — Samira / Recall prose experiment
+
+The first actual compressed-prose relationship pass clarified the natural-density question. Pieter/Samira can plausibly form a friendship during one dense early period and then survive large gaps, but **early Recall needs more page-time than the compressed sketch gave it**. Samira should first enter during controlled research with Tariq; Recall remains session-bound for multiple visits, improves in small steps, and only later becomes available for limited home use. Pieter's important home visit must come after that transition.
+
+Alternate Recall-development scenes with ordinary Samira life so she does not become the technology's proof object. Tariq is now defined first by the lived sibling relationship (mischief, lack of delicacy, old younger-sibling accommodation patterns and later renegotiation); his railway/manual-fallback profession material has been demoted to provisional quarry.
+
+See `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md` for the restart point.
