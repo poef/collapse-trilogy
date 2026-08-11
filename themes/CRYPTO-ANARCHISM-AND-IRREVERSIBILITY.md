@@ -1,6 +1,8 @@
 # Crypto-Anarchism, PGP, and Irreversible Publication
 
-**Status:** Provisional historical and thematic thread  
+**Status: QUARRY / PROVISIONAL HISTORICAL THREAD — 11 August 2026**  
+
+The historical material remains useful, especially HIP/PGP and irreversible publication. The three-book mapping, noospheric interpretation, autonomous production entity and spell-like final design below are superseded architecture and must not be treated as current requirements.
 **Scope:** Hacker-adjacent background, not a cryptocurrency subplot
 
 ## Core decision

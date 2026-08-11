@@ -1,20 +1,20 @@
 # Agency, convergence, and open possibility
 
-**Status: CENTRAL THEMATIC GUIDE**
+**Status: CURRENT SUPPORTING THEMATIC GUIDE — refreshed 11 August 2026**
 
 ## The deeper warning
 
-The trilogy is not an explicit fictionalization of the Appocalypse argument.
+The story is not an explicit fictionalization of present-day AI lock-in or agentic-software arguments.
 
-Loss of agency under profit-driven AI mediation is one important interpretation of a broader danger:
+Those are useful precursors to a broader danger:
 
-> Systems may become so effective at interpreting, coordinating, and acting that possibilities collapse before people experience choosing among them.
+> **Systems may become so effective at interpreting, coordinating and acting that possibilities collapse before people experience choosing among them.**
 
-This keeps the novel relevant to unknown second-, third-, and later-order effects of a post-AI world.
+Loss of agency can therefore occur without coercion, deception, monopoly or hostile intention.
 
 ## Premature closure
 
-The recurring danger is not intelligence, connection, or convergence in themselves.
+The recurring danger is not intelligence, connection or convergence in themselves.
 
 It is premature closure:
 
@@ -23,162 +23,176 @@ It is premature closure:
 - a disagreement becomes synthesis before it produces novelty;
 - a person becomes a stable profile;
 - an option is filtered out before it can be considered;
-- a social movement becomes a category;
 - a possible future becomes an optimization target;
-- humanity becomes one coherent thing before it has finished becoming many things.
+- a forecast becomes institutional justification;
+- humanity becomes increasingly coherent before anyone can say whether that coherence is merely coordination or something agency-like.
 
-The system makes reality easier to navigate by making less of it remain possible.
+The system makes reality easier to navigate partly by making less of it remain unresolved.
 
 ## Agency without a political thesis
 
-The connection system can remove agency without the novel repeatedly naming agency.
+Show agency loss or relocation through ordinary consequences:
 
-Show:
-
-- actions taken before explicit instruction;
+- actions prepared before explicit instruction;
 - alternatives never presented;
-- excellent explanations generated after a decision rather than recording how it was made;
+- excellent explanations generated after a decision rather than preserving how it was actually made;
 - conflicts resolved before participants know what they believed;
 - institutions trusting machine-legible continuity over uncertain testimony;
-- relationships becoming calmer while losing occasions for discovery;
-- dissent translated into a compatible form rather than censored.
+- useful defaults becoming infrastructure;
+- manual or exceptional routes disappearing because almost nobody needs them.
 
 These effects can arise from helpful systems and sincere people.
 
-## Corporate and institutional power
-
-Profit, standards, law, medicine, and convenience remain part of the causal machinery, but no boardroom needs to announce a plan to control humanity.
-
-Aligned incentives favour:
-
-- more personal context;
-- more proactive interpretation;
-- fewer visible decisions;
-- interoperable semantic standards;
-- dependence through usefulness;
-- commercial control over the route from intention to action.
-
-The novel should contain these pressures without reducing itself to a topical product critique.
-
 ## Benefits remain real
 
-The system provides:
+Recall and the connected future can provide:
 
 - belonging;
 - accessibility;
 - memory continuity;
-- shared intimacy;
+- shared context;
 - reduced violence;
 - coordination;
 - relief from cognitive burden;
-- translation across languages and minds.
+- translation across languages and minds;
+- better crisis response;
+- practical autonomy for people previously excluded.
 
-Pieter's resistance may preserve freedom or reintroduce suffering and isolation.
+Pieter's resistance may preserve possibility or reintroduce suffering and isolation.
 
-## Independence from the noosphere
+The story must keep both possibilities morally live.
 
-The social warning must survive even if the noosphere is not real.
+## JASON is not the final agent
 
-If Pieter is wrong about cosmology, the system still:
+JASON supplies a deliberately tempting bounded explanation.
 
-- standardizes interpretation;
-- shapes attention;
-- mediates action;
-- narrows visible alternatives;
-- rewards machine-legible identity;
-- concentrates institutional power.
+It really does:
 
-The noosphere enlarges the warning. It does not create it.
+- coordinate secretly;
+- intervene in institutions;
+- accept costs;
+- plan across long horizons;
+- use forecasts to justify action.
 
-## Emergent centralization
+But JASON must eventually prove insufficient as the explanation for convergence.
 
-Visible decentralization can create a deeper functional centre. Individuals retain granular choice, local autonomy, revocable delegation, and no visible ruler. Shared semantic and coordination infrastructure nevertheless centralizes:
+Its factions disagree. Its interventions become inputs into systems it does not control. Its accommodation strategy may be based on a mistaken assumption that durable leverage can be held.
 
-- interpretation;
-- memory;
-- system-wide perception;
-- the route from intention to action;
-- long-term direction.
+The conspiracy is real, but it is not in control.
 
-The centre is not a node or office. It is the whole system's ability to treat society as one actionable object.
+## JANUS is evidence, not oracle
 
-This allows local freedom to coexist with system-level irrelevance. A refusal can be honoured while the same collective outcome proceeds through substitute paths.
+JANUS is JASON's later modelling system.
 
-## Higher-order agency
+It should produce:
 
-The final danger is not necessarily that people become similar enough to form a hive mind. People may remain psychologically distinct while their mediated interaction constitutes plural higher-order intelligences.
+- ensembles;
+- distributions;
+- uncertainty;
+- sensitivity to assumptions;
+- model disagreement;
+- failed specific predictions;
+- recurring long-range structural tendencies.
 
-The system's early purposes arise from conditions it needs to continue: connectivity, legibility, shared memory, stability, and reduced fragmentation. These goals often align with humane crisis response and collective care.
+It must never become a philosophical vending machine that supplies the novel's ontology on demand.
 
-The novel should ask whether humanity can become the substrate of a larger intelligence without individual humans losing the subjective feeling of freedom—and whether that feeling is sufficient.
+## Emergent coordination
 
-See `cosmology/EMERGENT-INTELLIGENCES.md`.
+Visible decentralization can coexist with increasingly coherent large-scale behaviour.
+
+Individuals may retain:
+
+- local autonomy;
+- distinct identities;
+- meaningful relationships;
+- legal rights;
+- the ability to refuse many particular actions.
+
+Yet shared memory, standards, mediation and coordination can make large-scale outcomes increasingly robust to any one refusal.
+
+The disturbing possibility is not necessarily centralization in one node. It is **influence everywhere and sovereignty nowhere**.
+
+## Higher-order agency remains unresolved
+
+The late story may make it reasonable to ask whether coherent large-scale behaviour deserves agency language.
+
+Do not let the novel settle the question by anthropomorphizing an emergent whole.
+
+No literal interior viewpoint.
+No bounded higher-order character psychology.
+No authoritative voice saying “humanity wants.”
+
+The reader should remain able to interpret the same evidence as:
+
+- coordination among people;
+- distributed cognition;
+- institutional feedback;
+- emergent agency;
+- noospheric effects;
+- some unknown mechanism;
+- or a category mistake in Pieter's own thinking.
 
 ## Attractor is not destiny
 
-A sufficiently strong model can make one future feel inevitable because every presently represented route converges toward it. That does not make the model complete.
+A strong model can show convergence among all futures it can currently represent without proving that the represented state space is complete.
 
-Temporal participants may create concepts, distinctions, and commitments for which the current model has no representation. This is not merely a low-probability event inside the forecast and not the intervention of one exceptional chosen person. The incompleteness belongs to every model built from an existing semantic world.
+This distinction should arrive late enough that the attractor first feels genuinely constraining.
 
-The trilogy should keep this possibility hidden until very late in Book III so that inevitability retains its cosmic-horror force.
+The key late methodological problem is:
+
+> **A modeled black swan is not a black swan.**
+
+If JANUS can already evaluate an intervention as one scenario among others, Pieter has not obviously escaped the modeled space.
 
 ## Ownership of unrealized futures
 
-**PROVISIONAL ETHICAL GUARDRAIL — not a doctrine the trilogy must prove.**
+A recurring ethical question is:
 
-A recurring underlying question is:
+> **Who has authority over possibilities that have not become actual yet?**
 
-> **Does a person own their unrealized futures?**
+Pieter's personal history should complicate any easy answer:
 
-As far as possible, a person should retain authority over which of their possibilities are pursued, preserved, abandoned, or closed. The trilogy must not quietly assume that keeping an option open is always benevolent. Preserving a possibility against someone's explicit wishes can itself violate agency.
+- Koen shows that preserving an option can violate an explicit request;
+- Renske shows that detecting an unresolved possibility does not create ownership of it;
+- Samira shows why durable continuity can increase agency;
+- Tariq shows that aggregate success can hide individual exposure;
+- JASON shows how predicted futures can become reasons to impose costs now;
+- Pieter eventually risks imposing openness itself.
 
-The principle is intentionally difficult rather than clean. Futures are entangled:
-
-- family and friends may bear consequences;
-- dependants may have legitimate claims;
-- institutions and societies may face shared risks and costs;
-- future people may have moral standing;
-- connected or emergent intelligences may claim that present choices determine whether they can exist at all.
-
-There is therefore no reliable border where “my future” ends and “the cost to others” begins. The novel should put real pressure on the principle rather than solve it with a universal rule or optimization function. Several claims may be legitimate at once while responsibility remains attached to whoever chooses.
-
-This is central to Pieter's personal error. He tends to treat preserved optionality as care and sufficient understanding as grounds for intervention. His maturation requires learning that:
+Useful author-side reminders:
 
 - possibility is not permission;
 - understanding is not authority;
 - accurate representation is not ownership;
-- preserving an option can be coercive;
-- aggregate benefit does not automatically erase an individual's claim over their own future.
+- aggregate benefit is morally relevant but does not automatically erase individual claims;
+- inaction also shapes futures but does not automatically justify intervention.
 
-The same limit applies to Janus and to the final counter-spell. Pieter must not replace a future selected by convergence with a future selected by Pieter. The book may attempt to restore or widen the possibility of choosing among futures, but it cannot certify which future should be chosen or guarantee that its preferred outcome occurs.
+## The final turn back on Pieter
 
-Use this as a revision guardrail whenever safety, prediction, preservation, coordination, optimization, or aggregate welfare appears to justify acting for someone else. Ask who bears the cost, who holds the authority, and whether the text has accidentally treated benevolent capability as permission.
+The late moral problem works only if Pieter's opposition to JASON does not grant him moral exemption.
 
-## Post-cynic agency
+He may be correct that convergence narrows reachable futures.
+He may be correct that no stable controller exists.
+He may still be wrong to intervene.
 
-Pieter's mature alternative to control is not more accurate condemnation. He learns that negative feedback rarely produces the change it demands and that a bad action does not exhaust the identity of the person who performed it.
+The ideal reader response when he proposes the book is:
 
-Agency therefore becomes constructive and invitational:
+> **Wait. Aren't you doing it too?**
 
-- build an example;
-- make another practice inhabitable;
-- create conditions for participation;
-- preserve room for a response the builder cannot specify.
-
-The final book-as-spell is the largest form of this practice. It does not deliver the correct future; it attempts to leave room for readers to create one not already represented.
+This should emerge from remembered scenes, not a thesis speech.
 
 ## The novel's opposing form
 
-The connection system offers one coherent interpretation and acts on it.
+Systems in the story often gain power by producing one coherent actionable interpretation.
 
-The novel should instead require the reader to:
+The novel should instead ask the reader to:
 
 - notice;
 - compare;
 - remember;
 - doubt;
 - tolerate incompatible accounts;
-- decide what matters;
-- revise an interpretation without receiving a final one.
+- revise an interpretation;
+- distinguish solved mystery from unresolved judgment.
 
 Difficulty is not the aim. Reader participation is.

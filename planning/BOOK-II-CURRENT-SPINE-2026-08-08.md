@@ -7,7 +7,7 @@
 
 > **Status update — 10 Aug 2026:** historical/quarry sequence map. It is no longer authority after the continuous-story reset; do not patch it forward as Book II structure. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 
-**Status: CURRENT PREFERRED BOOK II SPINE — PROVISIONAL IN SCENE EXECUTION**
+**Status: SUPERSEDED / HISTORICAL QUARRY**
 
 This document supersedes earlier Book II sequencing where it conflicts. The compressed prototypes remain experiments, not pacing templates. See `planning/BOOK-II-PROTOTYPE-RESULTS-2026-08-08.md`.
 

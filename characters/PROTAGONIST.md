@@ -1,6 +1,8 @@
 # Pieter Vos
 
-**Status: PARTLY CANON**
+**Status: MIXED CURRENT CHARACTER MATERIAL / HISTORICAL QUARRY — 11 August 2026**
+
+`CANON.md`, `characters/CHARACTER-LIVES.md` and the current character-pressure outline override this older synthesis. Biographical traits may remain useful, but old Book I/II/III roles, Janus ancestry, fixed 2048 endpoint, trickster/hero requirements and retrospective-narrator architecture are not automatically current.
 
 ## Fixed frame
 

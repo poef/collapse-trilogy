@@ -1,5 +1,9 @@
 # Motifs and recurring images
 
+**Status: MIXED CURRENT MOTIF BANK / QUARRY — 11 August 2026**
+
+Wall/boundary, crystallization, signal/static, hands, crowds and irreversibility remain especially compatible with the current story. Ananke, fixed Babel, wizard-trilogy, absent-creator and old book-as-spell manifestations are quarry unless re-earned.
+
 Use motifs sparingly. Their recurrence should change meaning rather than merely announce theme.
 
 ## Wall / boundary / crossing

@@ -1,9 +1,10 @@
 # The three wizard reveals
 
-**Status: PROVISIONAL HIDDEN STRUCTURE**
+**Status: QUARRY / OPTIONAL MOTIF — 11 August 2026**
 
-The word **wizard** should appear naturally in all three books without announcing a formal
-motif.
+The former three-wizard / three-book rhyme is superseded. Individual uses of “wizard” may survive when natural to Pieter’s life, but do not construct scenes or book divisions to complete the motif.
+
+The historical version below assumed that **wizard** would recur across three books. That recurrence is no longer required.
 
 ## Book I — wizard by title
 

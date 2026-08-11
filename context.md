@@ -1,6 +1,6 @@
 # Collapse project context
 
-## Current checkpoint — 10 August 2026
+## Current checkpoint — 11 August 2026
 
 The repository is in a **continuous-story rebuild**. Older trilogy/book architecture is quarry unless explicitly re-promoted.
 
@@ -10,15 +10,23 @@ Read in this order:
 2. `CANON.md`
 3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
 4. `planning/STATUS.md`
-5. `themes/PREMATURE-CRYSTALLIZATION.md`
-6. `PROJECT.md`
-7. `WORKFLOW.md`
+5. `themes/THEMES.md`
+6. `themes/PREMATURE-CRYSTALLIZATION.md`
+7. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
+8. `PROJECT.md`
+9. `WORKFLOW.md`
 
 ## Central concern
 
 Useful representations can become causal before the people, meanings, relationships, cultures or futures represented have finished becoming. AI intensifies this because it can make incomplete meaning clear and actionable unusually quickly. The technology must remain genuinely useful; the book is not arguing for vagueness, misunderstanding or rejection of AI.
 
 The current long-range story also tests convergence: successful coordination may narrow reachable futures without a stable controller.
+
+## Current scale progression
+
+Treat the philosophical scale as a spiral, not a fixed trilogy ladder: embodied experience → relationship → community → organization → social infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
+
+The theme should remain legible to casual readers through repeated concrete versions of “prediction/interpretation is becoming permission.” The intended late recognition is: **“Wait. Aren't you doing it too?”**
 
 ## Current form
 

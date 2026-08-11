@@ -1,3 +1,7 @@
+# Decisions
+
+**Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
+
 ### 2026-08-10 — Each book must earn the next book's problem and climax
 
 **Status:** CANON CRAFT POLICY
@@ -1555,3 +1559,19 @@ See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 
 **Decision:** Use recontextualization selectively: some scenes, lines, objects and choices should gain layers later, but ordinary life must remain ordinary often enough to avoid puzzle-box reading. For load-bearing scenes, use the diagnostic: if another cast member could replace the character without materially changing the scene, the scene may still be architecture wearing a person's face.
 
+
+## 2026-08-11 — Theme map and scale progression refreshed
+
+**Status:** CURRENT THEMATIC / CRAFT DECISION.
+
+**Decision:** Keep premature semantic / ontological collapse as the main theme and make it legible through concrete character consequences before terminology. Treat responsibility, agency and freedom as overlapping philosophical pressures rather than fixed book assignments.
+
+**Decision:** Use the current scale progression as a spiral: embodied experience → relationship → community → organization → social infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
+
+**Decision:** Preserve the desired late reader recognition that Pieter may repeat the same capability→authority mistake he has criticized: **“Wait. Aren't you doing it too?”** Do not explain this as a thesis if the story can make the reader feel it.
+
+**Decision:** Keep belonging active in the late story so the convergent future remains inhabited by people Pieter loves. Tariq's death must complicate aggregate reasoning without reducing the book to “systems optimize for the majority and kill exceptions.”
+
+**Decision:** Downgrade fixed messiah/sacrifice, three-wizard, crypto three-book escalation, Ananke, Babel-as-solution and proven book-as-spell manifestations to quarry unless the lived story independently earns them.
+
+See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.

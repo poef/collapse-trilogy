@@ -1,208 +1,266 @@
 # Themes
 
-## Current trilogy philosophical spine
+**Status: CURRENT THEMATIC MAP — 11 August 2026**
 
-The trilogy now scales one problem outward across three books:
+This file is the current overview of the story's thematic architecture after the continuous-story reset and character-pressure pass. It supersedes any older theme map that allocates themes to fixed Books I/II/III.
 
-- **Book I:** **Who is responsible when nobody chose the outcome?**
-- **Book II:** **Who is acting when no individual contains the agency?**
-- **Book III:** **What is freedom worth when the systems that shape history no longer need to take it away?**
+Current structural authority remains:
 
-The deeper question is:
+- `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
+- `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
+- `CANON.md`
 
-> **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
+## Main theme — premature ontological collapse
 
-In particular, preserve the possibility that genuine agency requires **the capacity to affect the whole rather than merely be accommodated by it**.
+The governing concern is:
 
-This is the current provisional trilogy-level philosophical spine. The themes below remain active ways of dramatizing it, not competing replacements for it. See `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`.
+> **Useful representations can become causal before the people, meanings, relationships, cultures or futures represented have finished becoming.**
 
-## Belonging and separateness
+The danger does not begin with deception or hostile AI. It becomes most interesting when the representation is accurate, helpful and persuasive.
 
-The protagonist wants to solve the pain of not being understood or included. His solution may make deep mutual perception possible while changing the meaning of privacy, solitude, misinterpretation, and individual identity.
+A model, interpretation, memory, forecast or social category can move through a sequence like this:
 
-Key tension:
+1. it notices something real;
+2. it makes that thing legible;
+3. legibility makes action easier;
+4. action changes the environment around the representation;
+5. the represented possibility becomes more likely because people now act as though it is settled;
+6. alternatives that were never disproved become harder to reach or even imagine.
 
-> Is friction between minds a defect, or one of the conditions that lets separate people exist?
+The story should make this pattern emotionally legible long before a reader could name it.
 
-## Worlds are sustained by belief
+For a casual reader, acceptable paraphrases include:
 
-The Berlin Wall is concrete, armed, administrative, and lethal. Yet its reality collapses when shared expectations change faster than institutions can restore them.
+- systems becoming too certain;
+- models deciding for people;
+- prediction quietly becoming permission;
+- deciding too early what somebody or something is;
+- helpful systems making alternatives disappear.
 
-The same pattern may recur in:
+The ideal late-reader reaction to Pieter's planned publication is:
 
-- law;
-- money;
-- startups;
-- identity;
-- networks;
-- AI authority;
-- physical crystallization.
-
-Avoid reducing this to “reality is whatever people believe.” Belief acts through bodies, systems, incentives, information, and constrained possibility.
-
-## Liberation and exclusion
-
-Every tool that opens a boundary creates a new outside.
-
-The protagonist’s work may liberate billions while making a large minority unable to participate in the dominant form of life.
-
-## Responsibility under incomprehensible consequences
-
-How responsible is someone for an outcome that was neither intended nor realistically predictable?
-
-Complicate this by giving the protagonist a lifetime habit of treating warnings, rules, and boundaries as negotiable.
-
-## Hero and trickster
-
-The hero returns with a boon that restores or renews a community.
-
-The trickster steals, crosses, translates, exposes, and transforms. The gift may make restoration impossible.
-
-The protagonist can be heroic in action and trickster-like in structural role.
-
-## Explanation and wonder
-
-Science is not the enemy of mysticism. It is one incomplete language for what was encountered.
-
-The rational account should answer:
-
-- what constraints apply;
-- what mechanism might transmit effects;
-- how observation can be tested;
-- why failures occur.
-
-It should not fully answer:
-
-- whether a distributed pattern is conscious;
-- what moral authority it possesses;
-- whether human interpretations create or merely perceive it;
-- whether time, story, and identity are fundamental.
-
-## Comfort and control
-
-The 2048 world should be attractive. Critique becomes meaningful only when participation solves real problems and improves real lives.
-
-## History as crystallization
-
-Historical events are not backdrop. They are examples of possibilities becoming irreversible through crowds, institutions, symbols, and decisions.
-
-## The book as intervention
-
-A story may be a noospheric structure capable of reproducing itself through readers.
-
-This theme should remain optional until the metafictional mechanism is chosen.
-
-## Belonging without complete understanding
-
-The protagonist’s project asks whether social suffering can be solved by making people more mutually legible.
-
-The counter-question is whether some remainder must resist translation for separate persons, cultures, and futures to continue existing.
-
-Neither side is morally safe:
-
-- distance produces loneliness, exclusion, cruelty, and preventable conflict;
-- perfect mediation may produce convergence, absorption, and loss of surprise;
-- restoring difference may also restore misunderstanding and collective failure.
-
-## Authorship and consent
-
-The protagonist tries to preserve the right to remain partly unknowable by using unsuspecting readers as components in a noospheric intervention.
-
-The contradiction should remain active rather than excused by necessity.
-
-## Belonging, mediation, and the human remainder
-
-The central social question is not whether connection is good or bad. It is whether a
-mediated society can make people mutually intelligible without making all meaningful
-experience pass through the same conceptual machinery.
-
-AI becomes dangerous not by replacing human thought outright, but by becoming the medium
-through which thought becomes socially legible.
-
-The “soul” of humanity can be treated as the capacity to generate something that cannot
-yet be translated by the individual, the culture, or the system around it.
-
-See `themes/BELONGING-AND-MEDIATION.md`.
-
-## Premature crystallization
-
-Clarity is not always neutral. An interpretation can arrive so early and so convincingly
-that an unfinished thought never develops its stranger alternatives.
-
-This danger should remain distinct from censorship or uniform opinion. It is the loss of
-possibility through successful assistance.
+> **Wait. Aren't you doing it too?**
 
 See `themes/PREMATURE-CRYSTALLIZATION.md`.
 
-## Memory, intimacy, and the right to revise oneself
+## The danger must remain concrete
 
-Perfect memory creates truth and continuity, but also removes forgetting as a social and
-psychological resource.
+The theme should not depend on a reader understanding philosophy.
+
+Repeated lived forms currently include:
+
+- **Koen:** preserving an option is not automatically respecting the person who asked you to stop;
+- **Renske:** noticing a real unresolved possibility does not give Pieter authority over what it means;
+- **Recall:** inference, memory and context can help people enormously while still requiring correction, revocation and opacity;
+- **Samira / Noor:** continuity can be liberating without becoming total ownership of a person's past or future;
+- **Tariq:** a system that works well for almost everyone still distributes real costs onto particular bodies;
+- **JASON:** forecasts of possible futures become reasons to reorganize the present;
+- **JANUS:** high-quality prediction can make convergence look like destiny without proving that the represented future is exhaustive;
+- **Pieter's final intervention:** seeing premature closure does not automatically give Pieter sovereignty over humanity's unrealized futures.
+
+The danger must never collapse into “technology bad,” “conspiracy bad,” or “automation bad.”
+
+## Scale progression — a spiral, not a trilogy ladder
+
+The current story expands one underlying problem through larger scales and then returns it to individual moral choice:
+
+1. **Embodied experience** — music helps Pieter notice states he cannot otherwise access in time.
+2. **Relationship** — Pieter mistakes useful perception for authority over Renske's unresolved meaning.
+3. **Community** — hacker scenes, friendship and belonging show why openness and coordination are desirable.
+4. **Organization** — companies and institutions turn choices, ownership and standards into durable structures.
+5. **Social infrastructure** — Recall makes context and coordination widely useful while creating new dependencies and closure risks.
+6. **Hidden institution** — JASON deliberately intervenes in systems across long horizons.
+7. **History** — forecasts and Berlin expose changes in which futures appear reachable.
+8. **Civilization** — JANUS shows increasing coordination without a stable controller.
+9. **Ontological possibility** — the problem becomes not which future wins, but which futures remain possible at all.
+10. **Return to a person** — Pieter must decide whether his understanding gives him the right to intervene; the Smoking Man ends as one reader among others.
+
+This is intentionally not a one-way escalation. The large-scale problem should repeatedly acquire meaning from earlier intimate scenes.
+
+A useful hidden rhyme is:
+
+> Renske owns her unresolved maybes. Does Pieter own humanity's?
+
+## Belonging and separateness
+
+Pieter repeatedly finds belonging through inspectable systems, shared work, temporary communities and later mediated context.
+
+Connection is a real good. The story must preserve:
+
+- friendship;
+- accessibility;
+- memory continuity;
+- reduced misunderstanding;
+- competent coordination;
+- civic usefulness;
+- intimacy made possible by mediation.
+
+But belonging becomes dangerous when the conditions that make people mutually legible also make every meaningful difference pass through one interpretive machinery.
+
+The late story must continue showing Pieter's actual belonging to Renske, Koen, Eva, Leila, Samira, Noor and others. Otherwise the final civilizational problem becomes abstract.
+
+See `themes/BELONGING-AND-MEDIATION.md` and `themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md`.
+
+## Consent, authority and ownership of unfinished futures
+
+A recurring ethical pressure is:
+
+> **Capability, knowledge and prediction do not automatically create permission.**
+
+This appears when:
+
+- Koen asks Pieter to stop rather than make the risky thing safer;
+- Renske refuses Pieter's authority over her ambiguity;
+- Recall distinguishes inference from authored memory;
+- JASON accepts costs for people who never delegated the decision;
+- the Smoking Man weighs aggregate consequences against unidentified individuals;
+- Pieter finally considers imposing open possibility on people who did not ask for it.
+
+The story should not replace this with a universal rule. Futures are entangled, dependants have claims, inaction has consequences, and aggregate benefit can be morally relevant without erasing individual loss.
+
+## Responsibility without sovereignty
+
+Tariq's death is the current strongest human carrier of this theme.
+
+The system may work. Many people may survive because it works. JASON's intervention may even reduce aggregate harm. Tariq is still dead.
+
+No clean accounting should convert either fact into the whole truth.
+
+The Smoking Man and Pieter eventually face structurally related problems: both consider interventions whose future losers cannot be fully identified in advance. This rhyme must complicate Pieter without declaring the two men morally equivalent.
+
+See `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+
+## Memory, intimacy, privacy and opacity
+
+Recall must make people more capable, not merely more observed.
+
+The story should preserve the distinction between:
+
+- recorded fact and inferred meaning;
+- context and command;
+- retrieval and intimacy;
+- remembering and being unable to revise oneself;
+- accessibility and compulsory legibility;
+- continuity and total reconstruction.
+
+Opacity is not ignorance for its own sake. It is sometimes the space in which a person can decide what a thought, feeling or past event will become socially.
 
 See `themes/INTIMACY-AND-PRIVACY.md`.
 
-## Phase change
+## Agency without a stable agent
 
-World endings are not simple destruction. A stable pattern loses its ability to reproduce
-itself, and another phase propagates through the same material.
+The mystery initially offers an easy explanation: JASON is coordinating things.
 
-See `themes/PHASE-CHANGE.md`.
+That answer must progressively fail as a complete explanation:
 
-## Understanding as cure and catastrophe
+- JASON is real but factional;
+- JASON influences history but does not control the attractor;
+- JANUS predicts but does not cause it;
+- Recall accelerates coordination but is not the origin;
+- no government, company, AI or person occupies a stable sovereign position;
+- large-scale coherent behaviour nevertheless persists.
 
-The memory layer solves real human problems by making minds more legible.
+The novel may ask whether something agency-like exists at a higher scale. It must not certify that claim by giving an emergent whole an interior voice or bounded character psychology.
 
-The same process can destroy the private interval in which thoughts remain contradictory,
-unfinished, revisable, and capable of becoming genuinely new.
+See `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`.
 
-The trilogy should not decide whether this interval is a defect or a human right.
+## Convergence and possibility
+
+The conflict is not order versus chaos.
+
+A convergent future may be safer, kinder, more competent and more connected. Openness may restore war, error, exclusion and suffering along with novelty.
+
+The late question is therefore not:
+
+> How do we defeat the bad future?
+
+It is closer to:
+
+> **What is lost when a good future becomes the only future the system can still reach?**
+
+And then:
+
+> **Who has authority to reopen alternatives?**
 
 See `themes/CONVERGENCE-AND-POSSIBILITY.md`.
 
-## Babel
+## History as phase change
 
-The curse of fragmentation may also be a protection against total semantic coordination.
+Berlin remains the strongest lived image of a world that looked permanent until the rules stopped reproducing themselves.
 
-The recurring myth gives the trilogy a form older than its technology while remaining
-self-contradictory enough to support multiple readings.
+Historical change matters when it changes the set of plausible futures, not merely the person in charge.
 
-See `cosmology/BABEL.md`.
+1989, the open Internet years and the post-2001 narrowing can rhyme without becoming a deterministic historical theory.
 
-## Wizard
+See `themes/PHASE-CHANGE.md`.
 
-P's progress from MUD wizard to financial “wizard” to noospheric wizard is a concealed
-three-book rhyme.
+## Irreversibility and publication
 
-See `themes/WIZARD-MOTIF.md`.
-## Irreversible publication and absent creators
+Irreversible technical and cultural acts remain a useful historical pattern, especially in hacker culture.
 
-Some technical and cultural systems gain force because publication, replication, or discarded
-keys remove the possibility of recalling them. Crypto-anarchist history provides an early
-non-magical example of this pattern without becoming the subject of the trilogy.
+The current ending does **not** treat Pieter's book as a proven spell. Publication matters because Pieter can arrange release but cannot retain control over interpretation, copying, translation, mutation or use.
 
-P can witness and admire such a move long before he understands its wider consequences. His
-final intervention deliberately repeats the form while preserving the moral ambiguity between
-liberation from authority and escape from accountability.
+Irreversibility therefore remains both liberating and frightening.
 
-See `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md`.
+Older crypto-anarchist/book-as-spell architecture is quarry; see `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md` for recoverable historical material.
 
-## Messiah, sacrifice, and the absent creator
+## Explanation and wonder
 
-P's final arc quietly repeats a culturally ancient form: dangerous knowledge, warning, divided
-companions, irreversible sacrifice, disappearance, a surviving text, and an institution acting in
-the absent founder's name.
+Evidence should become stronger without collapsing ontology.
 
-The pattern must not become a chosen-one story or a one-to-one Christian allegory. Its force lies
-in the uncertainty over whether P is deliberately using a powerful inherited form, being recruited
-by the noosphere into it, or converting guilt into redemption.
+The story may establish:
 
-Sacrifice proves commitment, not correctness.
+- JASON exists;
+- long-range convergence is real enough to demand explanation;
+- JANUS has empirical limits and recurring signals;
+- no stable controller can be found.
 
-See `themes/MESSIAH-AND-SACRIFICE.md`.
+It should not settle:
 
+- whether the coherent whole is an agent;
+- whether noospheric language is literally correct;
+- whether the final publication changes future-space;
+- whether Pieter is right to act.
 
-## Social prosthesis and closeness
+Mystery questions may resolve while ontological and moral questions remain open.
 
-The music device gives Pieter access to social timing without proving that information, fluent response, and intimacy are the same thing. Its genuine success and incompleteness prefigure the larger convergence tragedy.
+## Rereadability
 
-See `themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md`.
+A meaningful subset of scenes should acquire additional interpretation later without invalidating their first-read meaning.
+
+Current strong candidates include:
+
+- “leverage” in the opening;
+- Pieter's early conflicts with JASON;
+- music as a personal aid before Recall exists;
+- Berlin before and after JASON's forecast anomaly is known;
+- Tariq's manual-route concern before the mature infrastructure event;
+- Pieter's habit of preserving options before the final intervention.
+
+Do not turn every ordinary scene into encoded foreshadowing.
+
+## Casual-reader drafting test
+
+For major thematic scenes, ask:
+
+1. Would the scene still hurt or delight if the reader never learned the theme's name?
+2. Is a person losing or gaining something concrete?
+3. Does the useful system genuinely work before its danger becomes visible?
+4. Can the reader feel an option being closed before anyone explains that closure?
+5. Does the scene avoid turning a philosophical problem into a spokesman's speech?
+6. Near the end, is Pieter's own intervention recognizable as morally continuous with problems he criticized earlier?
+
+If the answer to those questions is yes, the theme is reaching readers through story rather than exposition.
+
+## Historical/quarry theme files
+
+The following contain useful material but are **not current structural requirements**:
+
+- `themes/TRILOGY-PHILOSOPHICAL-SPINE.md`
+- `themes/OFFICIAL-TRILOGY-GOAL.md`
+- `themes/MESSIAH-AND-SACRIFICE.md`
+- `themes/WIZARD-MOTIF.md`
+- parts of `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md`
+- older noosphere/Babel/counter-spell material
+
+Recover individual motifs only when the lived story earns them.

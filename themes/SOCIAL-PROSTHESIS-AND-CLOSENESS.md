@@ -1,6 +1,7 @@
 # Social prosthesis and closeness
 
-**Status: CENTRAL CHARACTER AND TECHNOLOGY REFERENCE**
+**Status: CURRENT SUPPORTING CHARACTER/THEME REFERENCE — refreshed 11 August 2026**
+
 
 ## Core distinction
 
@@ -123,7 +124,7 @@ social fluency, and coordinated action are treated as equivalent to closeness an
 
 ## Civilizational inversion
 
-By 2048 the world has adopted an expanded version of Pieter's workaround.
+In the mature Recall-era future, the world has adopted expanded versions of Pieter's workaround.
 
 Most people receive machine-mediated access to timing, intention, context, memory, and likely
 meaning. Humanity increasingly communicates through representations that allow everyone to arrive
@@ -132,8 +133,8 @@ at the socially useful response in time.
 Pieter finally lives in a world adapted to his original need. He is also among the people able to
 see what the adaptation removes.
 
-His opponents have a legitimate argument: he welcomed mediation when it gave him access, then
-called it catastrophe when others built forms of connection he could not fully inhabit.
+Other people have a legitimate argument: he welcomed mediation when it gave him access, then
+becomes alarmed when society builds far larger forms of connection whose consequences he cannot comfortably inhabit.
 
 His answer cannot be that mediated connection is unreal. It must concern the difference between:
 
@@ -152,11 +153,11 @@ His answer cannot be that mediated connection is unreal. It must concern the dif
 
 ## Required scenes
 
-The full trilogy should include:
+The full continuous story should include:
 
 1. an ordinary pre-device scene showing that music already improves Pieter's social timing;
 2. a first successful device-mediated interaction that matters emotionally, not professionally;
 3. a period in which public and measurable social success makes Pieter appear fixed;
 4. an intimate misreading made more confident by the instrument;
 5. a late connected conversation whose perfect interpretation is both beautiful and unsettling;
-6. a Book III recognition that the first device succeeded partly because it did not finish the meaning for him.
+6. a late recognition that the first device succeeded partly because it did not finish the meaning for him.

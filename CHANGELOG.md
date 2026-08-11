@@ -1055,3 +1055,28 @@ Book I manuscript prose remains unchanged.
 
 No manuscript prose was changed.
 
+
+## 2026-08-11 — Theme and scale refresh
+
+### Added
+
+- `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`: verifies that the character-pressure outline still carries premature ontological collapse, supporting themes and the intended scale progression.
+- Explicit casual-reader drafting target: the theme should be felt as useful interpretation/prediction becoming authority before it is named; the desired late recognition is **“Wait. Aren't you doing it too?”**
+
+### Changed
+
+- Rewrote `themes/THEMES.md` as the current theme map rather than a fixed trilogy philosophical spine.
+- Refreshed premature crystallization, agency/convergence, belonging/mediation, convergence/possibility, moral restraint, phase change and philosophical-provenance files to match the continuous-story / character-pressure route.
+- Recast the former responsibility → agency → freedom trilogy ladder as philosophical provenance and overlapping pressures rather than volume architecture.
+- Recorded the current scale progression as a spiral: embodied experience → relationship → community → organization → infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
+- Added a watch item to preserve belonging and active relationships through the late JASON/JANUS material.
+- Marked messiah/sacrifice, three-wizard structure, fixed crypto three-book mapping and old book-as-spell/noosphere manifestations as quarry or optional motifs rather than current requirements.
+- Preserved Tariq's death as an emotional/moral rupture while explicitly guarding against reducing the main theme to “systems optimize for the majority and kill exceptions.”
+
+No manuscript prose was changed.
+
+### Additional consistency cleanup
+
+- Refreshed `ARTISTIC-METHOD-AND-INTERVENTION.md`, `WORKFLOW.md`, and `drafting/WISDOM-OVER-CLEVERNESS.md` so active process guidance no longer points back to fixed Book III / Ananke / book-as-spell architecture.
+- Marked the old timeline, trilogy restructure, Book II spine and book-specific protagonist roles as historical/mixed quarry where appropriate.
+- Added a provenance-log warning to `DECISIONS.md` so older CURRENT/CANON labels cannot silently outrank later reset decisions.

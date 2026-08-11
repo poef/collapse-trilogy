@@ -1,114 +1,139 @@
 # Belonging and mediation
 
-**Status: CENTRAL THEMATIC REFERENCE**
+**Status: CURRENT CENTRAL THEMATIC REFERENCE — refreshed 11 August 2026**
 
 ## Core contradiction
 
-> To be understood is a profound human need. To remain partly untranslatable may be a
-> profound human right.
+> **To be understood is a profound human need. To remain partly untranslatable may be a profound human right.**
 
-The trilogy should not choose between connection and separateness too early. Both carry
-human benefits and human costs.
+The story must not choose between connection and separateness too early. Both carry human benefits and human costs.
 
-## Personal level
+## Pieter's personal level
 
-The protagonist experiences ordinary social life as a delayed translation problem. He
-often understands what happened only after the expected response was due.
+Pieter often experiences social life as a delayed translation problem. He can recognize structure before he knows what a moment means emotionally.
 
-AI is the first kind of intelligence that can meet him without requiring the correct
-vocabulary in advance. He can describe the outline of what he needs and receive concepts,
-terms, analogies, and patterns that let him continue thinking.
+Music becomes an early aid because it helps him notice timing and relational shape while the moment is still alive.
 
-This experience is emotionally important before it becomes technologically important.
+That improvement is real. It can help Pieter:
 
-The personal device can improve access without completing intimacy. It may let Pieter arrive in a
-conversation while the other person is still waiting, but it cannot determine what that person means
-or whether Pieter is willing to take the risk closeness requires.
+- remain present;
+- notice hesitation;
+- ask before explaining;
+- respond before a conversational opening closes;
+- build intimacy that might otherwise remain inaccessible.
 
-The trilogy should distinguish:
+But accurate social information and intimacy are not identical.
 
-- accurate social information;
-- timely and socially successful response;
-- mutual understanding;
-- intimacy freely created across a boundary.
+The device can help Pieter arrive. It cannot decide what another person means or whether they want him to act.
 
-They overlap, but they are not identical.
+## Renske — mediation helps, then overreaches
+
+Renske should experience both sides.
+
+The music/context device makes Pieter easier to be with. Later, its success tempts him to trust the inferred signal over the authority of Renske's own unresolved account.
+
+The important injury is not “technology cannot know her.” It may know something real.
+
+The injury is:
+
+> Pieter mistakes useful perception for permission to complete her meaning.
+
+This is one of the clearest intimate forms of the main theme.
+
+## Recall — connection as genuine liberation
+
+Recall grows from real human needs rather than a civilizational scheme.
+
+It can reduce:
+
+- loneliness;
+- inaccessible communication;
+- avoidable conflict;
+- loss of context;
+- institutional indifference;
+- repeated traumatic retelling;
+- dependence on specialized vocabulary;
+- discontinuity that prevents a person from carrying chosen commitments forward.
+
+Samira's life should make those gains undeniable.
+
+The story should make a reader emotionally protective of Recall before its systemic implications become frightening.
+
+## Mediation does not end interpretation
+
+Humane Recall requires distinctions such as:
+
+- source before summary;
+- recorded versus inferred;
+- deliberate activation;
+- correction;
+- revocation;
+- opacity;
+- the right not to reconstruct what was never recorded.
+
+Samira and Noor should change the system through lived use rather than merely receive it.
+
+The mature design becomes better partly because it refuses to finish every meaning.
 
 ## Social level
 
-The invention promises to let people communicate intentions, needs, and half-formed
-experience before words fail them.
+As mediation becomes ordinary, it changes what people expect from one another.
 
-It can genuinely reduce:
+The world can become more connected without becoming emotionally uniform.
 
-- loneliness;
-- social exclusion;
-- inaccessible communication;
-- needless conflict;
-- institutional indifference;
-- the power of people who control specialized vocabulary.
+Show:
 
-The system should be attractive because it solves real problems.
+- people who love Recall;
+- people who rely on it;
+- people who refuse parts of it;
+- people who use it badly;
+- etiquette around sharing and opacity;
+- new forms of intimacy;
+- new forms of pressure;
+- jokes and boring routines that prove the technology has become ordinary.
 
-## Technological level
+Connection should feel like a civilization people plausibly choose.
 
-As AI becomes the mediator through which people understand themselves and each other, it
-gains a quiet ontological role.
+## Belonging is not only technological
 
-A feeling, intuition, identity, or idea that the system can translate becomes actionable
-and socially legible. What it cannot translate may be ignored, pathologized, or never reach
-the stage of public existence.
+The hacker years matter because Pieter experiences belonging before Recall exists.
 
-The danger is not that AI says “no.” The danger is that it says:
+Crosslink, HIP, companies, friendships and temporary technical communities establish that Pieter's hunger for connection is not a product-market problem. It is part of his life.
 
-> I understand. What you mean is this.
+The late convergence therefore grows from goods he has repeatedly wanted:
 
-And is helpful enough that the offered form replaces the unfinished original.
+- coordination;
+- shared context;
+- competent cooperation;
+- systems that let more people participate.
 
-## “Soul” without mystification
+This prevents the future from becoming an alien dystopia.
 
-The novel may use the language of the human soul, but its working meaning can remain precise:
+## The late risk
 
-> Humanity's ability to generate forms of experience, value, and thought that neither the
-> individual nor the surrounding culture can yet interpret.
+The danger is not that mediated connection is counterfeit.
 
-The soul is not a substance stolen by machines. It is the capacity for an untranslatable
-difference to survive long enough to become something new.
+It is that increasingly successful common mediation may reduce the number of meaningful differences that can remain socially or institutionally unintegrated long enough to generate a different future.
 
-## Cosmological level
+The late story should ask:
 
-Continuous semantic mediation makes humanity increasingly coherent in the noosphere.
-That coherence grants power, perception, and collective action, but also pulls humanity
-toward a far-future attractor.
+> Can people be deeply connected, accurately understood and materially cared for while the civilization around them becomes less capable of becoming something radically different?
 
-A civilization that can translate everything may lose the capacity to crystallize futures
-outside the shared model.
+## Keep the relationships alive late
 
-## Counter-spell
+Belonging must not disappear when the JASON/JANUS plot becomes large.
 
-The novel must create shared emotional form without enforcing shared interpretation.
+Late Pieter should still have actual relationships with Renske, Koen, Eva, Leila, Samira, Noor and others. Their ordinary lives are the evidence that the convergent future contains real goods.
 
-It should be:
-
-- common enough to bind readers;
-- ambiguous enough to resist semantic convergence;
-- emotionally valuable enough to matter;
-- morally compromised because participation is not fully informed.
-
-The counter-spell is not a rejection of understanding. It is an attempt to make room inside
-understanding for what cannot yet be understood.
-
-Pieter's personal history should prefigure this. The music device works because it helps him attend
-without finishing the other person. The mature network becomes dangerous when it treats every
-remaining uncertainty as a failure of representation.
+If they become only argumentative positions, the final moral problem loses force.
 
 ## Guardrails
 
 - Do not romanticize avoidable misunderstanding.
-- Do not imply that loneliness is the price everyone must pay for art or freedom.
-- Do not treat less-social people as purer outsiders.
+- Do not imply loneliness is the price everyone must pay for freedom or art.
 - Do not make connected people shallow or uniform.
-- Do not make AI malicious merely to simplify the conflict.
-- Do not imply that assistive or mediated communication is counterfeit intimacy.
+- Do not make less-mediated people morally purer by default.
+- Do not imply assistive communication is counterfeit intimacy.
 - Do not equate social fluency with closeness or unmediated confusion with authenticity.
-- Preserve benefits that make destroying the system morally unacceptable.
+- Preserve the possibility that mediation can increase autonomy.
+- Preserve some right to opacity without turning opacity into a universal solution.

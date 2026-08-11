@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-10
+Last updated: 2026-08-11
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -25,6 +25,16 @@ This file contains only decisions that remain authoritative after the 10 August 
 - **CURRENT CORE:** The long-range story now also tests this problem at civilizational scale: increasingly successful coordination may narrow reachable futures without a stable controller.
 
 See `themes/PREMATURE-CRYSTALLIZATION.md`, `themes/CONVERGENCE-AND-POSSIBILITY.md`, and `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+
+## Theme and scale guardrails
+
+- **CURRENT CORE:** The theme must be legible through concrete losses and gains before a reader can articulate it. A casual reader should be able to feel versions of “the system is deciding too early” or “the forecast is becoming permission.”
+- **CURRENT CORE:** The ideal late recognition is that Pieter may be repeating the same capability→authority mistake he has criticized: **“Wait. Aren't you doing it too?”**
+- **CURRENT CORE:** The scale progression is a spiral: embodied experience → relationship → community → organization → infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
+- **CURRENT CORE:** Belonging must remain active in the late story; the convergent future must be inhabited by people Pieter loves rather than becoming an abstract civilization.
+- **CURRENT CORE:** Tariq's death must complicate aggregate reasoning without reducing the main theme to “systems optimize for the majority and kill exceptions.”
+
+See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
 ## Reopened form
 

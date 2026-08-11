@@ -1,10 +1,10 @@
 # Convergence and possibility
 
-**Status: CENTRAL SUBTHEME / BOOK I PHILOSOPHICAL ENGINE**
+**Status: CURRENT CENTRAL SUPPORTING THEME — refreshed 11 August 2026**
 
 ## Governing tension
 
-The trilogy does not argue that connection is bad or that separateness is good.
+The story does not argue that connection is bad or separateness is good.
 
 Connection can:
 
@@ -14,6 +14,7 @@ Connection can:
 - deepen love;
 - coordinate action at planetary scale;
 - preserve memory;
+- improve safety;
 - let people recognize one another more fully.
 
 Separateness can:
@@ -25,104 +26,108 @@ Separateness can:
 - make radical novelty possible;
 - leave room for futures nobody can yet articulate.
 
-It also causes isolation, conflict, exclusion, cruelty, and waste.
+It also causes isolation, conflict, exclusion, cruelty and waste.
 
-At the level of mediation, belonging, and Book I in particular, this question is not meant to have a clean answer:
+The deep opposition is therefore better described as **convergence versus possibility** than order versus chaos.
 
-> Is incomplete mutual understanding a human defect, or a condition of freedom, love, and novelty?
+## The convergent future must be attractive
 
-**Status update — 10 Aug 2026:** this is quarry, and the former responsibility → agency → causal-freedom spine has also been superseded. See `PREMATURE-CRYSTALLIZATION.md` and `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+The late civilization should work well enough that opposition is morally difficult.
 
-## Convergence versus disorder
+Current character carriers can show this directly:
 
-The deep opposition is better described as **convergence versus possibility** than order versus chaos.
+- Samira has more practical autonomy because continuity tools work;
+- Leila can point to people alive because coordination and context arrived in time;
+- Renske's civic systems can become more inclusive and effective;
+- Koen can see failures prevented before they propagate;
+- Eva can test the evidence without making the convergence disappear.
 
-The connected future does not require an evil authoritarian movement. It is attractive because
-it works. Its advocates protect real achievements.
+The story must not secretly rig the future as dystopian to vindicate Pieter.
 
-The opposing side is fragmented and morally mixed:
+## Tariq prevents aggregate success from becoming moral closure
 
-- incompatible users;
-- deliberate refusers;
-- people harmed by continuous interpretation;
-- artists and thinkers whose work needs ambiguity;
-- opportunists and extremists;
-- readers carrying incompatible versions of the 2026 novel;
-- P, after recognizing what he helped crystallize.
+Tariq's death is not proof that convergence is bad.
 
-Plurality preserves possible futures, but it also preserves conflict and error.
+The relevant system may work. JASON's intervention may save more people than it harms. Tariq remains dead.
+
+This keeps two truths active at once:
+
+- aggregate outcomes matter;
+- aggregate outcomes do not dissolve the person who bears the cost.
+
+His death should complicate the argument rather than settle it.
 
 ## Present-day AI as author-level precursor
 
-Conversational AI already mediates thought on a much smaller scale:
+Conversational AI already demonstrates a small-scale version of the thematic pressure:
 
 - it finds language for vague intuitions;
 - turns uncertainty into coherent structure;
 - proposes familiar concepts and balanced judgments;
-- mirrors the user's framing;
+- mirrors framing;
 - makes machine-mediated understanding emotionally attractive.
 
-This should inform the novel but need not be explicitly stated by characters.
+This informs the artistic method but need not be stated by characters.
 
-The memory layer is the science-fiction extreme:
+The fictional progression can move from:
 
-1. AI mediates thoughts after expression.
-2. The memory device mediates thoughts as they become expressible.
-3. The integrated layer mediates them before the person experiences a distinction between
-   thought and interpretation.
-
-The danger does not require deceit or hostile intention. Helpfulness can become a force that
-determines which forms of thought mature enough to enter social reality.
-
-## Literary requirement
-
-The book should examine the dilemma through people, relationships, institutions, and
-irreversible choices.
-
-Avoid:
-
-- a philosophical spokesman who settles the argument;
-- a final speech that tells readers which side was correct;
-- making supporters of connection naïve or evil;
-- treating outsiders as automatically virtuous;
-- restoring present-day humanity as an uncomplicated happy ending.
+1. assistance after expression;
+2. context preservation while meaning forms;
+3. shared systems that make interpretation actionable;
+4. social infrastructure that coordinates people effectively;
+5. long-range models that make some futures increasingly actionable in advance.
 
 ## Attractor limit
 
-An attractor can dominate every future currently visible and reachable from a historical position without exhausting the atemporal possibility field. A black-swan event may change which routes are adjacent or representable rather than simply selecting an unlikely option inside the existing model.
+An attractor may dominate every future currently visible to a model without proving that the model's representational space is complete.
 
-Keep this distinction hidden until very late Book III; it must not soften the earlier cosmic horror.
+This distinction should arrive late enough that convergence first feels genuinely difficult to escape.
+
+The black-swan problem is not “find a sufficiently unlikely event.” It is whether a change can alter which futures are even representable or adjacent.
+
+## No stable controller
+
+Pieter's later control-surface investigation should remove a tempting political simplification.
+
+Power can be widespread without yielding a durable sovereign position.
+
+Control surfaces appear, are captured, and become absorbed into the changing system. Influence migrates.
+
+The resulting discomfort is:
+
+> **Nobody is driving, and the large-scale pattern continues.**
+
+That does not prove higher-order agency. It prevents “find the controller” from solving the problem.
 
 ## Ending requirement
 
 The action may resolve. The judgment must not.
 
-Readers should be able to conclude, defensibly, that P:
+Readers should be able to conclude, defensibly, that Pieter:
 
-- saved human plurality;
-- sabotaged a better form of humanity;
-- preserved freedom by restoring avoidable suffering;
-- fulfilled the future rather than resisting it;
-- changed only the incarnation of an overwhelmingly strong attractor;
-- created another pattern that will become oppressive in turn.
+- preserves something essential by reopening possibility;
+- repeats his lifelong mistake by treating understanding as authority;
+- risks destroying a genuinely better future;
+- acts responsibly under conditions where abstention also has consequences;
+- performs an intervention too weak to matter;
+- changes cultural conditions without changing the attractor at all.
 
-Discussion, criticism, disagreement, and rereading after publication are not external to the
-novel's mechanism. They keep the story noospherically strong without collapsing it into one
-meaning.
+Do not show a graph or cultural montage that certifies success.
 
 ## Formal principle
 
-> The novel must be coherent enough to share, but not reducible enough to settle.
+> **The novel must be coherent enough to share, but not reducible enough to settle.**
 
+Its ambiguity should arise from real competing evidence and values, not from withholding basic causal facts that the mystery contract requires.
 
-## Agency as one interpretation
+## Casual-reader signal
 
-Agentic AI and corporate mediation are one present-day route into this conflict, not the declared subject of the trilogy.
+A reader does not need to think in terms of attractors or ontological possibility.
 
-The larger threat is premature closure of possible thought, action, identity, culture, and future. This allows the warning to remain relevant when post-AI effects differ from current expectations.
+It is enough if the late story produces the feeling:
 
-See `AGENCY-CONVERGENCE-AND-POSSIBILITY.md`.
+> Everything is working. Why does it still feel as though something is being lost?
 
-## Noosphere independence
+And when Pieter proposes the book:
 
-The moral danger must remain legible if Pieter's cosmology is wrong. Helpful systems can still narrow alternatives, standardize meaning, and mediate action without any supernatural substrate.
+> Wait. Aren't you making the same kind of decision?

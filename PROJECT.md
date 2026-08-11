@@ -12,6 +12,8 @@ The danger begins in usefulness. Clarification, memory, translation and modellin
 
 See `themes/PREMATURE-CRYSTALLIZATION.md`.
 
+The current thematic map and scale audit are `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`. The working scale progression is not a fixed trilogy ladder: it expands from embodied experience through relationships, institutions and civilization to reachable future-space, then returns the moral problem to Pieter as one person choosing whether to act.
+
 ## Story before trilogy
 
 The project was developed as a trilogy, but that form is now reopened. For the next phase, treat all planned material as **one continuous story** across Pieter Vos's life. Do not impose book boundaries until the causal and emotional story works on its own.

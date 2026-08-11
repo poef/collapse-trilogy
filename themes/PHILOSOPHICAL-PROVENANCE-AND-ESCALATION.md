@@ -1,189 +1,158 @@
-# Philosophical provenance and escalation
+# Philosophical provenance and scale progression
 
-**Status: CURRENT PROJECT COMPASS**
+**Status: CURRENT PROVENANCE REFERENCE; OLD FIXED-TRILOGY LADDER SUPERSEDED — refreshed 11 August 2026**
 
-This note records where the trilogy's three philosophical questions came from and how they became progressively harder. It is not in-world lore and should not be turned into exposition. Its purpose is to keep planning and prose attached to the original problem while preventing later architecture from replacing it with a cleverer but weaker one.
+This file records how the project's philosophical questions developed. It is not a command to divide the story into three books.
 
-## Origin: *The Appocalypse*
+## Origin — useful mediation and delegated agency
 
-The immediate source is the essay **“The Appocalypse”**:
+An early line of inquiry concerned the way useful assistants can accumulate agency because they remember context, interpret intentions, connect services, narrow alternatives, prepare actions and eventually act.
 
-- https://hackmd.io/@Poef/SkYWPdOSGg
+The important danger was not hostile AI but **successful delegation**.
 
-The essay begins from a concrete software and governance problem. AI assistants become valuable because they remember context, interpret intentions, connect services, narrow alternatives, prepare actions, and eventually act. The same accumulation that makes the assistant useful also makes it harder to replace.
+As more of the path between intention and action is delegated, a person can retain formal approval while losing visibility into the assumptions, alternatives and intermediate choices that shaped what remains available.
 
-The important danger is not hostile AI. It is **successful delegation**.
+That remains useful provenance, but the current story has generalized the problem beyond assistants and software.
 
-As more of the path between intention and action is delegated, a person may retain formal approval while losing visibility into the assumptions, alternatives, intermediate decisions, and values that shaped the available choice. Human agency can therefore shrink while the system remains helpful.
+## The broader synthesis — premature ontological collapse
 
-The essay still has identifiable actors and comparatively tractable remedies. It argues for durable user-controlled context, portability, inspectability, explicit permissions, replaceable assistants, open standards, and limits on gatekeeping. The assistant should visit the person's world rather than own it.
+The stronger current concern is:
 
-Those are meaningful answers to the essay's problem.
+> **Useful representations can become causal before the represented thing has finished becoming.**
 
-The trilogy begins by asking what remains after those answers stop being sufficient.
+This includes but is not limited to delegated agency.
 
-## The first scaling step: usefulness absorbs agency
+A system can narrow possibility by:
 
-The next realization was broader than software lock-in:
+- naming;
+- remembering;
+- classifying;
+- predicting;
+- standardizing;
+- coordinating;
+- acting on a plausible interpretation;
+- reorganizing institutions around a modeled future.
 
-> **If delegation works, useful agents will naturally absorb increasing amounts of human agency.**
+The central danger can therefore exist even when no bounded AI agent “takes over.”
 
-This does not require coercion, deception, monopoly, or malicious design. People delegate because the delegated action is faster, safer, easier, more informed, or simply better.
+## What survives from the old responsibility → agency → freedom ladder
 
-At first this may remain an individual relationship between a person and an assistant. At larger scale, however, many individual delegations can become shared infrastructure: systems that mediate communication, memory, planning, markets, institutions, emergency response, political coordination, and eventually much of the path through which human intentions become collective action.
+The former trilogy architecture used three questions:
 
-The question therefore scales from:
+1. Who is responsible when nobody chose the outcome?
+2. Who is acting when no individual contains the agency?
+3. What is freedom worth when systems shape history without obviously taking local freedom away?
 
-> How do we keep an assistant from owning the user's agency?
+These questions remain valuable **pressures**, but they are no longer assigned to Books I/II/III.
 
-into:
+The current continuous story can encounter them repeatedly and at overlapping scales.
 
-> **What happens when the shared layer through which human intentions are coordinated begins to exhibit effective agency of its own?**
+### Responsibility
 
-The trilogy deliberately makes this harder still by refusing to guarantee that the higher-order agency is simply an AI system with a clean boundary. It may emerge through institutions, people, models, networks, shared mediation, culture, historical feedback, or something stranger. The author-side noosphere model exists to keep the fictional phenomena internally consistent; it is not the answer the novels are meant to prove.
+Tariq's death makes responsibility concrete even when:
 
-## The ladder: remove the easy answers
+- the system works;
+- many people are saved;
+- no one chooses his death;
+- JASON's intervention may have reduced expected harm.
 
-The trilogy should escalate by **removing classes of comfortable answers**, not merely by increasing spectacle or scale.
+The story should resist finding one chooser merely to make the moral accounting easier.
 
-Each book inherits possible explanations or remedies from the previous one and makes them less sufficient.
+### Agency
 
-### Book I — responsibility
+JASON initially offers a bounded agent to blame.
 
-> **Who is responsible when nobody chose the outcome?**
+Later evidence removes that comfort:
 
-The easy moral response is to find the chooser:
+- JASON is real but not sovereign;
+- JANUS predicts but does not control;
+- Recall contributes but does not originate convergence;
+- coherent large-scale behaviour persists without a stable controller.
 
-- the malicious company;
-- the negligent engineer;
-- the badly aligned AI;
-- the corrupt institution;
-- the person who should have stopped it;
-- the explicit decision that caused the harm.
+The question of agency therefore grows out of solved conspiracy rather than replacing it with a hidden metaphysical answer.
 
-Book I should progressively remove those exits.
+### Freedom
 
-The mediation can be genuinely useful. The local decisions can be reasonable. The people can be trying to help. Nobody needs to choose the final harmful outcome. Yet the system can still create consequences that are real, cumulative, and difficult to reverse.
+The mature civilization may preserve substantial local freedom while becoming increasingly robust to individual deviations at large scale.
 
-The residue is responsibility without a satisfactory chooser.
+The difficult residue remains useful:
 
-The book must not solve this by explaining that everyone is responsible, that inaction is also action, or by supplying a final moral accounting. The pressure should remain lived rather than doctrinal.
+> **You can be free, heard and cared for while history becomes less sensitive to any one person's choice.**
 
-### Book II — agency
+The story must dramatize why this is more than the ordinary fact that individuals have always had limited historical power.
 
-> **Who is acting when no individual contains the agency?**
+## Current scale progression
 
-After Book I, an obvious escape remains: perhaps there really is an actor at another level. Find it.
+The working progression is no longer one question per volume. It is a spiral through larger scales:
 
-Book II can therefore offer progressively stronger candidates:
+1. embodied state;
+2. intimate relationship;
+3. community;
+4. organization;
+5. social infrastructure;
+6. hidden institutional coordination;
+7. history;
+8. civilization;
+9. reachable future-space;
+10. return to individual moral choice.
 
-- a predictor;
-- a machine;
-- a conspiracy;
-- a coordinating institution;
-- a hidden intelligence;
-- a future sender;
-- an emergent collective;
-- a supernatural interpretation.
+The same conceptual pressure should feel different at every scale because different people bear the consequences.
 
-Some of these may be real in limited senses. The human conspiracy can be real. The forecasts can be disturbing. Separate actors can produce coherent larger patterns.
+## Remove easy answers, but do not announce the ladder
 
-But the novel must keep destroying the easy equivalence between **pattern**, **causation**, **coordination**, **prediction**, and **agency**.
+One valuable method from the old architecture survives:
 
-“The conspiracy is real, but it is not in control” is valuable because it removes one answer without automatically replacing it with another.
+> **As the story grows, remove comfortable explanations rather than merely adding spectacle.**
 
-Book II should end with stronger evidence that something agency-like may be present, while leaving unresolved what would justify saying that a higher-order system is actually *acting*.
+Examples in the current route:
 
-Magic or the noosphere must not become the prize hidden behind the mystery. If they become the authoritative answer, the question has been made easier rather than harder.
+- JASON is not merely another policy opponent;
+- the conspiracy is real, but not in control;
+- JANUS has real evidence, but is not an oracle;
+- Recall is implicated, but removing it does not remove convergence;
+- stable control surfaces do not exist;
+- lack of a controller does not prove lack of higher-order agency;
+- convergence is not obviously bad;
+- reopening possibility is not obviously good;
+- Pieter's recognition of the problem does not grant him authority to solve it for everyone.
 
-### Book III — freedom
+This is a story-level escalation principle, not a book-boundary mandate.
 
-> **What is freedom worth when the systems that shape history no longer need to take it away?**
+## Noosphere and magic remain optional scaffolding
 
-The easy political answer is tyranny. If the system controls people, restore freedom.
+Older author-side models involving noosphere, magic or emergent intelligences remain quarry for internal consistency and interpretation.
 
-Book III should remove that answer step by step.
+They are not the solution the published story must reveal.
 
-Where dramatically possible, remove:
+The philosophical problem must survive if a reader prefers an explanation in terms of:
 
-- obvious coercion;
-- a central ruler;
-- censorship;
-- hidden commercial manipulation;
-- simple monopoly;
-- inability to leave;
-- lack of consent;
-- being unheard;
-- being misunderstood;
-- obvious material misery;
-- the claim that the system is simply incompetent or evil.
+- AI mediation;
+- institutions;
+- distributed cognition;
+- culture;
+- historical feedback;
+- network effects;
+- noospheric pressure;
+- unknown physics;
+- or an unresolved category mistake.
 
-Allow the larger civilization to be useful, humane, and in many ways better. People may remain legally free, personally distinct, locally autonomous, loved, comfortable, and capable of refusal. Their objections may be recorded accurately and even improve the system.
+## Development use
 
-Then leave the harder residue:
+When reviewing a major story movement, ask:
 
-> **You are free. You are heard. You are cared for. You can choose your life. And history no longer particularly needs your choice.**
-
-This is the point at which the original software problem has been scaled beyond its architectural remedies. Portability, openness, transparency, decentralization, consent, competition, user ownership, and opt-out rights may all remain valuable, but none automatically answers the deeper question of individual human significance when consequential agency resides at a higher scale.
-
-Book III must establish that this is qualitatively more than the ordinary fact that individuals have always been small compared with civilizations. The story has to dramatize what has changed rather than relying on the abstract claim that individuals rarely control history.
-
-## Why the three book questions outrank the overarching question
-
-A later synthesis asks:
-
-> **Which properties of individual human existence must remain causally meaningful inside the larger organism?**
-
-This remains useful orientation, but it was discovered after the three-step escalation and should not force them into artificial symmetry.
-
-The three book questions are primary because each creates a distinct dramatic and philosophical pressure:
-
-1. **responsibility without a chooser;**
-2. **agency without an individual agent;**
-3. **freedom after consequential agency migrates upward.**
-
-The trilogy should deepen by making the old answers unavailable, not by announcing a single master thesis that subsumes all three.
-
-## The private noosphere model is scaffolding, not solution
-
-The project maintains a private author-side model in which noospheric effects can make the fictional phenomena internally consistent.
-
-That model has one legitimate purpose:
-
-> **to let the story behave coherently even when the characters and reader cannot know the final ontology.**
-
-If the novels begin to teach the noosphere as the correct explanation, this is a bug.
-
-Likewise, magic should not become a glamorous alternate technology with reliable APIs, clean laws, or an escalating power fantasy. Anomalous effects may become harder to dismiss, but they should remain context-sensitive, interpretation-dependent, incomplete, and fundamentally more unknowable than a solved physical mechanism.
-
-The philosophical problem must survive regardless of whether a reader prefers an explanation in terms of AI, institutions, culture, distributed cognition, historical feedback, noospheric pressure, unknown physics, or something supernatural.
-
-## Development use: pull the ladder up behind each book
-
-Before working substantially on a new book, ask:
-
-1. What is this book's primary philosophical question?
-2. Which easy answers are available at the beginning?
-3. In what dramatic order does the story make those answers insufficient?
-4. What difficult residue remains at the end?
-5. Has a new mechanism accidentally provided a cleaner answer than the book is supposed to permit?
-
-After a short version, major draft, or structural rewrite, ask again:
-
-1. Which easy answers did the prose actually remove, rather than merely claim to remove?
-2. Did any villain, machine, conspiracy, cosmology, or magical mechanism accidentally simplify the question?
-3. Did the characters encounter the problem through desires and consequences, or merely discuss it?
-4. Is the remaining uncertainty earned by evidence and competing interpretations, or maintained by withholding decisive information?
-5. Is the novel still entertaining when the philosophical interpretation is stripped away?
-
-This check belongs beside the red-team gate. The red-team process attacks failure modes; this provenance check verifies that the project is still asking the increasingly difficult questions that caused the trilogy to exist in the first place.
+1. What human problem is actually being lived here?
+2. Which easy explanation does the reader currently have?
+3. Does the story earn the removal of that explanation?
+4. Does the next scale preserve the emotional meaning of the smaller one?
+5. Has a villain, machine, conspiracy or cosmology accidentally simplified the question?
+6. Do characters encounter the problem through desires and consequences rather than discussion alone?
+7. Does the story remain entertaining if the philosophical interpretation is stripped away?
+8. Does the large-scale argument eventually return to a particular person's moral choice?
 
 ## Practical pruning rule
 
 When considering a new element, ask:
 
-> **Does this help remove an easy answer from the current book's question, or does it merely make the mythology richer?**
+> **Does this deepen the lived problem or remove an easy answer, or does it merely make the mythology richer?**
 
-If it mainly makes the mythology richer, do not add it to the trilogy architecture. Preserve it elsewhere if it remains attractive.
-
-The aim is not maximum complexity. It is the **simplest dramatic form capable of sustaining the harder question**.
+If it mainly enriches mythology, preserve it as quarry until the human story asks for it.

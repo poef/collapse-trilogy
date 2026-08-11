@@ -2,7 +2,7 @@
 
 # Trilogy restructure after author read — 10 August 2026
 
-**Status:** PROVISIONAL — CURRENT STRUCTURAL AUTHORITY FOR THE NEXT OUTLINE PASS
+**Status:** SUPERSEDED / HISTORICAL QUARRY — continuous-story reset and character-pressure outline now govern
 
 This document records the major structural conclusions reached during the author's read of the current Book III prototype and the resulting reconsideration of all three books. It supersedes the compressed-prototype assumption that Books II and III should remain temporally tight or that Book III must independently establish agency-at-scale before investigating prophecy.
 

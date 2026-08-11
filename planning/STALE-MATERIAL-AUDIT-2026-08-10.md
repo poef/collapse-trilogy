@@ -79,3 +79,43 @@ Berlin remains important. Current placement is much later, after JASON's histori
 - `scenes/BOOK-I-AMSTERDAM-CENTRAAL.md`
 
 Most older dated Book I/II/III files were **not** individually edited because the repository already classifies them as historical/quarry through the reset authority chain. Adding repetitive banners to every dated file would create noise without changing authority.
+
+## Theme-layer refresh — 11 August 2026
+
+A later audit found that several theme files still encoded the former fixed trilogy and book-as-spell/noosphere architecture even though current authority files had already reopened the form.
+
+Refreshed as current guides:
+
+- `themes/THEMES.md`
+- `themes/PREMATURE-CRYSTALLIZATION.md`
+- `themes/AGENCY-CONVERGENCE-AND-POSSIBILITY.md`
+- `themes/BELONGING-AND-MEDIATION.md`
+- `themes/CONVERGENCE-AND-POSSIBILITY.md`
+- `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`
+- `themes/PHASE-CHANGE.md`
+- `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`
+- small current-language refreshes to `themes/INTIMACY-AND-PRIVACY.md` and `themes/SOCIAL-PROSTHESIS-AND-CLOSENESS.md`
+
+Explicitly downgraded to quarry / optional motif status:
+
+- fixed three-book crypto-anarchist escalation in `themes/CRYPTO-ANARCHISM-AND-IRREVERSIBILITY.md`;
+- messiah/sacrifice as governing final architecture;
+- the three-wizard / three-book rhyme;
+- old Ananke, Babel, absent-creator and book-as-spell motif manifestations where they depend on superseded architecture.
+
+The responsibility → agency → freedom sequence remains valuable philosophical provenance, but no longer assigns material to volumes. The current scale progression is recorded as a spiral from embodied experience to civilization/reachable future-space and back to individual moral choice.
+
+### Active guardrails also refreshed — 11 August 2026
+
+Repository-wide sanity checking found a second class of stale material: files still used as active process guidance that referred to fixed Book III / Ananke / book-as-spell machinery.
+
+Refreshed:
+
+- `ARTISTIC-METHOD-AND-INTERVENTION.md` — current publication route is an uncontrolled attempted intervention, not a proven spell or Ananke deployment;
+- `WORKFLOW.md` — planning/review gates now operate on the continuous story and theme/scale audit rather than fixed books;
+- `drafting/WISDOM-OVER-CLEVERNESS.md` — examples now use character specificity, leverage, Tariq and selective recontextualization rather than Babel/Ananke volume architecture;
+- `characters/PROTAGONIST.md` — explicitly marked mixed current material / historical quarry where old book-specific roles remain;
+- `structure/TIMELINE.md` — explicitly downgraded to historical/biographical quarry pending the new character chronology;
+- `planning/TRILOGY-RESTRUCTURE-2026-08-10.md` and `planning/BOOK-II-CURRENT-SPINE-2026-08-08.md` — contradictory “current” labels removed.
+
+`DECISIONS.md` now states explicitly that it is a chronological provenance log and that later entries supersede older CURRENT/CANON labels.

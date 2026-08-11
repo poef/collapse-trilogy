@@ -1,7 +1,7 @@
 
 # Intimacy and privacy under continuous memory
 
-**Status: CENTRAL EMOTIONAL REFERENCE**
+**Status: CURRENT CENTRAL EMOTIONAL REFERENCE — refreshed 11 August 2026**
 
 ## The promise
 
@@ -96,4 +96,4 @@ Possible pressures:
 > Is complete access the highest form of intimacy, or does intimacy require something freely
 > revealed across a boundary?
 
-The trilogy should not answer this with a slogan.
+The story should not answer this with a slogan.

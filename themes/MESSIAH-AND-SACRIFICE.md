@@ -1,6 +1,8 @@
 # Messiah pattern and sacrifice
 
-**Status: CANON THEMATIC APPROACH; MANIFESTATIONS PROVISIONAL**
+**Status: QUARRY / NOT CURRENT STRUCTURAL REQUIREMENT — 11 August 2026**
+
+The messiah/sacrifice pattern is no longer a governing architecture. Preserve it only as a possible faint resonance if the lived story independently produces it. Old noosphere, chosen-sacrifice, absent-founder and fixed final-sacrifice machinery below is historical quarry.
 
 ## Core approach
 

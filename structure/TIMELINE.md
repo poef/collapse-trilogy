@@ -1,5 +1,7 @@
 # Timeline
 
+**STATUS UPDATE — HISTORICAL / BIOGRAPHICAL QUARRY AFTER 10 AUGUST RESET.** The exact event sequence, 2048 endpoint and old book allocations below are not current authority. Use for recoverable dates and life material only; rebuild chronology from the current character-pressure outline and character lives.
+
 Dates remain provisional unless marked canon.
 
 ## Pieter psychological progression overlay

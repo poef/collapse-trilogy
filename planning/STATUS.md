@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-10
+Last updated: 2026-08-11
 
 ## Current phase
 
@@ -13,9 +13,11 @@ The earlier trilogy architecture is no longer current planning authority. A new 
 1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
 2. `CANON.md`
 3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — current working structural hypothesis, not canon
-4. `themes/PREMATURE-CRYSTALLIZATION.md`
-5. `PROJECT.md`
-6. `WORKFLOW.md`
+4. `themes/THEMES.md` — current theme/scale map
+5. `themes/PREMATURE-CRYSTALLIZATION.md`
+6. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
+7. `PROJECT.md`
+8. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat the older material as historical quarry.
 
@@ -51,6 +53,15 @@ Key moves:
 - Berlin as obligatory chronological opening.
 
 These remain quarry unless re-earned.
+
+
+## Theme / scale checkpoint — 11 August 2026
+
+The character-pressure rewrite preserves the main theme and strengthens its lived expression. The current scale progression is a spiral rather than a one-question-per-book ladder: embodied experience → relationship → community → organization → infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
+
+Drafting should make the danger casually legible before terminology: useful representations become dangerous when accuracy or prediction quietly becomes authority. The desired late recognition is that Pieter may be doing the same thing at civilizational scale.
+
+Watch item: keep Pieter's relationships active after Tariq's death and through the JASON/JANUS material so belonging remains a lived stake rather than an early-life theme.
 
 ## Manuscript status
 

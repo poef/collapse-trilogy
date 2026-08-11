@@ -134,44 +134,52 @@ As an additional safeguard, when a high-consequence proposal feels unusually ele
 
 ## Chronology and scene preservation
 
-Use `structure/CHRONOLOGICAL-SPINE.md` to preserve causality.
+The current next task is **character chronology**, not restoration of the old event timeline.
 
-Use `structure/ERA-BRAID.md` to assign material to books only after the book questions are
-clear.
+Use `characters/CHARACTER-LIVES.md`, the current character-pressure outline, autobiographical source material and old chronology files as evidence. Older `structure/TIMELINE.md` and `structure/CHRONOLOGICAL-SPINE.md` are quarry unless a detail is re-promoted.
+
+Track:
+
+- where each major person is across the decades;
+- who knows whom when;
+- what changes offstage;
+- which relationships fade, resume or become irreversible;
+- what each person wants before JASON or Recall becomes thematically useful;
+- which outline beats become impossible once those lives are taken seriously.
 
 Use `reference/SCENE-BANK.md` for strong material that has not yet earned a place.
 
-## Metaphysical consistency check
+## Epistemic / metaphysical consistency check
 
-Before accepting a magical or prophetic event, verify:
+Before accepting a prophetic, emergent, magical or noospheric interpretation as story truth, verify:
 
-1. Was the outcome physically possible?
-2. What alternatives remained open?
-3. Which meanings made this outcome noospherically adjacent?
-4. Who supplied intent, recognition, repetition, or commitment?
-5. What ordinary causal mechanisms carried the effect?
-6. Which possibilities were closed by the result?
-7. Does the event remain compatible with at least one non-magical explanation at its first
-   appearance?
+1. What ordinary causal explanation remains available?
+2. What evidence actually exceeds that explanation?
+3. Are pattern, prediction, coordination, causation and agency being kept distinct?
+4. Has JANUS become an oracle or philosophical vending machine?
+5. Has JASON been allowed to explain too much merely because it is a conspiracy?
+6. Does the event remain compatible with more than one final ontology where the story requires ambiguity?
+7. Is the phenomenon first experienced concretely before conceptual language arrives?
 
-Before accepting a final thematic explanation, verify that a defensible opposing reading
-survives.
+Before accepting a final thematic explanation, verify that a defensible opposing reading survives.
 
-## Trilogy-first production and firing points
+## Continuous-story production and firing points
 
-Complete first versions of all three books before publishing any part of the trilogy.
+Treat the story as one malleable form until natural boundaries emerge.
 
-Treat the trilogy as one malleable form. Later books may require changes to earlier chronology, chapter boundaries, motifs, genre emphasis, viewpoint distribution, and cosmological implication. A polished movement is a working vessel, not sacred text.
+Do not complete or polish separate volumes merely because older architecture named them. Later character work may change chronology, chapter boundaries, genre emphasis, viewpoint distribution, motifs and cosmological implication.
 
 Use deliberate firing points:
 
-1. provisional movement acceptance;
-2. first complete version of each book;
-3. complete first version of the trilogy;
-4. trilogy-wide structural and kintsugi review;
-5. publication finalization.
+1. character chronology accepted as a working map;
+2. scene-level continuous-story plan;
+3. substantial continuous-story draft;
+4. whole-story structural and kintsugi review;
+5. natural-break analysis;
+6. only then, if earned, volume-level refinement;
+7. publication finalization.
 
-Do not let malleability become permanent indecision. At each firing point, record what is protected, what remains provisional, and which later pass is permitted to reopen it.
+At each firing point, record what is protected, what remains provisional and which later pass may reopen it.
 
 ## Revision for the work, not concealment
 
@@ -183,7 +191,7 @@ Preserve private version history and provenance. Public disclosure follows `plan
 
 ## Post-completion kintsugi review
 
-After the first complete version of the trilogy, inspect breaks and repairs across the whole form.
+After the first complete version of the continuous story, inspect breaks and repairs across the whole form.
 
 Ask:
 
@@ -196,13 +204,13 @@ Ask:
 - Does each major character possess a life, project, and field of attention outside Pieter's interpretation, including when Pieter is absent?
 - Has Pieter merely noticed a pattern or pressure—or has the prose silently allowed him to treat noticing as authority to interpret, decide, or act?
 
-Use these questions to expose over-control, not to impose a new master pattern. Preserve events that matter because they happened, characters who are wrong without becoming lessons, technical problems that remain technical, and contradictions the trilogy does not finally adjudicate.
+Use these questions to expose over-control, not to impose a new master pattern. Preserve events that matter because they happened, characters who are wrong without becoming lessons, technical problems that remain technical, and contradictions the story does not finally adjudicate.
 
 Do not manufacture asymmetry as camouflage for deliberate architecture. Kintsugi preserves real history; it is not random damage applied as style.
 
-## 7. Red-team gate before and after each book
+## 7. Red-team gate around major structural/draft passes
 
-Hostile review is now a required development stage, not an occasional cleanup exercise.
+Hostile review remains a required development stage, but it is no longer organized by fixed books.
 
 ### Before detailed planning or major drafting
 
@@ -210,97 +218,84 @@ Read:
 
 - `ARTISTIC-METHOD-AND-INTERVENTION.md`;
 - `drafting/WISDOM-OVER-CLEVERNESS.md`;
+- `themes/THEMES.md`;
 - `themes/PHILOSOPHICAL-PROVENANCE-AND-ESCALATION.md`;
-- `planning/HOSTILE-TRILOGY-REVIEW-FRAME.md`;
-- the most recent dated red-team result, currently `planning/RED-TEAM-TRILOGY-REVIEW-2026-08-07.md`.
+- `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`;
+- the most relevant recent hostile/red-team result.
 
-Before adding structure, identify the current book's easy answers and the intended order in which the story makes them insufficient. The target is not maximum escalation but the **simplest dramatic form that leaves a harder residue**.
+Identify the easy explanation currently available to the reader and the human experience that should make it insufficient. The target is not maximum escalation but the **simplest dramatic form that leaves a harder residue**.
 
-Then stress-test the book plan before adding more machinery. The two governing tests are:
+Stress-test both:
 
-1. Does the choice help conduct the book's intended philosophical inquiry?
-2. Does it help keep the reader entertained and compelled to continue?
+1. Does the choice deepen the story's philosophical inquiry?
+2. Does it make the lived novel more compelling?
 
-Give priority to the **individual philosophical question of the current book**. The overarching trilogy question is orientation, not a demand for symmetry.
-
-For each book also identify which easy answers are removed, and in what order, until the book reaches a genuinely difficult residue.
+Do not add machinery merely to answer a review objection.
 
 ### During planning and drafting
 
-Keep `drafting/WISDOM-OVER-CLEVERNESS.md` beside the current prose. Prefer the simplest dramatic form that lets a character live through the difficult truth; do not add callbacks, mythic architecture, or formal symmetry merely because they are available.
+Keep `drafting/WISDOM-OVER-CLEVERNESS.md` beside the prose. Watch for:
 
-Keep the latest red-team findings visible as a failure-mode checklist. In particular, watch for accumulated cleverness, puzzle-box structure, characters becoming thematic instruments, reliable/glamorous magic, expanding explanatory machinery, and mythology that overwhelms the human novel.
-
-Do not respond to every warning by adding another mechanism. If a new idea is attractive but nonessential, put it in `notes/NEXT-BOOK.md` instead of integrating it.
+- accumulated cleverness;
+- puzzle-box structure;
+- characters becoming thematic instruments;
+- JASON/JANUS explaining the story too early;
+- reliable/glamorous magic;
+- mythology overwhelming human consequence;
+- Tariq becoming a thesis-corpse;
+- late relationships disappearing into abstract systems discussion.
 
 ### After a substantial new version
 
-First rerun the philosophical provenance check: which easy answers did the prose actually remove, which did it accidentally restore, and did any machine, conspiracy, villain, cosmology, or magical mechanism simplify the book's central question?
+Ask which easy answers the prose actually removed, which it accidentally restored, and whether any villain, machine, conspiracy or cosmology simplified the central problem.
 
-Then rerun the hostile review against the actual text. Create a new dated result file rather than overwriting the earlier one.
-
-Compare versions explicitly:
-
-- which risks prose resolved;
-- which risks worsened;
-- which mechanisms proved unnecessary;
-- whether the philosophical question became deeper rather than merely more explicit;
-- whether the novel became more compelling;
-- whether ambiguity remained honest;
-- whether characters became more human or more functional.
-
-A successful earlier red-team pass does not exempt a later version.
+Then rerun hostile review against the actual text. Preserve dated results rather than overwriting earlier evidence.
 
 ## 8. Artistic-method check
 
-Before a major decision about publication, AI collaboration, author identity, the book-as-spell, or any dissemination mechanism, reread `ARTISTIC-METHOD-AND-INTERVENTION.md`.
+Before a major decision about publication, AI collaboration, author identity or dissemination, reread `ARTISTIC-METHOD-AND-INTERVENTION.md`.
 
 Check that:
 
-- the project is still exploring the danger from inside AI's usefulness rather than becoming a simple anti-AI warning;
-- AI assistance remains visible in provenance and is allowed to change the thesis rather than merely support it;
-- the book remains an intervention rather than a claimed cure;
-- storytelling and plural interpretation, not the special importance of this particular author or artefact, carry the metafictional argument;
-- criticism, refusal, reinterpretation, mutation, failure, and forgetting remain possible;
-- any dissemination system preserves access or opportunity rather than manufacturing attention or agreement;
-- anonymity or pseudonymity separates biography from argument without concealing method or accountability.
+- the project still explores danger from inside usefulness rather than becoming anti-AI;
+- AI assistance remains visible in provenance and is allowed to change the thesis;
+- publication remains an intervention rather than a claimed cure;
+- criticism, refusal, reinterpretation, mutation, failure and forgetting remain possible;
+- any dissemination system preserves availability/opportunity rather than manufacturing attention;
+- the story does not claim special historical importance for its own existence.
 
-A final mechanism that becomes less clever because it accepts limits may be a better expression of the project's mature position.
+## 9. Theme and scale validation
 
-## 9. Official trilogy-goal validation
+Before a major outline, chronology, or whole-draft revision, reread `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
-Before substantial Book III work, after each short Book III version, and after major trilogy revision, reread `themes/OFFICIAL-TRILOGY-GOAL.md`.
+Check that:
 
-During development ask:
-
-- Does the future become frightening through useful, humane coordination rather than an easy evil-AI scenario?
-- Have the easy answers been removed rather than merely renamed?
-- Can dissent remain present while becoming less able to fracture or redirect the higher-order whole?
-- Does the individual-as-constituent horror appear through lived consequences?
-- Is AI an accelerant / high-bandwidth substrate rather than the certified ultimate explanation?
-- Does the Babel intervention preserve possibility and plurality without guaranteeing success?
-- Are the costs of plurality still visible?
-
-After a substantial complete version, run the blind AI theme test and open-ended human dread test described in `themes/OFFICIAL-TRILOGY-GOAL.md`. Record the result as evidence, just as with the hostile-review gate.
-
+- premature ontological collapse remains legible through people rather than terminology;
+- useful systems genuinely improve lives before their closure risks dominate;
+- the scale progression remains a spiral from embodied experience outward and back to personal moral choice;
+- belonging survives into the late story;
+- JASON is real without becoming the final controller;
+- JANUS supplies evidence without becoming an oracle;
+- Tariq's death complicates rather than settles the theme;
+- the intended late reader response **“Wait. Aren't you doing it too?”** is earned rather than explained.
 
 ## 10. Moral-authority check
 
-Before finalizing a substantial Book III version, the book-as-spell, Ananke, or the afterword, reread `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
+Before finalizing the late publication movement, reread `themes/MORAL-NON-NEUTRALITY-AND-AUTHORIAL-RESTRAINT.md`.
 
-Explicit trolley-problem discussion is allowed when it makes the characters' dilemma more concrete. What is prohibited is authorial resolution. Test that:
+Test that:
 
 - action and inaction both have consequences without being declared morally equivalent;
 - Pieter can act without becoming correct by narrative fiat;
 - serious readers can defend or condemn the final intervention;
-- no narrator, afterword, or AI-generated summary functions as the hidden moral referee;
-- Ananke retains limits, moral contamination, and real failure modes;
-- responsibility remains while sovereignty is relinquished.
+- no narrator, afterword or AI summary functions as hidden moral referee;
+- the Smoking Man's reasons remain defensible without erasing Tariq;
+- Pieter's intervention remains morally continuous with earlier capability→authority mistakes without making him simply equivalent to JASON;
+- responsibility remains while sovereignty is refused.
 
-If the prose fails this check, redistribute arguments and consequences through character and story. Do not repair it by adding a concluding moral explanation.
+If the prose fails, redistribute arguments and consequences through character and story. Do not repair it with a concluding moral explanation.
 
-
-## Continuous-story reset protocol — 10 August 2026
+## Continuous-story rebuild protocol — refreshed 11 August 2026
 
 Until the reset is explicitly closed:
 
@@ -310,7 +305,7 @@ Until the reset is explicitly closed:
 4. **Technology admission test.** Interesting future technology is insufficient; require human consequence, relationship, conflict, stakes or necessary action.
 5. **Theme admission test.** An idea enters only if it improves drama, emotional resonance or stakes; intellectual elegance alone is not enough.
 6. **Scale resistance.** Do not enlarge the novel's mandate merely to make an unresolved problem fit a neater model. The trilogy/novel is allowed to leave residue and point toward another work.
-7. **Opening on notice.** Do not protect the two opening lines from structural evidence.
-8. **Ending open.** Do not reverse-engineer the story toward publishing *Collapse* or another preferred metafictional mechanism.
+7. **Opening remains provisional.** The current Smoking Man / leverage opening is strongest, but prose-level evidence may still replace it.
+8. **Ending is a hypothesis, not destiny.** Pieter publishing a book is the strongest current route; do not bend characters or causality merely to preserve it.
 9. **Plain-language story test.** Before restoring book boundaries, describe the whole story without conceptual nouns and verify desire, conflict, payoff, consequence and irreversible change.
 10. **Reader-reward ladder.** Long-range mystery is not enough; track intermediate desire → attempt → payoff → consequence → larger question.
