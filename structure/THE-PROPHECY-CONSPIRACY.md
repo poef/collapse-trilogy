@@ -1,5 +1,7 @@
 # The Prophecy Conspiracy
 
+**STATUS UPDATE — HISTORICAL QUARRY:** The continuous-story rebuild supersedes this as current mystery architecture. Moth is not currently required; the recovered-2026-book/Gdańsk route is shelved; use JASON for the human institutional lineage and JANUS for the later computational model. The useful surviving principle is that the conspiracy can be real without being in control. See `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`.
+
 **Status: PROVISIONAL TITLE AND BOOK-II MYSTERY DESIGN**
 
 ## Reader-facing question

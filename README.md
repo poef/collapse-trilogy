@@ -11,10 +11,11 @@ The current core is **premature semantic / ontological collapse**: a useful repr
 Start with:
 
 1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — current planning authority;
-2. `CANON.md` — deliberately shortened post-reset canon;
-3. `themes/PREMATURE-CRYSTALLIZATION.md` — central thematic/process reference;
-4. `PROJECT.md` — current project vision;
-5. `WORKFLOW.md` — collaboration and revision method.
+2. `CANON.md` — post-reset canon and current provisional framing;
+3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — strongest current structural hypothesis;
+4. `themes/PREMATURE-CRYSTALLIZATION.md` — central thematic/process reference;
+5. `PROJECT.md` — current project vision;
+6. `WORKFLOW.md` — collaboration and revision method.
 
 ## Working rules
 
@@ -32,11 +33,12 @@ Start with:
 - Is the finished work actually a trilogy?
 - Where are the natural irreversible breaks in the continuous story?
 - Do *Emergence*, *Agency* and *Chrysalis* survive?
-- Do the two opening lines survive their removal test?
+- Do the two former opening lines survive their new final placement and removal test?
 - What conflicts make Pieter's early/middle life dramatically compelling before mature AI?
 - Which relationships carry independent lives and later disagreements?
-- Does Janus earn its place primarily through future modelling / predictive authority?
-- What does Pieter finally do? Publishing *Collapse* remains a strong candidate, not a commitment.
+- Does the current JASON → JANUS revelation order survive character chronology and prose?
+- What exact event kills Tariq while preserving the genuine good of the surrounding system?
+- Does Pieter's final publication remain the strongest intervention once the character chronology is built?
 
 ## Historical/quarry material
 

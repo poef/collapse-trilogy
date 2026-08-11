@@ -26,15 +26,17 @@ Pieter's current promising route begins with belonging rather than cosmology. He
 
 Later AI-mediated articulation can therefore be liberation rather than temptation imposed from outside. The story grows from a human good encountering its limits.
 
-Relationships are structural. Renske, Koen, Samira, Tariq, Moth and any other recurring characters must have independent trajectories that can surprise Pieter and change what remains possible later.
+Relationships are structural. Renske, Koen, Eva, Leila, Samira, Noor, Tariq and other recurring characters must have independent trajectories that can surprise Pieter and change what remains possible later. Moth is currently quarry rather than a required structural role.
 
-## Current late-story direction
+## Current structural / late-story direction
 
-Janus is provisionally better understood as a future-modelling and predictive-authority problem than as proof of distributed agency. Representations of likely futures become increasingly useful; acting on them changes the world; reactions enter later forecasts.
+The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. It is a lived long-form story with a mystery engine and a gradually deepening dread register, not a pre-assigned trilogy of genres.
 
-The recovered 2026 book remains a strong candidate escalation because it raises the narrower anomaly: how can a representation contain future-shaped information it apparently had no route to obtain? The story need not solve that supernaturally.
+JASON currently denotes the hidden human institutional lineage/network Pieter has already opposed for years before recognizing it as a conspiracy. JANUS denotes the later computational modelling system. The forecasting machinery should be revealed late, after the conspiracy has acquired human and historical weight.
 
-Later society may depend heavily on executable models. Their power raises the stakes of the map/terrain distinction: models of futures enter the causal systems they model, yet cannot simply become reality.
+Recall is now structurally central: it grows from Pieter's lived context/music problem through correction by other people, becomes genuinely life-improving infrastructure, and later becomes frightening partly because it works. Tariq's death is the major current irreversible human rupture, but the exact event/location remains open; the old Amsterdam Centraal mechanism is quarry.
+
+The recovered/impossible physical 2026 *Collapse* is no longer the active late-story route. The stronger current ending has Pieter eventually publish a book whose effects he cannot control. The Smoking Man receives a copy and the novel ends on the two former opening lines. This remains provisional until character chronology and prose earn it.
 
 ## Artistic method
 
@@ -52,17 +54,18 @@ Future technology is not admitted because it is interesting or because the proje
 
 Magic, noosphere, emergent gods, Babel and book-as-spell mechanisms remain available as quarry or interpretations. None is currently load-bearing, and the finished story must not certify a single cosmology merely to close the argument.
 
-## Opening
+## Opening / ending frame
 
-The two-line opening is provisionally retained but explicitly **on notice**. The story must not bend around it. See `structure/OPENING-AND-NARRATOR.md`.
+The current provisional opening is the Smoking Man at home authorizing a costly intervention because it preserves “leverage afterward,” interrupted by his young daughter, followed immediately by Pieter. The two former opening lines are now the intended final lines read by the Smoking Man from Pieter's published book. Neither framing choice is protected from later prose-level removal testing.
 
 ## Immediate objective
 
-Before new outlines:
+Do not produce another macro-outline first. When work resumes:
 
-- build the early/middle decades through human conflict;
-- build recurring relationships whose history survives time jumps;
-- test whether Janus/future modelling raises those human stakes;
-- describe the entire story in ordinary dramatic language without conceptual nouns;
-- establish a ladder of reader promises and partial payoffs;
+- build the character chronology under the current structural hypothesis;
+- establish who knows whom when and what happens offstage;
+- let existing people alter or break outline beats rather than assigning them thematic jobs;
+- resolve Tariq's death mechanism from Tariq's actual life and work rather than from symbolism;
+- test the current JASON → forecasting → JANUS revelation order in scene terms;
+- recover existing prose only after the character chronology shows what still belongs;
 - only then ask where natural book boundaries occur.

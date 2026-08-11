@@ -1,5 +1,7 @@
 # Continuous-story human spine v1 — 10 August 2026
 
+**STATUS UPDATE — SUPERSEDED AS CURRENT STRESS TEST:** Retain as useful human-source quarry, but use `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` for the current structural hypothesis. The fixed Amsterdam mechanism, recovered-2026-book route, and earlier Janus framing below are no longer active planning.
+
 **Status: WORKING STRESS TEST — subordinate to `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`**
 
 This pass does **not** restore book architecture. It asks whether the existing quarry can be reorganized into one human story with accumulating conflict, relationship history and reader payoff before mature AI becomes the main pressure.

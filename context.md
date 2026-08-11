@@ -2,50 +2,68 @@
 
 ## Current checkpoint — 10 August 2026
 
-The repository is in a **continuous-story reset**. Older trilogy/book architecture is quarry unless re-promoted.
+The repository is in a **continuous-story rebuild**. Older trilogy/book architecture is quarry unless explicitly re-promoted.
 
 Read in this order:
 
 1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
 2. `CANON.md`
-3. `themes/PREMATURE-CRYSTALLIZATION.md`
-4. `PROJECT.md`
-5. `WORKFLOW.md`
-6. `planning/STATUS.md`
+3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
+4. `planning/STATUS.md`
+5. `themes/PREMATURE-CRYSTALLIZATION.md`
+6. `PROJECT.md`
+7. `WORKFLOW.md`
 
 ## Central concern
 
-Useful representations can become causal before the people, meanings, relationships, cultures or futures represented have finished becoming. AI intensifies this because it can make incomplete meaning clear and actionable unusually quickly.
+Useful representations can become causal before the people, meanings, relationships, cultures or futures represented have finished becoming. AI intensifies this because it can make incomplete meaning clear and actionable unusually quickly. The technology must remain genuinely useful; the book is not arguing for vagueness, misunderstanding or rejection of AI.
 
-The technology must remain genuinely useful. The book is not arguing for vagueness, misunderstanding or rejection of AI.
+The current long-range story also tests convergence: successful coordination may narrow reachable futures without a stable controller.
 
-## Form
+## Current form
 
-Treat the project as one continuous story for now. Exact trilogy form, book boundaries, three-volume titles and nine-act symmetry are reopened.
+Treat the project as one continuous story. Exact trilogy form, book boundaries, three-volume titles and nine-act symmetry remain reopened.
+
+The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. It should be allowed to fail under character chronology.
 
 Existing manuscript prose, scenes and prototypes are sacrificial quarry.
 
-Current working stress test: `planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md`. It reorganizes existing quarry around accumulated human conflict without changing the reset's authority.
+## Current discovery order
 
-## Main current human work
+- Open with the Smoking Man authorizing a costly intervention because it preserves **leverage afterward**; his young daughter interrupts; cut to Pieter.
+- Older Pieter sees **JASON** in a Recall dispute and recognizes the name from years of earlier institutional conflict.
+- Flash back and let those conflicts live as ordinary opposition before Pieter reclassifies JASON as a conspiracy.
+- Delay JASON's forecasting machinery until the conspiracy has gained human/historical weight.
+- Use **JASON** for the human institutional lineage/network and **JANUS** for the later computational model.
+- Reveal attractor/convergence evidence only after the reader has lived enough concrete history to understand it.
 
-- Give Pieter's early/middle life conflict and stakes before mature AI.
-- Build a causal route from belonging, loss and failed reconstruction toward semantic mediation.
-- Build recurring relationships whose consequences survive decades.
-- Give important characters independent lives capable of later disagreement.
+## Recall and people
 
-## Main current speculative work
+Recall is now a major lived movement, not background technology. Seed it through Pieter's music/context experiments, then let Renske, Leila, Samira, Noor and Tariq materially change what it becomes. Show it saving or substantially improving named people's lives.
 
-Janus is provisionally a future-modelling / predictive-authority problem. The impossible 2026 *Collapse* and later model-mediated attempts to change represented futures remain promising. Higher-order agency may remain an interpretation rather than a required answer.
+Tariq dies later in a mature-infrastructure event after enough independent life that the death takes a person rather than a mechanism. Exact event/location remain open; Amsterdam Centraal is quarry rather than fixed current authority. His death creates a real fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from grief and causal explanation.
 
-## Opening and ending
+## Late story
 
-The two opening lines remain **on notice**. Publishing *Collapse* remains a strong possible final intervention, not a fixed ending.
+JASON/JANUS evidence eventually suggests long-range convergence without proving destiny or a bounded emergent agent. Pieter discovers that expected control surfaces do not stay stable: influence migrates and there is no durable position above the whole. That intellectual victory does not prove convergence bad.
+
+1989 is currently strongest as a later recontextualizing flashback tied to the historical disappearance of an older attractor.
+
+The recovered/impossible physical 2026 *Collapse* is **not current**. Pieter publishing a book is the strongest current final intervention. The contents and composition remain undisclosed; no theory proves that art works. Publication escapes his control. The Smoking Man reads the two former opening lines at the end.
+
+## Craft guardrails
+
+- Experience first → pattern second → language third.
+- Recontextualization is preferred over ubiquitous foreshadowing.
+- Do not turn every ordinary scene into encoded setup.
+- For load-bearing scenes, ask whether another character could replace the person without materially changing the scene. If yes, the scene may still be architecture wearing a person's face.
+- Do not anthropomorphize the emergent whole with a literal interior voice or bounded psychology.
+- Do not pre-sort the cast into Pieter versus JASON camps.
 
 ## Non-load-bearing quarry
 
-Operational magic, objective noosphere, emergent Humanity/gods, Babel as solution, book-as-spell mechanics, Ananke adaptation machinery and exact three-world-end symmetry are not current requirements.
+Operational magic, objective noosphere, emergent Humanity/gods, Babel as solution, book-as-spell mechanics, Ananke adaptation machinery, Moth as required investigator, the recovered-2026-book mystery, exact Amsterdam mechanics, and exact three-world-end symmetry are not current requirements.
 
-## Collaboration method
+## Next work when resumed
 
-Use framing resistance at consequential branching points. Protect unfinished thought. Distinguish capability from endorsement. Resist enlarging the novel merely to obtain a neat model. The collaboration is part of the inquiry and should remain capable of contradicting the novel.
+Build character chronology, not another macro-outline. Track Pieter, Renske, Koen, Eva, Leila, Samira, Noor, Tariq and the Smoking Man across decades; establish who knows whom when, what happens offstage, and which current outline choices these people would actually make. Then let the outline change.

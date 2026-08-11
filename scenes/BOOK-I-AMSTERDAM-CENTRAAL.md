@@ -1,5 +1,8 @@
 # Book I — Amsterdam Centraal ending architecture
 
+**STATUS UPDATE — QUARRY / MECHANISM OVERRULED:** Tariq's death remains a strong current irreversible event, but Amsterdam Centraal, the isolation-door mechanics, the old agency proof and exact station causal chain are no longer fixed current planning. The new outline requires a mature-infrastructure event that genuinely saves others while Tariq dies through a character-specific local risk/exception. Exact place and mechanism remain open. See `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`.
+
+
 **Status: PROVISIONAL SCENE ARCHITECTURE — NOT FINAL CANON**
 
 ## Dramatic obligation

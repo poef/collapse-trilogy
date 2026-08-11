@@ -1538,3 +1538,20 @@ Treat this as a possible rendering of Book II's fundamental philosophical proble
 **Decision:** Publishing *Collapse* remains a strong candidate ending, not a fixed endpoint.
 
 See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+
+## 2026-08-10 — Character-pressure outline becomes current structural hypothesis
+
+**Decision:** Adopt `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` as the strongest current structural hypothesis beneath the continuous-story reset. Do not treat it as canon or restore fixed book boundaries. The next work is character chronology, and characters are explicitly allowed to break the outline.
+
+**Decision:** Open provisionally with the Smoking Man at home authorizing a costly intervention because “this way, we still have leverage afterward,” interrupted by his young daughter, then cut immediately to Pieter. Move the two former opening lines to the current intended ending, where the Smoking Man reads them from Pieter's published book.
+
+**Decision:** Separate **JASON** and **JANUS**. JASON is the hidden human institutional lineage/network Pieter has already opposed for years before recognizing it as a conspiracy. JANUS is the later computational modelling system. Delay forecasting, attractor and JANUS machinery until JASON has acquired ordinary institutional history, conspiracy weight and human stakes.
+
+**Decision:** Make Recall a major lived movement. Seed it through Pieter's music/context problem, let Renske and Leila constrain its design, and let Samira, Noor and Tariq demonstrate both its concrete human good and its boundaries. Recall must save or materially improve named lives before later systemic arguments can threaten it.
+
+**Decision:** Keep Tariq's death as a major irreversible human event but reopen its location and mechanism. Amsterdam Centraal is no longer fixed current authority. The system should work well enough to save many people; Tariq's death should arise from his specific work, responsibility and action rather than prove a thesis. Use the death to create a cast-wide fracture in grief and responsibility rather than a single designed defection.
+
+**Decision:** Shelve the recovered/impossible physical 2026 copy of *Collapse* and causal-bootstrap route as active planning. The current late-story direction is Pieter choosing to publish a book whose contents and effects remain uncontrolled and unexplained. No theory certifies art as a working mechanism.
+
+**Decision:** Use recontextualization selectively: some scenes, lines, objects and choices should gain layers later, but ordinary life must remain ordinary often enough to avoid puzzle-box reading. For load-bearing scenes, use the diagnostic: if another cast member could replace the character without materially changing the scene, the scene may still be architecture wearing a person's face.
+

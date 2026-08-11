@@ -1,51 +1,80 @@
 # Open questions
 
-## CURRENT RESET QUESTIONS — 10 August 2026
+## CURRENT CHARACTER-PRESSURE QUESTIONS — 10 August 2026
 
-These questions take precedence over older open-question inventories below. Do not solve them by restoring superseded trilogy architecture.
+These questions take precedence over the inherited inventories below. Do not solve them by restoring superseded trilogy architecture or by casting characters into predetermined philosophical roles.
 
-### Continuous human story
+### Character chronology
 
-- What concrete conflicts make Pieter's early/middle life compelling before mature AI arrives?
-- Which attempts to preserve belonging through explicit structure succeed technically while changing or failing to recreate the lived thing Pieter valued?
-- What reader-facing desires and partial payoffs carry the story across the decades?
-- Can the whole story be described compellingly without the terms emergence, agency, noosphere, prophecy, attractor, or ontological collapse?
+- Where are Pieter, Renske, Koen, Eva, Leila, Samira, Noor, Tariq and the Smoking Man in each major decade?
+- Who knows whom when, and which current connections are actually plausible?
+- What happens in each person's life while Pieter is absent?
+- Which relationships fade, resume, change form or become permanently impossible?
+- Which current outline beats fail the character-specificity test once those lives are written?
 
-### Relationships
+### JASON before conspiracy
 
-- Which recurring characters actually matter enough to carry long emotional history?
-- For each: what did they once share with Pieter, what became irreversible even after understanding, and what independent life later lets them surprise him?
-- Who plausibly trusts, resists, qualifies or ignores future modelling for reasons arising from their own life rather than a required philosophical role?
-- Does Samira remain the strongest candidate for a painful disagreement over predictive authority, or does the rebuilt relationship history point elsewhere?
+- What is the first concrete dispute in which Pieter encounters JASON as an ordinary institutional opponent?
+- Which later conflicts make “those people again” feel earned without implying that JASON is following Pieter?
+- What does Pieter wrongly think JASON stands for during those years?
+- What evidence finally forces Pieter, Eva and the others to reclassify ordinary institutional coordination as conspiracy?
+- When does the Smoking Man first meet Pieter, and what does each think the disagreement is about at the time?
 
-### Janus / future modelling
+### Recall
 
-- Does Janus intensify the central human problem strongly enough to remain a major plotline?
-- How does predictive knowledge gain practical authority without formal sovereignty?
-- What genuine benefits make reliance on forecasts ethically difficult to reject?
-- How do forecasts become inputs to the systems they model?
-- Which apparent distributed-agency effects remain useful as interpretation rather than required proof?
+- Which earlier music/context scene works completely on its own while later becoming one seed of Recall?
+- What exact human problem turns Pieter's personal tool into something Leila sees as assistive infrastructure?
+- Which named scenes make the reader emotionally protective of Recall before JASON/JANUS reframes it?
+- How specifically do Renske, Leila, Samira, Noor and Tariq change Recall's design or moral boundaries?
+- Which benefits and new frictions make mature Recall feel ordinary rather than miraculous?
 
-### Amsterdam
+### Tariq and the fracture
 
-- What exact human/technical chain makes Tariq the sole death while preserving the system's genuine civic success?
-- How does Amsterdam pay off earlier relationship history rather than merely demonstrate a concept?
-- How does Samira's experience remain devastating without punishing her for a prior belief?
+- What exact mature-infrastructure event kills Tariq because of his actual work, obligations and choices?
+- Where does it happen? Amsterdam Centraal is quarry, not a requirement.
+- How does the surrounding system genuinely save others while still distributing fatal risk to Tariq's position?
+- What did JASON's opening intervention actually change, and how does that causal chain reach Tariq without selecting him personally?
+- What larger expected harm did the Smoking Man plausibly believe he was reducing?
+- What does Samira need from grief that conflicts with Pieter's need to explain?
+- How do Eva, Leila, Koen, Renske and Noor each make the fracture less reducible to Pieter versus JASON?
 
-### Recovered book / late story
+### Forecasting / JANUS
 
-- Does the impossible 2026 artifact remain the strongest escalation once the continuous human story is rebuilt?
-- What ordinary explanations can the fellowship genuinely rule in/out without turning the novel into a puzzle box?
-- How do long-running real interventions create apparent convergence beyond model circularity?
-- What remains unknown because the map is not the terrain?
-- What final action emerges from the completed story? Publishing *Collapse* remains only a candidate.
+- What first reveals that JASON's interventions use an implausibly long planning horizon?
+- Which old forecasting methods are useful, failed, embarrassing or merely strange?
+- How does Pieter encounter convergence before anyone gives him the word *attractor*?
+- What does JANUS actually model, at what confidence, and where does it visibly fail?
+- What counterfactual test removes Recall without turning JANUS into a philosophical vending machine?
+- What evidence supports the claim that expected control surfaces migrate rather than stabilize?
+
+### 1989 and the open years
+
+- Which JASON record makes 1989 newly significant enough to trigger the Berlin flashback?
+- How much of Berlin should be lived before the reader returns to the investigation?
+- Which hacker/Internet scenes already establish felt openness without needing conceptual commentary?
+- How does the story show that post-2001 convergence is new rather than simply the old attractor returning?
+
+### Dread and moral problem
+
+- Which ordinary successes make convergence feel beneficial and therefore more frightening?
+- Which scenes make “nobody is driving” initially feel like victory before the Smoking Man destroys that interpretation?
+- How does Tariq's old concern about a manual route recur without becoming proof that he was simply right?
+- How far can the story press the distinction between coordination and higher-order agency without certifying an emergent mind?
+
+### Final intervention
+
+- What lived experiences lead Pieter from steering modeled futures to seeking a change in reachable possibility-space?
+- Which historical objects/acts earn their place in the late investigation rather than becoming a tour of clever references?
+- Why does publishing a book become plausible to Pieter without supplying a theory that art “works”?
+- What specific objections do Eva, Leila, Koen, Samira and Renske make because of their own histories?
+- Does the Smoking Man receiving the physical copy still feel inevitable rather than mechanically symmetrical after the character chronology is complete?
 
 ### Form
 
-- After the continuous story passes, where are its natural irreversible breaks?
+- After the character chronology and scene-level story exist, where are the natural irreversible breaks?
 - How many books, if any, do those breaks imply?
-- Do the existing three titles still fit those naturally discovered volumes?
-- Do the two opening lines survive all five tests?
+- Do any old volume titles still fit naturally?
+- Does the current opening/ending frame survive prose-level testing?
 
 ---
 

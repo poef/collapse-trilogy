@@ -2,6 +2,21 @@
 
 **Status: CURRENT PLANNING AUTHORITY**
 
+## Later structural checkpoint — same day
+
+The reset remains the planning authority, but its first Janus/Amsterdam/impossible-book hypotheses have now been overtaken by `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. In particular:
+
+- use **JASON** for the human institutional lineage/network and **JANUS** for the later computational model;
+- let Pieter know JASON for years as an ordinary opponent before recognizing a conspiracy;
+- delay forecasting/attractor machinery until much later;
+- treat Recall as a major lived human movement;
+- keep Tariq's death but reopen the exact event/location; Amsterdam Centraal is quarry, not fixed mechanism;
+- replace the designed single alignment fracture with a cast-wide grief/responsibility fracture after Tariq's death;
+- shelve the recovered/impossible physical 2026 *Collapse* route;
+- current provisional opening is the Smoking Man's “leverage afterward” scene; the former opening lines now close the novel.
+
+These are working structural hypotheses rather than canon and should yield to character chronology if necessary.
+
 This note supersedes the current authority of the three-book conceptual allocation, the nine-part macrostructure, the responsibility → agency → causal-freedom spine, emergent-Humanity/Babel as destination, operational magic, and the book-as-spell as a fixed ending.
 
 It does **not** delete those ideas. They remain quarry and may return if the rebuilt story earns them.
@@ -94,11 +109,13 @@ For each important recurring person, eventually answer:
 2. What happened that could not be undone even after everyone understood it?
 3. What independent life did this person build that later allows them to surprise Pieter?
 
-Current high-value relationships include Renske, Koen, Samira, Tariq and later Moth, but no character is retained merely to fill a philosophical function.
+Current high-value relationships include Renske, Koen, Eva, Leila, Samira, Noor and Tariq; the Smoking Man is a strong parallel long-life figure. Moth is now quarry rather than a required structural role. No character is retained merely to fill a philosophical function.
 
-If future modelling becomes a central conflict, people close to Pieter need plausible independent reasons to trust, resist, qualify or ignore it. Do not pre-sort the cast into Pieter versus Janus camps.
+If future modelling becomes a central conflict, people close to Pieter need plausible independent reasons to trust, resist, qualify or ignore it. Do not pre-sort the cast into Pieter versus JASON camps.
 
 ## Janus — reframed and on probation
+
+**Status note:** The detailed route in this section is superseded as active planning by `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`; retain it as reset-era quarry.
 
 Janus currently earns its place most strongly as a **future-modelling problem**, not as proof of distributed agency.
 
@@ -117,6 +134,8 @@ Distributed agency, higher-order intelligence and historical attractors may rema
 
 ## Amsterdam
 
+**Status note:** The detailed route in this section is superseded as active planning by `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`; retain it as reset-era quarry.
+
 Amsterdam remains a strong candidate irreversible rupture because it can embody the core at large human scale without needing to prove a theory.
 
 The system should remain a genuine civic boon. Tariq remains the sole death. Samira's plea may be understood correctly while the coordinated response still fails to change in time.
@@ -124,6 +143,8 @@ The system should remain a genuine civic boon. Tariq remains the sole death. Sam
 Do not make Amsterdam punishment for a character's beliefs or proof that one side of a philosophical dispute was right.
 
 ## The impossible book and future modelling
+
+**Status note:** The detailed route in this section is superseded as active planning by `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`; retain it as reset-era quarry.
 
 The recovered 2026 *Collapse* remains a strong candidate escalation because it turns the same problem toward the future.
 

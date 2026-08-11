@@ -1,5 +1,8 @@
 # Opening and narrator
 
+**STATUS UPDATE — SUPERSEDED AS CURRENT OPENING:** The current provisional opening is the Smoking Man at home authorizing a costly intervention because it preserves “leverage afterward,” interrupted by his young daughter, followed immediately by Pieter. The two lines below are now the current intended *ending* read by the Smoking Man. Retain the Berlin-opening material and tests as quarry. See `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`.
+
+
 **Status: REOPENED / OPENING ON NOTICE — 10 August 2026**
 
 ## Current opening candidate

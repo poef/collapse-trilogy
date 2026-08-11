@@ -4,63 +4,63 @@ Last updated: 2026-08-10
 
 ## Current phase
 
-**Continuous-story reset / pre-outline rebuild.**
+**Continuous-story rebuild / character chronology next.**
 
-The earlier trilogy architecture is no longer current planning authority. Do not draft new book outlines yet.
+The earlier trilogy architecture is no longer current planning authority. A new continuous-story structural hypothesis now exists, but it is deliberately subordinate to character life.
 
 ## Authority order
 
 1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
 2. `CANON.md`
-3. `themes/PREMATURE-CRYSTALLIZATION.md`
-4. `PROJECT.md`
-5. `WORKFLOW.md`
+3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — current working structural hypothesis, not canon
+4. `themes/PREMATURE-CRYSTALLIZATION.md`
+5. `PROJECT.md`
+6. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat the older material as historical quarry.
 
-## What has been reopened
+## Current structural hypothesis
 
-- exact trilogy form and book boundaries;
-- *Emergence / Agency / Chrysalis* as final title set;
-- nine-act / three-era macrostructure;
-- responsibility → agency → causal-freedom philosophical spine;
-- agency-at-scale as Book II's required proof;
-- emergent Humanity/Babel as destination;
-- operational magic/noosphere as plot machinery;
-- book-as-spell / Ananke adaptation mechanism as fixed ending;
-- exact final interpretation and placement of the opening two lines.
+The strongest current route is a lived long-form story with a mystery engine and a gradually deepening dread register rather than a pre-assigned trilogy of genres.
 
-## What currently looks strongest
+Key moves:
 
-- premature semantic / ontological collapse as central concern;
-- belonging and the inability to fully articulate/recreate lived emotional value as Pieter's human entry point;
-- early/middle conflict arising from attempts to preserve community through increasingly explicit structures;
-- AI mediation as genuine liberation before its limits become visible;
-- relationships that accumulate independent history and later disagreement;
-- Amsterdam as an irreversible human rupture, with Tariq the sole death;
-- Janus as future-modelling / predictive-authority pressure;
-- the impossible 2026 artifact as a later escalation;
-- model-mediated society and long-running attempts to change represented futures;
-- epistemic restraint: models are not reality and apparent convergence is not proof of destiny.
+- open with the Smoking Man authorizing a costly intervention because it preserves **leverage afterward**, then cut immediately to Pieter;
+- let Pieter recognize **JASON** as an institution he has already opposed for years;
+- show those earlier conflicts in real time before Pieter classifies JASON as a conspiracy;
+- delay the forecasting machinery until the conspiracy has acquired human and historical weight;
+- distinguish **JASON** (human institutional lineage/network) from **JANUS** (later computational model);
+- let Recall develop from Pieter's lived context/music problem through Renske, Leila, Samira, Noor and Tariq, and show it saving named people;
+- let Tariq die in a mature-infrastructure event whose exact mechanics/location remain open while the overall system still saves others;
+- let his death fracture the cast through incompatible grief and responsibility rather than a designed single defection;
+- use JASON/JANUS evidence later to expose long-range convergence, 1989 as an anomalous opening of future-space, and the failure of stable control surfaces;
+- preserve the final moral problem: Pieter cannot know that reopening possibility is kinder than convergence;
+- current ending: Pieter publishes a book whose effects he cannot control; the Smoking Man reads the two former opening lines as the novel ends.
 
-## Opening
+## Material explicitly overruled as current route
 
-The opening two lines remain in place **on notice**. Do not protect them from later removal testing.
+- fixed Book I / II / III genre architecture;
+- Amsterdam Centraal as the fixed location/mechanism of Tariq's death;
+- one trusted character cleanly aligning with JASON/JANUS as the primary fracture;
+- Moth as a required investigator or Book II entry point;
+- Janus as one combined human/distributed entity;
+- the impossible/recovered physical 2026 copy of *Collapse* as the active late-story mystery;
+- causal bootstrap / pre-existing-book machinery;
+- book-as-spell as a proven mechanism;
+- front-loaded forecasting/attractor exposition;
+- Berlin as obligatory chronological opening.
+
+These remain quarry unless re-earned.
 
 ## Manuscript status
 
-The existing Book I manuscript and all drafted scenes are **sacrificial quarry** during the rebuild. Do not patch them linearly to fit the reset. First establish the continuous story; then recover useful prose.
+The existing Book I manuscript and drafted scenes remain **sacrificial quarry**. Do not patch them linearly into the new outline. Recover prose only after the character chronology clarifies which scenes still belong.
 
-## Current working stress test
+## Immediate next work when resumed
 
-`planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md` now exercises the first reset pass against existing quarry. It identifies a provisional accumulated conflict spine, runs a first plain-language story test and reader-payoff ladder, and currently prefers testing one continuous early company rather than resetting Pieter into a second platform company. This is **not planning authority** and may fail under biography/source-firewall review.
-
-## Immediate next work
-
-1. Stress-test the one-company corridor against source fictionalization and character lives.
-2. Choose which early-company colleague besides Koen remains important enough to carry history through Pieter's exit.
-3. Build Koen's and Renske's independent offstage trajectories through the middle decades.
-4. Test Samira, Leila and Koen as independently motivated users/critics of future modelling.
-5. Rebuild Amsterdam's causal chain without requiring the old distributed-agency/credential anomaly.
-6. Then run a keep/merge/remove pass over existing manuscript quarry.
-7. Only after the continuous story survives those tests, identify natural irreversible breaks and reconsider form/volume count.
+1. Build decade-by-decade lives for Pieter, Renske, Koen, Eva, Leila, Samira, Noor, Tariq and the Smoking Man.
+2. Mark who knows whom when, what happens offstage, and which relationships fade, resume or become irreversible.
+3. Run the character-specificity test against every load-bearing scene in the new outline.
+4. Let characters break or relocate structural beats rather than casting them into roles.
+5. Only then begin a scene-level drafting/recovery plan.
+6. Natural book boundaries remain deferred.
