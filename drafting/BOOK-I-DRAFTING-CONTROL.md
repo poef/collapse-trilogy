@@ -163,9 +163,9 @@ The following order is established even where exact years remain provisional:
 
 - **1989:** Berlin Wall opening; Pieter is seventeen.
 - **Early to mid-1990s:** campus network, Underworld, Game of Life, hacker life, trespass, and changing legal stakes.
-- **1997:** Pieter begins work for the predecessor company and is already its open-core architect during HIP'97. HIP remains emotionally and narratively non-entrepreneurial: he has no plan for a company of his own and does not treat the camp as an incubator.
-- **1998:** administrative delay prompts Pieter to create a one-person company and invoice the still-operating predecessor. The staged architecture payment supplies runway.
-- **1999:** the predecessor fails; Pieter's one-person company becomes the continuity vehicle; clients follow; former colleagues and hacker friends join as co-owners.
+- **1997:** Pieter begins work for Netvorm and is already its open-core architect during HIP'97. HIP remains emotionally and narratively non-entrepreneurial: he has no plan for a company of his own and does not treat the camp as an incubator.
+- **1998:** administrative delay prompts Pieter to create a one-person company and invoice the still-operating Netvorm. The staged architecture payment supplies runway.
+- **1999:** Netvorm fails; Pieter's one-person company becomes the continuity vehicle; clients follow; former colleagues and hacker friends join as co-owners.
 - **1999–2000:** living-room shared company; first office in leftover space inside the hosting friends' old bank building.
 - **31 December 1999 / 1 January 2000:** Y2K rollover.
 - **2000:** unexpected Saturday disaster if the historical event survives fictionalization; exact place remains open.

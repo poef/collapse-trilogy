@@ -99,7 +99,7 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 - **Status:** PROVISIONAL ANCHOR / RESEARCH.
 - **Turn:** PGP becomes practically irreversible; a personal future feels possible; dismantling proves that something temporary can still have been real.
-- **Day-job boundary:** Pieter already works for the predecessor company, but HIP is not an incubator in his mind and he has no plan for a company of his own.
+- **Day-job boundary:** Pieter already works for Netvorm, but HIP is not an incubator in his mind and he has no plan for a company of his own.
 - **End state:** no entrepreneurial plan; only loss, adulthood, and the need to carry belonging elsewhere.
 
 # Part II — Building, fracture, and power
@@ -108,7 +108,7 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 - **Status:** SOURCE-DERIVED / COMPOSITE.
 - **Period:** late 1997 into 1998; the job began before HIP'97.
-- **Turn:** after HIP, Pieter returns to his existing work as chief architect of an open core at a small predecessor company and insists that the foundation remain free.
+- **Turn:** after HIP, Pieter returns to his existing work as chief architect of an open core at a small Netvorm and insists that the foundation remain free.
 - **Boundary:** employment already exists during HIP, but the idea of his own company does not.
 - **Financial seed:** substantial staged architecture payment begins; most will become runway.
 
@@ -128,7 +128,7 @@ The detailed implementation proposal for the opening and cards 1–12 is `drafti
 
 - **Status:** SOURCE-DERIVED / COMPOSITE.
 - **Period:** 1999.
-- **Turn:** the predecessor collapses; Pieter's one-person company becomes the continuity vehicle, clients contact the person they know, and open infrastructure survives proprietary ownership.
+- **Turn:** Netvorm collapses; Pieter's one-person company becomes the continuity vehicle, clients contact the person they know, and open infrastructure survives proprietary ownership.
 - **Recruitment:** one hacker friend says yes immediately; one brilliant colleague needs several days to accept being invited as an owner.
 
 ## 17. Four computers in the living room

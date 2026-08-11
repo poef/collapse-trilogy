@@ -14,6 +14,7 @@ These questions take precedence over the inherited inventories below. Do not sol
 
 ### JASON before conspiracy
 
+- **Promising option, not decision:** JASON may have public archival/preservation roots or recurring institutional work around durable memory, with a long-running fault line around **who owns the past once something has been made public?** See `planning/JASON-ARCHIVAL-MEMORY-OPTION-2026-08-11.md`.
 - What is the first concrete dispute in which Pieter encounters JASON as an ordinary institutional opponent?
 - Which later conflicts make “those people again” feel earned without implying that JASON is following Pieter?
 - What does Pieter wrongly think JASON stands for during those years?
@@ -1016,3 +1017,48 @@ Do not settle these before the hostile review unless the review itself requires 
 - How much causal provenance does mature generated software preserve, and how can that provenance itself be manipulated or lost?
 - How detailed can individual-body medical models plausibly become by the 2050s/60s without turning the future into handwaving?
 - Which AI–human misunderstanding scenes can show the new workflow while remaining funny because the human request was underspecified rather than because the AI is incompetent?
+
+## Large-life / fast-book chronology — 11 August 2026
+
+- What first ordinary public dispute brings Pieter into conflict with JASON, and when?
+- Which later pre-conspiracy encounters are genuinely needed to earn “those people again” rather than merely demonstrate recurrence?
+- How many on-page encounters are needed for Pieter's relation to Samira to move from Recall validation to genuine personal affection?
+- How much Tariq must the reader see before his death while preserving that Pieter does not know him well?
+- Does Noor's strong existing material remain necessary in the compressed story, and which parts survive independently of the old future chronology?
+- Does the old Leila–Samira mother/daughter relation survive the character-first test, or does it tie too much of the cast together?
+- What late calendar date emerges naturally once Recall maturation, Samira's life and Tariq's infrastructure career are placed, without inheriting 2048?
+
+
+## 2026-08-11 — natural density / emotional stress test
+
+### Q: What is *Collapse*'s natural narrative density?
+
+**OPEN — test, do not decide by outline preference.**
+
+Compare roomy, compressed and variable-density realizations where the difference matters. The current compressed design is viable enough to continue testing, but no equally developed roomy alternative has yet been compared.
+
+See `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.
+
+### Q: How does Pieter's relationship with Samira become personal rather than Recall-functional?
+
+**OPEN — primary relationship stress test.**
+
+Do not fill this with a generic connective scene. Build incompatible histories and test their later emotional consequences.
+
+### Q: Who is Tariq when his death, profession and infrastructure function are temporarily removed?
+
+**OPEN — resolve before death-mechanism design.**
+
+At least one substantial Samira/Tariq beat should work if Tariq never dies and should have zero infrastructure/fallback/JASON content.
+
+### Q: Are the final objections one scene?
+
+**OPEN.**
+
+The current five objections are a useful inventory of moral pressure, not a required council scene. Test distributed encounters, actions, refusals and silences.
+
+### Q: Can a later apparently prophetic *Collapse* remain fully compatible with an ordinary explanation?
+
+**YES — promising interpretation, not canon mechanism.**
+
+Selection bias across a huge population of imagined futures can make one later text appear uncannily predictive. Preserve this as an author-side ordinary explanation; do not explain it merely to secure plausibility. See `planning/PREDICTIVE-BOOK-SELECTION-BIAS-OPTION-2026-08-11.md`.

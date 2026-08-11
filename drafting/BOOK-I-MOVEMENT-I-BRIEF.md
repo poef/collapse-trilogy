@@ -35,7 +35,7 @@ By the end of HIP'97:
 - he has learned that usefulness, technical creation, and shared systems can earn him a place;
 - he has also seen the first legal and moral limits of that route;
 - temporary community has proved materially possible and emotionally impermanent;
-- he already works for the predecessor company, but has no thought of creating a company himself;
+- he already works for Netvorm, but has no thought of creating a company himself;
 - Renske, if retained in the movement, represents a possible continuation beyond the camp rather than an established romance;
 - the reader should want this world to survive before later books show what it could not survive;
 - HIP expands Pieter's idea of community from a local circle into a geographically distributed network whose members remain experientially close through the Internet.
@@ -66,7 +66,7 @@ Berlin is involuntary historical participation. HIP is intentional social constr
 - The next page begins **Berlin — 9 November 1989**.
 - No 2048 crisis scene intervenes.
 - Pieter is seventeen in Berlin.
-- HIP'97 remains emotionally pre-entrepreneurial even though Pieter already has a job at the predecessor company.
+- HIP'97 remains emotionally pre-entrepreneurial even though Pieter already has a job at Netvorm.
 
 ### Required functions
 
@@ -87,7 +87,7 @@ Berlin is involuntary historical participation. HIP is intentional social constr
 - The SunOS/SPARC-style security episode.
 - The PGP publication as the irreversible technical act witnessed at HIP.
 - A short Canterbury interlude, now retained with the final-family-holiday framing.
-- A fictionalized 1994 residence-network and users'-association bridge, followed by the local group dispersing into a wider Internet community and Pieter beginning work for the predecessor company.
+- A fictionalized 1994 residence-network and users'-association bridge, followed by the local group dispersing into a wider Internet community and Pieter beginning work for Netvorm.
 
 ### Not admitted yet
 
@@ -647,7 +647,7 @@ Prevent a four-year blank between the legal rupture and HIP while preserving HIP
 - The separate users' association handles formal obligations without becoming identical to the original group.
 - Friends redirect into system administration, authorized security, study, and other adult obligations.
 - The Internet becomes ordinary in this unusual campus pocket before it becomes ordinary elsewhere; do not generalize that access to society at large.
-- Pieter begins work for the predecessor company in 1997 as architect of an open core. He does not imagine founding his own company.
+- Pieter begins work for Netvorm in 1997 as architect of an open core. He does not imagine founding his own company.
 - HIP arrives as the prospect of making the geographically distributed community physical.
 
 ### Primary conceptual load
@@ -657,7 +657,7 @@ A local community can become geographically distributed without becoming less re
 ### Guardrails
 
 - no startup-origin framing;
-- no retrospective claim that the predecessor company inevitably leads to Pieter's later career;
+- no retrospective claim that Netvorm inevitably leads to Pieter's later career;
 - no suggestion that every former hacker chooses the same legal or professional path.
 
 ## 10. Building HIP
@@ -668,7 +668,7 @@ REQUIRED OPEN INVENTION / RESEARCH.
 
 ### Date
 
-Preparation leading into August 1997. Pieter already works for the predecessor company but does not imagine founding his own.
+Preparation leading into August 1997. Pieter already works for Netvorm but does not imagine founding his own.
 
 ### Immediate desire
 
@@ -780,7 +780,7 @@ The camp is designed to disappear. Publication can make information irreversible
 - Camp infrastructure is dismantled. The clotheslines come down, but the cheap pegs are not inventoried or preserved; once the machines leave, their numbers stop meaning anything.
 - Renske raises a practical question about contact after the camp and gives Pieter a continuation that is possible but not secured.
 - The final beat moves through teardown and the journey home into IRC/email contact, where handles now carry remembered bodies and voices.
-- Pieter returns to his existing job at the predecessor company. He has no entrepreneurial plan.
+- Pieter returns to his existing job at Netvorm. He has no entrepreneurial plan.
 
 ### Irreversible change
 
@@ -801,7 +801,7 @@ The movement closes after teardown and return. Pieter has a job, a possible rela
 - exact role and visibility of PGP 5.0i at HIP'97;
 - who could plausibly explain it to Pieter;
 - teardown sequence, transport, weather, exhaustion, and remaining site traces;
-- whether the final beat occurs at the site, during travel home, or at the predecessor company's desk.
+- whether the final beat occurs at the site, during travel home, or at Netvorm's desk.
 
 ## 5. Compact Movement I cast
 
@@ -1149,7 +1149,7 @@ The author approved the movement brief after the following choices and correctio
 9. **Pieter's silence:** make it situational model-building, contrasted with fuller presence among trusted people.
 10. **Dialogue and narration:** use interrupted, partially explicit early/middle conversation and preserve ordinary temporal/comparative links in narration; reserve unusually clean compression for music-aided and connected late-era communication.
 11. **Renske entry:** introduce her during HIP preparation through volunteer coordination.
-12. **Movement ending:** end through teardown, journey home, renewed online contact, and return to the existing predecessor-company job.
+12. **Movement ending:** end through teardown, journey home, renewed online contact, and return to the existing Netvorm job.
 13. **Early network:** replace any 1990–1992 Internet assumption with Crosslink, a fictionalized serial ring network built from discarded university equipment.
 14. **HIP texture:** include real peg-dhcp; retain Pieter's horsefly reaction for the test with an explicit identification-risk marker.
 15. **HIP function:** treat the camp as the bookend where Pieter's community expands from a local circle into a geographically distributed but experientially close Internet community.

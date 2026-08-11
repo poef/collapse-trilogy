@@ -29,8 +29,8 @@ Transferable truths:
 - technical brilliance is distributed across the group rather than concentrated in the founder;
 - a later high-speed residence network creates pressure to institutionalize membership, support, and student representation;
 - the original group protects its culture by moving those obligations into a separate organization;
-- Pieter already works for the predecessor company during HIP'97, but the idea of his own company does not yet exist and HIP must remain free of entrepreneurial hindsight;
-- the source chronology is deliberately spaced: predecessor employment in 1997, one-person invoicing company in 1998, predecessor bankruptcy and recruitment into a shared venture in 1999.
+- Pieter already works for Netvorm during HIP'97, but the idea of his own company does not yet exist and HIP must remain free of entrepreneurial hindsight;
+- the source chronology is deliberately spaced: Netvorm employment in 1997, one-person invoicing company in 1998, Netvorm bankruptcy and recruitment into a shared venture in 1999.
 
 High-risk source fingerprint:
 
@@ -48,16 +48,16 @@ Fictionalization rules:
 - do not make every later expert originate in the same room;
 - preserve the distinction between the informal original group and the formal users' organization.
 
-## Source cluster B — predecessor company and open core
+## Source cluster B — Netvorm and open core
 
 **Provenance:** PERSONAL SOURCE
 
 Transferable truths:
 
-- Pieter begins working for the predecessor in 1997 and is already chief architect of an open-source core during HIP'97;
-- a predecessor company receives a large grant and pays him a substantial staged architecture fee;
-- in 1998, while the predecessor still operates, administrative delay prompts Pieter to create a one-person company and invoice;
-- the predecessor fails in 1999, after which the one-person company becomes a shared venture;
+- Pieter begins working for Netvorm in 1997 and is already chief architect of an open-source core during HIP'97;
+- Netvorm receives a large grant and pays him a substantial staged architecture fee;
+- in 1998, while Netvorm still operates, administrative delay prompts Pieter to create a one-person company and invoice;
+- Netvorm fails in 1999, after which the one-person company becomes a shared venture;
 - clients follow Pieter because he is known to their technical staff and controls the open foundation;
 - a proprietary editorial layer survives temporarily but is eventually replaced wholesale;
 - open infrastructure outlives the institution that funded it.

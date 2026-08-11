@@ -848,7 +848,7 @@ recognition becomes possible.
 ### 2026-08-03 — The first software company is distinct from the secure-hosting company
 
 **Status:** ACCEPTED STRUCTURAL DIRECTION
-**Decision:** Pieter begins working for the predecessor company in 1997 and already has that job during HIP'97, but has no plan for a company of his own. Administrative delay prompts him to create a one-person software/CMS company in 1998. When the predecessor fails in 1999, that company becomes the continuity vehicle and friends and former colleagues join as co-owners. Long-time hacker friends independently operate secure hosting in an old bank building; Pieter's company later rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.
+**Decision:** Pieter begins working for Netvorm in 1997 and already has that job during HIP'97, but has no plan for a company of his own. Administrative delay prompts him to create a one-person software/CMS company in 1998. When Netvorm fails in 1999, that company becomes the continuity vehicle and friends and former colleagues join as co-owners. Long-time hacker friends independently operate secure hosting in an old bank building; Pieter's company later rents leftover office space there and hosts its servers with them. Shared lunches, crises, and technical intimacy give him knowledge of actual infrastructure use without making him founder or owner of every venture.
 **Reason:** The spaced chronology is truer to the source ecology and gives the transition from hacker belonging to enterprise room to develop. It preserves peer competence and prevents Pieter from absorbing the entire early Web into his biography.
 **Consequences:** HIP'97 remains entrepreneurially innocent despite Pieter's existing day job. The 1998 one-person year becomes a solitary bridge; the shared company begins only after the 1999 failure. The hosting friends require independent biographies. The dot-com insight may arise from proximity, but the later private bet remains Pieter's fictional choice.
 
@@ -1575,3 +1575,34 @@ See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 **Decision:** Downgrade fixed messiah/sacrifice, three-wizard, crypto three-book escalation, Ananke, Babel-as-solution and proven book-as-spell manifestations to quarry unless the lived story independently earns them.
 
 See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
+
+
+## 2026-08-11 — natural-density experimentation replaces premature density choice
+
+**Decision type: DEVELOPMENT METHOD — current**
+
+Do not decide that *Collapse* is globally roomy or globally compressed from outline reasoning alone. AI-assisted development makes materially different realizations cheap enough to test. Compare roomy, compressed and variable-density versions where the answer matters.
+
+The large-life/fast-book structure remains a live hypothesis, not a new canon form. Claude's first external stress test demonstrates viability and identifies pressure points; it does not prove superiority because it did not compare an equally developed roomy alternative.
+
+See `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.
+
+## 2026-08-11 — Samira and Tariq remain the emotional stress test
+
+**Decision type: DEVELOPMENT PRIORITY — current**
+
+Use Samira and Tariq to discover whether the chosen density earns emotional memory. Pieter–Samira must become personally meaningful beyond Recall. Tariq must first exist as Samira's brother independently of his eventual death, infrastructure function, fallback motif, JASON or Pieter's investigation.
+
+Do not solve either problem by adding connective scenes merely because the outline requires them.
+
+## 2026-08-11 — external models are pressure instruments, not votes
+
+**Decision type: AI COLLABORATION METHOD — current**
+
+Use models such as Claude for targeted adversarial readings and blind comparisons where useful. Agreement is not confirmation. Preserve what the review exposes and independently test conclusions that exceed the evidence supplied to the reviewer.
+
+## 2026-08-11 — predictive-book selection bias remains available
+
+**Decision type: INTERPRETIVE OPTION — promising, not canon**
+
+A later *Collapse* that appears frighteningly predictive may be compatible with ordinary selection bias across a very large population of books and imagined futures. This preserves non-magical ambiguity and does not restore the superseded recovered-2026-book causal bootstrap.

@@ -158,11 +158,11 @@ Pieter becomes one contributor to a negotiated system rather than sole inventor 
 
 Meet them before Recall rescues anything.
 
-Samira's discontinuities affect real commitments and autonomy. Noor has her own relationship to those discontinuities. Tariq is her brother and has his own work, humour, irritations, obligations and engineering instincts.
+Samira's discontinuities affect real commitments and autonomy. Noor has her own relationship to those discontinuities. Tariq is her brother and has his own work, humour, irritations, obligations, tastes and history with Samira.
 
-Tariq prefers inspectable systems and physical fallbacks because he works with mechanisms that fail in ways specifications did not anticipate.
+**Current development guardrail:** do not introduce Tariq primarily through infrastructure competence, manual fallbacks, edge cases or any feature that exists mainly to prepare his death. At least one substantial Samira/Tariq beat should still be worth keeping if Tariq never dies in the novel.
 
-The three already possess a family and relationship system before Pieter enters their problem.
+They already possess a family and relationship system before Pieter enters their problem.
 
 ## 15. Recall works
 
@@ -186,17 +186,15 @@ Noor can experience successful continuity as both mercy and a new pressure: reas
 
 Recall is good. Recall is complicated. Neither fact cancels the other.
 
-## 17. Tariq and the manual door
+## 17. Tariq and the manual door — provisional later beat
 
-As Recall and connected mediation become infrastructure, Tariq's concern remains concrete rather than ideological.
+This remains a strong candidate **only after Tariq has been developed independently of his eventual death and infrastructure function**. His profession and exact systems competence are not yet settled.
 
-What happens to the person the system cannot classify? Can someone still operate outside mediation? Does the door still open manually?
+If this beat survives, his concern should remain concrete rather than ideological. His sister benefits too obviously from Recall for him to become a generic technology refuser.
 
-His sister benefits too obviously from Recall for him to become a generic technology refuser.
+A possible lived concern is whether an excellent mediated system still leaves a usable route for the exception or for someone who cannot be classified.
 
-A system can be excellent and still need a route for the exception.
-
-Do not foreshadow his death here.
+Do not use this beat to foreshadow his death, and do not preserve it merely because the later death mechanism would benefit from it.
 
 ## 18. JASON around Recall
 
@@ -503,21 +501,23 @@ Once distributed, people may misunderstand it, ignore it, translate it, alter it
 
 Loss of control is not proof of effectiveness.
 
-## 40. The objections
+## 40. The objections — pressure inventory, not a required scene
 
-There is no single final moral objector.
+There is no single final moral objector. The following are **forms of pressure the ending must have earned**, not a requirement that five people gather and state propositions. Test whether they arise in separate encounters, actions, refusals, silences or a smaller confrontation.
 
-Eva: you do not know this will do anything.
+Eva's pressure: Pieter does not know this will do anything.
 
-Leila: you do not know whose stability you are gambling with.
+Leila's pressure: he does not know whose stability he is gambling with.
 
-Koen: who authorized you?
+Koen's pressure: what gives Pieter authority to make the intervention?
 
-Samira: preserving hypothetical possibilities is not obviously more important than lives people actually chose.
+Samira's pressure: preserving hypothetical possibilities is not obviously more important than lives people actually chose.
 
-Renske's objection cuts closest to Pieter's recurring flaw: he may once again be treating the existence of an unresolved possibility as permission to act on someone else's behalf.
+Renske's pressure cuts closest to Pieter's recurring flaw: he may once again be treating the existence of an unresolved possibility as permission to act on someone else's behalf.
 
-Behind every objection is Tariq. Pieter has already seen what one rational intervention can cost a person unknown to the decision-maker.
+At draft time, each pressure must be biographically specific enough that it cannot simply be reassigned to another character. If it sounds like a panel discussion, redistribute or remove it.
+
+Behind all of this is Tariq. Pieter has already seen what one rational intervention can cost a person unknown to the decision-maker.
 
 He is considering doing something structurally similar at far greater scale.
 
@@ -585,14 +585,13 @@ This outline is not canon, but while it remains the current working structural h
 
 Do **not** produce another macro-outline first.
 
-Build character chronology underneath this structure:
+Use `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md` and treat Samira/Tariq as the next emotional stress test:
 
-- where Pieter, Renske, Koen, Eva, Leila, Samira, Noor, Tariq and the Smoking Man are at different ages;
-- who knows whom when;
-- what happens in their lives while Pieter is absent;
-- which relationships persist, break, resume or fade;
-- what each person wants before JASON matters;
-- how Recall changes each life specifically;
-- whether the planned choices above survive the character-specificity test.
+- build Tariq as Samira's brother before returning to profession/death mechanics;
+- test materially different Pieter–Samira relationship histories rather than inventing generic connective scenes;
+- use private chronology only where a later return needs it;
+- let roomy, compressed and variable-density versions compete on lived effect;
+- re-test the final moral pressures as character-specific reactions rather than a required ensemble scene;
+- keep the first ordinary JASON conflict unresolved until Pieter's actual work/life makes one route natural.
 
 The outline is expected to change under that pressure.

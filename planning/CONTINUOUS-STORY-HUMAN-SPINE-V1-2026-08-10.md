@@ -54,7 +54,7 @@ Do not rush from this into loss. The reader needs enough ordinary pleasure to mi
 
 ### 3. Employer collapse becomes the living-room company — 1999
 
-When the predecessor company fails, Pieter does not merely find another job. He tries to keep people, customers, code and working relationships from falling apart.
+When Netvorm fails, Pieter does not merely find another job. He tries to keep people, customers, code and working relationships from falling apart.
 
 He invites friends and colleagues into ownership and turns his home into shared infrastructure.
 

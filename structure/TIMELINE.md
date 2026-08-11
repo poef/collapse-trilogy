@@ -43,8 +43,8 @@ Do not use the labels in narration. They are continuity tools for changes in voi
 - **PROVISIONAL:** The CERN/SunOS/SPARC cleaning scene occurs around 1992–1994.
 - **CANON:** P finds belonging in technical outsider culture.
 
-### 1997 — predecessor work and HIP'97
-- **PROVISIONAL:** Pieter begins work for the predecessor company and is already its open-core architect during HIP'97.
+### 1997 — Netvorm work and HIP'97
+- **PROVISIONAL:** Pieter begins work for Netvorm and is already its open-core architect during HIP'97.
 - **CANON DIRECTION:** Employment is present, but the idea of Pieter's own company is not; HIP remains an emotional summit of belonging rather than a business incubator.
 - **PROVISIONAL:** HIP'97 becomes an emotional summit of the hacker-community strand.
 - **PROVISIONAL:** P forms or deepens a friendship and attempted love relationship there.
@@ -54,10 +54,10 @@ Do not use the labels in narration. They are continuity tools for changes in voi
 
 ### 1998 — one-person company
 - **PROVISIONAL:** A substantial staged architecture payment gives Pieter runway; unlike the source history, he retains a disclosed private reserve.
-- **PROVISIONAL:** Administrative delay at the still-operating predecessor prompts him to create a one-person company and invoice rather than wait.
+- **PROVISIONAL:** Administrative delay at the still-operating Netvorm prompts him to create a one-person company and invoice rather than wait.
 
 ### 1999 — predecessor failure and shared company
-- **PROVISIONAL:** When the predecessor fails, Pieter's one-person company becomes the continuity vehicle; clients follow technical trust and the open core.
+- **PROVISIONAL:** When Netvorm fails, Pieter's one-person company becomes the continuity vehicle; clients follow technical trust and the open core.
 - **PROVISIONAL:** Only then do friends and former colleagues join as co-owners.
 - **PROVISIONAL:** The living-room phase precedes the move into leftover office space inside an old bank building used by secure-hosting friends.
 

@@ -282,3 +282,32 @@ Current examples:
 - *Brave New World*: preserve genuine human desires and refusals; ask whether a benevolent adaptive system can still make them causally marginal.
 - *Illuminatus!*: preserve real conspirators and epistemic instability; ask what happens when uncertainty itself can be metabolised by coordination rather than simply destabilising it.
 - *The Dispossessed*: preserve institutions built for freedom; ask what happens when institutions do not merely ossify but continuously adapt to criticism and resistance.
+
+## *The Hunt for Red October* — research as action
+
+Useful craft reference for the JASON investigation, not a total-form or action-density template.
+
+Borrow the research mechanics:
+
+- run two mysteries that alter one another: **what is the system/institution doing?** and **what intention or model would make that behaviour rational?**;
+- make the exciting discovery often be a **hypothesis**, not a hidden clue;
+- give serious people serious competing explanations rather than making skeptics stupid;
+- distribute expertise so Pieter synthesizes without becoming a magical polymath;
+- let each important interpretation change what someone is willing or required to do next;
+- use the rhythm **evidence → interpretation → contested hypothesis → consequential action → new evidence** rather than long stacks of explanation.
+
+A useful analogue is that the reader can know from the Smoking Man opening that somebody is deliberately doing something while Pieter still has to discover what it means. The mystery is not merely "is there a conspiracy?" but increasingly "what makes these actions make sense?"
+
+### Guardrails
+
+Clancy is a model for **propulsion, compressed characterization and competence**, not for the overall density of *Collapse*.
+
+Protect against:
+
+- Pieter becoming the uniquely insightful analyst who is repeatedly right before everyone else;
+- research automatically producing certainty;
+- technical competence replacing ordinary shared life;
+- investigation consuming the hacker, relationship and Recall material;
+- a final bounded human intention explaining the larger emergent problem.
+
+The human-sized JASON mystery may eventually be solved. The later dread should arise partly because the larger phenomenon has **no Ramius**: no single captain whose intention resolves what the system is doing.

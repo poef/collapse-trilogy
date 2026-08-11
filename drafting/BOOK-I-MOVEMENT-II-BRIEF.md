@@ -36,7 +36,7 @@ He still understands belonging primarily through usefulness, shared work, and pe
 
 By the end of the movement:
 
-- the predecessor company has failed;
+- Netvorm has failed;
 - Pieter's one-person invoicing vehicle has become a shared company owned with friends and former colleagues;
 - the open core has survived while the proprietary institution around it has not;
 - the group has lived through ordinary work, architectural disagreement, physical relocation, Y2K preparation, an unexpected disaster, late invoices, unpaid salaries, and survival jobs;
@@ -91,10 +91,10 @@ The immediate causal line should remain visible:
 
 ### Locked or established
 
-- Pieter already works for the predecessor company during HIP'97.
+- Pieter already works for Netvorm during HIP'97.
 - HIP is not reframed as an entrepreneurial origin story.
-- In 1998, administrative delay causes Pieter to create a one-person company and invoice the still-operating predecessor.
-- In 1999, the predecessor fails.
+- In 1998, administrative delay causes Pieter to create a one-person company and invoice the still-operating Netvorm.
+- In 1999, Netvorm fails.
 - The open core survives, but service continuity is not automatic: Netvorm's multi-tenant installation keeps running temporarily, proprietary editorial modules remain part of the estate, and customers require a caretaker-approved transition to a replacement server while those modules are gradually replaced.
 - Friends and former colleagues join only after the failure, through different choices and at different speeds.
 - The early shared company first operates from Pieter's living room with four desktop computers and CRT monitors.
@@ -130,7 +130,7 @@ The immediate causal line should remain visible:
 - **Sander** is the provisional brilliant systems colleague who needs time to understand that Pieter is offering ownership rather than protected employment.
 - **Niels** is the provisional numbers-oriented friend or later partner who initially handles invoices and cash because he remembers figures and everyone else avoids them. He need not enter immediately.
 - **Ivo** is the provisional principal contact among the independent secure-hosting friends. The hosting company has other founders and a life outside Pieter's story.
-- The public-terminal incident occurs while the predecessor company still exists and becomes one reason clients know Pieter's wider circle can solve problems responsibly.
+- The public-terminal incident occurs while Netvorm still exists and becomes one reason clients know Pieter's wider circle can solve problems responsibly.
 - Renske appears through ordinary relationship continuity rather than becoming a company employee or the designated observer of its moral cost. Her own work, plans, fatigue, and obligations must affect how she enters scenes.
 - The company and bank building remain in a fictionalized Dutch university city whose exact geography is not named in the first diagnostic draft unless research and the fiction firewall support a choice.
 - The Saturday disaster is a researched composite or relocated historical event, not a one-to-one reconstruction of Enschede.
@@ -228,7 +228,7 @@ A system can be made more durable than the organization currently paying for it.
 
 ### Withheld
 
-- the predecessor's coming failure;
+- Netvorm's coming failure;
 - Pieter's one-person company;
 - the later closed-platform contradiction;
 - any claim that the open core is morally sufficient.
@@ -241,7 +241,7 @@ PROVISIONAL ANCHOR / SOURCE-DERIVED / COMPOSITE / RESEARCH AND SAFETY REVIEW REQ
 
 ### Working period
 
-Late 1997 or early 1998, while the predecessor company still exists.
+Late 1997 or early 1998, while Netvorm still exists.
 
 ### Immediate desire
 
@@ -303,7 +303,7 @@ Get paid for work already agreed and continue building the core without waiting 
 
 ### Obstacle
 
-The predecessor company can secure grants, sell a vision, and arrange demonstrations, but cannot reliably complete employment or payment administration. Nobody explicitly refuses Pieter. Each missing form is waiting on another person, signature, office, or interpretation.
+The Netvorm can secure grants, sell a vision, and arrange demonstrations, but cannot reliably complete employment or payment administration. Nobody explicitly refuses Pieter. Each missing form is waiting on another person, signature, office, or interpretation.
 
 ### Action
 
@@ -356,7 +356,7 @@ REQUIRED ANCHOR / SOURCE-DERIVED / COMPOSITE.
 
 ### Immediate desire
 
-Keep customers' sites and the open core functioning long enough to understand whether any work remains after the predecessor stops paying bills.
+Keep customers' sites and the open core functioning long enough to understand whether any work remains after Netvorm stops paying bills.
 
 ### Obstacle
 
@@ -1047,7 +1047,7 @@ Pieter's money and public label create a subtle status difference. Koen's respon
 
 ### Entry
 
-Brilliant former colleague who has been underestimated by the predecessor institution and may not imagine ownership as available to him.
+Brilliant former colleague who has been underestimated by Netvorm institution and may not imagine ownership as available to him.
 
 ### Movement work
 

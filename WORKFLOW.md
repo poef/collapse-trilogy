@@ -309,3 +309,25 @@ Until the reset is explicitly closed:
 8. **Ending is a hypothesis, not destiny.** Pieter publishing a book is the strongest current route; do not bend characters or causality merely to preserve it.
 9. **Plain-language story test.** Before restoring book boundaries, describe the whole story without conceptual nouns and verify desire, conflict, payoff, consequence and irreversible change.
 10. **Reader-reward ladder.** Long-range mystery is not enough; track intermediate desire → attempt → payoff → consequence → larger question.
+
+
+## AI-native branch experiments — 11 August 2026
+
+Because alternate realizations are cheap to produce, consequential structural questions may be tested through explicit branches rather than settled by discussion alone.
+
+Use a branch experiment only when all are true:
+
+1. the alternatives embody materially different answers to a named craft question;
+2. the comparison can change a real author decision;
+3. evaluation criteria are stated before proliferation;
+4. human attention required to compare them is proportionate to the importance of the question.
+
+For each experiment:
+
+- preserve the same underlying story material where possible;
+- keep incompatible versions separate long enough to learn from them;
+- record why a losing branch was rejected;
+- do not promote generated material merely because it is polished;
+- remember that short excerpts can unfairly favour compression over slow accumulation.
+
+Current experiment: `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.

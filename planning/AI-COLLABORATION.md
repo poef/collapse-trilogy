@@ -175,6 +175,12 @@ The assistant can often make a proposed direction coherent, detailed and persuas
 
 At consequential branch points, independently test the framing and at least one materially different search space before endorsing an unusually elegant solution.
 
+Before enthusiastically developing a new structural idea, ask explicitly:
+
+> **What does the current version do better than this proposed change?**
+
+This is the standing guardrail against silently drifting into “yes, and” mode once an idea fits the current direction. A proposal that survives initial scrutiny has earned further testing, not adoption.
+
 ### Provisional asymmetry
 
 Do not turn this into a final philosophy of human–AI collaboration. Current observations include:
@@ -192,3 +198,57 @@ These are parts of an answer, not a doctrine. The experiment should remain capab
 When an idea is not yet well formed, rapid articulation can itself become a form of premature collapse. Sometimes the right contribution is to preserve several interpretations, expose assumptions, or leave the thought unresolved rather than complete it beautifully.
 
 A strong answer inside the wrong ontology is still the wrong answer.
+
+
+## AI-native writing economics — 11 August 2026
+
+Do not treat AI as a cheaper stand-in for a human writer or editor. It changes the **cost structure** of writing and therefore may invalidate process advice that evolved when alternate drafts, structural branches and reconstruction were expensive.
+
+### Attention is the scarce resource
+
+AI can cheaply generate, reconstruct, compare and stress-test multiple incompatible versions. The limiting resource is increasingly the human author's ability to:
+
+- read deeply rather than skim variants;
+- remember emotional effects across versions;
+- exercise taste and responsibility;
+- decide which branch deserves further attention;
+- prevent attractive alternatives from contaminating current authority merely because they were articulated well.
+
+Therefore cheap generation is **not** permission to generate indiscriminately.
+
+> Generate branches when the branch itself is an experiment that can answer a consequential question.
+
+### Prefer experiments over premature commitment
+
+When an important craft question has materially different answers, it can be rational to build competing realizations rather than debate them indefinitely. Examples include:
+
+- roomy versus compressed versus variable-density structure;
+- incompatible relationship histories tested against the same later scene;
+- a novel with versus without a favoured mechanism or motif;
+- slower investigation versus high-propulsion research-as-action;
+- alternative explanations designed to falsify a favourite reading.
+
+Do not blend incompatible experiments into a compromise before they have been allowed to reveal their strengths.
+
+### Evaluation before production volume
+
+The main failure mode of cheap branching is not wasted generation; it is **human-attention overload and false authority through abundance**.
+
+Protect against this by:
+
+- limiting each experiment to a named question;
+- defining evaluation criteria before generating many variants;
+- using the same underlying material where possible;
+- preserving why a branch was rejected, not just the branch itself;
+- using external models as targeted pressure instruments rather than votes;
+- reserving human readers for questions where human lived response adds information AI review cannot.
+
+### Fiction is not software
+
+Do not import software acceptance-test logic literally. A scene may look inefficient, fail explicit criteria, or resist explanation and still be the thing that makes the novel alive. Ordinary time, asymmetry, unexplained residue, humour and accidental resonance may acquire value only later.
+
+AI collaboration is especially capable of over-optimizing coherence. Protect **productive waste and uncashed resonance** against that pressure.
+
+### Current natural-density experiment
+
+The roominess/compression question is the first deliberate application of this method. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md` treats the alternatives as experiments whose result should be discovered through consequences, not selected because one outline sounds more elegant.

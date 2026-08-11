@@ -9,12 +9,16 @@ Read in this order:
 1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
 2. `CANON.md`
 3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
-4. `planning/STATUS.md`
-5. `themes/THEMES.md`
-6. `themes/PREMATURE-CRYSTALLIZATION.md`
-7. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
-8. `PROJECT.md`
-9. `WORKFLOW.md`
+4. `planning/LARGE-LIFE-FAST-BOOK-COMPRESSION-TEST-2026-08-11.md`
+5. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+6. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`
+7. `planning/CLAUDE-LARGE-LIFE-FAST-BOOK-REVIEW-2026-08-11.md`
+8. `planning/STATUS.md`
+9. `themes/THEMES.md`
+10. `themes/PREMATURE-CRYSTALLIZATION.md`
+11. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
+12. `PROJECT.md`
+13. `WORKFLOW.md`
 
 ## Central concern
 
@@ -32,7 +36,9 @@ The theme should remain legible to casual readers through repeated concrete vers
 
 Treat the project as one continuous story. Exact trilogy form, book boundaries, three-volume titles and nine-act symmetry remain reopened.
 
-The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. It should be allowed to fail under character chronology.
+The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. **Large life, fast book** is now one tested density hypothesis rather than the presumed destination. The current method is to compare **roomy, compressed and variable-density** realizations where the distinction matters; see `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.
+
+The first external compression review found the compressed structure viable enough to continue testing but exposed three major pressure points: Pieter–Samira affection, Tariq existing independently before his death, and a possible final objection scene turning characters into spokespeople. It did not establish that compression is superior to an equally developed roomy version.
 
 Existing manuscript prose, scenes and prototypes are sacrificial quarry.
 
@@ -74,4 +80,6 @@ Operational magic, objective noosphere, emergent Humanity/gods, Babel as solutio
 
 ## Next work when resumed
 
-Build character chronology, not another macro-outline. Track Pieter, Renske, Koen, Eva, Leila, Samira, Noor, Tariq and the Smoking Man across decades; establish who knows whom when, what happens offstage, and which current outline choices these people would actually make. Then let the outline change.
+Use Samira and Tariq as the next emotional stress test and discover density experimentally rather than deciding it in advance. First make Tariq real as Samira's brother without using his death, infrastructure/fallback symbolism, JASON or Pieter's investigation. In parallel, build materially different Pieter–Samira relationship histories and test their later emotional consequences.
+
+Do not yet resolve the first ordinary JASON conflict unless the character/work chronology demands it. The archival-preservation/creator-rights route remains promising but undecided. Use the *Hunt for Red October* influence only for research propulsion and contested interpretation, not to make the whole novel Clancy-dense or Pieter uniquely right.

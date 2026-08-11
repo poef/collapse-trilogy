@@ -53,7 +53,7 @@ For each event, preserve:
 
 ### Employment becomes one-person company becomes shared venture, 1997–2000
 - **Desire:** carry technical belonging into adult life without asking institutional permission.
-- **Action:** begins work on an open core in 1997; attends HIP as an employee without an entrepreneurial plan; creates a one-person invoicing company in 1998 when administration fails; after the predecessor collapses in 1999, invites friends and colleagues into ownership and makes his home common infrastructure.
+- **Action:** begins work on an open core in 1997; attends HIP as an employee without an entrepreneurial plan; creates a one-person invoicing company in 1998 when administration fails; after Netvorm collapses in 1999, invites friends and colleagues into ownership and makes his home common infrastructure.
 - **Change:** friendship acquires clients, money, architectural authority, and obligations.
 - **False conclusion:** a technically coherent, openly governed system can preserve the community that built it.
 - **Later consequence:** shared scarcity makes later private wealth morally and emotionally asymmetrical.

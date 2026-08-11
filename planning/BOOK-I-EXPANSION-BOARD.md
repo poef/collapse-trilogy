@@ -12,7 +12,7 @@ The board governs expansion. The current provisional chapter order lives in `pla
 
 - the two-line opening remains alone on a page and cuts directly to Berlin;
 - HIP'97 remains entirely inside Pieter's belonging phase: he already has a technical job, but his own company is not yet even a plan and the camp is never treated as a business incubator;
-- Pieter works for the predecessor in 1997, creates a one-person invoicing company in 1998, and only turns it into a shared company after the predecessor fails in 1999;
+- Pieter works for Netvorm in 1997, creates a one-person invoicing company in 1998, and only turns it into a shared company after Netvorm fails in 1999;
 - Pieter's software company is distinct from the secure-hosting company founded by friends in the same ecosystem;
 - the dot-com insight comes from technical proximity to real infrastructure use, not a large predictive machine or finance-guru identity;
 - the first market success is brief, asymmetric, personally risky, and only the first beat in the later “financial wizard” reputation;
@@ -129,7 +129,7 @@ Communal salary allocation; Renske's departure; the failed attempt to recreate p
 | Movement | Story function | Working words | Provisional chapter cards |
 |---|---|---:|---:|
 | I. Belonging found | Berlin through HIP'97 and teardown | 28,000–33,000 | 12 |
-| II. Building, fracture, and power | late-1997 predecessor work through archive and neural threshold | 34,000–42,000 | 33, many short |
+| II. Building, fracture, and power | late-1997 Netvorm work through archive and neural threshold | 34,000–42,000 | 33, many short |
 | III. Connection created | neural acquisition through Amsterdam Centraal | 40,000–48,000 | 14 |
 | **Total** |  | **102,000–123,000** | **59 plus opening page** |
 
@@ -161,10 +161,10 @@ HIP has protected duration under `drafting/BOOK-REVISION-PRINCIPLES.md`. Its mun
 
 **Status: ACCEPTED PROVISIONAL DIRECTION; SOURCE-DERIVED / COMPOSITE**
 
-- Pieter starts work at the predecessor company in 1997 and is already its open-core architect during HIP'97, without treating the job or camp as the start of an entrepreneurial destiny.
+- Pieter starts work at Netvorm in 1997 and is already its open-core architect during HIP'97, without treating the job or camp as the start of an entrepreneurial destiny.
 - A substantial staged architecture payment gives him runway; unlike the source history, Pieter retains a disclosed private reserve.
-- In 1998, the predecessor's administrative failure prompts him to create a one-person company and invoice rather than wait for permission.
-- In 1999, the predecessor fails. Pieter's one-person company becomes the continuity vehicle; clients follow because he is known to their technical staff and controls the open core, and only then do friends and former colleagues join as co-owners. A proprietary editorial layer is eventually replaced.
+- In 1998, Netvorm's administrative failure prompts him to create a one-person company and invoice rather than wait for permission.
+- In 1999, Netvorm fails. Pieter's one-person company becomes the continuity vehicle; clients follow because he is known to their technical staff and controls the open core, and only then do friends and former colleagues join as co-owners. A proprietary editorial layer is eventually replaced.
 - One hacker friend joins immediately as another adventure.
 - A brilliant colleague is surprised to be invited and takes time to accept becoming a co-owner rather than an employee.
 - The living room becomes office, archive, kitchen, and social centre: four desktop PCs and CRT monitors crowd the table; people arrive when they like and leave when Pieter needs to sleep.

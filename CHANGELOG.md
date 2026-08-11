@@ -1,3 +1,13 @@
+## 2026-08-11 — Large life, fast book compression experiment
+
+- Added `planning/LARGE-LIFE-FAST-BOOK-COMPRESSION-TEST-2026-08-11.md`, separating the minimum on-page encounters from minimal private/offstage chronology.
+- Added `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md` to test which relationship payoffs need visible development and which temporal gaps are productive.
+- Identified Pieter–Samira, Samira–Tariq, the post-Tariq fracture and Pieter–Smoking Man as the most compression-sensitive relationships/events.
+- Preserved Pieter–Tariq as intentionally thin: Pieter cares about Tariq's death primarily through Samira and later causal investigation, not prior friendship.
+- Released the inherited post-2001 date ladder and 2048 anchor; future dates should emerge from character/technology maturation.
+- Added a prepared Claude/external-review prompt focused on productive versus damaging temporal gaps rather than general outline approval.
+- Replaced stale Book I planning shorthand “predecessor company” with the chosen name **Netvorm** where it referred to that company.
+
 ## 2026-08-10 — Continuous-story human spine v1
 
 - Added `planning/CONTINUOUS-STORY-HUMAN-SPINE-V1-2026-08-10.md` as a non-authoritative stress test under the continuous-story reset.
@@ -442,7 +452,7 @@ Book I manuscript prose remains unchanged.
 - Added `drafting/BOOK-I-MOVEMENT-II-BRIEF.md` for cards 13–27, provisionally spanning August 1997 to late 2001 or early 2002 at 22,000–25,000 words.
 - Defined the local movement as community becoming company infrastructure, then losing assumed equality when Pieter's private market success creates disproportionate freedom.
 - Proposed thirteen reading units covering the architect's desk, public terminal, company-by-invoice workaround, predecessor failure, living-room company, branch/workspace dispute, bank-building move, Y2K, unexpected disaster, shared scarcity, PDF survival work, hosting evidence, first position, second ending, and financial-wizard capstone.
-- Added provisional compact biographies for Bram, Sander, Niels, Ivo, and the predecessor director while keeping names, geography, disability details, ownership, disaster, and market mechanics open to author review and the fiction firewall.
+- Added provisional compact biographies for Bram, Sander, Niels, Ivo, and the Netvorm director while keeping names, geography, disability details, ownership, disaster, and market mechanics open to author review and the fiction firewall.
 - Preserved Movement I's early-era dialogue baseline and explicitly blocked late-era compressed communication from becoming Movement II's default prose rhythm.
 - Added research gates for Dutch company continuity, public terminals, fictional geography, Y2K/disaster, the first market position, and dot-com/9-11 chronology.
 - Updated drafting control, status, context, and project metadata. Movement II prose remains unauthorized until the brief is reviewed.
@@ -496,7 +506,7 @@ Book I manuscript prose remains unchanged.
 
 - Added `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.md`, an approximately 18,000-word first prose test from the two-line confession through return from HIP'97.
 - Revised `drafting/BOOK-I-MOVEMENT-I-BRIEF.md` after author review: Crosslink replaces early campus-Internet assumptions; the first boundary uses the caught-friend warning followed by the 1993 law; HIP includes peg-dhcp; the horsefly/bucket detail remains provisionally with an identification warning; HIP closes the movement by expanding community from local to geographically distributed.
-- Added the 1994–1997 “wider net” bridge and preserved the chronology in which Pieter begins work for the predecessor company during 1997 but has no idea of founding his own company.
+- Added the 1994–1997 “wider net” bridge and preserved the chronology in which Pieter begins work for Netvorm during 1997 but has no idea of founding his own company.
 - Added `chapters/book-i-test/BOOK-I-MOVEMENT-I-TEST.notes.md` with local inventions, provenance, identification risks, and cold-read questions.
 - Added `research/BOOK-I-MOVEMENT-I-SOURCES.md` with Berlin, Dutch computer-crime law, HIP'97, peg-dhcp, and PGP 5.0i source notes and explicit historical cautions.
 - Updated drafting control, chapters navigation, status, and project index. Movement II remains blocked until the Movement I cold read, structural audit, and continuity/source review are complete.
@@ -512,7 +522,7 @@ Book I manuscript prose remains unchanged.
 
 ## 2026-08-03 — Early-company chronology and terminology rule
 
-- Corrected the Book I company chronology: Pieter begins work for the predecessor in 1997 and already has that job during HIP'97; he creates a one-person invoicing company in 1998; the predecessor fails and friends join the shared venture in 1999.
+- Corrected the Book I company chronology: Pieter begins work for Netvorm in 1997 and already has that job during HIP'97; he creates a one-person invoicing company in 1998; Netvorm fails and friends join the shared venture in 1999.
 - Preserved HIP'97 as entrepreneurially innocent despite Pieter's existing day job, with the one-person year providing a distinct bridge between hacker belonging and communal enterprise.
 - Propagated the chronology through the chapter architecture, expansion board, drafting control, source map, Book I structure, chronological spine, timeline, and decisions.
 - Added the accepted first-use terminology rule and deliberate trilogy complexity gradient to the drafting accessibility controls: demonstrate unfamiliar concepts before naming them where possible, explain new terms once, and distinguish productive rereading from accidental opacity.
@@ -531,7 +541,7 @@ Book I manuscript prose remains unchanged.
 - Expanded the Book I planning route from a general board into a provisional chapter architecture covering community, first company, open-source continuity, shared scarcity, infrastructure, the dot-com insight, platform closure, investor conflict, departure, communications networks, and the late connection arc.
 - Added `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` with source tags, 59 provisional cards, full late-era ancestry, balance rules, and cut priorities.
 - Added `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md` to distinguish personal source, friend source, composite material, and deliberate fictional divergence while protecting real identities.
-- Established the spaced early-company chronology: predecessor employment already exists during HIP'97, a one-person company begins in 1998, the shared company begins after the 1999 failure, and secure hosting remains a separate venture run by friends in the same old bank building.
+- Established the spaced early-company chronology: Netvorm employment already exists during HIP'97, a one-person company begins in 1998, the shared company begins after the 1999 failure, and secure hosting remains a separate venture run by friends in the same old bank building.
 - Replaced the mature pre-crash pattern engine with a narrow first asymmetric position based on real infrastructure knowledge and limited personal capital; moved the weak-signal laboratory later.
 - Added living-room company texture, open-core client continuity, recruitment differences, shared cash allocation, the versioned-workspace dispute, Y2K, unexpected-disaster IRC resilience, and public-terminal security testing.
 - Corrected the website-builder, BV, investor, hardware, court, and lawyer corridor to 2004 or later.
@@ -1080,3 +1090,31 @@ No manuscript prose was changed.
 - Refreshed `ARTISTIC-METHOD-AND-INTERVENTION.md`, `WORKFLOW.md`, and `drafting/WISDOM-OVER-CLEVERNESS.md` so active process guidance no longer points back to fixed Book III / Ananke / book-as-spell architecture.
 - Marked the old timeline, trilogy restructure, Book II spine and book-specific protagonist roles as historical/mixed quarry where appropriate.
 - Added a provenance-log warning to `DECISIONS.md` so older CURRENT/CANON labels cannot silently outrank later reset decisions.
+
+## 2026-08-11 — JASON archival-memory option recorded
+
+- Added `planning/JASON-ARCHIVAL-MEMORY-OPTION-2026-08-11.md` as a **promising, non-canon option**.
+- JASON may have public institutional roots or recurring work around archives, preservation, durable public knowledge and cultural/institutional memory.
+- The Internet Archive / authors-rights dispute is retained only as a real-world institutional reference; the real Internet Archive must not be fictionalized as part of JASON.
+- Potential recurring fault line: **who owns the past once something has been made public?**
+- This does not yet answer when Pieter first meets JASON or what their first concrete dispute is.
+
+
+## 2026-08-11 — natural-density and AI-native writing experiment checkpoint
+
+### Added
+
+- `planning/CLAUDE-LARGE-LIFE-FAST-BOOK-REVIEW-2026-08-11.md`: preserved external compression stress test.
+- `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`: A/B/C method for roomy, compressed and variable-density realizations, with Samira/Tariq as primary emotional stress test.
+- `planning/PREDICTIVE-BOOK-SELECTION-BIAS-OPTION-2026-08-11.md`: ordinary selection-bias explanation for an apparently prophetic later book, kept as interpretive support rather than plot mechanism.
+- *The Hunt for Red October* craft note in `reference/INFLUENCES.md`: research as action, dual mysteries, contested hypotheses and distributed expertise, with explicit guardrails against Clancy-density and uniquely-correct Pieter.
+
+### Changed
+
+- Reframed **large life, fast book** from likely destination to one live density hypothesis.
+- Recorded that Claude's review exposed Pieter–Samira, Tariq-before-death and the final-objection movement as the main current compression dangers, while Eva is the strongest productive-gap example.
+- Promoted Samira/Tariq from merely difficult chronology to deliberate emotional stress test.
+- Added an AI-native writing-process rule: branching is cheap; human attention, judgment and evaluation are scarce. Use alternate realizations as named experiments rather than generating variants indiscriminately.
+- Updated workflow/context/status/relationship map/open questions/decisions accordingly.
+
+No manuscript prose was changed.

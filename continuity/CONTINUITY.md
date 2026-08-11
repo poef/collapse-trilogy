@@ -77,7 +77,7 @@ The dates, locations, Tariq, and exact mechanics remain provisional. The widenin
 
 These items should be handled together in the later full Book I continuity/ordering pass, not as isolated reader-version edits:
 
-- **1997 employment fossil:** HIP narration refers to “the university department where I worked” although Pieter is already employed by the predecessor web company.
+- **1997 employment fossil:** HIP narration refers to “the university department where I worked” although Pieter is already employed by Netvorm.
 - **Saskia name collision:** an unrelated-seeming Saskia appears in the 1992 student group and again in the later neural programme; decide whether to rename one or deliberately connect them. Current planning does **not** treat Saskia as an alias for Renske.
 - **Refuge geography:** the 2047 opacity hearing is headed Rotterdam and naturally reads as establishing a refuge at Rotterdam Centraal, while the June/October 2048 sequence uses the same refuge/key/call-point history at Amsterdam Centraal. Current architecture intends the refuge to be Amsterdam Centraal; repair geography in the full pass.
 - **2019 retrospective wording:** “We spent the next five years explaining it” slightly overshoots the following 2023 chapter. This is legal retrospective narration but may be softened if it distracts.
