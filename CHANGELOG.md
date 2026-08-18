@@ -1136,3 +1136,16 @@ No manuscript prose was changed.
 - `planning/STATUS.md`, `context.md`, `DECISIONS.md`, `OPEN-QUESTIONS.md`, and `project-index.json`: refreshed restart state.
 
 No manuscript prose was promoted or changed. The compressed prose generated in discussion remains experiment/quarry; the repository preserves the conclusions it earned.
+
+
+## 2026-08-18 — Provisional trilogy rebuild and Book I chapter map
+
+- Re-promoted a provisional trilogy after the continuous-story reset produced a stronger human causal spine.
+- Replaced the old Book I 59-card architecture with a 44-chapter map focused on novel momentum, an accumulating defeat arc, Recall as genuine apparent victory, and Amsterdam as Book I climax.
+- Restored the two-line confession to the beginning of Book I; preserved three-world-end ambiguity with ego-death as a strong deeper reading.
+- Added `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` for the current cross-book plan.
+- Preserved the independent temporary-reader response as `planning/EXTERNAL-BOOK-I-TRILOGY-FEEDBACK-2026-08-18.md`; it independently identified the same anti-biographical pressure, Pieter lever/permission flaw, Samira/Renske strengths, Smoking Man opening risk, and need for publication to cost Pieter something real.
+- Re-promoted Moth provisionally as Book II's provenance-focused lead while demoting old prophecy/impossible-book machinery to quarry.
+- Reframed Book III away from cosmic horror toward a concrete moral/political crisis about action under uncertainty and distributed agency.
+- Added `characters/SMOKING-MAN.md` with third-generation stewardship, real-family pressure, the 1989→2001 hinge, and JASON's preserve-dissent/preserve-record code.
+- Refreshed `README.md`, `PROJECT.md`, `CANON.md`, `context.md`, `planning/STATUS.md`, `characters/CAST.md`, and structural-file status banners to point at the new current provisional authority.

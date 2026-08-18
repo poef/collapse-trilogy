@@ -1,69 +1,63 @@
 # Status
 
-Last updated: 2026-08-11
+Last updated: 2026-08-18
 
 ## Current phase
 
-**Continuous-story rebuild / natural-density and emotional stress testing.**
+**Provisional trilogy rebuild / Book I chapter-map checkpoint before prose.**
 
-The earlier trilogy architecture is no longer current planning authority. A new continuous-story structural hypothesis now exists, but it is deliberately subordinate to character life.
+The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
 ## Authority order
 
-1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
-2. `CANON.md`
-3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — current working structural hypothesis, not canon
-4. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md` — current development experiment/method, not story canon
-5. `planning/LARGE-LIFE-FAST-BOOK-COMPRESSION-TEST-2026-08-11.md` — one live density hypothesis
-6. `themes/THEMES.md` — current theme/scale map
-7. `themes/PREMATURE-CRYSTALLIZATION.md`
-8. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
-9. `PROJECT.md`
-10. `WORKFLOW.md`
+1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map
+3. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+4. `CANON.md`
+5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+6. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+7. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+8. `themes/THEMES.md`
+9. `themes/PREMATURE-CRYSTALLIZATION.md`
+10. `PROJECT.md`
+11. `WORKFLOW.md`
 
-Where older planning files conflict with these, treat the older material as historical quarry.
+Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
 ## Current structural hypothesis
 
-The strongest current route is a lived long-form story with a mystery engine and a gradually deepening dread register rather than a pre-assigned trilogy of genres.
+- **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
+- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. Pieter/Recall threaten the Smoking Man's accommodation lineage by accelerating useful convergence while eroding durable control surfaces. A specific current JASON operation is stopped; convergence continues anyway.
+- **Book III:** weeks/months-long existential/political crisis. Not governed by cosmic horror. One desirable near-irreversible coordination threshold forces competing interventions. Pieter's central question becomes what moral act remains possible under uncertainty; strongest current answer is to distribute/preserve agency rather than choose the future for others.
 
-Key moves:
+## Current opening / ending
 
-- open with the Smoking Man authorizing a costly intervention because it preserves **leverage afterward**, then cut immediately to Pieter;
-- let Pieter recognize **JASON** as an institution he has already opposed for years;
-- show those earlier conflicts in real time before Pieter classifies JASON as a conspiracy;
-- delay the forecasting machinery until the conspiracy has acquired human and historical weight;
-- distinguish **JASON** (human institutional lineage/network) from **JANUS** (later computational model);
-- let Recall develop from Pieter's lived context/music problem through Renske, Leila, Samira, Noor and Tariq, and show it saving named people;
-- let Tariq die in a mature-infrastructure event whose exact mechanics/location remain open while the overall system still saves others;
-- let his death fracture the cast through incompatible grief and responsibility rather than a designed single defection;
-- use JASON/JANUS evidence later to expose long-range convergence, 1989 as an anomalous opening of future-space, and the failure of stable control surfaces;
-- preserve the final moral problem: Pieter cannot know that reopening possibility is kinder than convergence;
-- current ending: Pieter publishes a book whose effects he cannot control; the Smoking Man reads the two former opening lines as the novel ends.
+The two-line confession is restored to the **beginning** of Book I. It is followed by the undated/unlocated Smoking Man “leverage afterward” scene and then Pieter in Berlin.
+
+The final publication remains Pieter's strongest current intervention. The Smoking Man later reading the same lines can recontextualize them. Do not formally number Berlin, 9/11, Amsterdam or any later event as the three world endings. A strong candidate deeper reading is three ego deaths in Pieter's conception of himself.
+
+## Smoking Man checkpoint
+
+The Smoking Man is probably third-generation in socially inherited JASON access/stewardship, not a formally hereditary office. He has a real spouse, two children and likely grandchildren; one child is drawn in while another may be excluded as temperamentally incompatible.
+
+His key historical hinge is 2001. After 1989 he is comparatively tolerant of uncertainty. Around 1998–2000 he argues against pushing limited security/intelligence integration too far. After 9/11 he becomes haunted by the counterfactual that earlier, smaller action might have prevented both the attack and the much larger securitized/integrated response. From then on he fears having had leverage and failed to use it more than he fears intervention.
+
+Strong JASON code candidate: **preserve dissent and preserve the record** / “we may deceive the world, but we must never deceive ourselves.”
+
+See `characters/SMOKING-MAN.md`.
 
 ## Material explicitly overruled as current route
 
-- fixed Book I / II / III genre architecture;
-- Amsterdam Centraal as the fixed location/mechanism of Tariq's death;
-- one trusted character cleanly aligning with JASON/JANUS as the primary fracture;
-- Moth as a required investigator or Book II entry point;
-- Janus as one combined human/distributed entity;
-- the impossible/recovered physical 2026 copy of *Collapse* as the active late-story mystery;
-- causal bootstrap / pre-existing-book machinery;
-- book-as-spell as a proven mechanism;
-- front-loaded forecasting/attractor exposition;
-- Berlin as obligatory chronological opening.
+- the continuous story as the only form currently under test;
+- the two-line confession only at the end;
+- 9/11 as a formally numbered second world ending;
+- Amsterdam as merely optional quarry rather than Book I's current climax candidate;
+- Moth as entirely non-current;
+- cosmic horror as Book III's governing genre;
+- the impossible/recovered 2026 book as the Book III engine;
+- fixed old nine-act / prophecy-conspiracy / book-as-spell machinery.
 
-These remain quarry unless re-earned.
-
-
-## Theme / scale checkpoint — 11 August 2026
-
-The character-pressure rewrite preserves the main theme and strengthens its lived expression. The current scale progression is a spiral rather than a one-question-per-book ladder: embodied experience → relationship → community → organization → infrastructure → hidden institution → history → civilization → reachable future-space → return to individual moral choice.
-
-Drafting should make the danger casually legible before terminology: useful representations become dangerous when accuracy or prediction quietly becomes authority. The desired late recognition is that Pieter may be doing the same thing at civilizational scale.
-
-Watch item: keep Pieter's relationships active after Tariq's death and through the JASON/JANUS material so belonging remains a lived stake rather than an early-life theme.
+These remain quarry where useful.
 
 ## Manuscript status
 
@@ -71,18 +65,18 @@ The existing Book I manuscript and drafted scenes remain **sacrificial quarry**.
 
 ## Immediate next work when resumed
 
-The next development step is **not** to choose roomy versus compressed by argument. Use `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md` to test competing realizations.
+Begin the Book I prose rewrite from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
-Priority order:
+Do **not** first solve Book II's exact operation or Book III's threshold by abstraction. Let prose test the map and constrain those later inventions.
 
-1. Continue the Samira/Tariq emotional stress test from `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.
-2. Build the **early Samira / Recall progression in compressed prose**: repeated controlled visits, incremental gains/failures, and an earned move to limited home use.
-3. Interleave ordinary Samira/Tariq life (the generated couch-game scene is a strong candidate) so Samira is never merely evidence for Recall.
-4. Reconnect that denser island to the promising Pieter/Samira sequence: wrong-problem home visit → sharp conflict that survives → unnecessary time/trivial conspiracy → unresolved personal conversation → sparse later reunion.
-5. Keep Tariq's profession/death mechanism banned until his sibling life works independently; railway/manual-fallback material is provisional quarry.
-6. Test the final publication objections as distributed lived reactions, not automatically a five-person council scene.
-7. Return to JASON investigation design only after this human/Recall island is strong enough; the archival-preservation route remains promising, not decided.
-8. Natural book boundaries remain deferred.
+Priority craft risks:
+
+1. chapters 10–21 must sustain forward pressure after the first JASON echo;
+2. chapters 22–28 must read as one accumulating defeat/transformation rather than biography;
+3. chapters 37–42 must make Recall one continuing human conflict, not development montage;
+4. Samira must exist before Recall needs her; Tariq must exist independently of Amsterdam;
+5. JASON remains fingerprints rather than machinery throughout Book I.
+
 
 ## 11 August 2026 — large life, fast book compression test
 

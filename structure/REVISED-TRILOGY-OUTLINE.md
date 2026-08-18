@@ -1,3 +1,5 @@
+**STATUS UPDATE — HISTORICAL QUARRY (18 AUGUST 2026):** A new trilogy has been re-promoted, but this is not it. Use `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` for the current provisional structure.
+
 **STATUS UPDATE — HISTORICAL QUARRY:** Do not patch this outline. The continuous-story reset supersedes its book allocation. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 
 # Revised trilogy outline

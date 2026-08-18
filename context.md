@@ -1,26 +1,22 @@
 # Collapse project context
 
-## Current checkpoint — 11 August 2026
+## Current checkpoint — 18 August 2026
 
-The repository is in a **continuous-story rebuild**. Older trilogy/book architecture is quarry unless explicitly re-promoted.
+The repository is now testing a **re-promoted provisional trilogy** built from the continuous-story rebuild. The 10–11 August continuous-story work remains design authority for character pressure and a fallback if the trilogy fails, but the current reading/drafting order is the 18 August trilogy architecture and Book I chapter map.
 
 Read in this order:
 
-1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
-2. `CANON.md`
-3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
-4. `planning/LARGE-LIFE-FAST-BOOK-COMPRESSION-TEST-2026-08-11.md`
-5. `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`
-6. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-7. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`
-8. `planning/CLAUDE-LARGE-LIFE-FAST-BOOK-REVIEW-2026-08-11.md`
-9. `planning/STATUS.md`
-10. `themes/THEMES.md`
-11. `themes/PREMATURE-CRYSTALLIZATION.md`
-12. `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`
-13. `PROJECT.md`
-14. `WORKFLOW.md`
-
+1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`
+2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`
+3. `characters/SMOKING-MAN.md`
+4. `CANON.md`
+5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
+6. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
+7. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+8. `themes/THEMES.md`
+9. `themes/PREMATURE-CRYSTALLIZATION.md`
+10. `PROJECT.md`
+11. `WORKFLOW.md`
 
 ## Central concern
 
@@ -36,22 +32,25 @@ The theme should remain legible to casual readers through repeated concrete vers
 
 ## Current form
 
-Treat the project as one continuous story. Exact trilogy form, book boundaries, three-volume titles and nine-act symmetry remain reopened.
+Test a three-book structure again, but keep it provisional:
 
-The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. **Large life, fast book** is now one tested density hypothesis rather than the presumed destination. The current method is to compare **roomy, compressed and variable-density** realizations where the distinction matters; see `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md`.
+- **Book I:** long-life character novel — formation, leverage, accumulating defeat, Recall as genuine apparent triumph, Amsterdam;
+- **Book II:** Moth-led fair-play mystery becoming JASON conspiracy thriller; begins before Amsterdam, overlaps it, ends after a real victory over a specific JASON operation when convergence continues anyway;
+- **Book III:** weeks/months-long existential/political crisis about moral action under uncertainty and preserving/distributing agency rather than choosing everyone else's future.
 
-The first external compression review found the compressed structure viable enough to continue testing but exposed three major pressure points: Pieter–Samira affection, Tariq existing independently before his death, and a possible final objection scene turning characters into spokespeople. It did not establish that compression is superior to an equally developed roomy version.
-
-Existing manuscript prose, scenes and prototypes are sacrificial quarry.
+The continuous-story version remains the fallback if Book III cannot earn a concrete external plot. Existing manuscript prose, scenes and prototypes remain sacrificial quarry.
 
 ## Current discovery order
 
-- Open with the Smoking Man authorizing a costly intervention because it preserves **leverage afterward**; his young daughter interrupts; cut to Pieter.
-- Older Pieter sees **JASON** in a Recall dispute and recognizes the name from years of earlier institutional conflict.
-- Flash back and let those conflicts live as ordinary opposition before Pieter reclassifies JASON as a conspiracy.
-- Delay JASON's forecasting machinery until the conspiracy has gained human/historical weight.
-- Use **JASON** for the human institutional lineage/network and **JANUS** for the later computational model.
-- Reveal attractor/convergence evidence only after the reader has lived enough concrete history to understand it.
+- Begin Book I with the two-line confession. Do not number which events count as the three world endings.
+- Follow immediately with the short, undated/unlocated Smoking Man “leverage afterward” scene.
+- Cut to Pieter in Berlin 1989.
+- First meaningful JASON echo around chapter 9 / roughly page 55–70.
+- Show less JASON machinery and more consequence.
+- Give the Smoking Man a short post-9/11 behaviour change: after late-1990s restraint, he increasingly fears having had leverage and failed to use it.
+- One ordinary Pieter–Smoking Man institutional collision is enough before reclassification.
+- JASON only seriously investigates Pieter after Recall changes its forecasted future.
+- Use **JASON** for the human lineage/network and **JANUS** for the later computational model if/when that distinction survives prose.
 
 ## Recall and people
 
@@ -59,15 +58,19 @@ Recall is now a major lived movement, not background technology. Seed it through
 
 **Current Samira/Recall density result:** Samira should first enter during early controlled Recall research with Tariq already part of her life. Early Recall is session-bound and improves through repeated visits before limited home use. Interleave ordinary Samira/Tariq scenes so her life does not become a demonstration of the technology. Pieter's important home visit comes only after Recall has genuinely entered her home/life.
 
-Tariq dies later only after enough independent life that the death takes a person rather than a mechanism. His profession is currently open again; railway/manual-fallback material is provisional quarry until his sibling life is solid. Exact event/location remain open; Amsterdam Centraal is quarry rather than fixed current authority. His death creates a real fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from grief and causal explanation.
+Tariq dies later only after enough independent life that the death takes a person rather than a mechanism. His profession remains open; railway/manual-fallback material is provisional quarry until his sibling life is solid. **Amsterdam Centraal is re-promoted provisionally as Book I's catastrophe/climax**, but the exact death mechanics remain open and must arise from Tariq's actual life rather than symbolism. His death creates a real fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from grief and causal explanation.
 
 ## Late story
 
-JASON/JANUS evidence eventually suggests long-range convergence without proving destiny or a bounded emergent agent. Pieter discovers that expected control surfaces do not stay stable: influence migrates and there is no durable position above the whole. That intellectual victory does not prove convergence bad.
+JASON forecasts a world-government-shaped outcome without a world government: increasingly useful shared coordination infrastructure narrows large-scale independent trajectories without requiring a stable controller. Its factions disagree over resisting convergence versus accommodating it. The Smoking Man's lineage seeks durable human **leverage afterward**.
 
-1989 is currently strongest as a later recontextualizing flashback tied to the historical disappearance of an older attractor.
+Book II must expose real JASON conspiracy and stop a real current operation; the convergence then continues, forcing the category shift into Book III.
 
-The recovered/impossible physical 2026 *Collapse* is **not current**. Pieter publishing a book is the strongest current final intervention. The contents and composition remain undisclosed; no theory proves that art works. Publication escapes his control. The Smoking Man reads the two former opening lines at the end.
+Book III should not be governed by cosmic horror. It may contain a dread movement in which every route appears to curve back, but its human question is: **what act can be moral in an uncertain world?** Pieter's strongest current answer is to use leverage in ways that preserve/enlarge other people's agency rather than choosing the future for them.
+
+Pieter's final intervention remains publication of *Collapse* as an ordinary, irreversible act whose interpretation escapes him. Publication must cost him something real. The Smoking Man's inverse arc ends in relinquishing privileged control rather than receiving absolution.
+
+A strong candidate rereading is that the three “world endings” are ego deaths in Pieter's conception of himself; Berlin, 9/11 and Amsterdam remain plausible literal candidates and must not be formally numbered.
 
 ## Craft guardrails
 
@@ -84,6 +87,6 @@ Operational magic, objective noosphere, emergent Humanity/gods, Babel as solutio
 
 ## Next work when resumed
 
-Resume from `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`. The next experiment is the early Samira/Recall period in compressed prose: multiple controlled visits, incremental improvement/failure, transition to limited home use, and ordinary-life interruptions. Then reconnect it to the promising Pieter/Samira friendship sequence and observe where more room is actually needed.
+Begin prose work on Book I from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. Do not solve Book II's exact operation or Book III's exact threshold merely to make the outline complete. Let the Book I prose expose where the provisional map is alive or artificial.
 
-Do not yet resolve Tariq's profession/death mechanism or the first ordinary JASON conflict. Railway/manual-fallback material and the archival-preservation/creator-rights route remain provisional/undecided. Use the *Hunt for Red October* influence only for research propulsion and contested interpretation, not to make the whole novel Clancy-dense or Pieter uniquely right.
+Highest-risk corridors: chapters 10–21 (post-JASON echo into company/finance/9-11), chapters 22–28 (accumulating defeat), and chapters 37–42 (Recall must remain a continuous human conflict rather than development montage).

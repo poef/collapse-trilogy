@@ -1,3 +1,5 @@
+**STATUS UPDATE — SUPERSEDED FOR CURRENT BOOK-I PASS (18 AUGUST 2026):** Use `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` as the current 44-chapter map. The material below remains quarry and may contain now-overruled claims such as 9/11 being the numbered second world ending.
+
 **STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry until the continuous story earns a first volume boundary.
 
 # Book I — Emergence / The Pattern-Maker

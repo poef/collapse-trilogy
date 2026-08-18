@@ -1,9 +1,8 @@
 # Moth — keeper of the thread
 
-**STATUS UPDATE — QUARRY / NOT CURRENTLY REQUIRED:** Moth is no longer a required investigator or structural hinge. Her old construction is tightly coupled to the superseded prophecy-conspiracy / recovered-artifact architecture. Recover only if a character-specific human function later earns her return. See `characters/CAST.md` and `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`.
+**STATUS UPDATE — RE-PROMOTED PROVISIONALLY FOR BOOK II (18 AUGUST 2026):** Moth is again the strongest candidate for Book II's principal causal investigator. Recover her provenance/archival core, contradictory-JASON access, third-position independence and viewpoint fairness. Her old prophecy, impossible-book and deterministic-Janus machinery remains quarry unless separately re-earned. See `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`.
 
-
-**Status: PROVISIONAL CHARACTER CONSTRUCTION**
+**Status: PROVISIONAL CHARACTER CONSTRUCTION / PARTLY QUARRY**
 
 Moth is a pseudonymous figure rooted in the hacker, crypto-anarchist, and prophecy line. She should become Pieter's strongest human mirror in *The Prophecy Conspiracy* without becoming a simple counterpart or an omniscient guide.
 

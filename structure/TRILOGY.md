@@ -1,3 +1,5 @@
+**STATUS UPDATE — SUPERSEDED BY NEW PROVISIONAL TRILOGY PASS (18 AUGUST 2026):** Use `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`. The material below is historical quarry, especially the impossible-book / prophecy / cosmic-horror allocation.
+
 **STATUS UPDATE — STRUCTURE REOPENED:** Treat this as historical/quarry material. The project is temporarily one continuous story; trilogy form must be re-earned. See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
 
 # Trilogy structure

@@ -2,24 +2,25 @@
 
 A working repository for **Collapse**, a long-form speculative novel project being developed through intensive human–AI collaboration.
 
-## Current reset — 10 August 2026
+## Current structural pass — 18 August 2026
 
-The project was previously planned as a three-book conceptual progression. That architecture is now **reopened**. The next phase treats all material as one continuous story and asks what shape the human drama naturally requires before deciding how many books it becomes.
+The 10 August continuous-story reset reopened the old trilogy and rebuilt the story around human conflict first. After new Book I test feedback and further character/plot work, the trilogy is now **re-promoted as a serious provisional architecture**, with the continuous version retained as fallback.
 
-The current core is **premature semantic / ontological collapse**: a useful representation can become causal before the person, relationship, culture, idea or future it represents has finished becoming. The danger begins in successful assistance, not in obviously bad AI.
+The current core remains **premature semantic / ontological collapse**: a useful representation can become causal before the person, relationship, culture, idea or future it represents has finished becoming. The danger begins in successful assistance, not in obviously bad AI.
 
 Start with:
 
-1. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — current planning authority;
-2. `CANON.md` — post-reset canon and current provisional framing;
-3. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — strongest current structural hypothesis;
-4. `themes/PREMATURE-CRYSTALLIZATION.md` — central thematic/process reference;
-5. `PROJECT.md` — current project vision;
-6. `WORKFLOW.md` — collaboration and revision method.
+1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional trilogy shape;
+2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map;
+3. `characters/SMOKING-MAN.md` — current provisional counter-arc / family / 2001 hinge;
+4. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — design history and continuous-story fallback;
+5. `CANON.md` — protected decisions and current provisional framing;
+6. `PROJECT.md` — current project vision;
+7. `WORKFLOW.md` — collaboration and revision method.
 
 ## Working rules
 
-- **Story before architecture.** Do not restore book boundaries until the continuous story works.
+- **Story before architecture.** The trilogy is provisionally restored because the continuous story now supplies human reasons for the boundaries; remove it again if the volumes stop working as novels.
 - **Existing prose is sacrificial.** Manuscript, scenes, prototypes and outlines are quarry until re-earned.
 - **People before concepts.** Build conflict, attachment, irreversible relationship history and reader desire before allocating philosophical work.
 - **Technology must earn the page.** Future technology appears only through human consequence, relationship, conflict, stakes or necessary action.
@@ -30,10 +31,10 @@ Start with:
 
 ## Current open structural questions
 
-- Is the finished work actually a trilogy?
-- Where are the natural irreversible breaks in the continuous story?
-- Do *Emergence*, *Agency* and *Chrysalis* survive?
-- Do the two former opening lines survive their new final placement and removal test?
+- Does the re-promoted trilogy remain stronger than the continuous-story fallback once prose is tested?
+- Does Book II earn a complete mystery/thriller through a specific current JASON operation?
+- Does Book III earn a concrete external threshold rather than becoming a philosophical coda?
+- Do the restored opening lines survive the new Book I opening and later ego-death rereading?
 - What conflicts make Pieter's early/middle life dramatically compelling before mature AI?
 - Which relationships carry independent lives and later disagreements?
 - Does the current JASON → JANUS revelation order survive character chronology and prose?

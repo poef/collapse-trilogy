@@ -219,25 +219,26 @@ These are role requirements, not settled characters. Biography work may merge so
 
 ## Moth — **QUARRY / not currently required**
 
-Moth remains a potentially valuable character concept from the superseded prophecy-conspiracy architecture, but her old role is tightly coupled to discarded Janus-continuity, impossible-artifact and Book II machinery. Do not place her into the current story merely because the old material was strong.
-
-If she returns, recover a human function first: what independent life does she have, why would she intersect with JASON or Pieter, and what scene becomes possible only because she is specifically Moth? Otherwise leave her out. See `MOTH.md` as quarry.
+Moth is now **provisionally re-promoted as the dominant Book II investigator** because her provenance-preservation function gives the mystery an independent human centre. Recover her archive/provenance discipline and third-position independence; leave the old prophecy/impossible-book machinery as quarry unless re-earned. See `MOTH.md` and `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`.
 
 ## Smoking Man / senior JASON accommodation figure [PROVISIONAL]
 
-The current structural hypothesis needs a senior JASON figure who can accumulate a family life and a history of interventions without becoming an omnipotent mastermind. The working nickname remains **Smoking Man**.
+The Smoking Man now has a separate working character file: `characters/SMOKING-MAN.md`.
 
-Current story pressure:
+Current core:
 
-- opens the novel at home authorizing a costly intervention because it preserves “leverage afterward”;
-- is interrupted by his young daughter, showing the same responsibility-assuming person in domestic life;
-- later appears to Pieter first as a frustratingly reasonable institutional opponent rather than a revealed conspirator;
-- belongs to JASON's accommodation tradition, which expects future systems to contain leverage/control surfaces worth influencing;
-- knowingly accepts structural costs without selecting Tariq personally;
-- may have children/grandchildren whose ordinary lives make his future-facing choices emotionally concrete;
-- survives Pieter's “no stable control surface” argument by conceding leverage may fail while insisting convergence may still be good.
+- probably third-generation in socially inherited JASON access/stewardship rather than a formally hereditary office;
+- has a real spouse, two children and likely grandchildren; one child is drawn into JASON, while another may never be considered suitable, creating a quiet family wedge rather than dynastic melodrama;
+- is comparatively skeptical/cautious after 1989;
+- argues for restraint around a late-1990s opportunity for limited security/intelligence integration;
+- after 9/11 becomes haunted by the counterfactual that earlier, smaller action might have prevented both the attack and the much larger securitized/integrated response;
+- thereafter fears **having had leverage and failed to use it** more than he fears intervention;
+- inherits a JASON moral code that secrecy may be tolerated only if dissent and the record remain preserved;
+- appears to Pieter first as a frustratingly reasonable institutional opponent;
+- belongs to an accommodation lineage that wants human control surfaces to survive inside convergence;
+- must eventually learn that responsibility does not entitle him to retain privileged control.
 
-His family should humanize through consequence and continuity, not redeem him or become secret plot machinery.
+His family should humanize through consequence and continuity, not redeem him. His later transformation is relinquishment, not absolution.
 
 ## Cast tests
 

@@ -1,395 +1,411 @@
-# Book I provisional chapter architecture
+# Book I provisional chapter architecture — trilogy rebuild
 
-**Status: WORKING CHAPTER MAP; ALL CARDS PROVISIONAL EXCEPT LOCKED ANCHORS**
+**Status: CURRENT PROVISIONAL CHAPTER MAP — 18 August 2026**
 
-This file converts the expansion board into a reviewable sequence. It is not permission to draft continuously yet. Cards may merge, split, move, or disappear after character biographies, research, and corridor probes.
+This map supersedes the earlier 59-card Book I architecture for the next prose pass. It is a working hypothesis, not canon. Chapters may merge, split, move, or disappear when prose proves the rhythm wrong.
 
-Working target: **100,000–115,000 words**, likely **38–48 finished chapters** after mergers. The 59 cards below include short connective chapters and scene families that will not all survive separately.
+The structural goal is explicit: **Book I must feel like a novel early enough, not an autobiography waiting for its plot.** The long-life chronology survives only where one era creates pressure that the next era inherits.
 
-Source tags refer to `planning/BOOK-I-BIOGRAPHICAL-SOURCE-MAP.md`.
+Working shape: **44 chapters**, with the first substantial JASON echo around **chapter 9 / roughly page 55–70** in a normal-length draft.
 
-The detailed implementation proposal for the opening and cards 1–12 is `drafting/BOOK-I-MOVEMENT-I-BRIEF.md`. It may merge or stage cards for the diagnostic draft without changing their repository status.
+## Governing Book I arc
 
-## Opening page
+> **formation → competence → leverage → accumulating defeat → changed method → Recall as genuine apparent triumph → Amsterdam**
 
-### 0. The confession
+Pieter's recurring flaw is not generic arrogance or systems-thinking. He repeatedly sees a structure, discovers a lever, and risks treating the availability of the lever as partial permission to use it.
 
-- **Status:** LOCKED.
-- **Form:** two lines alone on a page.
-- **Turn:** promise without explanation; direct cut to Berlin.
+The middle book pressure should feel approximately hero-journey-like without mechanically following Campbell: Pieter becomes unusually capable, applies that capability to increasingly human systems, suffers defeat, changes, and finally builds something that genuinely helps. Amsterdam lands harder because the apparent victory is real.
 
-# Part I — Belonging found
+## Long-wave mystery rule
 
-## 1. Berlin — 9 November 1989
+JASON should leave **fingerprints rather than schematics** in Book I.
 
-- **Status:** LOCKED ANCHOR / RESEARCH.
-- **Turn:** authority dissolves as belief changes; Pieter functions clearly inside crisis.
-- **Open:** route, immediate objective, companions, exact historical contact.
+- opening: hidden agency exists;
+- chapter 9: first meaningful JASON echo;
+- middle: one or two consequential traces / one ordinary Pieter–Smoking Man collision;
+- late Recall: JASON finally decides Pieter himself matters;
+- Amsterdam: deliberate intervention is visible, but it does not explain away the legitimate system or Tariq's death.
 
-## 2. The call home
+Do not let JASON become the dominant plot before Book II.
 
-- **Status:** PROVISIONAL.
-- **Turn:** delayed emotion reveals family attachment after public exhilaration.
+---
 
-## 3. The campus network
+# Part I — First openings, 1989–1997
 
-- **Status:** SOURCE-DERIVED / COMPOSITE / OPEN CAST.
-- **Turn:** practical work across a distributed association of student rooms gives Pieter a place before anyone calls it a career.
-- **Texture:** old text terminals, shared computers, food, jokes, maintenance, private rooms becoming temporary hubs, status earned through usefulness.
+## 1. The confession
 
-## 4. Underworld
+**POV / form:** Pieter / two lines alone.
 
-- **Status:** PROVISIONAL ANCHOR.
-- **Turn:** the maze makes Pieter socially valuable; “wizard” begins as affection and play.
+> This is the third time I've seen the world end.
+> This time, it was because of me.
 
-## 5. The glider
+**Job:** make the enormous promise without defining any of the three endings.
 
-- **Status:** PROVISIONAL / RESEARCH.
-- **Turn:** a pattern moves while its cells do not; Pieter learns the right phenomenon and the wrong confidence.
+**Guardrail:** never number Berlin, 9/11, Amsterdam, or any later event as first/second/third in the narrative. A strong candidate rereading is that the three endings are ego deaths in Pieter's conception of himself; literal historical readings must remain available.
 
-## 6. Canterbury
+## 2. Leverage afterward
 
-- **Status:** RETAINED / PROVISIONAL IMPLEMENTATION.
-- **Turn:** the final family holiday quietly ends one shared household phase; sparse audio, chant, movement, and architecture alter attention without explaining meaning.
-- **Revision test:** keep the present family function and avoid making the later music-device ancestry too explicit.
+**POV:** Smoking Man.
 
-## 7. Ordinary underground life
+At home, in an ordinary family context, he authorizes a costly intervention in sparse language because it preserves **“leverage afterward.”** A child interrupts. The careful paternal man and the man authorizing harm are the same person.
 
-- **Status:** OPEN INVENTION using SOURCE-DERIVED texture.
-- **Turn:** repeated IRC, food, boredom, flirtation, technical pride, and practical care make the group a life rather than a set of plot functions.
+**Hidden plot:** unmistakable hidden agency; no JASON name, no date, no place, no machinery.
 
-## 8. Cleaning the boxes
+**Job:** tell the reader this is already a novel with another moving line.
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** shared competence normalizes trespass; relief arrives before concern for owners.
+## 3. Berlin — 9 November 1989
 
-## 9. The first boundary
+**POV:** Pieter.
 
-- **Status:** OPEN INVENTION / RESEARCH.
-- **Turn:** law, work, or personal risk causes the first consequential disagreement about whether to continue.
-- **Guardrail:** do not make Pieter's friends cowards or Pieter clairvoyant.
+The Wall opens. Pieter experiences an apparently fixed social reality dissolving because people stop behaving as if it is fixed.
 
-## 9A. The second association
+**Job:** first major formation beat; crisis clarity; history as emergent change.
 
-- **Status:** SOURCE-DERIVED FUNCTION / HEAVILY FICTIONALIZED / FIREWALL-SENSITIVE.
-- **Period:** 1994.
-- **Turn:** a high-speed residence-network rollout needs a student-facing administrative body. The original group refuses absorption and creates a separate users' association.
-- **Role division:** Marit becomes chair; Pieter helps design the charter and responsibility boundary without taking the identifying source-history founding role.
-- **Function:** formal interface protects informal community while teaching Pieter that a designed boundary can mediate institutions.
-- **Guardrail:** change plan origin, governance failure, institution, chronology details, and public roles. Do not reproduce the traceable real sequence.
+## 4. After Berlin / Crosslink
 
-## 9B. The wider net
+**Period:** 1989–1991.
 
-- **Status:** CONNECTIVE BRIDGE / OPEN INVENTION.
-- **Period:** 1994–1997.
-- **Turn:** Crosslink fades as fast Internet reaches student rooms; the local group disperses into paid work, study, and wider online community.
-- **End:** HIP offers to make distant handles physical without turning the camp into a business origin.
+Compress family aftermath, early networks, student rooms and Pieter's usefulness into one movement.
+
+**Job:** move quickly from history into lived belonging without biographical inventory.
+
+## 5. The Thursday table
+
+Koen, Eva, Marit and the wider group. Pieter belongs inside rules he did not design.
+
+**Job:** establish the thing he will repeatedly try to recreate later.
+
+## 6. The first boundary
+
+Shared trespass / illicit hacking becomes consequential. Koen tells Pieter to stop; Pieter keeps trying to solve the access/safety problem instead of hearing the refusal.
+
+**Job:** first full miniature of Pieter's central flaw.
+
+## 7. The second association
+
+A real institutional boundary cannot absorb the informal group, so Pieter and others help create a separate interface/association.
+
+**Job:** Pieter learns that changing the boundary can be a legitimate solution. This lesson is useful and therefore dangerous.
+
+## 8. The wider net / the invented name
+
+As the local network opens into the wider Internet, Pieter invents or uses a JANUS/JASON-like identity/name as camouflage, play, or institutional fiction. The name escapes its original context.
+
+**Job:** an ordinary Pieter-world act acquires a consequence he does not understand.
+
+## 9. The echo
+
+**POV:** outside Pieter's world.
+
+Someone elsewhere encounters the name or pattern and behaves as if it has history or weight. Do not explain why. Do not have JASON select Pieter as important.
+
+**Job:** first substantial payoff of the hidden-operator promise; around page 55–70.
 
 ## 10. Building HIP
 
-- **Status:** OPEN INVENTION / RESEARCH.
-- **Turn:** anticipation, travel, volunteer work, equipment, and small conflicts begin the temporary city before arrival.
+Preparation, travel, volunteers, equipment and the beginning of the temporary city.
+
+**Job:** shift from plot mystery back into a strong local want: Pieter is about to inhabit the kind of world he loves.
 
 ## 11. The temporary city
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** Pieter experiences outsider society as materially workable: tents, cables, care, talks, attraction, fatigue, maintenance.
+HIP at full lived density: competence, fatigue, care, technical play, attraction, publication, arguments, ordinary life.
 
-## 12. Publication and teardown
+**Job:** give Pieter and the reader something genuinely worth losing.
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** PGP becomes practically irreversible; a personal future feels possible; dismantling proves that something temporary can still have been real.
-- **Day-job boundary:** Pieter already works for Netvorm, but HIP is not an incubator in his mind and he has no plan for a company of his own.
-- **End state:** no entrepreneurial plan; only loss, adulthood, and the need to carry belonging elsewhere.
+## 12. Teardown / journey home
 
-# Part II — Building, fracture, and power
+The city disappears. Renske and the emotional aftermath matter more than technical explanation.
+
+**Job:** end the first belonging phase. A temporary system was real even though it could not be preserved.
+
+---
+
+# Part II — Building, leverage, and the narrowing future, 1997–2001
+
+This corridor must not become “and then Pieter did this.” Its local dramatic question is:
+
+> **Can Pieter make the kind of world he found at HIP durable in ordinary life?**
 
 ## 13. Back at the architect's desk
 
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Period:** late 1997 into 1998; the job began before HIP'97.
-- **Turn:** after HIP, Pieter returns to his existing work as chief architect of an open core at a small Netvorm and insists that the foundation remain free.
-- **Boundary:** employment already exists during HIP, but the idea of his own company does not.
-- **Financial seed:** substantial staged architecture payment begins; most will become runway.
+Pieter returns to existing work carrying expectations that no ordinary organization quite satisfies. Administrative failure eventually pushes him toward invoicing through his own structure.
 
-## 14. The public terminal
+**Job:** HIP enters ordinary life as pressure, not nostalgia.
 
-- **Status:** SOURCE-DERIVED / COMPOSITE / RESEARCH.
-- **Turn:** ordinary content exposes a crack in a locked-down kiosk. Pieter brings in friends who know different parts of the operating system and network; the group discloses responsibly and becomes visible to a larger institution.
+## 14. The company fails
 
-## 15. Company by invoice
+Netvorm collapses. Pieter chooses continuity: customers, people and open infrastructure rather than simply taking another job.
 
-- **Status:** SOURCE-DERIVED / FICTIONALIZED.
-- **Period:** 1998.
-- **Turn:** the employer cannot complete basic administration, so Pieter creates a one-person company and sends invoices instead of waiting.
-- **Character effect:** he creates structures when institutions fail to act.
+**Job:** first serious responsibility choice.
 
-## 16. The company fails; the core survives
+## 15. Four computers in the living room
 
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Period:** 1999.
-- **Turn:** Netvorm collapses; Pieter's one-person company becomes the continuity vehicle, clients contact the person they know, and open infrastructure survives proprietary ownership.
-- **Recruitment:** one hacker friend says yes immediately; one brilliant colleague needs several days to accept being invited as an owner.
+Friends and colleagues become a company. Work, food, friendship, archive and domestic life mix.
 
-## 17. Four computers in the living room
+**Job:** for a while Pieter appears to have rebuilt the temporary city in durable form.
 
-- **Status:** SOURCE-DERIVED.
-- **Turn:** work, friendship, domestic life, archive, food, and mess become one porous system.
-- **Required:** an ordinary day before a plot crisis.
+## 16. Growth / inside the bank
 
-## 18. The branch that takes over the tree
+Success separates work from home. Institutional clients, office space, architectural authority and outside dependencies accumulate. One obstacle or institutional position may shift strangely in Pieter's favour without explanation.
 
-- **Status:** SOURCE-DERIVED / PROVISIONAL.
-- **Turn:** a brilliant version-workspace proposal threatens to dominate the core architecture. Pieter vetoes it; the socially attuned colleague prevents technical rejection becoming personal rejection.
-- **Later echo:** it is eventually built, works, and is barely used.
+**Hidden plot:** faint JASON consequence, still plausibly ordinary.
 
-## 19. Inside the bank
+## 17. Who gets paid
 
-- **Status:** FRIEND-DERIVED / COMPOSITE.
-- **Turn:** growth forces a move into hard-to-find leftover space inside the secure-hosting friends' old bank building.
-- **Change:** work gains structure; evenings and homes begin separating from the company.
-- **Knowledge:** Pieter gains proximity to physical hosting without owning it.
+Shared scarcity exposes unequal needs, ownership and downside. People who seemed aligned want different things when money becomes real.
 
-## 20. Midnight, 2000
+**Job:** durable community begins producing conflicts architecture cannot dissolve.
 
-- **Status:** PROVISIONAL ANCHOR / RESEARCH.
-- **Turn:** the expected catastrophe does not happen because people prepared; this may be the group's happiest shared work night.
+## 18. Quiet machines
 
-## 21. The Saturday blast
+Hosting/infrastructure evidence makes Pieter suspect the dot-com story is detached from material use. Renske or peers distrust the confidence with which he turns observation into action.
 
-- **Status:** SOURCE-DERIVED / HISTORICAL DECISION OPEN / RESEARCH.
-- **Turn:** an ordinary workday becomes disaster; the group misidentifies the sound, sees smoke, and uses IRC when normal communication fails.
-- **Guardrail:** Pieter relays information and concern; he does not become a disaster hero.
+**Job:** financial insight as human conflict, not market tutorial.
 
-## 22. Who gets paid
+## 19. The position
 
-- **Status:** SOURCE-DERIVED.
-- **Turn:** the owners inspect the bank account, chase invoices, record unpaid salary as debt, and prioritize rent and groceries by need.
-- **Required effect:** solidarity is practical and routine, not sentimental speechmaking.
+Compress the financial-wizard mechanics into one frightening, bounded bet. It works well enough to give Pieter disproportionate freedom and later reputation.
 
-## 23. The PDF
+**Job:** leverage works spectacularly.
 
-- **Status:** SOURCE-DERIVED / COMPOSITE.
-- **Turn:** Pieter extracts a usable site from a semi-structured human-made document in a few days; the small fee keeps someone afloat.
-- **Contrast:** he can reverse-engineer the document, not the institution that produced it.
+## 20. Turn on the television — 11 September 2001
 
-## 24. Quiet machines
+Pieter watches the attacks and immediate information cascade. Do not call this a numbered “world ending.” Let the historical rupture stand without forcing it to carry the opening line's arithmetic.
 
-- **Status:** COMPOSITE / RESEARCH.
-- **Turn:** lunches and conversations with the hosting friends reveal a contradiction between announced demand and actual use, payment, and traffic.
-- **Capital:** Pieter still has a disclosed fragment of personal reserve after supporting the company.
+**Job:** the open post-1989 future changes category; Pieter has no leverage over this event.
 
-## 25. The first position
+## 21. The price of waiting
 
-- **Status:** FICTIONAL DIVERGENCE / RESEARCH.
-- **Turn:** Pieter risks a personally frightening but limited amount on a narrow asymmetric position. He is early, partly wrong, and tempted to exit.
-- **Guardrail:** keep finance mechanics short and human.
+**POV:** Smoking Man.
 
-## 26. The crash / Turn on the television
+A short, under-explained post-9/11 scene shows a changed decision posture. In the late 1990s he had argued against pushing security/intelligence integration too far because he feared accelerating a securitized, interconnected future. After 9/11, he behaves as a man haunted by the counterfactual: **what if earlier, smaller action could have prevented a much larger closing of the future?**
 
-- **Status:** CANON DIRECTION / PROVISIONAL FORM / RESEARCH.
-- **Turn:** the prolonged crash validates enough of Pieter's bounded market model to create independence. After he closes the position, 9/11 ends the wider post-1989 future he neither predicted nor caused.
-- **Form:** test an immediate-documentary movement ending built from television, telephone, channel changes, and IRC uncertainty.
-- **Cost:** the friends shared scarcity; Pieter alone now has disproportionate freedom, but no leverage over the historical rupture.
+**Show, do not tell:** no speech about 1989/2001 or philosophy of history.
 
-## 27. “Financial wizard”
+**Job:** establish why omission becomes the error he fears most.
 
-- **Status:** PROVISIONAL ANCHOR.
-- **Turn:** an interview or profile turns a messy, uncertain first success into a clean public legend. Pieter discovers that the persona is more legible than the history.
+---
 
-## 28–29. Dans der Dageraad: Neer, Rom, and the failed alliance
+# Part III — The dangerous lesson: leverage works, 2002–2023
 
-- **Status:** ACCEPTED DIAGNOSTIC SCENE / SOURCE-DERIVED / HEIGHTENED FANTASY REGISTER.
-- **Turn:** the Neer traders' supposed barbarian protectors fail while Rom raiders perform their role reliably. Pieter's genuine in-game anger becomes usable through his trader persona.
-- **Collective strategy:** several Neer traders generate the alliance reversal, profit-share loophole, bar lease, public self-robbery, and advisory leverage; Pieter synthesizes rather than invents every move.
-- **Form:** withhold the LARP frame and commit to dramatic fantasy dialogue until “Game over,” when ordinary speech and props return.
+This is the highest-risk autobiographical corridor. It must read as **one accumulating defeat**, not résumé.
 
-## 30. The real Web
+Local dramatic question:
 
-- **Status:** OMITTED FROM CURRENT MOVEMENT III DIAGNOSTIC.
-- **Function:** retain only as optional later source material if Book I needs a second market beat.
+> **Can Pieter use what he has learned about leverage, incentives and architecture to build an institution that does not repeat the failures of earlier communities?**
 
-## 31. A company without his name
+## 22. Financial wizard
 
-- **Status:** ACCEPTED DIAGNOSTIC DIRECTION.
-- **Turn:** after a time skip, Pieter no longer works at Pieter Vos Software, which still exists under his name. A new company combines service income, finite personal capital, and protected product time.
-- **Promise:** nontechnical people should publish and manage sites without repeated specialist permission.
-- **Trap:** every unusual extension still returns to the central team.
+Camp/persona material and public narration turn one messy success into a clean identity. Pieter discovers that reputation itself changes what becomes possible.
 
-## 32–35. Vitrine
+**Job:** leverage becomes social rather than merely technical/financial.
 
-- **Status:** ACCEPTED SOURCE-RICH DIAGNOSTIC CORRIDOR.
-- **Product:** internet-connected digital signage with web management, local offline playback, 720p video, playlists, and nearest-matching prioritized schedules.
-- **Reliable hardware:** compact laptop-style components in fanless rugged metal cases; visibly deformed returned units usually still work.
-- **Conflict:** partners substitute cheaper machines that meet visible performance requirements but fail intermittently under unattended real-world operation. Software absorbs watchdogs, recovery, and diagnostics; payment is withheld.
-- **End:** settlement ends the investor relationship without returning time, trust, or momentum; the lawyer supplies exhausted black comedy.
+## 23. Using the persona
 
-## 36. The platform that cannot escape itself
+Pieter deliberately deploys the role for the first time and gets what he wants.
 
-- **Status:** ACCEPTED DIAGNOSTIC DIRECTION.
-- **Turn:** service work keeps the platform alive, but agencies want unique capabilities that shared features erase, and outside innovation cannot enter without rebuilding.
-- **Long echo:** Pieter later solves feature closure and creates a meaning bottleneck.
+**Job:** he stops merely suffering the legend and starts using it.
 
-## 37. Off-page departure
+## 24. The product world
 
-- **Status:** ACCEPTED FORM DECISION.
-- **Turn:** do not stage Pieter leaving Pieter Vos Software. The new company and the dry confusion caused by the old name establish the transition.
+The existing company moves into product/hardware/platform territory. A concrete failure proves that responsibility can remain with Pieter's group even when control lives elsewhere.
 
-## 38. Renske's boxes
+**Job:** systemic competence starts failing under institutional reality.
 
-- **Status:** ACCEPTED DIAGNOSTIC SCENE.
-- **Turn:** Renske leaves after years of materially shared life. The conversation remains cross-domain, incomplete, and resistant to one certified reason.
-- **Guardrail:** her life and decision do not exist to teach him symmetry.
+## 25. The reasonable opponent
 
-## 39–40. Sidetone and the outage
+Pieter encounters the Smoking Man in an ordinary institutional dispute. Neither treats the other as a destined adversary. Smoking Man is frustratingly reasonable and may even be right about part of the problem.
 
-- **Status:** ACCEPTED DIAGNOSTIC CORRIDOR.
-- **Turn:** Pieter buys or capitalizes a communications company hoping difficult technical work will produce peers. During an outage, shared expertise briefly does so; ownership turns a suggestion into an order.
-- **Repair:** incident procedure explicitly bounds ownership without pretending status disappears.
+**Hidden plot:** first human face that will later be reclassified as JASON.
 
-## 41. Motorway texture
+**Guardrail:** one ordinary collision is enough; do not build a decades-long personal duel.
 
-- **Status:** RECURRING TRANSITION ONLY.
-- **Use:** brief observations of spacing, braking, and coordinated flow where movement needs texture or breath.
-- **Guardrail:** no standalone explanatory chapter or symbolic phone call.
+## 26. Incompatible futures
 
-## 42. Burgos
+Founders/partners now want futures that cannot all coexist. Pieter tries increasingly sophisticated structural solutions.
 
-- **Status:** ACCEPTED DIAGNOSTIC SCENE.
-- **Turn:** Pieter tries to reproduce Canterbury and instead encounters religion as durable, contested participation embodied in maintenance, worship, tourism, habit, and ordinary disagreement.
+**Job:** theme becomes sustained plot pressure: there may be no architecture that makes genuine disagreement disappear.
 
-## 43–44. The Institute and Nadia
+## 27. Exit
 
-- **Status:** ACCEPTED DIAGNOSTIC CORRIDOR.
-- **Turn:** wealth institutionalizes pattern research. Archival practices develop through lost data, overwritten transformations, copied sources, and failed audit rather than arriving as Nadia's complete doctrine.
-- **Distinction:** Nadia's formal research archive remains separate from Moth's independent preservation of Janus continuity.
+Pieter leaves. The company survives him and develops without him.
 
-## 45. The neural threshold
+**Job:** defeat of the idea that his removal/clean boundary solves the human system.
 
-- **Status:** ACCEPTED DIAGNOSTIC SCENE / RESEARCH.
-- **Turn:** an existing company's limited, calibrated assistive demonstration connects Pieter's missed conversational openings, capital, and pattern work to a new direction.
-- **Boundary:** the acquisition itself begins Part III.
+## 28. Renske's boxes / Sidetone / Institute
 
-# Part III — Connection created
+A dense transition rather than three memoir episodes:
 
-## 46. Acquisition — provisionally 2025
+- Renske proves personal relationships have no clean exit contract;
+- a later attempt to recreate peer belonging fails because ownership/reputation distort equality;
+- an outage briefly creates the spontaneous group Pieter had tried to manufacture;
+- the Institute becomes a changed response: build a place where uncertainty and disagreement can remain unresolved rather than forcing one future.
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / CANON DIRECTION.
-- **Turn:** Pieter buys a major stake while preserving the assistive programme, separating its data from the new feedback research, and accepting obligations that do not become moral legitimacy for his own project.
-- **Current artifact:** `chapters/book-i-test/BOOK-I-MOVEMENT-IV-TEST.md`.
+**Job:** complete the defeat/transformation corridor and hand the changed Pieter into the next movement.
 
-## 47. Tuesday and the inherited company — 2025
+---
 
-- **Status:** CURRENT DIAGNOSTIC SCENE.
-- **Turn:** the acquisition becomes material through Henk's transport, an uncertifiable replacement board, tacit technician knowledge, and “Tuesday.” The new programme cannot inherit the first programme's legitimacy.
+# Part IV — The instrument, 2025–2033
 
-## 48. Ordinary music; wrong product; ugly prototype — 2025–2026
+Risk: R&D montage. Every technical step must change a relationship.
 
-- **Status:** CURRENT DIAGNOSTIC SCENE FAMILY / RESEARCH.
-- **Turn:** Renske notices that ordinary music changes which parts of Pieter's mind occupy the foreground. The team abandons named states for continuous personal musical change. The first device is invasive, musically wrong, and inseparable from artefact and feedback.
+## 29. Terms
 
-## 49. Arriving in time
+Pieter enters or acquires into Leila's existing organization. Ownership does not give him epistemic authority; Leila has users, obligations and expertise independent of him.
 
-- **Status:** PROVISIONAL REQUIRED SCENE.
-- **Turn:** the device lets Pieter notice a social moment before it closes. He chooses an imperfect response in time.
-- **Required effect:** the reader wants the technology.
+## 30. Tuesday
 
-## 50. The improved Pieter
+An ordinary ensemble chapter. Samira appears naturally in Leila's orbit before Pieter understands her significance. Her life is not introduced as a case waiting for Recall.
 
-- **Status:** OPEN INVENTION.
-- **Turn:** public and professional life becomes easier; other people may prefer the mediated persona.
-- **Echo:** LARP role becomes technological identity.
+**Job:** Samira exists before the plot needs her.
 
-## 51. The confident misreading
+## 31. The room above the exchange
 
-- **Status:** PROTECTED CURRENT DIAGNOSTIC SCENE.
-- **Turn:** Pieter uses a family member's request and procedural distinctions to preserve a consultation after Renske explicitly refuses involvement.
-- **Result:** successful navigation is exposed as distinct from consent and closeness. Protect the full confrontation through “Those are my maybes” and the Buffer's delayed fade.
+Music/context changes Pieter's timing without telling him what other people mean.
 
-## 52. No confirmation, no memory — 2033
+**Job:** technology begins from a lived limitation rather than speculative ambition.
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL MECHANICS.
-- **Turn:** Pieter and Leila establish that deliberate silent articulation, AI reconstruction, uncertainty display, and explicit confirmation remain separate acts. Nothing enters the personal archive without confirmation.
-- **Boundary:** this is not passive mind reading and remains distinct from the music device.
+## 32. The wrong product
 
-## 53. The red mug — 2034
+Pieter rejects explicit classification and chooses a private, ambiguous instrument instead.
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / SOURCE-DERIVED.
-- **Viewpoint:** Samira.
-- **Turn:** Recall supplies enough provenance and delayed context for Samira to keep a promise to Noor without pretending to restore biological memory.
-- **Required effect:** the reader wants the technology; one unrecorded choice remains valuable.
+**Job:** changed Pieter makes a genuinely better design choice.
 
-## 54. What survives translation — 2036
+## 33. Bad music
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL MUNICIPAL CASE.
-- **Viewpoint:** Samira.
-- **Turn:** machine-native semantic representation improves multilingual civic coordination while revealing that accurate summaries can erase a social form the model lacks a category for.
+Failed prototypes, embarrassment and bodily difficulty. Compress years without turning them into technical résumé.
 
-## 55. The shared account — 2039
+## 34. Arriving in time
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL BIOGRAPHY.
-- **Viewpoint:** Samira.
-- **Turn:** Samira and Noor separate while negotiating a shared household model that cannot divide relationship history into cleanly owned records.
-- **Guardrail:** the technology makes the separation both kinder and harder.
+The device genuinely helps Pieter respond better to Renske or another close person. Let the success feel good.
 
-## 56. The city remembers — 2043
+## 35. Other people's Pieter
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL CRISIS.
-- **Turn:** a flood-and-power emergency demonstrates extraordinary humane distributed coordination; Samira prevents Henk and Inez from being separated by a medically safe plan.
-- **Form:** show the crowd-pattern without naming or explaining a Berlin callback.
+Public/relational success makes the mediated Pieter appear more authoritative. People begin preferring or trusting the interpreted version.
 
-## 57. The right to opacity — 2047
+## 36. The Option
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL LAW AND STATION MECHANICS.
-- **Viewpoint:** Samira.
-- **Turn:** after discovering a synthetic autobiographical memory, Samira secures protection for contradiction, refusal, and unfinished meaning. Opacity can be preserved without becoming equally causal.
-- **Seed:** Tariq's manual refuge at Amsterdam Centraal remains open provisionally.
+Pieter detects ambiguity around an explicit refusal and preserves an option that belongs to somebody else. He has become better at perceiving uncertainty and still uses that competence to overstep.
 
-## 58. Before the words — June 2048
+**Job:** second major collapse in his self-understanding; changed rules must follow from consequence, not lecture.
 
-- **Status:** CURRENT DIAGNOSTIC SCENE / PROVISIONAL STANDARD.
-- **Turn:** assistance moves upstream into unfinished intention. Pieter supports a crisis-convergence rule that permits action before explicit confirmation where delay increases expected harm.
-- **Contrast:** Tariq forces connected participants to restore premises that their shared layer normally omits.
+---
 
-## 59. Amsterdam Centraal — October 2048
+# Part V — Recall as apparent triumph, 2034–2047
 
-- **Status:** CURRENT DIAGNOSTIC CLIMAX / PROVISIONAL MECHANICS.
-- **Viewpoint and form:** Samira, immediate present tense. Pieter is absent.
-- **Turn:** the crowd coordinates beautifully and humanely. Samira's plea that Tariq remains below is correctly transcribed, attributed, retained, and answered but cannot stop the isolation door.
-- **Guardrail:** no reconstruction, explicit Berlin callback, conspiracy explanation, or thematic interpretation during the event.
+This movement should stop feeling like historical montage. Time may still jump, but one unresolved human argument must persist across the jumps.
 
-## 60. The record — October 2048
+Core pressure:
 
-- **Status:** CURRENT DIAGNOSTIC AFTERMATH / PROVISIONAL CONSPIRACY TRACE.
-- **Turn:** Pieter reconstructs that his architecture permits the closure and that an actor sharpened the active profile through a valid authorization chain ending in a dissolved forecasting consultancy.
-- **Ending:** the hidden actor is not an alibi. Return to Samira refusing a reconstruction of Tariq's final minutes rather than end on the puzzle.
+> **Who has authority over a remembered or reconstructed meaning once a system can help preserve it?**
 
-# Review passes
+## 37. The red mug
 
-## Balance pass
+Samira's experience exposes something Pieter/Leila's architecture cannot represent correctly. Recall begins through a person rather than a proposition.
 
-The early-company material is richly sourced and may expand too easily. Preserve these rough ceilings:
+## 38. Samira's existing life
 
-- community and company through second ending: 35–40% of words;
-- post-crash power and archive: 20–25%;
-- neural and connected transformation: 35–45%.
+Samira, Tariq, Noor if retained, family habits, sibling mischief, ordinary commitments. Tariq must be worth keeping even if he never dies.
 
-## Character pass
+**Job:** prevent Recall and Tariq from being designed backward from Amsterdam.
 
-No card is admitted merely because it is thematically useful. Check who would realistically be present and what offstage obligation competes with the scene.
+## 39. What survives translation
 
-## Provenance pass
+Repeated controlled Recall use: temporary benefit, failure, correction, iteration. Samira actively changes what the system is allowed to claim.
 
-Mark every card PERSONAL SOURCE, FRIEND SOURCE, COMPOSITE, FICTIONAL DIVERGENCE, or INVENTED PROVISIONAL before drafting.
+## 40. The shared account / home use
 
-## Cut priorities
+Recall earns limited home use. Pieter enters Samira and Tariq's established space as a visitor. Trust increases, but so does conflict over ownership, correction, inference, opacity and revocation.
 
-If the book grows too long, merge or remove in this order:
+**Job:** Samira becomes a causal author of Recall.
 
-1. Google second beat;
-2. standalone motorway chapter, retaining the motif elsewhere;
-3. one of the two public-security incidents;
-4. detailed legal aftermath;
-5. separate Canterbury chapter, retaining its memory inside music scenes.
+## 41. The city remembers
 
-Do not solve excess length by compressing the music-device relationship, recurring household, or Amsterdam setup.
+Recall scales into ordinary infrastructure because it is genuinely useful. Samira has real power/responsibility inside or around it. Tariq continues his own life.
+
+**Hidden plot:** JASON now pays serious attention to Recall because it changes the forecasted coordination future.
+
+## 42. Who shaped this?
+
+**POV:** JASON-side / possibly Smoking Man lineage.
+
+Only now does someone pull Pieter's history. Old institutional conflicts, the fake-name anomaly and the earlier ordinary encounter acquire possible significance in retrospect.
+
+**JASON's problem:** Recall accelerates useful convergence while Pieter's mature design instincts make the system increasingly participatory, corrigible and resistant to a single durable control surface.
+
+**Guardrail:** JASON may be wrong about what this means. Do not make Pieter secretly central to history all along.
+
+---
+
+# Part VI — Amsterdam, 2048
+
+Lowest-compression movement. The book has earned the right to stop summarizing.
+
+## 43. Before the words / Amsterdam Centraal
+
+Samira, Pieter, Tariq and the mature Recall world collide with a civic/transport crisis. Connected strangers coordinate with extraordinary humanity and speed. Recall works exceptionally well.
+
+A hidden JASON intervention affects some reachable choice, timing or constraint, but the event must remain largely explainable through the legitimate system itself.
+
+People are saved.
+
+Tariq dies.
+
+**Guardrail:** do not make his death punishment for Pieter, proof that Recall is bad, or a secret JASON murder that simplifies the moral problem.
+
+## 44. The record
+
+Aftermath and forensic reconstruction.
+
+- Samira gets to grieve a brother before anyone turns him into evidence;
+- Pieter's own architecture remains causally relevant;
+- the system's success remains real;
+- an anomalous authorization/provenance trace demonstrates deliberate intervention;
+- that trace does **not** absolve Pieter or make JASON the sole cause.
+
+**Book I handoff:** there are real hidden actors, and someone interfered. Book II has a mystery worth solving.
+
+---
+
+# Novel-momentum audit
+
+## Corridor 3–9 — moderate risk
+
+The Pieter material must form one causal local story:
+
+> belonging → boundary violation → designed boundary → invented identity escapes → external echo
+
+If it reads as childhood anecdotes, compress harder.
+
+## Corridor 10–21 — high risk
+
+Keep one sustained desire:
+
+> Pieter tries to make temporary belonging durable; scale and money change it; leverage works; then history closes around him anyway.
+
+Chapter 16's unexplained institutional shift and chapter 21's Smoking Man interlude should prevent the hidden plot from disappearing after chapter 9.
+
+## Corridor 22–28 — highest risk
+
+This corridor succeeds only if each defeat makes the next attempt harder. The reader must be waiting to see whether Pieter can build an institution that survives genuine human disagreement.
+
+## Corridor 29–36 — moderate risk
+
+Do not write an invention montage. Every technical improvement must alter a relationship or Pieter's authority.
+
+## Corridor 37–42 — moderate/high risk
+
+Do not write “then Recall improved; then it scaled.” Carry one continuing conflict about authority over memory/meaning across the time jumps. Samira's independent life must remain visible.
+
+# Current Book I success condition
+
+By Amsterdam the reader should be able to believe all of the following at once:
+
+1. Pieter has genuinely changed and built something better than his earlier systems.
+2. Recall is a humane achievement worth preserving.
+3. Samira is not there to teach Pieter a lesson; she helped author what Recall became.
+4. Tariq is a person whose death removes an unfinished life.
+5. JASON really interfered.
+6. JASON's interference does not make the tragedy morally convenient.
+7. The opening lines still have unresolved meanings beyond Amsterdam.

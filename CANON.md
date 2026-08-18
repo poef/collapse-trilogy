@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-11
+Last updated: 2026-08-18
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -36,22 +36,22 @@ See `themes/PREMATURE-CRYSTALLIZATION.md`, `themes/CONVERGENCE-AND-POSSIBILITY.m
 
 See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
-## Reopened form
+## Form — trilogy re-promoted provisionally
 
-- **OPEN:** Whether *Collapse* is exactly a trilogy.
-- **OPEN:** Natural book boundaries.
-- **OPEN:** Whether *Emergence*, *Agency* and *Chrysalis* remain useful titles.
-- **OPEN:** The old nine-act / three-period macrostructure.
-- **OPEN:** Any fixed genre allocation such as Bildungsroman → mystery → cosmic horror by volume.
+- **PROVISIONAL CURRENT:** Test *Collapse* as a trilogy again because the continuous-story rebuild now yields three distinct reader contracts and one continuous Pieter arc.
+- **PROVISIONAL CURRENT:** Book I is a long-life character novel ending at Amsterdam; Book II is a Moth-led mystery/thriller beginning before Amsterdam; Book III is an existential/political crisis over moral action under uncertainty.
+- **OPEN:** Exact titles and exact boundaries inside the overlapping chronology.
+- **OPEN:** Whether Book III can earn a concrete novel-sized external plot; if not, return to the continuous-story form.
+- **QUARRY:** the old fixed nine-act symmetry and cosmic-horror destination.
 
-Story comes before book architecture.
+Story still outranks architecture. See `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`.
 
 ## Current framing — provisional, not protected canon
 
-The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`.
+The strongest current structural hypothesis is `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
-- **PROVISIONAL CURRENT:** Open with the older JASON figure provisionally called the Smoking Man, at home, authorizing a costly intervention in under-explained language: **“This way, we still have leverage afterward.”** His young daughter interrupts; cut immediately to Pieter.
-- **PROVISIONAL CURRENT:** The two former opening lines are now intended as the final lines read by the Smoking Man from Pieter's published book:
+- **PROVISIONAL CURRENT:** Restore the two-line confession at the beginning of Book I. Follow it immediately with the older JASON figure provisionally called the Smoking Man, at home, authorizing a costly intervention in under-explained language: **“This way, we still have leverage afterward.”** Do not state date or place; a child interrupts; then cut to Pieter in Berlin.
+- **PROVISIONAL CURRENT:** The final Smoking Man reading can repeat/recontextualize the same lines rather than introduce them for the first time:
 
 > This is the third time I've seen the world end.  
 > This time, it was because of me.
@@ -59,7 +59,7 @@ The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARAC
 - **PROVISIONAL CURRENT:** Reveal JASON slowly as an ordinary institutional opponent Pieter has fought for years before he reclassifies it as a conspiracy.
 - **PROVISIONAL CURRENT:** Do not expose JASON's forecasting machinery when the conspiracy is first discovered. The name, history, human network and hidden interventions should gain dramatic legs first.
 
-These choices remain removable if prose or character chronology produces a stronger form.
+These choices remain removable if prose produces a stronger form. Do not formally number Berlin, 9/11, Amsterdam or any later event as the first/second/third world ending. A strong candidate deeper reading is that the three endings are ego deaths in Pieter's conception of himself.
 
 ## JASON / JANUS distinction
 
@@ -80,7 +80,7 @@ These choices remain removable if prose or character chronology produces a stron
 ## Tariq and the rupture
 
 - **PROVISIONAL CURRENT:** Tariq dies in a major mature-infrastructure event after enough independent life has been established that his death takes a person rather than a plot mechanism.
-- **OPEN:** Exact event, place and mechanics. **Amsterdam Centraal is no longer fixed current authority.** The existing Amsterdam scene and mechanism remain quarry.
+- **PROVISIONAL CURRENT:** Amsterdam Centraal is re-promoted as Book I's catastrophe/climax. **OPEN:** exact Tariq death mechanics and exact JASON intervention mechanics; existing scene prose remains quarry until re-earned.
 - **PROVISIONAL CURRENT:** The system should work well enough that many people survive because it works. Tariq's death must not prove “automation bad,” “manual fallback good,” or that Pieter's philosophy is correct.
 - **PROVISIONAL CURRENT:** Tariq's death creates the major relational fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from the loss and from any causal explanation.
 - **PROVISIONAL CURRENT:** A causal branch from the event back to the Smoking Man's opening intervention is a strong current route, especially if that intervention also credibly prevented larger expected harm.
@@ -88,10 +88,11 @@ These choices remain removable if prose or character chronology produces a stron
 ## Late story
 
 - **PROVISIONAL CURRENT:** Pieter eventually shifts from trying to steer a better modeled future toward trying to understand how the set of reachable futures can change.
-- **PROVISIONAL CURRENT:** 1989 is currently strongest as a later recontextualizing flashback after Pieter encounters JASON's historical forecast anomaly, not as the opening.
+- **PROVISIONAL CURRENT:** Pieter's chronological life begins in Berlin on 9 November 1989 after the opening confession and Smoking Man scene. Berlin must remain a lived historical rupture without being formally labeled the first world ending.
 - **PROVISIONAL CURRENT:** “A modeled black swan is not a black swan” is a strong late methodological problem.
-- **PROVISIONAL CURRENT:** Pieter publishing a book is the strongest current final intervention. Its contents and composition should remain undisclosed; no theory proves that art works as a mechanism.
+- **PROVISIONAL CURRENT:** Pieter publishing a book is the strongest current final intervention. It should enact his chosen use of leverage by distributing interpretation/agency outward rather than choosing the future for others. Its contents and composition should remain undisclosed; no theory proves that art works as a mechanism.
 - **PROVISIONAL CURRENT:** Publication becomes irreversible and interpretation escapes Pieter's control. Do not show a cultural-impact montage or graph proving success.
+- **PROVISIONAL CURRENT:** Publication must cost Pieter something real; otherwise the final intervention risks becoming merely an elegant thesis.
 - **QUARRY / NOT CURRENT:** the impossible/recovered physical 2026 copy of *Collapse* as a pre-existing story artifact or causal-bootstrap device.
 - **QUARRY / NOT CURRENT:** book-as-spell as a known or proven mechanism.
 
@@ -115,13 +116,13 @@ The following may return if dramatically earned, but are not current requirement
 - autonomous Ananke adaptation/production entity;
 - hero/trickster/messiah architecture;
 - exact three-world-end symmetry;
-- Moth as a required investigator or structural hinge;
+- Moth's old prophecy/impossible-book role as a required structural hinge;
 - a fixed recovered-2026-book mystery;
 - a clean one-person alignment/defection beat.
 
 ## Next gate
 
-Do not produce another macro-outline first.
+Begin Book I prose against `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. Do not solve later-book blockers merely to make the macrostructure look complete.
 
 When work resumes:
 

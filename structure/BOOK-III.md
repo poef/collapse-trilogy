@@ -1,3 +1,5 @@
+**STATUS UPDATE — SUPERSEDED FOR CURRENT BOOK-III PLANNING (18 AUGUST 2026):** Use `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`. Book III is currently an existential/political crisis about moral action under uncertainty; cosmic-horror and impossible-artifact machinery below is quarry.
+
 **STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry. The impossible artifact, future representations and modelling remain promising; the final intervention is open.
 
 # Book III — Chrysalis

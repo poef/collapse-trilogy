@@ -1623,3 +1623,26 @@ A later *Collapse* that appears frighteningly predictive may be compatible with 
 **Craft finding:** the first compressed prose pass supports variable density: the relationship can survive large jumps, while early Recall improvement needs more lived intermediate steps.
 
 See `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.
+
+
+## 2026-08-18 — Re-promote trilogy as provisional working architecture
+
+**Decision (provisional):** Re-promote a three-book structure for testing after the continuous-story reset and new Book I feedback produced three distinct reader contracts and a continuous Pieter character arc. The continuous-story form remains fallback if Book III cannot earn a concrete external plot. See `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`.
+
+**Decision (provisional):** Restore the two-line confession to the beginning of Book I, immediately followed by the undated/unlocated Smoking Man “leverage afterward” scene and then Berlin. Do not formally number which events are the three world endings. Preserve a strong candidate rereading in which they are ego deaths in Pieter's conception of himself.
+
+**Decision (provisional):** Use the 44-chapter map in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` for the next prose pass. Its main anti-biography mechanism is an accumulating 2002–2023 defeat/transformation arc, followed by Recall as a genuine apparent triumph before Amsterdam.
+
+**Decision (provisional):** Re-promote Moth as Book II's dominant provenance-focused investigator while leaving her old prophecy/impossible-book machinery as quarry. Book II begins before Amsterdam, becomes an active JASON thriller, ends with a real victory over a specific current JASON operation, and then reveals convergence continuing without that controller.
+
+**Decision (provisional):** Book III is no longer governed by cosmic horror. It is a weeks/months-long existential/political crisis asking what moral act remains possible under uncertainty. Pieter's strongest current value choice is to use leverage in ways that preserve/enlarge other people's agency rather than choose the future for them. Final publication remains the strongest intervention candidate and must cost him something real.
+
+## 2026-08-18 — Smoking Man working construction
+
+**Decision (provisional):** Smoking Man is probably third-generation in socially inherited JASON access/stewardship rather than a formally hereditary office. JASON remains porous: new people enter, family lines lose/refuse access, and independently evolved traditions may later federate. A Chinese lineage independently reaching similar forecasting/stewardship structures and integrating during/after détente is a strong option.
+
+**Decision (provisional):** Give Smoking Man a real spouse, two children and likely grandchildren. At least one child is drawn into JASON; another may never be considered suitable, producing a quiet family wedge rather than dynastic melodrama.
+
+**Decision (provisional):** Make 2001 his defining hinge. After 1989 he is relatively tolerant of uncertainty. Around 1998–2000 he argues against pushing limited security/intelligence integration too far. After 9/11 he becomes haunted by the counterfactual that earlier, smaller action might have prevented both the attack and the much larger securitized/integrated response. Thereafter he fears having had leverage and failed to use it more than he fears intervention.
+
+**Decision (strong candidate):** JASON's internal code preserves dissent and preserves the record — privately, “we may deceive the world, but we must never deceive ourselves.” The later irony is that a formally intact record can still be functionally neutered by treating inconvenient interpretations as settled or irrelevant.

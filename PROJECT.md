@@ -14,13 +14,13 @@ See `themes/PREMATURE-CRYSTALLIZATION.md`.
 
 The current thematic map and scale audit are `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`. The working scale progression is not a fixed trilogy ladder: it expands from embodied experience through relationships, institutions and civilization to reachable future-space, then returns the moral problem to Pieter as one person choosing whether to act.
 
-## Story before trilogy
+## Current form — trilogy re-promoted provisionally
 
-The project was developed as a trilogy, but that form is now reopened. For the next phase, treat all planned material as **one continuous story** across Pieter Vos's life. Do not impose book boundaries until the causal and emotional story works on its own.
+The 10 August continuous-story reset succeeded at its main job: it rebuilt the human causal/emotional story without protecting old volume architecture. New test feedback and subsequent character/plot work now give a credible reason to **test a trilogy again**.
 
-Existing prose and outlines are quarry. Reuse is earned later.
+Treat `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` as the current provisional structural direction. The continuous-story files remain valuable quarry and fallback, especially if Book III cannot earn a concrete novel-sized external plot.
 
-See `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`.
+Existing prose is still sacrificial. Reuse is earned by the new structure rather than by prior book assignment.
 
 ## Human engine
 
@@ -28,17 +28,17 @@ Pieter's current promising route begins with belonging rather than cosmology. He
 
 Later AI-mediated articulation can therefore be liberation rather than temptation imposed from outside. The story grows from a human good encountering its limits.
 
-Relationships are structural. Renske, Koen, Eva, Leila, Samira, Noor, Tariq and other recurring characters must have independent trajectories that can surprise Pieter and change what remains possible later. Moth is currently quarry rather than a required structural role.
+Relationships are structural. Renske, Koen, Eva, Leila, Samira, Noor, Tariq and other recurring characters must have independent trajectories that can surprise Pieter and change what remains possible later. Moth is now **provisionally re-promoted** as Book II's principal provenance-focused investigator, stripped of the old prophecy/impossible-book machinery unless later re-earned.
 
 ## Current structural / late-story direction
 
-The strongest current structural hypothesis is `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`. It is a lived long-form story with a mystery engine and a gradually deepening dread register, not a pre-assigned trilogy of genres.
+The strongest current structural hypothesis is now `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. The trilogy is re-promoted because each volume now has a distinct reader contract and Pieter's character development continues across all three.
 
 JASON currently denotes the hidden human institutional lineage/network Pieter has already opposed for years before recognizing it as a conspiracy. JANUS denotes the later computational modelling system. The forecasting machinery should be revealed late, after the conspiracy has acquired human and historical weight.
 
 Recall is now structurally central: it grows from Pieter's lived context/music problem through correction by other people, becomes genuinely life-improving infrastructure, and later becomes frightening partly because it works. Tariq's death is the major current irreversible human rupture, but the exact event/location remains open; the old Amsterdam Centraal mechanism is quarry.
 
-The recovered/impossible physical 2026 *Collapse* is no longer the active late-story route. The stronger current ending has Pieter eventually publish a book whose effects he cannot control. The Smoking Man receives a copy and the novel ends on the two former opening lines. This remains provisional until character chronology and prose earn it.
+The recovered/impossible physical 2026 *Collapse* is no longer the active late-story route. The stronger current ending has Pieter eventually publish a book whose effects he cannot control, deliberately transferring interpretation and agency outward. The Smoking Man receives a copy near the end. **The two-line confession is now restored to the beginning of Book I**; the final reading can repeat/recontextualize it rather than introduce it for the first time. A strong candidate deeper reading is that the three “world endings” are ego deaths in Pieter's conception of himself, while Berlin, 9/11 and Amsterdam remain plausible literal readings.
 
 ## Artistic method
 
@@ -58,16 +58,17 @@ Magic, noosphere, emergent gods, Babel and book-as-spell mechanisms remain avail
 
 ## Opening / ending frame
 
-The current provisional opening is the Smoking Man at home authorizing a costly intervention because it preserves “leverage afterward,” interrupted by his young daughter, followed immediately by Pieter. The two former opening lines are now the intended final lines read by the Smoking Man from Pieter's published book. Neither framing choice is protected from later prose-level removal testing.
+The current provisional opening restores the two-line confession first, followed immediately by the Smoking Man at home authorizing a costly intervention because it preserves “leverage afterward,” interrupted by a child, then Pieter in Berlin. Do not date or locate the Smoking Man scene.
+
+The final publication remains Pieter's strongest candidate intervention. The Smoking Man later reading the published book can recontextualize the opening lines, but the book should never formally number which events count as the three “world endings.”
 
 ## Immediate objective
 
-Do not produce another macro-outline first. When work resumes:
+The next work is **Book I prose against the new chapter map**, not another macro-outline. Before drafting continuously:
 
-- build the character chronology under the current structural hypothesis;
-- establish who knows whom when and what happens offstage;
-- let existing people alter or break outline beats rather than assigning them thematic jobs;
-- resolve Tariq's death mechanism from Tariq's actual life and work rather than from symbolism;
-- test the current JASON → forecasting → JANUS revelation order in scene terms;
-- recover existing prose only after the character chronology shows what still belongs;
-- only then ask where natural book boundaries occur.
+- use `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` as the working reading order;
+- preserve the novel-momentum diagnostics, especially the 2002–2023 defeat corridor;
+- introduce Samira before Recall needs her and keep Tariq independent of his eventual death;
+- keep JASON as fingerprints rather than machinery;
+- let the Smoking Man's 2001 hinge and ordinary Pieter encounter remain brief and under-explained;
+- leave Book II's exact current operation and Book III's exact threshold open until Book I prose constrains them.

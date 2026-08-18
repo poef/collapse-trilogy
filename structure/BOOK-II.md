@@ -1,3 +1,5 @@
+**STATUS UPDATE — SUPERSEDED FOR CURRENT BOOK-II PLANNING (18 AUGUST 2026):** Use `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`. Book II is currently a Moth-led JASON mystery/thriller; the prophecy/impossible-artifact machinery below is quarry.
+
 **STATUS UPDATE — BOOK BOUNDARY REOPENED:** Treat this as quarry. Janus is currently stronger as future-modelling/predictive-authority pressure than as required proof of agency-at-scale.
 
 # Book II — Agency / The Prophecy Conspiracy
