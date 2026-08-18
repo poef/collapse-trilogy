@@ -16,6 +16,8 @@ The continuous version remains the fallback if Book III cannot earn a concrete n
 
 See `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
+Book II's now-narrowed governance conflict is recorded separately in `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`.
+
 Key constraints:
 
 - retain the opening lines at the beginning;
@@ -85,6 +87,32 @@ Recall accelerates the convergent future because it is genuinely useful, while P
 
 From JASON's perspective, Pieter is helping build the future they fear **in the form that removes the leverage they expected to retain inside it**.
 
+### Central governance conflict
+
+The Book II conflict is no longer generic opposition to Recall. It grows from Recall becoming part of a wider federated civic coordination layer.
+
+JASON's stewardship/accommodation instinct is toward **durable, authenticated, accountable control surfaces** — emergency authority, continuity powers, crisis routing or certification mechanisms that leave some humans able to act decisively after convergence.
+
+Pieter's instinct is toward **federation without a permanent sovereign center** — revocable delegation, distributed thresholds, local autonomy, provenance of exceptional interventions and no control point that can quietly become ordinary ownership.
+
+From outside, JASON may read as authoritarian and Pieter as anarchistic. The novel should make both readings incomplete.
+
+The fairness requirement is strong:
+
+- JASON's control surfaces are genuinely useful in some crises and can be defended by intelligent, decent people;
+- Pieter's architecture genuinely reduces capture risk but can make decisive collective action dangerously hard;
+- neither architecture abolishes moral choice.
+
+Internal JASON disagreement sharpens the dilemma. A **capture faction** already sees the proposed controls as future steering mechanisms. The Smoking Man's accommodation lineage sees that threat as real and may support governance partly to stop insiders from abusing the levers. Pieter sees the capture faction as proof that the levers themselves are unsafe.
+
+See `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`.
+
+### Current operation concept
+
+JASON is trying to shape the **next interoperability/governance layer** connecting Recall-like systems to civic infrastructure, emergency response, identity, institutional memory, forecasting and AI mediation. The public-facing case can be entirely reasonable: safety, continuity, accountability and crisis response. The hidden operation is the use of privileged information, pressure and covert influence to ensure that this layer retains durable intervention points before widespread adoption makes them impossible to add later.
+
+The exact standard, institutional deadline and thriller mechanism remain open. The core conflict no longer does.
+
 ### Thriller escalation
 
 Pressure should grow through:
@@ -107,9 +135,9 @@ Often Pieter is right. But JASON acts anyway. The unresolved character question 
 
 ### Book II climax
 
-Moth discovers a **specific current JASON operation**, not merely historical wrongdoing. Pieter, Moth, Samira and others choose to act. They stop it.
+Moth discovers the **specific current campaign behind the governance fight**, not merely historical wrongdoing: JASON has been covertly shaping which control topology becomes embedded in the new coordination layer. Pieter, Moth, Samira and others choose to act. They stop that operation or prevent its durable control surfaces from becoming sovereign.
 
-The victory must be real.
+The victory must be real, and it must **not** prove Pieter's decentralized alternative safe or uniquely correct.
 
 Then the convergence JASON was supposedly controlling, preventing or causing continues anyway.
 
@@ -214,10 +242,13 @@ The opening lines should gain this meaning on reread without invalidating litera
 
 ## Current unresolved blockers
 
-Before prose beyond Book I forces answers, three trilogy-level inventions remain genuinely open:
+The Book II operation is now defined one level deeper: JASON is covertly shaping the governance/control topology of the federated coordination layer growing out of Recall. The ideological conflict — durable accountable control surfaces versus revocable decentralized federation — is strong enough to plant in Book I.
 
-1. **Book II's concrete current JASON operation.**
-2. **Book II's personal harm / moral line-crossing.**
+Before later-book prose, the remaining inventions are:
+
+1. **Book II's exact contested standard/institutional deadline and the 2–3 control surfaces that become concrete.**
+2. **Book II's capture faction abuse, personal harm and the Smoking Man's moral line-crossing.**
 3. **Book III's concrete desirable threshold and deadline.**
+4. **The real personal cost of Pieter's final publication.**
 
-Do not invent these merely to complete the outline. Let Book I prose and further discourse constrain them.
+Do not invent these merely to make the outline look complete. Book I prose can now begin without them.

@@ -137,11 +137,15 @@ The Smoking Man should be reasonable, perhaps correct about part of the dispute.
 
 ### Book II
 
-He belongs to an accommodation lineage that expects convergence may be unavoidable and seeks to preserve human control surfaces inside it.
+He belongs to an accommodation lineage that expects convergence may be unavoidable and seeks to preserve **durable, accountable human control surfaces** inside it. To him this is not simply preserving JASON's power. He genuinely fears a civilization-scale coordination substrate with no actor capable of decisive intervention during cascading failure.
 
-He may initially restrain harder JASON actors, then eventually authorize a consequential escalation against Pieter/Moth's group in careful language intended to limit local harm. It goes worse than intended.
+Pieter's alternative therefore worries him on substantive grounds: federation without a permanent sovereign center may reduce capture risk while also removing the last accountable emergency brake.
 
-His Book II defeat is not merely losing control. It is evidence that **JASON never possessed the kind of control he thought justified its accumulated interventions**.
+Internal JASON politics make the conflict worse. A capture faction already sees the same control surfaces as future steering mechanisms. Smoking Man regards that threat as real and may support stronger governance partly because he believes somebody must keep the levers from being privately abused. Pieter sees the existence of the capture faction as proof that the levers should not exist in durable form at all.
+
+He may initially restrain harder JASON actors on both sides of the internal dispute, then eventually authorize a consequential escalation against Pieter/Moth's group in careful language intended to limit local harm. It goes worse than intended.
+
+His Book II defeat is not merely losing control. It is evidence that **JASON never possessed the kind of control he thought justified its accumulated interventions**, and that preserving control surfaces may itself help create the future he feared.
 
 ### Book III
 

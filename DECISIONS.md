@@ -1646,3 +1646,15 @@ See `planning/SAMIRA-RECALL-DENSITY-NOTEBOOK-2026-08-11.md`.
 **Decision (provisional):** Make 2001 his defining hinge. After 1989 he is relatively tolerant of uncertainty. Around 1998–2000 he argues against pushing limited security/intelligence integration too far. After 9/11 he becomes haunted by the counterfactual that earlier, smaller action might have prevented both the attack and the much larger securitized/integrated response. Thereafter he fears having had leverage and failed to use it more than he fears intervention.
 
 **Decision (strong candidate):** JASON's internal code preserves dissent and preserves the record — privately, “we may deceive the world, but we must never deceive ourselves.” The later irony is that a formally intact record can still be functionally neutered by treating inconvenient interpretations as settled or irrelevant.
+
+## 2026-08-18 — Book II governance conflict narrowed before Book I prose
+
+**Decision (strong provisional):** Tie Book II's current JASON operation directly to Recall's transition into federated civic coordination infrastructure. JASON's stewardship/accommodation tendency favors durable authenticated emergency/control surfaces; Pieter favors revocable decentralized federation with no permanent sovereign center. Neither side is the designated correct answer.
+
+**Decision (strong provisional):** Preserve a fair centralization/decentralization conflict. JASON's control surfaces can provide real crisis capability and accountability but are vulnerable to capture. Pieter's federation reduces permanent capture risk but can make decisive collective action dangerously difficult. Intelligent, decent readers should be able to side with either position.
+
+**Decision (strong provisional):** Keep internal JASON disagreement active. A capture faction already sees the proposed control surfaces as future steering mechanisms. The Smoking Man's accommodation lineage regards that abuse threat as real and may favor stronger governance partly to prevent it. Pieter sees the capture faction as evidence that durable levers are unsafe in principle.
+
+**Decision (provisional operation concept):** JASON is covertly shaping the interoperability/governance layer connecting Recall-like systems to civic infrastructure, emergency response, identity, institutional memory, forecasting and AI mediation. Much of the visible agenda should look like defensible safety/continuity/standards work; the thriller emerges from covert pressure and privileged influence over which control topology wins. Exact protocol, deadline, personal harm and Book II stopping mechanism remain open.
+
+See `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`.

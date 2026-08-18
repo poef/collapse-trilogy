@@ -1,6 +1,6 @@
 # Collapse project context
 
-## Current checkpoint — 18 August 2026
+## Current pre-prose checkpoint — 18 August 2026
 
 The repository is now testing a **re-promoted provisional trilogy** built from the continuous-story rebuild. The 10–11 August continuous-story work remains design authority for character pressure and a fallback if the trilogy fails, but the current reading/drafting order is the 18 August trilogy architecture and Book I chapter map.
 
@@ -8,15 +8,16 @@ Read in this order:
 
 1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`
 2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`
-3. `characters/SMOKING-MAN.md`
-4. `CANON.md`
-5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
-6. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
-7. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-8. `themes/THEMES.md`
-9. `themes/PREMATURE-CRYSTALLIZATION.md`
-10. `PROJECT.md`
-11. `WORKFLOW.md`
+3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`
+4. `characters/SMOKING-MAN.md`
+5. `CANON.md`
+6. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
+7. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
+8. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+9. `themes/THEMES.md`
+10. `themes/PREMATURE-CRYSTALLIZATION.md`
+11. `PROJECT.md`
+12. `WORKFLOW.md`
 
 ## Central concern
 
@@ -64,7 +65,7 @@ Tariq dies later only after enough independent life that the death takes a perso
 
 JASON forecasts a world-government-shaped outcome without a world government: increasingly useful shared coordination infrastructure narrows large-scale independent trajectories without requiring a stable controller. Its factions disagree over resisting convergence versus accommodating it. The Smoking Man's lineage seeks durable human **leverage afterward**.
 
-Book II must expose real JASON conspiracy and stop a real current operation; the convergence then continues, forcing the category shift into Book III.
+Book II must expose real JASON conspiracy and stop a real current operation. The current strong provisional conflict grows directly from Recall's federation: JASON favors durable authenticated emergency/control surfaces; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction already wants to abuse the control surfaces, while current stewardship/accommodation actors see governance as partly necessary to prevent exactly that abuse. The conflict must remain fair enough that intelligent readers can reasonably conclude Pieter is the dangerous one. The convergence continues after the bounded JASON victory, forcing the category shift into Book III.
 
 Book III should not be governed by cosmic horror. It may contain a dread movement in which every route appears to curve back, but its human question is: **what act can be moral in an uncertain world?** Pieter's strongest current answer is to use leverage in ways that preserve/enlarge other people's agency rather than choosing the future for them.
 
@@ -87,6 +88,6 @@ Operational magic, objective noosphere, emergent Humanity/gods, Babel as solutio
 
 ## Next work when resumed
 
-Begin prose work on Book I from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. Do not solve Book II's exact operation or Book III's exact threshold merely to make the outline complete. Let the Book I prose expose where the provisional map is alive or artificial.
+Begin prose work on Book I from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. Book II's operation is now constrained enough to support deliberate planting; see `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Do not keep architecting its exact protocol/standard, personal harm, or Book III's threshold merely to make the outline complete. Let the Book I prose expose where the provisional map is alive or artificial.
 
 Highest-risk corridors: chapters 10–21 (post-JASON echo into company/finance/9-11), chapters 22–28 (accumulating defeat), and chapters 37–42 (Recall must remain a continuous human conflict rather than development montage).

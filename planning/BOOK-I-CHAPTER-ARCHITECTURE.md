@@ -24,9 +24,10 @@ JASON should leave **fingerprints rather than schematics** in Book I.
 - chapter 9: first meaningful JASON echo;
 - middle: one or two consequential traces / one ordinary Pieter–Smoking Man collision;
 - late Recall: JASON finally decides Pieter himself matters;
+- late Recall scaling also plants the real Book II disagreement: durable centralized emergency/control surfaces versus federated, revocable authority with no permanent sovereign center;
 - Amsterdam: deliberate intervention is visible, but it does not explain away the legitimate system or Tariq's death.
 
-Do not let JASON become the dominant plot before Book II.
+Do not let JASON become the dominant plot before Book II. The governance conflict should be visible through architecture and consequence, not explained as ideology.
 
 ---
 
@@ -318,13 +319,17 @@ Repeated controlled Recall use: temporary benefit, failure, correction, iteratio
 
 Recall earns limited home use. Pieter enters Samira and Tariq's established space as a visitor. Trust increases, but so does conflict over ownership, correction, inference, opacity and revocation.
 
-**Job:** Samira becomes a causal author of Recall.
+The architectural answer should begin to embody **revocable authority rather than permanent ownership**: corrections can travel, delegation can be withdrawn, and exceptional access should leave provenance. Do not present this as political theory; it grows from the human conflict.
+
+**Job:** Samira becomes a causal author of Recall, and the later federation inherits moral constraints earned at household scale.
 
 ## 41. The city remembers
 
 Recall scales into ordinary infrastructure because it is genuinely useful. Samira has real power/responsibility inside or around it. Tariq continues his own life.
 
-**Hidden plot:** JASON now pays serious attention to Recall because it changes the forecasted coordination future.
+As different institutions interoperate, pressure appears for clearer continuity and emergency authority. The attractive solution is some durable certified control point; Pieter's instinct is to keep exceptional authority federated, temporary, inspectable and revocable. The disagreement should still look like practical system design, not Book II ideology arriving early.
+
+**Hidden plot:** JASON now pays serious attention to Recall because it changes the forecasted coordination future and because its useful federation is becoming harder to capture through one accountable control surface.
 
 ## 42. Who shaped this?
 
@@ -332,7 +337,9 @@ Recall scales into ordinary infrastructure because it is genuinely useful. Samir
 
 Only now does someone pull Pieter's history. Old institutional conflicts, the fake-name anomaly and the earlier ordinary encounter acquire possible significance in retrospect.
 
-**JASON's problem:** Recall accelerates useful convergence while Pieter's mature design instincts make the system increasingly participatory, corrigible and resistant to a single durable control surface.
+**JASON's problem:** Recall accelerates useful convergence while Pieter's mature design instincts make the system increasingly participatory, corrigible and resistant to a single durable control surface. To some JASON actors this looks like removing the last accountable human brake from infrastructure civilization may soon depend on; to others it looks like an opportunity that must be captured before the topology hardens.
+
+**Book II plant:** the reader should be able to understand later why reasonable people want emergency/continuity authority **and** why Pieter fears any durable sovereign control point. Do not decide the argument here.
 
 **Guardrail:** JASON may be wrong about what this means. Do not make Pieter secretly central to history all along.
 
@@ -362,9 +369,10 @@ Aftermath and forensic reconstruction.
 - Pieter's own architecture remains causally relevant;
 - the system's success remains real;
 - an anomalous authorization/provenance trace demonstrates deliberate intervention;
-- that trace does **not** absolve Pieter or make JASON the sole cause.
+- that trace does **not** absolve Pieter or make JASON the sole cause;
+- the anomaly can also become an uncomfortable precursor to Book II's governance fight: ad hoc covert leverage is dangerous, while the crisis itself makes a powerful case for explicit accountable emergency authority.
 
-**Book I handoff:** there are real hidden actors, and someone interfered. Book II has a mystery worth solving.
+**Book I handoff:** there are real hidden actors, someone interfered, and Amsterdam has made the future governance of Recall-like infrastructure harder rather than simpler. Book II has a mystery worth solving and an argument worth having.
 
 ---
 
@@ -409,3 +417,4 @@ By Amsterdam the reader should be able to believe all of the following at once:
 5. JASON really interfered.
 6. JASON's interference does not make the tragedy morally convenient.
 7. The opening lines still have unresolved meanings beyond Amsterdam.
+8. The reader can already see why both centralized emergency authority and Pieter's decentralized alternative might be dangerous.

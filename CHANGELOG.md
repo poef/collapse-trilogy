@@ -1149,3 +1149,15 @@ No manuscript prose was promoted or changed. The compressed prose generated in d
 - Reframed Book III away from cosmic horror toward a concrete moral/political crisis about action under uncertainty and distributed agency.
 - Added `characters/SMOKING-MAN.md` with third-generation stewardship, real-family pressure, the 1989→2001 hinge, and JASON's preserve-dissent/preserve-record code.
 - Refreshed `README.md`, `PROJECT.md`, `CANON.md`, `context.md`, `planning/STATUS.md`, `characters/CAST.md`, and structural-file status banners to point at the new current provisional authority.
+
+## 2026-08-18 — Pre-prose trilogy governance checkpoint
+
+- Added `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` to define Book II's central governance conflict far enough to support purposeful Book I planting without over-outlining the mystery.
+- Narrowed JASON's current operation to covertly shaping the federated interoperability/governance layer growing out of Recall.
+- Made the Book II political/architectural conflict deliberately fair: JASON favors durable authenticated emergency/control surfaces; Pieter favors revocable decentralized federation with no permanent sovereign center.
+- Added an internal JASON capture faction that makes Pieter's fear concrete while preserving stewardship/accommodation actors who genuinely try to prevent abuse.
+- Updated the Book I chapter map so chapters 40–44 plant the control-surface dispute through household-scale authority, civic federation, JASON attention and the ambiguous Amsterdam authorization trace.
+- Updated Smoking Man's Book II position so his centralization instinct follows from fear of omission and uncoordinated failure rather than generic authoritarianism.
+- Refreshed `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, `planning/STATUS.md`, `context.md`, `README.md`, and `DECISIONS.md`.
+
+No manuscript prose was changed. This is intended as the final planning checkpoint before beginning the new Book I prose pass.
