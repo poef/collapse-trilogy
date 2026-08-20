@@ -68,6 +68,7 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** JANUS is not an oracle. It produces model ensembles, uncertainty, disagreement, sensitivity analysis and failed specific predictions.
 - **PROVISIONAL CURRENT:** Long-range convergence / attractor behavior is a serious evidentiary problem, not proof of destiny or proof of a bounded higher-order agent.
 - **PROVISIONAL CURRENT:** JASON's accommodation faction expects future systems to preserve durable control surfaces or leverage. Pieter's later discovery that leverage migrates and no stable sovereign position exists is a major current story turn.
+- **PROVISIONAL CURRENT:** The strongest Book II governance conflict is deliberately fair: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes the abuse risk real, while stewardship/accommodation actors make the case for decisive emergency authority real. Neither architecture is the designated correct answer.
 
 ## Recall
 

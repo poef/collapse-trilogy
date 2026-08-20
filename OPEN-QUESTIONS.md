@@ -1,8 +1,38 @@
 # Open questions
 
-## CURRENT CHARACTER-PRESSURE QUESTIONS — 10 August 2026
+## CURRENT PRE-PROSE QUESTIONS — 18 August 2026
 
-These questions take precedence over the inherited inventories below. Do not solve them by restoring superseded trilogy architecture or by casting characters into predetermined philosophical roles.
+These questions take precedence over the dated inventories below. The Book I chapter map and Book II governance conflict are now defined far enough to begin prose; do not answer later-book questions merely to complete planning.
+
+### Book I prose tests
+
+- Does chapter 2's Smoking Man scene create hidden-agency pressure without making the book read as a conspiracy thriller from page one?
+- Does the first JASON echo around chapter 9 arrive early enough, and then remain sparse enough, to keep Pieter's life novelistic rather than puzzle-boxed?
+- Can chapters 22–28 read as one accumulating defeat rather than résumé?
+- Can chapters 37–42 make Recall a continuing human conflict while naturally planting revocable/decentralized governance choices?
+- Does Amsterdam remain tragic because Recall works, not because JASON or the system becomes a convenient villain?
+
+### Book II — deliberately deferred until Book I prose constrains it
+
+- What exact standard/protocol/institutional decision embodies the centralized-control versus decentralized-federation dispute?
+- Which 2–3 control surfaces become concrete enough for readers to understand without architecture lectures?
+- What specific abuse does the capture faction intend?
+- Which intelligent, decent character sides with JASON's governance case, and what evidence makes that position respectable?
+- What failure of Pieter's federation demonstrates that JASON's fear of uncoordinated crisis is real?
+- What personal harm occurs when the Smoking Man crosses his own line?
+- How do Pieter, Moth and Samira stop the bounded JASON operation without proving Pieter uniquely right?
+
+### Book III — still open
+
+- What desirable near-irreversible coordination threshold creates a weeks/months-long external plot?
+- What concrete interventions let centralization, fragmentation, federation and non-intervention all fail in different ways?
+- What does Pieter surrender by publishing that he has a powerful personal reason to retain?
+
+---
+
+## PRIOR CHARACTER-PRESSURE QUESTIONS — 10 August 2026
+
+These remain useful character-pressure quarry but are subordinate to the 18 August pre-prose questions above. Do not restore superseded assumptions where later planning has made a different provisional choice.
 
 ### Character chronology
 
@@ -32,7 +62,7 @@ These questions take precedence over the inherited inventories below. Do not sol
 ### Tariq and the fracture
 
 - What exact mature-infrastructure event kills Tariq because of his actual work, obligations and choices?
-- Where does it happen? Amsterdam Centraal is quarry, not a requirement.
+- Where does it happen? **Superseded for the current prose test:** Amsterdam Centraal is now the provisional Book I climax; exact death mechanics remain open.
 - How does the surrounding system genuinely save others while still distributing fatal risk to Tariq's position?
 - What did JASON's opening intervention actually change, and how does that causal chain reach Tariq without selecting him personally?
 - What larger expected harm did the Smoking Man plausibly believe he was reducing?

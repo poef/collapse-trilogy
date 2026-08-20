@@ -12,11 +12,12 @@ Start with:
 
 1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional trilogy shape;
 2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map;
-3. `characters/SMOKING-MAN.md` — current provisional counter-arc / family / 2001 hinge;
-4. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — design history and continuous-story fallback;
-5. `CANON.md` — protected decisions and current provisional framing;
-6. `PROJECT.md` — current project vision;
-7. `WORKFLOW.md` — collaboration and revision method.
+3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept;
+4. `characters/SMOKING-MAN.md` — current provisional counter-arc / family / 2001 hinge;
+5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — design history and continuous-story fallback;
+6. `CANON.md` — protected decisions and current provisional framing;
+7. `PROJECT.md` — current project vision;
+8. `WORKFLOW.md` — collaboration and revision method.
 
 ## Working rules
 
@@ -32,7 +33,7 @@ Start with:
 ## Current open structural questions
 
 - Does the re-promoted trilogy remain stronger than the continuous-story fallback once prose is tested?
-- Does Book II earn a complete mystery/thriller through a specific current JASON operation?
+- Can the now-narrowed Book II governance campaign become a complete mystery/thriller once its exact standard/deadline, personal harm and stopping mechanism are chosen?
 - Does Book III earn a concrete external threshold rather than becoming a philosophical coda?
 - Do the restored opening lines survive the new Book I opening and later ego-death rereading?
 - What conflicts make Pieter's early/middle life dramatically compelling before mature AI?

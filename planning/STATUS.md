@@ -4,7 +4,7 @@ Last updated: 2026-08-18
 
 ## Current phase
 
-**Provisional trilogy rebuild / Book I chapter-map checkpoint before prose.**
+**Final provisional trilogy planning checkpoint before the new Book I prose pass.**
 
 The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
@@ -12,22 +12,23 @@ The 10 August continuous-story reset remains essential design history and fallba
 
 1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
 2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map
-3. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-4. `CANON.md`
-5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-6. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-7. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-8. `themes/THEMES.md`
-9. `themes/PREMATURE-CRYSTALLIZATION.md`
-10. `PROJECT.md`
-11. `WORKFLOW.md`
+3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+4. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+5. `CANON.md`
+6. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+7. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+8. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+9. `themes/THEMES.md`
+10. `themes/PREMATURE-CRYSTALLIZATION.md`
+11. `PROJECT.md`
+12. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
 ## Current structural hypothesis
 
 - **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
-- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. Pieter/Recall threaten the Smoking Man's accommodation lineage by accelerating useful convergence while eroding durable control surfaces. A specific current JASON operation is stopped; convergence continues anyway.
+- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
 - **Book III:** weeks/months-long existential/political crisis. Not governed by cosmic horror. One desirable near-irreversible coordination threshold forces competing interventions. Pieter's central question becomes what moral act remains possible under uncertainty; strongest current answer is to distribute/preserve agency rather than choose the future for others.
 
 ## Current opening / ending
@@ -67,7 +68,7 @@ The existing Book I manuscript and drafted scenes remain **sacrificial quarry**.
 
 Begin the Book I prose rewrite from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
-Do **not** first solve Book II's exact operation or Book III's threshold by abstraction. Let prose test the map and constrain those later inventions.
+The Book II conflict is now defined far enough to plant purposeful Book I consequences; see `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Do **not** further solve its exact standard/protocol, personal harm, or Book III's threshold merely to make planning complete. Let Book I prose test the map and constrain those later inventions.
 
 Priority craft risks:
 

@@ -32,11 +32,11 @@ Relationships are structural. Renske, Koen, Eva, Leila, Samira, Noor, Tariq and 
 
 ## Current structural / late-story direction
 
-The strongest current structural hypothesis is now `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. The trilogy is re-promoted because each volume now has a distinct reader contract and Pieter's character development continues across all three.
+The strongest current structural hypothesis is now `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` and the central Book II governance conflict narrowed in `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. The trilogy is re-promoted because each volume now has a distinct reader contract and Pieter's character development continues across all three.
 
 JASON currently denotes the hidden human institutional lineage/network Pieter has already opposed for years before recognizing it as a conspiracy. JANUS denotes the later computational modelling system. The forecasting machinery should be revealed late, after the conspiracy has acquired human and historical weight.
 
-Recall is now structurally central: it grows from Pieter's lived context/music problem through correction by other people, becomes genuinely life-improving infrastructure, and later becomes frightening partly because it works. Tariq's death is the major current irreversible human rupture, but the exact event/location remains open; the old Amsterdam Centraal mechanism is quarry.
+Recall is now structurally central: it grows from Pieter's lived context/music problem through correction by other people, becomes genuinely life-improving infrastructure, and later becomes frightening partly because it works. **Amsterdam Centraal is the current provisional Book I catastrophe/climax.** Tariq's exact death mechanics and the exact JASON intervention remain open; older Amsterdam implementation details are quarry rather than authority.
 
 The recovered/impossible physical 2026 *Collapse* is no longer the active late-story route. The stronger current ending has Pieter eventually publish a book whose effects he cannot control, deliberately transferring interpretation and agency outward. The Smoking Man receives a copy near the end. **The two-line confession is now restored to the beginning of Book I**; the final reading can repeat/recontextualize it rather than introduce it for the first time. A strong candidate deeper reading is that the three “world endings” are ego deaths in Pieter's conception of himself, while Berlin, 9/11 and Amsterdam remain plausible literal readings.
 
