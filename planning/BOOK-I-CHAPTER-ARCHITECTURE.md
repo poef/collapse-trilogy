@@ -44,7 +44,7 @@ Do not let JASON become the dominant plot before Book II. The governance conflic
 
 **Guardrail:** never number Berlin, 9/11, Amsterdam, or any later event as first/second/third in the narrative. A strong candidate rereading is that the three endings are ego deaths in Pieter's conception of himself; literal historical readings must remain available.
 
-## 2. Leverage afterward
+## 2. Yesterday they were younger
 
 **POV:** Smoking Man.
 
@@ -54,7 +54,7 @@ At home, in an ordinary family context, he authorizes a costly intervention in s
 
 **Job:** tell the reader this is already a novel with another moving line.
 
-## 3. Berlin — 9 November 1989
+## 3. There was no back — 9 November 1989
 
 **POV:** Pieter.
 
@@ -62,7 +62,7 @@ The Wall opens. Pieter experiences an apparently fixed social reality dissolving
 
 **Job:** first major formation beat; crisis clarity; history as emergent change.
 
-## 4. After Berlin / Crosslink
+## 4. Almost there is not there
 
 **Period:** 1989–1991.
 
@@ -70,31 +70,31 @@ Compress family aftermath, early networks, student rooms and Pieter's usefulness
 
 **Job:** move quickly from history into lived belonging without biographical inventory.
 
-## 5. The Thursday table
+## 5. One important ingredient
 
 Koen, Eva, Marit and the wider group. Pieter belongs inside rules he did not design.
 
 **Job:** establish the thing he will repeatedly try to recreate later.
 
-## 6. The first boundary
+## 6. Not an access problem
 
 Shared trespass / illicit hacking becomes consequential. Koen tells Pieter to stop; Pieter keeps trying to solve the access/safety problem instead of hearing the refusal.
 
 **Job:** first full miniature of Pieter's central flaw.
 
-## 7. The second association
+## 7. Two rectangles and a line
 
 A real institutional boundary cannot absorb the informal group, so Pieter and others help create a separate interface/association.
 
 **Job:** Pieter learns that changing the boundary can be a legitimate solution. This lesson is useful and therefore dangerous.
 
-## 8. The wider net / the invented name
+## 8. Including zero
 
 As the local network opens into the wider Internet, Pieter invents or uses a JANUS/JASON-like identity/name as camouflage, play, or institutional fiction. The name escapes its original context.
 
 **Job:** an ordinary Pieter-world act acquires a consequence he does not understand.
 
-## 9. The echo
+## 9. There is now
 
 **POV:** outside Pieter's world.
 
@@ -102,19 +102,19 @@ Someone elsewhere encounters the name or pattern and behaves as if it has histor
 
 **Job:** first substantial payoff of the hidden-operator promise; around page 55–70.
 
-## 10. Building HIP
+## 10. The first thing we built was a queue
 
 Preparation, travel, volunteers, equipment and the beginning of the temporary city.
 
 **Job:** shift from plot mystery back into a strong local want: Pieter is about to inhabit the kind of world he loves.
 
-## 11. The temporary city
+## 11. Your Internet is blue
 
-HIP at full lived density: competence, fatigue, care, technical play, attraction, publication, arguments, ordinary life.
+HIP at full lived density: competence, fatigue, care, technical play, attraction, arguments and ordinary life. Printed-code publication remains visible in the background rather than becoming the chapter's centre.
 
 **Job:** give Pieter and the reader something genuinely worth losing.
 
-## 12. Teardown / journey home
+## 12. Call when nothing happens
 
 The city disappears. Renske and the emotional aftermath matter more than technical explanation.
 
@@ -128,55 +128,55 @@ This corridor must not become “and then Pieter did this.” Its local dramatic
 
 > **Can Pieter make the kind of world he found at HIP durable in ordinary life?**
 
-## 13. Back at the architect's desk
+## 13. Our death in the product plan
 
 Pieter returns to existing work carrying expectations that no ordinary organization quite satisfies. Administrative failure eventually pushes him toward invoicing through his own structure.
 
 **Job:** HIP enters ordinary life as pressure, not nostalgia.
 
-## 14. The company fails
+## 14. At first there was no we
 
 Netvorm collapses. Pieter chooses continuity: customers, people and open infrastructure rather than simply taking another job.
 
 **Job:** first serious responsibility choice.
 
-## 15. Four computers in the living room
+## 15. The apple is divisible
 
 Friends and colleagues become a company. Work, food, friendship, archive and domestic life mix.
 
 **Job:** for a while Pieter appears to have rebuilt the temporary city in durable form.
 
-## 16. Growth / inside the bank
+## 16. Heating works when the building believes in winter
 
 Success separates work from home. Institutional clients, office space, architectural authority and outside dependencies accumulate. One obstacle or institutional position may shift strangely in Pieter's favour without explanation.
 
 **Hidden plot:** faint JASON consequence, still plausibly ordinary.
 
-## 17. Who gets paid
+## 17. Cash damage
 
 Shared scarcity exposes unequal needs, ownership and downside. People who seemed aligned want different things when money becomes real.
 
 **Job:** durable community begins producing conflicts architecture cannot dissolve.
 
-## 18. Quiet machines
+## 18. Companies with maps in their logos
 
 Hosting/infrastructure evidence makes Pieter suspect the dot-com story is detached from material use. Renske or peers distrust the confidence with which he turns observation into action.
 
 **Job:** financial insight as human conflict, not market tutorial.
 
-## 19. The position
+## 19. The first service provided by finance is regret
 
 Compress the financial-wizard mechanics into one frightening, bounded bet. It works well enough to give Pieter disproportionate freedom and later reputation.
 
 **Job:** leverage works spectacularly.
 
-## 20. Turn on the television — 11 September 2001
+## 20. Any channel. Now. — 11 September 2001
 
 Pieter watches the attacks and immediate information cascade. Do not call this a numbered “world ending.” Let the historical rupture stand without forcing it to carry the opening line's arithmetic.
 
 **Job:** the open post-1989 future changes category; Pieter has no leverage over this event.
 
-## 21. The price of waiting
+## 21. Leave the objection in
 
 **POV:** Smoking Man.
 
@@ -185,6 +185,16 @@ A short, under-explained post-9/11 scene shows a changed decision posture. In th
 **Show, do not tell:** no speech about 1989/2001 or philosophy of history.
 
 **Job:** establish why omission becomes the error he fears most.
+
+## Interlude. The Neer Camp — Third Day
+
+The full inherited Neer role-playing chapter currently sits between the post-9/11 Smoking Man hinge and the public creation of Pieter's financial-wizard persona.
+
+**Job:** allow the register to turn deliberately rather than accidentally; convert alliance, protection, ownership, profit and leverage into lived comic play before those ideas harden into Pieter's public identity.
+
+The woman with the cup is Renske, revealed only when the game is over. This makes Neer part of Pieter and Renske's shared life and gives her strategic play of her own without disturbing the scene's role-bound reality.
+
+**Editing rule:** preserve the full scene during assembly. Shorten only after a continuous read identifies an actual loss of energy; do not cut it merely because it is longer than neighbouring chapters.
 
 ---
 
@@ -202,13 +212,13 @@ Camp/persona material and public narration turn one messy success into a clean i
 
 **Job:** leverage becomes social rather than merely technical/financial.
 
-## 23. Using the persona
+## 23. The wizard at the table
 
 Pieter deliberately deploys the role for the first time and gets what he wants.
 
 **Job:** he stops merely suffering the legend and starts using it.
 
-## 24. The product world
+## 24. The shape changed
 
 The existing company moves into product/hardware/platform territory. A concrete failure proves that responsibility can remain with Pieter's group even when control lives elsewhere.
 
@@ -221,6 +231,8 @@ Pieter encounters the Smoking Man in an ordinary institutional dispute. Neither 
 **Hidden plot:** first human face that will later be reclassified as JASON.
 
 **Guardrail:** one ordinary collision is enough; do not build a decades-long personal duel.
+
+**Drafting status:** unresolved. Do not manufacture a generic standards dispute merely to place the Smoking Man on the page; the collision must arise naturally from Pieter's actual work and the period's institutional pressures.
 
 ## 26. Incompatible futures
 
