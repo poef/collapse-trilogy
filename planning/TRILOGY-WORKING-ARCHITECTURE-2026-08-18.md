@@ -17,6 +17,10 @@ The continuous version remains the fallback if Book III cannot earn a concrete n
 See `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
 Book II's now-narrowed governance conflict is recorded separately in `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`.
+The independent later-book inference in
+`planning/BOOK-II-III-EXTERNAL-INFERENCE-TOUCHSTONE-2026-08-20.md` should remain a
+touchstone for what Book I currently teaches a careful reader to expect. It is not
+canon, but its larger role for Samira is adopted below.
 
 Key constraints:
 
@@ -38,13 +42,19 @@ Key constraints:
 
 ### Opening / overlap
 
-Book II begins **before Amsterdam**, perhaps 2046/47, predominantly through Moth. She is already investigating a smaller provenance/institutional anomaly. Pieter is initially peripheral.
+Book II begins **before Amsterdam**, perhaps 2046/47, through Moth and Samira. Moth
+is already investigating a smaller provenance/institutional anomaly. Samira has an
+independent reason to resist conclusions that outrun their sources. Pieter is
+initially peripheral.
 
 Amsterdam enters roughly 15–25% into Book II as evidence in an existing investigation. The event is not replayed wholesale; its records acquire a different meaning from outside.
 
-### Moth
+### Moth and Samira
 
-Re-promote Moth provisionally as Book II's principal causal investigator, but recover only the strongest parts of the old construction:
+Re-promote Moth provisionally as Book II's principal provenance investigator, but
+make her one of two central investigative consciousnesses rather than replacing
+Pieter with another sole lead. Recover only the strongest parts of the old
+construction:
 
 - preservation of provenance, discarded states and contradiction;
 - refusal to give either Pieter or JASON a conveniently weaponizable history;
@@ -52,6 +62,23 @@ Re-promote Moth provisionally as Book II's principal causal investigator, but re
 - viewpoint fairness: she may be mistaken or compartmentalized, never artificially silent about knowledge she actually has.
 
 Prophecy/impossible-book baggage remains quarry.
+
+Samira's increased role is earned by Book I. She has spent years distinguishing
+source from reconstruction, continuity from plausible invention, representation
+from consent and preservation from interpretation. Tariq's death gives her a reason
+to investigate and an equally strong reason not to manufacture a clean culprit from
+ambiguous evidence.
+
+Her dramatic function must not be limited to grief, testimony or moral correction.
+She should be capable of obstructing convergence in the investigation precisely
+when convergence would produce the most satisfying story. Moth can establish how a
+provenance chain was made; Samira can force the group to distinguish what that chain
+supports from what they need it to mean. This division is provisional and should
+generate disagreement rather than two characters politely supplying complementary
+skills.
+
+Pieter remains consequential, compromised evidence and a powerful causal actor. He
+does not remain the automatic owner of the investigation or of the book's attention.
 
 ### JASON
 
@@ -135,7 +162,13 @@ Often Pieter is right. But JASON acts anyway. The unresolved character question 
 
 ### Book II climax
 
-Moth discovers the **specific current campaign behind the governance fight**, not merely historical wrongdoing: JASON has been covertly shaping which control topology becomes embedded in the new coordination layer. Pieter, Moth, Samira and others choose to act. They stop that operation or prevent its durable control surfaces from becoming sovereign.
+Moth and Samira expose the **specific current campaign behind the governance fight**,
+not merely historical wrongdoing: JASON has been covertly shaping which control
+topology becomes embedded in the new coordination layer. Moth traces the operation;
+Samira prevents the evidence from becoming a more convenient accusation than it can
+support. Pieter and the others choose to act without retaking ownership of the
+investigation. They stop that operation or prevent its durable control surfaces from
+becoming sovereign.
 
 The victory must be real, and it must **not** prove Pieter's decentralized alternative safe or uniquely correct.
 
@@ -148,6 +181,13 @@ Book II has solved its bounded mystery — real people did conspire and were sto
 ## Book III — responsibility under uncertainty
 
 **Dominant form:** existential/political crisis novel with a middle movement of near-cosmic dread, not cosmic horror as the governing genre.
+
+The strongest current novel-shaped version is now recorded in
+`planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md`. That note promotes
+emergent humanity / the future attractor to the antagonistic pressure, gives the
+novel a clock through temporary coordination episodes approaching persistent
+continuity, and makes Samira plus the Smoking Man's daughter the strongest current
+lead pair. Pieter and the Smoking Man remain consequential but secondary.
 
 **Core question:**
 
@@ -171,12 +211,21 @@ The threshold must be attractive because the system genuinely works. Ordinary de
 
 ### Competing positions
 
+These are human responses to the antagonist, not candidate hidden controllers:
+
 - JASON remnants: preserve control surfaces; somebody must retain capacity to act.
 - anti-convergence actors: fragment or weaken the system before lock-in.
 - beneficiaries / Samira-side pressure: do not destroy a system that materially enlarges people's lives because aggregate shape frightens you.
 - Moth: preserve evidence and contradiction; do not let any side collapse the record into a clean story.
 - Pieter: initially, nobody has the right to choose humanity's future.
 - Smoking Man: initially, somebody still has to preserve the ability to act.
+
+The protagonists begin by trying to prevent emergence. As effective prevention
+requires coercive fragmentation, destruction of beneficial systems or installation
+of a permanent controller, the achievable objective changes: make emergent humanity
+more plural by preventing one authoritative self-model and one permanent executive
+centre. Preserve opacity, unresolved contradiction, provenance, revocable
+participation and usable non-mediated routes through the threshold.
 
 ### Dread movement
 
@@ -198,9 +247,25 @@ Cosmic-horror feeling may emerge here — no outside, every route bending back �
 
 Across the trilogy:
 
-- **Book I:** capability does not confer understanding or ownership.
-- **Book II:** restraint is often ethical, but uncertainty does not automatically absolve responsibility.
-- **Book III:** Pieter must choose what kind of action he is willing to own without objective moral certification.
+- **Book I:** Pieter moves from self-centred competence toward recognizing that
+  belonging carries duty; capability does not confer understanding or ownership.
+- **Book II:** restraint is often ethical, but uncertainty does not automatically
+  absolve responsibility. Other people's lives and choices do not remain inside
+  Pieter's account of them merely because he feels responsible for their outcomes.
+- **Book III:** Pieter gives other people's future precedence over preserving his
+  own place at its centre, while choosing an act he is willing to own without
+  objective moral certification.
+
+The emotional progression is **belonging -> obligation -> succession**. Pieter's
+deepest longstanding benefit is indispensability. Usefulness is how he enters
+groups; the Wizard role gives him permissions, purpose and a reliable route to
+belonging. Book II should let him resist being treated as an oracle while also
+showing that he likes being needed. Book III asks him to make continuation without
+him possible:
+
+> I am useful, therefore I belong.
+> They need me, therefore I matter.
+> They must be able to continue without me.
 
 A strong current value choice is:
 
@@ -208,11 +273,65 @@ A strong current value choice is:
 
 This is Pieter's selected value, not a theorem proved by the universe.
 
-### Publication
+### Current favourite ending: concealed publication and departure from Recall
 
-Pieter's final intervention is ordinary publication, not magic or an impossible artifact. He knowingly changes the causal field by releasing what he knows, while relinquishing control over interpretation and downstream action.
+Pieter's final intervention is ordinary publication, not magic or an impossible
+artifact. Do not tell the reader in advance that his plan is a book. Show him
+resolving consent and ownership, gathering incompatible accounts, working without
+ordinary Recall mediation and arranging an unspecified intervention. Attentive
+readers may infer what he is doing; the final recognition must not depend on a cheap
+surprise.
 
-Publication must cost him something real — secrets, protection, reputation, control over his own story, relationships, or another privilege he has powerful reason to retain — or the ending risks becoming merely an elegant thesis.
+Publication is the intervention. Pieter's concrete sacrifice is **Recall itself**.
+He actively removes every trace of himself that is his to remove: his personal
+model, private archive, inferred preferences, authenticated interpretations,
+permissions for reconstruction or simulation and the connective identity that
+would let Recall assemble those materials into an available Pieter. He then lives
+somewhere outside Recall and refuses interviews, interpretive questions and any
+authorized author model.
+
+This sacrifice must be earned by showing across Books II and III how much Pieter
+likes and depends upon Recall: physical accommodation as he ages, memory and
+context, intellectual reach, access to distant friends, conversational assistance
+and continued usefulness inside institutions. Leaving must make his life genuinely
+smaller and harder without presenting disconnection as purity or as a moral demand
+that Samira or other beneficiaries should imitate.
+
+The cost must be substantially his to bear. Damage to other people's privacy,
+safety, relationships or futures cannot function as the receipt proving his
+sacrifice. Their refusals and ownership of their own material should constrain what
+he publishes, including leaving meaningful absences where consent or authority is
+not his.
+
+His improvement lies in the manner of choosing: he hears objections, permits them
+to change the intervention, gives up something he has reason to protect, and acts
+without converting uncertainty into innocence or sacrifice into proof that he is
+right. Book III must establish a real alternative in which he could retain the
+thing he loses.
+
+The ownership limit is load-bearing. Pieter may remove his own model and permissions;
+he may not erase himself from other people's memories, correspondence, archives or
+legitimate records. Attempting to control every surviving Pieter would repeat the
+capability-to-authority error. Fragments, disputes and other people's versions must
+remain even though Recall can no longer compose them into an authoritative,
+answerable person.
+
+The strongest current denouement uses two relationships for different purposes:
+
+- Koen, who relinquished access in Book I after Pieter misunderstood his refusal as
+  an access problem, provides continuity with ordinary unmediated life. Preparing
+  potatoes or similar practical work can show Pieter learning to inhabit silence,
+  inconvenience and company without turning Koen into a moral instructor.
+- Samira visits from the Recall-mediated future. Their friendship remains real,
+  but continuity, travel and accommodation now require finite human effort. One
+  quiet absence is preferable to a catalogue: the table no longer moves Pieter's
+  glass, so Samira does. After she leaves, Pieter checking a train timetable is a
+  strong candidate for the old manuscript's quiet-desperation register.
+
+After Pieter deletes himself, the narration may stop entering his interiority.
+Koen, Samira or restrained external narration can show what life costs without
+allowing Pieter to provide its official meaning. This is a formal candidate, not
+yet a fixed viewpoint decision.
 
 ### Smoking Man's inverse movement
 
@@ -222,13 +341,38 @@ Smoking Man learns that **acting responsibly does not entitle him to retain priv
 
 His late act may require relinquishing JASON archives, chokepoints, secrets or control mechanisms. Exact act remains open.
 
+### Non-adjudication rule
+
+Do not settle whether Pieter or the Smoking Man was right, and do not establish
+that their disagreement has one uniquely correct answer. Their choices should
+remain morally assessable: the story may expose consequences, evasions, courage,
+care and hypocrisy. But it must not convert those particulars into a privileged
+synthesis that absolves one man or proves the other's intervention inferior.
+
+Pieter publishing without control is not automatically wiser than the Smoking Man
+acting through retained leverage. It is another consequential intervention made
+without sufficient certainty. The final recursion should sharpen that resemblance,
+not resolve it.
+
 ### Ending
 
-The Smoking Man receives/opens Pieter's published book and reads the same two lines with which Book I began.
+The Smoking Man receives or opens a published book. Only now does the reader learn
+that Pieter's unexplained plan was to write one. The title and/or opening may make
+the fourth-wall recursion felt without asserting that this future in-world object
+is literally the same bibliographic object as the real novel.
+
+Pieter has removed the living, queryable author from Recall. The Smoking Man has
+only a static text whose writer will not explain, update or defend it. He reads the
+same two lines with which Book I began:
+
+> This is the third time I've seen the world end.
+> This time, it was because of me.
 
 At the beginning he belongs to a tiny hidden network that decides what others may know and which futures remain reachable. At the end he is one reader among many.
 
-The book should not explicitly tell the reader “now you decide.” The structure performs the transfer of agency.
+Nothing follows. The book should not explicitly tell the reader "now you decide,"
+identify the three endings, explain Pieter's withdrawal or state what the Smoking
+Man understands. The structure performs the transfer of agency.
 
 ## Strong candidate: three world endings as ego deaths
 
@@ -236,7 +380,7 @@ Do **not** formally number the world endings in prose.
 
 Berlin, 9/11 and Amsterdam remain credible literal candidates and readers may disagree about them.
 
-A strong deeper rereading is that the three “world endings” are three collapses in Pieter's conception of himself. The final publication is the strongest candidate for the third: a voluntary ego death in which he gives up the privileged position of sole knower/interpreter/controller and releases the problem into other hands.
+A strong deeper rereading is that the three “world endings” are three collapses in Pieter's conception of himself. The final publication and removal of his living self from Recall are the strongest candidate for the third: a voluntary surrender of the permanent Wizard, sole knower and authorized interpreter. He leaves a text that cannot answer back and releases the problem into other hands.
 
 The opening lines should gain this meaning on reread without invalidating literal historical readings.
 
@@ -249,6 +393,8 @@ Before later-book prose, the remaining inventions are:
 1. **Book II's exact contested standard/institutional deadline and the 2–3 control surfaces that become concrete.**
 2. **Book II's capture faction abuse, personal harm and the Smoking Man's moral line-crossing.**
 3. **Book III's concrete desirable threshold and deadline.**
-4. **The real personal cost of Pieter's final publication.**
+4. **The exact technical, legal and social mechanics by which Pieter can remove his
+   Recall model without erasing records owned by others, plus the recurring personal
+   benefits that make this loss felt rather than explained.**
 
 Do not invent these merely to make the outline look complete. Book I prose can now begin without them.

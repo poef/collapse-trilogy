@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-18
+Last updated: 2026-08-21
 
 ## Current phase
 
@@ -13,15 +13,16 @@ The 10 August continuous-story reset remains essential design history and fallba
 1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
 2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map
 3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-4. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-5. `CANON.md`
-6. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-7. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-8. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-9. `themes/THEMES.md`
-10. `themes/PREMATURE-CRYSTALLIZATION.md`
-11. `PROJECT.md`
-12. `WORKFLOW.md`
+4. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+5. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+6. `CANON.md`
+7. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+8. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+9. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+10. `themes/THEMES.md`
+11. `themes/PREMATURE-CRYSTALLIZATION.md`
+12. `PROJECT.md`
+13. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -29,13 +30,25 @@ Where older planning files conflict with these, treat them as historical quarry 
 
 - **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
 - **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
-- **Book III:** weeks/months-long existential/political crisis. Not governed by cosmic horror. One desirable near-irreversible coordination threshold forces competing interventions. Pieter's central question becomes what moral act remains possible under uncertainty; strongest current answer is to distribute/preserve agency rather than choose the future for others.
+- **Book III:** weeks/months-long existential/political thriller with cosmic-horror
+  pressure. Temporary episodes in which humanity behaves as one organism approach
+  persistent continuity. The future attractor / emergent humanity is the antagonist;
+  no human or institution secretly drives it. Samira and the Smoking Man's daughter
+  are the strongest current lead pair. They begin by trying to prevent emergence and
+  end by trying to preserve plurality inside it. Pieter and the Smoking Man become
+  secondary late allies who relinquish authority rather than solve the future.
 
 ## Current opening / ending
 
 The two-line confession is restored to the **beginning** of Book I. It is followed by the undated/unlocated Smoking Man “leverage afterward” scene and then Pieter in Berlin.
 
-The final publication remains Pieter's strongest current intervention. The Smoking Man later reading the same lines can recontextualize them. Do not formally number Berlin, 9/11, Amsterdam or any later event as the three world endings. A strong candidate deeper reading is three ego deaths in Pieter's conception of himself.
+The final publication remains Pieter's strongest current intervention, now as an
+attempted contribution to the new humanity's plurality rather than a weapon against
+it. Do not tell the reader that Pieter's strange late plan is a book. He removes his
+own model and permissions from Recall, retires outside it near or with access to
+Koen, and is later visited by Samira. The final scene reveals the book when the
+Smoking Man opens it and reads the same two lines. Nothing follows. Do not formally
+number Berlin, 9/11, Amsterdam or any later event as the three world endings.
 
 ## Smoking Man checkpoint
 

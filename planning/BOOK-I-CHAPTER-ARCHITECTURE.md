@@ -1,12 +1,16 @@
 # Book I provisional chapter architecture — trilogy rebuild
 
-**Status: CURRENT PROVISIONAL CHAPTER MAP — 18 August 2026**
+**Status: CURRENT PROVISIONAL CHAPTER MAP — 20 August 2026**
+
+**Active drafting target:** `COLLAPSE-BOOK-I-MANUSCRIPT-V3.md`. The old continuous
+draft and `COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` (version 2) are frozen comparison
+copies and must not receive further prose revisions.
 
 This map supersedes the earlier 59-card Book I architecture for the next prose pass. It is a working hypothesis, not canon. Chapters may merge, split, move, or disappear when prose proves the rhythm wrong.
 
 The structural goal is explicit: **Book I must feel like a novel early enough, not an autobiography waiting for its plot.** The long-life chronology survives only where one era creates pressure that the next era inherits.
 
-Working shape: **44 chapters**, with the first substantial JASON echo around **chapter 9 / roughly page 55–70** in a normal-length draft.
+Working shape: **roughly 47 chapters**, with the first substantial JASON echo around **chapter 9 / roughly page 55–70** in a normal-length draft.
 
 ## Governing Book I arc
 
@@ -76,6 +80,24 @@ Koen, Eva, Marit and the wider group. Pieter belongs inside rules he did not des
 
 **Job:** establish the thing he will repeatedly try to recreate later.
 
+## 5a. The crypt is still broken
+
+Underworld gives the informal group a shared imaginary world and gives Pieter the
+ordinary in-world title **Pieter the Wizard**. Text-mediated life suits him because
+arrivals, departures, roles and conversation history are visible.
+
+**Job:** earn the later financial-wizard callback and establish that Pieter's ease
+with legible social rules predates his attempts to impose them on institutions.
+
+## 5b. The information stopped — Canterbury, 1992
+
+On the family's last shared holiday, a cathedral audio tour stops explaining and
+uses chant to pace attention. Pieter experiences architecture through movement,
+then agrees with his father's complaint that there was not enough information.
+
+**Job:** introduce Pieter's family and the book's recurring tension between
+explanation and experience without turning either into a lesson.
+
 ## 6. Not an access problem
 
 Shared trespass / illicit hacking becomes consequential. Koen tells Pieter to stop; Pieter keeps trying to solve the access/safety problem instead of hearing the refusal.
@@ -101,6 +123,10 @@ As the local network opens into the wider Internet, Pieter invents or uses a JAN
 Someone elsewhere encounters the name or pattern and behaves as if it has history or weight. Do not explain why. Do not have JASON select Pieter as important.
 
 **Job:** first substantial payoff of the hidden-operator promise; around page 55–70.
+
+**Register:** Anna speaks through sources, ministries, records and what a first page
+will cause readers to infer. Keep this thread institutionally messier than Pieter's
+retrospective dialogue.
 
 ## 10. The first thing we built was a queue
 
@@ -146,6 +172,10 @@ Friends and colleagues become a company. Work, food, friendship, archive and dom
 
 **Job:** for a while Pieter appears to have rebuilt the temporary city in durable form.
 
+Preserve the brief visit to Renske's office: her local-media work has its own
+people, promises and expertise, and Pieter is not automatically part of it. This is
+the minimum required to keep her from existing only in relation to his projects.
+
 ## 16. Heating works when the building believes in winter
 
 Success separates work from home. Institutional clients, office space, architectural authority and outside dependencies accumulate. One obstacle or institutional position may shift strangely in Pieter's favour without explanation.
@@ -186,15 +216,21 @@ A short, under-explained post-9/11 scene shows a changed decision posture. In th
 
 **Job:** establish why omission becomes the error he fears most.
 
+**Register:** let Anna answer with source counts, approval paths and drafting
+consequences rather than Pieter-like abstractions.
+
 ## Interlude. The Neer Camp — Third Day
 
-The full inherited Neer role-playing chapter currently sits between the post-9/11 Smoking Man hinge and the public creation of Pieter's financial-wizard persona.
+The compressed Neer role-playing chapter sits between the post-9/11 Smoking Man hinge and the public creation of Pieter's financial-wizard persona.
 
 **Job:** allow the register to turn deliberately rather than accidentally; convert alliance, protection, ownership, profit and leverage into lived comic play before those ideas harden into Pieter's public identity.
 
 The woman with the cup is Renske, revealed only when the game is over. This makes Neer part of Pieter and Renske's shared life and gives her strategic play of her own without disturbing the scene's role-bound reality.
 
-**Editing rule:** preserve the full scene during assembly. Shorten only after a continuous read identifies an actual loss of energy; do not cut it merely because it is longer than neighbouring chapters.
+**Editing rule:** the V3 pass shortened the scene by roughly a quarter and gets to
+Game Over sooner. Preserve the jokes, the satire, Renske's reveal and the fictional
+accounts being wrong. Do not restore repeated raid or accounting mechanics merely
+to recover the inherited length.
 
 ---
 
@@ -224,29 +260,62 @@ The existing company moves into product/hardware/platform territory. A concrete 
 
 **Job:** systemic competence starts failing under institutional reality.
 
-## 25. The reasonable opponent
+The brief summer mattress scene with Renske is intentionally non-instrumental: ordinary physical happiness, shared foolishness and the faulty balcony latch. Preserve it during compression so the later repaired handle and retained instruction booklet carry lived loss rather than symbolism alone.
 
-Pieter encounters the Smoking Man in an ordinary institutional dispute. Neither treats the other as a destined adversary. Smoking Man is frustratingly reasonable and may even be right about part of the problem.
-
-**Hidden plot:** first human face that will later be reclassified as JASON.
-
-**Guardrail:** one ordinary collision is enough; do not build a decades-long personal duel.
-
-**Drafting status:** unresolved. Do not manufacture a generic standards dispute merely to place the Smoking Man on the page; the collision must arise naturally from Pieter's actual work and the period's institutional pressures.
-
-## 26. Incompatible futures
+## 25. A border crossing staffed by us
 
 Founders/partners now want futures that cannot all coexist. Pieter tries increasingly sophisticated structural solutions.
 
 **Job:** theme becomes sustained plot pressure: there may be no architecture that makes genuine disagreement disappear.
 
-## 27. Exit
+## 26. Formerly
 
 Pieter leaves. The company survives him and develops without him.
 
 **Job:** defeat of the idea that his removal/clean boundary solves the human system.
 
-## 28. Renske's boxes / Sidetone / Institute
+## 27. This is not meaningful
+
+Renske moves to Delft. Pieter cannot determine whether they are separating because she refuses to turn a lived uncertainty into the category he needs. The timetable ending preserves possibility without claiming that he acts on it.
+
+**Job:** prove at intimate scale that relationships have no clean exit contract and that preserving an option can itself become pressure.
+
+The earlier hearing/Spain beat must remain: Renske goes after Pieter tries to solve
+both calendars, and her photograph later draws him to Burgos. The breakup may name
+Spain without explaining the whole history again.
+
+## 28a. Mostly money at the moment
+
+Pieter buys control of Sidetone hoping to recover useful peer work. During an outage, the company briefly becomes the spontaneous competent group he wanted; the review then separates ownership from operational authority.
+
+**Job:** show that reputation and capital now alter equality even when Pieter does not issue an order.
+
+## 28b. Half a second later — Burgos, 2017
+
+Pieter visits the cathedral from Renske's old photograph. Congregants, tourists,
+staff and a seated non-participant share the building without a single test for
+belonging. Renske remembers the flowers rather than the roof.
+
+**Job:** answer Canterbury at a distance and carry Renske's life outside Pieter
+forward without turning either chapter into an explicit thesis.
+
+## 28c. Neither of us is satisfied
+
+The Institute and Nadia turn failed provenance into a discipline: originals, transformations, unsuccessful queries and disagreement remain visible. Janus returns as an unidentified annotation rather than a revelation.
+
+**Job:** complete the defeat/transformation corridor and hand the changed Pieter into the next movement.
+
+## 28d. The handwriting is not the author
+
+The disputed consultancy collection brings Pieter and the Smoking Man into one ordinary archival argument. Public access can expose retrospective forecasting, but it can also invent continuity, confidence and authorship that were not present in a record's original use. Nadia preserves both objections and makes restrictions reviewable.
+
+**Hidden plot:** the Smoking Man becomes a human face Pieter will only much later be able to reclassify. Neither man treats the encounter as important.
+
+**Guardrail:** one ordinary collision is enough; do not build a decades-long personal duel. The Smoking Man must remain frustratingly reasonable and partly right.
+
+**Drafting status:** assembled in the revised manuscript.
+
+### Compression rule
 
 A dense transition rather than three memoir episodes:
 
@@ -254,8 +323,6 @@ A dense transition rather than three memoir episodes:
 - a later attempt to recreate peer belonging fails because ownership/reputation distort equality;
 - an outage briefly creates the spontaneous group Pieter had tried to manufacture;
 - the Institute becomes a changed response: build a place where uncertainty and disagreement can remain unresolved rather than forcing one future.
-
-**Job:** complete the defeat/transformation corridor and hand the changed Pieter into the next movement.
 
 ---
 
@@ -317,15 +384,17 @@ Core pressure:
 
 Samira's experience exposes something Pieter/Leila's architecture cannot represent correctly. Recall begins through a person rather than a proposition.
 
-## 38. Samira's existing life
-
-Samira, Tariq, Noor if retained, family habits, sibling mischief, ordinary commitments. Tariq must be worth keeping even if he never dies.
-
-**Job:** prevent Recall and Tariq from being designed backward from Amsterdam.
-
-## 39. What survives translation
+## 38. What survives translation
 
 Repeated controlled Recall use: temporary benefit, failure, correction, iteration. Samira actively changes what the system is allowed to claim.
+
+## 39. The cheese is not neutral
+
+Samira, Tariq, Noor and Mila spend a rainy afternoon playing a generated couch game. The siblings resume an old private war of sabotage while their friends mostly learn to ignore them. Tariq is petty, playful and overinvested in winning; Mila wins one round because cheese jams her controller.
+
+**Job:** ordinary life only. Prevent Recall and Tariq from being designed backward from Amsterdam, show friendship crossing out of Samira's work life, and let future game culture exist without becoming a miniature argument for the novel.
+
+**Guardrail:** no later plot payoff and no explicit thematic interpretation. The scene should remain worth reading if the generated game is mentally replaced by an ordinary contemporary couch game.
 
 ## 40. The shared account / home use
 
@@ -345,7 +414,7 @@ As different institutions interoperate, pressure appears for clearer continuity 
 
 ## 42. Who shaped this?
 
-**POV:** JASON-side / possibly Smoking Man lineage.
+**POV:** Smoking Man and his daughter.
 
 Only now does someone pull Pieter's history. Old institutional conflicts, the fake-name anomaly and the earlier ordinary encounter acquire possible significance in retrospect.
 
@@ -354,6 +423,8 @@ Only now does someone pull Pieter's history. Old institutional conflicts, the fa
 **Book II plant:** the reader should be able to understand later why reasonable people want emergency/continuity authority **and** why Pieter fears any durable sovereign control point. Do not decide the argument here.
 
 **Guardrail:** JASON may be wrong about what this means. Do not make Pieter secretly central to history all along.
+
+**Drafting status:** assembled in the revised manuscript. The counterfactual removals explicitly retain Samira and Tariq as causal shapers rather than reducing Recall to Pieter's design.
 
 ---
 

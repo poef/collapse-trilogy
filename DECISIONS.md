@@ -2,6 +2,155 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-21 — Book III's current novel engine is emergent humanity under a deadline
+
+**Status:** STRONGEST CURRENT BOOK III SHAPE; PROVISIONAL UNTIL TESTED
+
+**Decision:** Make the future attractor / emerging humanity Book III's true
+antagonistic pressure. No human, institution, bounded AI or hidden controller drives
+the whole conflict. Humanity begins intermittently acting as one organism while
+individual people retain recognizable motives and local agency. Temporary
+coordination episodes develop reflex, cross-event memory, attention, homeostasis,
+apparent self-protection and self-modelling. The novel's clock is the approach of
+persistent continuity, when the episodes may cease ending.
+
+The first recognizable act of future humanity should save people. Samira experiences
+the resulting coordination as increased capacity from within; the Smoking Man's
+daughter can experience the same event as eerie collective attention from outside.
+Their incompatible but valid accounts are the strongest current Book III lead pair.
+Pieter and the Smoking Man remain secondary and must not secretly own the plot.
+
+**Reorientation:** The protagonists begin by trying to prevent emergence. Effective
+prevention increasingly requires destroying beneficial systems, imposing global
+fragmentation or installing a central controller. Their objective changes to making
+the new humanity more plural: prevent one authoritative self-model and one permanent
+executive centre while preserving opacity, contradiction, provenance, revocable
+participation, non-mediated routes and an actual right to leave.
+
+Pieter and the Smoking Man gradually reach the same bounded side because each sees
+his old architecture become dangerous: Pieter's distributed federation can converge
+without a sovereign, while JASON's retained control surfaces may become the
+emerging organism's executive function. They assist work led by Samira and the
+daughter by relinquishing powers rather than combining powers to save humanity.
+They do not forgive, absolve or prove one another right.
+
+**Consequences:** Future humanity becomes persistent at the climax. The mixed
+victory is that its formation remains internally plural rather than settled around
+one authoritative interpretation. Nobody can know whether this improves it.
+Pieter's concealed book is then an attempted contribution to plurality rather than
+a weapon against emergence. See
+`planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md`.
+
+### 2026-08-21 — Current favourite Book III ending: Pieter leaves Recall and the book is revealed last
+
+**Status:** STRONGEST CURRENT ENDING; PROVISIONAL UNTIL EARNED IN PROSE
+
+**Decision:** Do not tell the reader in advance that Pieter's final plan is to write
+a book. Show him preparing a consequential but unspecified intervention: resolving
+ownership and consent, gathering incompatible accounts, working in ways that seem
+strange in a Recall-mediated era and arranging for something to enter the world
+without his continuing interpretation. Attentive readers may infer the book; the
+construction should reward recognition rather than depend on a surprise trick.
+
+Pieter's concrete sacrifice is Recall itself. He removes every trace of himself
+that is his to remove: his personal model, private archive, inferred preferences,
+authenticated interpretations, reconstruction permissions and the connective
+identity through which Recall could compose those materials into an available,
+answerable Pieter. He must not erase other people's memories, correspondence,
+records or legitimate ownership merely to make his disappearance complete. He then
+lives somewhere outside Recall and refuses interviews, interpretive questions or
+an authorized model that could explain the eventual book.
+
+**Character progression:** Book I moves from self-centred competence toward the
+recognition that belonging carries duty. Book II removes Pieter from automatic
+centrality and makes other people's independent claims unavoidable. In Book III he
+gives their future precedence over preserving his own place in it. His deepest
+longstanding benefit is not abstract authority but indispensability: usefulness is
+how he first enters groups, the Wizard role is a coat that fits, and being needed
+becomes his most reliable route to belonging. The final movement is therefore:
+
+> I am useful, therefore I belong.
+> They need me, therefore I matter.
+> They must be able to continue without me.
+
+**Denouement:** The strongest current human-scale construction is Pieter retiring
+near or with access to Koen, who once relinquished illicit access after Pieter
+mistook that refusal for a technical migration problem. Ordinary unmediated life
+can be shown through practical work such as preparing potatoes, without making
+Koen a rustic moral instructor. A later visit from Samira reveals the cost: their
+friendship persists, but travel, memory, physical accommodation and conversational
+continuity now require finite human attention. Use one or two quiet absences rather
+than an inventory of deprivation. The table no longer moving Pieter's glass, with
+Samira moving it instead, is a strong image. After she leaves, Pieter checking a
+train timetable can recover the old manuscript's quiet-desperation register.
+
+After deletion, withholding Pieter's interior viewpoint is a strong formal option:
+Koen and Samira can see him learning the new life, but Pieter no longer supplies the
+authorized account of what it means. Do not turn life outside Recall into pastoral
+purity, punishment, helplessness or proof that other people should reject an
+assistive system that genuinely enlarges their lives.
+
+**Final scene:** The Smoking Man opens the published book. Only then is Pieter's
+plan revealed as a book. The title and/or exact repeated opening may create the
+fourth-wall recursion without asserting that the future in-world object is
+bibliographically identical to the real novel. The Smoking Man has no living author
+model to query and is one reader among many. He reads:
+
+> This is the third time I've seen the world end.
+> This time, it was because of me.
+
+Nothing follows. Do not explain which endings Pieter meant, whether his withdrawal
+was wisdom or abdication, or what the Smoking Man concludes.
+
+### 2026-08-21 — Pieter's final choice must demonstrate growth and cost him
+
+**Status:** CANON CHARACTER / ENDING REQUIREMENT
+
+**Decision:** Pieter's final decision to publish must demonstrate real character
+improvement, approaching wisdom in the manner of choosing even though the narrative
+does not certify the choice itself as correct. The decision must require concrete
+sacrifice or loss. That cost must be substantially Pieter's to bear, not chiefly
+harm imposed on other people and then counted as evidence of his courage.
+
+**Reason:** Without growth, publication is merely Pieter repeating his lifelong
+habit at maximum scale. Without cost, it is an elegant statement rather than a
+choice. Yet treating sacrifice as proof of righteousness would violate the
+non-adjudication rule. The mature difference must be visible in his willingness to
+hear objections, let them alter the action, distinguish what belongs to him from
+what belongs to others, relinquish protection or authority he has reason to value,
+and remain answerable without claiming innocence.
+
+**Consequences:** Book III must give Pieter a real alternative in which he retains
+something important: protection, institutional position, reputation, access,
+control over his own history, a relationship, or another concrete good. Publication
+costs him some earned form of that good before its effects can be known. The exact
+loss remains open and must grow from character and plot. Omissions, refusals and
+other people's ownership of their material must visibly constrain the artifact.
+Nothing demonstrates that the sacrifice made publication wise or effective.
+
+### 2026-08-21 — The trilogy does not adjudicate Pieter against the Smoking Man
+
+**Status:** CANON CRAFT POLICY
+
+**Decision:** Do not settle whether Pieter or the Smoking Man was right about acting
+under uncertainty, and do not establish that a uniquely right answer to their
+disagreement exists. The final recursion may make them mirrors and may expose the
+costs, benefits and self-deceptions in both positions. It must not reveal a hidden
+winner, privileged synthesis or authorially certified moral theorem.
+
+**Reason:** Both men make consequential interventions without adequate certainty.
+Both can defend what they preserve and must answer for what their actions expose to
+risk. Certifying either intervention as wisdom would shrink the novel's central
+moral problem into a lesson whose answer the architecture had arranged in advance.
+
+**Consequences:** The Smoking Man's interventions retain real benefits as well as
+real victims. Pieter's publication is never shown to work and is not certified as
+the morally superior form of intervention merely because it relinquishes control
+over interpretation. The attractor remains a model with disturbing explanatory
+power rather than a cosmological referee. Characters may reach firm and
+incompatible judgments; the narrative does not settle those judgments or promise
+that a final neutral standpoint exists.
+
 ### 2026-08-10 — Each book must earn the next book's problem and climax
 
 **Status:** CANON CRAFT POLICY
