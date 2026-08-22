@@ -78,7 +78,7 @@ At the station, Moth was already there with Maud.
 
 Maud looked exactly like the kind of woman who would be arrested for helping and
 then spend the interview correcting the minutes. Her green coat was damp at the
-hem. The paper package was under one arm. The ugly phone was in her hand.
+hem. The review packet was under one arm. The ugly phone was in her hand.
 
 Moth looked worse.
 
@@ -208,8 +208,8 @@ The young woman waiting in the room did not smile.
 
 She was maybe thirty, maybe younger, with cropped black hair, a grey sweater and
 the contained exhaustion of someone who had become competent earlier than anyone
-should require. A paper notebook lay closed in front of her. Not antique. Cheap.
-Practical.
+should require. An offline notebook lay closed in front of her. Not antique.
+Cheap. Practical.
 
 "You are Maud's person," she said to Moth.
 
@@ -328,7 +328,7 @@ Moth did not move.
 
 Maud did.
 
-Only a little, one hand shifting toward the paper package and then away.
+Only a little, one hand shifting toward the review packet and then away.
 
 Samira said, "Do not use his name."
 
@@ -512,9 +512,8 @@ No one rewarded her.
 
 Dries unfolded the paper.
 
-It was a copy, not an original. The fold lines were soft. The ink had the slight
-unevenness of a domestic printer. Across the top, in a hand made awkward by
-effort, someone had written:
+It was a copy, not an original. The fold lines were soft. Across the top, in a
+hand made awkward by effort, someone had written:
 
 **Private dissent. Not for institutional satisfaction.**
 

@@ -71,6 +71,8 @@ outline and prose pass.
 
 9. `planning/BOOK-II-CHAPTER-09-THE-BRAKE-TOUCHSTONE-2026-08-21.md`
    - the Smoking Man and daughter enter a privileged JASON-adjacent room;
+   - the daughter becomes Anouk at the inheritance wound, so her later public
+     breach lands as the action of a named person rather than a late label;
    - Nell Ashworth-van der Velde gives the serious case for durable emergency
      authority;
    - the chapter shows JASON as access culture, not only technocratic machinery;
@@ -121,6 +123,8 @@ outline and prose pass.
 14. `planning/BOOK-II-CHAPTER-14-MAUDS-TABLE-TOUCHSTONE-2026-08-22.md`
    - Pieter re-enters in Maud's domestic space as an older, constrained person
      rather than a remote systems wizard;
+   - Maud's domestic life remains partly useless to the plot: Bente, neighbours,
+     choir and parenting exist around the investigation rather than serving it;
    - Samira and Moth limit him to public/shared material: Sanne's answer, the relay
      name, the time and the consultation record;
    - the table work clarifies the practical shape of the problem: the relay matters
@@ -160,10 +164,11 @@ The reader should feel:
   private human route. His next re-entry should be constrained: Moth/Samira may let
   him analyze the public Sanne answer, emergency continuity relay and certification
   question, but not consume Dries, Lena or Samira's private authorization.
-- Chapter 14 brings Pieter back under those limits and names Anouk publicly through
-  a source conflict. The next chapter should cash that visibility: Anouk must act
-  as herself, not as `his daughter`, and her breach should make the certification
-  network harder to hide without making her Pieter's informant.
+- Chapter 9 now names Anouk at the inheritance wound; Chapter 14 makes that named
+  person public through a source conflict. The next chapter should cash that
+  visibility: Anouk must act as herself, not as `his daughter`, and her breach
+  should make the certification network harder to hide without making her Pieter's
+  informant.
 - Chapter 7 gives the first hard plot result: `14:07` appears to rely on a
   pre-Amsterdam crisis-control rule, and Veld & Co. may be one example of a wider
   dead-authority pattern. Keep this result in later passes; avoid revising the
@@ -177,5 +182,9 @@ The reader should feel:
   Use `planning/BOOK-II-RECALL-DIALOGUE-SEMANTIC-LAYER-2026-08-21.md` as the craft
   rule: occasionally show the semantic layer beneath short exchanges, and contrast
   this with clumsier, more explicit speech when Recall is absent or refused.
+- Treat paper and print in 2048 as marked material choices, not casual defaults.
+  Physical artifacts remain powerful when provenance, refusal, secrecy or sequence
+  matter, but routine notes, packets and public exports should usually be offline
+  slates, static packets, limited devices or other future media.
 - `Elias` is a provisional name used for the Smoking Man in Chapter 9. Do not
   treat it as canon without an explicit naming decision.

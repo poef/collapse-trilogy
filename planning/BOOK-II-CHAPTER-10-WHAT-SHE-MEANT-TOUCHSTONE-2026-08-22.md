@@ -127,7 +127,7 @@ Then Mila saw the bottle.
 
 Not the sauce bottle. Amara's water bottle. Clear, scratched, covered with the old
 layers of school survival: band logos, expired protest icons, a sticker from the
-tram strike, a tiny printed warning that said **DO NOT OPTIMIZE MY ROUTE** and had
+tram strike, a tiny warning strip that said **DO NOT OPTIMIZE MY ROUTE** and had
 become funny only after the third time someone missed a train because of it.
 
 Across the front, fresh and badly aligned, was a new strip of text.
@@ -395,7 +395,7 @@ Amara said something very quietly in Dutch that the room chose not to translate.
 
 Mila loved her for that.
 
-Their teacher, Mr. de Raaf, stood beside the wall holding a paper notebook because
+Their teacher, Mr. de Raaf, stood beside the wall holding an offline notebook because
 he believed students behaved better when adults visibly carried objects that could
 not update. He was wrong in a way Mila generally enjoyed.
 
@@ -622,13 +622,13 @@ For a moment he was tired rather than professional.
 
 That surprised them.
 
-He took out his pen and wrote in the paper notebook.
+He took out his stylus and wrote in the offline notebook.
 
 Mila could not see what.
 
 She wanted to.
 
-That was annoying. Paper made everyone into a person with secrets and then acted
+That was annoying. The notebook made everyone into a person with secrets and then acted
 innocent about it.
 
 "Can I ask you something?" he said.

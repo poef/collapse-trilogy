@@ -199,7 +199,7 @@ At 17:36 they reached the Civic Assurance annex from the loading side.
 
 It was not a secret entrance. That mattered. Secret entrances belonged to stories
 where power still had the decency to hide behind wood paneling. This door served
-catering deliveries, staff bicycles, paper archives no one liked admitting still
+catering deliveries, staff bicycles, sealed archives no one liked admitting still
 existed, and people whose visitor appointments would create more explanation than
 their presence.
 
@@ -228,7 +228,7 @@ in badly spaced threads.
 
 At 17:41 a side door opened.
 
-The woman who stepped out carried a paper cup with a lid and the expression of
+The woman who stepped out carried an insulated cup with a lid and the expression of
 someone who had been interrupted exactly as much as she deserved and more than she
 could afford.
 
@@ -281,7 +281,7 @@ For a moment the loading dock was only rain and vents and the soft mechanical
 sound of a building preserving climate for people who would soon argue about
 crisis.
 
-Sanne looked down at the paper cup.
+Sanne looked down at the cup.
 
 "Dries still makes terrible tea."
 
@@ -573,8 +573,8 @@ Moth stared at the last line.
 They sat near the back because all the good seats had been recommended to people
 with cleaner reasons to attend.
 
-At 18:00 Sanne Kooijman took the stage with three other officials and no paper
-cup. The moderator introduced the Amsterdam Response Patch as a limited review of
+At 18:00 Sanne Kooijman took the stage with three other officials and no cup. The
+moderator introduced the Amsterdam Response Patch as a limited review of
 emergency continuity, family liaison confidence and provenance handling after a
 tragic outcome.
 
@@ -690,16 +690,16 @@ response."
 
 Maud whispered, "There goes the nuance."
 
-Moth was already writing on paper.
+Moth was already writing on a disposable tab.
 
-Not the package. A receipt.
+Not the package. A blank settlement slip.
 
-The blue pen moved quickly.
+The blue stylus moved quickly.
 
 **Emergency continuity relay. Tomorrow 09:00. Certification question hidden as
 implementation. Public answer: preserved dissent is not agreement.**
 
-She tore the receipt in half and gave one piece to Samira.
+She split the slip in half and gave one piece to Samira.
 
 "For Pieter?" Samira asked.
 

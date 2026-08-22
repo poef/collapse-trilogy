@@ -710,7 +710,7 @@ Paper.
 
 Of course.
 
-She placed it on the table, halfway between herself and the daughter.
+She placed it on the table, halfway between herself and Anouk.
 
 "I am failing to notice what you take."
 

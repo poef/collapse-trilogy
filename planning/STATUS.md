@@ -18,21 +18,22 @@ The 10 August continuous-story reset remains essential design history and fallba
 5. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
 6. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
 7. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
-8. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-9. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-10. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-11. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-12. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-13. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-14. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-15. `CANON.md`
-16. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-17. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-18. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-19. `themes/THEMES.md`
-20. `themes/PREMATURE-CRYSTALLIZATION.md`
-21. `PROJECT.md`
-22. `WORKFLOW.md`
+8. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved provisional Book II closing destination test
+9. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+10. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+11. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+12. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+13. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+14. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+15. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+16. `CANON.md`
+17. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+18. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+19. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+20. `themes/THEMES.md`
+21. `themes/PREMATURE-CRYSTALLIZATION.md`
+22. `PROJECT.md`
+23. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -132,7 +133,11 @@ Kooijman as the living signer who publicly confirms that preserved dissent is no
 agreement, and has named the emergency continuity relay as the immediate control
 surface. Chapter 14 has brought Pieter back as a constrained live collaborator in
 Maud's domestic space and ended with Anouk van der Velde attaching a public source
-conflict to the consultation transcript.
+conflict to the consultation transcript. `The Road` is now preserved as a
+provisional closing destination test, not current manuscript canon; use it to write
+backward toward JASON exposure, public fallout, Elias's handoff and the
+Convergence reveal without compressing all of that into one mandatory final
+chapter.
 
 The immediate Book III work is still quarry-level: Mila and a Recall-native friend
 group, a first life-saving coordination event, the political-economy/capacity-floor

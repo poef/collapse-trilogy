@@ -2,6 +2,42 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-22 — Book II antagonist is preauthorized interpretation; ending widens through evidence and cost
+
+**Status:** STRONG PROVISIONAL BOOK II MIDDLE / ENDING DIRECTION
+
+**Decision:** Treat Book II's active antagonist as **preauthorized
+interpretation**: the power to decide in advance whose availability, authority,
+dissent, reputation, grief or consent will count when a crisis arrives. JASON,
+the relay, review processes and dead/successor authorities are expressions of
+that antagonist, not its whole substance.
+
+The conspiracy should widen late in Book II from personal tragedy and one capture
+operation into a political-conspiracy scale revelation, but through concrete
+evidence rather than lecture. The reader should see names, boards, standards
+bodies, families, old access lines and banal infrastructure interventions compose
+into a decades-long pattern. The Book I opening NAT callback belongs here as a
+small archival Rosetta stone for JASON's habit: intervene around boring technical
+or institutional transitions where future leverage will have handles.
+
+The final Book II movement should probably occupy several chapters rather than one
+compressed closing chapter: a bounded exposure operation; public fallout and
+flattening; historical widening / NAT callback; then Elias's disgraced handoff to
+Pieter with the partial JANUS / convergence warning.
+
+**Reason:** The current Book II manuscript has become conceptually strong enough;
+the remaining risk is that excellent minds debate systems while the plot does not
+keep charging lives. The widened conspiracy can satisfy the political-thriller
+contract only if it costs named people and changes institutions on page.
+
+**Consequences:** Anouk's public source conflict must cost her inheritance,
+standing, access, family position or legal safety. Maud's outside life must make a
+claim on her rather than remaining texture: Bente, neighbours, choir, friendship
+or ordinary trust should eventually conflict with Moth's need for her. Preserve
+mundane interruptions and asymmetries so the prose does not optimize every scene
+into quotable argument. Do not let JASON become omnipotent; its horror is habit,
+position and prepared leverage, not secret authorship of history.
+
 ### 2026-08-22 — Pieter's final project is a handcrafted physical book built from consented Recall memory
 
 **Status:** STRONG PROVISIONAL BOOK III ENDING REFINEMENT

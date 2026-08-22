@@ -28,6 +28,12 @@ The active mystery is not only "who changed Tariq's record?" It is:
 > How many live decisions are being quietly weighted by dead authority, inherited
 > access and prepared trust?
 
+The active antagonist is **preauthorized interpretation**: the power to decide in
+advance whose availability, authority, dissent, reputation, grief or consent will
+count when a crisis arrives. JASON, the emergency continuity relay, review
+pressure and successor authorities are concrete expressions of that antagonist,
+not the whole of it.
+
 The thriller should move through consequences:
 
 - review pressure;
@@ -38,6 +44,10 @@ The thriller should move through consequences:
 - dead/successor authority patterns;
 - public Patch language becoming governance precedent;
 - JASON-linked people becoming visible as sequence rather than a tidy map.
+- Anouk's public breach damaging her inherited access, family standing, legal
+  safety or future credibility;
+- Maud's ordinary life making a claim on her, so friendship with Moth is no
+  longer plot availability without cost.
 
 ## Book I opening payoff
 
@@ -59,6 +69,10 @@ recognized the leverage geometry of mundane infrastructure and sometimes made sm
 interventions to preserve position. NAT should be the Rosetta stone for JASON's
 thinking, not evidence that JASON secretly authored every important technology.
 
+This reveal should come after the reader has already seen the pattern in present
+action. It should feel like one small file in a larger archive, not the solution to
+Book I's opening as a technical puzzle.
+
 ## Irreversible change inside the volume
 
 Book II must irreversibly change the public and personal world:
@@ -75,8 +89,32 @@ Book II must irreversibly change the public and personal world:
 - Moth is forced to rely on someone who knows her outside the review package,
   making her personally rather than only professionally vulnerable;
 - Anouk van der Velde's inherited JASON access becomes a public identity problem;
+- Maud's non-investigation life suffers or demands priority because she has become
+  a human route around formal systems;
 - Pieter learns that restraint cannot remain private innocence and that
   interpretation must be plural around him.
+
+## Ending movement
+
+The current provisional ending probably needs room to breathe across several
+chapters rather than one final dossier scene.
+
+Strong staged movement:
+
+1. **Exposure operation:** the protagonists force one concrete control surface or
+   certification list into public view.
+2. **Public fallout:** JASON-linked names, institutions and families become
+   visible; public interpretation begins flattening factional reality into one
+   shadow conspiracy.
+3. **Historical widening:** Moth or Anouk finds the broader pattern in old,
+   mundane interventions, including the Book I opening NAT / address-translation
+   callback.
+4. **Aftermath and handoff:** the current capture campaign is blocked, JASON is
+   damaged as a usable hidden institution, and a disgraced Elias contacts Pieter
+   because what JASON feared remains unresolved.
+5. **Forecast pressure:** a partial JANUS archive shows structural convergence
+   recurring across many failed or contradictory forecast branches, handing Book
+   III its public crisis without making Book II explain the whole machine.
 
 ## What Book II answers
 
@@ -124,6 +162,8 @@ Book II fails if a reader feels:
 - Pieter and Elias retake the ending as the only important minds in the room;
 - Convergence arrives as a new lecture rather than the name for something already
   experienced.
+- Maud and Anouk provide routes without paying enough personal cost for those
+  routes to feel human.
 
 ## Book II / Book III bridge: Mila
 

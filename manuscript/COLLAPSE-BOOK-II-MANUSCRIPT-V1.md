@@ -4665,7 +4665,7 @@ Paper.
 
 Of course.
 
-She placed it on the table, halfway between herself and the daughter.
+She placed it on the table, halfway between herself and Anouk.
 
 "I am failing to notice what you take."
 
@@ -4860,7 +4860,7 @@ Then Mila saw the bottle.
 
 Not the sauce bottle. Amara's water bottle. Clear, scratched, covered with the old
 layers of school survival: band logos, expired protest icons, a sticker from the
-tram strike, a tiny printed warning that said **DO NOT OPTIMIZE MY ROUTE** and had
+tram strike, a tiny warning strip that said **DO NOT OPTIMIZE MY ROUTE** and had
 become funny only after the third time someone missed a train because of it.
 
 Across the front, fresh and badly aligned, was a new strip of text.
@@ -5128,9 +5128,9 @@ Amara said something very quietly in Dutch that the room chose not to translate.
 
 Mila loved her for that.
 
-Their teacher, Mr. de Raaf, stood beside the wall holding a paper notebook because
-he believed students behaved better when adults visibly carried objects that could
-not update. He was wrong in a way Mila generally enjoyed.
+Their teacher, Mr. de Raaf, stood beside the wall holding an offline notebook
+because he believed students behaved better when adults visibly carried objects
+that could not update. He was wrong in a way Mila generally enjoyed.
 
 Today he saw her and became careful.
 
@@ -5355,14 +5355,14 @@ For a moment he was tired rather than professional.
 
 That surprised them.
 
-He took out his pen and wrote in the paper notebook.
+He took out his stylus and wrote in the offline notebook.
 
 Mila could not see what.
 
 She wanted to.
 
-That was annoying. Paper made everyone into a person with secrets and then acted
-innocent about it.
+That was annoying. The notebook made everyone into a person with secrets and then
+acted innocent about it.
 
 "Can I ask you something?" he said.
 
@@ -5794,15 +5794,15 @@ practical. Maud had chosen it deliberately. She always believed in removing tool
 from people she loved before asking them honest questions.
 
 Moth arrived seven minutes early and found Maud already there, reading the review
-package on paper.
+package as a static packet.
 
-Actual paper.
+No live links.
 
 Bound with a clip.
 
-Annotated in blue pen.
+Annotated in blue stylus.
 
-"You printed it," Moth said.
+"You made it physical," Moth said.
 
 Maud looked up. She was wearing a green coat too warm for the room and earrings in
 the shape of small lemons because her daughter had gone through a citrus phase and
@@ -5812,7 +5812,7 @@ Maud treated children's obsessions as public weather until they passed.
 
 "That's unsanitary."
 
-"For the trees?"
+"For the record?"
 
 "For the record."
 
@@ -5853,7 +5853,7 @@ Also useful.
 
 Moth disliked when those were the same person.
 
-"You should not have printed that," she said.
+"You should not have made that physical," she said.
 
 "You sent it."
 
@@ -5935,7 +5935,7 @@ the street hard enough to make umbrellas seem ideological.
 
 Moth said, "I need help."
 
-Maud closed the paper package.
+Maud closed the packet.
 
 "There you are."
 
@@ -6000,7 +6000,7 @@ endearing features."
 Moth drank the water because Maud had won that round already and pretending
 otherwise would use energy needed elsewhere.
 
-Maud opened the package again.
+Maud opened the packet again.
 
 "What do you need from me?"
 
@@ -6104,7 +6104,7 @@ performed by someone else.
 "Hi," Maud said. "It's me. No, not urgent like that. I need a message carried, not
 routed."
 
-Moth looked at the review package because looking at Maud felt like listening at a
+Moth looked at the review packet because looking at Maud felt like listening at a
 door.
 
 Maud listened.
@@ -6174,8 +6174,8 @@ settlement?**
 
 Moth touched nothing.
 
-Maud crossed the prompt out on the receipt with the blue pen even though the
-receipt had not yet printed.
+Maud crossed the prompt out on the settlement tile with the blue stylus even
+though the tile had not asked to become writable.
 
 "That is not how screens work," Moth said.
 
@@ -6234,7 +6234,7 @@ Then:
 
 She ended the call.
 
-Maud took the blue pen and wrote a time on the paper review package.
+Maud took the blue stylus and wrote a time on the review packet.
 
 **16:10**
 
@@ -6262,7 +6262,7 @@ Moth wanted to preserve the sentence.
 
 She did not.
 
-Maud folded the paper and kept it.
+Maud closed the packet and kept it.
 
 "You are not taking that."
 
@@ -6282,7 +6282,7 @@ Maud put the package into her bag.
 
 "That is not necessary."
 
-"Neither is printing advisory packages. We live in abundance."
+"Neither is making advisory packages tactile. We live in abundance."
 
 Moth almost smiled.
 
@@ -6367,7 +6367,7 @@ At the station, Moth was already there with Maud.
 
 Maud looked exactly like the kind of woman who would be arrested for helping and
 then spend the interview correcting the minutes. Her green coat was damp at the
-hem. The paper package was under one arm. The ugly phone was in her hand.
+hem. The review packet was under one arm. The ugly phone was in her hand.
 
 Moth looked worse.
 
@@ -6497,8 +6497,8 @@ The young woman waiting in the room did not smile.
 
 She was maybe thirty, maybe younger, with cropped black hair, a grey sweater and
 the contained exhaustion of someone who had become competent earlier than anyone
-should require. A paper notebook lay closed in front of her. Not antique. Cheap.
-Practical.
+should require. An offline notebook lay closed in front of her. Not antique.
+Cheap. Practical.
 
 "You are Maud's person," she said to Moth.
 
@@ -6617,7 +6617,7 @@ Moth did not move.
 
 Maud did.
 
-Only a little, one hand shifting toward the paper package and then away.
+Only a little, one hand shifting toward the review packet and then away.
 
 Samira said, "Do not use his name."
 
@@ -6801,9 +6801,8 @@ No one rewarded her.
 
 Dries unfolded the paper.
 
-It was a copy, not an original. The fold lines were soft. The ink had the slight
-unevenness of a domestic printer. Across the top, in a hand made awkward by
-effort, someone had written:
+It was a copy, not an original. The fold lines were soft. Across the top, in a
+hand made awkward by effort, someone had written:
 
 **Private dissent. Not for institutional satisfaction.**
 
@@ -7343,7 +7342,7 @@ At 17:36 they reached the Civic Assurance annex from the loading side.
 
 It was not a secret entrance. That mattered. Secret entrances belonged to stories
 where power still had the decency to hide behind wood paneling. This door served
-catering deliveries, staff bicycles, paper archives no one liked admitting still
+catering deliveries, staff bicycles, sealed archives no one liked admitting still
 existed, and people whose visitor appointments would create more explanation than
 their presence.
 
@@ -7372,7 +7371,7 @@ in badly spaced threads.
 
 At 17:41 a side door opened.
 
-The woman who stepped out carried a paper cup with a lid and the expression of
+The woman who stepped out carried an insulated cup with a lid and the expression of
 someone who had been interrupted exactly as much as she deserved and more than she
 could afford.
 
@@ -7425,7 +7424,7 @@ For a moment the loading dock was only rain and vents and the soft mechanical
 sound of a building preserving climate for people who would soon argue about
 crisis.
 
-Sanne looked down at the paper cup.
+Sanne looked down at the cup.
 
 "Dries still makes terrible tea."
 
@@ -7717,8 +7716,8 @@ Moth stared at the last line.
 They sat near the back because all the good seats had been recommended to people
 with cleaner reasons to attend.
 
-At 18:00 Sanne Kooijman took the stage with three other officials and no paper
-cup. The moderator introduced the Amsterdam Response Patch as a limited review of
+At 18:00 Sanne Kooijman took the stage with three other officials and no cup. The
+moderator introduced the Amsterdam Response Patch as a limited review of
 emergency continuity, family liaison confidence and provenance handling after a
 tragic outcome.
 
@@ -7834,16 +7833,16 @@ response."
 
 Maud whispered, "There goes the nuance."
 
-Moth was already writing on paper.
+Moth was already writing on a disposable tab.
 
-Not the package. A receipt.
+Not the package. A blank settlement slip.
 
-The blue pen moved quickly.
+The blue stylus moved quickly.
 
 **Emergency continuity relay. Tomorrow 09:00. Certification question hidden as
 implementation. Public answer: preserved dissent is not agreement.**
 
-She tore the receipt in half and gave one piece to Samira.
+She split the slip in half and gave one piece to Samira.
 
 "For Pieter?" Samira asked.
 
@@ -7880,17 +7879,22 @@ apparently not the point."
 
 The stairwell smelled of rain, cumin and dental polish. Someone on the second
 floor had left a child's boot on the landing. The boot was purple, tiny and filled
-with folded paper stars.
+with folded foil stars.
 
 Samira stopped to look at it.
 
 Maud followed her gaze.
 
-"Mine," she said. "Well, not mine. I am reliably informed feet have owners."
+"Bente's parliament," she said.
+
+"Your daughter?"
+
+"My daughter is apparently the minister for stairwell objects. The actual foot
+belongs to a child named Jonas."
 
 "Should it be there?"
 
-"Almost certainly not."
+"I have stopped asking constitutional questions before lunch."
 
 No surface corrected her. No house prompt offered to move the boot. The stairwell
 light flickered once and stayed imperfect.
@@ -7901,15 +7905,12 @@ once and she was trying not to respect it.
 Maud's flat had a table too large for the room.
 
 That was the first thing Samira noticed. The second was that every object on it
-had arrived through a different argument. There were school forms, a chipped bowl
-of mandarins, three mugs, a stack of paper already written on both sides, a dead
-plant nobody had yet admitted was dead, a tin of coloured pencils, two spoons,
-laundry folded into categories only Maud understood and the paper review package
-lying flat in the middle as if it had been made to feel unwelcome.
-
-On the windowsill stood a cracked blue cup holding no pens, a clay horse without
-legs and a postcard from a beach none of them had visited. They had the
-stubbornness of things saved after their reasons had expired.
+had arrived through a different argument. There were school forms, a chipped fruit
+bowl, three mugs, a stack of reusable sheets already marked on both sides, a dead
+plant nobody had yet admitted was dead, a neighbourhood choir notice with Maud's
+name under **altos**, a tin of coloured pencils, two spoons, laundry folded into
+categories only Maud understood and the review packet lying flat in the middle as
+if it had been made to feel unwelcome.
 
 "No open table," Maud said. "No wall summary. No helpful surface except the cooker,
 and it lies."
@@ -7967,26 +7968,45 @@ Moth stared at her.
 
 Maud made a small delighted sound and turned away before it became attention.
 
-While the kettle worked, she crossed the room and moved the legless horse three
-centimetres to the left.
+While the kettle worked, she checked a handwritten note taped beside the sink.
+Samira could read only the first line:
 
-Moth watched her.
+**Bente: do not solve Lina unless asked.**
 
-"Is that important?"
+Maud touched the edge of the note with one wet finger, as if confirming it was
+still there, then left it alone.
 
-"No."
+"Daughter?" Moth asked.
 
-Moth waited.
+"Yes."
 
-"It falls when trams pass."
+"Is Lina a problem?"
 
-"Then why keep it there?"
+"Lina is a friend. The problem is that my daughter is right about her and also
+thirteen."
 
-Maud looked at the horse, then out at the wet street.
+Moth considered this with more seriousness than the sentence perhaps deserved.
 
-"It keeps passing the test."
+"What will you do?"
 
-Pieter arrived twenty-two minutes later with wet hair, a paper bag of pears and a
+"Be available and underqualified."
+
+"That is a role?"
+
+"It is most of parenting."
+
+After that she took the choir notice from under a spoon, sang six low notes under
+her breath, crossed one of them out and put the notice back.
+
+"Tonight?" Moth asked.
+
+"Yesterday."
+
+"You missed it?"
+
+"I attended incorrectly in advance."
+
+Pieter arrived twenty-two minutes later with wet hair, a cloth bag of pears and a
 coat that had been expensive several years before he stopped caring what expensive
 looked like. He stood in the doorway as if he had prepared for several kinds of
 welcome and received none of them.
@@ -8011,6 +8031,9 @@ importance.
 
 He handed her the bag.
 
+Maud emptied the pears into the chipped fruit bowl as if they had always belonged
+there.
+
 Moth watched him without greeting.
 
 Samira did greet him, eventually.
@@ -8022,10 +8045,10 @@ Samira did greet him, eventually.
 There were names that used to contain a whole room and now had to be carried in by
 hand.
 
-He looked at the table. The receipt half lay beside Samira's hand. Moth's half was
-weighted under the tin of coloured pencils. The public consultation transcript had
-been printed badly from a municipal kiosk because Maud's home printer had refused
-on environmental grounds and Maud had called it a coward.
+He looked at the table. The settlement slip half lay beside Samira's hand. Moth's
+half was weighted under the tin of coloured pencils. The public consultation
+transcript had arrived as an ugly static export from a municipal kiosk because
+Maud refused to let a live surface into the room.
 
 Pieter did not reach for anything.
 
@@ -8109,7 +8132,7 @@ He did not ask what Dries had said in Rotterdam.
 
 Once, Samira watched him almost ask.
 
-His eyes moved to the folded receipt, then to Moth's hand, then away.
+His eyes moved to the folded slip, then to Moth's hand, then away.
 
 "What?" she said.
 
@@ -8136,7 +8159,7 @@ He corrected himself.
 
 "Yes. A little. But I should not get it from you."
 
-Maud said, "You may have a pear."
+Maud said, "You may have one back."
 
 Pieter accepted the pear.
 
@@ -8171,8 +8194,8 @@ Only a little.
 
 He noticed and did not use it.
 
-The emergency continuity relay became, on paper, less like a machine and more like
-a queue of permissions looking for a human face.
+The emergency continuity relay became, under their hands, less like a machine and
+more like a queue of permissions looking for a human face.
 
 At the top: **low-confidence contradiction**.
 
@@ -8202,7 +8225,7 @@ The old rhythm returned, but only because the room needed it.
 
 Pieter waited.
 
-Moth pushed the paper back toward him and tapped **professional liaison**.
+Moth pushed the working slate back toward him and tapped **professional liaison**.
 
 "That is not a route. It is a person inside a route."
 
@@ -8235,7 +8258,7 @@ It may need a certified state saying a person, office or support structure is in
 position to answer, or has authorized a class of answers, or can be treated as a
 human escalation point for a limited purpose."
 
-Samira looked at the paper.
+Samira looked at the working slate.
 
 "Like me."
 
@@ -8291,7 +8314,7 @@ Samira heard the grief in that and did not know which object it belonged to. The
 old rooms. The people. The versions of themselves who still believed a bad system
 could be made better by keeping enough doors open.
 
-Pieter wiped his mouth with a paper towel printed with cartoon lemons.
+Pieter wiped his mouth with a cloth stamped with cartoon lemons.
 
 "Sorry," Maud said. "My daughter had a phase."
 
@@ -8313,7 +8336,7 @@ Then the table returned.
 
 Moth had written **who certifies the state?** in the centre of the page.
 
-Pieter touched the edge of the paper, not the words.
+Pieter touched the edge of the working slate, not the words.
 
 "This is where public material stops."
 
@@ -8341,7 +8364,7 @@ Pieter looked at what his hand had done.
 
 "No."
 
-He crossed it out until the paper began to fur.
+He crossed it out until the matte surface began to scuff.
 
 "Habit."
 
@@ -8349,13 +8372,11 @@ Moth said, "Dead authority again."
 
 "Maybe. Or living authority wearing old clothes. I need to be careful."
 
-"They would be disappointed by the room."
-
 Maud did not answer. She cleared two bowls, noticed Samira had finished more than
 she had expected and set a pear near Moth's hand without making either act into
 care.
 
-Pieter looked at the paper again.
+Pieter looked at the working slate again.
 
 "The certification list is the battlefield. Not the relay by itself. A relay can
 be governed. A list decides which humans become governable at speed."
@@ -8389,7 +8410,7 @@ Then, after a moment, she nodded.
 
 Pieter did not look pleased.
 
-He turned the paper around so Samira could read it.
+He turned the working slate around so Samira could read it.
 
 "What we can say now: tomorrow's decision concerns a relay that will treat certain
 human states as certified for emergency routing. Public documents do not yet show
@@ -8457,11 +8478,11 @@ Maud said, "Do we know one of those?"
 
 Nobody answered quickly enough.
 
-Moth looked at the paper package. Samira looked at Pieter. Pieter looked at the
+Moth looked at the review packet. Samira looked at Pieter. Pieter looked at the
 table, where orange pencil had made an ugly sunburst around **who certifies the
 state?**
 
-His phone, face down beside the pears, lit once.
+His phone, face down beside the bowl of pears, lit once.
 
 He did not touch it.
 
@@ -8503,7 +8524,7 @@ He looked at her, and for once the old phrase did not become a game.
 
 "It means someone inside the hidden argument has decided to become visible."
 
-Moth reached for the paper.
+Moth reached for the phone.
 
 Pieter moved the phone toward the centre of the table instead of handing it to
 her.

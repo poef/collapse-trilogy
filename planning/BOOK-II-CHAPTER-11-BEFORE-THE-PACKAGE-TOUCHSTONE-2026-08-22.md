@@ -256,15 +256,15 @@ practical. Maud had chosen it deliberately. She always believed in removing tool
 from people she loved before asking them honest questions.
 
 Moth arrived seven minutes early and found Maud already there, reading the review
-package on paper.
+package as a static packet.
 
-Actual paper.
+No live links.
 
 Bound with a clip.
 
-Annotated in blue pen.
+Annotated in blue stylus.
 
-"You printed it," Moth said.
+"You made it physical," Moth said.
 
 Maud looked up. She was wearing a green coat too warm for the room and earrings in
 the shape of small lemons because her daughter had gone through a citrus phase and
@@ -274,7 +274,7 @@ Maud treated children's obsessions as public weather until they passed.
 
 "That's unsanitary."
 
-"For the trees?"
+"For the record?"
 
 "For the record."
 
@@ -315,7 +315,7 @@ Also useful.
 
 Moth disliked when those were the same person.
 
-"You should not have printed that," she said.
+"You should not have made that physical," she said.
 
 "You sent it."
 
@@ -397,7 +397,7 @@ the street hard enough to make umbrellas seem ideological.
 
 Moth said, "I need help."
 
-Maud closed the paper package.
+Maud closed the packet.
 
 "There you are."
 
@@ -462,7 +462,7 @@ endearing features."
 Moth drank the water because Maud had won that round already and pretending
 otherwise would use energy needed elsewhere.
 
-Maud opened the package again.
+Maud opened the packet again.
 
 "What do you need from me?"
 
@@ -566,7 +566,7 @@ performed by someone else.
 "Hi," Maud said. "It's me. No, not urgent like that. I need a message carried, not
 routed."
 
-Moth looked at the review package because looking at Maud felt like listening at a
+Moth looked at the review packet because looking at Maud felt like listening at a
 door.
 
 Maud listened.
@@ -636,8 +636,8 @@ settlement?**
 
 Moth touched nothing.
 
-Maud crossed the prompt out on the receipt with the blue pen even though the
-receipt had not yet printed.
+Maud crossed the prompt out on the settlement tile with the blue stylus even
+though the tile had not asked to become writable.
 
 "That is not how screens work," Moth said.
 
@@ -696,7 +696,7 @@ Then:
 
 She ended the call.
 
-Maud took the blue pen and wrote a time on the paper review package.
+Maud took the blue stylus and wrote a time on the review packet.
 
 **16:10**
 
@@ -724,7 +724,7 @@ Moth wanted to preserve the sentence.
 
 She did not.
 
-Maud folded the paper and kept it.
+Maud closed the packet and kept it.
 
 "You are not taking that."
 

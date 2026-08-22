@@ -11,6 +11,8 @@ Use this as a touchstone for:
 - Pieter's mature restraint becoming visible through what he does not ask for;
 - Maud's domestic space echoing Book I's living-room-office energy without
   becoming nostalgia;
+- Maud having a non-instrumental life on page: Bente, neighbours, choir and
+  parenting choices that do not exist to solve the investigation;
 - the emergency continuity relay becoming understandable as a practical
   certification problem;
 - Samira, Moth and Maud remaining authors of the room after Pieter enters;
@@ -20,8 +22,8 @@ Use this as a touchstone for:
 
 ## Pending craft notes
 
-- Later revision should decide whether Maud's child/household details remain
-  unnamed texture or need light continuity tracking.
+- Track Maud's daughter as Bente. The details do not need to become plot, but
+  they should remain available as continuity for Maud's life outside Moth.
 - Keep Pieter's speech warmer and less aphoristic than in old Book I wizard mode.
   He may be precise, but he should also be tired, physically present and a little
   awkward.
@@ -29,6 +31,9 @@ Use this as a touchstone for:
   certification is the battlefield and that public material is insufficient.
 - Watch the word `useful`. In this chapter, it should remain charged: Pieter
   explicitly refuses to make anyone useful.
+- This revision removes several narrator signposts and gives Pieter one visible
+  overreach: he writes `JASON` too soon, is challenged for source, and crosses it
+  out.
 
 ## Chapter draft
 
@@ -44,17 +49,22 @@ apparently not the point."
 
 The stairwell smelled of rain, cumin and dental polish. Someone on the second
 floor had left a child's boot on the landing. The boot was purple, tiny and filled
-with folded paper stars.
+with folded foil stars.
 
 Samira stopped to look at it.
 
 Maud followed her gaze.
 
-"Mine," she said. "Well, not mine. I am reliably informed feet have owners."
+"Bente's parliament," she said.
+
+"Your daughter?"
+
+"My daughter is apparently the minister for stairwell objects. The actual foot
+belongs to a child named Jonas."
 
 "Should it be there?"
 
-"Almost certainly not."
+"I have stopped asking constitutional questions before lunch."
 
 No surface corrected her. No house prompt offered to move the boot. The stairwell
 light flickered once and stayed imperfect.
@@ -65,11 +75,12 @@ once and she was trying not to respect it.
 Maud's flat had a table too large for the room.
 
 That was the first thing Samira noticed. The second was that every object on it
-had arrived through a different argument. There were school forms, a chipped bowl
-of mandarins, three mugs, a stack of paper already written on both sides, a dead
-plant nobody had yet admitted was dead, a tin of coloured pencils, two spoons,
-laundry folded into categories only Maud understood and the paper review package
-lying flat in the middle as if it had been made to feel unwelcome.
+had arrived through a different argument. There were school forms, a chipped fruit
+bowl, three mugs, a stack of reusable sheets already marked on both sides, a dead
+plant nobody had yet admitted was dead, a neighbourhood choir notice with Maud's
+name under **altos**, a tin of coloured pencils, two spoons, laundry folded into
+categories only Maud understood and the review packet lying flat in the middle as
+if it had been made to feel unwelcome.
 
 "No open table," Maud said. "No wall summary. No helpful surface except the cooker,
 and it lies."
@@ -127,7 +138,45 @@ Moth stared at her.
 
 Maud made a small delighted sound and turned away before it became attention.
 
-Pieter arrived twenty-two minutes later with wet hair, a paper bag of pears and a
+While the kettle worked, she checked a handwritten note taped beside the sink.
+Samira could read only the first line:
+
+**Bente: do not solve Lina unless asked.**
+
+Maud touched the edge of the note with one wet finger, as if confirming it was
+still there, then left it alone.
+
+"Daughter?" Moth asked.
+
+"Yes."
+
+"Is Lina a problem?"
+
+"Lina is a friend. The problem is that my daughter is right about her and also
+thirteen."
+
+Moth considered this with more seriousness than the sentence perhaps deserved.
+
+"What will you do?"
+
+"Be available and underqualified."
+
+"That is a role?"
+
+"It is most of parenting."
+
+After that she took the choir notice from under a spoon, sang six low notes under
+her breath, crossed one of them out and put the notice back.
+
+"Tonight?" Moth asked.
+
+"Yesterday."
+
+"You missed it?"
+
+"I attended incorrectly in advance."
+
+Pieter arrived twenty-two minutes later with wet hair, a cloth bag of pears and a
 coat that had been expensive several years before he stopped caring what expensive
 looked like. He stood in the doorway as if he had prepared for several kinds of
 welcome and received none of them.
@@ -152,6 +201,9 @@ importance.
 
 He handed her the bag.
 
+Maud emptied the pears into the chipped fruit bowl as if they had always belonged
+there.
+
 Moth watched him without greeting.
 
 Samira did greet him, eventually.
@@ -163,14 +215,12 @@ Samira did greet him, eventually.
 There were names that used to contain a whole room and now had to be carried in by
 hand.
 
-He looked at the table. The receipt half lay beside Samira's hand. Moth's half was
-weighted under the tin of coloured pencils. The public consultation transcript had
-been printed badly from a municipal kiosk because Maud's home printer had refused
-on environmental grounds and Maud had called it a coward.
+He looked at the table. The settlement slip half lay beside Samira's hand. Moth's
+half was weighted under the tin of coloured pencils. The public consultation
+transcript had arrived as an ugly static export from a municipal kiosk because
+Maud refused to let a live surface into the room.
 
 Pieter did not reach for anything.
-
-That was the first test.
 
 Maud pointed to the only chair left, which had a split cushion and one short leg.
 
@@ -238,9 +288,8 @@ Pieter saw it and smiled, not quite successfully.
 
 He took the transcript only after Samira pushed it toward him.
 
-The next ten minutes were almost boring.
-
-That mattered.
+For the next ten minutes, almost nothing happened that a room would know how to
+value.
 
 Pieter read slowly. He asked Moth for the exact order in which public questions had
 appeared. He asked Samira which wording the panel had suggested and which wording
@@ -253,7 +302,7 @@ He did not ask what Dries had said in Rotterdam.
 
 Once, Samira watched him almost ask.
 
-His eyes moved to the folded receipt, then to Moth's hand, then away.
+His eyes moved to the folded slip, then to Moth's hand, then away.
 
 "What?" she said.
 
@@ -280,7 +329,7 @@ He corrected himself.
 
 "Yes. A little. But I should not get it from you."
 
-Maud said, "You may have a pear."
+Maud said, "You may have one back."
 
 Pieter accepted the pear.
 
@@ -315,8 +364,8 @@ Only a little.
 
 He noticed and did not use it.
 
-The emergency continuity relay became, on paper, less like a machine and more like
-a queue of permissions looking for a human face.
+The emergency continuity relay became, under their hands, less like a machine and
+more like a queue of permissions looking for a human face.
 
 At the top: **low-confidence contradiction**.
 
@@ -346,7 +395,7 @@ The old rhythm returned, but only because the room needed it.
 
 Pieter waited.
 
-Moth pushed the paper back toward him and tapped **professional liaison**.
+Moth pushed the working slate back toward him and tapped **professional liaison**.
 
 "That is not a route. It is a person inside a route."
 
@@ -372,16 +421,14 @@ Moth hated that visibly.
 
 Samira said, "What does it mean?"
 
-Pieter put down the pencil.
-
-The stopped pencil mattered before the explanation did.
+Pieter put down the pencil before he answered.
 
 "It means the relay may not need to reach a person in the way you and I mean reach.
 It may need a certified state saying a person, office or support structure is in a
 position to answer, or has authorized a class of answers, or can be treated as a
 human escalation point for a limited purpose."
 
-Samira looked at the paper.
+Samira looked at the working slate.
 
 "Like me."
 
@@ -399,9 +446,7 @@ He shook his head.
 
 "No."
 
-Samira sat back.
-
-The refusal landed better than a correct guess would have.
+Samira sat back and let the answer remain incomplete.
 
 Maud put bowls on the table. Lentils, apparently. The cooker had lost the argument
 and produced food.
@@ -439,7 +484,7 @@ Samira heard the grief in that and did not know which object it belonged to. The
 old rooms. The people. The versions of themselves who still believed a bad system
 could be made better by keeping enough doors open.
 
-Pieter wiped his mouth with a paper towel printed with cartoon lemons.
+Pieter wiped his mouth with a cloth stamped with cartoon lemons.
 
 "Sorry," Maud said. "My daughter had a phase."
 
@@ -461,7 +506,7 @@ Then the table returned.
 
 Moth had written **who certifies the state?** in the centre of the page.
 
-Pieter touched the edge of the paper, not the words.
+Pieter touched the edge of the working slate, not the words.
 
 "This is where public material stops."
 
@@ -479,18 +524,29 @@ as human without being re-argued each time. Some of that will be ordinary
 qualification. Training, liability, role, audit history. Some may be inherited
 trust."
 
+He wrote **JASON** beside the last phrase before anyone asked him to.
+
+The letters were too large.
+
+Samira said, "Source?"
+
+Pieter looked at what his hand had done.
+
+"No."
+
+He crossed it out until the matte surface began to scuff.
+
+"Habit."
+
 Moth said, "Dead authority again."
 
 "Maybe. Or living authority wearing old clothes. I need to be careful."
 
-"There are very serious historians who would pay to hear Pieter Vos say that,"
-Maud said.
+Maud did not answer. She cleared two bowls, noticed Samira had finished more than
+she had expected and set a pear near Moth's hand without making either act into
+care.
 
-"They would be disappointed by the room."
-
-"Everyone interesting is."
-
-Pieter looked at the paper again.
+Pieter looked at the working slate again.
 
 "The certification list is the battlefield. Not the relay by itself. A relay can
 be governed. A list decides which humans become governable at speed."
@@ -524,9 +580,7 @@ Then, after a moment, she nodded.
 
 Pieter did not look pleased.
 
-That helped.
-
-He turned the paper around so Samira could read it.
+He turned the working slate around so Samira could read it.
 
 "What we can say now: tomorrow's decision concerns a relay that will treat certain
 human states as certified for emergency routing. Public documents do not yet show
@@ -550,10 +604,7 @@ Samira looked at the page for a long time.
 
 "What do you need?"
 
-The question changed the room.
-
-Pieter noticed. Of course he did. He took too long answering, which was better
-than answering well.
+Pieter took too long answering, which was better than answering well.
 
 "Not Dries," he said.
 
@@ -593,19 +644,15 @@ had acquired against looking old in front of people he had hurt.
 "If they are not public, then someone with legitimate access must decide whether
 not acting is worse than breach. That cannot be me in this room."
 
-There it was.
-
-Not the answer. The next person.
-
 Maud said, "Do we know one of those?"
 
 Nobody answered quickly enough.
 
-Moth looked at the paper package. Samira looked at Pieter. Pieter looked at the
+Moth looked at the review packet. Samira looked at Pieter. Pieter looked at the
 table, where orange pencil had made an ugly sunburst around **who certifies the
 state?**
 
-His phone, face down beside the pears, lit once.
+His phone, face down beside the bowl of pears, lit once.
 
 He did not touch it.
 
@@ -647,7 +694,7 @@ He looked at her, and for once the old phrase did not become a game.
 
 "It means someone inside the hidden argument has decided to become visible."
 
-Moth reached for the paper.
+Moth reached for the phone.
 
 Pieter moved the phone toward the centre of the table instead of handing it to
 her.
