@@ -2,7 +2,7 @@
 
 **Status: PROVISIONAL OPENING SEQUENCE - NOT MANUSCRIPT CANON**
 
-These nine chapters are the current favourite Book II opening experiment. They are
+These fourteen chapters are the current favourite Book II opening experiment. They are
 collected in `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V1.md` as a provisional
 draft assembly, but they should still guide rather than supersede the next Book II
 outline and prose pass.
@@ -78,6 +78,59 @@ outline and prose pass.
    - compressed Recall-mediated dialogue occasionally exposes the semantic layer
      underneath.
 
+10. `planning/BOOK-II-CHAPTER-10-WHAT-SHE-MEANT-TOUCHSTONE-2026-08-22.md`
+   - Mila's school/friend life exists before Book III needs it;
+   - Samira's review sentence has become educational/public language and therefore
+     privately inconvenient for Mila;
+   - Amara, Tijn and Lio emerge as a possible Recall-native friend-group nucleus;
+   - school is shown as a Recall-native context machine: opt-outs, side context,
+     care rules, privacy shielding and ordinary teenage cruelty/help;
+   - the chapter creates a small human consequence before the pursuit deepens.
+
+11. `planning/BOOK-II-CHAPTER-11-BEFORE-THE-PACKAGE-TOUCHSTONE-2026-08-22.md`
+   - Samira learns from the house, not from Mila, that her review sentence has
+     entered school/public reuse;
+   - Moth asks permission to take one fact outside ordinary professional channels
+     because the review context now travels ahead of her;
+   - Maud emerges as a close friend who can see Moth before the advisory package;
+   - friendship becomes a human route to Rotterdam rather than a clean credential;
+   - the chapter ends with a same-day Rotterdam appointment, with Pieter explicitly
+     excluded.
+
+12. `planning/BOOK-II-CHAPTER-12-THE-PROTECTED-MAN-TOUCHSTONE-2026-08-22.md`
+   - Samira brings her authorization to Rotterdam in person rather than letting it
+     travel alone;
+   - Maud's route gets Moth past review context to Dries van Houten and Lena;
+   - the prior challenger becomes a protected person whose withdrawal was made
+     procedurally clean through successor support, not forged;
+   - Samira authors a constrained record that lets Dries's dissent exist beside
+     hers without making either person a supporting source for the other;
+   - Sanne Kooijman, the woman who signed the clarification, becomes the next
+     living lead under a same-day Patch clock.
+
+13. `planning/BOOK-II-CHAPTER-13-ASK-BADLY-TOUCHSTONE-2026-08-22.md`
+   - off-grid human coordination reaches Sanne without making her a villain;
+   - Sanne names the emergency continuity relay as the concrete control surface
+     under immediate Patch pressure;
+   - Samira makes the `beside, not under` distinction plain through a public
+     question about whether supported withdrawal counts as agreement;
+   - Sanne answers publicly that preserved dissent is not agreement, creating a
+     usable record that costs her;
+   - the next live question becomes who certifies the human escalation states.
+
+14. `planning/BOOK-II-CHAPTER-14-MAUDS-TABLE-TOUCHSTONE-2026-08-22.md`
+   - Pieter re-enters in Maud's domestic space as an older, constrained person
+     rather than a remote systems wizard;
+   - Samira and Moth limit him to public/shared material: Sanne's answer, the relay
+     name, the time and the consultation record;
+   - the table work clarifies the practical shape of the problem: the relay matters
+     because certification decides which human escalation states become trusted at
+     speed;
+   - Pieter identifies the limit of public material and says the next move must
+     come from someone with legitimate access deciding whether breach is required;
+   - Anouk van der Velde becomes visible through a public source conflict attached
+     to the consultation transcript.
+
 ## Opening principle
 
 Book II does not need to become a mystery thriller from page one. It needs to be a
@@ -99,9 +152,18 @@ The reader should feel:
 - Preserve Chapter 2's joy. Do not revise it into foreshadowing or memorial prose.
 - Do not introduce JASON, JANUS or Moth into the first three chapters unless a later
   outline proves the emotional opening needs it.
-- The next chapter probably needs either the first result of Moth's thirty-minute
-  metadata access or a brief Pieter return under Samira/Moth constraints. Do not
-  let Pieter retake ownership of the investigation.
+- Chapter 12 uses the 16:10 Rotterdam appointment to bring the prior challenger on
+  page as a protected person, not merely a file. The next pressure point is Sanne
+  Kooijman: she signed the clarification and is alive, professionally
+  defensible, and briefly reachable before Patch preparation can absorb her.
+- Chapter 13 creates public material Pieter can work from without entering the
+  private human route. His next re-entry should be constrained: Moth/Samira may let
+  him analyze the public Sanne answer, emergency continuity relay and certification
+  question, but not consume Dries, Lena or Samira's private authorization.
+- Chapter 14 brings Pieter back under those limits and names Anouk publicly through
+  a source conflict. The next chapter should cash that visibility: Anouk must act
+  as herself, not as `his daughter`, and her breach should make the certification
+  network harder to hide without making her Pieter's informant.
 - Chapter 7 gives the first hard plot result: `14:07` appears to rely on a
   pre-Amsterdam crisis-control rule, and Veld & Co. may be one example of a wider
   dead-authority pattern. Keep this result in later passes; avoid revising the

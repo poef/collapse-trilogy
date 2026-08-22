@@ -1,23 +1,28 @@
 # Collapse project context
 
-## Current pre-prose checkpoint — 18 August 2026
+## Current checkpoint — 22 August 2026
 
-The repository is now testing a **re-promoted provisional trilogy** built from the continuous-story rebuild. The 10–11 August continuous-story work remains design authority for character pressure and a fallback if the trilogy fails, but the current reading/drafting order is the 18 August trilogy architecture and Book I chapter map.
+**Live entry point:** `planning/STATUS.md`.
 
-Read in this order:
+This file is a compact orientation for collaborators. If it conflicts with
+`planning/STATUS.md`, `STATUS` wins.
 
-1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`
-2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`
-3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`
-4. `characters/SMOKING-MAN.md`
-5. `CANON.md`
-6. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md`
-7. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md`
-8. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-9. `themes/THEMES.md`
-10. `themes/PREMATURE-CRYSTALLIZATION.md`
-11. `PROJECT.md`
-12. `WORKFLOW.md`
+The repository is testing a re-promoted provisional trilogy built from the
+continuous-story rebuild. The current housekeeping pass has added explicit
+reader-contract controls for Book I and Book II so future work does not confuse
+cross-book setup with volume-level satisfaction.
+
+Read first:
+
+1. `planning/STATUS.md`
+2. `planning/BOOK-I-CONTRACT-2026-08-22.md`
+3. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md`
+4. `planning/BOOK-II-CONTRACT-2026-08-22.md`
+5. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md`
+6. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md`
+7. `DECISIONS.md`
+8. `CANON.md`
+9. current authority files named by `planning/STATUS.md`
 
 ## Central concern
 
@@ -35,9 +40,16 @@ The theme should remain legible to casual readers through repeated concrete vers
 
 Test a three-book structure again, but keep it provisional:
 
-- **Book I:** long-life character novel — formation, leverage, accumulating defeat, Recall as genuine apparent triumph, Amsterdam;
-- **Book II:** Moth-led fair-play mystery becoming JASON conspiracy thriller; begins before Amsterdam, overlaps it, ends after a real victory over a specific JASON operation when convergence continues anyway;
-- **Book III:** weeks/months-long existential/political crisis about moral action under uncertainty and preserving/distributing agency rather than choosing everyone else's future.
+- **Book I:** long-life character novel — formation, belonging, leverage,
+  accumulating defeat, changed method, Recall as genuine apparent triumph,
+  Amsterdam;
+- **Book II:** Moth/Samira mystery becoming JASON visibility thriller; opens through
+  grief, standing and admissibility; ends with JASON's network exposed, the current
+  capture campaign defeated, and Convergence named as the larger problem;
+- **Book III:** decade-plus existential/political thriller in which public forecast
+  shock, Recall-native life, political economy and response movements test whether
+  Convergence can be prevented, redirected or pluralized without destroying real
+  human goods.
 
 The continuous-story version remains the fallback if Book III cannot earn a concrete external plot. Existing manuscript prose, scenes and prototypes remain sacrificial quarry.
 
@@ -67,7 +79,12 @@ JASON forecasts a world-government-shaped outcome without a world government: in
 
 Book II must expose real JASON conspiracy and stop a real current operation. The current strong provisional conflict grows directly from Recall's federation: JASON favors durable authenticated emergency/control surfaces; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction already wants to abuse the control surfaces, while current stewardship/accommodation actors see governance as partly necessary to prevent exactly that abuse. The conflict must remain fair enough that intelligent readers can reasonably conclude Pieter is the dangerous one. The convergence continues after the bounded JASON victory, forcing the category shift into Book III.
 
-Book III should not be governed by cosmic horror. It may contain a dread movement in which every route appears to curve back, but its human question is: **what act can be moral in an uncertain world?** Pieter's strongest current answer is to use leverage in ways that preserve/enlarge other people's agency rather than choosing the future for them.
+Book III should not be governed by cosmic horror. It may contain dread in which
+every route appears to curve back, but its human question is: **what act can be
+moral in an uncertain world where individual life improves while collective
+self-government becomes less intelligible?** Pieter's strongest current answer is
+to use leverage in ways that preserve/enlarge other people's agency rather than
+choosing the future for them.
 
 Pieter's final intervention remains publication of *Collapse* as an ordinary, irreversible act whose interpretation escapes him. Publication must cost him something real. The Smoking Man's inverse arc ends in relinquishing privileged control rather than receiving absolution.
 
@@ -84,10 +101,14 @@ A strong candidate rereading is that the three “world endings” are ego death
 
 ## Non-load-bearing quarry
 
-Operational magic, objective noosphere, emergent Humanity/gods, Babel as solution, book-as-spell mechanics, Ananke adaptation machinery, Moth as required investigator, the recovered-2026-book mystery, exact Amsterdam mechanics, and exact three-world-end symmetry are not current requirements.
+Operational magic, objective noosphere, emergent Humanity/gods, Babel as solution,
+book-as-spell mechanics, Ananke adaptation machinery, the recovered-2026-book
+mystery, exact Amsterdam mechanics, and exact three-world-end symmetry are not
+current requirements.
 
 ## Next work when resumed
 
-Begin prose work on Book I from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`. Book II's operation is now constrained enough to support deliberate planting; see `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Do not keep architecting its exact protocol/standard, personal harm, or Book III's threshold merely to make the outline complete. Let the Book I prose expose where the provisional map is alive or artificial.
-
-Highest-risk corridors: chapters 10–21 (post-JASON echo into company/finance/9-11), chapters 22–28 (accumulating defeat), and chapters 37–42 (Recall must remain a continuous human conflict rather than development montage).
+Use the Book I contract and reader/payoff ledger before revising Book I prose. Use
+the Book II contract and reveal ledger to develop the missing middle. Do not solve
+either book only from its ending: the destination says what the book must earn; it
+should not dictate the sequence by which the book earns it.

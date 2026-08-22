@@ -198,7 +198,12 @@ See `themes/PHASE-CHANGE.md`.
 
 Irreversible technical and cultural acts remain a useful historical pattern, especially in hacker culture.
 
-The current ending does **not** treat Pieter's book as a proven spell. Publication matters because Pieter can arrange release but cannot retain control over interpretation, copying, translation, mutation or use.
+The current ending does **not** treat Pieter's book as a proven spell. Publication
+matters because Pieter can arrange release but cannot retain control over
+interpretation, copying, translation, mutation or use. Its handcrafted physical
+origin strengthens the form: the book begins outside live Recall query and
+authenticated author correction while being made from consented Recall memories and
+viewpoints Pieter did not own.
 
 Irreversibility therefore remains both liberating and frightening.
 

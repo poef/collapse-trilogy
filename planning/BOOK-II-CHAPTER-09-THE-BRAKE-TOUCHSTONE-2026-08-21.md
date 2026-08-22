@@ -497,12 +497,13 @@ There were sentences a room accepted and sentences it recorded.
 
 This one did both.
 
-Her father said her name.
+Her father said, "Anouk."
 
-Not aloud. Not fully. Enough.
+Not loudly. Not quite as warning. Enough.
 
 The room supplied it anyway, privately, with the small obedient cruelty of context.
-The daughter felt the name arrive before he finished not saying it.
+Anouk felt the rest of her name arrive around the part her father had chosen to
+spend.
 
 She refused to look at the gloss.
 
@@ -538,7 +539,7 @@ A new panel opened beside the rule.
 **Conduct context: attached.**
 **Independent participant statement: attached.**
 
-His daughter read the last line twice.
+Anouk read the last line twice.
 
 "Samira stayed," she said.
 
@@ -552,7 +553,7 @@ Only pain.
 
 Nell said, softly, "That makes things harder."
 
-"For whom?" his daughter asked.
+"For whom?" Anouk asked.
 
 "For everyone."
 
@@ -578,7 +579,7 @@ Her father said, "Nell."
 
 "Of course. That is why the singular has become dangerous."
 
-His daughter felt the conversation open beneath her. Not a trapdoor. A cellar.
+Anouk felt the conversation open beneath her. Not a trapdoor. A cellar.
 
 Several JASONs.
 
@@ -607,7 +608,7 @@ Nell said, "You think the rule is being used by capture."
 
 Her father said nothing.
 
-His daughter understood then why he had come.
+Anouk understood then why he had come.
 
 Not because Nell was the face of the enemy.
 
@@ -619,7 +620,7 @@ Nell looked at the Amsterdam panel.
 pressure. Public pressure. Ministerial pressure. Families. Operators. Cities.
 Everyone wants a sentence that prevents the next one."
 
-"The next Tariq," his daughter said.
+"The next Tariq," Anouk said.
 
 Nell's eyes changed.
 
@@ -633,7 +634,7 @@ Nell's eyes changed.
 
 "No. I was about to say the next child."
 
-His daughter looked at her.
+Anouk looked at her.
 
 Nell held the look.
 
@@ -665,7 +666,7 @@ Nell's face closed.
 
 "It is the one I can give you without turning his caution into your weapon."
 
-His daughter laughed.
+Anouk laughed.
 
 Both of them looked at her.
 
@@ -689,7 +690,7 @@ He stopped.
 
 The room waited.
 
-Nell looked at his daughter, not at him.
+Nell looked at Anouk, not at him.
 
 "The man who challenged the rule withdrew after clarification. He also filed a
 private dissent. It has no review weight. It was preserved under a family trust
@@ -717,8 +718,8 @@ The room did not supply the sentence's legal meaning. It did not have to. Everyo
 present knew which old habits had survived by remaining beneath the layer of
 formal access.
 
-The daughter picked up the card before her father's refusal could become available
-to anyone but him.
+Anouk picked up the card before her father's refusal could become available to
+anyone but him.
 
 There was a name on it.
 
@@ -728,12 +729,12 @@ And beneath it, in handwriting small enough to be rude:
 
 **Go before the review learns to protect him.**
 
-His daughter felt the paper warm under her fingers because her hand was warm and
-paper had no position on whether she was authorized to know.
+Anouk felt the paper warm under her fingers because her hand was warm and paper
+had no position on whether she was authorized to know.
 
 Nell said, "The brake is necessary."
 
-His daughter put the card in her coat pocket.
+Anouk put the card in her coat pocket.
 
 "Maybe."
 
@@ -745,7 +746,7 @@ Recognition, perhaps. Or calculation wearing a tired human shape.
 
 "The hand near it is the question," Nell said.
 
-"No," his daughter said.
+"No," Anouk said.
 
 Her father looked at her.
 
@@ -759,7 +760,7 @@ Nell inclined her head.
 
 "From him?"
 
-His daughter glanced at her father.
+Anouk glanced at her father.
 
 He looked old in the old room. That should have been less surprising.
 

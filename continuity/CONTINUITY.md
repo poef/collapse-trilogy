@@ -1,5 +1,20 @@
 # Continuity ledger
 
+**STATUS NOTE — STALE / HISTORICAL LEDGER AS OF 22 AUGUST 2026.**
+
+This file still contains active-looking entries from older magic, Babel,
+noosphere, impossible-2026-novel and spellweaving architectures. Those materials
+are quarry unless explicitly re-promoted by `planning/STATUS.md`, `DECISIONS.md` or
+`CANON.md`.
+
+For current dependency-sensitive facts, use
+`planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md`.
+
+For current Book II reader knowledge, use
+`planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md`.
+
+Do not use this file as current authority without checking those files first.
+
 ## Era progression
 
 | Strand | Book I | Book II | Book III |

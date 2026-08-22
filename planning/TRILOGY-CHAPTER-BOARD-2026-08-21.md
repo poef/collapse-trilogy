@@ -493,9 +493,11 @@ retained human capacities, not defeated or morally certified it.
 
 ## Part VI - Succession
 
-42. **The unexplained plan** - Pieter gathers accounts, permissions and refusals and
-    behaves strangely for an era of continuous mediation. Do not tell the reader he
-    is writing a book.
+42. **The unexplained plan** - Pieter gathers accounts, requests private Recall
+    memories and viewpoints, accepts refusals and partial permissions, and behaves
+    strangely for an era of continuous mediation. He can only say he is trying to
+    prevent the worst outcome of Convergence. Do not tell the reader he is writing
+    a book.
 43. **Delete me where I am mine** - Pieter removes his personal model, private archive,
     reconstruction permissions and authenticated interpretive continuity without
     erasing records or memories owned by others.
@@ -505,9 +507,11 @@ retained human capacities, not defeated or morally certified it.
 45. **The visit** - Samira travels to Pieter. The table does not move his glass; she
     does. After she leaves, the timetable can carry the old quiet-desperation note.
     Pieter may no longer receive interior narration.
-46. **One reader** - the Smoking Man opens the published book. He has no privileged
-    author model and no leverage over its interpretation. He reads the same two
-    opening lines. Nothing follows.
+46. **One reader** - Elias opens the handcrafted physical book. It is visibly made
+    with more money than sense and begins outside Recall's live query/authorization
+    surface, though it can later be scanned, copied and fought over. He has no
+    privileged author model and no leverage over its interpretation. He reads the
+    same two opening lines. Nothing follows.
 
 ## Book III emotional and tension line
 

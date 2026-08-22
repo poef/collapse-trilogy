@@ -1,5 +1,19 @@
 # Reader promises and mysteries
 
+**STATUS NOTE — PARTLY STALE / HISTORICAL PROMISE LEDGER AS OF 22 AUGUST 2026.**
+
+This file preserves older reader promises, including promises tied to the
+impossible-2026-novel, film/spell, objective noosphere, Babel and related
+architectures. Those promises are not current merely because they appear here.
+
+For current authority, use `planning/STATUS.md`, `DECISIONS.md` and `CANON.md`.
+For the current Book II contract and reveal state, use:
+
+- `planning/BOOK-II-CONTRACT-2026-08-22.md`
+- `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md`
+
+Treat unharvested entries below as historical quarry until explicitly re-promoted.
+
 Track questions the text deliberately creates. A promise can be answered, transformed, or intentionally left open, but should not be forgotten.
 
 | Promise / question | Created | Expected horizon | Planned treatment | Status |

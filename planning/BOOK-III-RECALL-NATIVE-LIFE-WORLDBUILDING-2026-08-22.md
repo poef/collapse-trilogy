@@ -35,7 +35,10 @@ the future. Give her a life outside family:
 
 Book II can seed this lightly: a message, interrupted plans, a school conflict, a
 friend's comment on the JASON exposure, or Mila's annoyance that adult crisis keeps
-reaching into her own life. Book III can then use this already-existing group as a
+reaching into her own life. The strongest current seed is that Samira's public
+boundary language becomes socially inconvenient for Mila: friends, classmates or
+teachers quote it, joke with it, weaponize it, sincerely borrow it or ask Mila what
+Samira "really meant." Book III can then use this already-existing group as a
 natural nucleus rather than assembling a panel of positions.
 
 ## Possible friend-group ecology
@@ -45,7 +48,9 @@ Use lives first, positions second.
 Possible roles:
 
 - **Mila:** close to Samira/Noor, publicly adjacent to "Meaning is not delegated,"
-  wary of adult slogans because she has seen what they do.
+  wary of adult slogans because she has seen what they do. Her first Book II cost
+  may be social rather than political: other young people treat her as access to
+  Samira's public meaning.
 - **Highly mediated beneficiary:** depends on Recall or shared mediation for
   disability access, memory continuity, translation, care, safety or ordinary
   agency; sees anti-convergence action as a threat to actual life.
@@ -64,6 +69,40 @@ Possible roles:
 
 The group should contain friendship, loyalty and conflict before it contains
 political argument.
+
+## Prose extraction from Book II chapter 10 - What She Meant
+
+**Status: provisional extraction from prose, not settled cast canon.**
+
+The Chapter 10 touchstone suggests a viable small nucleus:
+
+- **Mila:** school-age in Book II, close enough to Samira that public-context systems
+  can label her household-adjacent, but socially independent enough to resent being
+  treated as commentary. She is funny, sharp, easily angered by helpful systems and
+  tired of loving what also compromises her. She notices institutional politeness
+  as a form of pressure.
+- **Amara:** socially bold, aesthetically political, quick to turn language into
+  objects, stickers, slogans and group motion. She is not cruel; her mistake is
+  borrowing Samira's sentence before understanding that public language still has
+  private owners nearby. She may later become movement-facing if the prose earns
+  it.
+- **Tijn:** low-mediated or privacy-strict family background. Dry, exacting,
+  comfortable making corrections that others experience as badly timed but often
+  necessary. His family practice around private food/context records is a small
+  route into non-total Recall life without making him anti-technology.
+- **Lio:** careful, observant, reliant enough on assessment/mediation structures
+  that Samira's sentence genuinely helps them name a lived problem. They are not a
+  pure pro-Recall position; they understand both help and reduction from inside.
+
+The useful dynamic is not a balanced panel. It is friendship:
+
+- Amara moves too quickly into public use;
+- Tijn says the uncomfortable infrastructure truth;
+- Lio makes the sentence matter for a reason that is not Samira's case;
+- Mila has to refuse being an authorized interpretation without denying that the
+  sentence can help someone else.
+
+Carry forward only what remains alive in later prose.
 
 ## School in Recall society
 

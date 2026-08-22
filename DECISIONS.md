@@ -2,6 +2,115 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-22 — Pieter's final project is a handcrafted physical book built from consented Recall memory
+
+**Status:** STRONG PROVISIONAL BOOK III ENDING REFINEMENT
+
+**Decision:** Pieter's late undisclosed project in Book III is now provisionally a
+handcrafted physical book, made from accounts and private Recall memories or
+viewpoints that other people explicitly grant, limit or refuse. He does not tell
+people that he is writing the final book. At most, he can say that he is trying to
+prevent the worst outcome of Convergence. The requests should become increasingly
+uncomfortable because they make him rhyme with JASON: he asks people to trust an
+opaque intervention justified by inaccessible context and a frightening future.
+
+**Reason:** This gives the final publication a concrete ethical and dramatic cost.
+It explains the mediated/unreliable narrative frame without explaining it in prose,
+and it makes the book's form do story work. The paper object is not nostalgia or a
+magic anti-Recall charm; it is a deliberately awkward origin point outside live
+query, authorization and authenticated author-model correction, while still being
+made possible by Recall-mediated access Pieter could never have had unaided.
+
+**Consequences:** Book III needs consent, refusal and partial-permission scenes
+with friends and family, especially where Samira is difficult for Pieter to ask.
+The finished object can later be scanned, summarized, copied, misread or fought
+over; the point is not permanent immunity from Recall but initial non-queryability,
+loss of Pieter's control and the absence of a living author model. The in-world
+book remains constrained, incomplete and morally compromised, not identical to
+perfect truth and not proof that Pieter's intervention works.
+
+### 2026-08-22 — Reserve Mila for the Book II/III Recall-native character
+
+**Status:** PROCESS / BOOK I NEXT-PASS RENAME DECISION
+
+**Decision:** Keep the name **Mila** for the younger Book II/III character attached
+to Samira's household, school life and Recall-native friend group. The adult Book I
+Recall-development / municipal-design character currently named **Mila de Bruin**
+should be renamed during the next deliberate Book I revision pass.
+
+Current rename candidate: **Iris de Bruin**.
+
+**Reason:** The new Book II Mila has become load-bearing for Samira's public-persona
+cost, the Recall-native friend group and Book III's lived generational viewpoint.
+The Book I Mila name is useful but less essential, and retaining both would create
+avoidable reader confusion across adjacent volumes.
+
+**Consequences:** Do not mechanically rename frozen comparison manuscripts. During
+the Book I next pass, rename the active V3 manuscript and current Book I planning
+references that point to the adult Recall/municipal-design figure. Re-check any
+Book I scenes where the adult character appears with Samira/Noor/Tariq so the new
+name still fits the rhythm.
+
+### 2026-08-22 — Defer the mediated-dialogue pass until after provisional trilogy shape
+
+**Status:** PROCESS DECISION / FUTURE REVISION PASS
+
+**Decision:** Do not try to solve dialogue similarity, Pieter's reconstructive
+narration, and Recall-mediated speech while the provisional trilogy is still being
+shaped. After the provisional trilogy has a complete working form, run an explicit
+cross-book pass on voice mediation and narrator reliability.
+
+The pass should test where the reader needs permission to understand that Book I is
+not raw transcript: older Pieter may be reconstructing, translating, compressing
+and arranging dialogue under guilt, and later Recall/shared semantic context may
+make speech and testimony feel more compatible than unmediated conversation would.
+Book II can do more explicit work on this through review, source, provenance,
+standing and institutional language.
+
+**Reason:** If the mechanism is hidden entirely, readers may experience similar
+dialogue first as a craft weakness and only later as an explanation. But solving it
+too early could overclarify Book I and turn later formal recontextualization into a
+lecture.
+
+**Consequences:** Mediated voice can explain some convergence in language, but it
+is not a license for bad or under-characterized dialogue. Every major character
+still needs distinct pressure, knowledge, timing, refusal, humour, attention and
+stakes. The revision pass should decide where Book I quietly signals shaped
+testimony, where Book II reveals Recall's effect on speech/records, and where the
+final Pieter/book frame recontextualizes the whole artifact.
+
+### 2026-08-22 — Book I opening call pays off as NAT, but not as a puzzle
+
+**Status:** STRONG PROVISIONAL HIDDEN AUTHOR KNOWLEDGE / BOOK II REVEAL TARGET
+
+**Decision:** The Book I opening call can ultimately have concerned NAT / network
+address translation, but readers should not be asked to reconstruct that technical
+object from clues. Book II should first teach JASON's intervention pattern: they
+notice unavoidable technical or institutional transitions, ask where future
+leverage will exist after the transition, and put limited influence behind
+preserving usable handles. Only after that pattern is legible should a late Book II
+archive moment reveal the mundane historical example: IPv4 exhaustion and
+translation architectures.
+
+The reveal should feel almost disappointingly banal before it becomes disturbing.
+JASON did not secretly invent NAT or control the Internet. At most, they treated a
+boring engineering accommodation as strategically meaningful: many endpoints behind
+one visible gateway; growth preserved; directness reduced; an intermediary left in
+place. Their influence may be limited, indirect or impossible to isolate. The point
+is position, not authorship.
+
+**Reason:** This makes the Book I opening functionally pay off without turning the
+novel into a technical puzzle or making JASON seem omnipotent. NAT becomes a
+Rosetta stone for how JASON thinks: tiny, boring decisions matter because they can
+alter where power later has handles.
+
+**Consequences:** Seed the geometry and language of limited intervention, future
+leverage, channels, gates and preserved paths rather than seeding an acronym.
+Anouk is the strongest candidate to encounter the archive, because she can react to
+the banality of her father's private mythology while Elias refuses to reduce the
+decision to "routers." Use only one such historical technical example; avoid a
+montage of JASON behind every infrastructure change.
+
 ### 2026-08-22 — Book II exposes JASON; Book III begins from public forecast shock
 
 **Status:** STRONG PROVISIONAL BOOK II / III HANDOFF DIRECTION

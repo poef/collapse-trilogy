@@ -310,10 +310,21 @@ They remove powers; they do not combine powers and save humanity.
 The book is not a weapon against future humanity. It is Pieter's final attempt to
 contribute to its plurality.
 
-It is reconstructed from fallible memory, constrained by other people's ownership
-and refusals, internally contradictory, capable of incompatible interpretations
-and detached from a living author model. Future humanity can analyse and summarize
-it. It cannot ask an authenticated Pieter to provide the correct meaning.
+It is reconstructed from fallible memory, private Recall material, consented
+viewpoints, refusals and partial permissions. Pieter asks people for access without
+fully explaining what he is making. At most, he can say that he is trying to prevent
+the worst outcome of Convergence. This must be uncomfortable, because it makes him
+resemble JASON at the exact moment he is trying not to repeat it: trust me with
+context you cannot inspect; I am acting against a future I cannot fully prove to
+you.
+
+The final object should be a handcrafted physical book, almost absurdly expensive
+and materially specific. The point is not nostalgia or magical immunity from
+Recall. It begins outside live query, authorization and authenticated author-model
+correction while still being made from Recall-mediated access Pieter could never
+have had alone. Future humanity can scan, analyse, summarize, copy, translate and
+fight over it. It cannot ask an authenticated Pieter to provide the correct
+meaning.
 
 Pieter's later removal of himself from Recall prevents him from becoming one of the
 new humanity's permanent interpretive authorities. It does not prove that the book
@@ -326,7 +337,9 @@ Do not tell the reader that Pieter's unexplained late plan is a book.
 
 After the threshold:
 
-1. Pieter gathers accounts, resolves ownership and behaves strangely for the era.
+1. Pieter gathers accounts, requests private Recall memories and viewpoints,
+   accepts refusals and partial permissions, and behaves strangely for the era.
+   Do not tell the reader he is writing a book.
 2. He removes every Recall trace and permission that is his to remove, without
    erasing other people's records or memories.
 3. He leaves for a less mediated life near or with access to Koen. Practical work
@@ -335,7 +348,7 @@ After the threshold:
    memory, accommodation and attention. The unmoving glass and later train timetable
    remain strong quiet images.
 5. Pieter's interior viewpoint may disappear after his Recall deletion.
-6. The Smoking Man receives or opens a published book. Only now does the reader
+6. Elias receives or opens the handcrafted physical book. Only now does the reader
    discover Pieter's plan. He has no privileged explanation despite their late
    alliance and is one reader among many.
 7. He reads the two opening lines. Nothing follows.

@@ -1,5 +1,16 @@
 # Revision checklist
 
+**STATUS NOTE — GENERAL CRAFT CHECKLIST, PARTLY STALE FOR BOOK II/III COSMOLOGY.**
+
+Use the general craft questions below, but do not treat older Babel, noosphere,
+magic, prophecy, impossible-book or spell/counter-spell language as current Book
+II/III architecture. For current authority, read `planning/STATUS.md`. For the
+current Book II pruning/reveal instruments, read:
+
+- `planning/BOOK-II-CONTRACT-2026-08-22.md`
+- `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md`
+- `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md`
+
 ## Developmental pass
 
 - Does the chapter create an irreversible change?
@@ -84,6 +95,27 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - Does retrospective Pieter supply the exact moral diagnosis the reader could form unaided?
 - Does an apology sound like the final formulation reached years later rather than what this person can say now?
 - Does the narrator understand the sentence without yet having lived inside its consequences?
+
+## Mediated-dialogue / narrator-reliability pass
+
+**Timing:** run this only after the provisional trilogy has a complete working
+shape. Do not use it to interrupt current Book I/II/III structural discovery.
+
+- Where does the reader receive fair permission to understand that Book I is a
+  shaped account rather than raw transcript?
+- Does older Pieter's reconstruction, translation, compression or guilt plausibly
+  affect dialogue without becoming a universal excuse?
+- Where does Book II explicitly reveal that Recall, shared semantic context,
+  review language, provenance systems or institutional phrasing can make speech and
+  testimony feel unusually compatible?
+- Which moments of similar dialogue are world/narrator effects, and which are
+  simply insufficient characterization?
+- Can each major character still be identified by what they notice, refuse, joke
+  about, misunderstand, need and know, even when syntax converges?
+- Does the final Pieter/book frame recontextualize the artifact without making the
+  reader feel retroactively tricked?
+- If a line could be reassigned to another character without changing its pressure,
+  revise the character pressure before invoking mediation.
 
 ## Mystery pass
 

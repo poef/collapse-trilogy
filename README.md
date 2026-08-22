@@ -2,22 +2,39 @@
 
 A working repository for **Collapse**, a long-form speculative novel project being developed through intensive human–AI collaboration.
 
-## Current structural pass — 18 August 2026
+## Current structural pass — 22 August 2026
 
-The 10 August continuous-story reset reopened the old trilogy and rebuilt the story around human conflict first. After new Book I test feedback and further character/plot work, the trilogy is now **re-promoted as a serious provisional architecture**, with the continuous version retained as fallback.
+**Live entry point:** `planning/STATUS.md`.
 
-The current core remains **premature semantic / ontological collapse**: a useful representation can become causal before the person, relationship, culture, idea or future it represents has finished becoming. The danger begins in successful assistance, not in obviously bad AI.
+This README is only a human-facing orientation. Do not treat it as the current
+authority hierarchy when it conflicts with `planning/STATUS.md`.
+
+The 10 August continuous-story reset remains essential design history and fallback,
+but later Book I, Book II and Book III work has re-earned a serious trilogy
+experiment. The current control layer now separates each volume's reader contract:
+Book I must work as a long-life character novel ending in Amsterdam, Book II must
+resolve a bounded JASON visibility/capture thriller, and Book III must inherit the
+public Convergence crisis without pretending the conspiracy caused it.
+
+The current core remains **premature semantic / ontological collapse**: a useful
+representation can become causal before the person, relationship, culture, idea or
+future it represents has finished becoming. The danger begins in successful
+assistance, not in obviously bad AI.
 
 Start with:
 
-1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional trilogy shape;
-2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map;
-3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept;
-4. `characters/SMOKING-MAN.md` — current provisional counter-arc / family / 2001 hinge;
-5. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — design history and continuous-story fallback;
-6. `CANON.md` — protected decisions and current provisional framing;
-7. `PROJECT.md` — current project vision;
-8. `WORKFLOW.md` — collaboration and revision method.
+1. `planning/STATUS.md` — live current-state snapshot and authority order;
+2. `planning/BOOK-I-CONTRACT-2026-08-22.md` — current provisional Book I
+   standalone contract;
+3. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader
+   promise / payoff instrument;
+4. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II
+   standalone contract;
+5. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for
+   high-blast-radius commitments;
+6. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader
+   knowledge / reveal instrument;
+7. the current authority files named by `planning/STATUS.md`.
 
 ## Working rules
 
@@ -33,8 +50,14 @@ Start with:
 ## Current open structural questions
 
 - Does the re-promoted trilogy remain stronger than the continuous-story fallback once prose is tested?
-- Can the now-narrowed Book II governance campaign become a complete mystery/thriller once its exact standard/deadline, personal harm and stopping mechanism are chosen?
-- Does Book III earn a concrete external threshold rather than becoming a philosophical coda?
+- Does Book I V3 work as a standalone novel of belonging, leverage, Recall and
+  Amsterdam, rather than as an elegant setup for later answers?
+- Can the Book II middle earn the current opening and closing destination through
+  physical/procedural propulsion rather than conceptual explanation?
+- What exact standard/deadline, personal harm and stopping mechanism make the Book
+  II campaign concrete?
+- Does Book III's public forecast shock and Convergence response landscape become
+  a lived political novel rather than a philosophical coda?
 - Do the restored opening lines survive the new Book I opening and later ego-death rereading?
 - What conflicts make Pieter's early/middle life dramatically compelling before mature AI?
 - Which relationships carry independent lives and later disagreements?
