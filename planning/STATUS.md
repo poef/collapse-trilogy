@@ -1,28 +1,33 @@
 # Status
 
-Last updated: 2026-08-21
+Last updated: 2026-08-22
 
 ## Current phase
 
-**Final provisional trilogy planning checkpoint before the new Book I prose pass.**
+**Cross-book chapter and character-pressure test after the first complete Book I V3
+draft and the generational Book III correction.**
 
 The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
 ## Authority order
 
-1. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-2. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current 44-chapter Book I map
-3. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-4. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-5. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-6. `CANON.md`
-7. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-8. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-9. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-10. `themes/THEMES.md`
-11. `themes/PREMATURE-CRYSTALLIZATION.md`
-12. `PROJECT.md`
-13. `WORKFLOW.md`
+1. `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md` — current chapter-level cross-book synthesis and pressure audit
+2. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
+3. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+4. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+5. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+6. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+7. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+8. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+9. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+10. `CANON.md`
+11. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+12. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+13. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+14. `themes/THEMES.md`
+15. `themes/PREMATURE-CRYSTALLIZATION.md`
+16. `PROJECT.md`
+17. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -30,13 +35,20 @@ Where older planning files conflict with these, treat them as historical quarry 
 
 - **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
 - **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
-- **Book III:** weeks/months-long existential/political thriller with cosmic-horror
+- **Book III:** decade-plus existential/political thriller with cosmic-horror
   pressure. Temporary episodes in which humanity behaves as one organism approach
-  persistent continuity. The future attractor / emergent humanity is the antagonist;
-  no human or institution secretly drives it. Samira and the Smoking Man's daughter
-  are the strongest current lead pair. They begin by trying to prevent emergence and
-  end by trying to preserve plurality inside it. Pieter and the Smoking Man become
-  secondary late allies who relinquish authority rather than solve the future.
+  persistent continuity while successive attempts to prevent convergence close
+  morally available options. The future attractor / emergent humanity is the
+  antagonist; no human or institution secretly drives it. The strongest current
+  handoff is that Book II exposes JASON's human network, then Book III begins from
+  the public shock of partial JANUS/forecasting access: everyone knows enough to
+  be afraid, not enough to agree what fear requires, and their reactions become
+  part of the process forecast. Samira and the Smoking Man's daughter remain the
+  strongest lead pair, joined by a required Recall-native viewpoint for whom
+  disabling Recall would remove an acquired cognitive faculty. They begin by
+  trying to prevent emergence and end by trying to preserve plurality inside it.
+  Pieter and the Smoking Man become secondary late allies who relinquish authority
+  rather than solve the future.
 
 ## Current opening / ending
 
@@ -75,13 +87,26 @@ These remain quarry where useful.
 
 ## Manuscript status
 
-The existing Book I manuscript and drafted scenes remain **sacrificial quarry**. Do not patch them linearly into the new outline. Recover prose only after the character chronology clarifies which scenes still belong.
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` and
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` remain frozen comparison copies.
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is the active, complete working Book I
+draft. This planning pass does not authorize silent prose revision.
 
 ## Immediate next work when resumed
 
-Begin the Book I prose rewrite from `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
+Use `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md` to develop the people and concrete
+operations that the later books still lack. The immediate character work is the
+daughter, Moth and the Recall-native lead. The immediate plot work is Book II's
+governance decision/control surfaces and Book III's first life-saving coordination
+event plus final plurality operation.
 
-The Book II conflict is now defined far enough to plant purposeful Book I consequences; see `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Do **not** further solve its exact standard/protocol, personal harm, or Book III's threshold merely to make planning complete. Let Book I prose test the map and constrain those later inventions.
+The Book I V3 prose remains the active manuscript when prose revision resumes. Do
+not add later-book explanations to it merely because the cross-book map is clearer.
+
+The Book II conflict is defined far enough to remain consistent with Book I; see
+`planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Its exact standard/protocol,
+personal harm and climax operation are now explicit later-book blockers. Solve them
+through character and scene tests, not merely to make the outline look complete.
 
 Priority craft risks:
 

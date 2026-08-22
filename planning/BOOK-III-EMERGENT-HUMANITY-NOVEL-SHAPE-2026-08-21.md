@@ -6,13 +6,19 @@ This note gives Book III a novel engine rather than only a philosophical questio
 and an ending. Exact crisis, locations, threshold mechanics and chapter structure
 remain open.
 
+The consolidated chapter-level test is now
+`planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md`. It supersedes this note's original
+weeks/months assumption with a roughly decade-plus generational campaign while
+preserving the emergence progression and ending below.
+
 ## One-sentence construction
 
 Humanity begins intermittently acting as a single organism through Recall-mediated
-and ordinary coordination; Samira and the Smoking Man's daughter race to change
-what can remain plural inside it before those temporary episodes acquire persistent
-memory, while Pieter and the Smoking Man gradually become secondary allies and
-relinquish the different forms of authority they once tried to preserve.
+and ordinary coordination; Samira, the Smoking Man's daughter and a Recall-native
+ally race to change what can remain plural inside it before those temporary episodes
+acquire persistent memory, while Pieter and the Smoking Man gradually become
+secondary allies and relinquish the different forms of authority they once tried
+to preserve.
 
 ## Reader contract
 
@@ -34,9 +40,12 @@ difference rather than replacing everyone with uniform speech or behaviour.
 
 ## Primary dramatic ownership
 
-Book III belongs primarily to **Samira and the Smoking Man's daughter**. Their exact
-Book II route into this partnership remains to be earned, and the daughter's name
-and independent life still need invention.
+Book III belongs primarily to **Samira, the Smoking Man's daughter and a
+Recall-native lead**. Samira and the daughter remain the strongest current pair,
+but the generational insight cannot remain an argument made only by people who
+remember life before Recall. Their exact Book II route into partnership remains to
+be earned, the daughter's name and independent life still need invention, and the
+Recall-native person does not yet exist.
 
 - Samira experiences the emerging coordination from within. Recall materially
   enlarges her memory, continuity, relationships and capacity to act. She opposes
@@ -44,6 +53,9 @@ and independent life still need invention.
 - The daughter initially encounters the pattern from outside through provenance,
   inherited JASON knowledge and security habits that leave her less completely
   mediated. She sees coherence that no participant can see from within.
+- The Recall-native lead grew up with mediated continuity as part of memory,
+  relationships and ordinary competence. For this person, disabling Recall is not
+  a return to baseline but the imposed removal of an acquired cognitive faculty.
 - A small number of ordinary viewpoints may embody the benefits and costs. Do not
   make every scene another expert interpretation.
 
@@ -51,6 +63,29 @@ Pieter and the Smoking Man are important but do not own the novel. They should
 initially appear as inherited complications, compromised experts and sources of
 dangerous capability. Their late alignment must not become a reveal that they were
 secretly directing events all along.
+
+## Timescale and generational correction
+
+The strongest current shape now spans roughly **ten to fifteen years**, with twenty
+years still available if character ages and the final scene can bear it. The earlier
+weeks/months clock was too narrow for the novel's most recognizable claim:
+
+> Humanity already changes when each generation grows up inside technologies the
+> previous generation acquired later. Recall makes that ordinary process extreme.
+
+Early in Book III, bounded Recall shutdown, memory expiry and partition remain
+available interventions. As time passes, more adults have formed identity,
+continuity, work and intimacy inside Recall. Full shutdown becomes analogous to
+disabling part of everyone's brain. It may still alter convergence, but it is no
+longer a morally clean restoration of unmediated humanity.
+
+The longer novel therefore uses **closing options** as its clock. Each intervention
+changes the world, imposes a human consequence and removes one plausible reset.
+Coordination episodes still increase in duration and retained context, but they do
+so across settlements and generations rather than over one compressed emergency.
+
+Time jumps should follow achieved local equilibria. Do not jump away from an active
+cliffhanger or summarize the personal cost that makes the next period different.
 
 ## Inciting event: the first act
 
@@ -93,10 +128,12 @@ backstage design terms, not required labels in prose.
    the coordination no longer stops.
 
 The first episodes last minutes and occur under extreme pressure. Later episodes
-last hours, begin earlier and retain more from previous events. A forthcoming
-crisis, infrastructure transition or federation event is expected to provide
+last hours, begin earlier and retain more from previous events. Over years, the
+interval between exceptional coordination and ordinary social operation narrows.
+A later crisis, infrastructure transition or federation event may finally provide
 enough density for persistent continuity. The prediction remains a model rather
-than prophecy, but it supplies the novel's clock.
+than prophecy and supplies one measurable ratchet inside the larger closing-options
+clock.
 
 ## The inside / outside pair
 
@@ -137,10 +174,17 @@ The group conducts real operations rather than a tour of hypotheses:
 - preserve opaque and contradictory claims;
 - stop or blind selected forecasts;
 - test rival coordination structures;
+- introduce a serious Babel-like multiplication of languages, standards, models or
+  authorities;
 - permit a community or region to withdraw.
 
 Every intervention genuinely changes local history. None is fake. Each also carries
 a named human cost or benefit.
+
+The Babel intervention should work for a meaningful period. It can create genuinely
+different institutions and reachable futures before technology plus humanity routes
+around it. Bridges reform because translation, care, family, work and trade cross
+the imposed boundaries, not because a hidden actor defeats the experiment.
 
 ### III. The outside
 
@@ -156,6 +200,10 @@ This is the midpoint scale change:
 
 > Recall accelerated the emergence. It did not create humanity's capacity to act
 > through distributed memory and coordination.
+
+It also changes the meaning of Recall removal. A community may choose less mediated
+life; it cannot establish an innocent universal baseline to which a Recall-native
+generation can simply be returned.
 
 The community remains useful later as the place where Pieter can choose to live
 outside Recall. Its collective exit need not remain complete for an individual
@@ -201,6 +249,12 @@ They race to preserve capacities rather than install a moral theorem:
 - local arrangements that remain meaningfully different;
 - usable non-mediated routes;
 - the practical ability to leave.
+
+The phrase **premature ontological collapse** should appear somewhere in this
+movement as a contested name for the central danger: a useful interpretation gains
+enough authority that reality reorganizes around it before alternatives have had
+time to remain reachable. Use it once or sparingly. Let another character resist the
+phrase or its implications so it does not become the novel decoding its own title.
 
 This is not a technical constitution that solves politics forever. The climax must
 make these capacities concrete under crisis pressure, and exact mechanism remains
@@ -316,6 +370,7 @@ After the threshold:
    and humanly usable.
 7. The daughter's name, independent life, relationship to her father and route from
    Book II into co-leadership with Samira.
-8. The ordinary people through whom readers care about both the emerging humanity
+8. The Recall-native lead's identity, ordinary life, relationships and concrete
+   experience of Recall as cognition rather than optional infrastructure.
+9. The ordinary people through whom readers care about both the emerging humanity
    and the freedom it threatens.
-

@@ -2,6 +2,104 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-22 — Book II exposes JASON; Book III begins from public forecast shock
+
+**Status:** STRONG PROVISIONAL BOOK II / III HANDOFF DIRECTION
+
+**Decision:** Aim Book II's climax at making JASON's human network visible, not only
+the existence of a hidden actor or one capture faction. The capture campaign still
+fails in a concrete way: its attempt to convert Amsterdam into precedent for durable
+emergency escalation/control surfaces is blocked or suspended. But the larger
+revelation names living members, dead predecessors, families, institutional
+descendants, consultancies, foundations, standards bodies, boards and decades of
+interventions. JASON loses the invisibility that made it operational.
+
+Keep JANUS/forecasting machinery mostly withheld through Book II. At the end,
+after exposure, the disgraced Smoking Man contacts Pieter because the exposure has
+destroyed or disqualified the preparatory apparatus before the world understands
+what it was preparing for. He gives Pieter enough partial forecasting context to
+show that JASON was guilty but not the cause: JANUS repeatedly fails in particulars
+while finding the same large-scale convergence pattern across incompatible futures.
+
+Book III then begins from public access to enough of the forecasting archive to
+create global epistemic crisis. The world knows enough to be afraid, not enough to
+agree what fear requires. Public reaction to the forecasts becomes part of the
+system being forecast. Moth, Samira and Pieter become public personas against their
+will: the archivist who exposed JASON, the sister who made the world ask what
+standing means, and the founder whose system made both exposure and convergence
+possible.
+
+Book III must preserve a serious response landscape rather than treating
+convergence as simple destiny. Some people and communities leave Recall-like
+mediation partly or entirely behind; this should matter locally and humanly without
+becoming a scalable civilizational answer. Others embrace deeper integration for
+good reasons. The danger is not that convergence is merely evil, but that
+sleepwalking toward it may select the worst version: one dominant self-description,
+one privileged semantic layer, permanent emergency reflexes and formal exit without
+meaningful outside.
+
+**Reason:** This gives Book II a real thriller resolution with consequences while
+leaving the larger trilogy problem intact. The conspiracy can be solved without
+solving convergence. Public forecast access gives Book III social fire, because the
+future is no longer hidden machinery but a contested interpretation inside which
+governments, activists, institutions, families and ordinary users act.
+
+**Consequences:** Book II should focus on review pressure, admissibility, standing,
+dead-authority patterns, JASON visibility and the concrete governance package under
+contest, not on explaining all forecasting machinery. Book III should not become
+"stop the prophecy"; JANUS is not prophetically precise but structurally
+frightening. Its forecasts are caveated, probabilistic and often wrong in details,
+while public simplification may turn them into slogans. Anti-convergence actors
+must not default to villains, and pro-convergence beneficiaries must not default to
+naive dupes. Samira, Moth and the daughter must remain central to JASON's exposure;
+the ending must not hand the story back to Pieter and the Smoking Man as saviors.
+
+See `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md`.
+
+### 2026-08-21 — Book III becomes a generational campaign and Recall shutdown stops being a clean option
+
+**Status:** STRONGEST CURRENT BOOK III TIMESCALE AND PRESSURE TEST; PROVISIONAL
+
+**Decision:** Extend Book III across roughly ten to fifteen years, with a longer span
+available only if character ages and the final scene can bear it. Add a major
+Recall-native viewpoint. Early Recall expiry, partition and shutdown may remain
+possible interventions, but as people grow up with Recall inside memory, identity,
+relationships and ordinary competence, full shutdown becomes analogous to imposed
+cognitive injury rather than a return to baseline. Use closing moral options and
+increasing continuity between organism-like coordination episodes as the novel's
+clock.
+
+**Reason:** Recall enlarges a recognizable human process: each generation develops
+inside a technological environment the previous generation encountered later.
+Showing attempted corrections across time makes convergence historical and lived,
+not merely a short systems emergency, and prevents older characters from treating
+their remembered pre-Recall humanity as neutral.
+
+**Consequences:** Book III should include multiple interventions that genuinely work
+for a time, including a Babel-like multiplication of standards, languages, models
+or authorities. Technology plus humanity later routes around the division because
+people rebuild useful connections. Samira and the Smoking Man's daughter remain the
+strongest lead pair, but the Recall-native character is required to make the
+generational cost embodied. Re-test Pieter, Smoking Man and Koen's ages before
+fixing the end year. See `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md`.
+
+### 2026-08-21 — Use “premature ontological collapse” as a contested Book III term
+
+**Status:** STRONG CURRENT LANGUAGE DECISION; PLACEMENT OPEN
+
+**Decision:** Use the phrase **premature ontological collapse** somewhere in Book III
+for the danger that a useful interpretation gains enough authority to reorganize
+reality before alternatives have had time to remain reachable. Use it once or
+sparingly, in contested human context rather than as authoritative narration.
+
+**Reason:** The phrase connects the civilizational plot to the trilogy title and can
+name a present danger without requiring the novel to announce one correct ontology.
+
+**Consequences:** Let another character resist the term, its pretension or the action
+someone wants it to justify. Preserve the distinction already recorded in
+`themes/PREMATURE-CRYSTALLIZATION.md`: semantic collapse stabilizes meaning;
+ontological collapse embeds that meaning causally in the world.
+
 ### 2026-08-21 — Book III's current novel engine is emergent humanity under a deadline
 
 **Status:** STRONGEST CURRENT BOOK III SHAPE; PROVISIONAL UNTIL TESTED

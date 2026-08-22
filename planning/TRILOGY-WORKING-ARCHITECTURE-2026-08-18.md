@@ -2,6 +2,9 @@
 
 **Status: CURRENT PROVISIONAL DIRECTION — NOT CANON**
 
+The current chapter-level synthesis and pressure audit is
+`planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md`.
+
 The continuous-story reset remains valuable design history, but the latest Book I test feedback and character/plot work have produced a credible reason to test a trilogy again. The three volumes are not simply chronological thirds; each has a distinct reader contract and advances Pieter Vos's continuous character arc.
 
 The continuous version remains the fallback if Book III cannot earn a concrete novel-sized external plot.
@@ -187,7 +190,9 @@ The strongest current novel-shaped version is now recorded in
 emergent humanity / the future attractor to the antagonistic pressure, gives the
 novel a clock through temporary coordination episodes approaching persistent
 continuity, and makes Samira plus the Smoking Man's daughter the strongest current
-lead pair. Pieter and the Smoking Man remain consequential but secondary.
+lead pair. The chapter-board pass adds a required Recall-native lead and extends the
+story across roughly ten to fifteen years. Pieter and the Smoking Man remain
+consequential but secondary.
 
 **Core question:**
 
@@ -195,13 +200,17 @@ lead pair. Pieter and the Smoking Man remain consequential but secondary.
 
 ### Timescale
 
-Weeks or months. Book II must already show convergence advancing in the background. Book III begins near a concrete threshold, not at the start of the trend.
+Roughly ten to fifteen years is now the strongest current test, with twenty years
+available only if the inherited cast's ages and final scene can bear it. Book II
+must already show convergence advancing in the background. Book III begins when
+organism-like coordination first becomes demonstrable, then follows attempted
+corrections long enough for a Recall-native generation to make shutdown morally
+different from returning to an earlier baseline.
 
-The shrinking timescale can itself be meaningful:
-
-- Book I spans most of a life;
-- Book II spans roughly one or two years while investigating decades;
-- Book III spans weeks/months because highly connected choices propagate quickly.
+Book III's clock is **closing options** rather than one short countdown. Each
+intervention changes lives, changes the system and makes one possible reset
+unavailable. Temporary coordination episodes still lengthen and retain more context
+until a final transition into persistent continuity.
 
 ### External plot requirement
 
@@ -234,6 +243,9 @@ Interventions should genuinely change local trajectories but repeatedly fail to 
 - independent systems reconnect because interoperability is useful;
 - stopped standards reappear through equivalent routes;
 - deliberately different regions gain some freedoms and incur real costs;
+- a Babel-like intervention creates genuine plural systems before people and
+  technology rebuild translation because connection is useful;
+- removing Recall becomes cognitively destructive for people who grew up inside it;
 - weakening coordination makes a later crisis visibly worse;
 - opposition itself becomes information inside the adaptive ecology.
 
@@ -396,5 +408,7 @@ Before later-book prose, the remaining inventions are:
 4. **The exact technical, legal and social mechanics by which Pieter can remove his
    Recall model without erasing records owned by others, plus the recurring personal
    benefits that make this loss felt rather than explained.**
+5. **The Recall-native lead and the human continuity that makes full Recall shutdown
+   analogous to imposed cognitive injury rather than optional disconnection.**
 
 Do not invent these merely to make the outline look complete. Book I prose can now begin without them.
