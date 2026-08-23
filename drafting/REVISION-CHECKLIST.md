@@ -117,6 +117,63 @@ shape. Do not use it to interrupt current Book I/II/III structural discovery.
 - If a line could be reassigned to another character without changing its pressure,
   revise the character pressure before invoking mediation.
 
+## Book II character voice / dialogue pass
+
+**Timing:** run this at the end of the provisional Book II draft, before treating
+the volume as structurally tested. This is earlier and narrower than the full
+cross-trilogy mediated-dialogue pass.
+
+Current warning case: Anouk is beginning to sound too much like Pieter. This may
+also be happening across the Book II cast. Do not over-defend the overlap with
+Recall, institutional language, shared semantic context or the later possibility
+that Pieter shaped the artifact. Those mechanisms may explain some convergence,
+but they cannot excuse under-differentiated dialogue.
+
+- Remove dialogue tags temporarily in Anouk/Pieter/Moth/Samira/Mauds-table scenes.
+  Can speakers still be identified by attention, pressure, humour, timing,
+  evasions and what they refuse?
+- For Anouk, increase specificity around trained mediation, inherited politeness,
+  family-adjacent dread, professional restraint, social care and moments where
+  bluntness costs her.
+- For Pieter, preserve older restraint, systems guilt, technical compression and
+  the impulse to separate mechanism from authority.
+- For Moth, preserve sequence-thinking, ugly-number directness, suspicion of neat
+  closure and the difference between preserving something and believing it.
+- For Samira, preserve grief-specific authority, domestic attention, reluctance to
+  let language become clean, and the bodily cost of public meaning.
+- Check whether quotable compressed exchanges are clustering across characters.
+  Keep the best lines, but revise surrounding dialogue so not everyone reaches
+  insight by the same rhetorical route.
+- Mark which similarities are intentional world/narrator effects, and revise the
+  rest as craft failures rather than explanations waiting to be revealed.
+
+## Book I next-pass continuity seeds
+
+**Timing:** run during the next deliberate Book I editorial pass, not during the
+current Book II drafting flow.
+
+- Seed Pieter's prior awareness of **JASON** without revealing it as a named
+  conspiracy map. Treat JASON as a boring meeting culture / seminar series rather
+  than a clean organization: **Joint Advisory Seminar on Operational Necessity**.
+  The useful real-world precedent is Bilderberg as popularly mythologized: a
+  private elite meeting that conspiracy-minded people can point to as "proof,"
+  while attendees can honestly say it is only a meeting.
+- The Book I seed should let Pieter later write `JASON` by reflex in Book II
+  because the name has become attached in his mind to private rooms, serious
+  people, continuity anxiety and decisions that arrive already half-set.
+- Preserve the Book I contract: JASON remains pressure/fingerprint, not Book I's
+  plot. Do not give the reader a membership list, forecast motive, JASON history
+  or full network.
+- Tie this to Book I's existing JANUS material if possible. Pieter has already
+  learned that names can begin as jokes, fronts, ghosts or misdirections and later
+  become operationally real. JASON should feel like a different, more respectable
+  version of that lesson.
+- A possible small beat: in a late Recall-governance/provenance context, someone
+  Pieter trusts says a decision "smells like JASON." Pieter asks. The answer is
+  unsatisfying: "A seminar." / "Old continuity people." / "Not an organization,
+  if you ask them." He half-dismisses it because he remembers JANUS mythology, but
+  the name remains.
+
 ## Mystery pass
 
 - What does the reader know?

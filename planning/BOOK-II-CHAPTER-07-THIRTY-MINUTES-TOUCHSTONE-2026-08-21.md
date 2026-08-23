@@ -102,7 +102,7 @@ Moth rejected all three.
 
 The room displayed the external review path.
 
-No images. No memory. No message content. No name for the dead boy. No name for his
+No images. No memory. No message content. No name for the dead man. No name for his
 sister except where Samira had permitted the test.
 
 Good.
@@ -207,7 +207,7 @@ Reasonable.
 
 That was the whole problem.
 
-No one had written: ignore boys in service corridors.
+No one had written: ignore a man in a service corridor.
 
 No one had written: let contradictory human claims remain below action if the
 surrounding model is smooth enough.

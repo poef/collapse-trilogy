@@ -25,6 +25,7 @@ fairness instrument, not a clue sheet.
 | Two-line confession | emotionally credible guilt by Amsterdam | final publication / final rereading | do not number the endings in narration |
 | Opening hidden intervention | proves another line of agency exists | NAT reveal and JASON playbook in Book II | do not clue the technical object as a solvable puzzle |
 | "Leverage afterward" | echoes through Pieter's temptations and the Smoking Man's post-9/11 fear | JASON's banal infrastructure method | keep it human, not sloganized |
+| JASON as seminar name | gives Pieter fair prior awareness of the word without revealing the network | Book II Maud's Table / later JASON visibility | use boring acronym **Joint Advisory Seminar on Operational Necessity**; meeting culture, not organization |
 | Berlin | gives Pieter his first experience of fixed reality dissolving | late-scale convergence / reachable futures | do not flatten into allegory |
 | Underworld / Wizard | gives Pieter social legibility inside rules | financial-wizard persona | keep the first use playful and local |
 | Boundary invention | shows a legitimate designed fix | later boundary/control surfaces | let the fix be genuinely useful before dangerous |

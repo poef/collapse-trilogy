@@ -55,6 +55,9 @@ Book I may show:
 - one or two faint consequential traces in the company/infrastructure corridor;
 - one ordinary Pieter / Elias collision before either man understands its future
   meaning;
+- a small late seed that Pieter has heard **JASON** as a boring private seminar /
+  meeting-culture name, **Joint Advisory Seminar on Operational Necessity**, without
+  understanding it as a conspiracy;
 - late JASON attention to Recall's topology;
 - an Amsterdam trace that proves deliberate interference without making JASON the
   sole cause.
@@ -62,6 +65,8 @@ Book I may show:
 Book I should not show:
 
 - JASON as a named map;
+- JASON as a formal organization with a membership list, command structure or
+  clean faction labels;
 - JANUS or the full forecasting machinery;
 - clean faction labels;
 - NAT as a technical clue the reader is meant to solve;
@@ -104,7 +109,8 @@ These can remain unresolved without making Book I feel incomplete:
 - what the opening hidden intervention specifically concerned;
 - whether "the third time" is literal history, ego-collapse, guilt, performance or
   several of these;
-- JASON's name, full history, network and motive;
+- what JASON really is beyond the faint seminar / meeting-culture name: its full
+  history, network, motive and operational significance;
 - the exact mechanics of the Amsterdam authorization anomaly;
 - whether Pieter's architecture should be judged as necessary, reckless or both;
 - whether the hidden intervention prevented greater harm;

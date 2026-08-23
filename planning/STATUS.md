@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-22
+Last updated: 2026-08-23
 
 ## Current phase
 
@@ -15,25 +15,29 @@ The 10 August continuous-story reset remains essential design history and fallba
 2. `planning/BOOK-I-CONTRACT-2026-08-22.md` — current provisional Book I standalone contract
 3. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader promise / payoff instrument
 4. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
-5. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
-6. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
-7. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
-8. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved provisional Book II closing destination test
-9. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-10. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-11. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-12. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-13. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-14. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-15. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-16. `CANON.md`
-17. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-18. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-19. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-20. `themes/THEMES.md`
-21. `themes/PREMATURE-CRYSTALLIZATION.md`
-22. `PROJECT.md`
-23. `WORKFLOW.md`
+5. `planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` — current provisional Book II sequence from the drafted midpoint onward
+6. `planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md` — Samira/family back-half emotional arc and Book III public-persona setup
+7. `planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md` — Book II public-distribution adjustment: answerability, attention and Samira's unwilling return
+8. `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md` — JASON-side confrontation / Elias-Anouk containment choice
+9. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
+10. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
+11. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
+12. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved provisional Book II closing destination test
+13. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+14. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+15. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+16. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+17. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+18. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+19. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+20. `CANON.md`
+21. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+22. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+23. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+24. `themes/THEMES.md`
+25. `themes/PREMATURE-CRYSTALLIZATION.md`
+26. `PROJECT.md`
+27. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -107,7 +111,10 @@ These remain quarry where useful.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` and
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` remain frozen comparison copies.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is the active, complete working Book I
-draft. This planning pass does not authorize silent prose revision.
+draft. `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` is now the active Book II
+readable working manuscript after the 23 August abstraction-load / anti-essay pass;
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V1.md` remains preserved as the pre-pass
+reference copy. This planning pass does not authorize silent prose revision.
 
 ## Immediate next work when resumed
 
@@ -121,11 +128,93 @@ character; in the next deliberate Book I pass, rename the adult Recall-developme
 / municipal-design character currently called **Mila de Bruin**. Current candidate:
 **Iris de Bruin**.
 
+Book I next-pass seed: establish Pieter's prior awareness of **JASON** as a boring
+private seminar / meeting-culture acronym, **Joint Advisory Seminar on Operational
+Necessity**, not as a conspiracy map. This should make his Book II reflexive use of
+the name fair while preserving Book I's contract that JASON remains pressure rather
+than plot.
+
 For Book II, use the Book II contract and reveal ledger to develop the missing
-middle without letting the closing destination overdetermine the path. The
-immediate Book II work is concrete procedural/physical propulsion after Maud's
-table: Anouk's consequential breach; who certifies emergency continuity relay
-states; and the personal harm that makes Elias's careful language cost someone.
+middle without letting the closing destination overdetermine the path. Use
+`planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` as the current sequencing
+instrument after chapter 16; the Book II portion of the older trilogy chapter
+board is now quarry where it conflicts. Chapters
+15 (`Until Nine`) and 16 (`Name One`) now provisionally test the 09:00 operation:
+the group forces a named-human challenge into the room; Anouk independently makes
+an inherited assurance reference visible; Samira and Sanne show what the language
+does to people; the relay survives while its certification annex is deferred.
+Chapters 17-25 now provisionally test the immediate post-midpoint movement:
+Samira, Mila and Noor get a household decompression chapter; Moth's review clears
+as absorption rather than vindication; Anouk's Utrecht work shows contaminated
+standing without broad public scandal; Pieter finds old `standing availability`
+language and the returning `continuity settlement`; Moth, Pieter and Anouk begin
+to align around fulcrums without becoming a frictionless team; Rafiq Benali
+appears as one ordinary person among many who maintains durable emergency
+delegation while stating what his yes is not; Mila, Amara, Tijn and Lio get a
+roof chapter where Samira's public visibility affects friendship, parent settings
+and school care without turning the children into investigators; Anouk returns to
+her Utrecht office in `The Names Came First`, where colleagues become careful
+around her, repair guidance appears in fragments, and Marc Dufour becomes
+frightening because he was part of childhood before he was part of a standards
+chain; Moth and Anouk meet in `Arrival Order`, where preserving fragments as
+sequence immediately triggers source-contamination context and Moth's restored
+reliability is amended with an independent-corroboration warning; Pieter receives
+the shape without names in `Without Names`, calls Maren Holt, and learns the next
+method: grammar first, names later, independent repetition across unrelated public
+needs, and a validator outside Pieter / Amsterdam / Anouk / Moth contamination;
+Ruth Damhuis tests that route in `Not One of Yours` from her own pre-contact
+public-interest holdings, but the result is still only a bounded possible note
+caught between misfiling and controversy contamination.
+The next Book II work is paused while the new chapters are being read. When
+resuming, do not rush from the midpoint win to `The Road`. The remainder needs a
+pressure corridor of several chapters where JASON-linked people and institutions
+fight through absorption, access friction, reputation, containment and ordinary
+life consequences rather than obvious villain escalation. Mila and her friends
+have one lived Recall-native chapter in place; another appearance may still be
+useful before Book III, but only if it arises from ordinary life or Samira's
+public-cost arc, not because the children become useful to the investigation. The
+next prose choice should likely move into the JASON-side Elias/Anouk containment
+confrontation now that the independent validator route threatens public
+answerability; do not turn that scene into a villain-room explanation. Pieter has recognized the authorization
+echo without receiving ownership. Moth's first dirty-fight wound has begun through
+the reliability amendment; Pieter's old-friend non-support can still wait until the
+dirty fight needs a visible wound.
+Do not force another full case chapter merely to prove the argument; let
+consent-outliving-context and slow-authority pressure arrive through compressed
+comparison unless the prose demands more.
+The second-half objective is now provisionally a relay-adjacent continuity
+settlement / legitimacy repair process: publicly accountable governance after the
+certification-annex scandal, but potentially a way to launder old inherited
+fulcrums into cleaner authority. Do not introduce it as one single named thing too
+early. Let it emerge in parts: repair language, advisory packets, public trust
+measures, continuity legitimacy tools and institutional reassurance after the
+relay fight. Show this fight mainly through impact on lives, access, reputation,
+trust and public meaning.
+The public-distribution mechanism now distinguishes answerability from attention.
+Moth, Anouk and Pieter can make the JASON sequence defensible enough for trusted
+human / Recall-adjacent answer layers to treat it as supported rather than rumor,
+but that does not mean ordinary people will ask. The future world remains humans
+first, AI second: attention still moves through grief, recognition, status, shame,
+curiosity and public faces. JASON-linked actors fight harder when private knowledge
+threatens to become credible public sequence, not merely because a small group has
+understood something. See
+`planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md`.
+Samira's own back-half arc is now provisionally bounded testimony. Because she is
+an early Recall user with unusually rich ordinary Tariq memories, she may choose
+to release a small bounded set under strict limits, not to make Tariq useful but
+to make him harder to simplify. Keep this structurally separate from the
+conspiracy proof chain: Moth, Pieter and Anouk must not need Tariq's memories to
+uncover JASON or win the operation. The release, if it happens in Book II prose,
+should likely bloom late or in the aftermath, when it can complicate public
+meaning without becoming a clue. It briefly makes Tariq, Samira, Noor and Mila
+almost celebrities and teaches the trilogy's authorial-blessing problem: the
+world wants the source to remain available to explain what an act means. It may
+also make people ask better questions, but as consequence rather than motive:
+Samira is not recruited; she is cornered by public meaning and recognizes that
+silence now also shapes Tariq. See
+`planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md`.
+Do not supply one counterexample or make hidden actors publicly defend the burned
+route merely to explain the book's argument.
 Chapter 12 has provisionally converted the prior challenger into Dries van Houten,
 a protected person whose withdrawal was made clean through support/successor
 authority rather than forgery. Chapter 13 has provisionally established Sanne
@@ -145,11 +234,17 @@ texture, and the final plurality operation.
 
 The Book I V3 prose remains the active manuscript when prose revision resumes. Do
 not add later-book explanations to it merely because the cross-book map is clearer.
-After the provisional trilogy has a complete working shape, run a dedicated
-mediated-dialogue / narrator-reliability pass across the books: Book I as shaped
-Pieter reconstruction, Book II as explicit Recall/provenance pressure, and the
-final book-frame as recontextualization. This is not an excuse for weak or
-interchangeable dialogue.
+At the end of the provisional Book II draft, run a dedicated Book II character
+voice / dialogue pass before treating the volume as structurally tested. Current
+warning case: Anouk is beginning to sound too much like Pieter, and this may be
+happening more broadly across the cast. Do not over-defend the overlap with
+Recall, institutional language, shared semantic context or the later possibility
+that Pieter shaped the artifact; those mechanisms cannot excuse
+under-differentiated dialogue. After the provisional trilogy has a complete
+working shape, run the broader mediated-dialogue / narrator-reliability pass
+across the books: Book I as shaped Pieter reconstruction, Book II as explicit
+Recall/provenance pressure, and the final book-frame as recontextualization. This
+is not an excuse for weak or interchangeable dialogue.
 
 The Book II conflict is defined far enough to remain consistent with Book I; see
 `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Its exact standard/protocol,
