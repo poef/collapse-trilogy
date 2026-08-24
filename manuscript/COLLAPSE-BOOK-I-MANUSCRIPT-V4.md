@@ -4609,25 +4609,15 @@ We agreed on payments. Hosting and rent first. Sander’s transport. Enough for 
 
 The next morning, Bram and I called overdue customers.
 
-He began with Veldhuis.
+Bram turned promises into dates by making the people on the other end laugh before
+they could repeat *soon*. Niels found one wrong purchase-order digit and moved an
+invoice in six minutes. I learned that the municipality's procedure could explain
+itself more slowly without becoming payment.
 
-“Yes, I understand your customer has not paid. I am not asking you to create money. I need a date five people can use.”
-
-He listened, told a story about a supplier who had once promised him *soon* for three months, then waited while the person laughed despite not wanting to.
-
-“No, not soon. Tuesday or Friday.”
-
-After the call he wrote **FRIDAY — CALL THURSDAY** beside the invoice.
-
-“They can pay half,” he said. “The whole amount was impossible, so they kept promising all of it.”
-
-My calls were shorter.
-
-The municipality explained its procedure. I explained that the procedure had exceeded its own duration. The employee repeated it more slowly. I asked which person could release the invoice. She said the system did not work through one person. We ended with more detail and no date.
-
-Niels took the next call. He asked for the purchase-order number, listened, and said, “Read it again.” One digit had been entered incorrectly. The invoice moved that afternoon.
-
-Koen found a technical contact at another customer who offered to walk a copy of our invoice to finance if we fixed a minor fault before lunch. Sander objected that the fault was covered by maintenance and should not need barter. Then he fixed it because the rent remained due.
+Koen found a technical contact at another customer who offered to walk a copy of
+our invoice to finance if we fixed a minor fault before lunch. Sander objected
+that the fault was covered by maintenance and should not need barter. Then he
+fixed it because the rent remained due.
 
 By Friday, two partial payments arrived.
 
@@ -4675,11 +4665,11 @@ Ivo opened the secure door and let me carry one end of a server toward an empty 
 
 The hosting business had grown. New racks filled rooms that had once been storage. Customers asked for redundant power, multiple upstream providers and service guarantees written by lawyers. Some needed all of it. Others needed to tell investors they had it.
 
-One customer used two old machines continuously. Traffic rose every morning, fell at night and remained modest but persistent. Their bills were paid. Their administrator called before changes and apologized after mistakes.
-
-Another installed twenty servers, announced a launch and produced almost no visible traffic. Their invoices arrived late because the next funding round had not closed. They ordered another rack before paying for the first.
-
-A third sold services mainly to other Internet companies. Those companies used its contracts to support their own growth plans, which justified more investment and more infrastructure. Money moved through the circle while users remained expected later.
+Some customers filled their machines with modest, visible use and paid on time.
+Others installed racks before the users arrived, then used those racks as evidence
+that the users were coming. A third kind sold services mainly to companies doing
+the same thing. Money moved through the circle while people remained expected
+later.
 
 I asked Ivo for traffic graphs.
 
@@ -4709,9 +4699,11 @@ We were eating chips in the loading area. Ivo did not sound offended. He sounded
 
 One of his partners offered me a chip.
 
-I continued watching the things ordinary work made visible. Deliveries arrived. Racks filled. Upstream links expanded. Customer invoices became lunch topics only when non-payment affected the host. I did not receive names or private figures.
-
-Internet use was growing rapidly. That was true. Real people used email, search, forums, news, banking, games and services that had not existed five years earlier. The market’s fiction had attached itself to something real.
+I continued watching the things ordinary work made visible. Deliveries arrived.
+Racks filled. Upstream links expanded. Customer invoices became lunch topics only
+when non-payment affected the host. I did not receive names or private figures.
+Real Internet use was growing rapidly. The market's fiction had attached itself
+to something real.
 
 The mismatch was in scale and timing. Companies bought capacity for users they did not yet have, then used the capacity as proof that those users would come. Each purchase made the next purchase easier to justify.
 
@@ -4999,7 +4991,9 @@ This happened again with variations.
 
 One client reduced a complete site to a single page saying its launch had been postponed. Another offered shares instead of payment. A third stopped paying while issuing press releases. A useful service lost funding because its investor had lost money somewhere else. Two companies merged and kept the worse website because that contract was harder to end.
 
-The Web continued. Email, search, forums and small business sites did not disappear with valuations. Traffic in the bank building rose while racks emptied. The hosting company removed machines that had once appeared to prove limitless demand. Empty units reappeared between customers whose services people used.
+The Web continued. Email, search, forums and small business sites did not
+disappear with valuations. Traffic in the bank building rose while machines that
+had once appeared to prove limitless demand were removed.
 
 Our company survived by becoming less impressive in proposals and more useful in practice. We maintained old sites, repaired other suppliers’ work and accepted jobs too small for agencies that still had receptionists. Bram stopped saying *strategic platform*. Sander built what customers would pay for and kept the rest in notes. Koen did more support because broken things produced invoices more reliably than visions. Niels learned which customers would pay late before their project managers admitted it.
 
@@ -5031,13 +5025,12 @@ Bram did not laugh. He came to my desk later, began one sentence twice and aband
 
 “I do not know yet.” He stood again. “I think that is why it keeps coming back.”
 
-By summer, daily movements in the position exceeded our monthly office costs. A bad day for telecommunications could add more than five people earned through work. A recovery could remove it before lunch.
+By summer, daily movements in the position exceeded our monthly office costs. A
+bad day for telecommunications could add more than five people earned through
+work. A recovery could remove it before lunch.
 
-I began selling in portions.
-
-I sold too early after one fall and too late after another. Once, the bank stopped quoting a price for forty minutes during a sharp move. Recorded music played while the number on the screen changed by more than the price of a car. When someone answered, the market had partly reversed. The delay happened to help me. It did not make the instrument safer.
-
-Every sale reduced the remaining exposure and made the cash harder to imagine as temporary. I moved it into several accounts because the deposit-guarantee limit had become another number I had learned to fear.
+I began selling in portions. Every sale reduced the remaining exposure and made
+the cash harder to imagine as temporary.
 
 Renske and I had postponed a holiday twice. We had also looked at one larger apartment and disagreed about whether looking meant anything. After the first large sale, I told her we could go whenever her work allowed.
 
@@ -5758,39 +5751,36 @@ The bar was the only place where Rom, Neer, barbarians and tribes still consider
 
 “We do not need to own it,” the trader said. “We need to pay too much to use it.”
 
-By breakfast, Neer had leased the bar at a price immense enough to reduce its expected profit almost to nothing.
+By breakfast, Neer had leased the bar at a price immense enough to reduce its
+expected profit almost to nothing.
 
-By noon, Neer began robbing the bar.
+By noon, Neer began robbing it.
 
-The woman with the cup ordered three beers, paid for one and carried all three away while the bartender called for guards instructed to arrive too late. The trader with the bowl removed a loaf. The trader in the hat wore a mask that concealed none of his face and used a dagger borrowed from the bartender.
+The robberies were bad even by the moral standards of the field. The woman with
+the cup ordered three beers, paid for one and carried all three away. The trader
+with the bowl removed bread. The trader in the hat wore a mask that concealed
+none of his face and used a dagger borrowed from the bartender.
 
-Jorren stood beside the Rom clerk and watched value leave the concession in every direction except the one described by the agreement.
+The bar recorded losses. Neer acquired beer, bread, coin and an increasingly
+elaborate reputation for lawlessness inside its own property.
 
-The bar recorded losses.
+The Rom clerk opened the accounts beneath Jorren's nose.
 
-Neer acquired beer, bread, coin and an increasingly elaborate reputation for lawlessness inside its own property.
+"You are stealing from yourselves."
 
-The clerk opened the accounts beneath Jorren’s nose.
+"We are being stolen from by Neer."
 
-“Theft cannot be entered as cost.”
+"You are Neer."
 
-“It is entered as loss.”
+"So are the thieves."
 
-“You are stealing from yourselves.”
+"This is deception."
 
-“We are being stolen from by Neer.”
+"No. Deception depends upon concealment. We arranged the robberies in front of
+you."
 
-“You are Neer.”
-
-“So are the thieves. Value has left the bar.”
-
-“This is deception.”
-
-“No. Deception depends upon concealment. We arranged the robberies in front of you.”
-
-The clerk carried the accounts to the Rom leader.
-
-Jorren accompanied him because the agreement required an adviser.
+The clerk carried the accounts to the Rom leader. Jorren accompanied him because
+the agreement required an adviser.
 
 The leader had spent the morning planning an attack upon a tribe that had moved its camp during the night.
 
@@ -5806,7 +5796,8 @@ The captain gave Jorren a long look and then returned to the map.
 
 Rom announced a victory before lunch.
 
-By the final evening, Neer possessed almost no profit, a great deal of money, Rom protection and a seat beside its leader.
+By the final evening, Neer possessed almost no profit, a great deal of money, Rom
+protection and a seat beside its leader.
 
 A horn sounded from beyond the tents.
 
@@ -6479,25 +6470,22 @@ Farid looked at me. “We need a ledger for which visits count as visits.”
 
 Daan was already calculating three hundred shops.
 
-The first player came back with one corner pushed inward and a footprint on the lid.
-
-The return form said **INTERMITTENT DISPLAY FAILURE**. In the margin, someone had written **MAY HAVE BEEN HIT BY DESK**.
+The first player came back with one corner pushed inward and a footprint on the
+lid. The return form said **INTERMITTENT DISPLAY FAILURE**. In the margin,
+someone had written **MAY HAVE BEEN HIT BY DESK**.
 
 Farid read the note twice.
 
-“How does a desk hit something?”
+"How does a desk hit something?"
 
-“Perhaps the desk moved first,” Lotte said.
+"Perhaps the desk moved first," Lotte said.
 
-Farid connected power. The machine started, checked its local files and resumed a cosmetics advertisement at the point after its last recorded restart.
+Farid connected power. The machine started, checked its local files and resumed a
+cosmetics advertisement at the point after its last recorded restart.
 
-The display failure did not occur.
-
-We left it running for two days. It did not occur then either.
-
-A second unit arrived with its mounting plate folded around one screw. A third had been returned because the customer wanted a quieter model, though the player contained no fans and the sound came from a fluorescent light above it.
-
-All three worked.
+The display failure did not occur. Neither did the next two reported failures.
+The machines came back bent, misdescribed and blamed for noises made by other
+equipment. All three worked.
 
 Daan visited while the bent units were stacked beside the bench. He placed a hand on the worst case.
 
@@ -6513,9 +6501,12 @@ Daan visited while the bent units were stacked beside the bench. He placed a han
 
 Farid looked at the player running beneath it. “The shape changed.”
 
-Daan had brought a smaller computer in a cardboard box. It had more memory, a larger disk and a graphics chipset whose specification included every mode we used. It cost less than half as much.
+Daan had brought a smaller computer in a cardboard box. It had more memory, a
+larger disk and a graphics chipset whose specification included every mode we
+used. It cost less than half as much. It played the test film, downloaded a
+schedule, restarted after an update and returned to playback.
 
-It played the test film, downloaded a schedule, restarted after an update and returned to playback. Its case remained cool during the demonstration. Farid opened it and found a small fan above the processor.
+Farid opened it and found a small fan above the processor.
 
 “Fans fail,” he said.
 
@@ -6539,11 +6530,12 @@ Farid called it three products.
 
 The rollout began anyway.
 
-For the first week, most machines worked.
+For the first week, most machines worked. Then failures arrived in incompatible
+forms: freezes, nightly restarts, players that stopped answering the network
+while continuing to show yesterday's correct thing.
 
-A player in Breda froze during an advertisement. Another restarted every night at 03:17. A third stopped answering the network but continued showing the correct playlist for eleven days, which made the failure invisible until the customer changed the schedule.
-
-The software had errors. We found one in the update process and another in the graphics wrapper.
+The software had errors. We found one in the update process and another in the
+graphics wrapper.
 
 Daan forwarded the release note to the customer.
 
@@ -6561,15 +6553,18 @@ Farid read the sentence aloud.
 
 “The ones that still happen.”
 
-The next failure occurred in a shop where the player had been mounted inside a cabinet built for a video recorder. The vents opened against a wooden panel. The fan ran continuously, drawing hot air over the same components.
-
-We added installation requirements. Daan objected to the word **requirements** because the shops were already built. We added monitoring where the machines allowed it and recovery where recovery could still reach the broken part.
+Another shop had mounted the player inside a cabinet built for a video recorder.
+The vents opened against a wooden panel. We added installation requirements. Daan
+objected to the word **requirements** because the shops were already built. We
+added monitoring where the machines allowed it and recovery where recovery could
+still reach the broken part.
 
 Every improvement made the system better. Every improvement also made the original argument harder to state. The replacement hardware met every named requirement. It failed in combinations the specification had not named.
 
-The customer’s project manager began each weekly call with the number of affected shops. Lotte tried to distinguish between machines that were dead and machines that were still playing but could no longer be managed. The customer counted both.
-
-Farid tried the same distinction with driver failures. The customer called those software.
+The customer's project manager began each weekly call with the number of affected
+shops. Lotte tried to distinguish between machines that were dead and machines
+that were still playing but could no longer be managed. Farid tried to separate
+software from driver failures. The customer counted all of it.
 
 Afterward Marije remained at the table, turning a pen between her fingers.
 
@@ -7551,15 +7546,16 @@ The pattern was not false.
 
 It was no longer the one in the report.
 
-Nadia’s first contract required us to retain received files and record every transformation applied to them. That seemed sufficient.
+Nadia's first contract required us to retain received files and record every
+transformation applied to them. That seemed sufficient.
 
 It was not.
 
-A later project found a sudden rise in references to battery fires. The references came from one translated safety bulletin copied into dozens of documents. We began recording source lineage.
-
-A cluster of municipalities appeared to be abandoning one flood model. The software vendor had changed the product name. We began preserving aliases and identifiers through time.
-
-An investment fund’s early warning depended on a spreadsheet whose oldest rows had been recalculated with a formula written two years later. We began storing code and formulas with the version of the data they had touched.
+The next failures arrived without drama. A translated safety bulletin multiplied
+into a false trend. A software product changed names and made municipalities look
+as if they had changed models. An old spreadsheet recalculated itself with a
+formula written two years later. We began preserving lineage, aliases, identifiers
+and code with the version of the data they had touched.
 
 The failed-query argument came last.
 
@@ -7595,11 +7591,18 @@ The organization became the Institute for Contingent Systems because Nadia said 
 
 He was right. We spent the next five years explaining it.
 
-The institute rented part of an old insurance office near Utrecht Centraal. The building had deep floors, sealed windows and a ventilation system that changed temperature according to meetings in rooms we did not occupy. Nadia chose a corner with no direct sunlight for the physical archive. The researchers chose desks near the windows and complained about glare.
+The institute rented part of an old insurance office near Utrecht Centraal. The
+building had deep floors, sealed windows and a ventilation system that changed
+temperature according to meetings in rooms we did not occupy. Nadia chose a
+corner with no direct sunlight for the physical archive. The researchers chose
+desks near the windows and complained about glare.
 
 Our projects remained mostly ordinary.
 
-A city wanted early indicators that neighbourhood heat plans were failing. A hospital consortium wanted to detect supply shortages before purchasing systems classified them as shortages. Several apparent signals disappeared when their history was restored. Others became weaker and more useful.
+A city wanted early indicators that neighbourhood heat plans were failing. A
+hospital consortium wanted to detect supply shortages before purchasing systems
+classified them as shortages. Several apparent signals disappeared when their
+history was restored. Others became weaker and more useful.
 
 Nadia had a daughter studying architecture in Rotterdam and a father who telephoned during meetings because he believed calendars were evidence that people had stopped prioritizing one another. Nadia answered when she could and left when she said she would.
 
@@ -7682,11 +7685,11 @@ The normalized version and the incident notes remained beside one another. They 
 
 By 2023, the institute had accumulated enough failed forecasts to become useful.
 
-Governments sent us scenarios after the policy decisions they were meant to inform. Companies sent predictions whose pessimistic versions had never reached senior management. Researchers sent models with confidence intervals and later described the midpoint as what they had expected all along.
-
-Nadia required the original files.
-
-Often they no longer existed.
+Governments sent us scenarios after the policy decisions they were meant to
+inform. Companies sent predictions whose pessimistic versions had never reached
+senior management. Researchers sent models with confidence intervals and later
+described the midpoint as what they had expected all along. Nadia required the
+original files. Often they no longer existed.
 
 A climate-adaptation group delivered a report predicting that a city would need cooling shelters within five years. The report had been revised seventeen times. The final version contained the prediction. The first did not.
 
@@ -7712,7 +7715,10 @@ The city later cited it as evidence that the opening had been anticipated.
 
 I read the drafts in order.
 
-The first described heat vulnerability as a future planning issue. The fifth included emergency access. The twelfth used the phrase **cooling shelter** after it appeared in city communications. The final report predicted an institution that already existed under a temporary name.
+The first draft described heat vulnerability as a future planning issue. The
+twelfth used **cooling shelter** after the phrase appeared in city communications.
+The final report predicted an institution that already existed under a temporary
+name.
 
 “Do we classify it as failed?” I asked.
 
@@ -7762,9 +7768,10 @@ Nadia objected to the title.
 
 They attended.
 
-During the discussion, a doctoral researcher asked whether a prediction should be evaluated against the world that would have existed without it.
-
-A statistician began drawing a counterfactual model. The policy analyst asked when the decision had to be made. The historian objected to a comparison population nobody could identify. For twenty minutes, they used *counterfactual* to mean three different things.
+During the discussion, a doctoral researcher asked whether a prediction should be
+evaluated against the world that would have existed without it. A statistician, a
+policy analyst and a historian spent twenty minutes using *counterfactual* to
+mean three different things.
 
 Nadia left at six because her daughter was presenting a housing project.
 
@@ -8290,13 +8297,14 @@ Leila ate without interrupting.
 
 The afternoon produced two usable runs.
 
-Henk learned that imagining the finger was less effective than attempting the movement while exhaling. The classifier began detecting the combined pattern. Leila objected to changing two variables at once. Henk said his nervous system had not read the protocol.
+Henk learned that imagining the finger was less effective than attempting the
+movement while exhaling. The classifier began detecting the combined pattern.
+Leila objected to changing two variables at once. Henk said his nervous system
+had not read the protocol.
 
-At 15:42, the cursor moved into the target square on four of six attempts.
-
-At 15:51, performance returned to chance.
-
-The researcher checked the sensors, amplifier and code. Henk said he was tired.
+For nine minutes, the system looked almost ready. Then performance returned to
+chance. The researcher checked the sensors, amplifier and code. Henk said he was
+tired.
 
 The trial ended.
 
@@ -8314,15 +8322,13 @@ Henk laughed from the chair.
 
 The board papers arrived the next day.
 
-The company had patents, equipment, trial agreements and more recorded data than its current funding could support. It also had obligations to participants who had spent years helping build classifiers that remained commercially inconvenient.
+The company had patents, equipment, trial agreements and more recorded data than
+its current funding could support. It also had obligations to participants who
+had spent years helping build classifiers that remained commercially
+inconvenient.
 
-I read every protocol amendment.
-
-One prohibited using assistive trial data to infer emotional state. Another prohibited passive collection outside a deliberate task. A third required the system to show uncertainty rather than silently select the most likely intention.
-
-The restrictions made the data less valuable to several proposed buyers.
-
-They made the company more valuable to me.
+I read every protocol amendment. The restrictions made the data less valuable to
+several proposed buyers. They made the company more valuable to me.
 
 I sent Leila a list of questions.
 
@@ -9538,49 +9544,41 @@ Then I deleted the name and replaced it with the date.
 
 ## The hotel
 
-The device first left the company in a case that could not pass through an ordinary security scanner.
+The device first left the company in a case that could not pass through an
+ordinary security scanner.
 
-I was speaking in Brussels about European technical autonomy. The programme ran through an American platform, the identity layer belonged to a consortium in Luxembourg and the coffee machines rejected two national wallets.
+I was speaking in Brussels about European technical autonomy. The programme ran
+through an American platform, the identity layer belonged to a consortium in
+Luxembourg and the coffee machines rejected two national wallets.
 
 Leila approved the trip because the device would remain off during the panel.
 
-I turned it on in the hotel room.
-
-The sensor frame was smaller. Gel was no longer needed at every contact. The processor occupied half the bedside table.
-
-I had slept four hours.
-
-The first familiar pattern arrived while I brushed my teeth.
-
-It had previously accompanied unfinished social openings. In the hotel it appeared whenever the electric toothbrush changed speed.
+I turned it on in the hotel room after sleeping four hours. The first familiar
+pattern arrived while I brushed my teeth. It had previously accompanied
+unfinished social openings. In the hotel it appeared whenever the electric
+toothbrush changed speed.
 
 Noor answered on the fifth ring.
 
-“It has learned dental anxiety,” she said.
+"It has learned dental anxiety," she said.
 
-“It is periodic interference.”
+"It is periodic interference."
 
-“You called at six twenty.”
+"You called at six twenty."
 
-“The panel is at nine.”
+"The panel is at nine."
 
-“The device is not approved for the panel, your mouth is full of toothpaste, and I am going to need you to decide which emergency this is.”
+"The device is not approved for the panel, your mouth is full of toothpaste, and
+I am going to need you to decide which emergency this is."
 
-She made me turn off the mirror, air system, charger and bed sensor. The pattern remained.
+She made me remove the jaw band. The pattern disappeared.
 
-“Remove the jaw band.”
+I had tightened it differently after the flight. Vibration travelled through my
+arm and shoulder into my jaw.
 
-It disappeared.
+"Can we filter it before nine?"
 
-I had tightened it differently after the flight. Vibration travelled through my arm and shoulder into my jaw.
-
-“Can we filter it?”
-
-“Yes.”
-
-“Before nine?”
-
-“No. And before you ask: a different wording does not change the answer.”
+"No. And before you ask: a different wording does not change the answer."
 
 I performed without the device.
 
@@ -12123,7 +12121,15 @@ The front door opened.
 
 “No. It decided the message concerned my arrival.”
 
-He was thirty-one, broad through the shoulders from work that involved more crawling beneath platforms than railway engineering brochures admitted. He wore a bright maintenance jacket despite being off duty. The cuffs had black grease in seams no washing system had removed.
+He was thirty-one, broad through the shoulders from work that involved more
+crawling beneath platforms than railway engineering brochures admitted. He wore a
+bright maintenance jacket despite being off duty. The cuffs had black grease in
+seams no washing system had removed.
+
+"Centraal again?" Noor asked.
+
+"Call points," Tariq said. "The things that only fail when someone needs to tell
+you they failed."
 
 He looked around the half-empty room.
 
@@ -13719,3 +13725,10 @@ On the wall, the authorization chain ended in the name of the dissolved company.
 Noor’s printer began again and produced the missing line in empty squares.
 
 Samira closed the notebook without writing anything.
+
+I did not think of endings then.
+
+I thought of signatures, water, a woman refusing the machine's last kindness, and
+a row of empty squares where a name should have been.
+
+Later, I would give it a number.

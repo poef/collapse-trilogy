@@ -33,17 +33,18 @@ The 10 August continuous-story reset remains essential design history and fallba
 20. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
 21. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
 22. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-23. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-24. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-25. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-26. `CANON.md`
-27. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-28. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-29. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-30. `themes/THEMES.md`
-31. `themes/PREMATURE-CRYSTALLIZATION.md`
-32. `PROJECT.md`
-33. `WORKFLOW.md`
+23. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame and forecasting-ban boundary problem
+24. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+25. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+26. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+27. `CANON.md`
+28. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+29. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+30. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+31. `themes/THEMES.md`
+32. `themes/PREMATURE-CRYSTALLIZATION.md`
+33. `PROJECT.md`
+34. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 

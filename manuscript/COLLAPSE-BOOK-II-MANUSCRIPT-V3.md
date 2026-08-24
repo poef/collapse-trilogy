@@ -760,16 +760,15 @@ Tariq noticed that too.
 
 He leaned back, controller loose in his hands.
 
-"You know," he said, "sometimes useless is just the part nobody has made room for
-yet."
+"You know," he said, "I think the ship is underusing me."
 
 Mila groaned. "I said if it became philosophy I was leaving."
 
-"That wasn't philosophy. That was design feedback."
+"That wasn't philosophy. That was staffing feedback."
 
 Noor took the orange peel from his knee and put it on the table.
 
-"Design feedback is what men call philosophy when they want to invoice."
+"Staffing feedback is what men call philosophy when they want to invoice."
 
 Tariq put a hand over his heart. "I have never invoiced philosophy."
 
@@ -14077,9 +14076,7 @@ civilization might yet be worth the paperwork.
 
 # Not Solely
 
-The note did not arrive as news.
-
-That was the first harm.
+Ruth Damhuis's note did not arrive as news.
 
 Moth found it at 06:18 in the small room Maud called the office because spare
 room sounded too much like hospitality and storage sounded too honest. The room
@@ -14410,8 +14407,9 @@ wall could be hated cleanly.
 
 Supportable with constraints was a corridor.
 
-Anouk joined the channel without asking permission, which was the first thing that
-made him like her that morning.
+Moth opened a holding channel to Anouk and Pieter before he could decide whether
+to make the request too careful. Anouk entered first, which was the first thing
+that made him like her that morning.
 
 **What constraints?**
 
@@ -17318,7 +17316,7 @@ Mila laughed once into her sleeve.
 
 They returned to the table.
 
-Lio did not apologize again. Mila did not forgive him out loud. Amara moved one
+Lio did not apologize again. Mila did not forgive them out loud. Amara moved one
 of Mila's pieces without permission and received a look that restored some order
 to the world. Tijn wrote a new rule and immediately regretted giving it to other
 people.
@@ -19804,9 +19802,9 @@ The floor was half full. Not crowded enough to create civic emergency, not empty
 enough to let anyone pretend their problem was special. People sat on benches,
 stood beside pillars, argued quietly with personal surfaces, or refused to open
 anything until called. A child slept across two chairs with one shoe off. A man
-in a transport jacket held a stack of printed courier tags as if they were
-something he had caught. Moth disliked the paper on principle and then remembered
-principles were allowed to be tired.
+in a transport jacket held a stack of reusable courier tags as if they were
+something he had caught. Moth disliked their little claims of permanence and then
+remembered principles were allowed to be tired.
 
 At the nearest consultation table, a woman with grey hair sat beside a younger
 man who looked both protective and accused.
@@ -23615,35 +23613,17 @@ Anouk sat very still.
 
 "Say less than you want," Eline said.
 
-Anouk breathed out through her nose.
+Anouk breathed out through her nose and began too broadly. Eline stopped her
+before the first sentence had become a story.
 
-"I recognized Willem Keuning."
+Not recognition in general. Visible exercise host. Known to her before the
+exercise through her father's professional-social circle. One question only:
+whether he had held, requested or transmitted standing during the import. Nothing
+beyond that recognition and that question.
 
-"No."
+Anouk authorized each part.
 
-Anouk stopped.
-
-"That is already too large," Eline said. "Visible exercise host."
-
-"I recognized Willem Keuning, visible exercise host."
-
-"Known to you before the exercise through your father's professional-social
-circle."
-
-Anouk's mouth tightened.
-
-"Known to me before the exercise through my father's professional-social circle."
-
-"Question only. Held, requested or transmitted standing during the import."
-
-"I authorize the question of whether he held, requested or transmitted standing
-during the import."
-
-"Nothing beyond that recognition and that question."
-
-"I do not authorize any claim beyond that recognition and that question."
-
-Eline repeated it back.
+Eline repeated the whole smaller thing back.
 
 The words became smaller when repeated. More usable.
 
@@ -24133,6 +24113,9 @@ No motive.
 No forecast.
 
 No JANUS.
+
+That was a different rumour, older and stranger, and the public answers had not
+earned it yet.
 
 No reason large enough for the damage.
 
@@ -26088,6 +26071,12 @@ Not because it was not funny.
 Because it was no longer hers alone.
 
 Pieter ended the room before anyone could improve the silence.
+
+The witnessing had been scheduled before Elias called.
+
+By the time its held channel opened, JANUS had already started becoming rumour in
+rooms Samira had not entered. She did not move the hour. She had not made the
+witnessing to answer JASON, or JANUS, or Pieter, or the future.
 
 
 ---
