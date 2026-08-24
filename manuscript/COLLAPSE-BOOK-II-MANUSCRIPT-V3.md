@@ -12,9 +12,15 @@ Updated 23 August 2026 with an abstraction-load and anti-essay revision pass ove
 Updated 24 August 2026 with provisional Chapters 25-45 and continuing scene-level revisions.
 Copied from the now-closed Book II V2 draft on 24 August 2026 for conservative
 tidying, continuity, voice, clarity and reader-legibility revision.
+Updated 24 August 2026 with four movement breaks and a first V3 refinement pass
+over the recurrence / answerability corridor and late JASON-JANUS clarity.
+Updated 24 August 2026 with a narrow voice-and-cadence pass over the late
+answerability / public exposure chapters.
 -->
 
 ---
+
+## I. Aftercare
 
 # Aftercare
 
@@ -4768,6 +4774,8 @@ It was not nothing.
 
 
 ---
+
+## II. Standing
 
 # What She Meant
 
@@ -10909,16 +10917,9 @@ waiting for a parent who had chosen the wrong pickup entrance, a woman recording
 audio notes while walking in a square that made every sentence sound legally
 prepared.
 
-Moth requested the public lineage of **continuity settlement**.
-
-The public archive tried to sort the question before she had finished asking it:
-policy history, technical usage, crisis governance, public confidence, plain
-language. Each path wanted to decide what kind of person she was being.
-
-She chose the least helpful route on purpose.
-
-Issue-state sequence only: not what the archive thought the word meant, but when
-the word had changed jobs.
+Moth requested the public lineage of **continuity settlement**: not a definition,
+not an explainer, not the version the archive would offer to a worried citizen.
+She wanted to know when the phrase had changed jobs.
 
 The archive hesitated.
 
@@ -10938,9 +10939,8 @@ Mostly.
 
 Moth preserved the mostly.
 
-Then the term thinned out. Standards documents. Procurement thresholds. Civic
-interoperability notes. Emergency handoff protocols. Each usage ordinary. Each
-one local enough to be boring.
+Then the term thinned out into ordinary work. Standards documents. Procurement
+thresholds. Emergency handoff protocols. Each use local enough to be boring.
 
 Then, today, it became a repair word.
 
@@ -11042,19 +11042,13 @@ He opened the current settlement scoping note again.
 
 Stakeholder was a word designed to make a person sound like a tent peg.
 
-The scoping list was public and therefore almost useless: a neat spread of
-ministries, boards, liaisons and observers.
+The public list held categories, not names. Names arrived later, after categories
+had finished looking inevitable.
 
-No names.
-
-Names arrived later, after categories had finished looking inevitable.
-
-He searched the old settlement history for **continuity participant**.
-
-The first results were harmless. Too harmless. People delegated to keep schools,
-clinics, evacuation networks, food distribution and identity services connected
-when live consent could not be gathered fast enough. Ordinary civic courage,
-papered over until it no longer looked brave.
+He searched the old settlement history for **continuity participant** and found
+work that should have remained honorable: schools, clinics, evacuation networks,
+food distribution, identity services. People delegated because live consent could
+not always be gathered fast enough.
 
 Then he narrowed by inherited reference.
 
@@ -11069,26 +11063,8 @@ related public biographies of people who had shaped early authorization standard
 
 He recognized three names.
 
-One had taught with him for a summer.
-
-One had hated him at a conference and later sent a private note saying hatred had
-been too strong but useful.
-
-One was dead.
-
-None of them were proof of anything.
-
-He opened the first biography and found what public biography always gave first:
-appointments arranged as if they had been weather. A fellowship. A standards
-working group. A procurement observer seat during the years when emergency
-routing stopped being local.
-
-The second had a prize, then a board, then three years near identity transition
-language that later became ordinary enough to vanish into forms.
-
-The third was mostly memorial: teaching, service, a foundation named after
-someone's mother, two advisory roles nobody would read unless they already knew
-where to look.
+One had taught with him for a summer. One had hated him at a conference and later
+sent a private note saying hatred had been too strong but useful. One was dead.
 
 None of it said JASON.
 
@@ -11262,16 +11238,11 @@ Not to learn whether they had been near pressure points. She knew that already.
 
 To see what the public record had made of being near.
 
-Marc returned as a standards adviser on a youth identity transition board in 2031.
-Saira as an emergency continuity observer after the Rhine summers. Willem as a
-foundation trustee attached to a procurement exception for community memory
-services in low-trust municipalities.
+Marc returned as a standards adviser. Saira as an emergency continuity observer.
+Willem as a foundation trustee attached to a procurement exception.
 
-All defensible.
-
-All far from the morning's room.
-
-All written as if trust were a property institutions could store.
+All defensible. All far from the morning's room. All written as if trust were a
+property institutions could store.
 
 Her public contact channel offered to classify the search.
 
@@ -11696,6 +11667,8 @@ For ninety seconds nobody optimized anything.
 
 
 ---
+
+## III. Inheritance
 
 # The Weather Between Them
 
@@ -12418,13 +12391,9 @@ The table accepted that with different amounts of comfort.
 
 Harun enlarged the source chain.
 
-Most of it was ordinary. Worse, most of it was good. A care home that had lost
-four hours to a wrong contact class. A flood district where nobody had known who
-could authorize a temporary transfer path when the local officer was asleep in
-another province. A school trip delayed at a border because every available adult
-had authority over children and none over transport data. The guidance had not
-been written by monsters. It had been written by people who had kept arriving too
-late.
+Most of it was ordinary. Worse, most of it was good: care homes, flood districts,
+school transport, all the places where someone had once arrived too late and then
+written a rule to prevent the next delay.
 
 Then Anouk saw a name.
 
@@ -12505,7 +12474,8 @@ Marije watched her hold it. "You don't have to tell us."
 
 Anouk smiled.
 
-Then the practice review displayed the next adoption note.
+Before the break could become a hiding place, the practice review displayed the
+next adoption note.
 
 **Trusted-person exception registry.**
 
@@ -12525,10 +12495,8 @@ keeps care from stopping when the paperwork cannot catch up."
 
 Anouk read the paragraph twice.
 
-It used a different phrase from the previous document, but it did the same small
-conversion: someone trusted became something stored in advance. Each phrase had
-arrived from a different need with a different committee attached. Together they
-made a shape before anyone had to admit drawing it.
+It used a different phrase and made the same conversion: someone trusted became
+something stored in advance.
 
 Her father had not needed to author any of this.
 
@@ -12652,10 +12620,9 @@ Moth said nothing.
 
 Anouk appreciated her for taking the sentence seriously without understanding it.
 
-"He was in my parents' house when I was a child," Anouk said. "He was also near a
-youth identity transition board in 2031 and now he is attached to repair guidance
-after the relay fight. I have other names like that. I do not know how many are
-relevant. I do not know how many are just people who did work."
+"He was in my parents' house when I was a child," Anouk said. "Now he is attached
+to repair guidance after the relay fight. I have other names like that. I do not
+know how many are relevant. I do not know how many are just people who did work."
 
 "Good."
 
@@ -12806,7 +12773,7 @@ four straight reflections.
 
 "I brought no file," Anouk said.
 
-"Good."
+"That saves time."
 
 "You keep saying that."
 
@@ -12905,19 +12872,7 @@ Moth did not write it down.
 
 That made Anouk want her to.
 
-"Then other phrases. Three of them. All from different places."
-
-"All in one document?"
-
-"No."
-
-"Same source?"
-
-"No."
-
-"Same need?"
-
-"No."
+"Then other phrases. Different places. Different needs."
 
 "Same grammar?"
 
@@ -13055,27 +13010,14 @@ Anouk almost smiled. "Is that an archivist proverb?"
 "It is a complaint with tenure."
 
 Moth opened her public work surface for the first time. It appeared between them
-as a dull rectangle without colour. Anouk had seen prettier public-preservation
-interfaces in school projects. This one looked like it had been designed by people
-who considered beauty a source-risk category.
+as a dull rectangle without colour, designed by people who considered beauty a
+source-risk category.
 
-"I am not entering names," Moth said.
+"No names," she said.
 
-"What are you entering?"
+"Then what?"
 
 "Arrival shape."
-
-"That sounds worse."
-
-"It is worse."
-
-She created a provisional preservation shell.
-
-The surface asked for a category.
-
-Moth chose the dullest one it allowed.
-
-Then it asked for the claim.
 
 Moth did not type for a long moment.
 
@@ -13096,17 +13038,8 @@ Anouk winced.
 
 "That may make it native to the subject."
 
-The surface accepted the claim with visible reluctance.
-
-It asked for evidence category.
-
-Moth chose:
-
-**Pattern pending validation.**
-
-The surface paused.
-
-Then it added a contextual warning without being asked:
+The surface accepted the claim with visible reluctance, paused, then added a
+contextual warning without being asked:
 
 **Declarant context may affect interpretation.**
 
@@ -13202,17 +13135,11 @@ He took it.
 
 Anouk said, "I can give you the guidance chain without names."
 
-"No."
-
-"No?"
-
 "That lets the grammar pretend it arrived by itself."
 
-"I can give you names without childhood."
+"Names without childhood?"
 
-"That lets the names pretend they were positions."
-
-"Then what?"
+"Then the names pretend they were positions."
 
 Moth looked toward the public toilets. A maintenance worker had arrived and was
 placing a temporary arrow over the permanent arrow. The temporary arrow pointed in
@@ -13312,7 +13239,7 @@ Moth did not answer quickly.
 
 "No."
 
-"Good."
+"At least that is honest."
 
 Anouk closed her eyes.
 
@@ -13419,60 +13346,9 @@ respected that.
 
 He placed the knife flat on the counter.
 
-Then he opened the public context simulator.
-
-Not a private Recall layer. Nothing powerful enough to flatter him. The simulator
-was a civic training tool used by public-interest reviewers, school debate
-programmes, exhausted journalists and people trying to understand whether a claim
-would currently be answered as rumor, allegation, supported sequence or established
-public fact.
-
-It was slow because public tools had learned humility by being sued.
-
-The first field asked:
-
-**What would a person ask?**
-
-Pieter typed:
-
-**Is there evidence that the Amsterdam Response Patch was shaped by a hidden
-network?**
-
-The simulator returned:
-
-**Current likely answer: allegations exist. Source context contested. No supported
-public sequence established.**
-
-He had expected that.
-
-Expectation did not make it less ugly.
-
-He tried again.
-
-**Did inherited authority affect the emergency continuity relay?**
-
-**Current likely answer: a material source conflict identified an inherited
-continuity assurance reference. Its operational significance remains under
-review. Claims of broader network influence are not established.**
-
-Correct.
-
-Insufficient.
-
-He changed the question.
-
-**What would make a broader pattern answerable?**
-
-The simulator refused.
-
-**Speculative procedural advice may affect public interpretation. Please identify
-role.**
-
-Pieter closed it.
-
-The room offered to preserve the session as civic research.
-
-No.
+He could have asked a public context tool what would make the pattern answerable.
+It would have given him a careful refusal or, worse, a careful answer. Either way
+he would have been tempted to treat the next step as architecture.
 
 He ate the piece of pear that had been nearest the bruise. It was fine. Bente had
 overstated the ideology.
@@ -13504,8 +13380,8 @@ Maren Holt.
 
 Public Context Council, retired twice and still present in every argument that
 claimed to be done with her. She had once told him that federation architects were
-people who built cities and then acted surprised by traffic. He had liked her
-immediately and trusted her less because of it.
+people who built cities and then acted surprised by traffic. He had laughed too
+quickly and trusted that less than he trusted her.
 
 He had not spoken to her in eleven months.
 
@@ -13893,33 +13769,17 @@ Three files surfaced.
 
 That was worse than none.
 
-The first was a transport appeal from Leeuwarden, six months old, about substitute
-adult authority during a storm reroute. The bus had been full of children whose
-school supervisor was unconscious, whose second supervisor had authorization for
-medical data but not cross-border transport, and whose parents were reachable in
-the useless modern sense of being locatable but not answerable at speed. The final
-recommendation had used a phrase Ruth disliked at the time and had disliked again
-in the appeal.
+A bus full of children in a storm reroute. A neighbour named for night alarms and
+then treated as available for daytime medication questions. A ferry operator
+objecting, accurately, that weather judgement did not make him a hospital with a
+boat.
+
+Each file had needed repair. Each repair had left behind a sentence Ruth had
+disliked before Amsterdam gave dislike better furniture.
 
 **Named availability should be confirmed before reliance becomes urgent.**
 
-The second was a housing-care note from Almere, not hers but attached to a training
-dispute she had reviewed because the first reviewer had become ill and the second
-had become someone's cousin. A resident had wanted her neighbour named as a trusted
-person for night alarms, then objected when the cooperative treated that trust as
-permission to consult the neighbour about daytime medication reminders.
-
-The note had said:
-
 **Trusted routes require expiry conditions.**
-
-The third was a procurement objection from a small island clinic Ruth had never
-visited and suspected she would dislike if she did. The clinic wanted authority to
-use a ferry operator's standing weather judgement during medical-transfer delays.
-The ferry operator had objected to becoming, in his words, "a hospital with a
-boat." Ruth had liked him immediately and ruled against him in part.
-
-The settlement language had said:
 
 **Emergency reliance must name the person, not only the role.**
 
@@ -13932,10 +13792,8 @@ None of them mentioned the requester, whoever they were.
 
 None of them mentioned any active review.
 
-They were ordinary. That was the insult. Children in a storm. A neighbour who
-slept lightly. A ferry operator tired of being made noble by people with forms.
-Each case had needed repair. Each repair had tried to leave a person reachable
-before urgency made reaching impossible.
+They were ordinary. That was the insult. Each had tried to leave a person
+reachable before urgency made reaching impossible.
 
 Good work, mostly.
 
@@ -14406,13 +14264,7 @@ She opened public context.
 The office hesitated before giving it to her. Not because she lacked access. That
 would have been clean. Because her access now came with visible consideration.
 
-**Source status: active material conflict.**
-
-**Public sequence contact: present.**
-
-**Independent pre-contact material: located.**
-
-Below it, in smaller text:
+It gave her one advisory first:
 
 **Advisory: claims deriving from Anouk van der Velde should not be treated as sole
 origin for recurrence question.**
@@ -14422,9 +14274,7 @@ Anouk read the sentence until it changed from protection into theft.
 Not sole origin.
 
 It was meant to help. The system was saying, in its careful way, that the pattern
-did not begin in her compromised inheritance. Ruth's files existed before Anouk
-had brought Moth three names and one guidance chain. The question could survive
-her.
+did not begin in her compromised inheritance.
 
 The question could survive her.
 
@@ -14463,7 +14313,7 @@ slightly theatrical, which was how Nienke made kindness bearable.
 
 "That is not the same."
 
-"No."
+Anouk held the coffee with both hands. "No. It is not."
 
 "Does it hurt you?"
 
@@ -14476,7 +14326,7 @@ to an already crowded room.
 
 "That is a bad combination."
 
-"Yes."
+Anouk looked at the mandarins. "I had noticed."
 
 "Are you calling your father?"
 
@@ -14506,17 +14356,8 @@ room was full of mercies that had become assumptions.
 
 He opened the trace.
 
-Maren had asked a public context layer the same dry question he had asked the day
-before, stripped of names and Amsterdam:
-
-**Does similar repair language across unrelated public needs currently support a
-public-interest recurrence question?**
-
-Yesterday's answer had been:
-
-**Insufficient independent basis. Interpretive risk elevated by source context.**
-
-Now it said:
+Maren had asked the dry question he had not trusted himself to ask cleanly. The
+answer had moved overnight:
 
 **Limited independent basis located. Recurrence question supportable with
 constraints. Coordination, origin and intent not established.**
@@ -14560,15 +14401,7 @@ Moth's message arrived while he was still looking at the trace.
 
 **Damhuis filed. Not proof. One closure removed.**
 
-Pieter sent back:
-
-**The answer class moved.**
-
-Moth:
-
-**How far?**
-
-He looked at the trace again.
+He sent back:
 
 **From unsupported to supportable with constraints.**
 
@@ -14618,14 +14451,8 @@ Then the city widened the permitted path behind her.
 
 He returned to the table.
 
-**If we add names now, the answer layer will split.**
-
-Anouk:
-
-**Into what?**
-
-**Supported recurrence. Contested attribution. Source-family contamination.
-Founder-interest contamination. Amsterdam-participant contamination.**
+**If we add names now, the answer layer will split: recurrence, attribution,
+family, founder, Amsterdam.**
 
 Moth:
 
@@ -14689,18 +14516,8 @@ Pieter:
 
 Moth:
 
-**No.**
-
-He frowned at the word.
-
-Anouk:
-
-**Why no?**
-
-Moth:
-
-**Because if we keep asking for independent repetition until names become clean,
-we are laundering them too.**
+**No. If we keep asking for independence until names become clean, we are
+laundering them too.**
 
 Pieter read that twice.
 
@@ -14713,10 +14530,9 @@ Anouk:
 
 Moth:
 
-**One public recurrence shell. Damhuis note attached by reference, not ownership.
-No private files. No family contact. No founder endorsement. One claim only:
-similar repair language appears across unrelated public needs before names are
-made visible.**
+**One public recurrence shell. Damhuis attached by reference, not ownership. No
+private files. No family contact. No founder endorsement. One claim only: the
+grammar repeats before the names are made visible.**
 
 Pieter:
 
@@ -19396,6 +19212,8 @@ People looked up anyway.
 
 ---
 
+## IV. Convergence
+
 # Not That
 
 Four days after the market, Noor decided the soup would be made without advice.
@@ -19894,11 +19712,13 @@ face that knew how doors opened.
 
 "I won on appeal."
 
-"No."
+"You did not."
 
 Pieter came down the ramp behind them with an old canvas bag and the careful
-posture of a man trying not to enter any place as its founder. Moth saw him see
-the wall text. Saw him decide not to admire it.
+posture of a man trying not to enter any place as its founder. Moth did not ask
+about the comparison tool in the bag. He had said he would not use it unless one
+of them asked, and asking what it did would already make the tool part of the
+room. She saw him see the wall text. Saw him decide not to admire it.
 
 Improvement, she thought.
 
@@ -19920,13 +19740,13 @@ No greeting. Perhaps he had spent those before arriving.
 
 Moth hated him briefly for agreeing.
 
-Anouk said, "Good."
+Anouk said, "That was right."
 
 Moth turned on her.
 
 Anouk did not retreat.
 
-"Good that she did it," she said. "Not good for us."
+"Right that she did it," she said. "Bad for us."
 
 The distinction was not mercy. It was better than that.
 
@@ -19962,7 +19782,9 @@ Jolanda nodded as if this improved nothing and confirmed much.
 
 No one moved.
 
-Jolanda pointed to the dispenser.
+Jolanda pointed to the dispenser bolted beside the ramp. It looked older than
+half the people in the room and had survived, apparently, because every system
+after it had found some more graceful way to be unfair.
 
 "It does not become feudal if you touch it."
 
@@ -20035,12 +19857,6 @@ Pieter said nothing, which was wise of him and therefore annoying.
 
 Their number did not move.
 
-At another table, a student was trying to prevent a university from counting her
-mentor as available support during appeal.
-
-"He told me to challenge them," she said. "That is not the same as agreeing to be
-the adult in the room every time their system becomes embarrassed."
-
 At the intake wall, a care coordinator argued that a dead clinic's patient-trust
 map should remain usable because six undocumented residents still depended on it
 to reach medicine without exposing addresses that could harm them.
@@ -20065,58 +19881,6 @@ They were looking for places where mercy had learned to travel without the perso
 who first gave it.
 
 That was beautiful enough to be dangerous and plain enough to pass procurement.
-
-C38 became C39.
-
-Pieter opened his canvas bag and took out nothing. Closed it again.
-
-Moth stared at him.
-
-"Was that a nervous habit or an argument?"
-
-"A nervous argument."
-
-"Excellent. Keep losing it."
-
-Anouk said, "What is in the bag?"
-
-"A device that cannot touch the public layer until one of you asks me to use it."
-
-Moth waited.
-
-He did not elaborate.
-
-Better.
-
-"What does it do?" Anouk asked.
-
-"It compares answer versions from separate public askers without merging their
-identity contexts."
-
-"That sounds like a founder answer," Moth said.
-
-"It is why I have not opened it."
-
-Jolanda passed them carrying fresh coffee and said, without slowing, "If it tries
-to improve my floor, I will make it wait outside."
-
-"It won't," Pieter said.
-
-"They all say that."
-
-She moved on.
-
-Anouk looked at Moth.
-
-"Do we need it?"
-
-Moth watched the care coordinator sit down heavily after his consultation. He had
-lost something. Not the argument, exactly. The easy version of himself inside the
-argument. That was sometimes the only honest outcome a public place could offer.
-
-"Not yet," Moth said.
-
-Pieter accepted it.
 
 C40 appeared.
 
@@ -20300,9 +20064,13 @@ Moth looked at her.
 
 "Without names."
 
-"Without JASON."
+"Without the network name."
 
 Anouk's mouth tightened.
+
+"Without JASON."
+
+"Yes."
 
 "Without my father."
 
@@ -20361,56 +20129,15 @@ It came out badly.
 
 Anouk touched the edge of the table, not Moth.
 
-Pieter said, "May I ask a bounded follow-up?"
+Pieter said, "Does it show whether current repair drafts would make the mechanism
+more durable?"
 
-Moth looked at Anouk.
+Jolanda looked at him. "You are very fond of asking the next question before the
+first one has finished bleeding."
 
-Anouk looked at Jolanda.
+He accepted that with visible effort.
 
-Jolanda said, "Look at yourself before making me responsible."
-
-Pieter looked down.
-
-Then up.
-
-"Does the answer identify currently proposed repair language that would make the
-mechanism more durable?"
-
-The table waited.
-
-Longer this time.
-
-**Public-risk sensitivity elevated.**
-
-Jolanda said, "That means someone with better shoes will dislike the answer."
-
-The table continued.
-
-**Answerable in limited form.**
-
-Moth's hands tightened.
-
-**Current public drafts include related language under multiple descriptions:
-recognized reliance continuity; emergency proxy persistence; trusted-context
-carryover; provisional standing transfer; source-stability assistance. These
-terms are not equivalent. Some answer real care and safety gaps. Several lack
-expiry, named human responsibility or context-change review.**
-
-Pieter whispered, "There."
-
-Moth did not tell him not to. She had whispered it too, inside.
-
-Anouk said, "Can it say why?"
-
-The table did not answer because she had not asked it.
-
-Jolanda did.
-
-"Because people hate gaps until they learn what fills them."
-
-Moth read the list again. Five soft names. None of them the words Anouk had
-brought back from the station. All of them close enough to make the warning
-uglier.
+"Later," Moth said.
 
 Behind her, the man with the foundation shoes was no longer on the floor.
 
@@ -20436,11 +20163,10 @@ had earned it.
 
 "No attachments."
 
-"Good."
+"Sensible."
 
 "I want only the floor sequence preserved: what was asked publicly before we were
-called, what terms were already active before our question, and what answer became
-available after Samira's statement."
+called, and what answer became available after Samira's statement."
 
 Pieter looked at her then.
 
@@ -20488,7 +20214,7 @@ Anouk said, "I am here as myself."
 
 "No."
 
-"Good."
+"Then at least we are not pretending."
 
 She looked at Pieter.
 
@@ -20925,7 +20651,7 @@ Maud's face softened, which was unhelpful.
 
 "Then I will not improve the situation."
 
-"Good. Take a coat."
+"Fine. Take a coat."
 
 "It isn't raining."
 
@@ -20962,7 +20688,7 @@ in her house to stop making school socially complicated.
 
 Bente nodded once, accepting insufficiency with poor grace.
 
-"Good."
+"That is a very thin promise."
 
 She went back to the kitchen.
 
@@ -21104,7 +20830,7 @@ They disgusted her.
 
 Jolanda nodded.
 
-"Good. Now we can both keep our jobs badly."
+"There. Now we can both keep our jobs badly."
 
 "Are you going to lose yours?"
 
@@ -21252,8 +20978,6 @@ Then away from it.
 "Not quickly."
 
 The small satisfaction Moth felt was ugly and human.
-
-"Good."
 
 "You enjoy me being limited too much."
 
@@ -21482,11 +21206,9 @@ He sighed.
 
 "I heard it."
 
-"Did you?" Moth asked.
+Moth gave him a look.
 
-"Yes."
-
-"Good."
+"Yes," he said. "I heard myself arrive."
 
 Anouk's packet opened with a small defeated sound. A piece of carrot escaped onto
 the table. None of them moved to retrieve it.
@@ -21842,7 +21564,7 @@ needed adjacency with appetite.
 
 Pieter opened his bag.
 
-Not the device.
+Not anything he should use.
 
 His hands hovered above it.
 
@@ -22671,13 +22393,13 @@ I knew whether either of you would come."
 
 "Your name?" Moth said.
 
-"Yes."
+"Mine."
 
 Anouk gave him a look.
 
 "That was generous and stupid."
 
-"Both, yes."
+"Both."
 
 The entrance field accepted Pieter first. It hesitated over Moth in a way that had
 learned courtesy from lawyers. Then it accepted her. Anouk's pass took longer.
@@ -22749,7 +22471,7 @@ Moth said, "Translate."
 
 Pieter began to answer.
 
-"No," Moth said. "Badly."
+"Not like that," Moth said. "Badly."
 
 Pieter did not take his eyes off the board.
 
@@ -22869,7 +22591,7 @@ understand it.
 
 Pieter nodded once.
 
-"Yes."
+"It did."
 
 "It would work in a real failure."
 
@@ -22889,12 +22611,12 @@ That was what frightened her.
 
 "If we attack it," Moth said, "we look like we want the request to stay stuck."
 
-"Yes," Pieter said.
+"That is the public shape."
 
 "If we leave it alone, an old route becomes the answer when nobody has time to
 argue."
 
-"Yes."
+"Then it moves anyway."
 
 "And the old route can be prepared by people who know where failures will need
 answers."
@@ -23041,9 +22763,9 @@ Moth waited until they were under the station roof.
 
 Pieter said, "We can use the public after-action surface."
 
-"No. We cannot use this as accusation."
+"We cannot use this as accusation."
 
-"I agree."
+"I am not arguing."
 
 "Do you?"
 
@@ -23063,11 +22785,11 @@ Moth could feel him understanding and disliking what understanding asked from hi
 
 "A photograph says people met," he said. "The exercise says trust moved."
 
-"Yes," Anouk said.
+"That is why we came."
 
 "And the live incident means the movement has a protected care layer over it."
 
-"Yes."
+"Which means it can defend itself."
 
 Moth said, "Say the last part."
 
@@ -23084,11 +22806,11 @@ in rooms for fifty years."
 
 "All true," Moth said.
 
-"Yes."
+"Unfortunately."
 
 "And not enough."
 
-"No."
+"Not enough to answer."
 
 Moth looked back at the hall doors.
 
@@ -23130,8 +22852,8 @@ At 15:00, the after-action summary arrived in Maud's spare room with an apology
 already attached. Moth had learned to distrust apologies that arrived before the
 injury had been named.
 
-The room had become less spare with every hour
-she spent in it. A mug sat beside the ugly phone. Three clean shirts lay folded
+The room had become less spare with every hour she spent in it. A mug sat beside
+the ugly phone. Three clean shirts lay folded
 on the box of winter coats because Maud had put them there without comment and
 Moth had accepted them without comment, which meant both of them were pretending
 not to understand the same thing.
@@ -23166,9 +22888,9 @@ Samira's question was everywhere and nowhere.
 
 Tariq's name was absent.
 
-Good, Moth thought.
+That helped, Moth thought.
 
-Not good, she thought.
+That also did not help.
 
 Both thoughts had learned to arrive together.
 
@@ -23272,7 +22994,7 @@ Maud looked at the phone then. Not long.
 
 "I closed it."
 
-"Good."
+"There."
 
 Moth hated how much relief came with the word.
 
@@ -23310,7 +23032,7 @@ Then, to Moth: "You are not asking."
 
 "Yes."
 
-"Good. That makes your no worth something."
+"Then your no is doing some work."
 
 Maud left.
 
@@ -23433,15 +23155,13 @@ Moth:
 
 Anouk:
 
-**Good.**
+**That costs us.**
 
 Pieter looked at that word.
 
-Good.
+Costs.
 
-He did not feel good.
-
-Good had become the name of a slower harm.
+That was the better word. Less clean. Less forgiving.
 
 He sent the founder-route terms to Maren Holt because she had spent more of her
 life than he had reading the way public systems learned to blame.
@@ -23496,7 +23216,7 @@ Pieter looked at the closed founder route.
 
 "Moth refused Maud."
 
-"Good."
+"At least someone did one thing without making it clever."
 
 "You approve of the delay?"
 
@@ -23821,7 +23541,7 @@ Eline did not soften.
 
 "You are not a classroom."
 
-"Yes."
+"I know."
 
 "Naming him from private childhood recognition contaminates the challenge."
 
@@ -24460,13 +24180,13 @@ had stopped arguing. He stood with one hand over his eyes.
 
 Pieter did not answer immediately.
 
-Good, she thought, and kept the thought to herself.
+At least he had stopped arriving with the answer already polished.
 
 "Not enough," he said.
 
 "That is a bad answer."
 
-"Yes."
+"It is the one I have."
 
 "Keep it."
 
@@ -24499,7 +24219,7 @@ Moth listened to the sentence settle into every available crack.
 
 "Not enough."
 
-"No."
+"Not even close."
 
 Maud's hand touched Moth's shoulder and then left again. A small pressure, not an
 instruction.
@@ -24558,8 +24278,8 @@ This time she did not answer.
 
 Pieter said, "Moth."
 
-"No. If he wants to speak as a father, he can wait. If he wants to speak as part
-of the route, he can do it where someone can hold the question."
+"Let me finish. If he wants to speak as a father, he can wait. If he wants to
+speak as part of the route, he can do it where someone can hold the question."
 
 Anouk breathed once.
 
@@ -24597,7 +24317,7 @@ Moth put the phone in her pocket.
 
 "We did not win," Pieter said.
 
-"No."
+"Do not start looking for the version where we did."
 
 "But it held."
 
@@ -25783,7 +25503,7 @@ Elias added, "I am asking for sequence."
 
 "No."
 
-"Good. Continue."
+"Continue."
 
 Pieter closed his hand under the table. He had not noticed making a fist until
 his nails touched skin.
@@ -25814,17 +25534,22 @@ Not because he had never seen it. Because he had seen too many versions of it.
 Jokes. Tools. Private labels. Things named by people who believed naming gave
 them distance from what they were doing.
 
-Anouk said, "Of course."
+Anouk said, "JASON and JANUS. Of course."
 
 Elias did not defend the name.
 
-"JANUS is not a prophecy engine."
+"They are not the same thing," he said.
 
-"Do not start there," Moth said.
+"Then say the difference before the name starts helping itself," Moth said.
 
-Silence.
+"JASON was rooms," Elias said. "Seminars. People. Access. The old habit of
+placing trust before anyone called it power. JANUS was the archive built to scare
+those rooms into thinking beyond themselves."
 
-"Then where?"
+"And the names?"
+
+"A joke first. Then a convenience. Then something nobody wanted to rename because
+renaming would have required admitting it mattered."
 
 "What are you transferring?"
 
@@ -25844,9 +25569,21 @@ assumption deltas, confidence caveats, excluded-model log
 **Excluded:** live modelling interface; person-level prediction; private memory
 inputs; active policy recommendations
 
-Moth said, "The excluded list is more interesting."
+Moth read the first line again.
 
-"Yes," Elias said.
+"Forecast archive."
+
+"Not prophecy," Elias said.
+
+"Do not make your first defence the thing you want us not to think."
+
+Silence.
+
+Moth looked back at the manifest.
+
+"The excluded list is more interesting."
+
+"It is."
 
 "Why is it excluded?"
 
@@ -25859,7 +25596,7 @@ people will ask it what to do."
 
 Anouk said, "Do not make that the sentence."
 
-"No."
+"I was trying to."
 
 "Put the archive down."
 
@@ -25899,6 +25636,17 @@ Elias answered too quickly.
 
 "Hundreds at this level. Thousands below it. More if you include discarded
 partial runs."
+
+"So the archive is already selecting for its own fear," Moth said.
+
+"That is one way to read it."
+
+"Say that where the room can keep it."
+
+Elias looked at the manifest.
+
+"JASON came to believe we had no reliable branch in which the marker stayed away.
+That is not proof that no such branch exists."
 
 Pieter scrolled.
 
@@ -26026,9 +25774,9 @@ Elias said, "Our shorthand."
 
 Moth said, "That is not clear."
 
-"No."
+"I know."
 
-"Make it worse."
+"Then say it less well."
 
 For the first time, Elias almost sounded like himself.
 
@@ -26065,7 +25813,7 @@ about the next decision than any person or institution outside it can know."
 
 "And outside remains legal."
 
-"Yes."
+"Formally."
 
 "But not equal."
 
@@ -26122,11 +25870,11 @@ Elias said, "No."
 
 "You acted on it."
 
-"Yes."
+"We did."
 
 "That is worse."
 
-"Yes."
+"It is."
 
 Moth said, "Why give this to Pieter?"
 
@@ -26152,11 +25900,11 @@ It settled more deeply than threat.
 
 Moth said, "You do not get to make him responsible for your warning."
 
-"No."
+"I know."
 
 "And you do not get to make us grateful for receiving it."
 
-"No."
+"I know that too."
 
 Anouk said, "Are you releasing it?"
 
@@ -26194,7 +25942,7 @@ network will be partly helped by me again."
 
 "But Pieter is safe?"
 
-"No."
+"Not safe."
 
 Pieter almost smiled. Not because it was funny. Because for once Elias had not
 chosen the polite lie.
@@ -26204,7 +25952,7 @@ is still a difference."
 
 Moth said, "Not for long."
 
-"No."
+"Not for long."
 
 The archive waited.
 
@@ -26249,7 +25997,7 @@ Pieter did not know what part of that sound was relief.
 
 "You should read enough," Elias said.
 
-"No," Pieter said.
+"I am not letting you define enough," Pieter said.
 
 "You do not know what enough is."
 
@@ -26270,7 +26018,7 @@ had become dangerous even to himself.
 
 Elias said, "Pieter."
 
-"No."
+"Do not."
 
 "I have not asked."
 
