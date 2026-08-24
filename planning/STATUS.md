@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-23
+Last updated: 2026-08-24
 
 ## Current phase
 
@@ -23,21 +23,22 @@ The 10 August continuous-story reset remains essential design history and fallba
 10. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
 11. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
 12. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved provisional Book II closing destination test
-13. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-14. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-15. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-16. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-17. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-18. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-19. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-20. `CANON.md`
-21. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-22. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-23. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-24. `themes/THEMES.md`
-25. `themes/PREMATURE-CRYSTALLIZATION.md`
-26. `PROJECT.md`
-27. `WORKFLOW.md`
+13. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
+14. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+15. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+16. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+17. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+18. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+19. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+20. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+21. `CANON.md`
+22. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+23. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+24. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+25. `themes/THEMES.md`
+26. `themes/PREMATURE-CRYSTALLIZATION.md`
+27. `PROJECT.md`
+28. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -143,7 +144,7 @@ board is now quarry where it conflicts. Chapters
 the group forces a named-human challenge into the room; Anouk independently makes
 an inherited assurance reference visible; Samira and Sanne show what the language
 does to people; the relay survives while its certification annex is deferred.
-Chapters 17-25 now provisionally test the immediate post-midpoint movement:
+Chapters 17-33 now provisionally test the immediate post-midpoint movement:
 Samira, Mila and Noor get a household decompression chapter; Moth's review clears
 as absorption rather than vindication; Anouk's Utrecht work shows contaminated
 standing without broad public scandal; Pieter finds old `standing availability`
@@ -164,7 +165,26 @@ method: grammar first, names later, independent repetition across unrelated publ
 needs, and a validator outside Pieter / Amsterdam / Anouk / Moth contamination;
 Ruth Damhuis tests that route in `Not One of Yours` from her own pre-contact
 public-interest holdings, but the result is still only a bounded possible note
-caught between misfiling and controversy contamination.
+caught between misfiling and controversy contamination; `Not Solely` moves that
+note one public-answerability notch forward, making the recurrence question
+supportable with constraints while Anouk's inherited access summary begins
+offering family/source stabilization before Elias has acted; `Family-Adjacent`
+shows Marc pressing Elias to shape Anouk's source context before others do, and
+Elias becoming complicit by editing the harmful sentence into a cleaner route;
+`A Cleaner Route` makes the consequence felt in ordinary Overvecht mediation,
+where Anouk's competence becomes expensive for people who still respect and need
+her; `Home Is Full` makes Maud refuse to become emergency infrastructure because
+Bente has her own privacy wound, while Moth loses the live arrival-order shape of
+an emerging sequence when public-answer normalization puts Amsterdam/Tariq first
+and buries a 1997 address-translation advisory in a banal appendix; `The Handle`
+brings Koen back as an old network-life witness who explains handles without
+making NAT guilty, then refuses to attach his name because public mistrust would
+harm people who depend on translated, relayed and inferred care; `What People
+Meant` returns Samira/Tariq to public meaning; `The Guest Wall` makes JASON
+visible as a boring seminar label through Lommerwoud; and `The Room He Was In`
+has Anouk confront Marc in person, turning the continuity-settlement pressure into
+the move of portable standing during failure rather than a clean master plan or
+exact search phrase.
 The next Book II work is paused while the new chapters are being read. When
 resuming, do not rush from the midpoint win to `The Road`. The remainder needs a
 pressure corridor of several chapters where JASON-linked people and institutions
@@ -173,12 +193,67 @@ life consequences rather than obvious villain escalation. Mila and her friends
 have one lived Recall-native chapter in place; another appearance may still be
 useful before Book III, but only if it arises from ordinary life or Samira's
 public-cost arc, not because the children become useful to the investigation. The
-next prose choice should likely move into the JASON-side Elias/Anouk containment
-confrontation now that the independent validator route threatens public
-answerability; do not turn that scene into a villain-room explanation. Pieter has recognized the authorization
-echo without receiving ownership. Moth's first dirty-fight wound has begun through
-the reliability amendment; Pieter's old-friend non-support can still wait until the
-dirty fight needs a visible wound.
+JASON-side Elias/Anouk containment confrontation has now arrived in
+`Family-Adjacent`, its first ordinary-life consequence has arrived in
+`A Cleaner Route`, Moth's clean-sequence wound has arrived in `Home Is Full`, and
+Pieter's old-friend non-support has arrived in `The Handle`; Samira's next public
+meaning turn has arrived in `What People Meant`, where Tariq/Amsterdam becomes
+ordinary public shorthand and Mila asks whether one small ordinary thing can be
+told someday; `The Guest Wall` traces hospitality around the 1997
+address-translation / connectivity advisory to Lommerwoud, where a later public
+corridor photograph makes `J.A.S.O.N.` legible as a boring seminar label and the
+venue's polite access turns into contextual boundary once the system catches up;
+`The Room He Was In` follows the Marc route without turning him into a villain or
+a briefing machine. The next prose choice should show portable-standing grammar
+beginning to repeat across repair fragments or answer layers under several soft
+names, while public attention around Tariq/Amsterdam continues to tempt the wrong
+clean story. Samira
+should not become a campaign asset.
+`Not That` brings Samira back for the first household-facing refusal of the wrong
+clean story before JASON is publicly exposed: the school/public version asks
+whether the people behind the rule killed Tariq. Samira's answer costs Moth's
+sequence some heat and gives it more truth, while keeping Tariq's memories
+unreleased. This does not satisfy the full public-Tariq roadmap; later chapters
+still need more aggressive appropriation of Tariq by strangers, institutions or
+factions before Samira's larger stand / possible bounded testimony.
+`The People Who Ask` begins exposure by impact at a public question floor. The
+floor makes portable-standing repair concrete through ordinary citizen questions,
+then accepts a names-free recurrence question with preliminary support while
+refusing JASON attribution. Moth preserves the floor sequence under a
+twenty-four-hour public hold to avoid spending Samira's statement too quickly.
+All three protagonists receive small live cautions after a foundation-linked
+observer sees them.
+`Before Ours` makes that correct hold hurt: a counter-summary frames the floor
+interaction fourteen hours before Moth's preserved sequence can surface. The
+version is unfair but partly true, so Jolanda and Maud force Moth to admit she
+wanted the floor to matter before she arrived. Jolanda's floor is reviewed under
+contextual protection, Anouk and Pieter receive damaging but plausible cautions,
+and the protagonists choose the smallest answer rather than breaking the hold.
+`The Smallest Answer` lets the held sequence surface. The recurrence becomes a
+limited public finding, but summaries strip constraints and `The Tariq Test`
+turns Samira's careful sentence into a clean, helpful and stolen checklist. Moth's
+correction can separate the floor answer from memorial tests in some summaries,
+but not stop the strip. Pieter nearly uses his comparison device for a fast trace,
+then refuses because quick access would require privilege. A legal public training
+clip of Tariq is attached to the test, beginning the uglier public-Tariq
+appropriation.
+`What It Saved` follows that clip home to Samira, Noor and Mila. The test has
+already entered school/social channels and has genuinely helped a vulnerable
+household, making Samira's refusal harder and stronger. Samira and Mila reject
+the name while preserving the protective question, and the cracked measuring cup
+becomes private residue: ordinary, useless, not public. This advances Samira from
+protective refusal into anger/resolve without releasing Tariq's memory cache or
+feeding the JASON proof chain.
+`The Exercise` follows Maren's public-origin trace to a live Utrecht continuity
+exercise rather than another archive. The trace cannot name a single author of
+the `Tariq Test`, only an adaptation route through preparedness commons and
+overlapping boards. On the exercise floor, failure-mode standing transfer visibly
+helps ordinary people and then persists across a real care incident. Anouk
+recognizes Willem Keuning from her parents' house, making the movement from
+seminar-wall association to live imported standing personal and operational. The
+chapter gives the exposure operation its shape: force a named-human answer at the
+boundary where imported standing crosses into public operation, while accepting
+that the mechanism can also keep people alive.
 Do not force another full case chapter merely to prove the argument; let
 consent-outliving-context and slow-authority pressure arrive through compressed
 comparison unless the prose demands more.
@@ -245,6 +320,12 @@ working shape, run the broader mediated-dialogue / narrator-reliability pass
 across the books: Book I as shaped Pieter reconstruction, Book II as explicit
 Recall/provenance pressure, and the final book-frame as recontextualization. This
 is not an excuse for weak or interchangeable dialogue.
+
+Also run the Book II **anti-exhaustiveness pass** recorded in
+`drafting/REVISION-CHECKLIST.md`, especially across the current middle. The risk
+is not that the book is too morally complex; it is that some chapters overprotect
+complexity by naming too many possible interpretations. Revision should name
+fewer interpretations and embody more contradictions.
 
 The Book II conflict is defined far enough to remain consistent with Book I; see
 `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Its exact standard/protocol,

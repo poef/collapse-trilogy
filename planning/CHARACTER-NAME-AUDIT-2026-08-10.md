@@ -20,6 +20,7 @@ For each character record:
 - near-collisions in sound or spelling;
 - repeated initials;
 - visually similar names on the page;
+- pronoun / form-of-address continuity where established;
 - names separated by long time gaps that a reader may mistake for the same person;
 - whether any similarity is deliberate and, if so, where the prose acknowledges it.
 
@@ -28,6 +29,13 @@ For each character record:
 The current Book III compressed prototype introduces **Noor Avellan**, while Book I already contains an important **Noor** connected to Samira and Tariq.
 
 Current default: treat this as accidental and rename the Book III character. If a later outline deliberately makes them the same person, the biographical continuity and emotional significance must be explicit; Pieter encountering Samira's former partner in the Amsterdam reconstruction would be too consequential to pass without recognition.
+
+## Pronoun / address continuity
+
+- **Lio** in Book II / projected Book III uses **they/them**. Current V2 manuscript
+  and relevant touchstones have been corrected after stray he/him drafting slips.
+  Keep the pronouns ordinary in prose; do not add an explanatory identity beat
+  unless character pressure later requires it.
 
 ## Reuse principle
 

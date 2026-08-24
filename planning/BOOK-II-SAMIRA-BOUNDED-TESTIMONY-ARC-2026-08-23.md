@@ -188,3 +188,21 @@ After exposure or alongside its immediate aftermath:
 
 Book II should end with her emotional journey having a real shape even though the
 political problem continues.
+
+## 24 August prose-test refinement: one-time witnessing
+
+`planning/BOOK-II-SAMIRA-ONE-TIME-WITNESSING-PROSE-TEST-2026-08-24.md`
+tests a sharper version of bounded testimony: not a release package, but a
+one-time public witnessing under family/archive limits.
+
+The refinement is that Samira's ultimate move may be to give the world something
+it can only repeat badly. People may attend, remember, speak afterward, misquote
+and misuse it, but they do not receive replay, public query, training use,
+derivative tests, reconstruction, simulation or an authorized Tariq model.
+
+This is promising because it makes the boundary native to a Recall world: the
+shock is not secrecy or paper nostalgia, but refusing retrievability in a society
+that expects meaningful things to remain available. It is also dangerous because
+scarcity creates attention and can make the act feel too philosophically neat. If
+used in the manuscript, keep the awkwardness: protests, accessibility objections,
+family disagreement, bad summaries, Mila's cost and Samira's uncertainty.

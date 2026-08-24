@@ -1,6 +1,21 @@
 # Book II JASON-side containment scene - Elias / Anouk
 
-**Status: STRONG PROVISIONAL BOOK II BACK-HALF DIRECTION**
+**Status: STRONG PROVISIONAL BOOK II BACK-HALF DIRECTION - PARTLY DRAFTED**
+
+Drafted embodiment:
+
+- `Family-Adjacent` stages Marc Dufour pressing Elias to shape Anouk's source
+  context before harsher actors do. Elias's contaminated choice is revision rather
+  than an overt order: he edits the damaging sentence into a cleaner, more usable
+  form.
+- `A Cleaner Route` stages the first consequence from Anouk's side: her presence
+  becomes expensive in an ordinary Overvecht mediation even though the clients
+  still respect her and the work succeeds.
+
+Future consequences may still use this note for Moth losing clean sequence,
+Pieter's quiet non-support from old friends, or Samira seeing public attention
+spend Tariq, but the core Elias/Anouk containment scene is no longer merely
+planned.
 
 This note records the need for one JASON-side scene after the protagonists have
 begun making the sequence answerable, but before the final exposure operation has

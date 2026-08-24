@@ -133,7 +133,7 @@ Mila found that comforting and unfair.
 
 Tijn took the blue drink.
 
-Lio moved the orange one slightly away from him.
+Lio moved the orange one slightly away from them.
 
 "The blue one is Amara's."
 

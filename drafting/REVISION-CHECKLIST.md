@@ -56,6 +56,59 @@ Read `drafting/WISDOM-OVER-CLEVERNESS.md`.
 
 Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 
+### Book II anti-exhaustiveness pass
+
+**Timing:** run during the Book II editorial pass, with special attention to the
+middle after the first procedural/JASON material has accumulated.
+
+Current risk: Book II sometimes tries too hard to keep every interpretation
+available and unnamed objection answered. This can turn moral complexity into
+interpretive inventory: useful but violating, violating but not evil, not evil
+but harmful, harmful but necessary, necessary but capturable, and so on. The
+result may be philosophically fair but novelistically overprotected.
+
+Editorial rule: **name fewer interpretations; embody more contradictions.**
+
+For each dense scene, mark sentences that exist mainly to prevent a reader from
+misreading the moral balance. Keep only the ones required for plot legibility,
+viewpoint fairness or future payoff. Cut or convert the rest into behaviour,
+objects, delay, silence, public reaction or consequence.
+
+Tests:
+
+- If a character's face, action or refusal already carries the contradiction,
+  remove the explanatory sentence.
+- If two consecutive sentences both say why the same thing is complicated, keep
+  the one with more character pressure and cut the accounting.
+- If a paragraph reads like a list of possible reader objections, replace it with
+  one material objection in the world.
+- If the prose says `not X, not only Y, also Z` repeatedly, ask whether the scene
+  can let X/Y/Z coexist without naming all three.
+- If a line exists mainly to demonstrate authorial fairness, distrust it.
+- If removing the explanation makes the scene genuinely misleading rather than
+  richer, restore a smaller, more local cue.
+
+Priority zones:
+
+- middle Book II procedural chapters where Moth/Pieter/Anouk discuss recurrence,
+  source contamination, standing and answerability;
+- public summaries and counter-summaries after the question floor;
+- JASON-adjacent dialogue where characters explain why the hidden mechanism is
+  both guilty and socially useful;
+- Samira/Tariq public-meaning chapters, especially where the book may overstate
+  that appropriation can help while still being wrong.
+
+Good models to preserve:
+
+- a stolen `Tariq Test` helping one vulnerable household, without needing every
+  implication named;
+- the cracked measuring cup as private residue, because it refuses usefulness
+  without explaining refusal;
+- the continuity exercise helping people before Anouk recognizes Willem, because
+  the contradiction is embodied before interpreted;
+- one protest sign or one bad public summary standing in for a whole objection
+  field.
+
 ## Character pass
 
 - Can the reader infer desire from action?
@@ -95,6 +148,57 @@ Read `drafting/BOOK-REVISION-PRINCIPLES.md` before applying this pass.
 - Does retrospective Pieter supply the exact moral diagnosis the reader could form unaided?
 - Does an apology sound like the final formulation reached years later rather than what this person can say now?
 - Does the narrator understand the sentence without yet having lived inside its consequences?
+
+### Book II weather motif / diction audit
+
+**Timing:** run during the Book II editorial pass, not during current drafting.
+
+Current active V2 count after chapter 32: `weather` appears about thirty-one times,
+including the chapter title `The Weather Between Them`. This is not automatically a
+problem because **context as weather** is a real Recall-native motif, especially
+around Mila's generation and ambient social/institutional pressure. But the word is
+beginning to do too many jobs.
+
+Editorial rule: keep `weather` where it means ambient context, social atmosphere,
+Recall-mediated background or literal weather. Reduce or replace it where it merely
+means trouble, baggage, contamination, public attention, appointments, pressure or
+unspecified mood.
+
+Suspicious current examples to test:
+
+- `Mila had inherited fixing as weather.`
+- `The Hague following her like weather.`
+- `appointments arranged as if they had been weather.`
+- `enter the advisory weather...`
+- `become part of its weather.`
+- `heritage review had arrived with weather.`
+
+Likely keepers:
+
+- `The Weather Between Them`
+- `The roof was where school put weather it did not want in the corridors.`
+- `Recognition had become a weather front.`
+
+### Book II 1997/NAT plausibility audit
+
+**Timing:** run when revising the Lommerwoud / `The Guest Wall` sequence and any
+Book I seed that makes Pieter aware of JASON.
+
+Current risk: the draft may imply that a local Dutch hotel seminar in 1997 had
+material impact on NAT itself. That stretches credibility. NAT/private address
+space already has earlier public technical history, so JASON should not appear to
+have invented, authored or substantially redirected the technology.
+
+Revision rule: make the 1997 Lommerwoud material about **institutional adoption
+and governance consequences**, not technical origin. JASON-adjacent people noticed
+what private address space, gateways, relays, procurement language and civic
+continuity assumptions would make normal inside public infrastructure. Their
+leverage is downstream: defaults, accountability vocabulary, hosted rooms, managed
+exceptions and people placed near future fulcrums.
+
+Keep the clue banal: they found a venue-history remnant that shows serious people
+watching an already-underway transition, not a hidden room where the future of the
+Internet was decided.
 
 ## Mediated-dialogue / narrator-reliability pass
 
@@ -146,6 +250,23 @@ but they cannot excuse under-differentiated dialogue.
   insight by the same rhetorical route.
 - Mark which similarities are intentional world/narrator effects, and revise the
   rest as craft failures rather than explanations waiting to be revealed.
+
+### Book II room / architecture metaphor in dialogue
+
+**Timing:** run with the Book II character voice / dialogue pass.
+
+The architecture / room / building motif is valuable when the prose treats Recall,
+institutions and social systems as lived infrastructure. Preserve that instinct.
+But recent chapters may overuse `room` in dialogue as conceptual shorthand: hidden
+room, old rooms, the room as answer, room becoming standards, room becoming enemy,
+etc. This can make different characters sound like they share the author's working
+metaphor rather than their own pressures.
+
+Editorial rule: keep room/building language where it arises from place, institution
+or visible architecture. Test dialogue uses more harshly. If a character can say
+the same thing as `network`, `process`, `people`, `standing`, `route`, `authority`,
+`seminar`, `committee`, `habit`, `trust` or a concrete action, prefer the less
+metaphorical option unless the local scene has earned the room image.
 
 ## Book I next-pass continuity seeds
 
@@ -283,6 +404,26 @@ Apply `drafting/CONCEPTUAL-ACCESSIBILITY-AUDIT.md` whenever a scene depends on p
 - What must still be done manually here?
 - Why does the scene happen in this place rather than a generic future room?
 - Which worldbuilding fact can remain visible without explanation?
+
+## Book II worldbuilding orientation pass
+
+Use `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md`. Apply only where
+it helps plot, emotion, reader orientation or continuity; do not add material
+merely to satisfy a review.
+
+- Does the 2048 interface stack become clear enough through mundane action:
+  personal overlay/context, room surfaces, public displays, household systems and
+  Recall context?
+- Where reputation or review status propagates quickly, is the data path clear
+  enough to avoid generic social-credit flattening?
+- Are fast institutional reactions visibly automated interim contexts, advisory
+  flags, provisional summaries or relevance states rather than full determinations?
+- Does the Dutch setting remain an intentional egalitarian competence zone rather
+  than a generic future city?
+- Do edges of that competence zone appear only when they create plot, character or
+  thematic pressure?
+- Are there enough normal people who ignore nuance, leave defaults unchanged,
+  misunderstand settings, use the wrong vocabulary or cannot be bothered?
 ## Book-title and uniform-polish pass
 
 - Do the chapter titles work as a sequence rather than a collection of isolated good lines?

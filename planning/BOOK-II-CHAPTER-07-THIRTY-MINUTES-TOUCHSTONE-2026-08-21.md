@@ -186,7 +186,7 @@ The answer did not come immediately.
 Samira was grateful and furious. She wanted Moth to have the decency to know and
 the decency not to know too quickly.
 
-At 21:03, Moth answered.
+With 21:03 remaining, Moth answered.
 
 **Because it means the rule was waiting.**
 
@@ -265,7 +265,7 @@ The room accepted this.
 
 Moth did not thank it.
 
-At 16:44, a notice appeared in Samira's kitchen.
+With 16:44 remaining, a notice appeared in Samira's kitchen.
 
 It did not come from Moth.
 
@@ -399,7 +399,7 @@ He had withdrawn the challenge.
 
 Moth did not believe he had stopped worrying.
 
-At 09:27, she sent Samira the next permitted result.
+With 09:27 remaining, she sent Samira the next permitted result.
 
 **The rule was challenged before Amsterdam. The challenge was withdrawn after
 clarification. I do not yet know whether the withdrawal was voluntary.**
@@ -427,7 +427,7 @@ The difference mattered.
 
 It did not help.
 
-At 07:52, Moth found the clarification.
+With 07:52 remaining, Moth found the clarification.
 
 It was only four sentences.
 

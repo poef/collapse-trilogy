@@ -90,9 +90,11 @@ The Chapter 10 touchstone suggests a viable small nucleus:
   comfortable making corrections that others experience as badly timed but often
   necessary. His family practice around private food/context records is a small
   route into non-total Recall life without making him anti-technology.
-- **Lio:** careful, observant, reliant enough on assessment/mediation structures
-  that Samira's sentence genuinely helps them name a lived problem. They are not a
-  pure pro-Recall position; they understand both help and reduction from inside.
+- **Lio:** uses **they/them** pronouns. Careful, observant, reliant enough on
+  assessment/mediation structures that Samira's sentence genuinely helps them name
+  a lived problem. They are not a pure pro-Recall position; they understand both
+  help and reduction from inside. Do not make their pronouns a thematic lecture;
+  keep them ordinary and socially settled unless later prose earns conflict.
 
 The useful dynamic is not a balanced panel. It is friendship:
 

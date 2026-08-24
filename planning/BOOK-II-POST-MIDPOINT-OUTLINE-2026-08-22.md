@@ -397,19 +397,142 @@ or related to active public controversy and therefore pre-contaminated.
 Touchstone:
 `planning/BOOK-II-CHAPTER-25-NOT-ONE-OF-YOURS-TOUCHSTONE-2026-08-23.md`.
 
-### 26. Levers across decades
+### 26. Not Solely - drafted
 
-Moth, Pieter and Anouk accumulate ordinary interventions around boards, standards,
-appointments, emergency procedures, consultancies, technical transitions and
-institutional succession. A few names and lines recur too often near places where
+Ruth files a narrow pre-existing-material note and declares relation to active
+controversy rather than taking the cleaner false route. The public answer layer
+moves one notch: the recurrence question is no longer dismissible solely because
+Moth, Anouk or Pieter touched it. It is not true, not proven and not attributed;
+it is `supportable with constraints`.
+
+Moth, Anouk and Pieter align around method without becoming a team. Moth protects
+Ruth's independence; Pieter names how answer classes will split once names enter;
+Anouk catches the danger in Pieter's method, because clean sequence can make her
+childhood wait politely behind grammar. The first bad summary comes from ordinary
+civic infrastructure, not enemy propaganda, and is accurate enough to hurt.
+
+The chapter ends when Anouk's inherited access summary offers
+`source-context stabilization`, showing that family is becoming an answer before
+she chooses one. Elias has not acted yet, but the room around him has begun.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-26-NOT-SOLELY-TOUCHSTONE-2026-08-23.md`.
+
+### 27. Family-Adjacent - drafted
+
+Marc Dufour visits Elias as a family-adjacent insider after Ruth's note changes
+the field. The scene is not a villain-room explanation. Marc argues that Anouk is
+now part of public context and that if Elias does not help shape that context,
+people with less reason to remember her at ten will.
+
+Elias sees the breach but becomes complicit by editing the harmful sentence into a
+cleaner, more usable form. The central moral turn is not formal authorization but
+revision: **You edited it.** The larger JASON fear is foreshadowed only through
+old shorthand and relationship pressure, not explained.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-27-FAMILY-ADJACENT-TOUCHSTONE-2026-08-23.md`.
+
+### 28. A Cleaner Route - drafted
+
+Anouk's containment wound lands through an ordinary Overvecht corridor mediation.
+A client apologizes before sitting down; another looks to Harun. The issue is not
+that they reject Anouk, but that her name now makes the agreement travel less
+cleanly. Harun takes lead while Anouk remains internal review, and the work
+succeeds.
+
+This makes the cost felt rather than explained: Anouk's competence has become
+expensive for people who still need her. Nienke names the wound: Anouk is not the
+contamination, she is the person made expensive. At the edge, public attention is
+not yet seeing JASON; it is seeing an Amsterdam/Tariq-shaped systemic
+authorization concern.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-28-A-CLEANER-ROUTE-TOUCHSTONE-2026-08-23.md`.
+
+### 29. Home Is Full - drafted
+
+Moth calls Maud because a live arrival order is about to be normalized into a
+cleaner answer. Maud refuses to become emergency infrastructure because Bente has
+her own privacy wound: a school layer answered too well about why Lina keeps
+coming home there. Maud is right to choose her daughter.
+
+Moth files without independent continuity support. The record is not destroyed;
+raw arrival order is preserved under delayed validation while the public-answer
+layer generates a coherence view that puts Amsterdam/Tariq first and buries the
+1997 address-translation advisory in `historical infrastructure analogies`.
+Moth loses the shape by which the pattern found her, and her reliability note is
+amended for heightened sequence sensitivity.
+
+The chapter partially drafts both the dirty-fight wound and the Book I NAT /
+address-translation callback, without explaining the callback yet.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-29-HOME-IS-FULL-TOUCHSTONE-2026-08-23.md`.
+
+### 30. The Handle - drafted
+
+Pieter takes Moth's dirty appendix and the 1997 address-translation advisory to
+Koen in Amersfoort. Koen explains enough to redirect the question: address
+translation, gateways, relays and managed access points create **handles**, places
+where policy can stand. This does not prove conspiracy and does not make NAT
+guilty.
+
+Koen refuses to attach his name because people around him depend on systems that
+translate, infer, relay and ask help before anyone falls. He helps Pieter ask a
+better question without making the appendix clean: look for hospitality around
+the advisory before it became public - hosts, sponsors, observers, funding routes
+and harmless wording.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-30-THE-HANDLE-TOUCHSTONE-2026-08-23.md`.
+
+### 31. What People Meant - drafted
+
+Samira hears Tariq / Amsterdam becoming public shorthand in ordinary life, first
+from someone who means well and is frightened for her own mother. The public
+question is not wrong, but it is already making Tariq smaller than himself.
+
+Mila, Amara, Tijn and Lio gather at the house around a game whose rules do not
+need to become evidence. Their disagreement lets the family feel the cost of
+Tariq becoming language: people asking better questions may help others, and it
+still hurts. Mila asks whether they can tell people one small ordinary thing about
+Tariq. Samira reaches only `maybe someday`.
+
+This begins Samira's turn toward bounded testimony without launching it. Privacy
+remains right; silence is starting to fail.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-31-WHAT-PEOPLE-MEANT-TOUCHSTONE-2026-08-23.md`.
+
+### 32. Hospitality around the advisory - drafted
+
+Moth, Pieter and Anouk trace hosts, sponsors, observers, funding routes, wording
+changes and appointments around the old address-translation advisory and adjacent
+standards/policy rooms. A few names and lines recur too often near places where
 small legitimacy produced large downstream control.
 
-Plant the Book I NAT / address-translation callback here as one banal historical
-fulcrum among several. The disturbing fact is not that JASON invented NAT or
-controlled Internet history. The disturbing fact is that JASON-linked people
-recognized pressure points early and tried to preserve leverage around them.
+Do not make this a montage of JASON behind every infrastructure change. The
+disturbing fact is not that JASON invented NAT or controlled Internet history.
+The disturbing fact is that JASON-linked people recognized pressure points early
+and tried to preserve leverage around them.
 
-### 27. The continuity settlement
+This is the connective beat that can widen the conspiracy from Amsterdam/review
+to a broader ecology without making the public see JASON yet.
+
+Drafted as `The Guest Wall`: Moth, Pieter and Anouk visit Lommerwoud because of
+1997 connectivity / address-translation hospitality. The 1997 material is banal
+and public. The stronger discovery arrives sideways through a 2031 corridor
+photograph labelled `J.A.S.O.N. Spring Seminar` / `Joint Advisory Seminar on
+Operational Necessity`, with Nell, Saira and Marc visible. The hotel is initially
+helpful until the context layer catches up; then politeness becomes boundary. They
+leave with caption, classification shift, a partial banner line and Femke's staff
+history hint, not with a solved archive.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-32-THE-GUEST-WALL-TOUCHSTONE-2026-08-23.md`.
+
+### 33. The continuity settlement - partly drafted
 
 The deferred certification annex is not revived as the same meeting. Instead,
 public institutions move toward a broader repair package after 09:00: a continuity
@@ -427,15 +550,31 @@ continuity legitimacy language, emergency-accountability tools, institutional
 reassurance after the relay fight. Only later should the protagonists realize that
 these fragments are composing into a settlement that can launder the old network.
 
-### 28. The dirty fight is felt
+Partly drafted as `The Room He Was In`: Anouk follows the Marc route in person,
+without helpful channel mediation, and forces him to say what the Lommerwoud room
+was. Marc does not provide a map or full JASON motive. He makes the next pressure
+legible as a move rather than an exact phrase: standing that can travel between
+systems during failures. His shorthand is `continuity eligibility`, but the public
+language may use softer terms around care, authority, continuity and failure. The
+move is needed, repair-coded and capturable. The danger is not that JASON becomes
+visible as JASON, but that the old inherited standing survives inside public
+repair and becomes standards.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-33-THE-ROOM-HE-WAS-IN-TOUCHSTONE-2026-08-23.md`.
+
+### 34. The dirty fight is felt - partly drafted
 
 Once the method becomes traceable, the opposition fights dirty through impact
 rather than melodrama. Pick a few real harms and let them matter:
 
 - Moth loses one source, sequence or preservation path because it is lawfully
-  normalized before she can hold it.
+  normalized before she can hold it. **Drafted in `Home Is Full`: raw arrival
+  order survives, but the live public-answer shape is normalized before she can
+  hold it.**
 - Anouk is treated as compromised by the very inheritance that gives her access.
-- Pieter asks a named old friend for help and receives quiet non-support.
+- Pieter asks a named old friend for help and receives quiet non-support. **Drafted
+  in `The Handle`: Koen helps Pieter ask a better question but refuses attachment.**
 - Parallel to this fight, Samira begins seeing public stories drift toward the
   useful but unsupported claim that JASON selected or killed Tariq. Do not imply
   that this drift is simply an enemy tactic. Some of it is public hunger for a
@@ -447,32 +586,21 @@ rather than melodrama. Pick a few real harms and let them matter:
 
 Do not scatter generic inconvenience everywhere. Choose concrete wounds.
 
-### 29. Elias's limited measure
+### 35. Elias's limited measure - drafted / consequence still unfolding
 
-After the protagonists have felt discrediting from their side, include one
-JASON-side containment scene. Do not make it a villain-room explanation. Its job is
-to confirm that some of the context damage is deliberate while leaving much of it
-as ordinary institutional self-protection.
+After the protagonists have felt discrediting from their side, the JASON-side
+containment scene arrives as `Family-Adjacent`. It does not explain JASON; it
+shows Marc pressing Elias and Elias becoming complicit by editing a cleaner source
+context attachment.
 
-Elias is confronted because Anouk has become both route and threat. Her public
-source conflict, childhood names and contact with Moth endanger the network's old
-operating condition. The pressure is personal: if he does not contain her, someone
-without family standing will.
+The immediate consequence arrives in `A Cleaner Route`: Anouk's presence becomes
+expensive for ordinary mediation work. Further consequences can still unfold
+through Moth losing clean sequence, Pieter facing quiet non-support and Samira
+seeing public attention spend Tariq.
 
-Elias or his line authorizes a bounded containment measure. The limiting language
-is sincere: preserve invisibility long enough to prevent worse capture, protect a
-larger warning, quarantine the inheritance problem, or stop the map from becoming
-false public certainty. The strongest current shape is that Elias chooses to make
-Anouk less credible in order to keep her safe: a limited family/source-context
-attachment, warning, or disclosure that protects her from harsher action while
-wounding her authority and Moth's sequence.
+See `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md`.
 
-The measure causes harm outside its boundary. This must not feel like random
-villainy. It should prove Elias can damage people while believing he is preventing
-greater damage, so his later handoff arrives as morally dangerous rather than
-wise. See `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md`.
-
-### 30. Samira removes the easy lie
+### 36. Samira removes the easy lie - seeded, not complete
 
 The public story tries to simplify the widening evidence into `JASON killed
 Tariq`. That accusation is tactically useful and unsupported. Samira returns to
@@ -490,13 +618,26 @@ wants. This release is not evidence owned by the investigation, and the operatio
 must not depend on it. It is Samira's attempt to make true use possible while
 resisting clean use.
 
-**Part turn:** the current capture route can be opposed, the larger JASON ecology
-can be traced, containment has caused harm, and the protagonists have refused the
-easiest story.
+Seeded by `Not That`, with the public simplification still one step less specific
+than JASON and still relatively respectful: Mila's school context asks whether
+the people behind the rule killed Tariq. Samira answers publicly that this is not
+what the family knows. The cleaner sentence costs Moth's sequence some heat and
+gives it more truth. Samira does not release a memory yet.
+
+Do not treat `Not That` as satisfying the full roadmap. Tariq still needs to
+become more publicly appropriated: strangers, institutions or factions taking him
+up for their own purposes, increasing pressure to label him cleanly, and forcing
+Samira toward a larger stand later. The later stand may involve bounded testimony,
+but it must remain separate from the proof chain.
+
+**Part turn target:** the current capture route can be opposed, the larger JASON
+ecology can be traced, containment has caused harm, and the protagonists have
+refused the easiest story. This target is not fully complete until the larger
+Tariq-appropriation beat has happened.
 
 ## Part VI - Exposure by impact
 
-### 31. Nobody becomes the team
+### 37. Nobody becomes the team - partly drafted
 
 Before the operation, prevent campaign fantasy. Anouk acts as herself, not as a
 source owned by Moth or Pieter. Moth must accept that Maud's friendship has limits
@@ -506,7 +647,29 @@ becoming a permanent symbol.
 
 They can work together. They do not become frictionless.
 
-### 32. A place sequence cannot fake
+Partly drafted as `The People Who Ask`: Moth, Anouk and Pieter take the question
+to a public civic answer floor. They work together only by accepting limits:
+Moth asks, Anouk withholds names/inherited access, Pieter keeps his device unused
+until bounded. The floor shows portable-standing repair through ordinary citizen
+questions before the protagonists' own answer is accepted.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-35-THE-PEOPLE-WHO-ASK-TOUCHSTONE-2026-08-24.md`.
+
+`What It Saved` follows through from the public clip into Samira's household.
+The `Tariq Test` is legal, ugly and genuinely helpful to at least one vulnerable
+person, which prevents the chapter from simplifying public appropriation into
+mere villainy. Samira and Mila answer by refusing the name while not forbidding
+the protective question. The cracked measuring cup becomes private residue:
+ordinary, useless, not public, and therefore exactly what the public field cannot
+properly consume. The chapter ends with Samira's promise to do something they
+cannot turn into a test. This advances anger/resolve but still does not release
+the bounded memory cache or supply evidence to the investigation.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-38-WHAT-IT-SAVED-TOUCHSTONE-2026-08-24.md`.
+
+### 39. A place sequence cannot fake
 
 The climax needs a place because a live procedure, person, original sequence or
 institutional act cannot be reached adequately at information distance. Exact
@@ -520,7 +683,42 @@ trusted civic / Recall-adjacent answer layers must treat the sequence as support
 rather than merely alleged. This makes the truth answerable; it still does not
 guarantee that people will ask.
 
-### 33. Make it worse before making it true
+`The People Who Ask` is not the climax but prototypes the method: a physical
+public place realizes a recurrence question in arrival order. It makes existence
+answerable after a twenty-four-hour hold, while preserving ordinary citizens from
+being turned into attachments or proof.
+
+`Before Ours` shows the cost of that prototype: the twenty-four-hour hold protects
+Samira and the integrity of the sequence, but it lets an unfair/partly true
+counter-summary frame the floor interaction first. This is a key example of the
+book's next rule: correct method can still hurt people and create tactical
+vulnerability.
+
+`The Smallest Answer` lets the held sequence surface into the already-contaminated
+public field. The recurrence becomes a limited public finding, but summaries
+strip away constraints and a civic account creates `The Tariq Test`, a clean,
+helpful and stolen checklist derived from Samira's careful sentence. Pieter
+nearly uses his comparison device to trace the strip quickly, but refuses because
+quick access would require privilege; Maren is asked for a slower public-origin
+trace. The chapter ends when a legal public training clip of Tariq is attached to
+the test. This begins the uglier public-Tariq appropriation; it does not complete
+Samira's larger stand.
+
+Drafted as `The Exercise`: Maren's trace cannot name a single author of the
+`Tariq Test`, only an adaptation path through civic-preparedness commons and
+overlapping boards. The route points to a live Utrecht continuity exercise where
+Moth, Pieter and Anouk observe failure-mode standing transfer under simulated
+network degradation. The mechanism visibly helps ordinary people, then persists
+across a live care incident. Anouk recognizes Willem Keuning from her parents'
+house, shifting the evidence from seminar-wall association to present operational
+movement. The chapter does not expose JASON; it gives the exposure operation its
+needed shape: force a named-human answer at the boundary where imported standing
+crosses into public operation.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-39-THE-EXERCISE-TOUCHSTONE-2026-08-24.md`.
+
+### 40. Make it worse before making it true
 
 Moth supplies sequence. Anouk opens inherited access under her own conditions.
 Pieter performs one bounded technical intervention rather than taking command.
@@ -533,7 +731,7 @@ cannot invisibly compose authority will sometimes be slower, less smooth and les
 helpful. This cost helps the ending: exposing JASON is necessary and still makes
 some things worse.
 
-### 34. The bounded victory
+### 41. The bounded victory
 
 The current capture campaign fails. The continuity settlement, in captured form,
 is suspended, stripped or made unusable. Enough names, boards, families, patrons,
@@ -550,7 +748,7 @@ Elias controlled the exposure or that Convergence made the protagonists do it.
 
 ## Part VII - The road after impact
 
-### 35. Public names
+### 42. Public names
 
 JASON becomes visible as sequence rather than chart: names, families, boards,
 offices, patrons, contradictory interventions, living members, dead authorities
@@ -561,7 +759,7 @@ guilty and merely adjacent people are sorted into invented camps. Anouk's surnam
 becomes public weight. The NAT callback should already be recognizable by now; if
 not, this is the latest place it can land without overloading the final chapter.
 
-### 36. Food after winning
+### 43. Food after winning
 
 Give the victory breath before Elias. Food, fatigue, humour, embarrassment,
 damaged relationships and interrupted obligations belong here. The world is not
@@ -576,7 +774,7 @@ easier for strangers to love and harder for causes to simplify, while Samira, No
 and Mila become briefly almost celebrities. Samira refuses to spend her life
 policing every misuse.
 
-### 37. The Road
+### 44. The Road
 
 Use the preserved closing touchstone after exposure, not as the exposure itself.
 By this point the world already knows the name JASON, though not what it meant.
@@ -587,7 +785,7 @@ moment; Anouk resists both her father's frame and simple inversion of him; Piete
 receives Elias's direct connection after the network's old operating condition has
 failed.
 
-### 38. Forecast archive / Convergence
+### 45. Forecast archive / Convergence
 
 This may be the second half of `The Road` or a short final chapter. Elias is
 disgraced, damaged and no longer able to steward the network. He does not ask for
@@ -610,10 +808,12 @@ what forms of plurality can survive inside or outside it.
 - **Samira:** refuses aggregate consent, refuses the clean murder accusation and
   chooses consequential action without turning Tariq into a verdict. She receives
   real breathing room after 09:00 and then returns because public meaning tries to
-  spend her brother again. Her bounded testimony is emotionally central but
-  structurally separate from the JASON proof chain: it answers simplification, not
-  the mystery. Her public language reaches Mila's life without making Mila merely
-  a cost.
+  spend her brother again. `What It Saved` moves her from refusal into anger and
+  resolve: she accepts that the question can protect people while refusing the
+  naming, and she recognizes that her next act must resist public optimization.
+  Her bounded testimony is emotionally central but structurally separate from the
+  JASON proof chain: it answers simplification, not the mystery. Her public
+  language reaches Mila's life without making Mila merely a cost.
 - **Moth:** moves from preserving admissible evidence toward accepting
   responsibility for the public sequence she creates. Her cleared status teaches
   her that objection can become assurance once safely absorbed.

@@ -815,9 +815,9 @@ Mila picked it up.
 
 Amara laughed too loudly.
 
-Lio took one of the unopened drinks and handed another to Tijn without asking. He
-took the wrong one, noticed, and kept it because not every correction deserved a
-system.
+Lio took one of the unopened drinks and handed another to Tijn without asking.
+They took the wrong one, noticed, and kept it because not every correction
+deserved a system.
 
 They went to the roof.
 
