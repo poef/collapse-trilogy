@@ -101,7 +101,7 @@ Its trilogy functions:
 | The city remembers | Recall scales and becomes genuinely civic; emergency/control tension appears. | A | Protect but prevent Book II ideology from arriving as lecture. |
 | The right to opacity | Public right/limit becomes explicit through lived stakes. | A | Protect as Book II bridge and Samira foundation. |
 | Who shaped this? | JASON notices Pieter/Recall topology; late hidden-plot acceleration. | A | Protect but keep JASON bounded and possibly wrong. |
-| Before the words | Low-compression pre-Amsterdam human presence. | A | Protect. This is the runway to catastrophe. |
+| Before the words | Former pre-Amsterdam standards-meeting runway. | cut from V3 | Do not restore as a separate chapter unless a new independent human reason appears. Its explanatory burden now belongs after Amsterdam. |
 | Amsterdam Centraal | Recall works, people are saved, Tariq dies, hidden trace matters. | A | Protect simultaneity. No single-cause simplification. |
 | The record | Aftermath: grief, evidence, guilt, mystery handoff. | A | Protect. It closes Book I and opens Book II without absolution. |
 

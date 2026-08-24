@@ -1,5 +1,8 @@
-# Collapse - Book II Manuscript V3
+# Agency
 
+## Book II of the Collapse Trilogy
+
+<!--
 **Status: WORKING REVISION COPY - NOT CANON**
 
 Assembled 21 August 2026 from the current Book II opening touchstones.
@@ -9,6 +12,7 @@ Updated 23 August 2026 with an abstraction-load and anti-essay revision pass ove
 Updated 24 August 2026 with provisional Chapters 25-45 and continuing scene-level revisions.
 Copied from the now-closed Book II V2 draft on 24 August 2026 for conservative
 tidying, continuity, voice, clarity and reader-legibility revision.
+-->
 
 ---
 

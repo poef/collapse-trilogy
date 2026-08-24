@@ -432,9 +432,9 @@ Only now does someone pull Pieter's history. Old institutional conflicts, the fa
 
 Lowest-compression movement. The book has earned the right to stop summarizing.
 
-## 43. Before the words / Amsterdam Centraal
+## 43. Amsterdam Centraal
 
-Samira, Pieter, Tariq and the mature Recall world collide with a civic/transport crisis. Connected strangers coordinate with extraordinary humanity and speed. Recall works exceptionally well.
+Samira, Tariq and the mature Recall world collide with a civic/transport crisis. Connected strangers coordinate with extraordinary humanity and speed. Recall works exceptionally well. Pieter is absent from the live catastrophe and must encounter his fingerprints afterward through the record.
 
 A hidden JASON intervention affects some reachable choice, timing or constraint, but the event must remain largely explainable through the legitimate system itself.
 
@@ -443,6 +443,12 @@ People are saved.
 Tariq dies.
 
 **Guardrail:** do not make his death punishment for Pieter, proof that Recall is bad, or a secret JASON murder that simplifies the moral problem.
+
+**24 August V3 revision:** the former pre-Amsterdam standards chapter `Before the words`
+has been cut. Do not restore an on-page June rule meeting merely to prepare the
+reader. The refuge/right-to-opacity groundwork belongs before Amsterdam; the
+emergency standard and Pieter's causal implication become legible afterward in
+`The record`.
 
 ## 44. The record
 

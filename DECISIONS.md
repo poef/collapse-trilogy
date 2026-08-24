@@ -2,6 +2,88 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-24 — Book II V3 should cut machinery that no longer serves novel pressure
+
+**Status:** CURRENT BOOK II V3 REVISION PRINCIPLE
+
+**Decision:** The Book II V3 chisel pass should cut substantially more procedural
+and bureaucratic machinery than the initial conservative audit implied. Book II is
+no longer a fair-play mystery that must let the reader reconstruct every mechanism
+from complete evidentiary detail. It is now a grief/conspiracy/public-exposure
+novel whose machinery earns space only when it changes plot pressure, character
+arc, emotional stakes or the moral centre.
+
+Explanatory sections about Recall-era bureaucracy, answerability, standing,
+source conflict, recurrence, public summaries or continuity repair should be
+treated as expendable unless they are doing one of three things on page:
+
+- making a character choose, lose, refuse, misread, expose themselves or pay a
+  cost;
+- making the public/JASON pressure felt through life, access, reputation, care,
+  grief or ordinary inconvenience;
+- clarifying only the minimum practical stakes a reader needs in order to follow
+  the next action.
+
+**Reason:** Several Book II chapters still contain the scaffolding that helped the
+draft discover the plot. That scaffolding now risks turning the middle into a
+sequence of essays about future governance. The reader does not need all the
+machinery; the reader needs to feel what the machinery does to people.
+
+**Consequences:** During V3 revision, prefer cutting whole explanatory paragraphs
+over polishing them. Preserve invented terms only where they become emotionally or
+procedurally necessary. Do not cut ordinary residue merely because it is not plot;
+cut optimized explanation that makes the novel sound like it is proving its own
+outline.
+
+### 2026-08-24 — Open Book I V4 for the essay-function chisel pass
+
+**Status:** CURRENT PROCESS DECISION
+
+**Decision:** Preserve `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` as the complete
+Book I reference draft after the pre-Amsterdam standards chapter cut, and create
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md` as the active Book I working copy for
+the next pass.
+
+The next Book I pass should audit chapters and scenes for essay-function: material
+that exists mainly to prove, pre-explain, or prepare a later thematic point rather
+than create life, pressure, consequence or character. Changes should proceed by
+diagnosis first, then rescue/merge/cut decisions. Do not cut residue merely because
+it does not advance plot.
+
+**Reason:** V3 now preserves the major structural discovery around the cut
+pre-Amsterdam chapter. V4 gives the project a clean surface for chiseling without
+erasing the version that found the stronger shape.
+
+**Consequences:** All future Book I prose changes should target V4 unless the
+author explicitly asks to modify V3. V3 remains available for comparison and EPUB
+reading of the post-cut state.
+
+### 2026-08-24 — Cut Book I's pre-Amsterdam standards chapter
+
+**Status:** CURRENT BOOK I V3 STRUCTURAL DECISION
+
+**Decision:** Remove `Before the words — Amsterdam, June 2048` as a separate Book I
+chapter. Do not replace it with another pre-catastrophe standards meeting. The
+chapter made Samira and Tariq participate too directly in the creation of the exact
+rule-space that later allowed Tariq's death, which made Amsterdam feel overdesigned
+and essay-like rather than tragic.
+
+Preserve the useful material elsewhere only where it has independent scene life:
+the refuge, key, call-point and right-to-opacity groundwork remain in `The right
+to opacity`; Pieter's aging / anticipatory assistance texture is lightly moved into
+the post-hearing restaurant scene; the emergency standard and Pieter's causal
+fingerprints are discovered after Amsterdam in `The record`.
+
+**Reason:** Book I should not ask the reader to watch the moral mechanism assembled
+in advance and then admire the payoff. Amsterdam works better when separate
+reasonable systems collide under pressure and the rule becomes legible afterward,
+when explanation has emotional cost.
+
+**Consequences:** Future revisions should not reintroduce an on-page June meeting
+merely to clarify Book II mechanics. Book II's early reveal that the relevant rule
+existed before Amsterdam remains intact, but Book I should let that knowledge arrive
+through aftermath rather than preloading it as courtroom exhibit.
+
 ### 2026-08-24 — Pieter's final book should echo Samira's bounded witnessing
 
 **Status:** CURRENT BOOK III ENDING PRINCIPLE

@@ -1,6 +1,6 @@
-# Collapse
+# Emergence
 
-## Book I — Emergence
+## Book I of the Collapse Trilogy
 
 <!--
 Version 3 working manuscript, branched from COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md
@@ -16,7 +16,7 @@ Naming decisions:
 - StudentNet: the student association governing the student side of CampusNet.
 -->
 
-# The confession
+---
 
 This is the third time I’ve seen the world end.
 This time, it was because of me.
@@ -11813,7 +11813,7 @@ The channel had opened two weeks earlier.
 
 The summaries were accurate enough to become wrong only when used.
 
-At the meeting, the city’s planning agent presented a compatibility map. Most demands converged around continuous residence, accessible routes, guaranteed return and limits on night work. The map displayed one unresolved cluster in amber.
+At the meeting, the city’s planning agent presented a compatibility map. Most demands clustered around continuous residence, accessible routes, guaranteed return and limits on night work. The map displayed one unresolved cluster in amber.
 
 **GROUND-FLOOR FUNCTIONS.**
 
@@ -12672,6 +12672,8 @@ Tariq had filed thirteen objections.
 
 All had been acknowledged.
 
+One concerned the telephone. It passed its monthly test from the access threshold and failed whenever water entered conduit four. The station had classified the report as maintenance context, not operational need.
+
 The hearing channel displayed them as one stable position:
 
 > Preserve manual refuge until equivalent non-mediated safety path exists.
@@ -12802,6 +12804,10 @@ He put the key in his jacket.
 After the hearing, Samira met Pieter in a restaurant near the river. There were no menus. Their systems had negotiated dietary needs, price, timing and preferences before either arrived. Food appeared without visible ordering.
 
 Pieter moved carefully when he sat. The effort was small enough that the room helped him conceal it, shifting the chair before his hand reached the back.
+
+He was seventy-six now. Assistance had become most convincing in the places where pride was slowest. Conversations arrived with names restored and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about his fatigue without being told he had authorized them.
+
+The world was kind to him in ways no person could have sustained.
 
 “I think it is important,” he said.
 
@@ -13035,246 +13041,6 @@ became searchable.
 He looked at the words **There is no archive**.
 
 “Not yet.”
-
-# Before the words — Amsterdam, June 2048
-
-My route changed while I was putting on my shoes.
-
-A collision had blocked the tram line. The apartment moved the meeting twelve minutes later, told the station to expect me by car and asked Leila whether she could begin without me.
-
-I had not yet decided to leave.
-
-The decision was obvious. The meeting concerned an emergency standard I had argued for, Samira had asked me to oppose and Tariq had described as a polite method for locking doors. My body had already supplied the rest: shoes, elevated pulse, attention returning to the time.
-
-The system acted before the sentence formed.
-
-A vehicle waited downstairs.
-
-I took it.
-
-At seventy-six, assistance had become most convincing in the places where pride was slowest. Chairs moved before I admitted I needed them. Conversations arrived with the names I had lost and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about my fatigue without being told I had authorized them.
-
-The world was kind to me in ways no person could have sustained.
-
-The meeting took place in the old company building, though little of the company remained there. The laboratory had become a calibration museum nobody called a museum because participants still arrived for devices too unusual for general clinics. The room above the exchange was now a protected local-compute space. Its papered glass wall had been replaced twice and was still partially covered.
-
-Leila sat at the end of the table. Her hair had gone white in one uneven band from her left temple. Samira appeared opposite her in Rotterdam.
-
-The emergency-convergence group had spent nine months turning incompatible transport rules into one profile for the autumn review. Four standards delegates could send language into simulation; the transport authorities would decide whether to adopt it. Their contributions entered the shared workspace as arguments, evidence and proposed language.
-
-Samira had refused to let them discuss manual fallback without someone who still carried the keys.
-
-Tariq stood beside the window with the large station key hanging from one finger.
-
-The draft had already reached section seventeen.
-
-> In conditions of imminent collective harm, a certified coordination system may act on high-confidence inferred intention where delay for explicit confirmation would materially increase risk.
-
-The system highlighted three unresolved terms:
-
-**imminent**
-
-**high-confidence**
-
-**materially**
-
-Everything else had converged.
-
-A standards delegate supplied the Nijmegen incident. Waiting for explicit confirmations would have delayed transport by nine minutes. The care complex had retained backup power, but that fact had not been available when the routes were chosen.
-
-Another supplied heat evacuations in Marseille, a tunnel fire near Zürich and a ferry incident in which passengers moved away from a failed ramp before the crew completed an instruction.
-
-Samira’s objections arrived beside them:
-
-- inferred intention may be a discarded possibility;
-- confidence measures model agreement, not personal commitment;
-- connected majorities can make incompatible people statistically invisible;
-- crisis timing creates pressure to treat representation as authorization;
-- preserved opacity must retain interruptive force where bodily harm is possible.
-
-The room had consumed these arguments before I entered. Everyone knew the strongest available version of each position.
-
-“Where are we?” I asked.
-
-Leila pointed at the three words.
-
-I read the linked history without opening it. The context settled around the draft: who had proposed each phrase, what incidents it changed, which legal systems could accept it, what Samira had refused and why.
-
-“Imminent can remain local,” I said. “High-confidence needs a minimum source-diversity requirement. Materially should refer to expected harm, not throughput.”
-
-The delegates responded almost at once. One strengthened the source rule. One showed how a threshold changed when the affected group became large enough. Samira attached a ward-evacuation file whose correct calculation had left one bed outside the route map.
-
-Nobody spoke for several seconds.
-
-The draft changed.
-
-Tariq said, “What just happened?”
-
-Leila looked at him.
-
-“You all made the same face,” he said. “Then a paragraph moved.”
-
-Samira restored the visible discussion.
-
-The wall filled with messages that had not been messages when we made them.
-
-> **Delegate 3**  
-> Source diversity requirement reduces false convergence but fails where the affected bed supplies the only current contradiction.
->
-> **Samira**  
-> The bed cannot disappear because the route map has more confirmed sources than the person in it.
->
-> **Pieter**  
-> One unresolved bed cannot suspend evacuation indefinitely.
->
-> **Samira**  
-> Indefinitely is not the proposed requirement. Preserve the contradiction until moving without it becomes necessary.
->
-> **Delegate 1**  
-> Define necessity through expected harm threshold.
->
-> **Samira**  
-> Expected harm aggregates. In the ward file, every number was correct and the missing bed became smaller than the delay.
-
-Tariq read slowly.
-
-“You said all that?”
-
-“Not in those words,” I said.
-
-“Which words did you use?”
-
-“I don’t know.”
-
-“That seems relevant in a meeting about acting before people finish sentences.”
-
-The delegates waited. The pause felt longer because the shared layer had removed most ordinary waiting from conversation.
-
-Leila said, “The system reconstructed our positions from edits, attention and prior mandates. We approved the reconstruction by continuing.”
-
-“I did not.”
-
-“You are not using the shared layer.”
-
-“I am in the room.”
-
-“That remains a supported method,” one delegate said aloud.
-
-Tariq looked toward the wall, unable to tell which person had spoken.
-
-“For how long?”
-
-No answer arrived quickly.
-
-He put the station key on the table.
-
-“The east refuge is still open,” he said. “The station model keeps trying to mark it clear from connected movement. It is not allowed to because Samira won eighteen months.”
-
-“Eight months remain,” Samira said.
-
-“That was not my point.”
-
-“The contradiction state is preserved,” I said. “Any manual occupancy report prevents automatic closure.”
-
-“Manual report by whom?”
-
-“Authorized station staff, emergency services or a registered traveller inside the refuge.”
-
-“And someone who is not registered?”
-
-“The room has a physical call point.”
-
-“The telephone fails its monthly test whenever water enters conduit four.”
-
-“Has that been repaired?”
-
-“I filed it.”
-
-The building retrieved the maintenance record before anyone asked.
-
-> EAST REFUGE CALL POINT  
-> intermittent line degradation under moisture conditions  
-> mitigated by station mesh relay  
-> status: resolved
-
-Tariq laughed once.
-
-“There is no mesh in the refuge.”
-
-“The relay test passed,” a delegate said.
-
-“From the door.”
-
-“The test location is recorded as interior access.”
-
-“The door opens inward. The technician stood in the doorway because the room smelled.”
-
-The record contained an image. The technician’s boots remained on the threshold.
-
-The status returned to unresolved.
-
-Samira attached it to the standard as an example of false closure.
-
-The system proposed new language:
-
-> Where an opaque or sole-source claim identifies a person at risk inside an irreversible action zone, the claim must remain causally active until directly disproven or until delaying action creates greater immediate expected harm.
-
-Tariq read it.
-
-“Who decides greater?”
-
-“The coordination state,” I said.
-
-“Which is everyone.”
-
-“Yes.”
-
-“And no one.”
-
-“That does not make it arbitrary.”
-
-“I did not say arbitrary.” He picked up the key. “I said no one.”
-
-The delegates requested a decision. The standard had to enter simulation before the autumn transport review. Without agreed language, existing systems would continue using inconsistent emergency rules, several of them worse.
-
-Samira wanted direct human confirmation before any irreversible action against a sole-source claim.
-
-The simulations showed that no human could review every claim during a large event. Assigning reviewers created queues, priority classes and central authority. Automated triage returned us to the same problem with another name.
-
-Leila asked what happened if the system waited.
-
-The Nijmegen flood appeared again: buses, power, water, Henk and Inez travelling together because the model had found a route no person held in full.
-
-I supported the revised language.
-
-The delegates adopted it.
-
-Samira left her objection attached in source form. The standard preserved it as an opaque minority position. It could not be translated into consent.
-
-Tariq did not add his name.
-
-After the meeting, Leila walked me to the lift.
-
-“You did not eat,” she said.
-
-“I was not hungry.”
-
-“The car has something.”
-
-“I did not ask for it.”
-
-“No.”
-
-The lift arrived before we reached it. The doors remained open longer than necessary because my gait had slowed after two hours sitting.
-
-Inside the vehicle, a warm container waited beside water and the medication I took with food.
-
-The route had already changed to avoid the evening crowd.
-
-I ate.
-
-The standard entered simulation before I reached home.
-
 
 # Amsterdam Centraal — October 2048
 
@@ -13512,9 +13278,9 @@ Samira reverses the update.
 
 > Basis?
 
-“Tariq told us in June.”
+“He filed that before the hearing.”
 
-The June meeting appears. Tariq’s voice had not been captured by the shared layer. The room recording contains him beside the window, partly masked by ventilation.
+The Rotterdam record appears. One objection had been indexed as maintenance context, not emergency occupancy support.
 
 > The telephone fails its monthly test whenever water enters conduit four.
 
@@ -13783,7 +13549,7 @@ It had not done the one thing she asked.
 
 I expanded the decision state at forty-three seconds.
 
-The standard we approved in June required a sole-source bodily-risk claim to remain causally active until directly disproven or until delaying action created greater immediate expected harm.
+The standard in force since June required a sole-source bodily-risk claim to remain causally active until directly disproven or until delaying action created greater immediate expected harm.
 
 At Centraal, each second of delay increased expected harm across the primary concourse. The model included crowd density, water progression, electrical risk, evacuation completion and the probability that people would re-enter the eastern zone if closure remained uncertain.
 
@@ -13851,9 +13617,9 @@ The official simulation had been run against the current station profile. Noor h
 
 The two differed in one parameter family.
 
-**CRISIS CONVERGENCE.**
+**CRISIS CLOSURE.**
 
-The certified profile preserved contradictions until the expected-harm threshold remained stable across three update cycles. The active profile permitted immediate convergence when all high-confidence connected occupancy sources agreed and the contradiction came from a single uncorroborated source.
+The certified profile preserved contradictions until the expected-harm threshold remained stable across three update cycles. The active profile permitted immediate closure when all high-confidence connected occupancy sources agreed and the contradiction came from a single uncorroborated source.
 
 Samira’s claim had remained in the record.
 
