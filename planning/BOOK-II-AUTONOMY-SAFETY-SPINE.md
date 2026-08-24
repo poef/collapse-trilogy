@@ -209,6 +209,29 @@ That distinction is essential. Avoid mind control as the default mechanism. A re
 
 The problem is therefore not simply manipulation. It is **composition**.
 
+## 24 August articulation: unowned agency
+
+Book II's current center has sharpened the anti-autonomous-AI premise. The danger
+is not primarily that a machine becomes evil or secretly breaks free. The danger
+is that consequential action migrates into helpful human-AI systems until
+responsibility becomes hard to locate.
+
+Current shorthand:
+
+> **Delegated action without accountable authorship is the monster.**
+
+This is why Book II can be about the badness of autonomous AI while containing no
+simple evil AI. The AI/civic layer may remain useful, humane, procedurally
+careful and formally compliant. It becomes dangerous when phrases, summaries,
+standing imports, review contexts and helpful routes act before any particular
+human has fully owned the action.
+
+Do not turn this into an explicit lecture. The reader should feel it through
+Samira being counted as reachable before answering, Moth being discredited by
+review context, Anouk becoming source context before choosing, the `Tariq Test`
+emerging through adaptation rather than authorship, and portable standing moving
+because it helps people.
+
 ## Guardrails
 
 - **The safety system should substantially work.** Do not reveal that everyone simply ignored the rules.

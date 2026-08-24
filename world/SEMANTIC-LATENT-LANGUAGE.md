@@ -87,3 +87,23 @@ The common latent geometry may:
 - do all three at once.
 
 Book III must not treat semantic vectors as direct measurement of a noosphere.
+
+## Administrative language as executable social grammar
+
+**24 August Book II craft note:** in the Recall-era public layer, bureaucratic
+language has partly become the human-readable surface of executable governance.
+
+Terms such as `reachable`, `answered`, `standing`, `source conflict`,
+`observation context amended`, `supportable with constraints`, `family position`
+or `restricted derivative use` do not merely describe a situation. Once accepted
+by the civic / Recall-adjacent layer, they can alter access, summarization,
+authority, admissibility, routing, public belief and who is allowed to act.
+
+This is the migration of programming into administrative speech. It should remain
+implicit on the page. Do **not** have a character or narrator explain that
+`bureaucracy is code now`. Let the reader gradually notice that certain polite
+sentences do things.
+
+Craft rule: keep the language concrete, consequential and slightly uncanny. Every
+administrative phrase should either move a real consequence or be punctured by a
+human reaction.

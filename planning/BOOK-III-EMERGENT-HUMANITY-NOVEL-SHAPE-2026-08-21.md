@@ -59,6 +59,16 @@ Recall-native person does not yet exist.
 - A small number of ordinary viewpoints may embody the benefits and costs. Do not
   make every scene another expert interpretation.
 
+Book III should carry forward two very different forms of unwanted publicness
+from Book II. Anouk chooses visibility and then has to live with being simplified
+into the face of a hidden inheritance she is trying to expose and make
+accountable. Samira becomes public through witness: she tries to protect Tariq
+from becoming a reusable answer, and the act briefly makes Tariq, Samira, Noor and
+Mila public property anyway. These arcs should rhyme without merging. Anouk's
+visibility is about inherited trust, exposure and accountability; Samira's is
+about grief, family privacy, refusal and the world's hunger for authorial
+blessing.
+
 Pieter and the Smoking Man are important but do not own the novel. They should
 initially appear as inherited complications, compromised experts and sources of
 dangerous capability. Their late alignment must not become a reveal that they were
@@ -330,6 +340,18 @@ Pieter's later removal of himself from Recall prevents him from becoming one of 
 new humanity's permanent interpretive authorities. It does not prove that the book
 works. The emerging system may ignore it, absorb it as useful dissent or become
 more resilient because of it.
+
+The final book should echo Samira's one-time witnessing without imitating it.
+Samira's Book II answer is: **I will give something, but not in a form that keeps
+answering after me.** Pieter's Book III answer is: **I will give something, but not
+in a form I can continue to govern.**
+
+That rhyme should remain formal and emotional, not didactic. Samira's act is
+protective, intimate and family-held: she refuses Tariq's queryability after grief.
+Pieter's act is public, interventionist and dangerous: he refuses live authorial
+correction after a lifetime of seeing his explanations become architecture. Both
+accept misreading as the cost of not becoming permanent infrastructure, but Pieter
+does not become innocent or wise merely by resembling Samira.
 
 ## Denouement and final scene
 

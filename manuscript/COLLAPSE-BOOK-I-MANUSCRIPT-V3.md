@@ -27,13 +27,22 @@ This time, it was because of me.
 
 The call came while he was cutting an apple.
 
+The kitchen was older than most rooms in which people now decided things. Stone
+floor. Tall windows. Cupboards that closed badly because no one in the family
+wanted to be the person who replaced them. The telephone stood on its own narrow
+table beside the pantry, as if a call were still something a household received
+standing up.
+
 He put the knife down beside the board and listened.
 
 “No.”
 
 The voice continued.
 
-He picked up one of the slices and ate it. It was softer than it should have been. He looked at the others, pressed his thumb against the skin of the half that remained, and turned it over.
+He picked up one of the slices and ate it. It was softer than it should have been.
+The apples had come from the garden wall, which made them morally preferable to
+better apples and no better in the mouth. He looked at the others, pressed his
+thumb against the skin of the half that remained, and turned it over.
 
 “I understand that.”
 
@@ -5273,7 +5282,19 @@ On television, the aircraft enters the frame again.
 
 # Leave the objection in
 
-The earlier memorandum was waiting at his place at the table.
+The table had belonged to three ministries without moving rooms. Its surface held
+pale rectangles where folders had sat through summers and decisions had learned
+to look like procedure.
+
+There were three people at the table and only two official roles.
+
+Willem had the chair that morning and a newspaper folded beside him. Officially,
+that mattered. Anna had the new authorization, which meant she would have to say
+the inconvenient parts aloud.
+
+The third place, to Willem's right, held the earlier memorandum and an untouched
+coffee cup. The man beside the cup had no title for the minutes. Everyone at the
+table had still left him the document that mattered.
 
 Across the top, in his own handwriting, were two words.
 
@@ -5283,11 +5304,13 @@ Someone had underlined the second.
 
 He looked at Anna.
 
-“You?”
+“Your line?”
 
 “Yes.”
 
-“Fair.”
+He touched the underline with one finger.
+
+“Good.”
 
 She had placed a new authorization behind the old memorandum. The first document was fourteen months old. The second had been written during the night.
 
@@ -5295,7 +5318,7 @@ She had placed a new authorization behind the old memorandum. The first document
 
 “Six sources can answer immediately. Three more require ministry approval, and two of those will return names we did not request.”
 
-“That was not the question.”
+“Answer the question I asked.”
 
 Anna opened her notebook.
 
@@ -5309,11 +5332,14 @@ Anna opened her notebook.
 
 The earlier proposal had called the separation an operational weakness.
 
-He had written *boundary* in the margin.
+He had written *boundary* in the margin, then regretted the word because it made a
+political choice sound cleaner than it was.
 
-Willem sat at the far end of the table with a newspaper folded beside him. The front page showed smoke, dust and a person running toward the edge of the photograph.
+The front page showed smoke, dust and a person running toward the edge of the photograph.
 
-“Would it have found them?” the man asked.
+He turned the cup once by the rim.
+
+“Would it have found them?”
 
 Anna did not look at the newspaper.
 
@@ -5335,7 +5361,7 @@ Willem said, “That answer has become unpopular.”
 
 “It remains available.”
 
-The man read the old memorandum again.
+He read the old memorandum again.
 
 Nothing in it had become less true.
 
@@ -5361,11 +5387,13 @@ Anna nodded. “Shared queries only.”
 
 “They will object.”
 
-“They have telephones.”
+“Then they can object properly.”
 
 Willem unfolded the newspaper, then folded it along a different line.
 
-“How long?” the man asked.
+He let the cup go.
+
+“How long?”
 
 “The draft says for the duration of the emergency.”
 
@@ -5399,7 +5427,7 @@ She finished writing and placed the pen beside him.
 
 “It describes the authorization.”
 
-He signed the second document.
+He moved the cup aside and signed the second document.
 
 Anna collected both.
 
@@ -5423,7 +5451,8 @@ Anna put the old memorandum on top of the new one.
 
 “Three times Rom has passed through our camp,” Jorren said, “and three times the warriors who took Neer’s silver have arrived in time to count what remained.”
 
-The barbarian chief rested an axe longer than Jorren’s forearm across one shoulder.
+The barbarian chief rested his axe across one shoulder. Its head was longer than
+Jorren’s forearm.
 
 “Yet I see your banners standing, trader.” The chief turned his head slowly, inviting the warriors around him to inspect the evidence. “I see your counting table. I see you standing before me with breath enough to accuse the people who kept you alive.”
 
@@ -6142,39 +6171,7 @@ Lotte kept this calculation.
 
 She had managed web projects for an agency that sold every customer a unique process and delivered the same spreadsheet in a different colour. She joined Framewerk because the platform might make the spreadsheet unnecessary. By the end of her first month she had created three better spreadsheets.
 
-Farid built the publishing engine with me. He distrusted interfaces that made difficult operations appear easy because users then expected the operations to be easy as well.
-
-“They can change the page,” I said.
-
-“They can destroy the page.”
-
-“Undo.”
-
-“They can destroy the page, panic, press undo four times and destroy a different page.”
-
-“Version history.”
-
-“They can fill the version history with panic.”
-
-We built it anyway.
-
-The first customer was a theatre group whose secretary had previously telephoned the agency, dictated each change and waited until someone with access to the server had time. Now she clicked the date of a performance and typed.
-
-She called us anyway.
-
-“I changed Saturday.”
-
-“Yes,” Lotte said.
-
-“Did it work?”
-
-Lotte opened the page. “It worked.”
-
-“Can you check?”
-
-“I am checking.”
-
-“I mean can you check whether I did it correctly.”
+Farid built the publishing engine with me. He distrusted interfaces that made difficult operations appear easy because users then expected the operations to be easy as well. The first theatre secretary who could change her own performance dates called Lotte afterward to ask whether she had done it correctly.
 
 The date was correct. The title had moved one line because it was longer. The secretary had noticed and assumed she had damaged the system.
 
@@ -6252,6 +6249,8 @@ Lotte looked at me.
 
 The landlord brought a portable heater the next morning. It tripped the circuit when Farid boiled the kettle.
 
+What we called Vitrine began as a Framewerk project for screens in shops: not streaming, not television, not quite a website. A small metal player would sit behind a counter, collect its instructions when the connection allowed, and keep showing the right thing when the connection disappeared.
+
 The first Vitrine screen showed a hotel advertisement in which a woman opened curtains onto a sea filmed in another country.
 
 The second showed the same woman seven seconds later.
@@ -6280,9 +6279,7 @@ The shop manager unfolded his arms.
 
 He looked disappointed.
 
-The web interface contained four films, two playlists and a schedule. The default playlist ran throughout the year. A Sunday schedule replaced it with shorter films. A spring campaign overrode both between two specified dates.
-
-The manager moved the start of the spring campaign to the following morning.
+The manager moved the next campaign to the following morning.
 
 “Now?” he asked.
 
@@ -6312,9 +6309,9 @@ The player disappeared from the management page. The three screens continued pla
 
 Farid tapped the metal case. “Until the disk fails or someone removes the power.”
 
-The connection returned. The player downloaded the changed schedule, confirmed it and went offline again when the office sent another fax.
+The connection returned. The player downloaded the change, confirmed it and went offline again when the office sent another fax.
 
-The new film reached the player after the shop closed. At two in the morning, the management system recorded a complete download and switched the local copy into the next day’s playlist without interrupting playback.
+The new film reached the player after the shop closed. At two in the morning, the system switched the local copy into the next day’s playlist without interrupting playback.
 
 No one was present to see the part that worked.
 
@@ -6414,6 +6411,8 @@ When I finished, she pointed to the balcony door.
 
 The next morning I invested.
 
+---
+
 That summer the apartment held heat after the street had cooled.
 
 We moved the mattress into the front room because the bedroom window opened six centimetres and the balcony door opened as far as the chair allowed. Renske removed the chair. I said the mattress would block the route to the kitchen.
@@ -6432,7 +6431,7 @@ The light went out again.
 
 Renske laughed into my neck. I could feel it after the sound stopped.
 
-She moved lower and put her head on my arm. My fingers began tingling. When I tried to shift them, she pulled my wrist closer without waking.
+Later, when her breathing had settled, she moved lower and put her head on my arm. My fingers began tingling. When I tried to shift them, she pulled my wrist closer without waking.
 
 I left it there.
 
@@ -6464,29 +6463,19 @@ The balcony handle tapped against the frame.
 
 Neither of us got up.
 
+---
+
 The first deployment contained twelve shops.
 
 Daan called it a national pilot because the shops occupied four provinces. Lotte called it twelve installations because the same technician visited all of them in three days.
 
-On the first Sunday, a shop in Zwolle played the weekday playlist. The player was online, contained the Sunday schedule and reported the correct time.
-
-Farid opened the schedule record. Its validity began at 09:00 and ended at 09:59 because the manager had entered the closing time in the end field.
-
-“The machine did exactly what we told it,” I said.
+On the first Sunday, a shop in Zwolle played the weekday playlist. The player was online, contained the Sunday schedule and reported the correct time. The manager had entered the closing time in the wrong field. The machine had done exactly what we told it.
 
 Lotte was on the telephone with the customer. She covered the receiver.
 
 “Do not say that to them.”
 
-“It did.”
-
-“I know. Help anyway.”
-
-We changed the interface so an end time earlier than a start time produced a question rather than a valid one-hour schedule.
-
 The following week, all twelve shops switched correctly. One was offline. Its player switched anyway because the schedule had arrived three days earlier.
-
-At 12:14, the connection returned and reported success.
 
 Daan printed the deployment report.
 
@@ -6540,11 +6529,7 @@ Farid looked at the player running beneath it. “The shape changed.”
 
 Daan had brought a smaller computer in a cardboard box. It had more memory, a larger disk and a graphics chipset whose specification included every mode we used. It cost less than half as much.
 
-It played the test film, downloaded a schedule, restarted after an update and returned to playback. Its case remained cool during the demonstration.
-
-Farid opened it.
-
-A small fan sat above the processor.
+It played the test film, downloaded a schedule, restarted after an update and returned to playback. Its case remained cool during the demonstration. Farid opened it and found a small fan above the processor.
 
 “Fans fail,” he said.
 
@@ -6564,7 +6549,7 @@ None of the test machines failed in a way that justified rejecting them.
 
 Vitrine ordered fifty.
 
-The cases looked identical. Inside, two shipments used a different disk. One had another power supply. The fan connector moved between revisions. The BIOS screens had different dates. The product number remained the same.
+The cases looked identical. Inside, they were not. Disks changed between shipments. A power supply changed. The fan connector moved. The product number remained the same.
 
 Daan called this normal procurement.
 
@@ -6574,17 +6559,11 @@ The rollout began anyway.
 
 For the first week, most machines worked.
 
-A player in Breda froze during an advertisement. Another restarted every night at 03:17. A third reported a film that was intact when downloaded and corrupt after two days of playback. A player in Alkmaar stopped responding to the network but continued showing the correct playlist for eleven days, which made the failure invisible until the customer changed the schedule.
+A player in Breda froze during an advertisement. Another restarted every night at 03:17. A third stopped answering the network but continued showing the correct playlist for eleven days, which made the failure invisible until the customer changed the schedule.
 
 The software had errors.
 
-We found one in the update process. If power disappeared after the new playlist had been written but before the current pointer changed, the player could return to a half-completed state. We replaced the operation with two files and an atomic rename.
-
-That fixed three machines.
-
-We found a leak in the graphics wrapper. On the original hardware, the process survived long enough that the weekly restart concealed it. On some replacement units, memory pressure exposed it sooner.
-
-We fixed that too.
+We found one in the update process. That fixed three machines. We found another in the graphics wrapper. That fixed others.
 
 Daan forwarded the release note to the customer.
 
@@ -6604,17 +6583,13 @@ Farid read the sentence aloud.
 
 The next failure occurred in a shop where the player had been mounted inside a cabinet built for a video recorder. The vents opened against a wooden panel. The fan ran continuously, drawing hot air over the same components.
 
-The processor remained within its stated temperature range.
-
-The power supply did not.
-
-We added installation requirements. Daan objected to the word **requirements** because the shops were already built. We added temperature monitoring, but some machines did not expose the sensors. We added watchdogs. A watchdog could restart a frozen process but not a disk controller that had stopped answering. We added a hardware reset line through an external device. The external device increased cost and introduced another component capable of failing.
+We added installation requirements. Daan objected to the word **requirements** because the shops were already built. We added monitoring where the machines allowed it and recovery where recovery could still reach the broken part.
 
 Every improvement made the system better.
 
 Every improvement also made the original argument harder to state.
 
-The replacement hardware met every named requirement. It failed in combinations the specification had not named: heat after nine hours, a power dip during a write, a fan whose bearing changed pitch before it stopped, a disk revision that acknowledged data before fully committing it, a BIOS that halted after an outage because it believed a keyboard error required human attention.
+The replacement hardware met every named requirement. It failed in combinations the specification had not named.
 
 A specification could require automatic recovery.
 
@@ -6799,6 +6774,8 @@ The hearing moved again.
 Renske went to Spain with a colleague from the municipal network coalition. She sent photographs of a cathedral, a market and a motorway cutting through land the colour of old paper. In the cathedral photograph, people sat in a side chapel while tourists stood beneath the nave looking upward.
 
 I enlarged the roof.
+
+---
 
 The settlement came in 2010. Vitrine paid part of Framewerk’s outstanding invoices. Framewerk released its claims concerning the rollout. The investors retained the remaining installations and the right to use a frozen version of the software. Neither side admitted responsibility.
 
@@ -10379,7 +10356,7 @@ We were preparing the first unsupervised field group.
 
 Twelve users had completed initial calibration. Seven used the device for fatigue or attention. Three worked on conversational timing. One wanted to hear the onset of a tremor before it became visible. One had not decided what the device was for and refused every attempt to make indecision an outcome category.
 
-Mila presented the results. She had joined eighteen months earlier from an audio-model company and spoke quickly when the material was weak, slowly when it was strong.
+Iris presented the results. She had joined eighteen months earlier from an audio-model company and spoke quickly when the material was weak, slowly when it was strong.
 
 That morning every slide arrived at the same speed.
 
@@ -10397,7 +10374,7 @@ Henk joined remotely. His caption system rendered *artefact* as *art effect*.
 
 “Were they in the old model?” he asked.
 
-Mila looked at Noor. “Three.”
+Iris looked at Noor. “Three.”
 
 “Then the new model is faster because it has fewer people.”
 
@@ -10407,21 +10384,21 @@ Mila looked at Noor. “Three.”
 
 The synthetic voice delivered the question with a delay that made the room wait.
 
-Mila moved to the field schedule.
+Iris moved to the field schedule.
 
 A high line formed behind my left ear. It often appeared when a meeting’s spoken progression continued after one participant had stopped moving with it.
 
 I looked at Noor.
 
-She watched Mila’s hands, not the slide.
+She watched Iris’s hands, not the slide.
 
 “We can still meet the milestone,” I said.
 
-“If the twelve start next month,” Mila said. “The four can go through manual calibration after the field launch. Noor and I can do it.”
+“If the twelve start next month,” Iris said. “The four can go through manual calibration after the field launch. Noor and I can do it.”
 
 “How many hours did you work last week?”
 
-Mila gave me a look that was not quite anger. “That isn’t in the report.”
+Iris gave me a look that was not quite anger. “That isn’t in the report.”
 
 “No.”
 
@@ -10433,7 +10410,7 @@ Noor said, “Sixty-one.”
 
 “You were working. Your kitchen does not change the arithmetic.”
 
-Mila’s face tightened. She had come to present a solution and now stood inside the problem.
+Iris’s face tightened. She had come to present a solution and now stood inside the problem.
 
 I heard the meeting reorganize around my question. Concern from an owner could become an instruction before anyone knew what had been decided.
 
@@ -10455,11 +10432,11 @@ Henk’s caption displayed:
 
 Jules laughed from the floor.
 
-Leila asked Mila to return to the exclusions.
+Leila asked Iris to return to the exclusions.
 
 Without the schedule pressing against it, the data became less successful and more useful. The automatic model worked for users whose signals fit the base sequence. For others it sometimes classified failure to fit as low engagement, recommended shorter sessions, collected less data and made the original classification harder to escape.
 
-Mila had seen the loop.
+Iris had seen the loop.
 
 She put it in the project channel, not the main presentation, because the milestone measured setup time among validated users.
 
@@ -10489,7 +10466,7 @@ Leila proposed splitting the start. Six users could begin under the supervised p
 
 “And the four?” Noor asked.
 
-“They become the development group,” Mila said. “If they agree. Not exceptions.”
+“They become the development group,” Iris said. “If they agree. Not exceptions.”
 
 Henk said, “Ask them before you improve the name.”
 
@@ -10497,7 +10474,7 @@ We rebuilt the schedule.
 
 The funding agent rejected *development group* as a lower level of service. *Co-design calibration* sounded better than the work. The third version described the work and let the fund choose its own category.
 
-At lunch, Mila found me in the corridor.
+At lunch, Iris found me in the corridor.
 
 “I wasn’t hiding it.”
 
@@ -10727,7 +10704,7 @@ He rubbed his thumb along the edge of his testimony and continued before the sen
 
 The music widened. The opening was not for me.
 
-I turned to Mila behind us. She had not expected to speak.
+I turned to Iris behind us. She had not expected to speak.
 
 “Would you answer?”
 
@@ -10735,13 +10712,13 @@ The chair said responses should come from the applicant group.
 
 “She is the applicant group.”
 
-Mila approached the side microphone. She described the product meeting, the salary review and the awkward fact that asking Pieter to wear the device was easier than asking him to behave differently without it.
+Iris approached the side microphone. She described the product meeting, the salary review and the awkward fact that asking Pieter to wear the device was easier than asking him to behave differently without it.
 
 She did not make the company look safe.
 
 The infrastructure reviewer interrupted. “Is this an argument against deployment?”
 
-Mila hesitated. “No. It is an argument against pretending the effect belongs only to the wearer. When he listens better, the rest of us change how we speak to him. When he takes it off, we notice what we lost. That does not mean he owes us a medical device on his face. It means the company has not decided what anybody owes anybody.”
+Iris hesitated. “No. It is an argument against pretending the effect belongs only to the wearer. When he listens better, the rest of us change how we speak to him. When he takes it off, we notice what we lost. That does not mean he owes us a medical device on his face. It means the company has not decided what anybody owes anybody.”
 
 The reviewer began another question.
 
@@ -10751,7 +10728,7 @@ Too quickly.
 
 The chair looked at the clock again.
 
-Mila did finish.
+Iris did finish.
 
 The hearing had reached the point where an ordinary proposal began moving toward refusal. We had no simple path to scale. The applicant had introduced labour rights into a healthcare programme. The panel was behind schedule.
 
@@ -10871,7 +10848,7 @@ The public-interest pilot received more money than requested.
 
 The company’s valuation doubled before the board agreed what we had promised.
 
-Recordings of the hearing circulated. Most clips ended after my answer about shared models. A shorter one showed Bilal asking whether employees preferred the device. It cut before Mila spoke.
+Recordings of the hearing circulated. Most clips ended after my answer about shared models. A shorter one showed Bilal asking whether employees preferred the device. It cut before Iris spoke.
 
 The comedian replaced the violin with an orchestra.
 
@@ -11798,13 +11775,13 @@ Mostly.
 
 She entered the municipal design office and recognised the woman at reception.
 
-> Mila de Bruin. Met four times.  
+> Iris de Bruin. Met four times.  
 > Last interaction: disagreement regarding tactile signage.  
 > She apologised later by message. You did not answer.
 
-Samira smiled. “Hello, Mila.”
+Samira smiled. “Hello, Iris.”
 
-Mila looked relieved.
+Iris looked relieved.
 
 That relief belonged to the present. Recall did not need to supply it.
 
@@ -11816,7 +11793,7 @@ The channel had opened two weeks earlier.
 
 > **#west-bank-transition**
 >
-> **Mila — municipal design**  
+> **Iris — municipal design**  
 > Revised access plan attached. The proposal preserves continuous residence during construction.
 >
 > **Yara — resident delegate**  
@@ -11840,7 +11817,7 @@ At the meeting, the city’s planning agent presented a compatibility map. Most 
 
 **GROUND-FLOOR FUNCTIONS.**
 
-Mila expanded it.
+Iris expanded it.
 
 “The current model finds a workable package if temporary commercial relocation remains available,” she said. “All residential constraints can be met.”
 
@@ -11864,7 +11841,7 @@ The compatibility map did not change.
 
 Yara laughed first. Others joined after their translations reached the same point.
 
-Mila waited.
+Iris waited.
 
 Hassan continued. “People who do not want to go home come there. Children wait there when their parents work. Mevrouw Smit tells everyone the post has arrived even when she has opened it first. The key cutter receives packages for half the street. You move the shops for three years, you do not return the shops. You return rooms with the same contracts.”
 
@@ -11880,7 +11857,7 @@ The city had offered each category separately.
 
 The planning agent paused synthesis.
 
-Mila looked at her. “We have forty minutes left.”
+Iris looked at her. “We have forty minutes left.”
 
 “Then we have forty minutes in which the wrong answer cannot become efficient.”
 
@@ -11920,7 +11897,7 @@ For several minutes the room became unusually quiet. Participants received impli
 
 The plan became possible without anyone proposing it in full.
 
-Mila looked at the result.
+Iris looked at the result.
 
 “This is why we bought the semantic service,” she said.
 
@@ -11938,7 +11915,7 @@ Mevrouw Smit’s Dutch was clear. The difficulty was not language.
 
 “I am not moving again,” she repeated. “Not furniture. Not the shop. Not the bench. I have moved enough things.”
 
-“What do you mean by enough?” Mila asked.
+“What do you mean by enough?” Iris asked.
 
 Mevrouw Smit stared at her.
 
@@ -11995,7 +11972,7 @@ The game began because rain cancelled the picnic and Noor refused to spend the a
 
 “Then what happens when I dislike someone?”
 
-Mila took the controllers from the drawer. “You experience it privately.”
+Iris took the controllers from the drawer. “You experience it privately.”
 
 The game generator offered six existing recipes and the option to make another. Noor rejected one involving historical impersonation. Samira rejected anything with teams. Tariq selected a recipe saved by a group in Seoul, removed the flying sections, added breakable floors and increased the maximum spite setting from **FRIENDLY** to **FAMILIAR**.
 
@@ -12003,7 +11980,7 @@ The wall became a construction site above a painted sea. Four small figures wait
 
 Each player could add one thing before a round. The generator would interpret a spoken request, show what it intended to build and wait for confirmation. It rejected additions that left no route to the bell. It did not object when the surviving route was unpleasant.
 
-Mila added a staircase.
+Iris added a staircase.
 
 Noor added a moving platform beneath the longest gap.
 
@@ -12025,7 +12002,7 @@ He replaced the door with a swinging concrete block whose timing was visible to 
 
 The first round lasted twenty-two seconds.
 
-Mila reached the moving platform, waited for Noor and was pushed into the sea by Tariq. Noor landed on the weak spring, struck the underside of the next platform and fell after her. Samira stopped before the concrete block. Tariq ran past, mistimed the return swing and disappeared over the edge.
+Iris reached the moving platform, waited for Noor and was pushed into the sea by Tariq. Noor landed on the weak spring, struck the underside of the next platform and fell after her. Samira stopped before the concrete block. Tariq ran past, mistimed the return swing and disappeared over the edge.
 
 Samira reached the bell alone.
 
@@ -12043,7 +12020,7 @@ Whenever a game allowed players to alter the world, he and Samira resumed a priv
 
 Other players learned to ignore both siblings until their work obstructed the common route.
 
-“Temporary alliance,” Mila said to Noor.
+“Temporary alliance,” Iris said to Noor.
 
 “Against them?”
 
@@ -12053,7 +12030,7 @@ They added a lift and a checkpoint beyond the concrete block. Samira promised no
 
 On the next run he used the lift first and removed its floor while descending.
 
-“That was not available during construction,” Mila said.
+“That was not available during construction,” Iris said.
 
 “It was an interaction.”
 
@@ -12061,7 +12038,7 @@ On the next run he used the lift first and removed its floor while descending.
 
 “And now we know.”
 
-Noor paused the game while Mila threw a cushion at him.
+Noor paused the game while Iris threw a cushion at him.
 
 Lunch remained on the low table: bread, olives, sliced vegetables and a bowl of cheese sauce Tariq had made by heating three things whose packaging contained incompatible instructions. He insisted it was meant to thicken as it cooled. It had cooled into a surface capable of supporting an olive.
 
@@ -12075,7 +12052,7 @@ Samira pushed the bowl toward him.
 
 Tariq broke the surface with a piece of bread. A strand of cheese followed his hand and landed across the blue controller.
 
-“That one is mine,” Mila said.
+“That one is mine,” Iris said.
 
 “I’ll wipe it.”
 
@@ -12083,23 +12060,23 @@ Tariq broke the surface with a piece of bread. A strand of cheese followed his h
 
 He wiped it with his sleeve and handed it back.
 
-The next round began. Mila’s figure ran continuously to the right because cheese had entered beneath the trigger.
+The next round began. Iris’s figure ran continuously to the right because cheese had entered beneath the trigger.
 
 “Controller fault,” Tariq said.
 
-“The controller was neutral before lunch,” Mila said.
+“The controller was neutral before lunch,” Iris said.
 
 “The cheese is not neutral,” Samira said.
 
 Noor laughed hard enough to miss the moving platform.
 
-Mila’s uncontrolled figure crossed the weak spring, passed beneath the concrete block before it fell and rode the sabotaged lift while its missing floor was still above her. She reached the bell without touching another control.
+Iris’s uncontrolled figure crossed the weak spring, passed beneath the concrete block before it fell and rode the sabotaged lift while its missing floor was still above her. She reached the bell without touching another control.
 
 The game awarded her the round.
 
 “No,” Tariq said.
 
-Mila held up the controller. The figure continued running into the bell.
+Iris held up the controller. The figure continued running into the bell.
 
 “I accept the result.”
 
@@ -12111,7 +12088,7 @@ Tariq appealed. The game replayed the run, identified no rule violation and offe
 
 Everyone rejected the change except Tariq.
 
-By five, the course had acquired two lifts, a collapsing staircase, a fan, three doors, a section of ceiling Samira maintained was a bridge, and a moving platform that returned only if somebody remained behind to operate it. Temporary alliances formed and ended before their conditions could be read aloud. Mila won twice more. Noor won once by waiting for Tariq and Samira to complete an argument beside the first door.
+By five, the course had acquired two lifts, a collapsing staircase, a fan, three doors, a section of ceiling Samira maintained was a bridge, and a moving platform that returned only if somebody remained behind to operate it. Temporary alliances formed and ended before their conditions could be read aloud. Iris won twice more. Noor won once by waiting for Tariq and Samira to complete an argument beside the first door.
 
 Samira had not won since the opening round.
 
@@ -12137,13 +12114,13 @@ The block did nothing.
 
 He inspected it afterward anyway.
 
-When Mila left, the generator asked whether to preserve the game. The original recipe remained unchanged; their version could be saved privately, shared or released for other groups to alter.
+When Iris left, the generator asked whether to preserve the game. The original recipe remained unchanged; their version could be saved privately, shared or released for other groups to alter.
 
 Noor named it **RAIN / FOUR PLAYERS / DO NOT TRUST THE LIFT**.
 
 Tariq changed the last part to **LIFT BEHAVIOUR DOCUMENTED**.
 
-Mila changed it back from the hallway.
+Iris changed it back from the hallway.
 
 The rain had stopped. Nobody reopened the picnic plan.
 
@@ -12854,14 +12831,27 @@ Samira watched her eat exactly what she wanted.
 
 Pieter’s hand remained beside his untouched glass. The table had already moved it closer.
 
-Neither of them had asked.
-
 
 # Who shaped this? — 2047
 
+The room had learned to look private by refusing to look secret. Tall windows,
+old glass, a garden maintained by people whose names never entered minutes. The
+table was older than the display above it and behaved as if the difference still
+mattered.
+
+Beyond the garden wall, the street kept correcting itself. A delivery trolley
+paused at the gate until a woman with a cane passed. Two schoolchildren received
+the same detour and took opposite sides of the pavement because their systems
+disagreed about puddles. None of it entered the room except as soft movement on
+the glass.
+
+The room did not refuse mediation. It made assistance look like etiquette. When
+Anna's eyes slowed, the display enlarged one line. When the older man's hand
+approached his glass, the table cooled the water before he touched it.
+
 The forecast changed on a Thursday and remained changed on Friday.
 
-For eleven years, the convergence models had produced variations of the same institutional shape. Personal systems would become useful enough to enter public infrastructure. Failures would create demands for certification. Certification would create a small number of authorities capable of approving models, revoking access and assuming control during emergencies.
+For eleven years, the long-range models had produced variations of the same institutional shape. Personal systems would become useful enough to enter public infrastructure. Failures would create demands for certification. Certification would create a small number of authorities capable of approving models, revoking access and assuming control during emergencies.
 
 The names differed. The shape survived.
 
@@ -12869,17 +12859,21 @@ Recall had followed the forecast through its first city deployment.
 
 Nijmegen adopted a coordination layer whose exceptional authority expired, whose delegations could be withdrawn and whose account of an emergency could not be assembled without retaining the sources that disagreed with it. Other cities copied the arrangement. Rotterdam added a shared way to preserve claims the common plan could not compose. Hospitals and transport systems joined through local agreements. Personal systems translated between them without transferring permanent control to any one institution.
 
-The models still predicted convergence.
+The models still bent toward the same end state.
 
-They no longer agreed on where it could be stopped.
+They no longer agreed on where intervention would matter.
 
 The older man read the summary twice.
 
-His daughter had placed four folders beside it. She had stopped marking their order for him several years earlier. If sequence mattered, she expected him to discover why.
+Anna had placed four folders beside it. She had stopped marking their order for him years earlier. If sequence mattered, she expected him to discover why.
+
+One folder was paper because the oldest annotations were ink. The others were
+weighted display sleeves that remembered being handled and offered no opinion
+about whether that was absurd.
 
 “Who shaped this?” he asked.
 
-“The public answer, the operational answer or the one the capture group is circulating?”
+“The public answer, the answer operations can use, or Willem's version?”
 
 “The answer that survives contact with the files.”
 
@@ -12887,11 +12881,11 @@ His daughter had placed four folders beside it. She had stopped marking their or
 
 He looked at her.
 
-She did not smile.
+Anna did not smile.
 
 He opened the first folder.
 
-It contained the public history of Recall: Leila Ochoa’s calibration work, Pieter Vos’s institute, Samira Ochoa’s household trials, municipal deployments, standards arguments, failures, withdrawals and corrections. The account had too many authors to produce a useful founder.
+It contained the public history of Recall: Leila's calibration work, Pieter Vos's institute, early field trials, municipal deployments, standards arguments, failures, withdrawals and corrections. The account had too many authors to produce a useful founder.
 
 “Remove Vos,” he said.
 
@@ -12901,13 +12895,13 @@ It contained the public history of Recall: Leila Ochoa’s calibration work, Pie
 
 “Slower. More medical. Central certification appears earlier.”
 
-“Remove Samira Ochoa.”
+“Treat the field trials as noise.”
 
-“Faster deployment. Permanent delegation. No opaque category. A national operator becomes likely after the first municipal emergency.”
+“They are not noise.”
 
-“Remove the brother.”
+“That is not the question.”
 
-“The manual fallbacks weaken. The rest is uncertain.”
+“Then the model becomes easier to narrate and less accurate. Authority settles earlier. More permanently. Not for one reason.”
 
 “So nobody shaped it.”
 
@@ -12919,11 +12913,11 @@ It contained the public history of Recall: Leila Ochoa’s calibration work, Pie
 
 The second folder concerned control.
 
-One assessment described Recall’s federation as a successful removal of capture points. Another described it as critical infrastructure without an accountable final authority. Both used the Nijmegen flood as evidence.
+One assessment described Recall’s federation as a successful removal of places where authority could settle. Another described it as critical infrastructure without an accountable final authority. Both used the Nijmegen flood as evidence.
 
 During the flood, no single system had controlled the city. The same fact proved that coordination could survive institutional failure and that nobody could guarantee a decisive intervention when coordination itself failed.
 
-“There are still levers,” his daughter said.
+“There are still levers,” Anna said.
 
 “Temporary ones.”
 
@@ -12951,7 +12945,7 @@ Then came the institute.
 
 The older man stopped at a report from 2023.
 
-“You met him,” his daughter said.
+“You met him,” Anna said.
 
 “Once.”
 
@@ -13003,13 +12997,13 @@ Near the front was a printed reply from 1997.
 
 > There is no archive.
 
-His daughter read it over his shoulder.
+Anna read it over his shoulder.
 
 “Do we contact him?”
 
 “No.”
 
-“The capture group will.”
+“Willem's people will.”
 
 “They may already have.”
 
@@ -13032,6 +13026,9 @@ He closed the folder.
 “Who can change the rules of revocation.”
 
 She wrote the instruction on the summary.
+
+The letters settled into the surface, kept the slight drag of her hand, and then
+became searchable.
 
 “No intervention?”
 
@@ -13105,7 +13102,7 @@ I read the linked history without opening it. The context settled around the dra
 
 “Imminent can remain local,” I said. “High-confidence needs a minimum source-diversity requirement. Materially should refer to expected harm, not throughput.”
 
-The delegates responded almost at once. One strengthened the source rule. One demonstrated that expected harm could be manipulated by scale. Samira attached a case in which one certain death had been outweighed by small delays distributed across thousands of people.
+The delegates responded almost at once. One strengthened the source rule. One showed how a threshold changed when the affected group became large enough. Samira attached a ward-evacuation file whose correct calculation had left one bed outside the route map.
 
 Nobody spoke for several seconds.
 
@@ -13122,22 +13119,22 @@ Samira restored the visible discussion.
 The wall filled with messages that had not been messages when we made them.
 
 > **Delegate 3**  
-> Source diversity requirement reduces false convergence but fails where affected person is sole witness.
+> Source diversity requirement reduces false convergence but fails where the affected bed supplies the only current contradiction.
 >
 > **Samira**  
-> Sole-witness claims cannot be demoted merely because the system already contains more evidence for the common plan.
+> The bed cannot disappear because the route map has more confirmed sources than the person in it.
 >
 > **Pieter**  
-> One uncorroborated signal cannot suspend evacuation indefinitely.
+> One unresolved bed cannot suspend evacuation indefinitely.
 >
 > **Samira**  
-> Indefinitely is not the proposed requirement. Preserve the contradiction until the irreversible action is necessary.
+> Indefinitely is not the proposed requirement. Preserve the contradiction until moving without it becomes necessary.
 >
 > **Delegate 1**  
 > Define necessity through expected harm threshold.
 >
 > **Samira**  
-> Expected harm aggregates. Aggregation can make the person at the edge disappear while every number remains correct.
+> Expected harm aggregates. In the ward file, every number was correct and the missing bed became smaller than the delay.
 
 Tariq read slowly.
 

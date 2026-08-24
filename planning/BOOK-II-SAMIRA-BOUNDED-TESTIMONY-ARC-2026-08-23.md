@@ -206,3 +206,34 @@ that expects meaningful things to remain available. It is also dangerous because
 scarcity creates attention and can make the act feel too philosophically neat. If
 used in the manuscript, keep the awkwardness: protests, accessibility objections,
 family disagreement, bad summaries, Mila's cost and Samira's uncertainty.
+
+## 24 August ending refinement
+
+The one-time witnessing is now the preferred final emotional movement of Book II,
+not merely a late aftermath beat. Elias/Pieter/JANUS/Convergence should ignite
+Book III first, then the book should return to Samira, Noor, Mila and Tariq for
+the final chapter.
+
+Reason: ending on the forecast makes Book II function too much as bridge. Ending
+on the witnessing lets the volume answer its own moral contract. Chapter 1 begins
+with systems trying to sort Tariq's death into roles; the final chapter should let
+the family give something of Tariq while refusing to make him an object that keeps
+answering.
+
+The witnessing must still fail partially. It cannot be a perfect ethical
+technology, a public cure or a solution to misuse. Its strength is that it is an
+act performed by people and then allowed to end.
+
+See `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md`.
+
+## 24 August drafted final movement
+
+This movement has now been drafted as `Allowed To End` in
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md`, with chapter notes preserved in
+`planning/BOOK-II-CHAPTER-45-ALLOWED-TO-END-TOUCHSTONE-2026-08-24.md`.
+
+The drafted version chooses witnessing over memory release. Samira gives ordinary
+Tariq to a live room through objects, family memory and interruption, but does not
+authorize a Recall package or continuing public access. Noor and Mila hold veto
+power inside the act. The family leaves with the tray, cup and controller, and
+leaves the cucumber behind.

@@ -2,6 +2,88 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-24 — Pieter's final book should echo Samira's bounded witnessing
+
+**Status:** CURRENT BOOK III ENDING PRINCIPLE
+
+**Decision:** Pieter's final physical book should rhyme with Samira's one-time
+witnessing for Tariq, but not repeat it. Samira's answer is: **I will give
+something, but not in a form that keeps answering after me.** Pieter's answer is:
+**I will give something, but not in a form I can continue to govern.**
+
+Both acts are forms of bounded giving. Both accept misreading as the price of not
+becoming permanent infrastructure. Samira refuses queryability to protect Tariq
+from endless usefulness. Pieter refuses live authorial correction to protect the
+future from his own continuing authority.
+
+**Reason:** This echo makes Pieter's final intervention feel emotionally descended
+from Book II rather than merely intellectually elegant. It also gives Book III a
+human-scale precedent for the larger question of what should remain uncarried,
+unqueried or uncontrolled inside an increasingly shared context.
+
+**Consequences:** Do not turn the echo into an explicit lesson in prose. Preserve
+the difference in scale and moral risk: Samira's act is protective, intimate and
+family-held after grief; Pieter's act is public, interventionist and dangerous
+after a lifetime of seeing his interventions become architecture. Pieter should
+not be ennobled by resembling Samira. His requests for memories and viewpoints
+must remain uncomfortable, partial and refusible.
+
+### 2026-08-24 — Preserve Book II V2 before chiseling into V3
+
+**Status:** CURRENT PROCESS DECISION
+
+**Decision:** Treat `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` as the preserved
+complete provisional Book II draft. Chapter 45 has landed, the first-read repair
+window is now closed, and V2 is no longer the working file. The next Book II pass
+should use `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md`, created from the locked
+V2 draft, leaving V2 available for comparison.
+
+**Reason:** V2 is the draft that found the ending. Its value is not that every
+sentence is right, but that the whole provisional book can now be read as one
+object. Chiseling directly inside it would make it harder to distinguish structural
+discovery from later craft correction.
+
+**Consequences:** Do not edit V2 except for a deliberately approved emergency fix
+that protects the archived draft. The first V3 pass should be conservative:
+continuity, names, pronouns, English surface, compression, repeated tics, clarity
+vs obliqueness, and places where the ending now dramatizes what earlier chapters
+over-explain.
+
+### 2026-08-24 — Book II should end on Samira's witnessing, not the forecast handoff
+
+**Status:** CURRENT PROVISIONAL BOOK II ENDING DECISION
+
+**Decision:** Reorder the Book II endgame so Elias/Pieter/JANUS/Convergence becomes
+the penultimate handoff to Book III, while Samira's one-time witnessing for Tariq
+becomes the final chapter or final emotional movement of Book II.
+
+The earlier route made `The Road` / Elias's forecast archive the closing
+destination. That remains useful as a handoff mechanism, but it should not have
+the last word. Book II's final question is now:
+
+> After everyone has learned how to make people answerable, can they still allow a
+> person to remain partly unusable?
+
+Samira's witnessing should answer this through form rather than explanation: live,
+bounded, family-held, imperfect, non-queryable, with no replay, model, release
+package, civic training use or continuing authorized interpretation. It must not
+become a perfect memorial technology or a decisive plot instrument.
+
+**Reason:** Ending on the forecast risks making Book II feel primarily like a
+bridge into Book III. Ending on Samira and Tariq lets Book II resolve its own moral
+contract while still leaving the larger Convergence problem open. This also rhymes
+with Book I's ending and with Book II Chapter 1: the system tries to sort the dead
+into usable roles; the final chapter lets the family give something without making
+Tariq an interrogable resource.
+
+**Consequences:** The Elias/Pieter handoff still needs to happen before the end,
+and it still needs enough force to ignite Book III. But it should diminish Elias's
+interpretive authority rather than crown him as explainer. The final witnessing
+must retain friction: someone may remember wrongly, laugh wrongly, veto something
+painful, refuse to attend, or leave with a use the family cannot control. The point
+is not that Samira finds an uninstrumentalizable act; it is that she changes the
+form of possession and refuses ongoing availability.
+
 ### 2026-08-22 — Book II midpoint and post-midpoint sequence rebuilt from drafted chapters
 
 **Status:** CURRENT PROVISIONAL BOOK II OUTLINE DECISION
@@ -101,14 +183,12 @@ perfect truth and not proof that Pieter's intervention works.
 
 ### 2026-08-22 — Reserve Mila for the Book II/III Recall-native character
 
-**Status:** PROCESS / BOOK I NEXT-PASS RENAME DECISION
+**Status:** CURRENT NAME DECISION / ACTIVE BOOK I V3 UPDATED
 
 **Decision:** Keep the name **Mila** for the younger Book II/III character attached
 to Samira's household, school life and Recall-native friend group. The adult Book I
-Recall-development / municipal-design character currently named **Mila de Bruin**
-should be renamed during the next deliberate Book I revision pass.
-
-Current rename candidate: **Iris de Bruin**.
+Recall-development / municipal-design character in active Book I V3 has been
+renamed **Iris de Bruin**.
 
 **Reason:** The new Book II Mila has become load-bearing for Samira's public-persona
 cost, the Recall-native friend group and Book III's lived generational viewpoint.

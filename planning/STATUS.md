@@ -22,23 +22,24 @@ The 10 August continuous-story reset remains essential design history and fallba
 9. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
 10. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
 11. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
-12. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved provisional Book II closing destination test
-13. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
-14. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-15. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-16. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-17. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-18. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-19. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-20. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-21. `CANON.md`
-22. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-23. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-24. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-25. `themes/THEMES.md`
-26. `themes/PREMATURE-CRYSTALLIZATION.md`
-27. `PROJECT.md`
-28. `WORKFLOW.md`
+12. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
+13. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
+14. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
+15. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+16. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+17. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+18. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+19. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+20. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+21. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+22. `CANON.md`
+23. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+24. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+25. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+26. `themes/THEMES.md`
+27. `themes/PREMATURE-CRYSTALLIZATION.md`
+28. `PROJECT.md`
+29. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -84,6 +85,10 @@ immune to later scanning, copying, misuse or interpretation. Nothing follows. Do
 not formally number Berlin, 9/11, Amsterdam or any later event as the three world
 endings.
 
+Pieter's final book should echo Samira's Book II witnessing: she gives something
+without making Tariq keep answering; he gives something without remaining able to
+govern its meaning. Preserve the difference in scale and moral risk.
+
 ## Smoking Man checkpoint
 
 The Smoking Man is probably third-generation in socially inherited JASON access/stewardship, not a formally hereditary office. He has a real spouse, two children and likely grandchildren; one child is drawn in while another may be excluded as temperamentally incompatible.
@@ -112,10 +117,18 @@ These remain quarry where useful.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` and
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` remain frozen comparison copies.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is the active, complete working Book I
-draft. `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` is now the active Book II
-readable working manuscript after the 23 August abstraction-load / anti-essay pass;
+draft. `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` is now the closed preserved
+complete provisional Book II draft through chapter 45. The first-read correction
+window is closed. Do not edit V2 except for a deliberately approved emergency fix.
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md` is the next Book II working target
+for the conservative tidying/chiseling pass, copied from the locked V2 draft.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V1.md` remains preserved as the pre-pass
 reference copy. This planning pass does not authorize silent prose revision.
+
+For AI cold reads before the Book II V3 chisel pass, use
+`planning/BOOK-I-II-COLD-READ-PROMPTS-2026-08-24.md`. Prefer at least one true
+cold read before targeted diagnostics, because naming our concerns will steer the
+reader toward them.
 
 ## Immediate next work when resumed
 
@@ -125,9 +138,8 @@ as a mere setup machine for Book II. The immediate Book I questions are reader
 momentum through the biography corridors, whether Samira/Tariq remain lived enough
 before Amsterdam, and whether JASON is present as pressure without becoming the
 book's plot. Also reserve **Mila** for the younger Book II/III Recall-native
-character; in the next deliberate Book I pass, rename the adult Recall-development
-/ municipal-design character currently called **Mila de Bruin**. Current candidate:
-**Iris de Bruin**.
+character. The adult Recall-development / municipal-design character in active
+Book I V3 has been renamed **Iris de Bruin**.
 
 Book I next-pass seed: establish Pieter's prior awareness of **JASON** as a boring
 private seminar / meeting-culture acronym, **Joint Advisory Seminar on Operational
@@ -247,13 +259,78 @@ feeding the JASON proof chain.
 `The Exercise` follows Maren's public-origin trace to a live Utrecht continuity
 exercise rather than another archive. The trace cannot name a single author of
 the `Tariq Test`, only an adaptation route through preparedness commons and
-overlapping boards. On the exercise floor, failure-mode standing transfer visibly
-helps ordinary people and then persists across a real care incident. Anouk
-recognizes Willem Keuning from her parents' house, making the movement from
-seminar-wall association to live imported standing personal and operational. The
-chapter gives the exposure operation its shape: force a named-human answer at the
-boundary where imported standing crosses into public operation, while accepting
-that the mechanism can also keep people alive.
+overlapping boards. The event's public roster already names Willem Keuning as a
+visible exercise host, and Anouk privately recognizes the name from Elias's
+professional-social world before the cast goes; this is why they select this
+exercise rather than stumbling into a lucky recognition. On the exercise floor,
+failure-mode standing transfer visibly helps ordinary people and then persists
+across a real care incident. The new discovery is not Willem's presence but his
+proximity to a standing import that becomes protected care. The chapter gives the
+exposure operation its shape: force a named-human answer at the boundary where
+imported standing crosses into public operation, while accepting that the
+mechanism can also keep people alive.
+`The First Name` converts that boundary into a public civic challenge without
+completing the victory. Moth asks who authorized the failure-mode eligibility
+import retained during the live incident, and why it remained valid after the
+training state crossed into protected care. The response is procedural pressure:
+human custody is required; Moth refuses to spend Maud as an eligible relationship
+witness; Pieter refuses founder acceleration; Anouk authorizes only a narrow
+source-limited Willem Keuning question after deciding to declare her inherited
+recognition rather than let the dormant source-conflict hook remain only a tool
+for discrediting the challenge. The challenge is filed with public response
+required at 07:00, and the first public summary then makes Anouk the story. The
+answer is due at 07:00.
+`The Answer Held` gives that 07:00 response: Willem Keuning's pre-declared
+continuity host availability entered the failure-mode import and remained across a
+live-care boundary under emergency continuity repair guidance 2046-17. The route
+is answerable and the guidance is suspended, but the answer does not prove intent
+or reveal a clean council. Public J.A.S.O.N. exposure begins shallowly through
+explainers and advisory appendices, while accountability immediately slows
+ordinary life: Bente's school route, Anouk's office door repair and unrelated
+family-contact standing all require more human confirmation.
+`The First Face` follows the public-name cost through Anouk rather than through a
+hearing. Public maps make JASON into wrong-but-not-false family/network shapes;
+Anouk's office and mother become part of the pressure; Elias admits privately that
+he edited Anouk's source context and says JASON was a trust culture before it was
+a method. The chapter ends when archived advisory appendices identify Elias van
+der Velde as a recurring human assurance contributor to post-Amsterdam continuity
+guidance. The public has found a second face, but still not the motive, JANUS or
+Convergence.
+`The Food Left` gives the victory breath through Samira, Noor and Mila rather
+than through the investigators. Public meaning requests now press directly on the
+household, asking for Tariq's approval, ordinary memory material, civic/grief use
+and bounded public witness. Samira accepts none of the requests. Inside family
+argument over food, she names the possible shape of her own act: one live public
+witnessing with no replay, query, model, release package, training use or renamed
+test. Noor and Mila receive veto power over memories, not over every future misuse.
+Within `The Food Left`, the witnessing has not happened yet and remains separate
+from the proof chain.
+`What We Saw` completes the Elias/forecast handoff as a penultimate Book III
+ignition rather than the final emotional word. Elias contacts Pieter, but Pieter
+does not open the request alone; Moth creates a deliberately poor held room with
+Pieter, Moth and Anouk present. Elias transfers a partial JANUS forecast archive
+under public release hold. The archive is not clean prophecy: it contains failed
+particulars, dirty assumptions and excluded interfaces, yet convergence markers
+recur across incompatible futures. Pieter refuses to own or solve it; Moth holds
+the manifest, custody trail and fact of transfer rather than the archive content
+inside the room.
+`Allowed To End` is now drafted as the provisional final Book II chapter. Samira
+holds a one-time live witnessing for Tariq with Noor and Mila, bounded by no
+replay, query, model, stored authorized caption record, release package, civic
+training use or grief education use. The chapter keeps necessary imperfection:
+an accessibility objection is correct and not solved; Tijn chooses not to attend;
+laughter goes wrong; Noor and Mila veto material; the measuring cup remains
+private; public memory will misremember almost immediately. It closes Book II by
+letting the family give something away without making Tariq an answering resource.
+
+Book II now has a complete provisional V2 draft through chapter 45. This does not
+mean structural signoff. Preserve V2 as the closed draft that found the ending.
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md` is now the working target for the
+tidying/chiseling pass. The next Book II work should be a
+reader-facing revision audit: voice/dialogue distinction, clarity versus
+obliqueness, continuity/name checks, Lio pronouns, repeated `That was the
+problem`-style openings, overuse of weather/useful/room metaphors, middle-book
+abstraction density, and ordinary reader legibility.
 Do not force another full case chapter merely to prove the argument; let
 consent-outliving-context and slow-authority pressure arrive through compressed
 comparison unless the prose demands more.
@@ -298,10 +375,13 @@ agreement, and has named the emergency continuity relay as the immediate control
 surface. Chapter 14 has brought Pieter back as a constrained live collaborator in
 Maud's domestic space and ended with Anouk van der Velde attaching a public source
 conflict to the consultation transcript. `The Road` is now preserved as a
-provisional closing destination test, not current manuscript canon; use it to write
-backward toward JASON exposure, public fallout, Elias's handoff and the
-Convergence reveal without compressing all of that into one mandatory final
-chapter.
+penultimate handoff / older closing destination test, not the current final
+chapter target. The current preferred Book II final movement is Samira's one-time
+witnessing for Tariq, after Elias/Pieter/JANUS/Convergence has already ignited
+Book III. Use `The Road` to write backward toward JASON exposure, public fallout,
+Elias's handoff and the Convergence reveal, then return the final word to Samira's
+bounded human act. Book II should not end by explaining the next problem; it should
+end by refusing to let explanation have the last word.
 
 The immediate Book III work is still quarry-level: Mila and a Recall-native friend
 group, a first life-saving coordination event, the political-economy/capacity-floor
@@ -331,6 +411,30 @@ The Book II conflict is defined far enough to remain consistent with Book I; see
 `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md`. Its exact standard/protocol,
 personal harm and climax operation are now explicit later-book blockers. Solve them
 through character and scene tests, not merely to make the outline look complete.
+
+24 August exposure-movement note: Anouk's late cost should be **public
+simplification**, not another access/office wound. If she helps expose the live
+standing route, public attention can make her the face of the hidden network
+because distributed power is hard to hate and surnames are easy. This pays off
+Elias/Marc's fear without vindicating their containment: Anouk risks becoming the
+public image of the inheritance she is trying to make accountable.
+
+Book III carryover: do not spend that emotional cost fully in Book II. Anouk's
+public choice should land as agency before consequence; Book III can make her live
+inside the public simplification of distributed JASON inheritance. Samira, Noor
+and Mila may also become public figures after the Tariq witnessing, but their
+visibility has a different moral source and arc: not inherited authority becoming
+legible, but grief, witness, family privacy and refusal being turned into public
+meaning. Use the contrast deliberately. The same public/Recall machinery makes
+faces out of all of them, but it should not flatten the reasons those faces matter.
+
+24 August subtext note: Book II has also clarified that bureaucratic/administrative
+language is the human-readable surface of executable governance in the Recall
+world. Do not spell this out in prose; let readers discover that polite phrases
+change access, authority, summaries and action. The autonomy danger has likewise
+sharpened into **delegated action without accountable authorship**, not evil AI.
+See `world/SEMANTIC-LATENT-LANGUAGE.md` and
+`planning/BOOK-II-AUTONOMY-SAFETY-SPINE.md`.
 
 Priority craft risks:
 

@@ -50,10 +50,9 @@ When revising Book I, ask after each chapter:
 - Has any character become a function that could be moved to someone else?
 - Does this section remain readable without knowledge of Book II and Book III?
 
-Name-continuity task for the next Book I pass: reserve **Mila** for the younger
-Book II/III Recall-native character and rename the adult Book I Recall-development
-/ municipal-design figure currently called **Mila de Bruin**. Current candidate:
-**Iris de Bruin**.
+Name-continuity task completed for active Book I V3: reserve **Mila** for the
+younger Book II/III Recall-native character; the adult Book I Recall-development /
+municipal-design figure is now **Iris de Bruin**.
 
 ## Fairness checks
 

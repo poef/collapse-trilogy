@@ -1,6 +1,6 @@
 # Book II post-midpoint outline - 22 August 2026
 
-**Status: CURRENT PROVISIONAL BOOK II OUTLINE - POST-MIDPOINT TO BOOK III HANDOFF**
+**Status: CURRENT PROVISIONAL BOOK II OUTLINE - POST-MIDPOINT TO FINAL WITNESSING**
 
 This outline records the Book II shape earned by the first sixteen drafted
 chapters. It supersedes the Book II chapter sequence in
@@ -42,9 +42,11 @@ the same leverage under cleaner language.
 
 The protagonists eventually stop that bounded campaign and make enough of the
 larger human network public to destroy JASON's old invisibility. `The Road` then
-becomes aftermath and handoff, not a final reveal chapter. Only after JASON has
-already become visible does Elias bring Pieter the forecast / Convergence problem
-that belongs primarily to Book III.
+becomes aftermath and handoff, not a final reveal chapter and not the final word
+of Book II. Only after JASON has already become visible does Elias bring Pieter
+the forecast / Convergence problem that belongs primarily to Book III. After that
+handoff, Book II should return to Samira's one-time witnessing for Tariq as its
+final moral act.
 
 ## 23 August refinement - pressure corridor before `The Road`
 
@@ -134,6 +136,28 @@ knowing more than credible public sequence. They fight to keep the answer layer
 saying `alleged`, `contested`, `source compromised` or `context incomplete`, and
 to prevent human attention from arriving at the question before the repair
 fragments are normalized.
+
+## 24 August refinement - trust as inherited capital
+
+The public JASON chapters can make explicit what the prose has been implying: the
+old aristocratic function has moved from money into trust, reputation and
+pre-clearance. JASON-linked families and institutions are not simply rich people
+secretly ruling the world. They are people whose names, schools, foundations,
+hospitality, advisory histories and calm-room access make systems treat them as
+reliable before the question is fully asked.
+
+This should remain a reveal that rewards careful readers rather than a thesis
+announced early. The first half and middle can keep showing the effect through
+standing, reliance, review status, source context and rooms already prepared to
+trust certain people. Once JASON becomes public, the book may finally let someone
+name the class shift plainly: money still matters, but the old power is now the
+ability to arrive as trusted context.
+
+Use this carefully. If overexplained, JASON becomes a sociology diagram. If never
+named, readers may miss why exposure hurts the network. The public-name movement
+should show that their capital is not only secrecy but reputational neutrality:
+they can no longer enter rooms as prudent, already-legible people once their trust
+itself becomes contaminated.
 
 ## Working rules
 
@@ -708,12 +732,16 @@ Drafted as `The Exercise`: Maren's trace cannot name a single author of the
 `Tariq Test`, only an adaptation path through civic-preparedness commons and
 overlapping boards. The route points to a live Utrecht continuity exercise where
 Moth, Pieter and Anouk observe failure-mode standing transfer under simulated
-network degradation. The mechanism visibly helps ordinary people, then persists
-across a live care incident. Anouk recognizes Willem Keuning from her parents'
-house, shifting the evidence from seminar-wall association to present operational
-movement. The chapter does not expose JASON; it gives the exposure operation its
-needed shape: force a named-human answer at the boundary where imported standing
-crosses into public operation.
+network degradation. The event's public roster already names Willem Keuning as a
+visible exercise host, and Anouk privately recognizes the name from her parents'
+house before they go. They choose Utrecht because the mechanism is live and the
+name is public, not because the plot needs a lucky sighting. The mechanism visibly
+helps ordinary people, then persists across a live care incident. The new
+discovery is not Willem's presence but his proximity to an import that becomes
+protected care, shifting the evidence from seminar-wall association to present
+operational movement. The chapter does not expose JASON; it gives the exposure
+operation its needed shape: force a named-human answer at the boundary where
+imported standing crosses into public operation.
 
 Touchstone:
 `planning/BOOK-II-CHAPTER-39-THE-EXERCISE-TOUCHSTONE-2026-08-24.md`.
@@ -731,6 +759,37 @@ cannot invisibly compose authority will sometimes be slower, less smooth and les
 helpful. This cost helps the ending: exposing JASON is necessary and still makes
 some things worse.
 
+24 August Anouk refinement: do **not** make Anouk's climax cost another access
+narrowing or office contamination beat. That wound has already been explored. Her
+late cost should be public simplification. Because she has a surname, a father,
+inherited access, a visible source conflict and the courage to name a live route,
+the public can turn a broad, contradictory hidden network into one face: Anouk van
+der Velde. She wanted to step outside the inheritance; exposure risks making her
+the inheritance's public image.
+
+This is also the payoff for Elias/Marc's fear. Their containment of Anouk was
+morally contaminated, but not baseless: once JASON becomes visible, public anger
+will need a face and she is the easiest one to use. The exposure operation should
+therefore make Anouk choose knowing that public accounts may say not `a hidden
+distributed governance culture became visible` but `Anouk van der Velde exposed
+her father's network` or worse, `Anouk van der Velde was part of it`.
+
+Drafted as `The First Name`: the after-action surface accepts Moth's public
+challenge in principle but requires `human custody`. Moth refuses to spend Maud as
+eligible relationship witness; Pieter refuses founder acceleration; the public
+layer begins drafting possible source-conflict hooks around Anouk's recognition
+after the prose first explains a hook as a dormant place where a future summary
+could hang a claim. The hooks remain dormant unless she declares it. Anouk chooses
+to declare the recognition by accepting a narrow source-limited authorization
+naming Willem Keuning as a host she knew from Elias's professional-social circle
+and asking whether he held, requested or transmitted standing during the import.
+The first public summary then makes Anouk the story. The challenge is filed under
+civic custody with public response required at 07:00, while some care route
+somewhere slows because hidden standing can no longer pass unseen.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-40-THE-FIRST-NAME-TOUCHSTONE-2026-08-24.md`.
+
 ### 41. The bounded victory
 
 The current capture campaign fails. The continuity settlement, in captured form,
@@ -746,6 +805,18 @@ interlock without pretending to be the same achievement.
 Let the victory be real. Do not reveal that the campaign wanted to lose, that
 Elias controlled the exposure or that Convergence made the protagonists do it.
 
+Drafted as `The Answer Held`: the 07:00 public operational response names the
+retained standing route through Willem Keuning's pre-declared continuity host
+availability and emergency continuity repair guidance 2046-17. This is enough to
+hold the answer and suspend the guidance, but not enough to prove intent or reveal
+a clean council. Public J.A.S.O.N. exposure begins shallowly through an early
+civic explainer, while the cost lands in ordinary life: Bente's school route,
+Anouk's office door correction and family/uncle standing all become slower because
+hidden standing can no longer pass silently.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-41-THE-ANSWER-HELD-TOUCHSTONE-2026-08-24.md`.
+
 ## Part VII - The road after impact
 
 ### 42. Public names
@@ -758,6 +829,18 @@ Public accounts flatten the differences immediately. Innocent, oppositional,
 guilty and merely adjacent people are sorted into invented camps. Anouk's surname
 becomes public weight. The NAT callback should already be recognizable by now; if
 not, this is the latest place it can land without overloading the final chapter.
+
+Drafted as `The First Face`: Anouk experiences public visibility first as office
+disruption, civic relevance framing, family trees and wrong-but-not-false public
+maps. She goes to Elias's house, where he admits he edited her source context and
+gives one non-protective truth: JASON was a trust culture before it was a method,
+and the danger was that enough people learned where to stand before anyone else
+knew there was a place. The chapter ends when archived advisory appendices identify
+Elias van der Velde as a recurring human assurance contributor to post-Amsterdam
+continuity guidance. The public finds the second face.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-42-THE-FIRST-FACE-TOUCHSTONE-2026-08-24.md`.
 
 ### 43. Food after winning
 
@@ -774,20 +857,29 @@ easier for strangers to love and harder for causes to simplify, while Samira, No
 and Mila become briefly almost celebrities. Samira refuses to spend her life
 policing every misuse.
 
-### 44. The Road
+Drafted as `The Food Left`: Samira, Noor and Mila eat after the proof chain has
+begun standing without them. Public meaning requests press directly on the
+household, asking whether Tariq would support JASON exposure, whether the family
+approves unnamed protective uses of the Tariq Test and whether ordinary memories
+can be made available for grief/civic purposes. Samira accepts none of these
+requests. Inside family argument, she names the possible shape of her own act:
+one live public witnessing, held by the family, with no replay, query, model,
+release package, training use, grief education use or renamed test. Noor and Mila
+receive veto power over memories, not over every future misuse. The witnessing is
+not performed in this chapter and remains separate from the investigation.
 
-Use the preserved closing touchstone after exposure, not as the exposure itself.
-By this point the world already knows the name JASON, though not what it meant.
+Touchstone:
+`planning/BOOK-II-CHAPTER-43-THE-FOOD-LEFT-TOUCHSTONE-2026-08-24.md`.
 
-`The Road` should now carry only the aftermath and emotional handoff: Samira
-refuses ownership of Tariq's public meaning and chooses ordinary life for a
-moment; Anouk resists both her father's frame and simple inversion of him; Pieter
-receives Elias's direct connection after the network's old operating condition has
-failed.
+### 44. The Road / forecast handoff
 
-### 45. Forecast archive / Convergence
+Use the preserved closing touchstone after exposure, not as the exposure itself
+and not as the book's final emotional note. By this point the world already knows
+the name JASON, though not what it meant.
 
-This may be the second half of `The Road` or a short final chapter. Elias is
+`The Road` should now carry the aftermath and Book III handoff: Anouk resists both
+her father's frame and simple inversion of him; Pieter receives Elias's direct
+connection after the network's old operating condition has failed; Elias is
 disgraced, damaged and no longer able to steward the network. He does not ask for
 forgiveness or recruitment. He hands over enough forecast material to show why
 JASON tried to preserve somewhere to stand.
@@ -796,12 +888,78 @@ The archive remains banal: rows, failed branches, changed assumptions, caveats a
 recurrent markers. `Convergence` is JASON shorthand developed over decades for an
 attractor they repeatedly failed to eliminate, not the name of a JASON operation.
 
-The characters must discuss the term through lived goods and costs: shared crisis
-memory, interoperability, care, reduced cost of coordination, rising cost of exit
-and diminishing practical outside. Book II ends with JASON guilty, exposed and
+The characters must discuss the term through lived goods and costs without letting
+Elias become the final explainer: shared crisis memory, interoperability, care,
+reduced cost of coordination, rising cost of exit and diminishing practical
+outside. The handoff's final recognition is still: JASON was guilty, exposed and
 defeated as a hidden operating condition, but not the cause of the larger
 recurrence. Book III inherits the fight over whether Convergence is inevitable and
 what forms of plurality can survive inside or outside it.
+
+Drafted as `What We Saw`: Elias contacts Pieter after becoming publicly
+implicated, but Pieter refuses to open the request alone. Moth creates a poor held
+room with Pieter, Moth and Anouk present. Elias transfers a partial JANUS forecast
+archive under public release hold, excluding the live modelling interface,
+person-level prediction, private memory inputs and active policy recommendations.
+The archive shows failed particulars and dirty assumptions, yet the convergence
+marker recurs across incompatible futures: Recall rejection, revocable federation
+and high-friction democratic mediation all route back toward shared context and
+rising nonparticipation cost. Pieter refuses to own or solve the archive; Moth
+holds the manifest, custody trail and fact of transfer, not the content inside the
+room. Elias's warning gives them forty-six hours before public release, not control
+over the future.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-44-WHAT-WE-SAW-TOUCHSTONE-2026-08-24.md`.
+
+### 45. One-time witnessing
+
+This is now the preferred final chapter / final emotional movement of Book II,
+superseding the earlier plan for `The Road` or the forecast archive to close the
+volume.
+
+The final question is not whether JASON can be made answerable. It can. The final
+question is whether, after answerability has won, a person can remain partly
+unusable.
+
+Samira's witnessing should line up with Chapter 1 and rhyme with Book I's ending:
+the book began with Tariq dead and systems trying to sort him into roles; it
+should end with the family choosing what to give while refusing to make him an
+object that continues answering after them.
+
+The witnessing should be live, bounded and family-held:
+
+- no replay;
+- no query;
+- no model;
+- no release package;
+- no civic training use;
+- no grief education use;
+- no renamed test;
+- no continuing authorized interpretation.
+
+It must not work perfectly. The point is not that Samira discovers the correct
+memorial technology. The point is that she changes the form of possession. People
+may attend, remember badly, laugh in the wrong place, misunderstand, make bad
+arguments afterward or love the wrong version of Tariq. A veto may hurt. Someone
+may choose not to attend. A memory may become more useful than Samira wanted.
+
+Do not let this become the decisive proof of anything about JASON or Convergence.
+It closes Book II's moral arc by protecting non-availability after the world has
+learned to demand answerability.
+
+Drafted as `Allowed To End`: Samira holds a one-time live witnessing for Tariq
+after the Elias/JANUS handoff, with Noor and Mila beside her and Moth, Pieter and
+Anouk absent. The act is bounded by form: no cameras, no replay, no query, no
+model, no stored authorized caption record and no civic training or grief
+education use. An accessibility objection at the start is legitimate and not
+solved; Tijn chooses not to attend; laughter goes wrong; Noor and Mila veto
+material; the measuring cup remains private; the controller is withheld; the
+world will misremember almost immediately. The final act gives ordinary Tariq
+away without making him an answering resource.
+
+Touchstone:
+`planning/BOOK-II-CHAPTER-45-ALLOWED-TO-END-TOUCHSTONE-2026-08-24.md`.
 
 ## Emotional obligations across the remainder
 
@@ -822,7 +980,10 @@ what forms of plurality can survive inside or outside it.
 - **Anouk:** loses inherited standing, discovers that her inheritance was partial
   and acts independently of both Elias and the investigators. Her core fear is
   that her selfhood and competence were subsidized by the thing she is opposing.
-  She must not become her father in reverse.
+  She must not become her father in reverse. Her late climax cost should be that
+  public attention simplifies the whole hidden network into her family/name: she
+  becomes the easiest face of a conspiracy she is exposing, not because that is
+  fair but because distributed power is hard to hate and surnames are easy.
 - **Pieter:** accepts real evidence against revocable federation and real evidence
   that his authorization architecture made human authority portable. His
   vulnerability is reputation and quiet non-support from old friends, not direct

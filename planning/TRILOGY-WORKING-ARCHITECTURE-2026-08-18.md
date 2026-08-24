@@ -328,6 +328,12 @@ capability-to-authority error. Fragments, disputes and other people's versions m
 remain even though Recall can no longer compose them into an authoritative,
 answerable person.
 
+This final act should echo Samira's Book II witnessing while remaining morally
+different. Samira gives something of Tariq without making him continue to answer.
+Pieter gives a book without remaining available to govern its meaning. Both accept
+misreading as the cost of refusing permanent queryability, but Samira's act is
+protective and intimate while Pieter's is public, interventionist and dangerous.
+
 The strongest current denouement uses two relationships for different purposes:
 
 - Koen, who relinquished access in Book I after Pieter misunderstood his refusal as

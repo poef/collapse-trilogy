@@ -148,6 +148,98 @@ Good models to preserve:
 - Does retrospective Pieter supply the exact moral diagnosis the reader could form unaided?
 - Does an apology sound like the final formulation reached years later rather than what this person can say now?
 - Does the narrator understand the sentence without yet having lived inside its consequences?
+- Does instant affinity get compressed into `liked her immediately` / `liked him
+  immediately` rather than being earned through behaviour, friction, relief,
+  recognition, irritation or risk?
+
+### Clarity vs obliqueness check
+
+**Timing:** run during the Book II editorial pass and any scene-level dialogue
+revision.
+
+Current risk: Book II often uses oblique, stylish exchanges to gesture at a
+complicated procedural or moral shape. These lines can be atmospheric and
+pleasurable, but too many of them make characters sound as if they are speaking
+from inside the outline while the reader is still trying to understand the scene.
+
+Editorial rule: **spend clarity when the reader needs the practical problem; save
+obliqueness for pressure, character, fear or refusal.**
+
+For each oblique exchange, ask:
+
+- Does the scene need mood, or does it need information?
+- Is the character avoiding directness for a personal reason, or is the prose
+  avoiding directness to preserve style?
+- Would a plain version reveal the stakes without flattening the scene?
+- Is a term like `problem`, `shape`, `route`, `context`, `standing`, `source`,
+  `sequence`, `material` or `available` doing work that a concrete noun or
+  consequence should do?
+- Can one character ask the direct question a reader is already asking?
+
+Warning case: replace exchanges like `There is always a name problem / This one is
+unusually shaped` with the direct procedural issue where needed: whose name, what
+changes when it is named, and who bears the cost.
+
+### Sparing Recall/provenance substrate pass
+
+**Timing:** run during the Book II V3 editorial pass, and only touch Book I where
+a specific line or scene demonstrably needs it.
+
+Current risk: some compressed lines depend on future Recall/provenance mechanics
+that are clear to the project context but not yet clear to an ordinary reader.
+When this happens, the line can sound falsely aphoristic or evasive even if the
+underlying distinction is precise.
+
+Editorial rule: **add the smallest local handhold before the compressed line; do
+not explain the whole system.**
+
+For each candidate, ask:
+
+- Does the reader need one procedural distinction in order to understand the
+  sentence?
+- Can that distinction be shown as an ordinary Recall-era habit, custody rule,
+  interface category, social reflex or institutional phrase?
+- Is the added cue local enough that it does not become a mini-essay?
+- Does the line still belong to the speaking character after the handhold is
+  added?
+- Is this truly needed here, or is the opacity productive?
+
+Good model: before `I can hold the fact without holding the thing`, give the
+reader the Recall-native distinction between preserving a custody fact and
+holding underlying material. Preserve the compressed sentence after that.
+
+### Standalone verdict / original-sin audit
+
+**Timing:** run during the Book II prose revision pass, especially before judging
+chapter openings and endings.
+
+Current diagnostic count after chapter 40: Book II V2 contains **140** standalone
+paragraphs beginning `That was`, **21** beginning `This was`, and **81** beginning
+`It was`. The combined `That was` / `This was` count is **161**; a blunt
+high-risk filter marked roughly **132** as likely verdict-beats.
+
+Current risk: the prose often presents an observation, image or action, then
+follows it with a short interpretive stamp: `That was the problem`, `That was the
+trap`, `That was worse`, `This was the part...`. This can be effective in rare
+moments, but overuse makes the narration feel like it is grading its own images
+instead of letting readers inhabit them.
+
+Editorial rule: **let the problem emerge from behaviour, consequence or the next
+line of action before using a standalone verdict sentence.**
+
+For each `That was` / `This was` paragraph, ask:
+
+- Does the previous image or exchange already imply this?
+- Is the sentence adding new pressure, or only naming the pressure?
+- Can the same meaning be carried by the next action, a line of dialogue, a
+  delayed consequence or a more specific physical reaction?
+- Is this a rare rhythmic emphasis worth keeping, or part of a repeated habit?
+- Does the line close interpretation too neatly at a moment when the scene should
+  remain alive?
+
+Do not remove all instances. Some are part of the manuscript's voice. But the
+default revision posture should be suspicion, especially around chapter openings,
+chapter endings and procedural explanation.
 
 ### Book II weather motif / diction audit
 

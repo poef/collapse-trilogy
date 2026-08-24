@@ -24,6 +24,7 @@ Prefer:
 - a mechanism with limits and moral residue over the technically cleverest solution;
 - prose evidence over another layer of architecture;
 - recontextualization over ubiquitous foreshadowing.
+- embodied contradiction over interpretive inventory.
 
 ## Character-specificity test
 
@@ -90,6 +91,7 @@ When a scene, motif or mechanism feels especially satisfying, ask:
 6. Does a useful system genuinely work before its danger becomes visible?
 7. If the elegant version is less humane than the simpler version, have we chosen the simpler one?
 8. Are we restoring old material because it solves a current need, or because we liked it before?
+9. Is the prose naming every valid interpretation because it distrusts the reader?
 
 If in doubt, prefer wisdom.
 

@@ -146,8 +146,7 @@ Earlier Book I material should make that sentence painful rather than clever.
 
 ## Next-pass name correction
 
-Reserve **Mila** for the younger Book II/III Recall-native character. In the next
-deliberate Book I revision pass, rename the adult Recall-development /
-municipal-design character currently called **Mila de Bruin**. Current candidate:
-**Iris de Bruin**. Do not change frozen comparison manuscripts merely to tidy
-history.
+Reserve **Mila** for the younger Book II/III Recall-native character. The adult
+Recall-development / municipal-design character in active Book I V3 has been
+renamed **Iris de Bruin**. Do not change frozen comparison manuscripts merely to
+tidy history.

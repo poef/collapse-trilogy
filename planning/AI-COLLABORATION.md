@@ -252,3 +252,39 @@ AI collaboration is especially capable of over-optimizing coherence. Protect **p
 ### Current natural-density experiment
 
 The roominess/compression question is the first deliberate application of this method. `planning/NATURAL-DENSITY-EXPERIMENTS-2026-08-11.md` treats the alternatives as experiments whose result should be discovered through consequences, not selected because one outline sounds more elegant.
+
+
+## Possible Book III afterword note — 24 August 2026
+
+This is a provisional afterword candidate, not a claim the finished trilogy must
+make. Keep the stance modest: disclose intentional AI collaboration, own the
+process and responsibility, and avoid claiming greatness for the result.
+
+> This trilogy was written through an unusual collaboration between a human author
+> and an AI system. That fact is not incidental to the books, but neither is it a
+> replacement for authorship. The process was less like asking a machine to
+> produce a novel, and more like building a rapid judgment loop: draft, resist,
+> revise, test, argue, discard, discover.
+>
+> The AI brought speed, memory, breadth, and the ability to hold many possible
+> versions of a world in suspension. I brought taste, doubt, moral pressure, lived
+> preference, and the authority to say when something felt false. Outside critics,
+> also AI-assisted at times, became part of the pressure system: not judges, but
+> weather.
+>
+> What surprised me was not that the process could generate pages quickly. It was
+> that the pages began to push back. Characters who had entered as structural
+> necessities became the center of the work. Ideas that had seemed abstract became
+> emotional only after someone in the story had to live with them. The books
+> changed because the draft revealed what the outline had not known.
+>
+> In that sense, the method came to resemble one of the trilogy's own concerns:
+> intelligence extended through systems, prediction, revision, and shared memory.
+> We were not forecasting the future in any mystical sense. We were looking at
+> pressures already present and asking what they might become if they kept
+> becoming useful.
+>
+> The result is not a book written by a machine. It is also not a book I could
+> have written alone in this form. It is a record of collaboration under
+> acceleration, and of the human judgment required to keep acceleration from
+> mistaking itself for meaning.

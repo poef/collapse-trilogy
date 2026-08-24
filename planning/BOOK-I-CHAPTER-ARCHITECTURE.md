@@ -390,7 +390,7 @@ Repeated controlled Recall use: temporary benefit, failure, correction, iteratio
 
 ## 39. The cheese is not neutral
 
-Samira, Tariq, Noor and Mila spend a rainy afternoon playing a generated couch game. The siblings resume an old private war of sabotage while their friends mostly learn to ignore them. Tariq is petty, playful and overinvested in winning; Mila wins one round because cheese jams her controller.
+Samira, Tariq, Noor and Iris spend a rainy afternoon playing a generated couch game. The siblings resume an old private war of sabotage while their friends mostly learn to ignore them. Tariq is petty, playful and overinvested in winning; Iris wins one round because cheese jams her controller.
 
 **Job:** ordinary life only. Prevent Recall and Tariq from being designed backward from Amsterdam, show friendship crossing out of Samira's work life, and let future game culture exist without becoming a miniature argument for the novel.
 

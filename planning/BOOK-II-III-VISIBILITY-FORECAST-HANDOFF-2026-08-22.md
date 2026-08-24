@@ -195,9 +195,9 @@ Keep unclear:
 - whether the world should want to prevent convergence, alter it or preserve goods
   inside it.
 
-## Final Book II handoff
+## Late Book II handoff
 
-A strong final movement:
+A strong late movement:
 
 1. JASON is exposed and disgraced.
 2. The capture campaign fails.
@@ -232,9 +232,15 @@ The chilling revelation:
 
 The dates, politics and surface events differ. The large-scale structure recurs.
 
-Book II's final recognition:
+The handoff's central recognition:
 
 > JASON was guilty. JASON was not the cause.
+
+24 August update: this should no longer be the final emotional beat of Book II.
+The forecast / Convergence handoff remains necessary as Book III ignition, but
+Book II should close afterward on Samira's one-time witnessing for Tariq. This
+prevents the volume from ending primarily as setup and lets its own moral question
+land: after answerability has won, can a person remain partly unusable?
 
 ## JANUS / forecasting nuance
 

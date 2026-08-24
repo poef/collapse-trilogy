@@ -29,7 +29,7 @@ Samira's response accepts the question while refusing the name:
 
 Mila adds the harder household truth:
 
-> He was not a public tool. He was our person.
+> He was not yours. He was my uncle.
 
 The response fails in the way it should fail. It improves some public use, creates
 new names, invites attacks, and causes Mila's sentence to be quoted without her.
