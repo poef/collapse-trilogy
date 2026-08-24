@@ -279,3 +279,48 @@ large systems from becoming total explanations.
 Do not add an epilogue after `Allowed To End`. The book ends there. A later
 afterword is possible outside the novel, but no fictional scene should follow the
 one-time witnessing.
+
+## Book I V4 first chisel log - 24 August 2026
+
+This pass began after closing Book II V3 for reading. The rule remains: cut only
+where a mechanism continues after the emotional or character function has already
+landed. Do not make Book I a cleaner Book II setup machine.
+
+Actions taken:
+
+- Corrected the Book I V4 manuscript header so it no longer identifies itself as
+  V3.
+- Compressed part of `Our death in the product plan` where the first-company /
+  invoice sequence was explaining grant mechanics after the important turn had
+  landed: Pieter becomes a supplier because the organization cannot pay a person.
+- Compressed small finance-mechanics passages in `The first service provided by
+  finance is regret`; preserved the Renske argument, company discomfort, leverage
+  success and altered equality.
+- Compressed repeated Vitrine failure / legal reconstruction detail in `The shape
+  changed`; preserved Framewerk, Renske's invaded table and mattress scene, the
+  bent machine, payroll loan pressure, legal disagreement over **equivalent**, and
+  the settlement.
+- Removed an accidental novel-facing line in `Terms` that referred to what "the
+  reader" needed to remember. The scene now trusts the term-sheet result and the
+  tomatoes to carry the turn.
+- Tested a boring-JASON seed beside the 2023 JANUS archive note, then removed it
+  again. Current decision: Pieter's prior familiarity with JASON can remain
+  off-page unless reader feedback later proves Book II needs a small clarification.
+
+Deliberate non-actions:
+
+- Do not cut all Elias / hidden-room material. It gives Book I a second line of
+  agency, a darker moral analogue to Pieter's leverage instinct, and a cleaner
+  emotional handoff to Book II.
+- Leave `There is now` for now, despite being the least favourite hidden insert.
+  It arrives at a point where the reader may otherwise wonder where the second
+  pressure line has gone.
+- Do not aggressively cut early Crosslink / HIP / Neer material. It is inefficient
+  in the right way: belonging, play, social rules and Pieter's flaw become
+  tangible there.
+- Do not cut the Samira / Noor / Tariq domestic Recall corridor in this first
+  pass. It is the emotional bridge into Book II and makes Recall desirable before
+  Amsterdam.
+- Do not treat every meeting chapter as guilty. Some meetings are the arena where
+  Pieter's authority is constrained, refused or redirected; those are novel
+  pressure, not merely bureaucracy.

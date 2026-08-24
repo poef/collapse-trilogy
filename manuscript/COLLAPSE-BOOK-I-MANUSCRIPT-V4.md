@@ -3,9 +3,9 @@
 ## Book I — Emergence
 
 <!--
-Version 3 working manuscript, branched from COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md
-on 20 August 2026. Further prose revisions belong here; version 2 remains frozen
-for comparison.
+Version 4 working manuscript, branched from the preserved Book I V3 manuscript
+on 24 August 2026. Further prose refinements belong here; earlier versions remain
+frozen for comparison.
 
 The existing manuscript in COLLAPSE-BOOK-I-MANUSCRIPT.md is preserved as the old
 continuous draft.
@@ -888,9 +888,9 @@ Koen arrived first and put a plastic bag of onions on the floor.
 
 “It is the important ingredient.”
 
-Eva came later with bread, a mathematics exercise she had promised to mark, and a woman named Saskia who was studying something involving municipal policy and disliked all computers on sight. Saskia and Marit spent twenty minutes discussing a rent protest in another building. They did not pause to give the rest of us context.
+Eva came later with bread, a mathematics exercise she had promised to mark, and a woman named Inge who was studying something involving municipal policy and disliked all computers on sight. Inge and Marit spent twenty minutes discussing a rent protest in another building. They did not pause to give the rest of us context.
 
-Saskia was new to me. Until I understood how she fitted with the others, I listened more than I spoke. With Marit, Koen and Eva I knew how far a joke could travel before it became an insult. With Saskia I was still learning what she expected people to notice.
+Inge was new to me. Until I understood how she fitted with the others, I listened more than I spoke. With Marit, Koen and Eva I knew how far a joke could travel before it became an insult. With Inge I was still learning what she expected people to notice.
 
 I sat at the terminal because it gave me something to do while I watched.
 
@@ -898,13 +898,13 @@ One of the Crosslink ports in the neighbouring block had begun behaving strangel
 
 None of us tested our theory immediately.
 
-Marit cooked the onions. Eva marked exercises. Koen tried to repair the modem and broke the volume control on Marit’s radio. Saskia read aloud from an article about student housing, adding commentary until the article became unnecessary.
+Marit cooked the onions. Eva marked exercises. Koen tried to repair the modem and broke the volume control on Marit’s radio. Inge read aloud from an article about student housing, adding commentary until the article became unnecessary.
 
 The conversation moved too quickly.
 
 A joke about the university rector became a discussion of a Unix command, became a story about someone’s failed date, became an argument over whether the onions were burning. I understood each transition after it had happened. By then everyone else had already moved again.
 
-After a while Saskia turned toward me.
+After a while Inge turned toward me.
 
 “Have you said anything since I arrived?”
 
@@ -928,7 +928,7 @@ Marit shrugged. “It still counts.”
 
 There were six of us by then, though people came and went. Someone from the floor above borrowed a soldering iron and stayed for bread. A first-year student appeared to ask how to connect a terminal and was given three incompatible answers.
 
-Eva left for half an hour to return a library book with Saskia.
+Eva left for half an hour to return a library book with Inge.
 
 They came back still arguing about the protest.
 
@@ -990,7 +990,7 @@ We ate first.
 
 The fault was still there afterward.
 
-We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Saskia went ahead, arms linked, still discussing the protest. Koen carried tools. Marit carried the association keys and a container of leftover food.
+We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Inge went ahead, arms linked, still discussing the protest. Koen carried tools. Marit carried the association keys and a container of leftover food.
 
 I carried nothing because I had not noticed everyone else choosing things.
 
@@ -1094,15 +1094,15 @@ The nearest snack bar closed at one, so this became urgent.
 
 Marit came because she had the keys and did not trust him to return them. I came because nobody asked whether I was coming; they simply waited while I put on my coat again.
 
-Eva and Saskia met us halfway, carrying rolled protest posters that smelled of marker ink.
+Eva and Inge met us halfway, carrying rolled protest posters that smelled of marker ink.
 
 The snack bar had fluorescent light, steamed windows and a man behind the counter who knew Marit’s order before she spoke.
 
 We stood around a narrow shelf, eating from paper trays.
 
-Saskia tried to persuade Eva to attend a meeting the next evening. Eva said the meeting would contain fifteen people repeating positions known in advance.
+Inge tried to persuade Eva to attend a meeting the next evening. Eva said the meeting would contain fifteen people repeating positions known in advance.
 
-Saskia said mathematics lectures contained one person repeating positions known for centuries.
+Inge said mathematics lectures contained one person repeating positions known for centuries.
 
 “That is different,” Eva said.
 
@@ -1116,7 +1116,7 @@ Eva looked up from the exercise she was marking.
 
 “You could try.”
 
-Saskia stared at her for a moment, then pulled one of the protest posters closer and began writing something in the margin.
+Inge stared at her for a moment, then pulled one of the protest posters closer and began writing something in the margin.
 
 Koen reached across me and took a chip.
 
@@ -1158,7 +1158,7 @@ The conversation moved on before I had answered.
 
 We returned to Marit’s room after midnight.
 
-Saskia had left a note saying she and Eva had gone to make protest posters and had taken the black marker. Marit read the note twice and smiled in a way I understood only because she thought nobody was looking.
+Inge had left a note saying she and Eva had gone to make protest posters and had taken the black marker. Marit read the note twice and smiled in a way I understood only because she thought nobody was looking.
 
 Koen divided the remaining food into containers.
 
@@ -3829,11 +3829,9 @@ Before going home, I changed the title three times and reloaded the page. The im
 
 I created my first company because a form had been missing for four months.
 
-Netvorm had agreed to pay me a staged architecture fee for designing and building the open core. The money came from a government programme intended to produce reusable software and employment. The total was ninety-six thousand guilders, paid over two and a half years if the project continued to meet its milestones.
+Netvorm had agreed to pay me a staged architecture fee for designing and building the open core. The agreement existed. The work existed. The first payment did not.
 
-The agreement existed. The work existed. The first payment did not.
-
-Every time I asked, the director discovered which part of the administration had not happened. Human resources needed a contract. The grant administrator needed an invoice. The accountant said employees did not send invoices. The director said I was not exactly an employee for this part of the work. Someone prepared a contract and sent it to the wrong office. That office returned it after the person responsible went on holiday.
+Every time I asked, the director discovered which part of the administration had failed to become real. Human resources needed a contract. The grant administrator needed an invoice. The accountant said employees did not send invoices. The director said I was not exactly an employee for this part of the work.
 
 Nobody refused to pay me. The organization simply failed to become the organization required to do it.
 
@@ -3885,13 +3883,7 @@ She paused with her pen above a box.
 
 She selected several categories and asked what trading name I wanted. I had not prepared one. Using my own name seemed less dishonest than inventing an organization on the spot, so the company became **Pieter Vos Software**.
 
-The document made it real enough to invoice.
-
-I bought an invoice book, opened a separate bank account and asked an accountant how much of each payment belonged to tax. He explained provisional assessments, value-added tax, expenses and the danger of spending money because it appeared in an account.
-
-I understood less after the explanation than before, but I wrote down the percentages.
-
-Netvorm received my first invoice with visible relief. Accounts payable could process a supplier. The director signed it. The grant administrator attached it to a milestone report. A week later, money arrived.
+The document made it real enough to invoice. Accounts payable could process a supplier. The director signed it. The grant administrator attached it to a milestone report. A week later, money arrived.
 
 For an hour I was richer than I had ever been.
 
@@ -4913,11 +4905,7 @@ She left before midnight. She did not take the book she had brought.
 
 For the first week, the basket rose.
 
-A merger, an equipment supplier’s results and another forecast of limitless network demand each contained enough truth to weaken my position.
-
-The warrant lost a quarter of its value.
-
-I checked once a day, then several times. This produced more information and no additional control. A favourable move could reverse during lunch. A press release from a company I had never heard of could change the value of the basket before I understood why.
+A merger, an equipment supplier’s results and another forecast of limitless network demand each contained enough truth to weaken my position. I checked once a day, then several times. This produced more information and no additional control.
 
 Niels asked whether the position had rules.
 
@@ -4933,9 +4921,7 @@ Niels asked whether the position had rules.
 
 “It usually does after an order.”
 
-I wrote rules for what would prove the idea wrong and when I would sell. If the warrant doubled, I would recover the original stake.
-
-The rules looked objective until a price moved and required me to decide which fact it represented.
+I wrote rules for what would prove the idea wrong, when I would sell, and when to recover the stake. The rules looked objective until a price moved and required me to decide which fact it represented.
 
 In January, the basket fell sharply. The warrant rose above its purchase price.
 
@@ -4985,7 +4971,7 @@ He stared at the screen behind me. “We are losing clients. You have a thing th
 
 He opened his own computer and did not continue.
 
-By spring, the basket fell again and the warrant doubled. According to my rule, I should have sold enough to recover the stake. I waited three days because the decline looked faster than before. On the fourth, the bank widened the spread. The value shown on the screen was no longer the amount I could receive. Then the basket recovered part of the fall.
+By spring, the basket fell again and the warrant doubled. According to the rules I had written, I should have recovered the stake. I waited three days because the decline looked faster than before. On the fourth, the bank widened the spread. The value shown on the screen was no longer the amount I could receive. Then the basket recovered part of the fall.
 
 I sold enough to recover twelve thousand, not fifteen.
 
@@ -6543,13 +6529,9 @@ It played the test film, downloaded a schedule, restarted after an update and re
 
 “Then test it.”
 
-We did.
+We did. None of the test machines failed in a way that justified rejecting them.
 
-None of the test machines failed in a way that justified rejecting them.
-
-Vitrine ordered fifty.
-
-The cases looked identical. Inside, they were not. Disks changed between shipments. A power supply changed. The fan connector moved. The product number remained the same.
+Vitrine ordered fifty. The cases looked identical. Inside, they were not. Disks changed between shipments. A power supply changed. The fan connector moved. The product number remained the same.
 
 Daan called this normal procurement.
 
@@ -6561,9 +6543,7 @@ For the first week, most machines worked.
 
 A player in Breda froze during an advertisement. Another restarted every night at 03:17. A third stopped answering the network but continued showing the correct playlist for eleven days, which made the failure invisible until the customer changed the schedule.
 
-The software had errors.
-
-We found one in the update process. That fixed three machines. We found another in the graphics wrapper. That fixed others.
+The software had errors. We found one in the update process and another in the graphics wrapper.
 
 Daan forwarded the release note to the customer.
 
@@ -6585,43 +6565,11 @@ The next failure occurred in a shop where the player had been mounted inside a c
 
 We added installation requirements. Daan objected to the word **requirements** because the shops were already built. We added monitoring where the machines allowed it and recovery where recovery could still reach the broken part.
 
-Every improvement made the system better.
+Every improvement made the system better. Every improvement also made the original argument harder to state. The replacement hardware met every named requirement. It failed in combinations the specification had not named.
 
-Every improvement also made the original argument harder to state.
+The customer’s project manager began each weekly call with the number of affected shops. Lotte tried to distinguish between machines that were dead and machines that were still playing but could no longer be managed. The customer counted both.
 
-The replacement hardware met every named requirement. It failed in combinations the specification had not named.
-
-A specification could require automatic recovery.
-
-It could not list every form of not recovering.
-
-The customer’s project manager began each weekly call with the number of affected shops.
-
-“Seven unavailable this morning.”
-
-“Three are playing locally,” Lotte said. “They are unavailable to management.”
-
-“They are unavailable.”
-
-“They are still displaying the scheduled content.”
-
-“Can the customer change it?”
-
-“No.”
-
-“Then they are unavailable.”
-
-Farid said, “Two of those have network-driver failures.”
-
-“Software?”
-
-“Driver.”
-
-“Software.”
-
-“Supplied with the hardware.”
-
-“Running under your player.”
+Farid tried the same distinction with driver failures. The customer called those software.
 
 Afterward Marije remained at the table, turning a pen between her fingers.
 
@@ -6677,27 +6625,15 @@ Lotte came into the back room with the bank statement.
 
 She signed the loan entry because payroll existed too.
 
-The lawyers asked us to reconstruct when the hardware change became a decision.
+The lawyers asked us to reconstruct when the hardware change became a decision. Daan had written that we would proceed with the lower-cost unit if the test succeeded. I had agreed, provided production units remained **equivalent** to the tested configuration.
 
-Daan had written:
-
-> If the current test completes successfully, we will proceed with the lower-cost unit for rollout.
-
-I had replied:
-
-> Agreed, provided production units remain equivalent to the tested configuration.
-
-Our lawyer tapped the word **equivalent**.
+Our lawyer tapped the word.
 
 “What did you mean?”
 
 “Same operational behaviour.”
 
-“What did Daan mean?”
-
-“You would have to ask him.”
-
-“I have. He says same published capability.”
+“Daan says same published capability.”
 
 “That is not equivalent.”
 
@@ -8628,8 +8564,6 @@ I made it protected for three years.
 “Yes.”
 
 She looked at the number rather than at me. “That may be what we have.”
-
-We did not need the reader, or most of the people in the room, to remember every later clause.
 
 The result was simpler than the argument that produced it. I would hold forty-six percent and appoint one member of a three-person supervisory board. I would have no automatic route to control. The assistive programme received a protected budget. The feedback programme received no existing trial data, no passive collection and no emotional-state classification. Changes required a protocol committee that included a participant representative.
 

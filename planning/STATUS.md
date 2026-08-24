@@ -14,33 +14,36 @@ The 10 August continuous-story reset remains essential design history and fallba
 1. `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md` — current chapter-level cross-book synthesis and pressure audit
 2. `planning/BOOK-I-CONTRACT-2026-08-22.md` — current provisional Book I standalone contract
 3. `planning/BOOK-I-II-ESSAY-FUNCTION-AUDIT-2026-08-24.md` — active Book I/II diagnostic for essay-shaped scenes and rescue/cut decisions
-4. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader promise / payoff instrument
-5. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
-6. `planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` — current provisional Book II sequence from the drafted midpoint onward
-7. `planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md` — Samira/family back-half emotional arc and Book III public-persona setup
-8. `planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md` — Book II public-distribution adjustment: answerability, attention and Samira's unwilling return
-9. `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md` — JASON-side confrontation / Elias-Anouk containment choice
-10. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
-11. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
-12. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
-13. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
-14. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
-15. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
-16. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-17. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-18. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-19. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-20. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-21. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-22. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-23. `CANON.md`
-24. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-25. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-26. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-27. `themes/THEMES.md`
-28. `themes/PREMATURE-CRYSTALLIZATION.md`
-29. `PROJECT.md`
-30. `WORKFLOW.md`
+4. `planning/BOOK-I-II-CONTINUITY-VOICE-AUDIT-2026-08-24.md` — active Book I/II name/timeline residue and character-voice diagnostic
+5. `planning/BOOK-I-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book I cold-read response and compression/seeding priorities
+6. `planning/BOOK-II-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book II cold-read response and procedural-compression priorities
+7. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader promise / payoff instrument
+8. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
+9. `planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` — current provisional Book II sequence from the drafted midpoint onward
+10. `planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md` — Samira/family back-half emotional arc and Book III public-persona setup
+11. `planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md` — Book II public-distribution adjustment: answerability, attention and Samira's unwilling return
+12. `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md` — JASON-side confrontation / Elias-Anouk containment choice
+13. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
+14. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
+15. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
+16. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
+17. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
+18. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
+19. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+20. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+21. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+22. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
+23. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+24. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+25. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+26. `CANON.md`
+27. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+28. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+29. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+30. `themes/THEMES.md`
+31. `themes/PREMATURE-CRYSTALLIZATION.md`
+32. `PROJECT.md`
+33. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -119,12 +122,17 @@ These remain quarry where useful.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` remain frozen comparison copies.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is now the preserved complete Book I
 reference draft after the pre-Amsterdam standards chapter cut. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md`
-is the active Book I working copy for the essay-function / chisel pass.
+is the active Book I working copy for the essay-function / chisel pass. The first
+V4 pass has begun with conservative compression in the finance/Vitrine corridors.
+An attempted boring-JASON seed in the 2023 archive material was removed again to
+protect the Book II picture-wall reveal; Pieter's prior familiarity can remain
+off-page unless reader feedback proves it needs a small Book II clarification.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` is now the closed preserved complete
 provisional Book II draft through chapter 45. The first-read correction window is
 closed. Do not edit V2 except for a deliberately approved emergency fix.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md` is the next Book II working target
-for the conservative tidying/chiseling pass, copied from the locked V2 draft.
+for the conservative tidying/chiseling pass, copied from the locked V2 draft. Its
+current reading EPUB is `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub`.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V1.md` remains preserved as the pre-pass
 reference copy. This planning pass does not authorize silent prose revision.
 
