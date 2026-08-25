@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-24
+Last updated: 2026-08-25
 
 ## Current phase
 
@@ -9,42 +9,49 @@ draft, the Book I V4 chisel copy, and the generational Book III correction.**
 
 The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
+For a compact restart in a new chat, begin with
+`planning/NEW-CHAT-HANDOFF-2026-08-25.md`.
+
 ## Authority order
 
-1. `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md` — current chapter-level cross-book synthesis and pressure audit
-2. `planning/BOOK-I-CONTRACT-2026-08-22.md` — current provisional Book I standalone contract
-3. `planning/BOOK-I-II-ESSAY-FUNCTION-AUDIT-2026-08-24.md` — active Book I/II diagnostic for essay-shaped scenes and rescue/cut decisions
-4. `planning/BOOK-I-II-CONTINUITY-VOICE-AUDIT-2026-08-24.md` — active Book I/II name/timeline residue and character-voice diagnostic
-5. `planning/BOOK-I-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book I cold-read response and compression/seeding priorities
-6. `planning/BOOK-II-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book II cold-read response and procedural-compression priorities
-7. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader promise / payoff instrument
-8. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
-9. `planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` — current provisional Book II sequence from the drafted midpoint onward
-10. `planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md` — Samira/family back-half emotional arc and Book III public-persona setup
-11. `planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md` — Book II public-distribution adjustment: answerability, attention and Samira's unwilling return
-12. `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md` — JASON-side confrontation / Elias-Anouk containment choice
-13. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
-14. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
-15. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
-16. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
-17. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
-18. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
-19. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-20. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-21. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-22. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — strongest current provisional Book III novel engine
-23. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame and forecasting-ban boundary problem
-24. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-25. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-26. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-27. `CANON.md`
-28. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-29. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-30. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-31. `themes/THEMES.md`
-32. `themes/PREMATURE-CRYSTALLIZATION.md`
-33. `PROJECT.md`
-34. `WORKFLOW.md`
+1. `planning/NEW-CHAT-HANDOFF-2026-08-25.md` — compact restart prompt / current-state handoff for new chats
+2. `planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md` — current chapter-level cross-book synthesis and pressure audit
+3. `planning/BOOK-I-CONTRACT-2026-08-22.md` — current provisional Book I standalone contract
+4. `planning/BOOK-I-II-ESSAY-FUNCTION-AUDIT-2026-08-24.md` — active Book I/II diagnostic for essay-shaped scenes and rescue/cut decisions
+5. `planning/BOOK-I-II-CONTINUITY-VOICE-AUDIT-2026-08-24.md` — active Book I/II name/timeline residue and character-voice diagnostic
+6. `planning/BOOK-I-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book I cold-read response and compression/seeding priorities
+7. `planning/BOOK-II-TARGETED-COLD-READ-RESPONSE-2026-08-24.md` — targeted Book II cold-read response and procedural-compression priorities
+8. `planning/BOOK-I-READER-PAYOFF-LEDGER-2026-08-22.md` — current Book I reader promise / payoff instrument
+9. `planning/BOOK-II-III-VISIBILITY-FORECAST-HANDOFF-2026-08-22.md` — current provisional Book II exposure / Book III public forecast handoff
+10. `planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` — current provisional Book II sequence from the drafted midpoint onward
+11. `planning/BOOK-II-SAMIRA-BOUNDED-TESTIMONY-ARC-2026-08-23.md` — Samira/family back-half emotional arc and Book III public-persona setup
+12. `planning/BOOK-II-PUBLIC-BELIEF-ANSWER-LAYER-AND-SAMIRA-2026-08-23.md` — Book II public-distribution adjustment: answerability, attention and Samira's unwilling return
+13. `planning/BOOK-II-JASON-SIDE-CONTAINMENT-ELIAS-ANOUK-2026-08-23.md` — JASON-side confrontation / Elias-Anouk containment choice
+14. `planning/BOOK-II-CONTRACT-2026-08-22.md` — current provisional Book II standalone contract
+15. `planning/LOAD-BEARING-COMMITMENTS-2026-08-22.md` — short dependency ledger for high-blast-radius commitments
+16. `planning/BOOK-II-READER-REVEAL-LEDGER-2026-08-22.md` — current Book II reader knowledge / reveal instrument
+17. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
+18. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
+19. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
+20. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+21. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+22. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+23. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
+24. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
+25. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+26. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+27. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+28. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+29. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+30. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+31. `CANON.md`
+32. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+33. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+34. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+35. `themes/THEMES.md`
+36. `themes/PREMATURE-CRYSTALLIZATION.md`
+37. `PROJECT.md`
+38. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -52,20 +59,27 @@ Where older planning files conflict with these, treat them as historical quarry 
 
 - **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
 - **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
-- **Book III:** decade-plus existential/political thriller with cosmic-horror
-  pressure. Temporary episodes in which humanity behaves as one organism approach
-  persistent continuity while successive attempts to prevent convergence close
-  morally available options. The future attractor / emergent humanity is the
-  antagonist; no human or institution secretly drives it. The strongest current
-  handoff is that Book II exposes JASON's human network, then Book III begins from
-  the public shock of partial JANUS/forecasting access: everyone knows enough to
-  be afraid, not enough to agree what fear requires, and their reactions become
-  part of the process forecast. Samira and the Smoking Man's daughter remain the
-  strongest lead pair, joined by a required Recall-native viewpoint for whom
-  disabling Recall would remove an acquired cognitive faculty. They begin by
-  trying to prevent emergence and end by trying to preserve plurality inside it.
-  Pieter and the Smoking Man become secondary late allies who relinquish authority
-  rather than solve the future.
+- **Book III:** provisional title **Chrysalis**. Current strongest form is a
+  time-jump mosaic / inverse Canterbury rather than another linear
+  investigation. Roughly eight to twelve years after Book II, JANUS-style
+  forecasting is publicly banned but rebuilt through necessary exemptions, Recall
+  has been deliberately balkanized to resist convergence, and Mila is a
+  Recall-native young adult in a less seamless world. The book should be divided
+  into **Body / Mind / Soul**: material coordination pressures; memory, planning
+  and forecasting; then residue, uselessness, art, refusal and Pieter's final
+  physical book. The central question is not whether convergence can be stopped,
+  but what must be kept of individual humanity so that convergent humanity remains
+  essentially human. The "main character" in the broad formal sense is humanity
+  becoming partly legible to itself as an emergent entity, but not as a neat
+  organism or certified ontology. The reader must experience that humanity from
+  inside many lives, cultures, places, social positions and life stages; Book III
+  must not quietly treat the Dutch egalitarian baseline of Books I and II as the
+  universal human default. To keep convergence visible, every story should contain
+  a felt increase in cross-context availability: something local becomes usable
+  elsewhere, benefiting someone and exposing, diminishing, misreading or absorbing
+  someone else. Each story should push the whole in a different direction. Pieter
+  remains peripheral but gravitational; his hidden frame appears only at the end
+  and must not colonize the preceding plurality.
 
 ## Current opening / ending
 

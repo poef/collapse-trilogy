@@ -2,6 +2,140 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-25 — Book III convergence must stay visible through leakage
+
+**Status:** CURRENT BOOK III CONVERGENCE-VISIBILITY TOUCHSTONE
+
+**Decision:** The widened mosaic must not dilute convergence into general future
+variety. Every Book III story must contain a felt increase in cross-context
+availability: something that once belonged locally becomes usable elsewhere.
+
+Working formulation:
+
+> Book III is not about connection. It is about leakage.
+
+Or:
+
+> A story may travel widely only if something crosses out of its original life.
+
+**Reason:** The more global, culturally varied and life-stage-specific Book III
+becomes, the easier it is for the central convergence pressure to disappear. A
+beautiful anthology of future lives would be a failure if the reader does not feel
+distance becoming less protective. Convergence remains visible when local residue
+is copied, translated, misread, institutionalized, adapted, needed elsewhere or
+made available to strangers.
+
+**Consequences:** Each chapter should be able to answer: what is local here, what
+crosses out of it, who benefits when it crosses, and who is diminished, exposed,
+misread or absorbed by that crossing. Handoffs should be portable but never merely
+abstract; they should cross distance by changing form. If a story cannot answer
+these questions, it may still be good fiction, but it may not belong in Book III.
+
+See `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md`.
+
+### 2026-08-25 — Book III must be experienced from inside many worlds
+
+**Status:** CURRENT BOOK III VANTAGE-POINT TOUCHSTONE
+
+**Decision:** Book III must show what the future feels like from inside, through
+different vantage points at important stages and events in life, across different
+places, cultures and degrees of power. This is the real departure from Books I and
+II, which have been mostly Dutch, institutionally legible and shaped by an
+egalitarian social imagination. Book III cannot simply enlarge that baseline and
+call it the world.
+
+**Reason:** The book's subject is convergent humanity, not Dutch society scaled up.
+If Book III remains implicitly Dutch in its assumptions about privacy, state,
+family, class, care, dignity and technological trust, the mosaic will flatten the
+very humanity it is trying to preserve. The future must be learned by living
+inside local pressures, not by reading a global essay about them.
+
+**Consequences:** Draft chapters as life-event stories, not tours of future
+society. Use childhood, adolescence, first work, family formation, illness, aging,
+death, birth, school, migration, disaster, ceremony, trial, mourning and repair as
+possible pressure points. Let different cultures and social positions experience
+convergence as convenience, protection, humiliation, exclusion, mobility, coercion,
+status or survival. The international range is not decorative representation; it
+is the method by which Book III prevents one moral culture from becoming the
+hidden universal default.
+
+See `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md`.
+
+### 2026-08-25 — Book III complexity should emerge between partial stories
+
+**Status:** CURRENT BOOK III CRAFT TOUCHSTONE
+
+**Decision:** For Book III, do not make every chapter carry its own complete moral
+audit. Each story should be allowed to belong to someone and may be angry, unfair,
+partial, protective, frightened, seduced, mistaken or convinced while it is
+happening. The book's complexity should emerge between stories through residue,
+misreading, inheritance, contradiction and later consequence.
+
+Working formulation:
+
+> Each story is partial. The book is plural.
+
+Or:
+
+> Let every chapter be someone's version. Let the novel become complex by refusing
+> to make any one version sovereign.
+
+**Reason:** The project's AI-assisted critical habit of refusing simple positions
+has been useful for making Books I and II morally complex, but it can also prevent
+art from taking a viewpoint. A novel cannot become morally complete by
+incorporating all possible viewpoints in every scene. Book III's mosaic form lets
+one chapter be partial and another chapter later complicate, contradict, inherit or
+damage it.
+
+**Consequences:** In Book III planning and drafting, do not overbalance each scene
+with its own dissent. A Mila chapter can experience balkanization as cruel without
+serving as the policy's lawyer. A steward chapter can believe in the boundary. A
+care chapter can experience anti-convergence friction as lethal stupidity. A Soul
+chapter can protect uselessness without immediately apologizing for its cost. The
+reader should be asked to hold the plurality across chapters, not to parse a moral
+tribunal inside every paragraph.
+
+See `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md`.
+
+### 2026-08-25 — Book III asks what convergence must not consume
+
+**Status:** CURRENT BOOK III TOUCHSTONE
+
+**Decision:** Reframe Book III away from the primary question "can convergence be
+prevented?" The stronger current question is what must be kept of individual
+humanity so that convergent humanity remains essentially human. Convergence should
+not be treated as an alien invasion or simple antagonist; it was already present in
+the humane goods Books I and II taught the reader to value: care that remembers,
+translation that works, adaptive routing, shared family context, institutional
+learning and bodies kept alive because systems share enough state.
+
+Book III's concise touchstone is:
+
+> Humanity may become more continuous. But it must not become exhaustively
+> available to itself.
+
+Body / Mind / Soul should therefore function as stages of one developing
+historical event: bodies make anti-convergence purity impossible; coordination
+requires memory, planning and prediction; then the decisive question becomes what
+must remain unavailable, partial, unqueried, unoptimized, locally owned, personally
+risked or allowed to end.
+
+**Reason:** A "stop convergence" book risks becoming Book II again, or a false
+anti-system thriller that betrays Recall's genuine humane value. The more dangerous
+and more honest Book III premise is that humanity chooses convergence one useful
+local yes at a time, then must decide what human remainder cannot be absorbed by
+that continuity.
+
+**Consequences:** Book III scenes should not merely illustrate resistance to
+convergence. They should show characters loving, needing, resenting, limiting and
+being tempted by shared context. The opening Mila story should not make her a
+neutral guide to balkanization or a simple anti-convergence protagonist; it should
+make her feel what she loves about shared context before it costs her something.
+Pieter's final book should answer this pressure obliquely as one insufficient act,
+not as proof that literature defeats convergence.
+
+See `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md`.
+
 ### 2026-08-24 — Book II V3 should cut machinery that no longer serves novel pressure
 
 **Status:** CURRENT BOOK II V3 REVISION PRINCIPLE
