@@ -8,7 +8,77 @@ new terminology on the page.
 
 ## Core movement
 
-Samira begins Book II with a necessary refusal:
+### 26 August correction - Samira must earn her final stance
+
+Samira's plot line is currently one of the strongest parts of Book II, but it
+risks beginning too close to its final moral position.
+
+She should not have the nuanced stance at the beginning that she takes at the
+end. If early Samira already cleanly distinguishes grief, source, consent,
+permission, public use, evidentiary support and false simplification, then she
+has become the book's conscience rather than a person under pressure.
+
+The revised arc:
+
+> refusal -> anger -> tempting simplification -> shame / correction -> bounded
+> gift
+
+Early Samira should be protective, tired, suspicious and sometimes unfair. Her
+basic early sentence is not an elegant theory. It is closer to:
+
+> You do not get him.
+
+She knows some of the distinctions somewhere, because her life with Recall has
+taught them to her. But she cannot live them cleanly yet, and the book should not
+ask her to.
+
+What this strengthens:
+
+- her grief gets teeth;
+- her later restraint becomes earned;
+- the reader feels the temptation to make Tariq useful;
+- her final one-time witnessing becomes an action, not a position;
+- she can be wrong without the book betraying her.
+
+What is dangerous:
+
+If she becomes only angry, she loses the specificity that makes her valuable. Her
+early stance should be emotionally crude, not stupid. She may overclaim, refuse a
+true thing from an unbearable source, let a useful false accusation live too long
+or use a private simplification she later cannot defend publicly.
+
+Refuse:
+
+- Samira as serene ethical authority from chapter one;
+- Samira instantly correcting every overclaim;
+- grief expressed only as epistemic discipline;
+- other characters treating her anger as a stage to outgrow into usefulness;
+- the final witnessing as proof package, clue or public cure.
+
+Possible movement:
+
+1. **Early refusal:** Pieter's questions feel like theft. Moth's precision feels
+   cold. Public concern feels obscene. Samira refuses nearly everything.
+2. **Tempting simplification:** a crude story gives the loss shape. Perhaps not
+   "JASON murdered Tariq," but close enough to feel satisfying. She lets it live
+   in herself or around the household for a little too long.
+3. **Cost:** the simplification damages Mila, Noor, another source, or Tariq
+   himself by turning him into a public symbol faster than silence can protect
+   him.
+4. **Correction:** Samira does not become calm. She becomes more exact because
+   the crude version has harmed something she loves.
+5. **Bounded gift:** she gives something ordinary and limited because the
+   alternative is that strangers keep making Tariq simple. Then she refuses to
+   remain available as interpreter.
+
+Test:
+
+> If Samira's early lines could appear unchanged in her final chapter, the arc is
+> too clean.
+
+### Prior core movement, revised by the correction above
+
+Samira begins Book II with a necessary but emotionally rough refusal:
 
 - do not make Tariq useful;
 - do not let grief become defective authorization;

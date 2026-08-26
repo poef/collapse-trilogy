@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-25
+Last updated: 2026-08-26
 
 ## Current phase
 
@@ -33,25 +33,33 @@ For a compact restart in a new chat, begin with
 17. `planning/BOOK-II-CLOSING-ONE-TIME-WITNESSING-TOUCHSTONE-2026-08-24.md` — current preferred Book II final chapter / final emotional movement
 18. `planning/BOOK-II-CLOSING-THE-ROAD-TOUCHSTONE-2026-08-22.md` — preserved penultimate handoff / older closing destination test
 19. `planning/BOOK-II-WORLDBUILDING-REVIEW-NOTES-2026-08-23.md` — Book II worldbuilding continuity / reader-orientation revision pressure
-20. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-21. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-22. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-23. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
-24. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
-25. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
-26. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
-27. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
-28. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-29. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-30. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-31. `CANON.md`
-32. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-33. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-34. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-35. `themes/THEMES.md`
-36. `themes/PREMATURE-CRYSTALLIZATION.md`
-37. `PROJECT.md`
-38. `WORKFLOW.md`
+20. `planning/BOOK-II-PLOT-SHARPENING-JASON-REVIEW-DIRECTION-2026-08-26.md` — Book II review direction for sharper threat, clock, hard-action precedent, reduced systems talk and JASON reveal / Convergence handoff
+21. `planning/BOOK-II-COMMERCIAL-COLD-READ-REFACTOR-DOSSIER-2026-08-26.md` — stored commercial cold-read feedback for a possible Book II refactor; not implementation authorization
+22. `planning/BOOK-II-PLACEMENT-LIST-THRILLER-ENGINE-2026-08-26.md` — provisional Book II thriller engine: dated placement / assurance list that predates later supposedly independent institutional roles
+23. `planning/BOOK-II-PLACEMENT-LIST-REFACTOR-OUTLINE-2026-08-26.md` — provisional Book II refactor outline built around the placement-list chase, delayed containment, partial exposure and final witnessing
+24. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+25. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+26. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+27. `planning/JASON-FICTIONAL-HISTORY-AND-BOOK-II-REVEAL-2026-08-26.md` — provisional JASON origin/history, institutional drift, harder Book II action, and Book II reveal / Book III public-argument boundary
+28. `planning/EXPANDED-FUTURE-WORLD-VISION-2026-08-26.md` — provisional expanded 2026-2060 pressure history: climate, war, demography, food/water, energy, health, AI/Recall, provenance and assurance as possible Book II/III propulsion
+29. `planning/FUTURE-WORLD-TIMELINE-GUIDE-2026-08-26.md` — provisional 2026-2170s guide timeline, integrating near-future pressure with older long-future reception/noosphere quarry while refusing prophecy-proof authority
+30. `planning/RECALL-LIKE-TECHNOLOGY-ROLLOUT-OUTLINE-2026-08-26.md` — provisional general rollout outline: Recall as convergence of AI interface, context, assurance, identity, care, forecasting and silent-intention layers rather than one product
+31. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
+32. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
+33. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+34. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+35. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+36. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+37. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+38. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+39. `CANON.md`
+40. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+41. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+42. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+43. `themes/THEMES.md`
+44. `themes/PREMATURE-CRYSTALLIZATION.md`
+45. `PROJECT.md`
+46. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -79,7 +87,12 @@ Where older planning files conflict with these, treat them as historical quarry 
   elsewhere, benefiting someone and exposing, diminishing, misreading or absorbing
   someone else. Each story should push the whole in a different direction. Pieter
   remains peripheral but gravitational; his hidden frame appears only at the end
-  and must not colonize the preceding plurality.
+  and must not colonize the preceding plurality. The 26 August expanded future
+  vision now pressures this shape: Book III may need stronger forward propulsion
+  from climate, demography, food/water, energy, health, AI economics,
+  provenance/assurance and continuity-sanction politics. These pressures should
+  make convergence necessary as an alternative to war and failed adaptation, but
+  must not turn the novel into a future-history lecture.
 
 ## Current opening / ending
 

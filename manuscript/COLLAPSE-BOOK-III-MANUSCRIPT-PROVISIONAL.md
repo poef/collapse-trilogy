@@ -746,17 +746,13 @@ The boy made a sound through his teeth.
 
 It did not answer. It held its choices where she could not miss them.
 
-She could run the injury under Bento's credential. The ambulance would come. The
-clinic would treat the hand in front of them. Later, compensation would attach to
-the wrong body, the medical record would be wrong, and Bento Vieira might become a
-man with a crushed hand while Iago became a rumor with pain.
+If she left the name alone, the hand would move first and the lie would come
+after. Bento Vieira would become a person with an injury he did not have. Iago
+would become pain without a record.
 
-She could correct the identity. The ambulance would come faster. The clinic would
-get Iago's actual medication history. The labor chain would open behind him:
-borrowed badge, cousin, broker, two other workers on the same access cluster, the
-kitchen that had accepted deliveries from people it was not allowed to employ,
-Rui's tolerance band, Joana's station records showing she had seen the mismatch at
-07:09 and waited.
+If she corrected it, the clinic would get the body in front of her. The rest would
+follow because records followed everything now: borrowed badge, cousin, broker,
+Rui, the morning she had seen the mismatch and waited.
 
 The release key arrived in a supervisor's hand.
 
@@ -1489,6 +1485,19 @@ harbour trustees' dinner, beneath lights designed to flatter old skin and new
 money, could not. Especially not here, where half the room believed itself to have
 outgrown money and the other half had learned to call money by better names.
 
+The server who had poured it waited two steps away with the stillness of someone
+paid to disappear and trained badly enough to remain visible. Sacha tilted the
+glass a few degrees. He saw the colour, saw her face and understood only that
+something had gone wrong.
+
+"Next bottle ten minutes out of cold hold," she said.
+
+He nodded too deeply.
+
+"Not now."
+
+He stopped nodding.
+
 "It's from Paarl," Councillor Ndlovu said.
 
 "You can taste the slope," Sacha said.
@@ -1498,7 +1507,7 @@ had been too warm for two hours sometime in February. But Ndlovu relaxed, and th
 woman beside him relaxed because he did, and the first useless ten seconds of the
 evening became useful after all.
 
-Sacha liked rooms at the moment they became useful.
+The first adjustment had taken.
 
 The reception filled the upper gallery of the old grain exchange, a long room of
 polished concrete, pale wood and sea-facing glass. Below them, the public market
@@ -1511,6 +1520,16 @@ The trustees had arranged local musicians near the stairwell and a table of smal
 things on spoons. Pickled melon. Smoked snoek. Lentils folded into leaves. A strip
 of beef so tender it had become argument. Sacha ate nothing until she knew which
 plates were being photographed.
+
+Most public rooms no longer used this many people to move food. Trays could find
+tables. Glasses could decline themselves. A civic hall could feed three hundred
+children with two stewards and a repair drone sulking near the bins. This room had
+six servers, two pourers, a linen runner and a woman whose only visible task was
+to notice when a guest looked lost before the guest knew it.
+
+The trustees called that hospitality.
+
+Sacha called it nearly enough.
 
 Her evening lens stayed quiet by design. Faces arrived with names only when she
 asked. No family fragments. No civic standing. No care permissions. No old
@@ -1529,8 +1548,8 @@ Sacha let Ndlovu introduce her to a shipping widow, a restitution chair and a
 school nutrition designer whose name she already knew because the designer's
 sister had begged for a place on one of Sacha's closed panels in April. Sacha
 gave each of them a different smile. Warm for the widow. Exact for the chair.
-Conspiratorial for nutrition. The correct smile was not deception. It was
-translation.
+Conspiratorial for nutrition, who wanted a secret she could repeat without a
+source.
 
 Her assistant pulsed once at her wrist.
 
@@ -1580,19 +1599,25 @@ He looked down at the field. "For any table inside the room. This event is
 declared public-cultural, philanthropic, low-decision. It cannot carry
 cross-domain continuity except accessibility, dietary and immediate safety."
 
-Sacha let the pause open.
+Sacha let the pause open only long enough to make him feel it.
 
 Below them, a crate hit concrete. Someone laughed too loudly in the market. Up
 here, the trustees' glasses made small expensive sounds.
 
-"Aman," she said. "Have you ever sat between a minister who cannot place a judge
-and a judge who knows he has not been placed?"
+"Aman," she said. "The judge has been introduced twice tonight. Retired and
+emeritus. Which one is the table carrying?"
 
-"No."
+He checked despite himself.
 
-"Then believe me when I tell you that immediate safety is a flexible category."
+"Retired."
 
-He did not smile. Good. A fool would have smiled and become useless.
+"Then the table is already wrong."
+
+"That is not a safety issue."
+
+"No. It is a competence issue."
+
+He did not smile. Good. A fool would have smiled and become decorative.
 
 "The charter exists because people used flexibility badly," he said.
 
@@ -1603,14 +1628,15 @@ cheap shoes, cuff repaired by hand. He had dressed carefully enough to be judged
 and not expensively enough to be protected from judgment. The room would teach him
 quickly. It was doing so now.
 
-"The charter is six years old," she said. "It has already learned hospitals,
-ports, courts and classrooms. It can survive one difficult table."
+"The charter is six years old," she said. "It has survived hospitals, ports,
+courts and classrooms. It can survive dinner."
 
 "And tonight harm is embarrassment?"
 
 Sacha liked him briefly for that.
 
-"Tonight harm is losing the people who pay for next year's clinics."
+"Tonight harm is making the people who keep next year's clinics open feel handled
+by amateurs."
 
 "The clinics are not paid for by-"
 
@@ -1727,14 +1753,10 @@ survived hospitality.
 
 "Naturally."
 
-"Prior introductions, pronunciation, declared dietary, public role continuity,
-accessibility, unresolved seating conflicts."
+"Names as last introduced, pronunciation, food limits, access needs, seating
+alerts."
 
-"Add courtesy obligations."
-
-"No."
-
-"Courtesy obligations are seating conflicts with better manners."
+"Add what people owe one another."
 
 "No."
 
@@ -1811,13 +1833,9 @@ By the fish course, Ndlovu found Sacha near the balcony.
 Ndlovu followed her gaze to the steward. Aman stood beside the field, staring at
 nothing and learning the taste of having helped.
 
-"Good," Ndlovu said. "He needs rooms."
+"Good," Ndlovu said. "Find him another room before Civic Arts closes."
 
-"Everyone needs rooms."
-
-"No. Some people need doors first."
-
-Sacha disliked him for saying something almost true while serving wine like that.
+Sacha disliked him for making patronage sound like scheduling.
 
 The singer began after dessert. No microphone. The gallery quieted because the
 important people wanted to be seen quieting. Her voice entered the room plainly,
@@ -1842,6 +1860,11 @@ That was enough.
 
 When the song ended, applause moved through the gallery with relief in it.
 
+The singer bowed once. When she lifted her head, the room offered three new
+introductions and one foundation contact attached to Joris's public gratitude
+trail. She accepted none of them. The refusal registered as artistic reserve,
+which would help her tomorrow and cost her next month.
+
 Aman closed the continuity bridge three minutes before the agreed time. Petty, but
 not stupid. Sacha made a note to respect him if he recovered quickly.
 
@@ -1859,3 +1882,529 @@ Sacha looked at the bottle, then at Aman, then at the senior table settling back
 into ordinary blindness and already missing what it had not been allowed to keep.
 
 "No," she said. "But someone should open the better one."
+
+---
+
+# Blue Thread
+
+
+The cuff had been mended with blue thread because blue was what was left.
+
+Nadia had wanted white. Her mother had held the shirt under the kitchen light,
+turned the cuff over once, and said nobody in prison deserved white thread badly
+enough to make her cross the estate after dark. Blue would hold. Blue would wash.
+Blue would not make a guard kinder or a brother cleaner or a first visit become
+the second.
+
+Now the cuff lay under glass in the visitors' intake tray, looking more intimate
+than it had in her bag.
+
+"It is only a shirt," Nadia said.
+
+The woman behind the screen did not look up. "Nothing is only itself here."
+
+Nadia hated her for saying something that sounded prepared and also true.
+
+The intake hall smelled of wet wool, old disinfectant and bread from the vending
+wall. People stood in three quiet lines, each line ending at a different kind of
+permission. Family contact. Legal contact. Restorative contact. A fourth line,
+painted green but empty, said **care continuity**. Someone had scuffed the words
+with the heel of a shoe until continuity looked like it had been scratched by a
+key.
+
+Her father had told her to arrive early.
+
+Her mother had told her not to cry.
+
+Her aunt had told her not to bring anything because bringing things made you part
+of the story. Then her aunt had folded the shirt herself and put the tin of hair
+cream inside it, as if contraband became less contraband when wrapped in ironing.
+
+Nadia had taken the cream out before leaving.
+
+She was not stupid.
+
+She had brought the shirt.
+
+The woman at intake touched the tray field. The shirt turned slowly under the
+glass. Seams, buttons, collar, cuffs. The field marked the blue repair with a
+small amber dot.
+
+**Garment accepted for fabric integrity.**
+
+Nadia breathed.
+
+Then another line appeared:
+
+**Relational content unresolved.**
+
+"What does that mean?"
+
+"It means the shirt is clothing and also a message."
+
+"It means my brother needs a clean shirt."
+
+"He has clean clothing."
+
+"He has prison clothing."
+
+The woman looked up then. She was older than Nadia had guessed from her hands.
+Forty maybe. Fifty if the lights were kind. Her hair was covered in a dark scarf,
+not for religion, Nadia thought, then was ashamed of herself for thinking it. The
+woman's badge said **Marisol Reyes, Visit Steward**.
+
+"Name of resident?"
+
+Resident. Nadia had practiced prisoner, detainee, inmate, held person, defendant,
+convicted person and brother in her mouth on the tram. She had not practiced
+resident.
+
+"Samir Haddad."
+
+"Relation?"
+
+"Sister."
+
+"Declared?"
+
+"What?"
+
+"Has he declared you as sister for this visit class?"
+
+"I'm his sister."
+
+"That is not what I asked."
+
+Nadia pressed her tongue against the back of her teeth until the first answer
+passed.
+
+"I don't know."
+
+Marisol moved two fingers through a private field. Nadia saw only the reflection
+of her own face in the glass: forehead too shiny, mouth too angry, the small
+silver pin at her collar because her mother had said a pin made a person look
+expected.
+
+"He has accepted one family visit," Marisol said. "Mother. No sibling contacts
+declared."
+
+"Because I have never come."
+
+"That may be why."
+
+"It is why."
+
+"I can't use that yet."
+
+Behind Nadia, a man sighed through his nose. The line shifted its weight.
+
+Marisol heard it too and did not hurry.
+
+"I can request sibling confirmation from Samir," she said. "If he accepts, you
+can enter the family hall. If he declines, you can wait for general contact review
+or rebook."
+
+"He won't decline."
+
+Marisol sent the request.
+
+Nothing in the hall moved quickly except the doors. They opened and closed with a
+soft obedient speed that made the people waiting look slower. A child in the
+family line held a packet of drawings against his chest and counted cameras under
+his breath. Two women in legal contact wore identical grey coats and did not speak
+to each other. On the vending wall, bread rotated behind transparent doors, each
+roll separately wrapped and named.
+
+Nadia read them because reading was better than thinking.
+
+Cheese. Lentil. Egg. Date. Salt.
+
+Salt was not a roll. Salt was a notice under the machine:
+
+**Electrolyte bread available for approved medical visitors.**
+
+She wondered what kind of person came to prison and needed special bread, then
+remembered that she had nearly fainted outside the tram stop and had eaten half a
+banana because her mother had made her.
+
+The screen above Marisol changed.
+
+**Resident declines sibling confirmation.**
+
+Nadia laughed once.
+
+It came out wrong. Too bright. The child with drawings stopped counting.
+
+"Ask him again," Nadia said.
+
+Marisol's face did not change. "I can't."
+
+"He doesn't know it's me."
+
+"The request includes your name."
+
+"Then he thinks I'm here with my mother."
+
+"Are you?"
+
+"No."
+
+"Then the answer stands."
+
+Nadia put both hands flat on the counter. The glass was warm where other people
+had been angry before her.
+
+"I came for him."
+
+"He declined."
+
+"He is embarrassed."
+
+"That may be true."
+
+"He doesn't want me to see him in there."
+
+"That may also be true."
+
+"Then why are you treating it like it means he doesn't want me?"
+
+For the first time, Marisol looked tired.
+
+Not impatient. Not unkind. Tired in a way that made Nadia feel, briefly and
+unfairly, that she had arrived late to someone else's long day.
+
+"Because six years ago," Marisol said, "people decided prison could not treat
+family wanting access as proof that a held person had consented to being known by
+family. They were right."
+
+The line behind Nadia became very still. Everyone in it had an opinion about that
+sentence.
+
+"So he can just disappear in there?"
+
+"No."
+
+"He can disappear from me."
+
+"Today, yes."
+
+Nadia looked at the shirt. The blue thread was ugly. She had thought that at
+home, had not said it because her mother was already angry with every needle in
+the kitchen. Now the ugliness seemed like proof of effort. Someone's finger had
+held that cuff closed. Someone had bitten thread.
+
+"Can he have the shirt?"
+
+Marisol looked at the tray again.
+
+"If he refused the visit, the garment becomes unsolicited family contact."
+
+"It is a shirt."
+
+"I know."
+
+"Then give it to him."
+
+"If I give it to him after a declined confirmation, I have made his refusal
+partial."
+
+"Good."
+
+"No."
+
+Nadia wanted to slap the glass. She wanted the satisfying sound of it and the
+small consequence after. Instead she lifted her hands because her father had told
+her prison watched hands first.
+
+She put them in her coat pockets.
+
+Marisol touched the field again.
+
+"There is another route."
+
+Nadia did not trust another route. Routes were what people offered when they had
+already taken away the door.
+
+"What route?"
+
+"Support object hold. The shirt stays here. He is notified that an item is held
+for him without sender context. If he accepts, the garment is laundered, scanned
+again and delivered next week."
+
+"Without knowing it's from me?"
+
+"Correct."
+
+"Then he will think it is from the prison."
+
+"Maybe."
+
+"From my mother."
+
+"Maybe."
+
+"From nobody."
+
+"Maybe."
+
+"That is stupid."
+
+"Often."
+
+Nadia almost smiled. It made her angrier.
+
+"What happens if he rejects it?"
+
+"It can be collected for thirty days."
+
+"By me?"
+
+"By the registered carrier."
+
+"That's me."
+
+"If you register as carrier."
+
+The field offered a new panel.
+
+**Carrier registration available.**
+
+Below it:
+
+**Registering carrier may affect future contact assessment.**
+
+"No," Nadia said.
+
+Marisol waited.
+
+"What does affect mean?"
+
+"It means the next time he declines, the system may know there is a person
+returning."
+
+"That sounds good."
+
+"It can be."
+
+"And bad?"
+
+"It can be."
+
+"Say it."
+
+Marisol looked at the line behind Nadia. "This is not private."
+
+"Nothing is private here."
+
+"That is not true."
+
+Nadia hated her again, less cleanly this time.
+
+Marisol lowered her voice. "If you register as carrier, your visits may be treated
+as stabilizing contact. They may also be treated as pressure if he keeps refusing.
+If he is in a program where family contact matters, your presence will matter."
+
+"What program?"
+
+"I don't know."
+
+"You don't know or you can't say?"
+
+"Both."
+
+"How can I decide if you won't tell me what I'm deciding?"
+
+Marisol did not answer immediately.
+
+The doors opened. A woman came out carrying no bag and crying as if she had
+scheduled it for after the visit and hated herself for being punctual. The child
+with drawings looked at her, then at his packet, then tucked the top page behind
+the others.
+
+Marisol said, "You can decide only the thing in front of you."
+
+"That is what everyone says when the thing in front of you is attached to things
+behind it."
+
+This time Marisol almost smiled.
+
+"Yes."
+
+Nadia looked at the shirt. She thought of Samir refusing because he was ashamed.
+She thought of him refusing because he was angry. She thought of him refusing
+because someone had told him not to pull his family into the record. She thought
+of him refusing because he did not want a sister who had waited seven months to
+come and then arrived with a shirt like forgiveness could be folded.
+
+She did not know which one was true.
+
+The old systems would have decided anyway. That was what her father said when he
+was angry at the news. The new systems made you help decide and then kept your
+fingerprints on the decision. That was what her mother said when she turned off
+the news.
+
+"Can I leave a message?"
+
+"Not with the garment."
+
+"Separate?"
+
+"Yes."
+
+"Will he know it's from me?"
+
+"If you choose sender-visible."
+
+"If I don't?"
+
+"Then no."
+
+"Can I say only one thing?"
+
+"Yes."
+
+"Can he answer?"
+
+"If he chooses."
+
+"Will that affect the visit?"
+
+"It can."
+
+Nadia laughed again, but softer now, almost under her breath.
+
+"Everything can."
+
+Marisol did not correct her.
+
+The message field opened. It was smaller than Nadia expected. Not because the
+system limited words. Because she had.
+
+She typed:
+
+**Mama fixed the cuff.**
+
+Then she deleted Mama and wrote:
+
+**The cuff is fixed.**
+
+Then she deleted that too.
+
+Her mother would have said to write I love you. Her father would have said to
+write come home clean, which was the kind of sentence that made people stay away
+longer. Her aunt would have written nothing and called that dignity.
+
+Nadia wrote:
+
+**Blue was what we had.**
+
+The field asked:
+
+**Sender visible?**
+
+She chose yes before she became wise enough not to.
+
+Marisol read nothing. The system did not show her the words. That helped a
+little.
+
+"Carrier registration?" Marisol asked.
+
+Nadia looked at the warning again.
+
+**May affect future contact assessment.**
+
+"If I don't register?"
+
+"The shirt can still be held. The message can still be sent."
+
+"But next time?"
+
+"Next time will know less."
+
+That should have comforted her. It did not.
+
+Her brother had already declined one version of her. If she left no trace, the
+next door would have to learn her badly all over again. If she left one, the door
+would begin before she arrived.
+
+Nadia registered as carrier.
+
+The field accepted her thumb, then her name, then asked whether family contact
+could reference prior carrier activity for future visit triage.
+
+"No," she said.
+
+Marisol nodded, as if that was an answer she respected.
+
+The field accepted no.
+
+Then it offered:
+
+**Limited refusal-context sharing may reduce misclassification of future contact.**
+
+Nadia stared at it.
+
+"It just asked again."
+
+"Differently," Marisol said.
+
+"That is worse."
+
+"Yes."
+
+"Why does it need that?"
+
+"Because if he refuses you again, someone will have to decide whether you are
+harm, support, pressure, grief, legal strategy, family repair or a person carrying
+a shirt."
+
+"I am a person carrying a shirt."
+
+"I know."
+
+"Does it?"
+
+Marisol looked at the glass between them, the shirt beneath it, the blue thread,
+Nadia's hands in her pockets.
+
+"Not enough."
+
+For a moment Nadia felt the whole building asking for more of her so it could
+make a smaller mistake.
+
+Then the child in the next line dropped his drawings. Papers slid across the
+floor, bright with suns, houses, a stick figure behind bars because children were
+cruel by accident when adults gave them symbols. His grandmother bent too slowly.
+
+Nadia stepped back from the counter and picked up three pages before anyone told
+her whether helping would affect anything.
+
+When she returned, the prompt was still waiting.
+
+She selected:
+
+**Not today.**
+
+The field accepted that too.
+
+Marisol sealed the tray.
+
+"He will be notified after count."
+
+"Will he get the message first or the shirt?"
+
+"Message."
+
+"Good."
+
+"Maybe."
+
+Nadia almost laughed for the third time. She did not have enough left.
+
+The door to the family hall opened. Names were called. Not hers.
+
+She stood beside the empty care-continuity line until the woman with no bag had
+finished crying badly enough to leave.
+
+On the other side of the glass, the shirt waited with its ugly blue cuff folded
+outward, as if showing the repair would help it pass.

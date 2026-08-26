@@ -21,6 +21,19 @@ harbour trustees' dinner, beneath lights designed to flatter old skin and new
 money, could not. Especially not here, where half the room believed itself to have
 outgrown money and the other half had learned to call money by better names.
 
+The server who had poured it waited two steps away with the stillness of someone
+paid to disappear and trained badly enough to remain visible. Sacha tilted the
+glass a few degrees. He saw the colour, saw her face and understood only that
+something had gone wrong.
+
+"Next bottle ten minutes out of cold hold," she said.
+
+He nodded too deeply.
+
+"Not now."
+
+He stopped nodding.
+
 "It's from Paarl," Councillor Ndlovu said.
 
 "You can taste the slope," Sacha said.
@@ -30,7 +43,7 @@ had been too warm for two hours sometime in February. But Ndlovu relaxed, and th
 woman beside him relaxed because he did, and the first useless ten seconds of the
 evening became useful after all.
 
-Sacha liked rooms at the moment they became useful.
+The first adjustment had taken.
 
 The reception filled the upper gallery of the old grain exchange, a long room of
 polished concrete, pale wood and sea-facing glass. Below them, the public market
@@ -43,6 +56,16 @@ The trustees had arranged local musicians near the stairwell and a table of smal
 things on spoons. Pickled melon. Smoked snoek. Lentils folded into leaves. A strip
 of beef so tender it had become argument. Sacha ate nothing until she knew which
 plates were being photographed.
+
+Most public rooms no longer used this many people to move food. Trays could find
+tables. Glasses could decline themselves. A civic hall could feed three hundred
+children with two stewards and a repair drone sulking near the bins. This room had
+six servers, two pourers, a linen runner and a woman whose only visible task was
+to notice when a guest looked lost before the guest knew it.
+
+The trustees called that hospitality.
+
+Sacha called it nearly enough.
 
 Her evening lens stayed quiet by design. Faces arrived with names only when she
 asked. No family fragments. No civic standing. No care permissions. No old
@@ -61,8 +84,8 @@ Sacha let Ndlovu introduce her to a shipping widow, a restitution chair and a
 school nutrition designer whose name she already knew because the designer's
 sister had begged for a place on one of Sacha's closed panels in April. Sacha
 gave each of them a different smile. Warm for the widow. Exact for the chair.
-Conspiratorial for nutrition. The correct smile was not deception. It was
-translation.
+Conspiratorial for nutrition, who wanted a secret she could repeat without a
+source.
 
 Her assistant pulsed once at her wrist.
 
@@ -112,19 +135,25 @@ He looked down at the field. "For any table inside the room. This event is
 declared public-cultural, philanthropic, low-decision. It cannot carry
 cross-domain continuity except accessibility, dietary and immediate safety."
 
-Sacha let the pause open.
+Sacha let the pause open only long enough to make him feel it.
 
 Below them, a crate hit concrete. Someone laughed too loudly in the market. Up
 here, the trustees' glasses made small expensive sounds.
 
-"Aman," she said. "Have you ever sat between a minister who cannot place a judge
-and a judge who knows he has not been placed?"
+"Aman," she said. "The judge has been introduced twice tonight. Retired and
+emeritus. Which one is the table carrying?"
 
-"No."
+He checked despite himself.
 
-"Then believe me when I tell you that immediate safety is a flexible category."
+"Retired."
 
-He did not smile. Good. A fool would have smiled and become useless.
+"Then the table is already wrong."
+
+"That is not a safety issue."
+
+"No. It is a competence issue."
+
+He did not smile. Good. A fool would have smiled and become decorative.
 
 "The charter exists because people used flexibility badly," he said.
 
@@ -135,14 +164,15 @@ cheap shoes, cuff repaired by hand. He had dressed carefully enough to be judged
 and not expensively enough to be protected from judgment. The room would teach him
 quickly. It was doing so now.
 
-"The charter is six years old," she said. "It has already learned hospitals,
-ports, courts and classrooms. It can survive one difficult table."
+"The charter is six years old," she said. "It has survived hospitals, ports,
+courts and classrooms. It can survive dinner."
 
 "And tonight harm is embarrassment?"
 
 Sacha liked him briefly for that.
 
-"Tonight harm is losing the people who pay for next year's clinics."
+"Tonight harm is making the people who keep next year's clinics open feel handled
+by amateurs."
 
 "The clinics are not paid for by-"
 
@@ -259,14 +289,10 @@ survived hospitality.
 
 "Naturally."
 
-"Prior introductions, pronunciation, declared dietary, public role continuity,
-accessibility, unresolved seating conflicts."
+"Names as last introduced, pronunciation, food limits, access needs, seating
+alerts."
 
-"Add courtesy obligations."
-
-"No."
-
-"Courtesy obligations are seating conflicts with better manners."
+"Add what people owe one another."
 
 "No."
 
@@ -343,13 +369,9 @@ By the fish course, Ndlovu found Sacha near the balcony.
 Ndlovu followed her gaze to the steward. Aman stood beside the field, staring at
 nothing and learning the taste of having helped.
 
-"Good," Ndlovu said. "He needs rooms."
+"Good," Ndlovu said. "Find him another room before Civic Arts closes."
 
-"Everyone needs rooms."
-
-"No. Some people need doors first."
-
-Sacha disliked him for saying something almost true while serving wine like that.
+Sacha disliked him for making patronage sound like scheduling.
 
 The singer began after dessert. No microphone. The gallery quieted because the
 important people wanted to be seen quieting. Her voice entered the room plainly,
@@ -373,6 +395,11 @@ finished.
 That was enough.
 
 When the song ended, applause moved through the gallery with relief in it.
+
+The singer bowed once. When she lifted her head, the room offered three new
+introductions and one foundation contact attached to Joris's public gratitude
+trail. She accepted none of them. The refusal registered as artistic reserve,
+which would help her tomorrow and cost her next month.
 
 Aman closed the continuity bridge three minutes before the agreed time. Petty, but
 not stupid. Sacha made a note to respect him if he recovered quickly.

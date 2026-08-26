@@ -93,6 +93,14 @@ not let it become allegory.
 The civilization is never granted a point of view. It exists for the reader only
 in the relations among local stories.
 
+## Voice Discipline
+
+Avoid the compressed aphoristic equivalence tic: sentences that turn on "X is Y
+with better manners / ambition / paperwork / etc." These can feel clever in the
+moment but make different characters share the same authorial intelligence and
+turn lived scenes back into essay. Prefer action, refusal, silence, misreading or
+specific social pressure over a neat equivalence.
+
 ## Inside The World
 
 Book III must show the reader what the future feels like from inside, not explain

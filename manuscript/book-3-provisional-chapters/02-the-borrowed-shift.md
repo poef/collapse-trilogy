@@ -175,17 +175,13 @@ The boy made a sound through his teeth.
 
 It did not answer. It held its choices where she could not miss them.
 
-She could run the injury under Bento's credential. The ambulance would come. The
-clinic would treat the hand in front of them. Later, compensation would attach to
-the wrong body, the medical record would be wrong, and Bento Vieira might become a
-man with a crushed hand while Iago became a rumor with pain.
+If she left the name alone, the hand would move first and the lie would come
+after. Bento Vieira would become a person with an injury he did not have. Iago
+would become pain without a record.
 
-She could correct the identity. The ambulance would come faster. The clinic would
-get Iago's actual medication history. The labor chain would open behind him:
-borrowed badge, cousin, broker, two other workers on the same access cluster, the
-kitchen that had accepted deliveries from people it was not allowed to employ,
-Rui's tolerance band, Joana's station records showing she had seen the mismatch at
-07:09 and waited.
+If she corrected it, the clinic would get the body in front of her. The rest would
+follow because records followed everything now: borrowed badge, cousin, broker,
+Rui, the morning she had seen the mismatch and waited.
 
 The release key arrived in a supervisor's hand.
 
