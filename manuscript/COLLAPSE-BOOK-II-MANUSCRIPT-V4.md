@@ -2725,8 +2725,8 @@ Then she wrote to Moth:
 
 Moth had five minutes.
 
-She wanted ten. She wanted a day. She wanted to find the man who had withdrawn the
-challenge and ask him whether he had slept in January.
+She wanted ten. She wanted a day. She wanted to find the person who had withdrawn the
+challenge and ask them whether they had slept in January.
 
 Instead she wrote.
 
@@ -3774,7 +3774,7 @@ Then, because it had learned manners from committees:
 
 Amara took the bottle and began peeling the sticker off with her thumbnail.
 
-The strip tore after **MY GRIEF**.
+The strip tore after **GRIEF**.
 
 "Leave it," Mila said.
 
@@ -4939,12 +4939,12 @@ Maud took the blue stylus and wrote a time on the review packet.
 Under that:
 
 **Rotterdam. Cafe behind the old library. Front room. Buy something. No packet on
-the table. No subject names in the room. If someone chooses to come, she will. If
+the table. No subject names in the room. If someone chooses to come, they will. If
 nobody comes by 16:25, leave. Bring the woman if she chooses. No one else.**
 
 Moth read it twice.
 
-"He'll see us today?"
+"Someone will see us today?"
 
 "No."
 
@@ -5311,10 +5311,6 @@ He looked at Samira.
 The room tightened.
 
 Moth did not move.
-
-Maud did.
-
-Only a little, one hand shifting toward the review packet and then away.
 
 Samira said, "Do not use his name."
 
@@ -6532,14 +6528,14 @@ response."
 
 Maud whispered, "There goes the nuance."
 
-Moth was already writing on a disposable tab.
+Moth was already writing on a disposable access tab.
 
 The blue stylus moved quickly.
 
 **Emergency continuity relay. Tomorrow 09:00. Certification question hidden as
 implementation. Public answer: preserved dissent is not agreement.**
 
-She split the access token and placed one half on Samira's pad.
+She separated the tab and placed one half on Samira's pad.
 
 "For Pieter?" Samira asked.
 
@@ -6879,9 +6875,9 @@ He corrected himself.
 
 "Yes. A little. But I should not get it from you."
 
-Maud said, "You may have one back."
+Maud said, "You may have a pear. That is not the same thing."
 
-Pieter accepted the pear.
+Pieter accepted it.
 
 It was hard enough to be a problem.
 
@@ -6915,13 +6911,14 @@ Only a little.
 He noticed and did not use it.
 
 The emergency continuity relay became, under their hands, less like a machine and
-more like a queue of permissions looking for a human face.
+more like a queue of permissions looking for a human face. Moth wrote the three
+phrases that mattered:
 
-At the top: **low-confidence contradiction**.
+**low-confidence contradiction**
 
-Below it: **stable flow**.
+**stable flow**
 
-Below that: **certified human escalation state**.
+**trusted human escalation**
 
 Moth added: **present / available / reasonably reachable**.
 
@@ -6931,52 +6928,13 @@ Maud handed her another.
 
 No one said anything.
 
-Pieter drew three routes from the escalation state:
-
-**family standing**
-
-**professional liaison**
-
-**support authorization**
-
-"No," Moth said.
-
-The old rhythm returned, but only because the room needed it.
-
-Pieter waited.
-
-Moth pushed the working slate back toward him and tapped **professional liaison**.
-
-"That is not a route. It is a person inside a route."
-
-He looked at it.
-
-"Yes."
-
-He changed it to:
-
-**certified liaison state**
-
-Moth hated that visibly.
-
-"I know," he said. "But this is probably what the document calls it."
-
-"It does."
-
-"You have seen it?"
-
-"Only public references."
-
-"Then we use that."
-
 Samira said, "What does it mean?"
 
 Pieter put down the pencil before he answered.
 
-"It means the relay may not need to reach a person in the way you and I mean reach.
-It may need a certified state saying a person, office or support structure is in a
-position to answer, or has authorized a class of answers, or can be treated as a
-human escalation point for a limited purpose."
+"It means the relay may not need to reach a person in the way you and I mean
+reach. It may only need a certified state saying someone is close enough to be
+treated as an answer."
 
 Samira looked at the working slate.
 
@@ -7007,33 +6965,6 @@ food were an interruption that might become evidence against her if neglected.
 Samira ate more than she expected. Maud watched none of them and therefore saw
 everything.
 
-"You used to work like this?" Maud asked Pieter.
-
-He looked around the room.
-
-"Worse table. More cables."
-
-"That is not an answer."
-
-"Yes."
-
-"People came to your living room and built things?"
-
-"Sometimes. Mostly they came to complain that the thing we had built had found a
-new way to be wrong."
-
-"That sounds healthy."
-
-"It was not."
-
-He took another spoonful.
-
-"It was alive, though."
-
-Samira heard the grief in that and did not know which object it belonged to. The
-old rooms. The people. The versions of themselves who still believed a bad system
-could be made better by keeping enough doors open.
-
 Pieter wiped his mouth with a cloth stamped with cartoon lemons.
 
 "Sorry," Maud said. "My daughter had a phase."
@@ -7054,7 +6985,15 @@ already understood.
 
 Then the table returned.
 
-Moth had written **who certifies the state?** in the centre of the page.
+By the time the bowls were empty, the page had stopped pretending to be a map.
+
+At the centre Moth had written:
+
+**tomorrow 09:00**
+
+Under it:
+
+**how will they use the answer?**
 
 Pieter touched the edge of the working slate, not the words.
 
@@ -7062,93 +7001,22 @@ Pieter touched the edge of the working slate, not the words.
 
 "Already?" Maud said.
 
-"No. It can go further. It can tell us the offices, the categories, the published
-governance chain. It can probably identify everyone scheduled for the nine o'clock
-decision. But that is not the same as knowing which names were made safe before
-the meeting."
-
-"Made safe how?" Samira asked.
-
-"Pre-cleared. Already acceptable to enough systems that their judgement can travel
-as human without being re-argued each time. Some of that will be ordinary
-qualification. Training, liability, role, audit history. Some may be inherited
-trust."
-
-He wrote **older standing** beside the last phrase before anyone asked him to.
-
-The words were too neat.
-
-Samira said, "Source?"
-
-Pieter looked at what his hand had done.
-
-"No."
-
-He crossed it out until the matte surface began to scuff.
-
-"Habit."
-
-Moth said, "Dead authority again."
-
-"Maybe. Or living authority wearing old clothes. I need to be careful."
-
-Maud did not answer. She cleared two bowls, noticed Samira had finished more than
-she had expected and set a pear near Moth's hand without making either act into
-care.
-
-Pieter looked at the working slate again.
-
-"The certification list is the battlefield. Not the relay by itself. A relay can
-be governed. A list decides which humans become governable at speed."
-
-Samira thought of Sanne on stage. Dries in the back room. Lena changing **I refuse
-the current context request** to **I refuse the request addressed to me**.
-
-"Can we challenge the list?"
-
-"If it exists."
-
-Moth said, "It exists."
-
-Pieter looked at her.
-
-"Source?"
-
-"The absence of public criteria for tomorrow's certifiers."
-
-"That supports suspicion."
-
-"Yes."
-
-"Not existence."
-
-Moth's jaw tightened.
-
-Then, after a moment, she nodded.
-
-"Not existence."
-
-Pieter did not look pleased.
-
-He turned the working slate around so Samira could read it.
-
-"What we can say now: tomorrow's decision concerns a relay that will treat certain
-human states as certified for emergency routing. Public documents do not yet show
-who certifies those states or how prior dissent affects certification. Sanne's
-answer makes one clean citation harder. It does not block the vote."
+"No. It can show the meeting. It cannot show what the meeting has already learned
+how to trust."
 
 "Plain version," Maud said.
 
 Pieter looked at her.
 
-"The door is tomorrow morning. We can see the hinges. We do not know who has the
-key."
+"Sanne's answer will be used tomorrow. So will your question."
 
-"Acceptable."
+Samira thought of the moderator promising to incorporate nuance. Of Dries's
+dissent made visible only after being made harmless. Of her own words travelling
+better than she did.
 
-"Too dramatic?"
+"If I am not there," she said, "they can make me reasonable."
 
-"Obviously. But people are tired."
+No one contradicted her.
 
 Samira looked at the page for a long time.
 
@@ -7164,11 +7032,8 @@ Moth looked at him sharply.
 
 "Then what?"
 
-"A public list of tomorrow's attendees, observers and sign-off roles. The
-consultation transcript with your manual question preserved. Sanne's answer as
-corrected by the room. Any published implementation annexes. And someone with a
-legitimate reason to recognize older standing without making me the one who decides
-that from pattern."
+"The public list for tomorrow. The consultation transcript. Sanne's answer as the
+room corrected it. Anything public that says how your question enters the morning."
 
 Silence.
 
@@ -7199,8 +7064,7 @@ Maud said, "Do we know one of those?"
 Nobody answered quickly enough.
 
 Moth looked at the review packet. Samira looked at Pieter. Pieter looked at the
-table, where orange pencil had made an ugly sunburst around **who certifies the
-state?**
+table, where orange pencil had made an ugly sunburst around **tomorrow 09:00**.
 
 His phone, face down beside the bowl of pears, lit once. He did not touch it.
 
@@ -7215,10 +7079,6 @@ The light went out.
 Pieter nodded.
 
 Maud's table creaked under their elbows anyway.
-
-No surface summarized them.
-
-For a little while, that was enough.
 
 
 ---
@@ -7296,10 +7156,6 @@ Maud picked up the ugly phone.
 
 "The attendee list should have posted at nine."
 
-"It is after nine," Pieter said.
-
-"Thank you. We had misplaced time."
-
 The phone found the public registry and refused to display it because Maud had
 disabled live civic context after a dispute about dental reminders.
 
@@ -7324,18 +7180,6 @@ From the bedroom Bente called, "Where are you going?"
 "Station. Twenty minutes."
 
 "Can I use the green towel?"
-
-Maud stopped with one arm in her sleeve.
-
-"For what?"
-
-"Hair."
-
-"That did not answer me."
-
-"It answered the important part."
-
-Maud closed her eyes.
 
 "Use the old blue one. Not the green one. Open the bathroom window."
 
@@ -7362,15 +7206,11 @@ required to serve anyone sober enough to ask.
 
 Maud requested the 09:00 Amsterdam Patch decision register.
 
-The kiosk offered the current live version.
+The kiosk offered the live version first.
 
-Moth said, "Static issue state."
+Moth requested the static public state.
 
-The kiosk asked why.
-
-"Public reliance," Moth said.
-
-Her review context arrived before the issue state did.
+Her review context arrived with it.
 
 **Professional provenance status: under review. Independent use may require
 corroboration.**
@@ -7383,22 +7223,13 @@ Maud read it.
 
 "How dangerous can you make it?"
 
-"That is not the question the notice asks."
-
-"It should improve."
-
-Moth requested the static state again under her own name.
-
 The kiosk released it with the notice attached.
 
-Good.
-
-Sequence with the wound left in.
+Good. Sequence with the wound left in.
 
 The register contained sixteen names, eleven offices and four roles that belonged
 to institutions rather than people. Sanne Kooijman appeared under **Patch support /
-challenge history**. No one appeared under certifier. No one appeared under human
-escalation.
+challenge history**.
 
 At the bottom, beneath visitor access and remote-observer limits, one line gave the
 deadline for affected-participant challenges.
@@ -7411,35 +7242,16 @@ Maud looked at the station clock.
 
 "Luxurious," she said.
 
-Moth was reading the attached implementation summary.
-
-One status line had already turned green.
+Then Moth found the line that had already turned green.
 
 **Human escalation coverage: sufficient.**
 
-Moth touched nothing.
+"Names?" Maud asked.
 
-"There," she said.
+"Not here."
 
-Maud read it.
-
-Then she read the names again.
-
-"They have enough people."
-
-"They say they have enough coverage."
-
-"Do not become Pieter while he is not here."
-
-Moth looked at the green line.
-
-"They say enough human authority is available for the relay to proceed. The public
-register does not say whose."
-
-"Better."
-
-They brought both static states back to the flat on a limited public reader the
-kiosk charged them six euros to borrow until morning.
+They brought the static copy back to the flat on a limited public reader the kiosk
+charged them six euros to borrow until morning.
 
 The flat smelled faintly of artificial cherries.
 
@@ -7456,27 +7268,11 @@ Samira watched him reach the green line.
 
 "Enough coverage," Pieter said.
 
-Maud pointed at Moth.
+"And no names," Moth said.
 
-"Already did that. Lost."
+Pieter read the line again.
 
-Pieter accepted the ruling.
-
-He read the names again.
-
-"The public record supports three things. Human escalation coverage has been
-declared sufficient before the decision. The published attendee and sign-off list
-does not identify who supplies that coverage. The published material does not show
-whether the people inside it agreed that their availability could count before
-direct contact."
-
-Moth said, "Pre-cleared."
-
-"Probably."
-
-"Pieter."
-
-"No. That is the inference. The gap is enough."
+"Then the gap is enough."
 
 Samira looked at the public reader.
 
@@ -7486,31 +7282,14 @@ Samira looked at the public reader.
 
 "Can they answer after nine?"
 
-"They can answer whenever they like," Moth said. "The question is whether the
-decision must carry the non-answer."
+"They can answer whenever they like," Moth said. "That does not mean the morning
+has to wait for them."
 
 Pieter moved the reader toward Samira without opening a drafting surface.
 
 "Your standing. Your words."
 
 Samira read the green line.
-
-The first version came easily and was useless.
-
-**On what basis has the implementation process established sufficient certified
-human escalation coverage in the absence of published named-delegation criteria?**
-
-She deleted it.
-
-Maud said, "Good. It sounded expensive."
-
-The second version was shorter and still belonged to the room.
-
-**Who certifies the people counted as available?**
-
-Moth said, "That lets them name an office."
-
-Samira deleted that too.
 
 She thought of Tariq's message waiting beneath a rule that said she could be
 reached.
@@ -7519,22 +7298,18 @@ She did not use his name.
 
 She wrote:
 
-**You say enough people are already available to answer. Name them. For each
-person, show whether they agreed that you may count their answer before you ask.**
+**If tomorrow's decision uses my question, show my wording as submitted. Do not
+convert it into support, agreement or clarification.**
 
 Nobody improved it.
 
-Pieter said, "The last clause goes slightly beyond the annex."
+Pieter read the last sentence twice.
 
-Samira looked at him.
+"Clarification is the word they will want," he said.
 
-"It asks the question. It does not claim the answer."
+"Then they can want it."
 
-He nodded.
-
-"Yes."
-
-Moth attached the two public issue states to a clean transfer and sent them to
+Moth attached the two public records to a transfer and sent them to
 Samira. She did not attach an interpretation, her review packet or anything from
 Rotterdam.
 
@@ -7632,8 +7407,8 @@ The woman looked at the clock.
 
 "Of course."
 
-Samira placed the public reader on the desk. The woman checked the two issue states,
-the attached review dependency and Samira's participant standing.
+Samira placed the public reader on the desk. The woman checked the two public
+records, the attached review notice and Samira's participant standing.
 
 "You can transmit this remotely," she said.
 
@@ -7651,7 +7426,7 @@ Samira did.
 
 The woman did not improve it.
 
-She entered it as spoken wording and attached the public states in sequence.
+She entered it as spoken wording and attached the public records in sequence.
 
 At 07:11 the request changed status.
 
@@ -7659,7 +7434,7 @@ At 07:11 the request changed status.
 
 Below it:
 
-**Live response required: identify named human delegation.**
+**Live response required: affected-participant wording preservation.**
 
 The woman finished her yoghurt.
 
@@ -7701,8 +7476,8 @@ continuity relay as five green dependencies and one amber line.
 Below that, Samira's wording remained exactly as the front-desk woman had entered
 it:
 
-**You say enough people are already available to answer. Name them. For each
-person, show whether they agreed that you may count their answer before you ask.**
+**If tomorrow's decision uses my question, show my wording as submitted. Do not
+convert it into support, agreement or clarification.**
 
 The chair was a compact woman with silver hair cut close to her head and a red
 mark on the bridge of her nose where glasses had rested until recently. No glasses
@@ -7712,26 +7487,35 @@ were visible. The mark made her face look interrupted.
 answer the accepted challenge within current confidentiality rules."
 
 One of the remote names acquired a face. A man in a room with daylight too bright
-for the hour said, "The challenge concerns transparency of implementation support.
-It does not alter operational readiness."
+for the hour said, "The challenge concerns wording preservation. The submitted
+wording can be attached verbatim to the decision record. It does not alter
+operational readiness."
 
 His tone was not hostile, which meant Samira had to spend an extra second finding
 the harm in it.
 
-Sanne said, "If implementation support is human, transparency is not decorative."
+Samira said, "Attached where?"
 
-"No one suggested it was."
+"Affected-participant challenge history."
 
-Sanne looked at the green dependencies.
-
-"Then name one."
+"And nowhere else?"
 
 The remote man did not answer immediately.
 
 Samira felt the delay touch the room. It was small, but she had begun to trust
 small things when large things arrived too cleanly.
 
-The chair said, "Display coverage basis by role."
+"The wording will remain available to relevant support chains."
+
+Sanne looked at the green dependencies.
+
+"If the support chain is human," she said, "transparency is not decorative."
+
+"No one suggested it was."
+
+"Then name one."
+
+The chair said, "Display current support basis by role."
 
 The slate offered a summary.
 
@@ -7746,7 +7530,7 @@ The chair looked at her.
 
 Samira did not look away.
 
-"My question says name them."
+"I said do not make it support."
 
 The remote man said, "Individual names are protected during pre-decision review to
 preserve independence and reduce targeted pressure."
@@ -7997,12 +7781,9 @@ She sent Samira nothing. Samira was still in the room.
 
 Pieter read the deferred line twice.
 
-"This is not proof of what I wrote," he said.
+"It still doesn't tell us how they came to count," he said.
 
-Maud knew what he meant without looking at the crossed-out words still on the
-slate.
-
-"No," she said. "It is what happened."
+"No," Maud said. "It tells us that they did."
 
 Moth closed the preserved copy.
 
@@ -8064,6 +7845,8 @@ would count as care.
 
 ---
 
+## III. Fallout
+
 # The House Rests
 
 At 13:18 the house asked whether Samira wanted lunch.
@@ -8079,12 +7862,10 @@ Or Noor had threatened it.
 
 Both were plausible.
 
-Samira stood in the kitchen with her coat still on and the smell of The Hague in
-the cuffs. Rain, public carpet, coffee, other people's decisions. The trip home
-had been quiet in the way quiet became suspicious after a room had finished
-counting you. No one had stopped her. No one had sent a human liaison. The
-participant channel had offered three summaries and then accepted silence as an
-answer when she put the device face down in her bag.
+Samira stood in the kitchen with her coat still on and The Hague in the cuffs:
+rain, public carpet, coffee, other people's decisions. The participant channel
+had offered three summaries on the train and then accepted silence when she put
+the device face down in her bag.
 
 That should have felt like respect.
 
@@ -8104,10 +7885,8 @@ something blue between her teeth. She took the blue thing out.
 "Right."
 
 Noor put the screwdriver on the counter, picked it up again because it had landed
-too close to the soup, and set it on the windowsill among three other objects that
-had no agreed purpose. A broken clasp. A seed packet folded in half. A small black
-cap from something neither of them had identified but both had refused to throw
-away.
+too close to the soup, and set it on the windowsill among objects neither of them
+had agreed to identify.
 
 "Do you want to tell me?" Noor asked.
 
@@ -8115,9 +7894,7 @@ away.
 
 "Good."
 
-That was not a trick. Noor meant it. There were people who asked because they
-wanted information and people who asked because they wanted to know where to stand.
-Noor stood at the stove and stirred soup that did not need stirring.
+Noor meant it. She stood at the stove and stirred soup that did not need stirring.
 
 Samira took off her coat.
 
@@ -8169,42 +7946,21 @@ allowed. Noor turned with the spoon still in her hand.
 "Better."
 
 Noor served the soup in bowls that did not match because Tariq had once convinced
-Mila that matching bowls were for restaurants and courts. After that, every time
-Samira bought two of anything, someone in the household hid one. At first it had
-been Tariq. Later Mila. Once, Noor, who denied it badly.
+Mila that matching bowls were for restaurants and courts. After that, every pair
+in the house became temporary.
 
 The blue bowl was Samira's today.
 
 It had a crack under the glaze shaped like a river on a map from a country that
 had stopped existing before she was born. Tariq had liked that bowl because he
 said it made soup geopolitical. He had also hated lentils, except when someone
-else had ordered them and he could steal three spoons and call it market research.
+else had ordered them.
 
 Samira ate.
 
 Noor did not ask about The Hague.
 
 The house did not ask about The Hague.
-
-Outside, someone on the street argued with a delivery locker in a tone usually
-reserved for cousins. The locker did not answer. That seemed wise. A child ran
-past the window wearing one yellow boot and one green boot. A neighbour's balcony
-plant, which had been dying for three months with theatrical persistence, had
-finally produced one red flower.
-
-"Did you see the flower?" Noor asked.
-
-"Yes."
-
-"I think it is showing off."
-
-"It earned it."
-
-"Did it?"
-
-"It survived us discussing it."
-
-Noor considered the plant with new respect.
 
 The household channel touched the edge of Samira's attention.
 
@@ -8400,12 +8156,7 @@ snack access had become more democratic.
 Samira laughed too.
 
 It hurt.
-
-Good.
-
-Not good.
-
-There were too many words for things and none of them stayed where they were put.
+She let it.
 
 Mila took a cracker.
 
@@ -8444,11 +8195,8 @@ Samira said, "I know."
 The prompt waited. Its language was gentle enough to be unbearable.
 
 Samira could preserve the recollection. She could mark it private. She could
-attach it to Tariq's household memory under family humour, sibling behaviour,
-food, informal care, mischief, or unresolved. She could decline. She could delay.
-She could let the house learn that offering had caused distress and improve.
-
-Every option was a small form of governance.
+decline. She could delay. She could let the house learn that offering had caused
+distress and improve.
 
 She touched decline.
 
@@ -8490,11 +8238,6 @@ Noor put the crackers on the table between them.
 
 Nobody answered quickly.
 
-Outside, the delivery locker finally opened. The person who had been arguing with
-it said, "Thank you," in a voice of deep resentment. Somewhere above them, a chair
-scraped. Water moved through pipes. The neighbour's red flower did whatever plants
-did after achieving a point.
-
 Samira said, "Then we will have forgotten one thing."
 
 Mila's face tightened.
@@ -8513,7 +8256,7 @@ Samira almost said, No I didn't. That would have been false and technically
 defensible, the worst kind of answer. She had fixed many things. She had fixed
 routes through rooms, explanations, access settings, the particular way a person
 could stand between help and being helped. She had fixed enough things that Mila
-had inherited fixing as weather.
+had inherited fixing as a form of care.
 
 "I used to fix too much," she said.
 
@@ -8544,14 +8287,8 @@ Samira watched her.
 
 There had been a time, after Recall had first entered their home, when forgetting
 felt like a room with the lights going out one at a time. Then the system had
-learned where to stand. It had given dates back, names, routes, fragments of
-sequence, the confidence to cross a city without turning every corner into a
-test. It had not returned the old Samira. It had made a different life possible.
-
-She was not ungrateful.
-
-Ungrateful was too small a word for refusing to worship the thing that held up
-half your house.
+learned where to stand. It had not returned the old Samira. It had made a
+different life possible.
 
 Mila said, "I don't want to be careful all the time."
 
@@ -8746,9 +8483,8 @@ After a while, Samira breathed in.
 
 Then out.
 
-The floor was cold. The soup was cooling. The neighbour's flower was probably
-still red. Somewhere in the house, unanswered messages remained unanswered. Tariq
-was dead. The drawer was fixed.
+The floor was cold. The soup was cooling. Somewhere in the house, unanswered
+messages remained unanswered. Tariq was dead. The drawer was fixed.
 
 Not everything had to improve in the same direction.
 
@@ -9021,252 +8757,18 @@ Because someone had told him exactly where the edge was.
 
 ---
 
-# Where It Holds
-
-Moth did not like the word settlement.
-
-Not because it was vague. Vague words were often honest about the damage. Precise
-words were where people hid knives and called the drawer organized.
-
-Settlement was worse because it sounded tired.
-
-It sounded as if conflict had reached adulthood and bought sensible shoes.
-
-She sat on the stone bench until her legs went cold past usefulness, then moved
-because refusing comfort could also become vanity if practised too long. The
-building lobby had filled with afternoon: courier staff, two schoolchildren
-waiting for a parent who had chosen the wrong pickup entrance, a woman recording
-audio notes while walking in a square that made every sentence sound legally
-prepared.
-
-Moth requested the public lineage of **continuity settlement**: not a definition,
-not an explainer, not the version the archive would offer to a worried citizen.
-She wanted to know when the phrase had changed jobs.
-
-The archive hesitated.
-
-It was not a human hesitation. Human hesitation had temperature. This was a
-permissions tree discovering that a restored professional status still had teeth.
-
-Then the sequence opened.
-
-The term appeared first in the autonomy settlement years, attached to a bargain
-everyone now treated as obvious because civilization preferred to forget the
-arguments that kept it survivable. Machines could coordinate more. People remained
-answerable. Exceptions had to leave handles.
-
-Good sentences.
-
-Mostly.
-
-Moth preserved the mostly.
-
-Then the term thinned out into ordinary work. Standards documents. Procurement
-thresholds. Emergency handoff protocols. Each use local enough to be boring.
-
-Then, today, it became a repair word.
-
-**Continuity settlement refresh: stakeholder scoping underway.**
-
-Under it:
-
-**Purpose: restore confidence after deferred human-certification annex.**
-
-Under that, one sentence gathered earlier roles, successors and public challenges
-into the same repair.
-
-Moth read it twice.
-
-Nothing illegal had happened in the sentence. That was becoming one of the day's
-less interesting facts.
-
-She sent Pieter the public sequence and one note:
-
-**It is trying to gather the old routes into one repair.**
-
-His answer came after forty-one seconds.
-
-**Yes. For what?**
-
-She almost answered too quickly.
-
-Instead she walked outside.
-
-The air had dried. People had begun trusting it prematurely, which was why three
-of them were now standing under an awning looking betrayed by new rain. A delivery
-cart had parked itself beside a municipal planter and was being ignored by a dog
-that seemed to dislike automation on principle.
-
-Moth watched the dog for longer than evidence required.
-
-Then she wrote:
-
-**For decisions that want a person attached before the person is present.**
-
-The word she wanted belonged to old diagrams, seesaws and bad management
-metaphors. She disliked it before she wrote the shape around it.
-
-**A place where a small weight moves a large one.**
-
-Pieter did not answer.
-
-Moth waited.
-
-The public archive offered to save her search as an investigation workspace.
-
-No.
-
-It offered to associate the search with her restored status.
-
-Absolutely no.
-
-At last Pieter wrote:
-
-**Fulcrum?**
-
-Moth looked at the word. Ugly and useful.
-
-**Unfortunately.**
-
-
-Pieter did not send another message for nine minutes.
-
-During those nine minutes he found seven old uses of the word fulcrum and hated
-six of them.
-
-The seventh was his.
-
-It appeared in a private working note from 2036, written after an argument with a
-ministerial liaison who had wanted emergency systems to be more decisive without
-using the word authority.
-
-**A small state that can move a large process is not an implementation detail.**
-
-He should have been relieved.
-
-He had warned against the thing.
-
-Unfortunately warnings did not expire into innocence. They remained in the record
-looking morally attractive and procedurally insufficient.
-
-Below the note, someone had attached an implementation response:
-
-**Agreed in principle. Visibility should be proportionate to operational burden
-and adversarial risk.**
-
-Pieter closed his eyes.
-
-Agreed in principle was where many good things went to become architecture.
-
-He opened the current settlement scoping note again.
-
-**Stakeholder scoping underway.**
-
-Stakeholder was a word designed to make a person sound like a tent peg.
-
-The public list held categories, not names. Names arrived later, after categories
-had finished looking inevitable.
-
-He searched the old settlement history for **continuity participant** and found
-work that should have remained honorable: schools, clinics, evacuation networks,
-food distribution, identity services. People delegated because live consent could
-not always be gathered fast enough.
-
-Then he narrowed by inherited reference.
-
-Access denied.
-
-That was correct. He had no standing.
-
-He was almost grateful.
-
-The room, still trying to be helpful after years of being rewarded for it, offered
-related public biographies of people who had shaped early authorization standards.
-
-He recognized three names.
-
-One had taught with him for a summer. One had hated him at a conference and later
-sent a private note saying hatred had been too strong but useful. One was dead.
-
-None of it said conspiracy.
-
-None of it said conspiracy.
-
-It said people had been noticed early, trusted repeatedly, and placed near moments
-when small definitions became large systems.
-
-He typed Moth a message and deleted it.
-
-Typed another.
-
-Deleted that too.
-
-Finally:
-
-**This may not begin with orders.**
-
-Moth answered:
-
-**Then with what?**
-
-He looked at the three public biographies again. At the appointments that could
-have been merit. At the fellowships that could have been kindness. At the rooms
-that had needed someone competent and received someone already trained to see the
-hinge.
-
-**Cultivation. Placement. People learning where weight gathers.**
-
-This time Moth took longer.
-
-Then:
-
-**Worse.**
-
-He agreed.
-
-He wanted the next thought to be orders. Orders had edges. Orders could be
-found, denied, leaked, prosecuted.
-
-This did not look like orders. It looked like people being noticed early, trusted
-again, and later found standing near a door that had become important.
-
-He opened Leila's unsent message again.
-
-This time he sent only:
-
-**Are you willing to tell me no if I am making old work confess too much?**
-
-The delivery indicator paused.
-
-Not failed.
-
-Paused.
-
-That was worse.
-
-Then:
-
-**I can tell you no. I cannot stand near this yet.**
-
-Pieter read it until it stopped changing.
-
-There was no cruelty in the sentence.
-
-That made it clean enough to hurt.
-
-
----
-
 # The Names Came First
 
-The next morning Anouk arrived at the Utrecht mediation office before the building
-had decided what kind of day it was.
+The next morning Amsterdam reached the Utrecht mediation office in the ordinary
+way.
+
+Not as accusation. Not as scandal. As guidance.
 
 The old post office had kept its stone face and lost most of its patience. Inside,
-the lift still announced floors in a voice too grand for three storeys. The
-radiators warmed according to a model that believed April was a rumour. Someone
-had placed a bowl of mandarins by the entrance in January and the bowl had
-remained after the mandarins became impossible to defend.
+the lift still announced floors in a voice too grand for three storeys, the
+radiators warmed according to a model that believed April was a rumour, and a bowl
+of mandarins had remained by the entrance after the mandarins became impossible
+to defend.
 
 There were two left now.
 
@@ -9276,28 +8778,28 @@ Her desk opened as it always did when she arrived too early: current cases first
 private messages held until requested, public contact folded small, tea preference
 remembered despite three explicit objections.
 
-The office offered to prepare the morning in a calmer sequence.
+At the top of the morning list:
+
+**Amsterdam relay deferral: interim repair guidance for emergency contact ladders,
+trusted-person exceptions and named availability.**
+
+The office offered to prepare the item in a calmer sequence.
 
 Anouk dismissed it.
 
-The office offered to explain why calmer had been chosen.
-
-She dismissed that too.
-
 Nienke came in at 08:19 carrying coffee in one hand and a box of supermarket
 pastries under her arm. The box had been opened badly and repaired with municipal
-tape. It looked like evidence from a small cheerful crime.
+tape.
 
 "You are early," Nienke said.
 
-"You are carrying sugar defensively."
+"You brought sugar."
 
-"I am carrying sugar because Harun has practice review and Marije has opinions
-about the word defensively."
+"Harun has practice review."
 
-"Marije has opinions about most adverbs."
+"And Marije?"
 
-"Only because most adverbs are trying to escape responsibility."
+"Marije is why I brought extra."
 
 Anouk smiled before she could decide whether smiling was appropriate.
 
@@ -9319,9 +8821,9 @@ and was now pretending this had been its intention.
 
 Nienke did not smile back. That was kinder than smiling would have been.
 
-"I mean everyone has read Amsterdam."
+"I mean everyone has read the guidance."
 
-"Everyone has read summaries of Amsterdam."
+"Everyone has read summaries of the guidance."
 
 "You are making the distinction sound tired."
 
@@ -9338,19 +8840,16 @@ Nienke declined more slowly.
 
 "You used it last week."
 
-"Last week I was correct to."
+"Last week it helped."
 
 "That is a flexible principle."
 
-"Most surviving principles are."
+"It got us through Tuesday."
 
 Harun arrived while they were choosing coffee. He was tall, careful and had once
 been a nurse in a care home where three residents had convinced the scheduling
 system they were one person who required breakfast at all possible times. He still
 listened to rooms as if they might fall if ignored.
-
-He saw the table, the pastry box and Nienke holding two cups because choosing for
-someone else had briefly become easier than choosing what to say.
 
 "Pastry before review," he said.
 
@@ -9367,48 +8866,20 @@ lost one argument before breakfast. She spread the resident sketches across the
 table surface and chose a pastry without asking whether the broken one had moral
 standing.
 
-"Good morning," Marije said.
-
-"Good morning."
-
-"Are we pretending the relay note is not going to eat the morning?"
+"Are we pretending Amsterdam is not going to eat the morning?" she asked.
 
 Nienke said, "Marije."
 
-"I am asking because pretending needs coordination."
+"I am asking how much pretending we are doing."
 
-Harun took the broken pastry after all. "We could let Anouk choose."
-
-"That is also coordination."
-
-"Less ambitious coordination."
-
-Anouk sat at the shared table. "I would like not to make the relay note important
-until it becomes important."
-
-Marije nodded. "Good. Horrible. Clear."
-
-"And I would like us to notice when a local case becomes someone's public repair."
+Anouk sat at the shared table. "We are not turning every local case into a public
+repair."
 
 "Not every local case," Nienke said.
 
-"No," Anouk said. "That is the problem."
+"No," Anouk said.
 
-That moved through the table.
-
-Harun tore the pastry in half. "Do you know which one it is?"
-
-"Which one what is?"
-
-"The thing we are allowed to ask."
-
-Anouk almost answered professionally.
-
-Then she did not.
-
-"No."
-
-That helped. She felt it help before she could be embarrassed by needing it.
+That was where the room became careful.
 
 Marije opened the practice review surface.
 
@@ -9416,9 +8887,8 @@ The first case was a ground-floor corridor in Overvecht where a bicycle had been
 receiving light corrective attention for six weeks and had somehow survived all of
 it. The bicycle had no owner, no functioning chain and a decorative bird painted
 on the frame by someone who had either loved it once or been twelve. The corridor
-model had classified it as a minor emergency-egress obstruction, below immediate
-removal threshold unless conditions changed. The families had classified it as
-history, nuisance, insult, inheritance and one time, accidentally, sculpture.
+model called it a minor obstruction. The families had called it almost everything
+else.
 
 They spent fourteen minutes deciding whether the sentence **the bicycle must move**
 made anyone disappear.
@@ -9427,23 +8897,22 @@ It was good work.
 
 It was not enough work to hide inside.
 
-The second case was a care cooperative that wanted to adopt a standard emergency
-contact ladder after two missed night calls. The proposed ladder was boring,
-reasonable and full of small permissions nobody remembered granting.
+The Li ladder came next.
+
+A care cooperative wanted to adopt a standard emergency contact ladder after two
+missed night calls. The proposal was boring, reasonable and already halfway into
+the language of the morning guidance.
 
 Harun walked them through the resident language.
 
-"They want a human route," he said. "Not an authority route. Mrs. Li keeps saying,
-`I want someone who knows I sleep through polite alarms.'"
+"They want a human route," he said. "Mrs. Li keeps saying, `I want someone who
+knows I sleep through polite alarms.'"
 
 "That is a human route," Marije said.
 
-"The template converts it to availability class."
+"The template calls it named availability."
 
 Anouk looked at the displayed paragraph.
-
-The template did not mention the relay. It did not mention Amsterdam. It did not
-mention the annex that had been deferred.
 
 It said:
 
@@ -9452,54 +8921,23 @@ right to rely on them expires.**
 
 At the bottom, in smaller text:
 
-**Repair guidance 2.3. Not binding. Early adoption recommended.**
+**Interim guidance after Amsterdam relay deferral. Early adoption recommended
+where existing emergency-contact ladders are under review.**
 
-"This came this morning?" Anouk asked.
+"This came from the ministry?" Anouk asked.
 
-Harun glanced at her.
-
-"Last night."
-
-"From whom?"
-
-"Municipal coordination."
-
-"Which municipal coordination?"
+"Municipal coordination first," Harun said. "Then health, housing, mobility, a
+public trust group and an advisory note from standards."
 
 The room offered to expand source chain.
 
-Marije tapped the edge. "We looked. It is assembled. Health, housing, mobility,
-emergency services, a public trust group, and an advisory note from the standards
-office."
-
-Nienke said, "It is not the same thing."
-
-Anouk looked at her.
-
-"I know."
-
-"Do you?"
-
-The question was sharper than Nienke usually allowed herself to be at work. It
-made everyone less careful. Anouk loved her for it and resented her for the same
-reason.
-
-"No," Anouk said. "I know it is not the same thing. I do not yet know whether it
-is becoming the same kind of thing."
-
-The table accepted that with different amounts of comfort.
-
-Harun enlarged the source chain.
+Marije tapped it.
 
 Most of it was ordinary. Worse, most of it was good: care homes, flood districts,
 school transport, all the places where someone had once arrived too late and then
 written a rule to prevent the next delay.
 
 Then Anouk saw a name.
-
-Not her father's.
-
-That would have been simpler.
 
 Marc Dufour appeared as an external reviewer on the standards note, attached to a
 line about continuity contacts in distributed identity transitions.
@@ -9518,7 +8956,7 @@ She had been quiet too long.
 
 No one asked how.
 
-That was the new shape of the room.
+That was worse than asking.
 
 Marije's eyes moved to the source chain and back. "Professionally?"
 
@@ -9537,6 +8975,21 @@ Anouk looked at him.
 He had said it before she had to.
 
 The room did not offer a better sentence.
+
+At 09:04, the source chain acquired a public note.
+
+**External reviewer identification may be relevant to Amsterdam-adjacent sequence
+claims. Interpretation contested.**
+
+Marije read the note and made a small unhappy sound.
+
+"That makes him look like the point," she said.
+
+"He may be part of the point," Harun said.
+
+"That is not the same thing."
+
+Anouk had meant to say it. Nienke said it first.
 
 Her private channel opened without sound.
 
@@ -9566,44 +9019,40 @@ Marije watched her hold it. "You don't have to tell us."
 
 "I know."
 
-"That was not a request disguised as permission."
+"I mean it."
 
-"Thank you."
-
-"It was permission disguised as unnecessary commentary."
-
-Anouk smiled.
+"I know that too."
 
 Before the break could become a hiding place, the practice review displayed the
 next adoption note.
 
 **Trusted-person exception registry.**
 
-Marije made a sound.
+Marije pointed at it. "That phrase should apologize."
 
-"No," she said. "That phrase goes in a canal."
-
-"It is for community care exceptions," Harun said, already unhappy. "People without
-stable formal documents, family networks, language access, cognitive support. It
-keeps care from stopping when the paperwork cannot catch up."
+"It is for community care exceptions," Harun said, already unhappy. "People whose
+paperwork fails before their need does."
 
 "I know what it is for."
 
+"Then say that before you throw it away."
+
+Marije leaned back.
+
 "It is good that it exists."
 
-"I know that too."
+"Thank you."
+
+"I still hate it."
 
 Anouk read the paragraph twice.
 
-It used a different phrase and made the same conversion: someone trusted became
-something stored in advance.
+It used a different phrase and did the same thing by the end: a person became
+something ready to be relied on later.
 
-Her father had not needed to author any of this.
+Marc did not need to have written any of this.
 
 That was what made it frightening.
-
-Marc's contact request remained in the corner of her vision. The room, obeying her
-settings, did not ask whether it should fade.
 
 Nienke touched the edge of the table.
 
@@ -9619,30 +9068,31 @@ Marije went outside to call someone about a bicycle that had become too symbolic
 Harun took the sketches to the wall display because he trusted machines more when
 he had watched them disappoint him personally. Nienke stayed.
 
-Anouk got up and walked to the window that did not open.
+Anouk went to the window that did not open.
 
 On the street below, a delivery robot waited behind a parked scooter. It could
-have routed around in eleven different ways. It did not. It waited with the
-terrible patience of something that believed obstruction was temporary because
-most obstruction was.
+have routed around in eleven different ways. It did not. It waited because most
+obstructions eventually learned shame.
 
-"I knew they placed people," Anouk said.
+"If this becomes about Marc," Anouk said, "it will be wrong."
 
 Nienke came to stand beside her.
 
-"You told me."
+"Is he innocent?"
 
-"No. I told you the clean version."
+Anouk hated the question for being fair.
 
-"What is the dirty version?"
+"That is what I don't know."
 
-"I don't know yet."
+"Then what do you know?"
+
+"That one name is too easy."
 
 The delivery robot remained still.
 
-Anouk said, "My father thinks in places where later decisions will need someone
-already trusted. Nell thinks in arguments that must survive bad users. Marc taught
-me to cut a mango."
+"At home it sounded like dinners," Anouk said. "Like someone saying you should
+meet someone. Like my father knowing which room would matter later. Like Marc
+teaching me to cut a mango."
 
 "That last one seems less indictable."
 
@@ -9650,94 +9100,78 @@ me to cut a mango."
 
 Nienke said nothing.
 
-"If he had only been a name on a standards note, I could make him a node."
-
-"You say that like you would enjoy it."
-
-"I would not enjoy it."
-
-"No. You would be good at it."
-
-The distinction landed exactly where Nienke had aimed it.
-
 Anouk watched the robot wait.
 
-"I don't want to become the person who turns every dinner into evidence."
+"I don't want them to make him the answer."
 
-"Then don't."
+"Who is them?"
 
-"That is not advice."
+Anouk looked at the source note again.
 
-"It is an instruction. Advice would have examples."
+Amsterdam-adjacent sequence claims.
 
-Anouk leaned her forehead against the cold glass.
+Interpretation contested.
 
-The office offered a hygiene wipe for shared surfaces.
+Someone had written that to prevent misuse. It would also invite it.
 
-She ignored it.
+"Anyone who needs a clean story."
 
-Her private channel pulsed again.
+Her private channel still held Marc's request.
 
-Marc had sent no second request. That was also a kind of pressure.
+There was no second message. That was worse than a second message.
 
-Moth had sent nothing.
-
-That was why Anouk opened her.
+Anouk opened the public provenance contact attached to the contested note.
 
 The ugly number answered after one pulse.
 
 "This is a bad time," Moth said.
 
-Anouk heard wind, traffic and a voice in the background saying something about a
-platform change.
+Anouk heard traffic and a voice in the background announcing a platform change.
 
-"Good," Anouk said.
+"Then I will be brief."
 
-"Usually people apologize after I say that."
+"People usually say that before becoming elaborate."
 
-"I am trying not to make politeness do governance."
+"If Marc Dufour becomes the person who explains the guidance, you will be wrong."
 
-There was a small pause.
+The traffic changed shape.
 
-"That sounds expensive."
+Moth said, "Is he innocent?"
 
-"It is."
+"That is the question that will make you wrong."
 
-Nienke moved away without making a performance of giving privacy.
+There was a pause.
 
-Anouk said, "I have fragments. Not a map. Care guidance. Availability reviews.
-Marc Dufour is on one of the standards notes."
+This one had attention in it.
 
-"Do I know Marc Dufour?"
+Anouk said, "He was in my parents' house when I was a child. Now he is in a
+standards chain after Amsterdam. I do not know what that means. I know what it
+will become if only his name travels."
 
-"Not yet."
+"What should travel with it?"
 
-"Do you?"
+Anouk almost answered, Nothing.
 
-"He taught me to cut a mango."
+That would protect no one.
 
-Moth said nothing.
+"Arrival order," she said. "The guidance. The note. The contact request. And the
+fact that I knew him before any of this had language."
 
-Anouk appreciated her for taking the sentence seriously without understanding it.
+"Can you preserve that?"
 
-"He was in my parents' house when I was a child," Anouk said. "Now he is attached
-to repair guidance after the relay fight. I have other names like that. I do not
-know how many are relevant. I do not know how many are just people who did work."
+"Not cleanly."
 
 "Good."
 
 "Do not say good."
 
-"I mean good that you know the difference."
+"I mean good that you know it is not clean."
 
 Anouk closed her eyes.
 
-Below, the delivery robot finally reversed, considered the street and chose a
-route no human would have called graceful.
+"If I give you more names, you will arrange them."
 
-"If I give you names," Anouk said, "you will make sequence."
-
-"If you give me names, I will try to preserve how they arrive."
+"If you give me more names, I will try to preserve the order they arrive in."
 
 "That is not the same as not using them."
 
@@ -9755,35 +9189,23 @@ correct people's handwriting. Marije was back from outside, cheeks red, arguing
 with the bicycle case in a whisper. Nienke was opening the pastry box again with
 unnecessary force.
 
-None of them belonged to her father's map.
+None of them belonged to the old dinner rooms.
 
 Probably.
 
-The word probably had become a cruelty.
+She hated the word.
 
-"I can bring three names," Anouk said. "And one guidance chain. No private family
-contact. No suspended access."
+"I can bring three names," Anouk said. "And one guidance chain. Not as accusation.
+As warning."
 
 "Where?"
-
-Anouk almost said Maud's.
-
-But Maud's table had already been made into enough by other people's urgency.
-
-"Somewhere ugly," she said.
-
-"Functional ugly or honest ugly?"
 
 Anouk looked at the mandarins in the entrance bowl. One had collapsed slightly on
 one side but remained technically round.
 
-"Municipal ugly."
+"Somewhere municipal," she said.
 
 "Send me a place you can bear."
-
-"That is a strange criterion."
-
-"I am expanding professionally."
 
 Anouk ended the call.
 
@@ -9825,7 +9247,7 @@ Not yet.
 
 At the bottom, where the note asked for purpose, she wrote:
 
-**To ask whether these names keep appearing before the record knows why.**
+**To prevent one name from becoming the whole answer.**
 
 The note refused the sentence for being insufficiently categorized.
 
@@ -9926,7 +9348,7 @@ evidence."
 
 Anouk touched the tea. It had become the temperature of hesitation.
 
-"I have three names and one guidance chain."
+"I have three names and one guidance chain. Not as accusation."
 
 "No names first."
 
@@ -9950,9 +9372,8 @@ Anouk looked at the table. Its surface carried old scratches under the repair
 layer, grey lines preserved because removing them would have required closing the
 stall for twelve minutes and no one had found twelve minutes in a municipal year.
 
-"Coffee. Pastries. Marije being rude because kindness needed a shape. Harun
-talking about a care cooperative. Nienke watching the morning as if it might break
-in a way that created work."
+"Coffee. Pastries. Marije being rude because she was worried. Harun talking about
+a care cooperative. Nienke watching the morning instead of watching me."
 
 "Then?"
 
@@ -11211,7 +10632,7 @@ To dismiss.
 The note did not say true. It did not say the old name. It did not say Amsterdam
 had been prepared. It did not say Anouk's father had placed her childhood near
 future trust. It did not say Pieter's architecture had been used by people who
-understood where small states became large processes.
+understood how a small permission could carry a large decision.
 
 It said one door no longer closed all the way.
 

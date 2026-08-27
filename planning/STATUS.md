@@ -1,11 +1,11 @@
 # Status
 
-Last updated: 2026-08-26
+Last updated: 2026-08-27
 
 ## Current phase
 
-**Cross-book chapter and character-pressure test after the first complete Book I V3
-draft, the Book I V4 chisel copy, and the generational Book III correction.**
+**Book I no-Elias canon route plus Book II V4 commercial/literary thriller-core
+refactor.**
 
 The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
@@ -65,7 +65,7 @@ Where older planning files conflict with these, treat them as historical quarry 
 
 ## Current structural hypothesis
 
-- **Book I:** 44-chapter long-life character novel. Two-line confession → short Smoking Man opening → Berlin → first JASON echo around chapter 9 → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam.
+- **Book I:** no-Elias long-life character novel. Two-line confession → Berlin → first JANUS echo as visible Pieter/fake-collective mystery → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam. Hidden-side / Elias-world chapters are removed from active Book I and preserved as quarry for Book II or later.
 - **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
 - **Book III:** provisional title **Chrysalis**. Current strongest form is a
   time-jump mosaic / inverse Canterbury rather than another linear
@@ -96,11 +96,13 @@ Where older planning files conflict with these, treat them as historical quarry 
 
 ## Current opening / ending
 
-The two-line confession is restored to the **beginning** of Book I. It is followed by the undated/unlocated Smoking Man “leverage afterward” scene and then Pieter in Berlin.
+The two-line confession is restored to the **beginning** of Book I. It is now
+followed directly by Pieter in Berlin. The former undated/unlocated Smoking Man
+domestic call is removed from active Book I and preserved as quarry.
 
-Hidden author knowledge / current payoff target: the opening call can concern NAT
-/ network address translation, but the reader should not be asked to solve that
-technical object from Book I clues. Book II should reveal it late as a banal
+Hidden author knowledge / current payoff target: the removed opening call may
+still have concerned NAT / network address translation in quarry, but Book I no
+longer contains that hidden-side clue. Book II may reveal NAT late as a banal
 archive example after JASON's playbook is legible: small influence around mundane
 infrastructure, preserving future leverage without openly ruling the system.
 
@@ -148,11 +150,14 @@ These remain quarry where useful.
 
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT.md` and
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` remain frozen comparison copies.
-`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is now the preserved complete Book I
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is the preserved complete Book I
 reference draft after the pre-Amsterdam standards chapter cut. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md`
-is the active Book I working copy for the essay-function / chisel pass. The first
-V4 pass has begun with conservative compression in the finance/Vitrine corridors.
-An attempted boring-JASON seed in the 2023 archive material was removed again to
+is preserved as the prior Book I chisel copy with hidden-side / Elias-world
+chapters still present. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md` is now the
+active Book I manuscript: the no-Elias route. The removed hidden-side chapters
+`Yesterday they were younger`, `There is now — 1997`, `Leave the objection in`
+and `Who shaped this? — 2047` remain quarry, not current Book I chapters. An
+attempted boring-JASON seed in the 2023 archive material was removed again to
 protect the Book II picture-wall reveal; Pieter's prior familiarity can remain
 off-page unless reader feedback proves it needs a small Book II clarification.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md` is now the closed preserved complete
@@ -172,19 +177,18 @@ reader toward them.
 ## Immediate next work when resumed
 
 For Book I, use the Book I contract and reader/payoff ledger before prose revision.
-They are designed to keep the active V4 manuscript from being revised
+They are designed to keep the active V5 manuscript from being revised
 as a mere setup machine for Book II. The immediate Book I questions are reader
 momentum through the biography corridors, whether Samira/Tariq remain lived enough
 before Amsterdam, and whether JASON is present as pressure without becoming the
 book's plot. Also reserve **Mila** for the younger Book II/III Recall-native
 character. The adult Recall-development / municipal-design character in active
-Book I V4 has been renamed **Iris de Bruin**.
+Book I has been renamed **Iris de Bruin**.
 
-Book I next-pass seed: establish Pieter's prior awareness of **JASON** as a boring
-private seminar / meeting-culture acronym, **Joint Advisory Seminar on Operational
-Necessity**, not as a conspiracy map. This should make his Book II reflexive use of
-the name fair while preserving Book I's contract that JASON remains pressure rather
-than plot.
+Book I next-pass seed is demoted: do **not** add a boring-JASON seminar seed unless
+reader tests prove Pieter's Book II awareness cannot be carried off-page or inside
+Book II. The no-Elias route works partly because Book I leaves the hidden side
+unexplained.
 
 For Book II, use the Book II contract and reveal ledger to develop the missing
 middle without letting the closing destination overdetermine the path. Use

@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-18
+Last updated: 2026-08-27
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -39,7 +39,7 @@ See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 ## Form — trilogy re-promoted provisionally
 
 - **PROVISIONAL CURRENT:** Test *Collapse* as a trilogy again because the continuous-story rebuild now yields three distinct reader contracts and one continuous Pieter arc.
-- **PROVISIONAL CURRENT:** Book I is a long-life character novel ending at Amsterdam; Book II is a Moth-led mystery/thriller beginning before Amsterdam; Book III is an existential/political crisis over moral action under uncertainty.
+- **PROVISIONAL CURRENT:** Book I is a no-Elias long-life character novel ending at Amsterdam; Book II is a Moth-led mystery/thriller beginning before Amsterdam; Book III is an existential/political crisis over moral action under uncertainty.
 - **OPEN:** Exact titles and exact boundaries inside the overlapping chronology.
 - **OPEN:** Whether Book III can earn a concrete novel-sized external plot; if not, return to the continuous-story form.
 - **QUARRY:** the old fixed nine-act symmetry and cosmic-horror destination.
@@ -50,13 +50,13 @@ Story still outranks architecture. See `planning/TRILOGY-WORKING-ARCHITECTURE-20
 
 The strongest current structural hypothesis is `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
-- **PROVISIONAL CURRENT:** Restore the two-line confession at the beginning of Book I. Follow it immediately with the older JASON figure provisionally called the Smoking Man, at home, authorizing a costly intervention in under-explained language: **“This way, we still have leverage afterward.”** Do not state date or place; a child interrupts; then cut to Pieter in Berlin.
+- **CURRENT:** Restore the two-line confession at the beginning of Book I. Follow it directly with Pieter in Berlin. The older JASON / Elias domestic-call opening is removed from active Book I and preserved as quarry.
 - **PROVISIONAL CURRENT:** The final Smoking Man reading can repeat/recontextualize the same lines rather than introduce them for the first time:
 
 > This is the third time I've seen the world end.  
 > This time, it was because of me.
 
-- **PROVISIONAL CURRENT:** Reveal JASON slowly as an ordinary institutional opponent Pieter has fought for years before he reclassifies it as a conspiracy.
+- **PROVISIONAL CURRENT:** Reveal JASON slowly after Book I. In Book I, JANUS/JASON should remain pressure and haunting visible-name history, not hidden-side exposition.
 - **PROVISIONAL CURRENT:** Do not expose JASON's forecasting machinery when the conspiracy is first discovered. The name, history, human network and hidden interventions should gain dramatic legs first.
 
 These choices remain removable if prose produces a stronger form. Do not formally number Berlin, 9/11, Amsterdam or any later event as the first/second/third world ending. A strong candidate deeper reading is that the three endings are ego deaths in Pieter's conception of himself.
@@ -89,7 +89,7 @@ These choices remain removable if prose produces a stronger form. Do not formall
 ## Late story
 
 - **PROVISIONAL CURRENT:** Pieter eventually shifts from trying to steer a better modeled future toward trying to understand how the set of reachable futures can change.
-- **PROVISIONAL CURRENT:** Pieter's chronological life begins in Berlin on 9 November 1989 after the opening confession and Smoking Man scene. Berlin must remain a lived historical rupture without being formally labeled the first world ending.
+- **PROVISIONAL CURRENT:** Pieter's chronological life begins in Berlin on 9 November 1989 after the opening confession. Berlin must remain a lived historical rupture without being formally labeled the first world ending.
 - **PROVISIONAL CURRENT:** “A modeled black swan is not a black swan” is a strong late methodological problem.
 - **PROVISIONAL CURRENT:** Pieter publishing a book is the strongest current final intervention. It should enact his chosen use of leverage by distributing interpretation/agency outward rather than choosing the future for others. Its contents and composition should remain undisclosed; no theory proves that art works as a mechanism.
 - **PROVISIONAL CURRENT:** Pieter's final book is a handcrafted physical object built from accounts and consented private Recall memories/viewpoints, including refusals and partial permissions. Its physical origin matters because it begins outside live Recall query and author-model correction; it is not immune to later scanning, copying, misuse or interpretation.

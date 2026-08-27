@@ -10,9 +10,10 @@ Detailed chapter authority remains `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
 
 ## Reader emotional entry
 
-The reader enters Book I through an impossible confession, a hidden act of
-preserved leverage, and then Pieter's lived experience of a world opening in
-Berlin.
+The reader enters Book I through an impossible confession and then Pieter's lived
+experience of a world opening in Berlin. The hidden-side leverage scene has been
+removed from active Book I so Book II can discover the charge before revealing the
+defence.
 
 Book I should make the reader want:
 
@@ -50,20 +51,15 @@ JASON should be felt as a second line, not understood as Book I's plot.
 
 Book I may show:
 
-- the opening hidden intervention;
 - one early external echo around a name, pattern or institutional fiction;
 - one or two faint consequential traces in the company/infrastructure corridor;
-- one ordinary Pieter / Elias collision before either man understands its future
-  meaning;
-- a small late seed that Pieter has heard **JASON** as a boring private seminar /
-  meeting-culture name, **Joint Advisory Seminar on Operational Necessity**, without
-  understanding it as a conspiracy;
 - late JASON attention to Recall's topology;
 - an Amsterdam trace that proves deliberate interference without making JASON the
   sole cause.
 
 Book I should not show:
 
+- hidden-side / Elias-world scenes;
 - JASON as a named map;
 - JASON as a formal organization with a membership list, command structure or
   clean faction labels;
@@ -106,11 +102,11 @@ Book I should answer:
 
 These can remain unresolved without making Book I feel incomplete:
 
-- what the opening hidden intervention specifically concerned;
+- what the hidden Amsterdam intervention specifically concerned;
 - whether "the third time" is literal history, ego-collapse, guilt, performance or
   several of these;
-- what JASON really is beyond the faint seminar / meeting-culture name: its full
-  history, network, motive and operational significance;
+- what JASON really is: its full history, network, motive and operational
+  significance;
 - the exact mechanics of the Amsterdam authorization anomaly;
 - whether Pieter's architecture should be judged as necessary, reckless or both;
 - whether the hidden intervention prevented greater harm;

@@ -2,6 +2,38 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-27 — Book I no-Elias route is current canon
+
+**Status:** CURRENT BOOK I STRUCTURAL DECISION
+
+**Decision:** Promote the Book I no-Elias version to the active Book I route as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md`. The former hidden-side / Elias-world
+Book I chapters are removed from active Book I:
+
+- `Yesterday they were younger`
+- `There is now — 1997`
+- `Leave the objection in`
+- `Who shaped this? — 2047`
+
+They remain quarry for Book II or later, especially `There is now — 1997` and
+`Leave the objection in`, but they should not appear in Book I unless a later
+reader test creates a strong new reason.
+
+**Reason:** The new Book II thriller engine depends on the reader investigating
+with Moth, Samira, Pieter and Anouk. The hidden-side Book I chapters give the
+defence before Book II brings the charge and explain too much of the prepared-trust
+mechanism in advance. Book I already foreshadows the later JANUS/JASON problem
+more elegantly through the visible fake-collective material: a name starts as
+fiction, becomes useful, accumulates history and later behaves as if it had always
+existed.
+
+**Consequences:** Book I now opens with the two-line confession and then moves
+directly into Berlin. JASON/JANUS remains pressure, not plot, throughout Book I.
+The moral complexity of Elias's world should be revealed later, after Book II has
+made the frightening charge legible. Do not add a boring-JASON seminar seed or
+restore hidden-side explanatory material merely to make Book II easier to set up;
+use Book II for any necessary grounding.
+
 ### 2026-08-25 — Book III convergence must stay visible through leakage
 
 **Status:** CURRENT BOOK III CONVERGENCE-VISIBILITY TOUCHSTONE

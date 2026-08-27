@@ -1,4 +1,4 @@
-# New Chat Handoff - Collapse Trilogy - 25 August 2026
+# New Chat Handoff - Collapse Trilogy - 27 August 2026
 
 ## Use
 
@@ -12,41 +12,57 @@ and do not turn every scene into optimized thematic machinery.
 
 ## Active Manuscripts
 
-- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md`
-- Book II active working copy: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md`
+- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md`
+- Book II active working copy: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md`
 - Book I preserved reference: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md`
 - Book II preserved reference: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md`
 
 Current EPUB reading copies:
 
-- `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.epub`
-- `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub`
+- `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.epub` is the older Book I reading
+  copy; regenerate from V5 before relying on it.
+- `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub` is the older Book II reading
+  copy; regenerate from V4 before relying on it.
 
-Book II V2 is closed. Book II V3 is the current tidying/chisel target. A small
-test change in `The Wrong Engine` replaced Tariq's too-perfect line about
-uselessness with a more Tariq-like staffing complaint:
+Book I V5 is now the no-Elias canon route. It removes the hidden-side /
+Elias-world chapters from active Book I:
 
-> "You know," he said, "I think the ship is underusing me."
+- `Yesterday they were younger`
+- `There is now — 1997`
+- `Leave the objection in`
+- `Who shaped this? — 2047`
 
-That change has author and critic approval.
+Those chapters remain quarry in V4 / git history, not current Book I chapters.
+The active Book I opening is now the two-line confession followed directly by
+Pieter in Berlin.
+
+Book II V2 is closed. Book II V4 is the current commercial/literary thriller-core
+refactor target. The current Book II spine is the placement / assurance-list
+thriller: a hidden method of preparing trust, not a general essay about future
+governance.
 
 ## Current Reading / Process State
 
-The author intends to let Books I and II rest for about one to two weeks before a
-fresh read, because they are currently too contaminated by drafting context.
+The author has committed the prior state and is actively chiseling the Book II V4
+commercial core before rereading both books from scratch.
 
-Until that reread, productive work can focus on Book III planning, especially the
-new **Chrysalis** structure.
-
-Do not resume blind prose drafting in Books I or II unless explicitly asked.
+Do not resume blind prose drafting unless explicitly asked. The current work is
+chapter-by-chapter refactor and pressure testing: thriller clarity first, then
+reintegrate Samira/Tariq depth, Mila/Book III setup and literary texture without
+letting the book become three books fighting for one spine.
 Possible later editorial passes:
 
 - Book I middle compression and payoff check;
-- Book II Movement III procedural compression;
+- Book II V4 procedural compression and commercial-core continuity;
 - voice/cadence differentiation across both books;
 - clarity vs obliqueness pass;
 - over-polished aphorism / "Not X. Y." tic pass;
 - ordinary-reader accessibility pass.
+
+Book I next-pass seed is demoted: do **not** add a boring-JASON seminar seed
+unless reader tests prove Pieter's Book II awareness cannot be carried off-page or
+inside Book II. The no-Elias route works partly because Book I leaves the hidden
+side unexplained.
 
 ## Book III: Current Strongest Shape
 

@@ -240,6 +240,20 @@ Current core:
 
 His family should humanize through consequence and continuity, not redeem him. His later transformation is relinquishment, not absolution.
 
+## Anouk van der Velde - inherited access / civic mediation [PROVISIONAL]
+
+Anouk now has a separate working character file: `characters/ANOUK.md`.
+
+Current core:
+
+- a civic mediator whose social intelligence was formed inside a world where
+  power moved through manners, invitations, family friends and prepared trust;
+- not primarily an investigator: she is relation-first, room-first and
+  consequence-first;
+- notices when kindness makes refusal impolite before she can prove the mechanism;
+- becomes essential because she recognizes old social weapons from the inside;
+- must not sound like Moth with childhood contamination attached.
+
 ## Cast tests
 
 For every major recurring character, record:
