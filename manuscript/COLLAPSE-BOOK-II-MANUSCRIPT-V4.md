@@ -2617,20 +2617,23 @@ Reason:
 
 **Scope satisfied by clarification.**
 
-Moth looked at the name of the challenger.
+Moth looked at the protected challenger field.
 
-The name was outside Samira's scope and inside public professional history.
+No name.
 
-She knew it.
+That was not unusual.
 
-Not well. Enough.
+People who had survived becoming examples were sometimes allowed to become
+handles instead.
 
-A man who had once said, after a failed flood-routing model, that the difference
-between warning and panic was usually who got blamed afterward.
+The handle carried jurisdiction, date, rule family and a preservation marker from
+a dissolved care institution in Rotterdam. Enough for the right people to know
+where not to look openly. Enough for everyone else to be told that protection had
+been applied.
 
-He had withdrawn the challenge.
+The challenger had withdrawn.
 
-Moth did not believe he had stopped worrying.
+Moth did not believe they had stopped worrying.
 
 With 09:27 remaining, she sent Samira the next permitted result.
 
@@ -3329,8 +3332,7 @@ Samira touched the response field again.
 
 This time she wrote to Moth.
 
-**One fact. Not more. Tell me the one fact that keeps his record from becoming
-easier to file.**
+**One fact. Not more. Put the fact the review can use beneath my authorization.**
 
 Moth received the message in the cafe.
 
@@ -3356,7 +3358,7 @@ She wrote:
 
 Then she stopped.
 
-Samira had asked for one fact.
+Samira had asked for one fact the review could use.
 
 Moth deleted the sentence.
 
@@ -3366,11 +3368,12 @@ Tried again.
 
 She sent it.
 
-Samira read the line aloud.
+Samira read the line aloud because aloud was still one way of making a sentence
+belong to a room before it belonged to a record.
 
-Noor said, "That's the fact?"
+Noor said, "That is all they get?"
 
-"Yes."
+"For now."
 
 "It doesn't say who did it."
 
@@ -3380,17 +3383,7 @@ Noor said, "That's the fact?"
 
 "No."
 
-"It doesn't clear him."
-
-"No."
-
-"It doesn't clear you."
-
-Samira looked up.
-
-Noor's eyes were wet now. Angry wet, which was the only kind she trusted.
-
-"No," Samira said.
+"Good."
 
 The house placed the sentence beneath her authorization.
 
@@ -3455,9 +3448,7 @@ of themselves ahead of them and pretended the air was empty.
 
 # What She Meant
 
-Mila learned that Samira had become a sentence during lunch.
-
-That was when most serious things happened at school. Lessons were where adults
+Most serious things at school happened during lunch. Lessons were where adults
 introduced seriousness, which made it easier to ignore. Lunch was where things
 arrived without permission, on trays, in jokes, in group context, in the half-seen
 attention of people who had not decided whether they cared enough to be cruel.
@@ -3557,7 +3548,7 @@ become funny only after the third time someone missed a train because of it.
 
 Across the front, fresh and badly aligned, was a new strip of text.
 
-**MY GRIEF IS NOT A DEFECT IN IT.**
+**GRIEF IS NOT A DEFECT.**
 
 The letters were green because Amara liked making serious things look like they
 had escaped a municipal health campaign.
@@ -3831,7 +3822,7 @@ Today he saw her and became careful.
 
 That was worse than not seeing her.
 
-"Mila," he said, "you may work in the alternative room."
+"Mila," he said, "the quiet workroom is open if you want it."
 
 Everyone heard it.
 
@@ -4245,20 +4236,7 @@ Amara laughed too loudly.
 
 Lio took one of the unopened drinks and handed another to Tijn without asking.
 They took the wrong one, noticed, and kept it because not every correction
-deserved a system.
-
-They went to the roof.
-
-Behind them, on the classroom table, their answer remained in the school's record:
-
-**Do not treat a person near the sentence as if they are an authorized
-interpretation of it.**
-
-It was good.
-
-It was theirs.
-
-That did not make it safe.
+deserved a system. Then they went to the roof.
 
 
 ---
@@ -4337,9 +4315,9 @@ being proud of the doors they did not lock.
 Mila had not come home.
 
 That was allowed. She was not late enough for concern. The house could have shown
-where she was, if Samira asked through the household channel. Roof, friend, tram,
-detour, argument, avoidance, ordinary afternoon. The knowledge was there, arranged
-politely behind consent and expectation.
+where she was, if Samira asked through the household channel. Friend, tram,
+detour, roof, argument, avoidance, ordinary afternoon. The knowledge was there,
+arranged politely behind consent and expectation.
 
 Samira did not ask.
 
@@ -4495,6 +4473,8 @@ Bound with a clip.
 
 Annotated in blue stylus.
 
+The top sheet held the marks without trying to read them back.
+
 "You made it physical," Moth said.
 
 Maud looked up. She was wearing a green coat too warm for the room and earrings in
@@ -4531,7 +4511,7 @@ Moth looked at her.
 
 Moth did not leave.
 
-Maud turned a page.
+Maud turned the top sheet.
 
 She had known Moth before the name, before the archive rooms, before the discipline
 of narrow claims had become a whole personality with professional indemnity. She
@@ -4648,14 +4628,18 @@ Maud waited.
 
 Waiting was not a passive skill in her. It had muscle.
 
-"There is a man in Rotterdam," Moth said.
+"There is a protected challenge handle in Rotterdam," Moth said.
 
-"There are several."
+"That is a disgusting sentence."
 
-"A prior challenger. He contested a crisis-control rule before Amsterdam. He
-withdrew after clarification and preserved private dissent through a family
-structure. The official route now protects him from becoming accessible to people
-like me."
+"Yes."
+
+"Say it less like the system."
+
+"A person challenged a crisis-control rule before Amsterdam. The name is sealed.
+The handle points to Rotterdam, a dissolved care institution and a private dissent
+preserved through family authority. The official route now protects that person
+from becoming accessible to people like me."
 
 "People under review."
 
@@ -4699,10 +4683,10 @@ Maud opened the packet again.
 
 "A human route."
 
-"To the Rotterdam man."
+"To the person behind the handle."
 
-"To someone who can ask him whether he will speak before the review learns to make
-his refusal automatic."
+"To someone who can carry a request inward without turning the request into a
+case."
 
 "You assume I have one."
 
@@ -4733,7 +4717,7 @@ Moth noticed the small victory and distrusted it.
 
 "Yes."
 
-"Him?"
+"Them?"
 
 "I am trying not to."
 
@@ -4783,6 +4767,22 @@ cracked at one corner. A sticker on the back read **ASK ME BADLY**.
 
 Moth said nothing.
 
+Maud held out her hand.
+
+"Handle."
+
+Moth turned the packet toward her and covered the rest of the sheet with her palm.
+Jurisdiction. Date. Rule family. The dissolved care institution. The preservation
+marker. No name.
+
+Maud read it once.
+
+"That is not a person."
+
+"No."
+
+"Good. Then I cannot accidentally spend one."
+
 Maud called.
 
 She did not put the call through the table.
@@ -4802,12 +4802,15 @@ door.
 
 Maud listened.
 
-"I know. I know you said no more systems people. This is not for him yet."
+"I know. I know you said no more systems people. I don't have a name."
 
 She glanced at Moth.
 
-"No, it is about systems people. I am making a distinction because I love language
-and wish to be punished."
+"No, that is why I am calling. If I had the person, I would already have done the
+wrong thing."
+
+Maud read the handle from the exposed strip of the packet. Jurisdiction first.
+Date. Rule family. Havenlicht successor preservation. Nothing else.
 
 The person on the other end said something long enough for Maud's expression to
 change.
@@ -4819,8 +4822,8 @@ Silence.
 The cafe door opened. Rain entered on three coats and one stroller wheel. The
 floor adjusted texture under the wet track and did not announce it.
 
-"No, don't route it. Don't send me the name. Ask her to call the bad phone if she
-wants to say no herself."
+"No, don't route it. Don't send me the name. Carry it inward. If their side wants
+to refuse aloud, they can call this phone."
 
 The answer was short.
 
@@ -4840,8 +4843,8 @@ This cost more than asking.
 
 "For what?"
 
-"For a person to decide whether she would rather be inconvenienced by me than
-protected by everyone else."
+"For someone on that side to decide whether being inconvenienced by me is worse
+than being protected by everyone else."
 
 "How long?"
 
@@ -4876,7 +4879,7 @@ though the tile had not asked to become writable.
 
 "It did not."
 
-"You are jealous because you don't."
+"You are jealous because you don't understand me emotionally either."
 
 At 15:21, the ugly phone rang.
 
@@ -4887,7 +4890,7 @@ Maud answered without saying her name.
 
 She listened.
 
-"No names," she said. "No documents. No packet. If he says no, I will not ask
+"No names," she said. "No documents. No packet. If they say no, I will not ask
 twice."
 
 Silence.
@@ -4903,9 +4906,11 @@ She had known Maud would say it.
 She had not known how it would feel to be correctly represented by a friend in a
 sentence she would never have chosen.
 
-"No," Maud said. "I am not asking him to enter a record. I am asking whether he
-will drink coffee with two women who already know he was right about at least one
-thing and wrong about trusting clarification."
+"No," Maud said. "I am not asking anyone to enter a record. I am asking whether
+the protected person, or whoever protects them, will drink coffee with the reviewer
+and, if she chooses, the woman with authorization. They already know the old
+objection was right about at least one thing and wrong about trusting
+clarification."
 
 Moth looked up.
 
@@ -4931,21 +4936,22 @@ Maud took the blue stylus and wrote a time on the review packet.
 
 **16:10**
 
-Under it, a name Moth did not recognize.
-
-Not the challenger. A niece, perhaps. A daughter. A gatekeeper with skin.
-
 Under that:
 
-**Rotterdam. Cafe behind the old library. Back room. No room record. No open
-table. Bring the woman if she chooses. Do not bring Vos.**
+**Rotterdam. Cafe behind the old library. Front room. Buy something. No packet on
+the table. No subject names in the room. If someone chooses to come, she will. If
+nobody comes by 16:25, leave. Bring the woman if she chooses. No one else.**
 
 Moth read it twice.
 
 "He'll see us today?"
 
-"His niece will see whether he will see you. That is what yes means when a person
-has already survived being protected."
+"No."
+
+"Then what did you get?"
+
+"A chance to ask a person whether another person may be asked. That is what yes
+means when people have already survived being protected."
 
 "Today."
 
@@ -4983,9 +4989,9 @@ Maud noticed and did not make it worse by saying so.
 
 Moth opened a message to Samira.
 
-**A route exists. Rotterdam. 16:10 today. No Tariq name disclosed. No reconstruction
-material disclosed. The contact requests that Pieter not attend. You may choose
-whether to come or whether your authorization travels without you.**
+**A chance exists. Rotterdam. 16:10 today. No Tariq name disclosed. No
+reconstruction material disclosed. The contact requests no one else. You may
+choose whether to come or whether your authorization travels without you.**
 
 She hesitated.
 
@@ -5017,10 +5023,6 @@ shifted again.
 applied.**
 
 Maud crossed it out with the blue pen.
-
-The receipt did not change.
-
-That helped anyway.
 
 
 ---
@@ -5060,7 +5062,7 @@ At the station, Moth was already there with Maud.
 
 Maud looked exactly like the kind of woman who would be arrested for helping and
 then spend the interview correcting the minutes. Her green coat was damp at the
-hem. The review packet was under one arm. The ugly phone was in her hand.
+hem. The review packet was under one arm. A thick old phone was in her hand.
 
 Moth looked worse.
 
@@ -5131,34 +5133,11 @@ Maud deleted it from her own display.
 
 Samira almost liked her.
 
-That was inconvenient.
-
 Moth sent a short message without looking at Samira.
 
-**Arriving 15:52. No added disclosures. Pieter has not been told location.**
+**Arriving 15:52. No added disclosures. No one else has the location.**
 
 Samira read it and did not answer.
-
-At 15:54 Pieter messaged her directly.
-
-**I know enough to know you are moving toward something I should not enter. If you
-need a boundary from me, name it.**
-
-That was annoyingly good.
-
-Samira closed the message.
-
-Then opened it again.
-
-**Stay out. Do not infer through me.**
-
-His answer came after a delay long enough to have been chosen.
-
-**Understood.**
-
-The word did not ask to be forgiven.
-
-That helped.
 
 The cafe behind the old library had changed its name three times and kept the same
 tables because some owners understood inheritance better than governments did. The
@@ -5167,26 +5146,11 @@ finished sentences. Coats dried on hooks that knew whose shoulders they had left
 Two students argued with a wall summary about whether their argument had become
 productive.
 
-The back room was different.
+They bought coffee because the instruction had said buy something, and because
+standing in a cafe without ordering had become a more conspicuous form of hiding
+than sitting down.
 
-No open table.
-
-No ambient record.
-
-No responsive surface except the emergency strip above the door.
-
-Four ordinary chairs.
-
-One side of the table left open.
-
-A table with a ring burned into the wood by some older cup that had escaped
-governance.
-
-Maud said, "I love it."
-
-Moth said, "Of course you do."
-
-The young woman waiting in the room did not smile.
+At 16:11, the young woman at the side table closed her notebook.
 
 She was maybe thirty, maybe younger, with cropped black hair, a grey sweater and
 the contained exhaustion of someone who had become competent earlier than anyone
@@ -5209,23 +5173,23 @@ No surname. Good.
 
 Lena looked at Maud.
 
-"You said no room record."
+"You were told no packet."
 
-"There is none," Maud said.
+"There is none on the table," Maud said.
 
-"You said no open table."
+"You were told no subject names."
 
-Maud tapped the damaged wood. "Tragically unambitious."
+"None spoken."
 
-"You said no Vos."
+"You were told no one else."
 
-"No Vos."
+"No one else."
 
-Lena looked at Samira this time. "He is asking."
+Lena looked at Samira this time. "You came as yourself."
 
-"He is not here."
+"I came with my authorization."
 
-"That is not the same thing."
+"That is not always the same thing."
 
 "No."
 
@@ -5265,14 +5229,48 @@ Moth stilled.
 
 "I expect convenience."
 
-The door opened before Moth could answer.
+"No packet," Lena said.
+
+Moth slid the packet to Maud.
+
+"No table assistance."
+
+Samira put her authorization pad into her bag.
+
+"No open room."
+
+Maud looked pleased.
+
+Lena did not.
+
+She stood.
+
+The back room was different.
+
+No open table.
+
+No ambient record.
+
+No responsive surface except the emergency strip above the door.
+
+Four ordinary chairs.
+
+One side of the table left open.
+
+A table with a ring burned into the wood by some older cup that had escaped
+governance.
+
+Maud said, "I love it."
+
+Moth said, "Of course you do."
+
+The far door opened before Lena could tell them to sit.
 
 The man who entered was smaller than Samira had expected. She did not know what
 expectation had built for her. A heroic dissenter, perhaps, tall enough to have
-made an old rule afraid. Dries van Houten was thin, carefully dressed and leaning
-on a cane he used as if it had offended him by being necessary. One side of his
-mouth moved less than the other. His left hand trembled until he placed it flat on
-the table.
+made an old rule afraid. He was thin, carefully dressed and leaning on a cane he
+used as if it had offended him by being necessary. One side of his mouth moved
+less than the other. His left hand trembled until he placed it flat on the table.
 
 He looked first at the empty place where an open table should have been.
 
@@ -5289,13 +5287,19 @@ He sat.
 Lena moved the chair behind him before he reached for it. He noticed and let her
 do it, which looked like a long argument paused rather than settled.
 
-Moth said, "Dries van Houten?"
+Moth said, "What should I call you?"
 
 "Not for your record."
 
-"No."
+"Then not for my record."
 
-"Then yes."
+"Dries," Lena said.
+
+He gave her a tired look.
+
+"For the room," she said.
+
+"For the room," he agreed. "Dries."
 
 His voice was rough and precise. Each sentence seemed to cost more than sound
 should.
@@ -5356,7 +5360,7 @@ available."
 Dries nodded.
 
 "Available. Present. Reachable. They were all the same family. Beautiful words.
-Nobody had to decide to abandon anyone. The grammar did it."
+Nobody had to decide to abandon anyone. The grammar did it," he said.
 
 Samira felt the phrase enter her and find a place that had already been prepared.
 
@@ -5382,7 +5386,7 @@ Dries looked at Samira instead.
 
 "Yes."
 
-"Does it ask before spending you?"
+"Does it ask before it counts you?"
 
 Samira did not answer quickly enough.
 
@@ -5835,11 +5839,11 @@ house before Samira understood its route.
 
 Then she looked at Moth.
 
-"Tell Pieter one thing."
+"One thing can leave this room."
 
 Moth waited.
 
-"Tell him the person who signed is alive."
+"The person who signed is alive."
 
 "Nothing else?"
 
@@ -5926,8 +5930,8 @@ Samira could not tell which. The difference had become political.
 
 She listened.
 
-"No. Not a slot. Not a referral. A person. Tell her Dries says her tea manners are
-still suspicious."
+"No. Not a slot. Not a referral. A person. Tell her Dries says she was polite
+about the tea at his flat."
 
 Another pause.
 
@@ -6076,7 +6080,7 @@ She was in her fifties, perhaps. Hair pinned badly. Coat too formal for the
 loading dock. No visible assistant, which in this building looked like either
 humility or a trap.
 
-"Who brought Dries into this?" she asked.
+"What did you make Dries give you?" she asked.
 
 Moth said nothing.
 
@@ -6123,7 +6127,7 @@ crisis.
 
 Sanne looked down at the cup.
 
-"Dries still makes terrible tea."
+"I remember the tea."
 
 "He said you had manners about it."
 
@@ -6134,8 +6138,6 @@ Sanne looked down at the cup.
 "No," Sanne said. "He was already old in all the places that mattered."
 
 That made Samira like her.
-
-It was not helpful.
 
 Moth said, "Your clarification is being used in Amsterdam Patch preparation."
 
@@ -6295,7 +6297,7 @@ may delay action while people die waiting for someone to say yes."
 
 Samira's anger arrived clean and immediate.
 
-"Do not spend other people on him."
+"Do not use other people to protect him."
 
 Sanne accepted that.
 
@@ -6532,39 +6534,63 @@ Maud whispered, "There goes the nuance."
 
 Moth was already writing on a disposable tab.
 
-Not the package. A blank settlement slip.
-
 The blue stylus moved quickly.
 
 **Emergency continuity relay. Tomorrow 09:00. Certification question hidden as
 implementation. Public answer: preserved dissent is not agreement.**
 
-She split the slip in half and gave one piece to Samira.
+She split the access token and placed one half on Samira's pad.
 
 "For Pieter?" Samira asked.
 
 "No."
 
-Moth folded the other half.
+Moth kept the other half.
 
 "For whoever asks badly next."
 
-At the front of the room, the next question appeared.
+On the train back, Samira opened Pieter's unanswered thread.
 
-It was very good.
+She had kept him out. That had been necessary.
 
-It asked about confidence, stability, false diversions and family support. It did
-not ask who would get to certify the human state everyone else would route
-through.
+Now the shape was larger than the room she had protected.
 
-The system had learned.
+**The woman who signed the clarification is alive. The relay moved when we asked
+about her. Is that enough to mean something?**
 
-So had they.
+Pieter answered after twelve minutes.
+
+**Yes.**
+
+Then, a minute later:
+
+**It may also mean someone else saw the relay move.**
+
+Samira read that twice.
+
+**Maud's place. Tonight. No reconstruction. No inference through me.**
+
+His answer came quickly.
+
+**Understood.**
 
 
 ---
 
 # Maud's Table
+
+"You invited a national monument to my flat," Maud said.
+
+"I did," Samira said.
+
+"Without asking me."
+
+"Yes."
+
+Maud shifted one shopping bag higher on her hip and considered the stairwell, the
+rain on Samira's coat and the current collapse of everyone's manners.
+
+"Good," she said. "Terrible manners. Correct instinct."
 
 Maud lived above a dentist who had replaced the waiting room aquarium with a wall
 that displayed calm water and then spent three years arguing with patients who
@@ -6742,10 +6768,9 @@ Samira did greet him, eventually.
 There were names that used to contain a whole room and now had to be carried in by
 hand.
 
-He looked at the table. The settlement slip half lay beside Samira's hand. Moth's
-half was weighted under the tin of coloured pencils. The public consultation
-transcript had arrived as an ugly static export from a municipal kiosk because
-Maud refused to let a live surface into the room.
+He looked at the table. The public consultation transcript had arrived as an ugly
+static export from a municipal kiosk because Maud refused to let a live surface
+into the room.
 
 Pieter did not reach for anything.
 
@@ -6828,8 +6853,6 @@ him it was too late. He accepted this.
 He did not ask what Dries had said in Rotterdam.
 
 Once, Samira watched him almost ask.
-
-His eyes moved to the folded slip, then to Moth's hand, then away.
 
 "What?" she said.
 
