@@ -77,6 +77,14 @@ live partly outside Recall because Recall made their damage too portable. Use
 them to show the cost, friction and limited freedom of off-grid life in 2048, not
 as a romantic privacy mascot or a route that hands the protagonists Lommerwoud.
 
+Preferred route: the ex-insider may come through Anouk's personal/social history
+after her first contact with Moth. Anouk knows of them: someone adults stopped
+naming, a guest who disappeared, a former colleague made "difficult," "unwell" or
+"bad with context." She may know the name, but should not put it through relay or
+ordinary professional channels because that would link Anouk, Marc, Elias and the
+old social circle before anyone has consented to that linkage. This should become
+a trust test after Moth/Pieter show restraint, not a mysterious clue drop.
+
 The long duration of JASON is essential. Its age should bring in evidence that is
 not only digital or online and cannot be contained by Recall alone: buildings,
 guest walls, old rosters, plaques, hotel records, foundation programs,

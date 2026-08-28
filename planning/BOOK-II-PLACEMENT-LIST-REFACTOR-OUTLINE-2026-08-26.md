@@ -471,8 +471,30 @@ pre-answered the ethical problem.
 This is an option, not a required clue step.
 
 Use the ex-insider only if the book needs more scope, damage and change of
-scenery before Anouk enters. They are not a clue dispenser. They do not hand over
-the list, name Lommerwoud, provide an archive key or explain JASON.
+scenery. They are not a clue dispenser. They do not hand over the list, name
+Lommerwoud, provide an archive key or explain JASON.
+
+Preferred route:
+
+The ex-insider may come through Anouk's personal/social history after her first
+contact with Moth. Anouk knows of them rather than knowing them cleanly: a person
+adults stopped naming, an invitation that disappeared, a former guest or colleague
+reduced to "difficult," "unwell," "too exact," "bad with context" or otherwise
+unreliable. This makes the ex-insider character-earned rather than plot-assigned.
+
+Anouk should not be mysterious about the name for theatrical reasons. She may know
+the name and be willing to say it in a room. But she should not name them through
+relay or ordinary professional channels, because that would attach Anouk, Marc,
+Elias and the old social circle to the query before anyone has consented to that
+linkage.
+
+This becomes a trust test:
+
+> There is someone I can name, but not here.
+
+She offers the absent name only after Moth/Pieter demonstrate restraint and after
+she understands that correction alone will not stop the wrong answer from
+travelling.
 
 They may also show life partly outside Recall. This should not be romanticized as
 wisdom, purity or simple privacy. The ex-insider lives partly off-grid because

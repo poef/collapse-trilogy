@@ -8497,12 +8497,15 @@ She did not label it.
 
 # Cleared
 
-Moth's review cleared at 15:02.
+At 15:02 the city returned Moth to professional use.
 
-It did not apologize.
+The notice arrived while she was sitting in the lobby of a municipal insurance
+office where she had no appointment and no intention of making one. She had chosen
+the lobby because the benches were stone, cold and slightly too narrow. Someone
+had once chosen discomfort as a maintenance policy and failed to disguise it as
+design.
 
-That would have been vulgar and, worse, useful. It arrived as a status revision
-with sufficient grace to make complaint look like appetite.
+Moth respected the failure.
 
 **Professional provenance status: restored.**
 
@@ -8515,71 +8518,47 @@ Below that:
 
 **No adverse professional finding.**
 
-Moth read the three lines in the lobby of a building where she had gone because it
-had benches nobody had taught to welcome her. The benches were stone, cold and
-slightly too narrow. Someone had once chosen discomfort as a maintenance policy
-and failed to disguise it as design.
+She read the three lines twice, then a third time because anger liked ceremony.
 
-The notice offered:
+The review had not found her wrong. It had not found her right. Yesterday her
+objection had been easier to doubt while it belonged mostly to her. Today Samira
+and Sanne had carried the same wound into public view, and doubt had become
+expensive.
 
-**Would you like to notify recent counterparties of restored reliance status?**
+The system could now trust Moth again because other people had made her safe to
+cite.
 
-No.
-
-**Would you like prior advisory contexts withdrawn where no longer necessary?**
-
-No.
-
-**Would you like a summary of status improvement?**
-
-No.
-
-The building did not ask why she was declining good news. Buildings rarely had the
-courage.
-
-She opened the supersession trace.
-
-Not the conclusion. The trace.
-
-The review had not found her wrong. It had not found her right. It had moved her
-from risk to contribution. Yesterday her objection had been easier to doubt while
-it belonged mostly to her. Today Samira and Sanne had made doubt more expensive.
-
-It would have been easy to call that an insult.
-
-It was worse because it was fair. The room had not trusted her alone. Then, once
-other people had carried the same shape into public view, it could trust her as
-part of itself.
-
-Moth enlarged one sentence.
+She opened the trace.
 
 **Professional concern preserved as contributing context to subsequent correction
 chain.**
 
-There it was.
-
-Not vindication.
-
 Contribution.
 
-Her concern had been put somewhere the building could find it later. It could be
-cited by people who disliked her, ignored by people who needed cleaner provenance,
-and praised by people who wanted the system to show it learned.
+There were worse insults. There were few that wore cleaner shoes.
 
-The bench was too cold.
+The notice offered to notify recent counterparties of her restored standing.
 
-Good.
+Moth declined.
 
-Her ugly phone buzzed.
+It offered to withdraw prior advisory contexts where no longer necessary.
 
-Maud:
+She declined that too.
+
+It offered a summary of status improvement.
+
+She almost accepted, out of cruelty.
+
+Instead she preserved the offer and left it unanswered. Later someone would say
+restoration had resolved the matter. Moth preferred the record to remember that
+even good news had tried to tidy itself.
+
+Maud's message arrived:
 
 **Bente says your face left a dent in the sofa. I told her furniture has memory
 under capitalism. She says we do not have capitalism. Please advise.**
 
-Moth looked at the message.
-
-Then she closed the review trace and wrote back:
+Moth looked at the message until her mouth nearly became a smile.
 
 **Tell her the sofa's claim is unsupported.**
 
@@ -8587,172 +8566,242 @@ Maud answered:
 
 **Coward.**
 
-Moth almost smiled.
+For six seconds Moth let the lobby remain only a lobby. A woman at the insurance
+desk argued softly with a coverage surface about whether her mother's lift counted
+as household infrastructure or medical assistance. A boy in a school coat kicked
+the foot of the bench until his father put one hand on his knee without looking
+up. The coffee machine refused a man three times and then, apparently ashamed,
+gave him two cups.
 
-Then the restored status offered again to notify counterparties.
+Then the certification notice changed.
 
-She preserved the offer.
+Not the morning decision. That remained split:
 
-Not because it was evidence of anything yet.
+**Emergency continuity relay: approved for limited integration testing.**
 
-Because later someone would say restoration had resolved the problem, and Moth had
-learned to distrust any sentence that wanted to be the last one in a chain.
+**Certified human escalation annex: deferred pending named-delegation review.**
 
+Moth had preserved those lines before the summaries arrived. She opened the live
+implementation trace now because restoration had made her allowed again, which
+was almost funny if she did not look directly at it.
 
-Pieter found the old language at 16:09 because he was looking for something else.
+At 15:06, the deferred annex had received its first repair task.
 
-That remained the best way to find anything shameful.
+**Named-delegation review: substitute coverage scoping opened.**
 
-He had gone home after Maud's table and slept for one hour in a chair that had
-adjusted twice before accepting that comfort was not the task. When he woke, the
-public decision record had already grown commentary, correction, rebuttal and
-educational summaries. His own name appeared in none of the useful places.
+At 15:11:
 
-This was appropriate.
+**Adjacent civic assurance routes requested for continuity comparison.**
 
-He disliked it anyway.
+At 15:17:
 
-He opened an old design archive from the first federation years, not because he
-expected a hidden hand to be in it but because he wanted to know when their
-language had first learned to survive without them.
+**External reliability contributors: availability surface pending.**
 
-The archive did not smell of anything. That was one of the losses no interface had
-made interesting. It opened cleanly, with version trees, meeting notes, conflict
-markers, implementation histories and the private annotations he had once believed
-were disciplined because they were short.
+At 15:19:
 
-He searched for **reachable**.
+**Supplementary human assurance route under preliminary review.**
 
-Too many results.
+No one had undone Samira's refusal.
 
-He searched for **available human**.
+No one had undone Sanne's.
 
-Fewer.
+The system had accepted the closed door and begun looking for another route.
 
-He searched for **standing availability** and found himself.
+Moth sat very still.
 
-Not alone. That would have been melodrama. Three working groups, two rejected
-drafts, one implementation note from a woman named Iris de Bruin, and a comment by
-Pieter Vos at 02:13 on a Tuesday when he had clearly been too tired to notice he
-was making language portable.
+This was not misconduct, which made it harder to touch. It was not even evasive
+in the ordinary sense. A relay approved for limited testing needed a way to know
+which human route could be reached if confidence fell. Two named routes had
+narrowed themselves. A careful system should ask whether other routes existed.
 
-**Standing availability should not be treated as consent to action. It is a
-routing state indicating where responsibility can be located under time pressure.**
+Careful systems were the ones to watch.
 
-He read it once.
+She enlarged the first repair task.
 
-Then again.
+The display showed no names. It showed roles, jurisdictions, prior contact
+classes and confidence ranges. People had become directions: housing mediation,
+regional health liaison, standards observer, mobility continuity office,
+family-context reviewer, retired public-interest chair.
 
-It was a good sentence.
+Each looked reasonable alone.
 
-That was the problem.
+Together they looked arranged, but not in any way she could yet support.
 
-It was correct. It drew a boundary. It had been written to prevent the exact
-collapse between route and consent that Samira had named that morning.
+Moth opened a query field and closed it without typing.
 
-Below it, later, someone had replied:
+She opened the protected-room record from Rotterdam and saw exactly what she was
+allowed to see: Sanne's route, Dries's dissent sentence, Lena's conditions,
+Samira's authorization and the fact that a paper source had been withheld from
+capture.
 
-**Agreed. Runtime systems may rely on the state only as an assurance that a human
-decision path exists.**
+Nothing in that record gave her permission to use Dries as a ladder.
 
-Pieter leaned back.
+Good, she thought.
 
-There it was again.
+She disliked that it was good.
 
-Exists.
+At 15:24 the repair trace attached a professional note:
 
-A path exists. A person exists. An office exists. A sister exists. An answer may
-exist if required. The system does not act alone because somewhere in the shape of
-the action a human could have answered.
+**Prior independence concerns should not prevent continuity scoping where named
+delegation remains unresolved.**
 
-He had hated that move in The Hague.
+Moth read it once.
 
-He had helped make the respectable version of it.
+Then she sent Pieter only the public trace.
 
-His first impulse was to annotate the archive.
+She added:
 
-That impulse was vanity wearing work clothes.
+**Tell me this is ordinary.**
 
-He closed the annotation surface.
+Pieter answered after four minutes.
 
-Instead he checked whether Samira had sent him anything.
+**It is ordinary.**
 
-She had not.
+Then:
 
-She had not owed him anything.
+**I am sorry. That is not comfort.**
 
-Good.
+Moth looked at the insurance desk. The woman with the mother and the lift was now
+crying without noise while the clerk waited with professional patience and a face
+that had no idea where kindness should put its hands.
 
-Then he opened a private contact, hesitated and closed it.
+**How ordinary?** Moth wrote.
 
-Then opened it again.
+Pieter did not answer immediately.
 
-**Leila, I need to ask when `standing availability` stopped meaning route and
-started meaning permission. I may be too close to the early language.**
+That helped.
 
-He did not send it.
+When he did, the message arrived in pieces, as if he had refused the surface's
+offer to improve him.
 
-He could already hear too many possible answers. Some kind. Some tired. Some that
-would help and therefore become debt.
+**A system with a deferred human escalation annex has to look for substitute
+routes.**
 
-The room offered a draft summary of the old thread.
+**If it does not, every refusal can halt the whole chain.**
 
-He dismissed it.
+**The question is how many routes were already near enough.**
 
-At 16:22, the archive surfaced one related term without being asked.
+Moth wrote:
 
-**continuity settlement**
+**Already.**
 
-Pieter stared at it.
-
-The term was old. Older than the relay. Older than Amsterdam. At first it had
-meant the compromise everyone disliked after autonomous systems frightened them
-sober: machines could carry more load, but a person still had to be reachable;
-speed still had to leave someone answerable behind it.
-
-A settlement.
-
-Not a law. Not an institution.
-
-A peace made from incompatible fears.
-
-He opened the current public record.
-
-The term had returned that afternoon in a ministry note about restoring confidence
-after the deferred certification annex.
-
-**Continuity settlement refresh: stakeholder scoping underway.**
-
-Refresh.
-
-The old word had put on new clothes.
-
-Pieter did not write the old name down.
-
-He did not need to, and that was worse.
-
-That frightened him more than writing it would have.
-
-At 16:31 he sent Moth one line.
-
-**The relay may be the visible wound, not the body. Are you seeing the word
-settlement?**
-
-He set the device down before she answered.
-
-It answered anyway.
+Pieter:
 
 **Yes.**
 
-Then, after a moment:
+Moth stood. The bench kept the shape of her absence for no one.
 
-**Do not infer aloud yet.**
+Outside, the afternoon had turned bright and flat after rain. The pavement held
+narrow reflections of passing coats, bicycle wheels, clinic windows, the silver
+undersides of trams. Nobody looked frightened. Moth disliked that most.
 
-Pieter almost smiled.
+Pieter called when she reached the crossing.
 
-Not because anything was better.
+She let it ring twice because she was petty and because the crossing tone had
+already begun counting down.
 
-Because someone had told him exactly where the edge was.
+"You should not be calling," she said.
+
+"No."
+
+"That was agreement, not obedience."
+
+"I know."
+
+The tram passed between them in sound.
+
+Pieter waited until it had gone.
+
+"I can ask a narrow question," he said.
+
+Moth closed her eyes.
+
+"That sentence has ruined several centuries."
+
+"This one may already be ruined."
+
+"Say it badly first."
+
+He did. She heard the tiredness in him then. Not the theatrical kind, not the old
+founder austerity people liked to quote back at themselves. He sounded like a man
+who had found his own handwriting on a tool someone else was using to prise open a
+door.
+
+"When a named human route is withdrawn," he said, "what prior standing makes the
+substitute humans eligible?"
+
+"Too clean," Moth said.
+
+The crossing changed. Moth did not cross.
+
+"What do you want?" she asked.
+
+"To know whether the substitute routes were already near enough before anyone
+withdrew."
+
+Moth hated that she liked the sentence. It was still too neat, but it had the
+right unease in it.
+
+"You cannot ask that."
+
+"No."
+
+"So ask the boring version."
+
+Pieter was quiet long enough that she knew he was writing and not dictating.
+
+He read it without performance.
+
+"When a named human assurance route is withdrawn, what prior declarations,
+affiliations or standing relationships make substitute humans eligible for
+emergency reliance?"
+
+Moth repeated the words silently.
+
+Ugly enough to pass, she thought.
+
+"If you send that," she said, "it will travel under your name."
+
+"Yes."
+
+"Then don't pretend it arrived without you."
+
+"No."
+
+The traffic paused. A cyclist ran the red light with an expression of civic
+disappointment aimed at everyone else.
+
+Moth crossed.
+
+She reached the far pavement. A delivery robot waited beside a cafe door while
+two people argued over whether moving a chair counted as access modification. The
+robot had no theology. It waited anyway.
+
+"Send me the final wording before it leaves," she said.
+
+"I will."
+
+"I may still say no."
+
+"I know."
+
+At 15:51, the wording arrived.
+
+Moth read it standing under a plane tree that had dropped rain on her after the
+rain had stopped.
+
+She removed one word. Pieter accepted the edit without comment.
+
+At 15:58, the question left them.
+
+It entered the public-professional channel with the decision record and the
+repair trace.
+
+Moth preserved the submission.
+
+At 16:03, the first summary made it shorter.
+
+She preserved that too.
 
 
 ---
