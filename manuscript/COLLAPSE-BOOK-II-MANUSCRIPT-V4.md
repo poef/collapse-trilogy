@@ -11992,8 +11992,6 @@ Anouk read the third line again.
 
 "Yes."
 
-"Then want it somewhere else."
-
 Moth nodded.
 
 Anouk said, "Could we keep the public headers?"
@@ -12013,32 +12011,21 @@ limbo."
 
 Hester did not turn around.
 
-"I can route the headers to the public room index," she said. "No staff assist.
-No commentary. It will take a few minutes. If you find them there, you found
-them there."
+"I can release the headers back to the public room index," she said. "No staff
+assist. No commentary. If you find them there, you found them there."
 
 "Is that allowed?" Moth asked.
 
-"It is inefficient."
-
-"That is not an answer."
-
-"It is the one I am keeping."
+"It is annoying. Please let that be enough."
 
 Hester cleared their desk session. The old room vanished. The current map
 returned. Benches, pump, roof garden, unwanted stairwell.
 
-"Public room index is on the wall behind you," she said. "Search by destroyed
-identifier, not current address. The index is badly designed. Everyone has told
-us. Nobody has funded the repair because dead rooms do not vote."
+"Wall index," she said. "Destroyed identifier, not current address."
 
 "Thank you," Anouk said.
 
-"Do not make that large."
-
-"I meant it small."
-
-"Good."
+Hester had already turned to the planter owner.
 
 They moved away from the desk.
 
@@ -12055,39 +12042,13 @@ The four external notice headers appeared without the advisory.
 
 Moth captured them from the wall index.
 
-Anouk waited for the room to object. It did not.
-
-That should have felt like victory.
-
-It felt like having persuaded a tired woman to leave a door unlatched.
-
 Outside, the old north wing line crossed the pavement in bronze. The maintenance
 cart had moved. Someone had left a small smear of mud on the strip, shoe-shaped
 and ordinary.
 
 Moth sent Pieter the public headers.
 
-Anouk stopped her before she sent anything else.
-
-"Not the advisory."
-
-"No."
-
-"Not Hester."
-
-"No."
-
-"Not what she said."
-
-Moth looked at her. "You think I need more?"
-
-"I think everyone wants more than they should carry."
-
-"That sounded inherited."
-
-"Probably."
-
-Moth sent only the headers.
+Not the advisory. Not Hester.
 
 Pieter's answer came after thirty seconds. Long enough for both of them to notice
 and pretend not to.
@@ -12101,21 +12062,9 @@ Then:
 
 Anouk disliked the phrase immediately.
 
-"He named it," she said.
-
-"Yes."
-
-"That makes it easier to think with and easier to misuse."
-
-Moth put the contact away.
-
-"Then we use it badly for a while."
-
-Anouk looked at the bronze line.
+She looked at the bronze line.
 
 "I may need to attach a correction."
-
-Moth did not ask to what. That was wise. Or tired.
 
 "Why?"
 
