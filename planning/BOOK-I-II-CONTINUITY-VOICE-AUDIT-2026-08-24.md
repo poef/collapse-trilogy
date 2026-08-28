@@ -136,3 +136,10 @@ move the idea into action.
 
 Recall may make people sound more exact. It should not make them interchangeable.
 
+Avoid the recurrent compressed phrasing pattern in which a line declares that
+something "used to be smaller", is "a smaller fact", "a smaller answer" or a
+nearby smaller/larger abstraction unless the speaker has explicitly earned that
+kind of thought. Without active Recall context or a character-specific habit, it
+reads like authorial fog and makes different characters sound as if they share the
+same private grammar.
+

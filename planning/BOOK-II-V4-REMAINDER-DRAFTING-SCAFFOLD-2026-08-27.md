@@ -16,6 +16,39 @@ Purpose:
 - avoid a long clue staircase;
 - keep Samira/Tariq emotionally sovereign while the conspiracy plot widens.
 
+## Agency Rule
+
+The title must be enacted by the cast. Characters should not join the
+investigation because the plot needs their access, knowledge or function. They
+join because the investigation has touched something they already care about,
+fear, owe, resent, protect or refuse. Their participation should remain partial:
+no one owns the whole investigation, no one controls its meaning, and no one
+becomes merely a node in Moth's or Pieter's design.
+
+This creates a second emergent agency inside Book II: the investigation itself.
+It is assembled from bounded choices, refusals, permissions, mistakes and
+private motives. That form should rhyme with the title without becoming a stated
+thesis.
+
+Current agency tests:
+
+- Moth enters because public provenance and professional warning have been made
+  suspect.
+- Samira enters because Tariq is being used before he can remain a person.
+- Sanne enters because her answer is being treated as available before she gives
+  it.
+- Pieter enters because Moth asks him through a bounded route and because his own
+  architecture is being implicated.
+- Anouk enters because Marc is becoming the wrong clean answer and her inherited
+  world is being simplified around her.
+- Ruben enters because Marc and the fire touch his old failure, not because the
+  plot needs a clue dispenser.
+- Maud matters because she can refuse becoming infrastructure while still
+  helping.
+
+Before drafting each new chapter, ask whose agency causes the chapter to happen.
+If the answer is only "the outline needs them", do not write it yet.
+
 28 August refinement:
 
 The list chase should grow from the Samira/Sanne meeting itself, not from Dries
@@ -36,6 +69,29 @@ constraint and living precedent: he shows how an objection can be protected,
 softened and made unusable, and he gives Sanne as a route. Do not restore the
 discarded "second page" / list-adjacent remnant unless a later chapter genuinely
 needs it and earns it on the page.
+
+28 August late refinement: Ruben / `Bad With Context` must move later than the
+first Anouk contact. Anouk's first recognition is not sabotage, murder or a full
+placement network; it is that Marc is being made into a clean wrong answer. Let
+her discover intent slowly. The sequence should be:
+
+1. Moth/Pieter see the repair gap filling and let a careful provenance question
+   enter the world.
+2. Anouk sees the wrong answer touch Marc and contacts Moth to prevent a false
+   simplification.
+3. Anouk asks Elias family questions. Elias does not explain the conspiracy; his
+   evasions, cautions and personal knowledge reveal that some nearness was
+   intentional.
+4. The secrecy pressure must be felt before the hard-pressure chapter: contact
+   withdrawn, recusal or conflict notes attached, source context softened, a
+   colleague or ordinary case touched.
+5. Only then should Ruben become necessary as someone records cannot cleanly
+   supply: a damaged memory from Anouk's social/family history.
+
+Ruben must not defend nuance as an essay. When used, he gives lived damage, a
+fire, an objection and direction. He should not interpret the whole placement
+method for the reader. The fire belongs to a faction or route within the old
+preparation world, not to JASON as a single moral actor.
 
 ## JASON Handling Rules
 

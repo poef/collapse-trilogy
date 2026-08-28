@@ -33,6 +33,18 @@ Do not revise `The Protected Man` to make Dries provide the list thread. Dries
 remains a humane local witness and route to Sanne; his function is moral pressure,
 not clue delivery.
 
+28 August late supersession:
+
+Do not move directly from Anouk seeing Marc to Ruben/fire/sabotage. `Bad With
+Context` is strong quarry, but it sits too far ahead of the reader unless the book
+first establishes that Anouk can recognize intent behind the wrong answer and that
+secrecy pressure already exists. Required slower route: gap repair -> bounded
+Moth/Pieter provenance question -> Marc as wrong simplification -> Anouk asks
+Elias family questions and discovers intentional nearness -> soft containment /
+correction around Anouk -> only then Ruben/fire as evidence that one faction used
+harder pressure. The fire belongs to a faction or route inside the old network,
+not to JASON as a whole.
+
 Core premise:
 
 > Amsterdam opens one thread. The thread leads to proof that JASON's deeper
@@ -103,6 +115,16 @@ allowed, but it should usually look like hygiene rather than villainy: someone
 becomes contextually unreliable, protected, retired, source-conflicted, already
 disclosed, not representative or safely summarized.
 
+JASON can also kill, but the violence should remain institutional rather than
+cinematic. Use the Rainbow Warrior precedent as the ethical shape: covert action
+authorized by professionals for a supposedly limited containment or sabotage
+purpose, with a death treated afterward as unintended, regrettable or
+operationally excessive rather than as the direct moral consequence of choosing
+the action. The book should not soften this into innocent accident. Nor should it
+turn JASON into a murder cult. The horror is the banal distinction powerful
+institutions preserve between "we did not intend the death" and "we chose the
+operation that made the death likely enough."
+
 Anouk is the bridge inside, but not proof that JASON has a soul. She shows how
 decent people can be formed inside a corrupt inheritance and initially try to
 preserve it from false simplification. Elias, Marc, innocent listed people and
@@ -166,11 +188,15 @@ Examples:
 - Lommerwoud helps; later the helpful staff statement is no longer independently
   usable.
 - Anouk recognizes a family name; later her recognition is framed as motive.
+- The ex-insider points toward a fire where someone died; later the death is
+  reclassified through sabotage language, insurance caution, operational excess,
+  mental-health context or emergency-response uncertainty until the killing
+  becomes hard to say without sounding irresponsible.
 
 The danger ratchet:
 
 > cleaning -> reliability damage -> witness isolation -> career death warning ->
-> custody route closes -> active containment -> live certification ->
+> custody route closes -> active containment -> institutional violence / fire ->
 > public collateral -> Elias's burden dump.
 
 ## Why The Group Can Survive
@@ -495,6 +521,15 @@ This becomes a trust test:
 She offers the absent name only after Moth/Pieter demonstrate restraint and after
 she understands that correction alone will not stop the wrong answer from
 travelling.
+
+If used, the ex-insider can point them toward the fire: a past containment or
+sabotage operation where someone died. This should not be presented as a
+glamorous assassination or as a clean murder order. It should feel like the way
+institutions actually kill: an authorized intervention, a narrow objective, a
+risk accepted by people who later preserve the difference between intention and
+foreseeable consequence. The fire gives the danger ratchet body and proves that
+JASON's secrecy has crossed from reputational/procedural harm into lethal
+institutional action.
 
 They may also show life partly outside Recall. This should not be romanticized as
 wisdom, purity or simple privacy. The ex-insider lives partly off-grid because

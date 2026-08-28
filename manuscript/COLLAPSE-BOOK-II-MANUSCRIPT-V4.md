@@ -8803,6 +8803,51 @@ At 16:03, the first summary made it shorter.
 
 She preserved that too.
 
+At 16:11, the supplementary route opened into candidates.
+
+The view kept its manners. No private histories. No protected names. Only enough
+public shape to tell a relay office why a person might be relied upon if nearer
+people declined to become the answer.
+
+A retired emergency liaison in Groningen.
+
+A school-continuity reviewer outside Almere.
+
+A former standards observer attached to a care federation in Lille.
+
+None of them belonged to Amsterdam.
+
+All of them could be made near enough.
+
+Moth sent Pieter the public slice.
+
+**Old?**
+
+His answer took seven minutes.
+
+**Old enough to worry me. Not old enough to prove intent.**
+
+Then:
+
+**The school reviewer. Too early for the later role.**
+
+Moth enlarged the public note. The woman had served on two local parental-access
+boards, a youth transport review and a municipal emergency-learning project
+before the certification standards existed.
+
+That could be career shape.
+
+Moth could hear the objection before anyone made it.
+
+At 16:22, Moth's restored status acquired a new line, not hostile enough to
+object to:
+
+**Observer participation may affect downstream interpretation.**
+
+She preserved that too.
+
+By morning, the question had reached Utrecht.
+
 
 ---
 
@@ -9171,7 +9216,7 @@ There was no second message. That was worse than a second message.
 
 Anouk opened the public provenance contact attached to the contested note.
 
-The ugly number answered after one pulse.
+The contact answered after one pulse.
 
 "This is a bad time," Moth said.
 
@@ -9203,8 +9248,8 @@ Anouk almost answered, Nothing.
 
 That would protect no one.
 
-"Arrival order," she said. "The guidance. The note. The contact request. And the
-fact that I knew him before any of this had language."
+"What came before what," she said. "The guidance. The note. The contact request.
+And the fact that I knew him before any of this had language."
 
 "Can you preserve that?"
 
@@ -9220,15 +9265,15 @@ Anouk closed her eyes.
 
 "If I give you more names, you will arrange them."
 
-"If you give me more names, I will try to preserve the order they arrive in."
+"Probably."
 
-"That is not the same as not using them."
+"That was too honest."
 
-"No."
+"No. It was nearly honest enough."
 
-"I need that answer to stay no."
+"I do not want my childhood turned into your map."
 
-"It will."
+"Then do not give me a childhood."
 
 Anouk turned from the window.
 
@@ -9586,10 +9631,6 @@ Moth did not move.
 
 "Because of the route this sits in."
 
-"That is supposed to help?"
-
-"That is the more accurate harm."
-
 Moth accepted the warning.
 
 The table preserved the public state. The old name did not return. The static
@@ -9609,15 +9650,9 @@ record corrected itself before the name was publicly accused."
 
 Anouk looked at the version history.
 
-"Marc requested personal contact after I saw him."
+"Marc requested personal contact after I saw him," Anouk said.
 
-"I know."
-
-"You don't."
-
-"Your eyes moved when it happened."
-
-"That is not evidence."
+"That matters."
 
 "It is arrival order."
 
@@ -9744,10 +9779,8 @@ Moth looked toward the public toilets. A maintenance worker had arrived and was
 placing a temporary arrow over the permanent arrow. The temporary arrow pointed in
 a slightly different direction.
 
-"We preserve arrival order," she said. "Not the clean order. Not the order the
-record wants. First: coffee. Pastries. Care home. Missed calls. Phrase. Marc
-visible. Marc removed. Marc request. Willem. Wool. Airports. Then the question of
-whether childhood was placed near future trust."
+"Then we do not start with Willem," she said. "We start with the office morning.
+The boring chain. Marc visible. Marc removed. Marc asking."
 
 "That cannot go into a public shell."
 
@@ -9788,7 +9821,7 @@ Anouk closed her eyes.
 
 "That may be worse."
 
-Moth's ugly number received a second message then. She read it without changing
+Moth received a second message then. She read it without changing
 her face.
 
 "What?"
@@ -9825,7 +9858,7 @@ The mobility office above them announced a lift arrival. Footsteps crossed the
 ceiling, many people walking toward many different counters where their problems
 had already been mostly understood.
 
-Moth closed the message and put the ugly phone away.
+Moth closed the message.
 
 "Now it has started," Anouk said.
 
@@ -9952,11 +9985,13 @@ choose another day. I have burned onions."
 
 He leaned against Maud's counter.
 
-"I need to ask a procedural question without using my name as pressure."
+"I need a procedural question answered."
 
-"You have already failed."
+"You want me to forget who is asking it."
 
 "Yes."
+
+"You have already failed."
 
 A metal lid struck something on her side of the call. She said a word in Danish
 that the channel did not translate. Either the channel respected her or feared her.
@@ -10022,9 +10057,9 @@ There it was.
 
 "Possibly you."
 
-"I am trying to keep that bounded."
+"Not first."
 
-"Trying does not bound much."
+"Very generous of history to wait its turn."
 
 He accepted that because it was true.
 
@@ -10633,7 +10668,7 @@ Maud's flat was still asleep around her. Pipes. A refrigerator. Someone above
 walking carefully enough to prove they knew someone below existed. The ordinary
 decencies of stacked lives.
 
-On the desk, her ugly phone showed one preserved notice.
+On the desk, one preserved notice waited.
 
 **Pre-existing-material note filed.**
 
@@ -10685,7 +10720,7 @@ understood how a small permission could carry a large decision.
 
 It said one door no longer closed all the way.
 
-Moth put the phone face down.
+Moth closed the notice.
 
 The room did not react. That was why she liked small rooms. They had fewer manners
 than civic surfaces and better ethics than kitchens.
@@ -10705,7 +10740,7 @@ already lost the morning to other people's need for chairs.
 "You have to understand that from the outside this sounds like a cult with poor
 snacks."
 
-Moth turned the phone over again but did not show her. "Ruth filed."
+Moth opened the notice again but did not show her. "Ruth filed."
 
 Maud became more awake.
 
@@ -13097,8 +13132,9 @@ Samira stopped with one hand on a crate of pears.
 The stallholder, who had been weighing spinach for a man in a yellow coat,
 noticed her noticing. His face did a small thing before he corrected it.
 
-Recognition had become a weather front. You could see it arrive in people and
-watch them decide whether to stand under cover.
+Recognition had become visible before people meant it to be. You could see it
+arrive in a face and watch the person decide what to do with the rest of
+themselves.
 
 The woman at the distribution post had not seen her. She was still trying to make
 the post understand that her mother could not be counted as the answer to a
