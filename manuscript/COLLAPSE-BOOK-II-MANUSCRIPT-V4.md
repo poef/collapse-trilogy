@@ -11569,3 +11569,565 @@ Anouk stepped aside.
 Moth followed.
 
 Neither of them answered Pieter until they had crossed.
+
+---
+
+# Dead Rooms
+
+They noticed the dates on the third crossing.
+
+Moth had stopped beside a delivery entrance to let a cart come out. Anouk was
+halfway through telling her that Pieter would need to be prevented from becoming
+helpful in six separate directions when Moth lifted one hand.
+
+"The fire was 2041."
+
+"Yes."
+
+"The address stayed open until 2043."
+
+Anouk took the capture back from Moth and read the line again.
+
+**Arnhem temporary custody desk, 2041-2043.**
+
+Below it, precise and untroubled:
+
+**North Wing Archive Logistics Site, Room 2.14.**
+
+The cart driver waited with professional neutrality while they blocked the way.
+He carried three crates of reusable meal trays and one crate of something wrapped
+in silver film that smelled strongly of fennel. His cart asked whether he wished
+to reroute around pedestrian hesitation. He told it no.
+
+"Sorry," Anouk said, and stepped aside.
+
+The cart passed.
+
+Moth did not look up from the capture. "A room cannot keep an address after it
+burns."
+
+"It can."
+
+"Of course it can."
+
+"Do not sound pleased."
+
+"I am not pleased. I am annoyed at reality for being literal."
+
+Anouk read the dates once more, then sent Moth the route before she could ask:
+municipal property custody, old footprint desk, reconstruction liaison. Public
+first. No names. No welfare expansion. No Ruben. No Mira. No Pieter.
+
+Moth looked at the last condition.
+
+"No Pieter?"
+
+"Not until the room has finished being dead."
+
+"That may be the least normal sentence anyone has said to me today."
+
+"You live a narrow life."
+
+The property custody desk was not in the registry hall. It sat two streets away
+inside a narrow building between a repair cafe and a place that sold cooled soup
+in tall cups to office workers who wanted to be seen making responsible lunch
+decisions. The entrance had no sign large enough to satisfy anxiety. A small
+light beside the door showed green.
+
+Inside, three people waited. One held a cracked planter. One held a toddler whose
+shoes kept switching colour. One held nothing and therefore looked most likely to
+cause trouble.
+
+Moth glanced at Anouk.
+
+"Public?"
+
+"Public."
+
+"Dull?"
+
+"Excruciating."
+
+They joined the waiting line.
+
+The property desk had not updated itself as thoroughly as the registry. It had a
+glass screen that no longer separated anyone from anything but still suggested
+the old wish. Behind it, shelves held physical tags, old keys sealed in clear
+blocks, fragments of building models, and a brass plate from a swimming pool that
+had been demolished before either of them was born. A wall display showed
+municipal assets currently in dispute: two benches, a riverside pump, nineteen
+square metres of roof garden and one stairwell nobody wanted because accepting
+it would make someone responsible for the lift beside it.
+
+"Beautiful," Moth said.
+
+"You need sleep."
+
+"Both can be true."
+
+The person at the desk wore a green cardigan with one repaired elbow and had a
+private reminder open beside her tea. She closed it when they reached the desk.
+Not quickly enough to hide the first line.
+
+**Just say if you are coming.**
+
+She spoke quickly, as if most problems had already taken too long before they
+reached her.
+
+"Property custody," she said. "Public, professional or involved?"
+
+"Public," Moth said.
+
+"Historical or current?"
+
+"Historical."
+
+"Small mercy."
+
+The woman smiled at neither of them. Her name field gave **Hester Kooij** and a
+small note: **building inheritance / discontinued assets**.
+
+"What are you trying to find that no one owns anymore?"
+
+"A room," Moth said.
+
+Hester's eyebrows rose. "Excellent. Those are the worst."
+
+Moth sent the public registry capture. Hester read it, then leaned back far
+enough for her chair to complain softly.
+
+"Ah," she said. "A dead room."
+
+Anouk distrusted the phrase on sight.
+
+Moth did not.
+
+"Is that a formal category?"
+
+"No. We call them that anyway." Hester tapped the old address with one finger.
+"Rooms die all the time. Fire, flood, merger, reconstruction,
+bad survey, worse architect. But their identifiers keep custody until every
+attached obligation finds a new body. Claims, salvage, keys, leases, liability,
+heritage fragments, sometimes art nobody admits commissioning. A dead room is a
+room without walls that still receives mail from the law."
+
+"This one stayed active two years."
+
+"Many do."
+
+"After a fire with a death?"
+
+Hester rubbed the repaired elbow of her cardigan with two fingers.
+
+"That depends on what you mean by after."
+
+"I mean after."
+
+"Then yes."
+
+Hester opened the public custody layer. The desk produced a shape of the old
+north wing as a pale outline laid over the current map. The present building
+missed it by twenty-six metres. The old wing crossed the street, the planters,
+part of a tram stop and the feet of anyone careless enough to wait there in the
+wrong year.
+
+Room 2.14 appeared as a rectangle above a corridor.
+
+Not large. Not hidden. A room where someone could have kept temporary files,
+training equipment, spare chairs, a kettle nobody had permission to own.
+
+"What survived it?" Moth asked.
+
+Hester looked less bored.
+
+"Public custody fields," Anouk said. "No personal claims. No staff welfare. No
+family material."
+
+"You rehearsed."
+
+"We are trying not to drag half the city into a property request."
+
+"Good. I am already late for a conversation I do not want to have."
+
+She asked the room for public fields. Not the building. The room.
+
+The display shifted.
+
+**Room 2.14 - North Wing Archive Logistics Site**
+
+**Physical status: destroyed, 20 June 2041.**
+
+**Identifier status: active until 14 September 2043.**
+
+**Continuation reason: post-incident custody consolidation.**
+
+**Successor body: Arnhem Archive Continuity Learning Group.**
+
+Moth read it without moving.
+
+Anouk said, "There."
+
+"Say what you see."
+
+Moth did not answer at once.
+
+"The room was destroyed in 2041," Moth said. "The identifier kept holding
+something until 2043."
+
+"Not something," Hester said.
+
+Both of them looked at her.
+
+She lifted both hands from the desk. "The field doesn't say something."
+
+"Then what does the field say?" Moth asked.
+
+Hester glanced at the display. "Obligations. It held obligations."
+
+"Can we see which kind?" Anouk asked.
+
+"Summary categories."
+
+"Only those."
+
+Hester requested them.
+
+The display answered with five plain lines.
+
+**Salvage custody.**
+
+**Service correction chain.**
+
+**Training conversion.**
+
+**Insurance reconciliation.**
+
+**Staff-impact boundary.**
+
+Moth made no note. Anouk watched her not make it.
+
+"Service correction chain," Moth said.
+
+"Public category," Hester said. "No detail."
+
+"Can we request category timing?"
+
+"Timing might exist."
+
+"Can you show it?"
+
+"If it stays timing."
+
+Anouk leaned on the edge of the desk, then remembered the glass and stepped back.
+
+"We need to know whether the service correction chain began before the room was
+destroyed."
+
+Hester looked at the old map. Her repaired elbow rested on the chair arm. The
+thread was blue, poorly matched to the green cardigan.
+
+"That is a better question," she said.
+
+Moth stayed quiet.
+
+Hester requested timing only. The desk took longer than the registry had.
+
+In the waiting line, the toddler's shoes turned white and then both chose red.
+The child approved. The planter owner asked whether municipal soil counted as
+evidence of prior maintenance. The person holding nothing began to laugh in a way
+that suggested a long dispute with a gate.
+
+The answer arrived.
+
+**Service correction chain opened: 17 June 2041.**
+
+**Converted to post-incident custody: 21 June 2041.**
+
+**Closed into learning successor: 14 September 2043.**
+
+Moth closed her eyes for half a second.
+
+Hester did not ask why.
+
+"Static capture," Moth said.
+
+Hester hesitated.
+
+The room did not. It offered the capture, then added a grey advisory beneath it.
+
+**This capture may intersect with active welfare, liability or reputational
+contexts arising from Amsterdam-adjacent sequence review.**
+
+Moth's hand stopped above the acceptance field.
+
+Hester's chair had gone still. The toddler behind them announced that both shoes
+were now wrong.
+
+"Amsterdam-adjacent," Anouk said.
+
+Hester looked at the advisory as if it had spoken out of turn.
+
+"I did not add that."
+
+"Did someone?"
+
+"Not someone standing here."
+
+Moth withdrew her hand.
+
+The capture remained offered.
+
+"If I accept this now," Moth said, "what attaches?"
+
+Hester read the advisory again. "The session context. My desk. Your request path.
+The fact that the system warned us and we continued."
+
+"And if we cancel?"
+
+"Then you still saw it."
+
+"That is not custody."
+
+"No. It is only what you remember."
+
+Anouk laughed once, too sharply.
+
+Hester gave her a look that said she had not meant to be profound and disliked
+being received that way.
+
+"Sorry," Anouk said.
+
+"Accepted."
+
+Moth cancelled the capture.
+
+"Show the fields without advisory," she said.
+
+"The advisory is now part of the session."
+
+"A new session?"
+
+Hester waited.
+
+"You are asking me to reopen the same room because the first room noticed you,"
+she said.
+
+Moth nodded. "Yes."
+
+"No."
+
+Moth accepted that at once.
+
+Anouk did not.
+
+"Could another public desk do it?"
+
+"Probably."
+
+"Would that be cleaner?"
+
+"No. It would make another clerk decide whether to miss what I already saw."
+
+Moth put both hands in her lap. "Then we do not ask."
+
+"Good."
+
+Hester seemed surprised at herself for saying it.
+
+Anouk looked at the display. The five categories remained visible. Not captured.
+Not certified. Not theirs, except in the ordinary dangerous way sight made things
+hard to return.
+
+"There is another route," Hester said.
+
+Moth's expression cooled.
+
+"Why tell us?"
+
+"Because otherwise you will ask three worse questions and I will miss lunch."
+
+"We are not asking you to enter this."
+
+"My desk is already in the session."
+
+Hester closed the category view and opened a different field before either of
+them answered.
+
+"Continuation identifiers have external notices. Most are dull. Contractor still
+has a key. Insurer wants a cabinet photographed. Someone disputes whether a
+socket belonged to the wall or to the equipment bolted over it. Dead rooms are
+petty. That is their best quality."
+
+"External notices for 2.14?" Moth asked.
+
+"Public headers only."
+
+"Yes."
+
+The desk answered with four entries.
+
+**22 June 2041 - salvage boundary acknowledged.**
+
+**3 July 2041 - nonstandard local equipment retained under service correction
+chain.**
+
+**18 November 2041 - custody desk correspondence migrated to Korenmaat
+Continuity Fellowship.**
+
+**14 September 2043 - identifier closed; successor learning body accepted
+continuity.**
+
+Hester looked from the display to the advisory space beneath it, then to the line
+of waiting people.
+
+Anouk read the third line again.
+
+"Migrated to Korenmaat."
+
+"Do not ask me what correspondence," Hester said.
+
+"We won't," Moth said.
+
+"You will want to."
+
+"Yes."
+
+"Then want it somewhere else."
+
+Moth nodded.
+
+Anouk said, "Could we keep the public headers?"
+
+"Headers only. No current-session advisory, no expanded source, no identities."
+
+"Yes."
+
+"That may still attach my desk."
+
+"Then no."
+
+Hester stared at Anouk.
+
+The planter owner behind them said, "Excuse me, some of us have moss in legal
+limbo."
+
+Hester did not turn around.
+
+"I can route the headers to the public room index," she said. "No staff assist.
+No commentary. It will take a few minutes. If you find them there, you found
+them there."
+
+"Is that allowed?" Moth asked.
+
+"It is inefficient."
+
+"That is not an answer."
+
+"It is the one I am keeping."
+
+Hester cleared their desk session. The old room vanished. The current map
+returned. Benches, pump, roof garden, unwanted stairwell.
+
+"Public room index is on the wall behind you," she said. "Search by destroyed
+identifier, not current address. The index is badly designed. Everyone has told
+us. Nobody has funded the repair because dead rooms do not vote."
+
+"Thank you," Anouk said.
+
+"Do not make that large."
+
+"I meant it small."
+
+"Good."
+
+They moved away from the desk.
+
+The public room index hung between a municipal art loan catalogue and a display
+asking residents to identify street furniture whose ownership had become
+unclear. Anouk entered the destroyed identifier while Moth stood beside her and
+did not improve the search.
+
+The index failed twice.
+
+On the third attempt it found Room 2.14.
+
+The four external notice headers appeared without the advisory.
+
+Moth captured them from the wall index.
+
+Anouk waited for the room to object. It did not.
+
+That should have felt like victory.
+
+It felt like having persuaded a tired woman to leave a door unlatched.
+
+Outside, the old north wing line crossed the pavement in bronze. The maintenance
+cart had moved. Someone had left a small smear of mud on the strip, shoe-shaped
+and ordinary.
+
+Moth sent Pieter the public headers.
+
+Anouk stopped her before she sent anything else.
+
+"Not the advisory."
+
+"No."
+
+"Not Hester."
+
+"No."
+
+"Not what she said."
+
+Moth looked at her. "You think I need more?"
+
+"I think everyone wants more than they should carry."
+
+"That sounded inherited."
+
+"Probably."
+
+Moth sent only the headers.
+
+Pieter's answer came after thirty seconds. Long enough for both of them to notice
+and pretend not to.
+
+**The room survived as an address because the correction had not finished being
+converted.**
+
+Then:
+
+**This is the laundering path.**
+
+Anouk disliked the phrase immediately.
+
+"He named it," she said.
+
+"Yes."
+
+"That makes it easier to think with and easier to misuse."
+
+Moth put the contact away.
+
+"Then we use it badly for a while."
+
+Anouk looked at the bronze line.
+
+"I may need to attach a correction."
+
+Moth did not ask to what. That was wise. Or tired.
+
+"Why?"
+
+"Because if Korenmaat is allowed to remain care in this sequence, everything
+after it becomes kinder than it was."
+
+"Will that expose you?"
+
+"Probably not to the public."
+
+"That was not the question."
+
+Anouk crossed the bronze line before answering.
+
+"No," she said. "It wasn't."

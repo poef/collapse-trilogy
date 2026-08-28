@@ -158,3 +158,20 @@ ones that are concrete environment/Recall texture or emotionally load-bearing. C
 or vary the ones that merely restate social/intellectual structure. Watch phrases
 like people becoming furniture, rooms recruiting people, arguments arranging
 furniture, clean rooms, important rooms, and similar variants.
+
+## Editorial Pass To Add: Archive / Desk-Crawl Pattern
+
+Book II's thriller refactor currently needs public learning annexes, registries,
+custody desks and archive-adjacent surfaces because the evidence lives in
+standing, custody and uncleanable residue. But in a fully connected 2048 world,
+too many consecutive scenes of characters moving from one archive-like room or
+desk to another will feel like artificial obstacle-making and will make the
+novel's middle procedural in the wrong way.
+
+Future pass: check the sequence-level rhythm, not only individual chapters. Keep
+physical archive/desk scenes only where the place itself changes consequence:
+someone's standing attaches, a helper becomes exposed, a public/private boundary
+has to be chosen, a dead identifier still carries obligations, or a physical
+surface resists Recall cleanup. Where a scene merely retrieves the next record,
+move the information into a message, consequence, conversation, public reaction or
+character choice.

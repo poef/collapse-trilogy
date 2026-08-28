@@ -196,7 +196,7 @@ For Book II, the current governing route is the V4 remainder scaffold:
 
 Active Book II V4 manuscript:
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md` now contains the refactored
-commercial/literary thriller core through `The Name It Had Then`. The temporary
+commercial/literary thriller core through `Dead Rooms`. The temporary
 post-`Cleared` test sequence has been folded back into this main manuscript.
 Continue drafting one chapter at a time in the main V4 file, with a purpose
 summary before drafting and a small editorial pass after each new chapter.
@@ -229,6 +229,14 @@ Current V4 Book II bridge:
    the Arnhem site. Anouk's private memory clarifies why Korenmaat was not merely
    care, but that memory is not used as proof. The next route is site custody,
    not Pieter's broad old governance notes.
+10. `Dead Rooms` turns the apparent date problem into the clue: Room 2.14 was
+    physically destroyed in 2041 but remained active as an identifier until 2043
+    because obligations from Ruben's correction, the fire aftermath and the
+    Korenmaat custody route were still being converted. The first pressure
+    ratchet appears when a static capture becomes Amsterdam-adjacent and would
+    attach Hester's desk if accepted. Moth and Anouk preserve only public headers.
+    Pieter names the pattern as a laundering path, and Anouk considers attaching
+    her own correction so Korenmaat cannot remain disguised as care.
 
 Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
 the route to Sanne and a humane example of protected objection made difficult to

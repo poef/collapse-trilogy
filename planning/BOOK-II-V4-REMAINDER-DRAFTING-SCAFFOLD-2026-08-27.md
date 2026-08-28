@@ -107,9 +107,9 @@ preparation world, not to JASON as a single moral actor.
   fully controlled. Review later only if test readers experience it as Moth
   violating consent rather than as the world already knowing too much.
 
-28 August current alignment after `The Name It Had Then`:
+28 August current alignment after `Dead Rooms`:
 
-The live manuscript now runs through `The Name It Had Then`, folded back into the main
+The live manuscript now runs through `Dead Rooms`, folded back into the main
 V4 manuscript. Treat everything from the older full draft after that point as
 stale until re-earned. The current load-bearing post-midpoint sequence is:
 
@@ -135,6 +135,15 @@ stale until re-earned. The current load-bearing post-midpoint sequence is:
    Arnhem site. Anouk's private memory makes Korenmaat's social function legible
    without becoming formal proof. The next route is the dull site custody chain,
    not broad Recall governance notes.
+9. `Dead Rooms` - Moth and Anouk discover that Room 2.14 was physically destroyed
+   in the 2041 fire but remained active as an identifier until 2043. The dead
+   room held obligations: salvage custody, service correction chain, training
+   conversion, insurance reconciliation and staff-impact boundary. The first
+   pressure ratchet becomes felt when accepting the obvious static capture would
+   attach Hester's desk and Amsterdam-adjacent context to the sequence. They keep
+   only public headers from a less assisted route. Pieter names the pattern as a
+   laundering path. Anouk considers a correction that would make her visible to
+   the old network by refusing to let Korenmaat remain disguised as care.
 
 The next movement should not automatically ask for signatures. Pieter wants them,
 but wanting must not become plot permission. `No Blessing` has now supplied the
@@ -149,15 +158,27 @@ friction; Moth stops before making Daan carry the investigation; Pieter receives
 only the public diagram and maintainer line.
 
 Do not automatically continue by asking for signatures. That is Pieter's desire,
-not yet plot permission. After `The Name It Had Then`, the next chapter should decide how to follow the
-site custody route without turning it into another archive lecture. The immediate
-object is not signatures or broad governance notes; it is the dullest place where
-Korenmaat's temporary Arnhem custody had rent, keys, staff, access, complaints and
-liability.
+not yet plot permission. After `Dead Rooms`, the next chapter should decide
+whether Anouk actually attaches the correction and how quickly the old network
+notices. Do not make this a speech or public accusation. The stronger route is a
+narrow source-context correction that protects accuracy and unexpectedly marks
+Anouk as internal context.
 
 Samira warning: Samira has re-entered by agency, not as a detective. Preserve
 that boundary. Mila returned as lived consequence and Book III preparation, not
 as setup furniture.
+
+Archive / desk-crawl guardrail:
+
+The Arnhem trail has earned several archive, registry, learning-annex and
+property-desk scenes because the new thriller engine depends on custody,
+surviving identifiers and public-side residue. Do not let that become the
+default motion of the book. In a connected 2048 world, characters should not keep
+moving from archive room to archive room merely because the plot needs another
+record. Future evidence chapters must justify any physical desk or archive by
+making standing, custody, consequence, human refusal or uncleanable residue
+attach to the place. After `Dead Rooms`, prefer consequences in life, reputation,
+work, family, public attention and fear before another retrieval scene.
 
 28 August laundering-path correction:
 
