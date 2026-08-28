@@ -67,7 +67,7 @@ Where older planning files conflict with these, treat them as historical quarry 
 ## Current structural hypothesis
 
 - **Book I:** no-Elias long-life character novel. Two-line confession → Berlin → first JANUS echo as visible Pieter/fake-collective mystery → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam. Hidden-side / Elias-world chapters are removed from active Book I and preserved as quarry for Book II or later.
-- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. Amsterdam exposes the available-human rule: Tariq's death becomes legible because Samira's mere availability could be treated as enough human assurance before she answered. The 09:00 Samira/Sanne meeting is the midpoint victory: they are counted because they are present, refuse that use, and defer the annex. The victory creates the next engine. The system repairs the human-assurance gap by widening toward other, less direct people who can still be made reachable enough. Pieter recognizes this as a prepared-bridge pattern, not a single bad rule. Moth and Pieter then need stubborn external evidence that such bridges were prepared before the roles required them, leading toward Anouk, the Arnhem fire trail and eventually a partial dated placement / assurance list. JASON is real, factional and historically porous, but Book II exposes one strand and one method, not the whole map. Convergence continues anyway.
+- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. Amsterdam exposes the available-human rule: Tariq's death becomes legible because Samira's mere availability could be treated as enough human assurance before she answered. The 09:00 Samira/Sanne meeting is the midpoint victory: they are counted because they are present, refuse that use, and defer the annex. The victory creates the next engine. The system repairs the human-assurance gap by widening toward other, less direct people who can still be made reachable enough. Pieter recognizes this as a laundering / prepared-bridge pattern, not a single bad rule: illegal or extra-legal action can survive by touching ordinary respectable surfaces until the act becomes hard to name. Moth and Pieter then need stubborn external evidence that those surfaces and bridges were prepared before the roles required them, leading toward Anouk, the Arnhem fire trail and eventually a partial dated placement / assurance list. JASON is real, factional and historically porous, but Book II exposes one strand and one method, not the whole map. Convergence continues anyway.
 - **Book III:** provisional title **Chrysalis**. Current strongest form is a
   time-jump mosaic / inverse Canterbury rather than another linear
   investigation. Roughly eight to twelve years after Book II, JANUS-style
@@ -196,7 +196,7 @@ For Book II, the current governing route is the V4 remainder scaffold:
 
 Active Book II V4 manuscript:
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md` now contains the refactored
-commercial/literary thriller core through `No Blessing`. The temporary
+commercial/literary thriller core through `The Name It Had Then`. The temporary
 post-`Cleared` test sequence has been folded back into this main manuscript.
 Continue drafting one chapter at a time in the main V4 file, with a purpose
 summary before drafting and a small editorial pass after each new chapter.
@@ -209,7 +209,9 @@ Current V4 Book II bridge:
 3. That victory creates a human-assurance gap.
 4. The system repairs the gap by widening toward less direct humans who can still
    be made reachable enough.
-5. Pieter recognizes this as a prepared-bridge pattern, not proof of a list yet.
+5. Pieter recognizes this as a laundering / prepared-bridge pattern, not proof
+   of a list yet: the question is how an illegal or extra-legal act touched
+   legitimate surfaces and survived as ordinary failure.
 6. Moth and Pieter need stubborn external evidence because live system traces can
    clean, summarize or recontextualize themselves.
 7. Anouk enters when Marc becomes the wrong clean answer; Elias admits some
@@ -219,7 +221,14 @@ Current V4 Book II bridge:
 8. `No Blessing` brings Samira/Mila back through household pressure and public
    slogan leakage. Pieter asks directly before allowing Amsterdam to become
    comparison material; Samira refuses to bless the investigation and gives only
-   a boundary: start with the other death, not with Tariq.
+   a boundary: start with the other death and the laundering path, not with
+   Tariq as proof.
+9. `The Name It Had Then` follows that boundary into Arnhem's maintainer labels.
+   Moth and Anouk discover that Care Federation Trust is the current clean name
+   for Korenmaat Continuity Fellowship, whose temporary custody desk sat inside
+   the Arnhem site. Anouk's private memory clarifies why Korenmaat was not merely
+   care, but that memory is not used as proof. The next route is site custody,
+   not Pieter's broad old governance notes.
 
 Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
 the route to Sanne and a humane example of protected objection made difficult to

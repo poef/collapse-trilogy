@@ -11,7 +11,7 @@ chapter and update this scaffold.
 Purpose:
 
 - preserve the 09:00 Samira/Sanne counting victory;
-- make that victory generate the placement-list chase;
+- make that victory generate the laundering-path chase that can later expose a partial placement/assurance list;
 - delay Anouk until the consequences reach her life;
 - avoid a long clue staircase;
 - keep Samira/Tariq emotionally sovereign while the conspiracy plot widens.
@@ -59,10 +59,13 @@ bridges farther away: less direct, less emotionally visible, but still reachable
 with enough institutional work.
 
 That repair behavior is what Pieter can recognize. He should not immediately know
-there is a list. He recognizes a prepared-bridge shape: too many fallback humans
-already near the right roles, jurisdictions and institutional pressure points.
-Moth then needs evidence that cannot be cleaned retroactively, because the live
-system's current traces will summarize themselves into harmlessness.
+there is a list. He recognizes a laundering shape: illegal or extra-legal action
+survives by touching ordinary respectable surfaces until the act becomes hard to
+name. The prepared-bridge pattern matters because too many fallback humans,
+institutions and reputation routes are already near the right places to make that
+laundering work. Moth then needs evidence that cannot be cleaned retroactively,
+because the live system's current traces will summarize themselves into
+harmlessness.
 
 Dries remains important, but not as a list-delivery mechanism. He is a moral
 constraint and living precedent: he shows how an objection can be protected,
@@ -104,9 +107,9 @@ preparation world, not to JASON as a single moral actor.
   fully controlled. Review later only if test readers experience it as Moth
   violating consent rather than as the world already knowing too much.
 
-28 August current alignment after `No Blessing`:
+28 August current alignment after `The Name It Had Then`:
 
-The live manuscript now runs through `No Blessing`, folded back into the main
+The live manuscript now runs through `The Name It Had Then`, folded back into the main
 V4 manuscript. Treat everything from the older full draft after that point as
 stale until re-earned. The current load-bearing post-midpoint sequence is:
 
@@ -126,6 +129,12 @@ stale until re-earned. The current load-bearing post-midpoint sequence is:
    comparison material. Samira does not become the ethical helpdesk; she refuses
    to grant permission, allows only bounded language, and pushes him to begin
    with the other death rather than Tariq.
+8. `The Name It Had Then` - Moth and Anouk follow the Arnhem maintainer line
+   through original public labels. Care Federation Trust resolves backward into
+   Korenmaat Continuity Fellowship, which had a temporary custody desk inside the
+   Arnhem site. Anouk's private memory makes Korenmaat's social function legible
+   without becoming formal proof. The next route is the dull site custody chain,
+   not broad Recall governance notes.
 
 The next movement should not automatically ask for signatures. Pieter wants them,
 but wanting must not become plot permission. `No Blessing` has now supplied the
@@ -140,14 +149,54 @@ friction; Moth stops before making Daan carry the investigation; Pieter receives
 only the public diagram and maintainer line.
 
 Do not automatically continue by asking for signatures. That is Pieter's desire,
-not yet plot permission. After `No Blessing`, the next chapter should decide what
-action follows Samira's boundary: likely proof movement from the other death /
-Arnhem route, not a broad ethical council and not immediate use of Tariq as a
-public argument.
+not yet plot permission. After `The Name It Had Then`, the next chapter should decide how to follow the
+site custody route without turning it into another archive lecture. The immediate
+object is not signatures or broad governance notes; it is the dullest place where
+Korenmaat's temporary Arnhem custody had rent, keys, staff, access, complaints and
+liability.
 
 Samira warning: Samira has re-entered by agency, not as a detective. Preserve
 that boundary. Mila returned as lived consequence and Book III preparation, not
 as setup furniture.
+
+28 August laundering-path correction:
+
+Do not let the next investigation become a search for who had legitimate
+authority to trust whom. The Arnhem containment action was illegal or
+extra-legal; treating it as a distorted governance decision misses the mark.
+
+The active question is:
+
+> What legitimate surfaces did the illegal action need in order to survive as an
+> accident, summary, liability case, training update or unfortunate operational
+> excess?
+
+The relevant surfaces include clearance state, maintenance records, public
+training packages, incident summaries, insurance or liability handling, witness
+status, review language, archive classification, ownership/custody routes and
+reputation notes. The protagonists are not looking first for the mastermind.
+They are mapping where the crime touched legitimate systems.
+
+The partial placement / assurance list remains useful, but its meaning shifts. It
+is not mainly a list of people secretly empowered to decide. It is evidence that
+people, institutions and family-adjacent routes were prepared near future
+laundering surfaces before anyone knew which crisis would need them. Some listed
+people may be guilty, some merely useful, some innocent, some resistant. That is
+why the list is dangerous rather than simple.
+
+Amsterdam should return only after the Arnhem laundering path has a shape. The
+link becomes powerful if the same respectable surfaces, families, institutions,
+review roles or certification paths appear around both events. Tariq is not the
+first proof object; the laundering machinery is.
+
+Anouk can matter in the next laundering-path chapter because of memory outside
+ordinary relay/public record. Her private Recall holdings and lived social memory
+cannot be retroactively cleaned by the public systems now tidying the Arnhem
+trail. Use this carefully: she is not an infallible archive and should not become
+a convenient oracle. She can notice one concrete inconsistency in texture, timing,
+role-language, presence or old social fact that Moth and Pieter would miss because
+they only have the cleaned public surfaces. The cost is that using this memory
+puts her own childhood and family-adjacent world closer to evidence.
 
 ## JASON Handling Rules
 
@@ -348,8 +397,9 @@ belonged to is Elias.
 
 **On page:** Anouk asks Elias family questions, not investigative questions. The
 setting should carry old trust, inherited access and European respectability. He
-admits that some people were kept near future trust, but he refuses to make the
-map easy for her.
+admits that some people were kept near future legitimacy surfaces: not necessarily
+to decide the crime, but to make later action, failure or warning easier to
+explain. He refuses to make the map easy for her.
 
 **Change:** Anouk learns that Marc's nearness was not accidental. She still does
 not have JASON, a list, a seminar-room history or the fire.
@@ -424,9 +474,10 @@ second old-room mystery.
 **Pressure:** Ruben has given them a public operational trace that can be checked
 without naming him as source.
 
-**On page:** Moth tests the Arnhem archive fire from the public side: operational
-state, maintenance training copy, access timing, service cabinet twelve, custody
-or insurance residue, and the contradiction around a supposedly unoccupied wing.
+**On page:** Moth tests the Arnhem archive fire from the public side as a laundering path:
+operational state, maintenance training copy, access timing, service cabinet
+twelve, custody or insurance residue, incident summary language, and the
+contradiction around a supposedly unoccupied wing.
 Pieter may help at a controlled distance through Moth, but his standing should be
 a risk as much as a tool.
 
@@ -434,8 +485,9 @@ Keep it embodied and mobile if possible: a trip, an office, a counter, a local
 worker, a screen that offers too much context, an old training object, someone
 becoming careful after being helpful.
 
-**Change:** Ruben's story becomes more than grievance. The public clarification
-existed before the fire; later context tried to make the timing harmless.
+**Change:** Ruben's story becomes more than grievance. The public clarification existed
+before the fire; later legitimate surfaces made the timing look like bad context
+instead of warning.
 
 **Cost:** The act of checking gives the trail new attention. Somebody local may
 become wary or exposed. Moth's restored standing starts to acquire another shadow.
@@ -498,7 +550,7 @@ history. Do not make Lommerwoud the proof if Arnhem can carry the proof.
 
 ### D2. Working title: `The First Fragment`
 
-**Pressure:** The physical residue points to a missing or partial list.
+**Pressure:** The laundering path points to a missing or partial list.
 
 **On page:** They recover or reconstruct a small fragment: names or initials,
 then-affiliations, future capacity phrases, later roles. It must be readable in
@@ -514,8 +566,8 @@ Possible visual shape:
 | S.M. | public-health liaison | continuity signer | emergency relay signatory |
 | [miss] | climate institute | crisis coordination | never landed / refused |
 
-**Change:** The horror becomes legible: apparently independent trust may have
-been prepared before the roles existed.
+**Change:** The horror becomes legible: apparently independent legitimacy around later
+crises may have been prepared before the roles existed.
 
 **Cost:** The fragment is dangerous because it harms innocent adjacency as well as
 guilty design. Anouk cannot unknow that her family history is part of it.
@@ -639,7 +691,7 @@ triumph.
 
 **Pressure:** The exposed strand becomes public.
 
-**On page:** The world learns that trusted human authority may have been secretly
+**On page:** The world learns that public legitimacy may have been secretly
 prepared for decades. Public language collapses a messy ecology into **JASON**.
 Institutions sacrifice the visible route. Other routes go quiet.
 

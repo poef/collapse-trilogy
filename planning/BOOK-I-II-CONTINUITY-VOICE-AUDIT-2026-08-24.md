@@ -143,3 +143,18 @@ kind of thought. Without active Recall context or a character-specific habit, it
 reads like authorial fog and makes different characters sound as if they share the
 same private grammar.
 
+## Editorial Pass To Add: Room / Furniture Metaphor Tic
+
+The room/building/environment language is one of the trilogy's useful future-world
+textures: Recall and civic systems often appear as inhabited infrastructure, and
+that should remain. However, Book II is now overusing rooms, furniture, tables,
+chairs and arrangement as metaphors for social position, institutional pressure
+and argument shape. This is especially visible when characters use the language in
+dialogue, where it can make Anouk, Moth, Pieter and the narrator sound too much
+like one mind.
+
+Future pass: scan both Books I and II for room/furniture metaphors. Preserve the
+ones that are concrete environment/Recall texture or emotionally load-bearing. Cut
+or vary the ones that merely restate social/intellectual structure. Watch phrases
+like people becoming furniture, rooms recruiting people, arguments arranging
+furniture, clean rooms, important rooms, and similar variants.

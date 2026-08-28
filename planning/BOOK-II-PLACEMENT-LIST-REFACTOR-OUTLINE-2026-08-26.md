@@ -5,7 +5,7 @@
 **Provisional Book II refactor outline. Not canon. Not manuscript-change
 authorization.**
 
-This outline follows the 26 August placement-list thriller-engine discovery. It
+This outline follows the 26 August placement-list thriller-engine discovery, revised by the 28 August laundering-path correction. It
 does not attempt to preserve the current Book II chapter sequence as structure.
 It treats the existing draft as quarry: some scenes survive nearly intact, some
 donate material, and much of the old answerability / recurrence corridor is
@@ -26,8 +26,9 @@ The preferred route is now:
    near the right institutional roles and pressure points.
 5. Moth and Pieter need stubborn external evidence because current system traces
    can be cleaned, summarized or recontextualized.
-6. That search leads toward Anouk, the Arnhem fire trail and eventually a
-   partial dated placement/assurance list. Lommerwoud is optional quarry only.
+6. That search leads toward Anouk, the Arnhem fire trail, a laundering path
+   through legitimate surfaces, and eventually a partial dated
+   placement/assurance list. Lommerwoud is optional quarry only.
 
 Do not revise `The Protected Man` to make Dries provide the list thread. Dries
 remains a humane local witness and route to Sanne; his function is moral pressure,
@@ -85,16 +86,52 @@ is not detective work. Her reason is Tariq being made useful again, or being
 excluded from usefulness so neatly that his death becomes mere context. She should
 change the moral shape of the investigation, not simply help solve it.
 
+28 August laundering-path correction:
+
+The Arnhem containment action was illegal or extra-legal. Therefore the next
+investigative target is not primarily who had authority to trust whom in advance.
+That framing accidentally turns a crime into a governance puzzle.
+
+The sharper target is the laundering path: what legitimate surfaces did the
+illegal act need in order to survive as an accident, operational failure,
+liability case, training correction or respectable summary?
+
+Track surfaces before masterminds:
+
+- clearance state;
+- maintenance and service records;
+- public training packages;
+- incident summaries;
+- insurance / liability pathways;
+- witness handling;
+- review language;
+- ownership or custody chains;
+- archive classification;
+- reputation / source-context notes.
+
+The partial placement / assurance list still matters, but its evidentiary role
+shifts. It is not simply proof that future trusted decision-makers were
+prepared. It is proof, if they can authenticate it, that people and institutions
+were prepared near future laundering surfaces: respectable places where illegal
+action, failed systems or uncomfortable warnings could later be made ordinary.
+
+Amsterdam should connect only after the Arnhem laundering path has become
+visible. The strong link is not Mira and Tariq as matching victims. The strong
+link is the same kind of respectable machinery appearing around both events.
+
 Core premise:
 
-> Amsterdam opens one thread. The thread leads to proof that JASON's deeper
-> method was not one rule or one operation, but the secret preparation of future
-> independent trust.
+> Amsterdam opens one thread. Arnhem gives the thread a body. The thread leads to
+> proof that JASON's deeper method was not one rule or one operation, but the
+> preparation of legitimacy around future crises: people and institutions placed
+> near the surfaces where illegal acts, failed systems and uncomfortable warnings
+> could later be made ordinary.
 
-The thriller object is a dated placement / assurance list: names marked for
-future positions before those people later appear, seemingly independently, near
-standards bodies, archives, assurance panels, emergency certification chains,
-infrastructure rooms and public-interest review roles.
+The thriller object is a dated placement / assurance list: names, institutions
+or markers positioned before those people or bodies later appear, seemingly
+independently, near standards bodies, archives, assurance panels, emergency
+certification chains, infrastructure rooms, liability routes and public-interest
+review roles.
 
 The list must remain partial, fallible and morally dangerous. It is not prophecy.
 It is not a master map. It contains misses, wrong future role names, people who
@@ -117,13 +154,12 @@ novel thematically because the threat is still premature interpretation:
 
 - Samira was treated as available before she answered.
 - Tariq is made useful before he can remain a person.
-- The people on the list were treated as future authority before they became
-  themselves.
+- The people and institutions on the list were treated as future cover before they had chosen, understood or earned the roles later attached to them.
 - Public exposure will also turn people into roles too quickly.
 
 Working question:
 
-> If trust was secretly prepared, can it still be trust?
+> If legitimacy was secretly prepared, what else did it make possible?
 
 ## JASON Handling Rules
 
@@ -548,7 +584,7 @@ She offers the absent name only after Moth/Pieter demonstrate restraint and afte
 she understands that correction alone will not stop the wrong answer from
 travelling.
 
-Ruben points them toward the fire: a past containment or
+Ruben points them toward the fire: a past illegal or extra-legal containment or
 sabotage operation where someone died. This should not be presented as a
 glamorous assassination or as a clean murder order. It should feel like the way
 institutions actually kill: an authorized intervention, a narrow objective, a
@@ -662,8 +698,8 @@ answer. Elias admits intentional nearness, but not the whole map.
 
 Function:
 
-The reader learns that some people were kept near future trust without yet
-receiving JASON, the list, the fire or the seminar-room history.
+The reader learns that some people were kept near future legitimacy surfaces
+without yet receiving JASON, the list, the fire or the seminar-room history.
 
 ### 20. The Correction Around Her
 
@@ -688,9 +724,10 @@ compromised and directional, not clean proof.
 
 ### 22. Service Cabinet Twelve / The Public Side
 
-Follow Ruben's direction. Moth tests public operational state, maintenance
-training material, custody residue, insurer/owner traces and the contradiction
-around the supposedly unoccupied archive wing.
+Follow Ruben's direction. Moth tests the laundering path through public
+operational state, maintenance training material, custody residue, insurer/owner
+traces, incident-summary language and the contradiction around the supposedly
+unoccupied archive wing.
 
 Function:
 
@@ -753,8 +790,8 @@ The exact names are placeholders. The form matters:
 
 Function:
 
-The horror becomes readable in one glance: apparently independent trust may have
-been prepared before the later roles existed.
+The horror becomes readable in one glance: apparently independent legitimacy
+around later crises may have been prepared before the later roles existed.
 
 Do not imply all listed people are agents. Do not make the fragment complete.
 

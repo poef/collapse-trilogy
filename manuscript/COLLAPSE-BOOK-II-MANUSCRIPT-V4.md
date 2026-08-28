@@ -11048,3 +11048,524 @@ of the sticker off in small green pieces.
 
 She did not throw them away.
 
+---
+
+# The Name It Had Then
+
+After speaking with Samira, Pieter had sent Moth one line.
+
+**Start with the other death. Do not make Tariq proof.**
+
+Moth did not ask what Samira had said to make him write like that.
+
+She did not send Pieter the dead woman's name. She sent him the three maintainers
+from Arnhem, exactly as the public learning package had given them.
+
+**Regional Archive Network. Municipal Training Bank. Care Federation Trust.**
+
+Then she waited for him to do something predictable and disliked herself for
+knowing what that would be.
+
+His answer came nine seconds later.
+
+**Ask what they were called then.**
+
+Anouk read it over Moth's shoulder in the tram outside Arnhem station, one hand
+on the pole, one hand holding a cup of coffee she had bought because standing
+near Moth without an object made her feel like she had joined something.
+
+"Annoying," she said.
+
+"Because he is right?"
+
+"Because he is right in the way founders become furniture in important rooms. You
+stop seeing them and still arrange yourself around the shape."
+
+Moth put the message away.
+
+"We don't have to ask."
+
+"Yes, we do."
+
+"That was not an instruction."
+
+"From him? No. From the record? Unfortunately."
+
+The tram opened its doors and kept them open for a pram, a courier with three
+insulated boxes and an old woman who told the nearest wall that priority seating
+was a moral category, not a design feature. The wall did not answer. The boy in
+the priority seat stood anyway.
+
+Anouk watched him with something like approval and something less pleasant.
+
+"Where do we ask?" Moth said.
+
+"Registry hall. Not the archive annex."
+
+"Why?"
+
+"Because the archive taught people what to do after the fire. The registry tells
+us what had to exist before anyone could teach it."
+
+"That sounded like Pieter."
+
+"I hate you a little."
+
+"Fair."
+
+They got off two stops later.
+
+The Arnhem civic registry had once been a bank. It had kept the stone outside and
+removed most of the certainty inside. The old counter line remained in the floor,
+a dark strip where people had once waited to be judged by money. Now the hall was
+open and low and full of small tables where residents sat with clerks, advocates,
+translators, family members, care proxies, debt companions, dispute mediators and
+one man trying to persuade a benefits assistant that his goat collective was not
+a household.
+
+"This is why I like public halls," Moth said.
+
+"Because everyone is miserable?"
+
+"Because everyone is specific."
+
+Anouk looked at the goat man, who had started drawing a fence with his finger on
+the table surface while the assistant watched with professional despair.
+
+"You are not wrong," she said.
+
+They took a number because the hall still used numbers. The system could have
+routed them invisibly by need, standing, urgency, language, walking speed,
+emotional temperature and likelihood of making the staff hate lunch. Instead, the
+registry had kept a red dispenser on a pillar by the door and made everyone pull
+a paperless tab that glowed once in the hand and then vanished.
+
+Anouk approved of this more than she wanted to.
+
+"Old ritual?" Moth asked.
+
+"Equal humiliation," Anouk said. "Good for civic trust."
+
+Their number waited behind four housing renewals, one cross-border family record,
+two pension repairs and the goat collective.
+
+Moth watched the room. Anouk watched Moth watching it.
+
+That was the first problem with Moth. She looked at systems as if they were made
+of people even when people were trying very hard to become process. It made her
+less foolish than most public professionals and more dangerous than she probably
+understood.
+
+Their tab brightened.
+
+The clerk at table six was a woman with silver hair cut bluntly at the chin and a
+small bruise on the back of one hand. Her name field offered **J. Rietveld** and
+nothing else. She wore no personal adornment except a blue thread tied around her
+left wrist. It had frayed almost through.
+
+"Public registry request?" she said.
+
+"Historical maintainer labels," Moth said. "Original names as recorded at time of
+entry. No identity expansion. No successor harmonization."
+
+The clerk looked at her with mild interest.
+
+"Most people ask for the current name."
+
+"Most people are trying to file something."
+
+"And you are trying not to?"
+
+"I need the old labels."
+
+The clerk's expression did not change, but the table slowed by half a breath.
+
+"Subject?"
+
+Moth sent the public learning package reference from Arnhem, version 2042.0, and
+the three maintainer fields. Nothing from Ruben. Nothing about Mira. Nothing that
+made the fire more than the record already made it.
+
+The clerk read.
+
+"This concerns the archive continuity incident."
+
+"The training package," Moth said.
+
+"Yes," the clerk said, and this time the courtesy was not automatic. "The
+training package."
+
+Anouk gave her more attention then. She respected the small refusal to be
+tricked by clean scope.
+
+"Public request," Moth said before the clerk could ask.
+
+The table offered her professional standing. She declined it.
+
+The clerk looked at Anouk.
+
+"And you?"
+
+"Public," Anouk said.
+
+The table asked both of them to confirm that original historical labels might
+include obsolete jurisdictions, dissolved entities, former spellings, informal
+programme names and current-successor disclaimers.
+
+Moth confirmed.
+
+Anouk waited.
+
+"Problem?" Moth asked.
+
+"No."
+
+"That sounded like a yes with ancestry."
+
+Anouk confirmed before she could become more interesting.
+
+The table unfolded the first maintainer.
+
+**Current display: Regional Archive Network**
+
+**Original label, 2042.0: Gelders Depot Consortium**
+
+**Successor rendering applied 2046 under public archive harmonization.**
+
+"Expected," Moth said.
+
+The second:
+
+**Current display: Municipal Training Bank**
+
+**Original label, 2042.0: Arnhem-Nijmegen Civic Instruction Pool**
+
+**Successor rendering applied 2045 under cross-municipal learning consolidation.**
+
+"Also expected," Anouk said.
+
+The third field took a moment to resolve.
+
+Then it appeared.
+
+**Current display: Care Federation Trust**
+
+**Original label, 2042.0: Korenmaat Continuity Fellowship**
+
+**Successor rendering applied 2047 under care-trust consolidation.**
+
+Anouk did not move.
+
+Moth saw that and kept her mouth shut.
+
+The clerk did not.
+
+"Does that affect the request?"
+
+"No," Anouk said.
+
+Moth looked at her.
+
+Anouk disliked that more than she deserved.
+
+"Not here," she said.
+
+The clerk nodded and returned to the public fields.
+
+Moth leaned back.
+
+"Can we request public founding documents for the Korenmaat Continuity
+Fellowship?"
+
+"You can request public registry fields. Founding documents may include donor,
+beneficiary, personnel or youth-programme protections."
+
+"Registry fields only."
+
+The clerk made the request.
+
+This time the table did not pause. It produced a small public card, the kind of
+summary that existed so nobody had to decide whether to read the thing itself.
+
+**Korenmaat Continuity Fellowship**
+
+**Registered: 2038. Dissolved into Care Federation Trust, 2047.**
+
+**Purpose: continuity education, cross-sector civic assurance, emergency-learning
+support, fellow placement, public-interest mediation capacity.**
+
+**Registered address history: Utrecht; The Hague; Arnhem temporary custody desk,
+2041-2043.**
+
+Moth read the purpose line twice.
+
+"Fellow placement," she said.
+
+The clerk said, "Many old programmes used that language."
+
+Moth looked up.
+
+The clerk's face remained professionally neutral. The bruise on her hand had gone
+yellow at the edge.
+
+"Can we see the address history?" Anouk asked.
+
+"Public fields only."
+
+"Yes."
+
+The table showed three addresses.
+
+Utrecht was a legal services floor above a pharmacy.
+
+The Hague was a foundation mailbox inside a building that housed sixteen other
+small public-interest entities, twelve of which had names involving futures,
+trust, continuity or youth. Anouk had been to that building twice as a child and
+remembered only the lift, because it had smelled of warm plastic and someone had
+cried in it after lunch.
+
+Arnhem temporary custody desk was listed as:
+
+**North Wing Archive Logistics Site, Room 2.14. 2041-2043.**
+
+Moth looked at Anouk.
+
+Anouk shook her head once.
+
+Not here.
+
+"Room 2.14 was inside the burned wing?" Moth asked.
+
+The clerk checked.
+
+"Former north wing footprint. Current public map does not preserve internal room
+alignment."
+
+"But the address did."
+
+"The address preserves what was registered."
+
+Moth requested the public custody field for the Arnhem temporary desk.
+
+A grey bar appeared.
+
+**Expanded source may affect surviving staff, family welfare protections or
+ongoing liability interpretation. Human continuation required.**
+
+"No," Moth said.
+
+The clerk cancelled the expanded path.
+
+Moth did not object.
+
+"What can we keep?" Anouk asked.
+
+The clerk showed them.
+
+Original maintainer labels. Public registry card. Address history. No expanded
+custody. No personal identity fields. No staff welfare material. No liability
+interpretation.
+
+Enough to be useless in court.
+
+Enough to make the next polite answer slightly harder.
+
+"Static capture?" the clerk asked.
+
+"Yes," Moth said.
+
+The table created one. The capture came with ordinary warnings, not new ones.
+Obsolete labels. Successor rendering. Public fields only.
+
+Moth accepted it.
+
+Only then did Anouk speak.
+
+"Korenmaat was not care."
+
+The clerk looked back at the table.
+
+Moth waited until they were outside.
+
+The old bank doors opened onto a street that had been narrowed for summer heat,
+which meant delivery carts, cyclists and pedestrians were all negotiating with
+painted confidence. A man in a linen suit stood under a mist line and looked
+offended by water. Two schoolgirls ate chips from the same cone and argued about
+which of them had predicted the other's choice.
+
+Moth stopped beside a planter full of something silver and stubborn.
+
+"Say it now," she said.
+
+Anouk looked back at the registry hall.
+
+"Not into the street."
+
+"Then where?"
+
+"Walk."
+
+They walked.
+
+Arnhem had rebuilt badly in some places and beautifully in others and refused to
+label the difference. New cooling cloths hung between older brick fronts. A
+delivery drone rested on a balcony rail while a woman below shouted at it to stop
+being modest and drop the package. The drone did not. Modesty had apparently been
+regulated.
+
+Anouk held her coat closed though it was too warm.
+
+"Korenmaat was a fellowship," she said. "Officially. In practice it was a way to
+keep promising people near people who believed the future would need good
+witnesses."
+
+"Good witnesses."
+
+"That was one of the phrases. Not the worst one."
+
+"Were you part of it?"
+
+"I was a child near dinners. That is not the same thing."
+
+"No."
+
+"Do not make that sound absolving."
+
+Moth accepted the correction with a nod.
+
+Anouk continued because stopping had become harder than speaking.
+
+"Korenmaat people were not told they were being placed. Not mostly. They received
+small money, summer work, introductions, rescue from bad supervisors. Help nobody
+refuses because it looks like the world being less stupid for once. Some became
+exactly who they would have become anyway. Some became better. Some became
+grateful in ways that later looked like judgment."
+
+"And in Arnhem?"
+
+"I don't know."
+
+"But?"
+
+"But Korenmaat having a temporary custody desk in the burned wing means the
+archive was not only storing municipal furniture and flood barriers. It was
+holding something Korenmaat needed close enough to maintain and dull enough not to
+name."
+
+Moth waited.
+
+"And that is memory?"
+
+"No. That is the registry card."
+
+"The memory?"
+
+Anouk hated the question because it was the right one.
+
+"Care Federation Trust did not inherit Korenmaat until 2047. That part is public.
+But I remember a dinner in 2040 where Marc joked that Korenmaat had solved the
+hardest problem in public life."
+
+"Which was?"
+
+"How to be present before anyone could accuse you of arriving."
+
+Moth did not write it down.
+
+Good.
+
+"Was he joking?" she asked.
+
+"Yes."
+
+"Was he wrong?"
+
+"No."
+
+They walked past a window where repaired children's bikes hung from ceiling
+tracks like bright domestic evidence. Anouk saw herself reflected between two red
+frames and looked older than she felt entitled to be.
+
+Moth said, "We don't use that."
+
+That startled Anouk.
+
+"You don't want it?"
+
+"I want it very much. That is not the same thing."
+
+For the first time since contacting Moth, Anouk believed the woman might be less
+reckless than she seemed.
+
+"What do we use?" Anouk asked.
+
+"The public card. Address history. Original labels. The fact that a fellowship
+with fellow placement language had a custody desk inside the site that later
+burned, and that its current name makes it look like ordinary care."
+
+"That is weak."
+
+"Yes."
+
+"You sound pleased."
+
+"I'm relieved it isn't more."
+
+They stopped at the end of the street where the cooling cloths gave way to sun.
+Moth sent Pieter the capture without comment.
+
+Then Moth added the boundary Pieter had brought back from Samira:
+
+**Not Amsterdam. Not Tariq. Original maintainer labels only.**
+
+Pieter answered after longer than usual.
+
+**Good.**
+
+Then:
+
+**Korenmaat appears in old Recall governance notes. I will not query names.**
+
+Anouk took Moth's hand and moved it down before she could answer.
+
+"No," Anouk said.
+
+"No what?"
+
+"No old governance notes. Not yet. That is how he turns a small thing into a
+system before we know what the small thing is."
+
+Moth looked at Pieter's message. Then at Anouk.
+
+"What do you suggest?"
+
+Anouk did not know. For once, Moth did not ask her to pretend otherwise.
+
+Across the street, the man in linen escaped the mist line and looked personally
+vindicated by dryness.
+
+"Korenmaat had a custody desk," she said. "Custody has to belong somewhere. Not
+in notes. Somewhere with rent, keys, people who complained about heating and the
+wrong chair being left by the loading bay."
+
+"You want the site custody route."
+
+"I want the dullest room it touched."
+
+Moth considered that.
+
+"That sounds expensive."
+
+"Not for money."
+
+"No."
+
+The street crossing opened. Neither of them moved at first. A bicycle bell rang
+behind them with exactly the amount of moral disappointment required by Dutch
+law.
+
+Anouk stepped aside.
+
+Moth followed.
+
+Neither of them answered Pieter until they had crossed.
