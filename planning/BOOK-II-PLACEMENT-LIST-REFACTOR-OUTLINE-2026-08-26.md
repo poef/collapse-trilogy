@@ -26,8 +26,8 @@ The preferred route is now:
    near the right institutional roles and pressure points.
 5. Moth and Pieter need stubborn external evidence because current system traces
    can be cleaned, summarized or recontextualized.
-6. That search leads toward Anouk, Lommerwoud and a partial dated
-   placement/assurance list.
+6. That search leads toward Anouk, the Arnhem fire trail and eventually a
+   partial dated placement/assurance list. Lommerwoud is optional quarry only.
 
 Do not revise `The Protected Man` to make Dries provide the list thread. Dries
 remains a humane local witness and route to Sanne; his function is moral pressure,
@@ -44,6 +44,46 @@ Elias family questions and discovers intentional nearness -> soft containment /
 correction around Anouk -> only then Ruben/fire as evidence that one faction used
 harder pressure. The fire belongs to a faction or route inside the old network,
 not to JASON as a whole.
+
+28 August causal reveal audit decisions:
+
+- Ruben's name must be earned by Anouk through private Recall memory, not handed
+  to her by Elias and not obtained through a neat public archive trace.
+- Ruben's meeting must be summoned through a visible human/place route before he
+  appears. A brief bridge is enough; do not dramatize it into a clue scene.
+- Dries saying "your brother" despite Samira's narrow permission is deliberately
+  left for now. It suggests more public/off-page leakage than the characters have
+  fully controlled. Review later only if test readers experience it as Moth
+  violating consent rather than as the world already knowing too much.
+
+28 August current alignment after `The Public Side`:
+
+This slower route has now become the live V4 spine through `The Public Side`.
+`The Gap Fills` is merged into `Cleared`; do not preserve it as a separate
+chapter. `Arrival Order` is quarry only; its old function has been replaced by
+`What Her Father Knew`, `The Correction Around Her`, and `Bad With Context`.
+
+Ruben is no longer merely optional in the live sequence. He remains an
+ex-insider, not a clue dispenser: compromised, damaged and useful only because
+Anouk knows of him from the old family/social world. His public clarification
+three days before the Arnhem fire is the smoking public-side fact. `The Public
+Side` corroborates that public clarification and service-cabinet route without
+exposing Ruben or vindicating his whole interpretation. The death is not proof of
+all JASON. It shows that one faction or route accepted lethal risk and then
+protected secrecy by making a true warning unusable.
+
+The next live movement should not automatically ask for signatures. Pieter wants
+signatures, but wanting must not become plot permission. Before continuing the
+institutional trail, decide whether the book needs a human/emotional handoff back
+to Samira and Mila so the investigation does not begin consuming people in exactly
+the way it is criticizing. Lommerwoud is downgraded to optional quarry: restore it
+only if Arnhem cannot carry the needed physical residue, duration and
+old-respectability texture.
+
+Samira must return by agency after one or at most two trail chapters. Her reason
+is not detective work. Her reason is Tariq being made useful again, or being
+excluded from usefulness so neatly that his death becomes mere context. She should
+change the moral shape of the investigation, not simply help solve it.
 
 Core premise:
 
@@ -110,6 +150,20 @@ procedures. It should move slowly, clumsily or too politely where the protagonis
 touch old physical residue, local memory, misfiled history, ordinary people and
 unoptimized life.
 
+JASON's reaction threshold should be a calculation, not a reflex. Automated
+triggers and safeguards may flag unusual attention, but consequential containment
+choices should still pass through human hands: someone weighs whether reacting
+will reveal more than silence risks. Early Arnhem queries can be watched and left
+alone. Reaction becomes worth the visibility cost only when the inquiry touches a
+specific dangerous junction: service cabinet twelve, the pre-fire clarification
+timing, the supposedly unoccupied state, or a link between Arnhem and Amsterdam's
+human-assurance repair logic.
+
+This means JASON should usually react to the evidence pathway, not to the hidden
+source. Ruben should not be on JASON's radar unless the protagonists expose him or
+someone has already made a serious mistake. Containment should first narrow,
+reclassify, warn around or contextualize the Arnhem trail itself.
+
 JASON protects secrecy and global reach above individual pawns. Sacrifice is
 allowed, but it should usually look like hygiene rather than villainy: someone
 becomes contextually unreliable, protected, retired, source-conflicted, already
@@ -128,7 +182,7 @@ operation that made the death likely enough."
 Anouk is the bridge inside, but not proof that JASON has a soul. She shows how
 decent people can be formed inside a corrupt inheritance and initially try to
 preserve it from false simplification. Elias, Marc, innocent listed people and
-the optional ex-insider should complicate JASON differently.
+Ruben should complicate JASON differently.
 
 The long duration of JASON is essential. Its age should bring in evidence that is
 not only digital or online and cannot be contained by Recall alone: buildings,
@@ -149,9 +203,9 @@ Preserve:
 - Pieter as useful but contaminating, no longer the clean mind at the centre;
 - Maud as a non-infrastructure friend whose life can refuse Moth's urgency;
 - the 09:00 room as a major public set piece;
-- Lommerwoud / Guest Wall as the moment JASON becomes a physical object in space;
-- the ex-insider only as an optional pressure witness if the book needs wider
-  damage and a change of scenery;
+- Arnhem as the default moment JASON becomes a physical object in space; Lommerwoud / Guest Wall only as optional quarry;
+- Ruben as the pressure witness who widens damage and changes scenery without
+  becoming a clue dispenser;
 - the final one-time witnessing as the last emotional movement.
 
 Do not preserve:
@@ -159,7 +213,7 @@ Do not preserve:
 - long procedural explanation for its own sake;
 - the exercise as a watched demonstration;
 - a single Amsterdam mechanism bearing the whole conspiracy;
-- the ex-insider as a clue dispenser;
+- Ruben as a clue dispenser;
 - JASON as a simple villain;
 - Elias as redeemed prophet.
 
@@ -180,15 +234,15 @@ Examples:
 - Moth finds an old phrase; later her finding arrives with a reliability caution.
 - Dries speaks; later he is reclassified under protection and can only answer
   through managed channels.
-- A quarry-only ex-insider talks; later his public record is newly clarified to
-  make him look like a familiar crank. Use this only if the Samira/Sanne repair
-  route cannot carry enough pressure.
+- The Arnhem clarification trail is touched; later the public-side warning or
+  operational context is newly clarified so the sequence looks like bad context,
+  not evidence.
 - A physical trace is identified; later the keeper is warned that release may
   violate third-party privacy.
-- Lommerwoud helps; later the helpful staff statement is no longer independently
-  usable.
+- If Lommerwoud is restored, it helps; later the helpful staff statement is no
+  longer independently usable.
 - Anouk recognizes a family name; later her recognition is framed as motive.
-- The ex-insider points toward a fire where someone died; later the death is
+- Ruben points toward a fire where someone died; later the death is
   reclassified through sabotage language, insurance caution, operational excess,
   mental-health context or emergency-response uncertainty until the killing
   becomes hard to say without sounding irresponsible.
@@ -453,60 +507,32 @@ Moth is cleared and still inside the problem. The repair can be described as
 ordinary continuity work, so the thing she sees is frightening but not yet
 provable.
 
-### 15. The Gap Fills
+### 15. The Gap Fills - merged into Cleared
 
-Pieter looks at the repair and recognizes a shape, not an answer. Too many
-fallback humans are already near the right roles, jurisdictions and institutional
-pressure points.
+Status: superseded as a standalone chapter. Its structural work now belongs in
+`Cleared`: Moth's restored status, the annex gap repair, Pieter recognizing a
+prepared-bridge shape, and the bounded provenance question that lets the wrong
+answer travel.
 
-Moth can ask bounded public/professional provenance questions, but not use private
-Samira/Sanne material carelessly and not use Dries as a thread.
+Do not redraft this as a separate investigation chapter unless a reader test shows
+the transition from `Cleared` to Anouk has become too abrupt.
 
-Concrete mechanism:
+### 16. Ruben / Ex-Insider Route
 
-Pieter does not publicly accuse anyone. He asks or sponsors a narrow provenance
-question because the repair bridge looks structurally wrong:
+In the live V4 test sequence, Ruben is no longer optional. What remains optional
+is how much of his off-Recall life and damaged social world the final novel keeps.
 
-> When a named human assurance route is withdrawn, what prior declarations,
-> affiliations or standing relationships make substitute humans eligible for
-> emergency reliance?
-
-This is a defensible question. It names no conspiracy, no JASON and no villain.
-The flaw is not carelessness. Pieter believes the right constraint makes the act
-clean enough. Because Pieter is Pieter, the question carries professional weight.
-It enters guidance and answer layers he cannot fully control.
-
-Function:
-
-The question becomes: who had already been made acceptable before the need
-appeared?
-
-Do not explain:
-
-No full prepared-trust lecture. Let Pieter's recognition arrive through a few
-concrete bridge examples and his unease.
-
-Character danger:
-
-Pieter's mistake is faith in bounded questions. Moth's mistake is needing the
-question enough to let it travel. Neither should sound like they have fully
-pre-answered the ethical problem.
-
-### 16. Optional Pressure Witness / Ex-Insider
-
-This is an option, not a required clue step.
-
-Use the ex-insider only if the book needs more scope, damage and change of
-scenery. They are not a clue dispenser. They do not hand over the list, name
-Lommerwoud, provide an archive key or explain JASON.
+Ruben should give scope, damage and change of scenery, but not solve the book for
+the protagonists. He is not a clue dispenser. He does not hand over the list, name
+the next destination, provide an archive key or explain JASON.
 
 Preferred route:
 
-The ex-insider may come through Anouk's personal/social history after her first
-contact with Moth. Anouk knows of them rather than knowing them cleanly: a person
+Ruben comes through Anouk's personal/social history after her first
+contact with Moth. Anouk knows of him rather than knowing him cleanly: a person
 adults stopped naming, an invitation that disappeared, a former guest or colleague
 reduced to "difficult," "unwell," "too exact," "bad with context" or otherwise
-unreliable. This makes the ex-insider character-earned rather than plot-assigned.
+unreliable. This makes Ruben character-earned rather than plot-assigned.
 
 Anouk should not be mysterious about the name for theatrical reasons. She may know
 the name and be willing to say it in a room. But she should not name them through
@@ -522,7 +548,7 @@ She offers the absent name only after Moth/Pieter demonstrate restraint and afte
 she understands that correction alone will not stop the wrong answer from
 travelling.
 
-If used, the ex-insider can point them toward the fire: a past containment or
+Ruben points them toward the fire: a past containment or
 sabotage operation where someone died. This should not be presented as a
 glamorous assassination or as a clean murder order. It should feel like the way
 institutions actually kill: an authorized intervention, a narrow objective, a
@@ -531,8 +557,8 @@ foreseeable consequence. The fire gives the danger ratchet body and proves that
 JASON's secrecy has crossed from reputational/procedural harm into lethal
 institutional action.
 
-They may also show life partly outside Recall. This should not be romanticized as
-wisdom, purity or simple privacy. The ex-insider lives partly off-grid because
+Ruben may also show life partly outside Recall. This should not be romanticized as
+wisdom, purity or simple privacy. He lives partly off-grid because
 Recall made their damage too portable: an old failure, warning, scandal,
 misclassification or source context followed them until ordinary institutions
 could not meet the person without also meeting the summary.
@@ -547,8 +573,8 @@ Off-grid life in 2048 should cost them:
   trust;
 - freedom that is real but not clean.
 
-This can replace some of Koen's old outside-Recall work without making the
-ex-insider a clue route. They provide a lived answer to the question: what does a
+This can replace some of Koen's old outside-Recall work without making Ruben
+a clue route. He provides a lived answer to the question: what does a
 person become when being accurately summarized has already harmed them?
 
 Possible domains:
@@ -560,7 +586,7 @@ Possible domains:
 - migration standing;
 - AI assurance dissent.
 
-What they give:
+What Ruben gives:
 
 - recognition of the grammar;
 - a lived consequence;
@@ -629,40 +655,82 @@ Do not make Anouk already rebellious. Do not make her useful to Moth before she
 chooses to act. Her intelligence is social, trained by manners, omission, rank,
 old rooms and reputational pressure.
 
-### 19. Arrival Order - rewrite
+### 19. What Her Father Knew
 
-Moth and Anouk meet. Anouk gives a contaminated correction, not clean proof. She
-knows the social ecology from inside but does not know the whole map and does not
-pretend to.
+Anouk asks Elias family questions because Marc is being made into the wrong clean
+answer. Elias admits intentional nearness, but not the whole map.
 
-Change:
+Function:
 
-The question shifts from "which person filled the gap?" to "what kind of room
-made these people available before the gap existed?"
+The reader learns that some people were kept near future trust without yet
+receiving JASON, the list, the fire or the seminar-room history.
 
-Cost:
+### 20. The Correction Around Her
 
-Anouk becomes material to the query by trying to correct it.
+Soft containment touches Anouk's ordinary work. Marc withdraws, her professional
+presence becomes source context, and she sees that quiet correction can make her
+accurate and unusable.
 
-### 20. The Guest Wall
+Function:
 
-Lommerwoud or a similar hospitality site becomes necessary because Anouk's
-correction points toward a physical social ecology, not because Dries or an
-ex-insider handed over a next location.
+Anouk earns the decision to step outside proper channels.
 
-On page:
+### 21. Bad With Context
 
-They go physically. Initial help is polite. Then the request is reclassified
-while they are there: access narrows, a staff member receives a message, a box
-becomes unavailable, or a permitted archive view becomes visitor-history context
-only.
+Ruben appears through Anouk's old social/family knowledge. He gives the Arnhem
+fire, Mira van Oost, the public clarification three days before the fire, and
+service cabinet twelve.
 
-Discovery:
+Function:
 
-JASON becomes a physical, boring, respectable thing: a wall, guest book, seminar
-photograph, folder, badge list, roster or archive slip.
+The danger ratchet gains body without making all JASON a murder machine. Ruben is
+compromised and directional, not clean proof.
 
-### 21. The List Fragment
+### 22. Service Cabinet Twelve / The Public Side
+
+Follow Ruben's direction. Moth tests public operational state, maintenance
+training material, custody residue, insurer/owner traces and the contradiction
+around the supposedly unoccupied archive wing.
+
+Function:
+
+Ruben's story becomes checkable without quoting Ruben. A public fact becomes
+dangerous. This can earn a later physical/custody route, but not automatically a
+Lommerwoud chapter.
+
+### 23. The Door Closes Behind Them
+
+Delayed containment changes one or two earlier routes: Dries becomes managed,
+the maintenance object becomes privacy-limited, a custodian becomes wary, or
+the old clarification route gains bad-context handling.
+
+Function:
+
+The protagonists see that the issue is not one missing fact but the sequence being
+made unusable.
+
+### 24. Arrival Order - quarry only
+
+Keep only the useful residue: Anouk's first collision with Moth and the insight
+that old rooms trained people in standing. Do not preserve the old abstraction
+ladder or use it as a direct route to another set piece.
+
+### 25. The Guest Wall / Lommerwoud - optional quarry
+
+Status: downgraded. Lommerwoud or a similar hospitality site is no longer a
+necessary chapter. Arnhem is the default physical route.
+
+Use only if the Arnhem trail produces a venue, foundation, ownership or custody
+link that cannot do its work inside Arnhem. If restored, keep it brief: one wall,
+roster, staff memory or old image creates a contradiction; the place becomes
+careful; they leave with less than they wanted.
+
+Function:
+
+Lommerwoud can supply old European respectability and physical residue, but it
+should not become a second large mystery destination or the proof itself.
+
+### 26. The List Fragment
 
 They obtain or reconstruct the first real list fragment.
 
@@ -692,7 +760,9 @@ Do not imply all listed people are agents. Do not make the fragment complete.
 
 ## Movement V - Containment And Authentication
 
-### 22. Dries Is No Longer Reachable
+The sequence below remains provisional after the Arnhem trail. The order is more important than the exact chapter count.
+
+### 27. Dries Is No Longer Reachable
 
 The delayed cost from Dries lands. He is now protected, reclassified or routed
 through managed channels. He is not deleted; he is made unusable as spontaneous
@@ -703,7 +773,7 @@ Function:
 The reader feels delayed containment. JASON did not stop the meeting. It made the
 meeting harder to prove afterward.
 
-### 23. Anouk Becomes The Explanation
+### 28. Anouk Becomes The Explanation
 
 Public or semi-public context starts framing Anouk's family knowledge as motive,
 contamination or inheritance drama.
@@ -716,7 +786,7 @@ Room He Was In`, but refit them around the list, not abstract governance.
 Elias or Marc may try to "stabilize" her context. This should feel protective
 and coercive at once.
 
-### 24. The Handle
+### 29. The Handle
 
 Pieter and Koen make the old infrastructure artifact legible. The point is not
 that JASON caused NAT or controlled the internet. The point is that early JASON
@@ -729,7 +799,7 @@ Function:
 
 This widens JASON without listing domains.
 
-### 25. Ruth / Not One Of Yours
+### 30. Ruth / Not One Of Yours
 
 An independent validator searches her own pre-contact holdings and finds enough
 parallel material to stop the chain being only Pieter / Moth / Anouk / Amsterdam.
@@ -739,7 +809,7 @@ Compress:
 The proof of independence should be sharp. Ruth's voice matters; the
 classification debate does not.
 
-### 26. The Sequence Is Attacked
+### 31. The Sequence Is Attacked
 
 A public or institutional summary gets there first. It tells a version that is
 not false but makes the chain look motivated:
@@ -747,7 +817,7 @@ not false but makes the chain look motivated:
 - founder interest;
 - grieving family proximity;
 - contaminated daughter;
-- optional damaged pressure witness;
+- damaged pressure witness;
 - old physical residue;
 - old photo;
 - speculative linkage.
@@ -756,7 +826,7 @@ Function:
 
 Every fragment survives. The sequence is what is being killed.
 
-### 27. Distributed Held Disclosure
+### 32. Distributed Held Disclosure
 
 Pieter proposes the move that lets them survive without pretending JASON cannot
 hurt them.
@@ -783,7 +853,7 @@ JASON can still harm people, but it no longer has a single point of suppression.
 If it destroys or silences one node, the interference itself becomes evidence for
 the others.
 
-### 28. Public Tariq
+### 33. Public Tariq
 
 Samira hears "Amsterdam" or her own sentence used publicly. Mila feels the social
 cost at school or with friends.
@@ -796,7 +866,7 @@ The book shows that public attention also prepares people for use.
 
 ## Movement VI - Exposure
 
-### 29. The Physical Chain
+### 34. The Physical Chain
 
 Moth, Anouk and allies assemble enough dated physical provenance to make the
 placement-list strand answerable:
@@ -814,7 +884,7 @@ Because of the distributed held disclosure, this proof does not depend on one
 clean archive or one heroic witness. It depends on sequence surviving across
 several limited custodians.
 
-### 30. The First Strand Goes Public
+### 35. The First Strand Goes Public
 
 The exposed strand becomes public.
 
@@ -845,7 +915,7 @@ explained here. Hint only:
 
 This prepares Book III without turning Book II into a dossier.
 
-### 31. The Current Operation Fails
+### 36. The Current Operation Fails
 
 The captured certification / continuity route is suspended, blocked or made
 unusable in its hidden form.
@@ -867,7 +937,7 @@ Show a concrete cost:
 The victory should hurt the protagonists' moral confidence without making the
 exposure wrong.
 
-### 32. The First Face
+### 37. The First Face
 
 Anouk confronts Elias after public exposure. He admits enough to matter:
 
@@ -882,7 +952,7 @@ Function:
 
 JASON gets a family face without becoming Elias's book.
 
-### 33. What We Saw
+### 38. What We Saw
 
 Elias transfers or reveals the partial JANUS archive under public-release
 pressure.
@@ -904,7 +974,7 @@ warning and a way of unloading guilt.
 
 ## Movement VII - Allowed To End
 
-### 34. The Food Left
+### 39. The Food Left
 
 Samira, Noor and Mila decide what, if anything, can be given of Tariq after
 public attention has made him useful.
@@ -912,7 +982,7 @@ public attention has made him useful.
 The decision should come faster than in the current draft, but keep food,
 fatigue, vetoes, disagreement and household texture.
 
-### 35. Allowed To End
+### 40. Allowed To End
 
 Samira holds a one-time live witnessing.
 
@@ -946,7 +1016,7 @@ Likely keep mostly:
 - `Until Nine`
 - `Name One`
 - `The House Rests`
-- `The Guest Wall`
+- `The Guest Wall` - quarry only unless restored by Arnhem evidence
 - `The Room He Was In`
 - `What People Meant`
 - `What It Saved`
@@ -1021,7 +1091,7 @@ This outline works only if:
 - danger arrives with delay rather than instant omniscience;
 - physical artifacts have human keepers and costs;
 - JASON becomes older and wider through implication, not enumeration;
-- any ex-insider widens damage and scope without becoming a clue dispenser;
+- Ruben widens damage and scope without becoming a clue dispenser;
 - Samira remains local and emotionally sovereign over Tariq;
 - public exposure is necessary and unjust;
 - Pieter's distributed disclosure is smart but morally risky;

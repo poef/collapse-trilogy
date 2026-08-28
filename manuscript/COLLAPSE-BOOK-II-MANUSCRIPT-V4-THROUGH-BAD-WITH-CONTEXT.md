@@ -9428,7 +9428,14 @@ and the bad hand standing in the hall because he would not come farther in.
 
 No source offered the name.
 
-That was almost comforting.
+Her own memory did, which was worse.
+
+Not as an answer. As a woman laughing in the kitchen years ago and saying,
+Ruben, if you bleed on the tiles again, Elias will make it institutional.
+
+Ruben Aalders.
+
+The name belonged to Anouk before it belonged to the question.
 
 "I need ten minutes," she said.
 
@@ -9543,6 +9550,16 @@ one would confuse it with ceremony.
 
 "Somewhere with bad acoustics," she said. "And no helpful walls."
 
+She did not send Ruben a message. She sent one to the place: a counter note to
+the coffee stall, addressed to no personal account and no official role.
+
+**If the man with the green-tape box still leaves things with you, tell him
+Anouk van der Velde will wait at 11:16. No subject. No answer required.**
+
+If that was not enough, she did not want the meeting.
+
+The stall returned no confirmation. That was either good practice or bad manners.
+
 She ended the call and returned to the bicycle.
 
 Mr. Demir's mother had sent a second voice note. Harun opened it, listened, and
@@ -9612,11 +9629,13 @@ That was exactly why Anouk had not asked for him.
 
 They waited.
 
-At 11:16, a man came out of the service corridor carrying a cardboard box with no
-label and one split corner repaired with green tape. He was older than Anouk
-remembered and younger than the silence around his name. His hair had gone white
-in a blunt, practical way. The three bad fingers were still held close to his
-chest.
+At 11:13, the vendor set a cardboard box with one split corner repaired in green
+tape beside the service door and did not look at Anouk.
+
+At 11:16, a man came out of the service corridor and picked up the box. He was
+older than Anouk remembered and younger than the silence around his name. His
+hair had gone white in a blunt, practical way. The three bad fingers were still
+held close to his chest.
 
 He looked at Anouk first.
 
@@ -9920,8 +9939,8 @@ At the top of the stairs, Moth opened a message to Pieter.
 
 She wrote:
 
-**Arnhem archive. 2041. Mira van Oost. Clearance clarification three days before.
-Public operational state. Service cabinet twelve. Source identity withheld.**
+**Arnhem archive. 2041. Clearance clarification three days before. Public
+operational state. Service cabinet twelve. Source identity withheld.**
 
 Then she stopped.
 
@@ -9942,3 +9961,495 @@ Anouk read it over her shoulder.
 Moth sent the message.
 
 "No."
+
+---
+
+# The Public Side
+
+Moth did not go to Arnhem to investigate the fire.
+
+She went to ask for training material.
+
+There was a difference large enough to matter to a public desk and small enough
+for anyone else to laugh at. Fire records had victims, insurance, staff injury,
+family contact, repair history, blame. Training material had diagrams. Old
+versions. Mistakes nobody had been frightened of when they were made.
+
+Anouk came because she knew what happened when a question arrived without the
+person who knew how to be embarrassed by it.
+
+Pieter did not come.
+
+He had answered Moth's message at 12:04 with one line.
+
+**Ask for the thing that taught people what to do, not the thing that later
+explained what had happened.**
+
+Then nothing.
+
+Moth respected him for that and distrusted him anyway.
+
+The Arnhem Public Learning Annex stood where the old archive had not stood. That
+was the first thing Moth disliked. The building had been moved twenty-six metres
+toward the river after the fire, which meant every public surface could truthfully
+say the rebuilt annex did not occupy the damaged footprint. A small bronze strip
+in the pavement marked the old wall line. People crossed it without looking down.
+A courier stopped on it to adjust the straps on a box of medical filters. A child
+pressed one foot on each side and declared herself in two buildings.
+
+The child's father laughed.
+
+Anouk looked away first.
+
+"Too much?" Moth asked.
+
+"No," Anouk said. "Too ordinary."
+
+Inside, the annex smelled of clean air, old fabric and a little coffee. The public
+desk was not a counter anymore but it still wanted to be one. It had a low curve
+of pale material, three stools, two standing positions and a strip of moss behind
+glass because every civic building had been told to have one living thing that did
+not answer questions.
+
+A man at the desk was repairing the corner of a name badge with transparent tape.
+He wore the careful expression of someone doing a task the building would have
+handled if he had trusted it with small shame.
+
+"Public learning request," Moth said.
+
+He looked relieved. "Those are mostly easy."
+
+"Mostly is fine."
+
+"Topic?"
+
+"Archive continuity incident, 2041. First public training package. Local
+maintenance diagram, if still included."
+
+The man touched the desk once. The surface lit under his hand.
+
+"The 2041 fire?"
+
+"Training package," Moth said.
+
+He smiled without being offended. Good desks taught people how not to be offended.
+
+"First version?"
+
+"If available."
+
+"The first version is ugly."
+
+"Better."
+
+Anouk stood slightly behind Moth and to her left. Not subordinate. Not witness.
+The position of someone who might still leave if the question became a thing she
+had not agreed to ask.
+
+The man read the request. His badge, now holding together, said **Daan Vermeer**.
+
+"Professional or public?" he asked.
+
+"Public."
+
+"You have professional standing."
+
+"I know."
+
+"Using public standing will give you less."
+
+"That is the point."
+
+Daan considered this, then looked at Anouk. Anouk gave him nothing helpful.
+
+"Learning table three," he said. "You can view, quote and cite current public
+material. First-version material may carry obsolete instruction warnings. If you
+need certified custody, that becomes professional."
+
+"I don't."
+
+"People often discover they do."
+
+"I am trying not to."
+
+He almost smiled. "Table three, then."
+
+Learning table three had a chair that adjusted for Moth before she sat down and a
+second chair that waited for Anouk to ask. Anouk did not ask. She stood with her
+hands in the pockets of her coat and watched the table wake.
+
+The first answer came easily.
+
+**Arnhem Archive Continuity Incident Learning Package. Public release 2042.**
+
+Below it, the current version arranged itself into clean tiles: evacuation
+learning, battery isolation, staff welfare, climate load, visitor routing, archive
+triage. Every tile had the look of something that had survived committees.
+
+Moth did not touch the tiles.
+
+"First version," she said.
+
+The table asked whether she understood that older public learning material could
+contain superseded terms, inaccurate floor references and non-current safety
+recommendations.
+
+"Yes."
+
+The table asked whether she intended to rely on obsolete material for current
+safety decisions.
+
+"No."
+
+The table asked whether she wanted the obsolete material softened into current
+instructional equivalence.
+
+"Absolutely not."
+
+Anouk made a small sound.
+
+Moth looked up.
+
+"That one was personal," Anouk said.
+
+"A little."
+
+The first version arrived without ceremony.
+
+It was not a secret. It was worse than a secret because it had survived by being
+boring. A flat building plan, grey and green, with arrows for local maintenance
+routes and little numbered rectangles for service cabinets. The old archive wing
+sat on the left of the diagram, narrower than Moth had imagined. Storage rooms.
+Cold aisle. Staff stair. Local override points.
+
+Cabinet twelve was a green rectangle beside a corridor marked **temporary
+holdings / climate-separated**.
+
+Moth did not lean closer. Leaning closer made people believe in drama.
+
+"There," Anouk said.
+
+"I see it."
+
+"I was checking whether you were capable of saying so."
+
+"Barely."
+
+Moth opened the public caption.
+
+**Service Cabinet 12: local climate override, emergency access confirmation,
+manual suppression relay. Removed in current training version; function migrated
+to central continuity control after 2041 incident review.**
+
+"Local," Anouk said.
+
+"Yes."
+
+"Not remote."
+
+"Not only remote."
+
+"Do not do that."
+
+Moth kept reading.
+
+The public report had said remote clearance had accepted the old wing as
+unoccupied. Cabinet twelve said the building had once kept a local way to
+disagree.
+
+Not proof.
+
+Direction.
+
+Moth asked for the version history of the training package.
+
+The table gave it to her.
+
+No hesitation. No warning.
+
+2042.0: first public learning release.
+
+2042.3: staff-welfare language updated.
+
+2043.1: obsolete access advice removed.
+
+2045.6: climate-risk lesson merged with regional storage standard.
+
+2047.2: visitor-facing material harmonized.
+
+Anouk read the dates over her shoulder.
+
+"Still public," she said.
+
+"Still dull."
+
+"Dull things are proud of themselves."
+
+"That sounded like something I would say."
+
+"Then I withdraw it."
+
+Moth requested the underlying public change note for 2043.1.
+
+The table showed a summary.
+
+**Obsolete local confirmation references removed to prevent confusion regarding
+remote continuity authority. No current operational relevance.**
+
+Moth looked at the line for longer than it deserved.
+
+"What?" Anouk asked.
+
+"It says the local disagreement was confusing."
+
+"Was it?"
+
+"Probably."
+
+"That is not an answer."
+
+"It is the kind available from public training material."
+
+She requested cited source fields for 2043.1.
+
+The table paused.
+
+Not long. Not enough to call it resistance. A civic system taking breath before
+answering a question that had become less boring.
+
+Then it showed four source fields.
+
+**Incident review summary.**
+
+**Staff-impact consultation.**
+
+**Regional archive insurance reconciliation.**
+
+**Operational state clarification, 17 June 2041.**
+
+Moth did not move.
+
+Anouk did.
+
+She put one hand on the back of the chair the table had offered her and did not
+sit.
+
+"Three days before," she said.
+
+"Yes."
+
+"Is that Ruben's clarification?"
+
+"Do not attach him."
+
+Anouk took her hand off the chair.
+
+"Is that the clarification?"
+
+Moth requested the public description.
+
+The table answered.
+
+**Operational state clarification, 17 June 2041. Public-side correction. Scope:
+temporary holdings occupancy, local maintenance status, pending access exception.
+Later absorbed into incident welfare context. Individual details restricted.**
+
+The words were mild. They had been folded so carefully that no edge pointed
+anywhere.
+
+"Pending access exception," Anouk said.
+
+The name Ruben had given them did not appear.
+
+Daan appeared beside the table with two cups of water on a tray.
+
+"The annex offers water when a learning request pauses for more than twenty
+seconds," he said. "I usually pretend it was my idea."
+
+"Thank you," Anouk said.
+
+Moth did not thank him quickly enough.
+
+Daan looked at the table.
+
+His expression changed before the surface did.
+
+That mattered.
+
+"Are you requesting certified source custody?" he asked.
+
+"No."
+
+"Then I should tell you that public descriptions are not suitable for allegation."
+
+"I am not alleging."
+
+"Good."
+
+He hated saying it. Not much. Enough.
+
+The table added a narrow grey line under the clarification.
+
+**Expanded access may affect surviving staff and family welfare protections.
+Human review recommended before continuation.**
+
+Daan read it with them.
+
+"That was not there," Anouk said.
+
+"It can appear when a public request nears restricted welfare material," Daan
+said.
+
+"Did you ask it to appear?"
+
+"No."
+
+"Did someone?"
+
+He touched the repaired corner of his badge.
+
+"The system recommends. A person decides whether the recommendation matters."
+
+Moth liked him for answering exactly and disliked the fact that liking him would
+make him harder to use.
+
+"Are you the person?" she asked.
+
+"Not for this. I can continue public display. I cannot help you cross into
+expanded source without making myself part of why you crossed."
+
+"We are not asking you to."
+
+"You just did."
+
+He stepped away before either of them could make him decide more.
+
+Anouk took one cup of water and drank half of it. Her hand shook once after she
+lowered the cup, not during. Training.
+
+Moth requested a static public capture of the current display.
+
+The table allowed it.
+
+**Capture includes post-request welfare recommendation. Use context attached.**
+
+"No," Moth said.
+
+She cancelled the capture.
+
+"Why?" Anouk asked.
+
+"Because then the warning becomes part of what we have."
+
+"It is part of what happened."
+
+"Not yet."
+
+"You are choosing the sequence."
+
+"I am trying to preserve one."
+
+Anouk almost said something sharp. Moth waited for it because she had earned it.
+
+Instead Anouk said, "Can we preserve what was visible before the warning?"
+
+"Maybe."
+
+Moth requested the learning package 2042.0 diagram only, no expanded source, no
+current-session advisory, no welfare-adjacent description.
+
+The table answered at once.
+
+**Public diagram capture available. Obsolete instruction warning attached.**
+
+Moth accepted the public diagram capture. Cabinet twelve came with it, green and
+small and unashamed.
+
+Then she asked one more question.
+
+"Can the public system tell me who signed the first training package?"
+
+The table answered at once.
+
+**Training package 2042.0 public release authorized by Arnhem Archive Continuity
+Learning Group. Maintainers: Regional Archive Network; Municipal Training Bank;
+Care Federation Trust.**
+
+No person.
+
+No secret.
+
+Three respectable nouns standing where signatures should have been.
+
+Anouk smiled without warmth.
+
+"There are your signatures," she said.
+
+"No," Moth said. "There are three places where signatures should be."
+
+"Those maintainers still exist," Anouk said.
+
+"All three?" Moth asked.
+
+"In forms. Legally. Two merged. One renamed. The training bank is under European
+continuity learning now. Old local packages still keep the original maintainer
+fields."
+
+"Most people don't care."
+
+"Most people are wise."
+
+The table pulsed once.
+
+The learning package remained open. Nothing vanished. The public diagram still
+sat there. Cabinet twelve did not become hidden. The maintainer line did not
+alter itself into kindness.
+
+Instead, under the session header, a new note appeared.
+
+**This request may be associated with Amsterdam-adjacent sequence claims. Public
+learning access remains available. Expanded source support requires review.**
+
+Moth closed the package herself.
+
+"We have enough."
+
+"No," Anouk said.
+
+"Enough for now."
+
+Outside, the bronze strip still crossed the pavement. The child with one foot in
+each building was gone. A small maintenance cart stood over the line instead,
+waiting politely for someone to move a planter.
+
+Moth sent Pieter the public diagram capture and the maintainer line.
+
+No Ruben.
+
+No source.
+
+No Mira, not yet.
+
+Then she added:
+
+**The clarification is real. Three days before. Later absorbed into welfare
+context. Cabinet twelve existed in first public training version. Maintainers are
+institutions, not people. Do not ask for signatures yet.**
+
+Pieter's answer came after eight seconds.
+
+**Understood.**
+
+Then, after another four:
+
+**I am going to want signatures.**
+
+Moth showed Anouk.
+
+Anouk read it and surprised Moth by laughing.
+
+"At least he knows himself," she said.
+
+The annex doors opened behind them for someone else. Inside, table three would be
+clear again. Public material. Obsolete instruction. Water after twenty seconds.
+Nothing secret in it.

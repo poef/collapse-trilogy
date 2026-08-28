@@ -67,7 +67,7 @@ Where older planning files conflict with these, treat them as historical quarry 
 ## Current structural hypothesis
 
 - **Book I:** no-Elias long-life character novel. Two-line confession → Berlin → first JANUS echo as visible Pieter/fake-collective mystery → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam. Hidden-side / Elias-world chapters are removed from active Book I and preserved as quarry for Book II or later.
-- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. Amsterdam exposes the available-human rule: Tariq's death becomes legible because Samira's mere availability could be treated as enough human assurance before she answered. The 09:00 Samira/Sanne meeting is the midpoint victory: they are counted because they are present, refuse that use, and defer the annex. The victory creates the next engine. The system repairs the human-assurance gap by widening toward other, less direct people who can still be made reachable enough. Pieter recognizes this as a prepared-bridge pattern, not a single bad rule. Moth and Pieter then need stubborn external evidence that such bridges were prepared before the roles required them, leading toward Anouk, Lommerwoud and a partial dated placement / assurance list. JASON is real, factional and historically porous, but Book II exposes one strand and one method, not the whole map. Convergence continues anyway.
+- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. Amsterdam exposes the available-human rule: Tariq's death becomes legible because Samira's mere availability could be treated as enough human assurance before she answered. The 09:00 Samira/Sanne meeting is the midpoint victory: they are counted because they are present, refuse that use, and defer the annex. The victory creates the next engine. The system repairs the human-assurance gap by widening toward other, less direct people who can still be made reachable enough. Pieter recognizes this as a prepared-bridge pattern, not a single bad rule. Moth and Pieter then need stubborn external evidence that such bridges were prepared before the roles required them, leading toward Anouk, the Arnhem fire trail and eventually a partial dated placement / assurance list. JASON is real, factional and historically porous, but Book II exposes one strand and one method, not the whole map. Convergence continues anyway.
 - **Book III:** provisional title **Chrysalis**. Current strongest form is a
   time-jump mosaic / inverse Canterbury rather than another linear
   investigation. Roughly eight to twelve years after Book II, JANUS-style
@@ -194,6 +194,12 @@ unexplained.
 For Book II, the current governing route is the V4 remainder scaffold:
 `planning/BOOK-II-V4-REMAINDER-DRAFTING-SCAFFOLD-2026-08-27.md`.
 
+Active Book II V4 manuscript:
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md` now contains the refactored
+commercial/literary thriller core through `The Public Side`. The temporary
+post-`Cleared` test sequence has been folded back into this main manuscript.
+Continue drafting in the main V4 file.
+
 Current V4 Book II bridge:
 
 1. Keep the 09:00 midpoint victory in `Name One`.
@@ -205,14 +211,17 @@ Current V4 Book II bridge:
 5. Pieter recognizes this as a prepared-bridge pattern, not proof of a list yet.
 6. Moth and Pieter need stubborn external evidence because live system traces can
    clean, summarize or recontextualize themselves.
-7. The chase then leads toward Anouk, Lommerwoud and a partial dated placement /
-   assurance list.
+7. Anouk enters when Marc becomes the wrong clean answer; Elias admits some
+   intentional nearness; Ruben gives the Arnhem fire trail; `The Public Side`
+   corroborates the public clarification and service-cabinet route without
+   exposing Ruben or proving the whole network.
 
 Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
 the route to Sanne and a humane example of protected objection made difficult to
 use. Do not introduce Anouk because the outline needs her; she enters when the
 repair/guidance path produces a wrong simplification that touches her own
-family-adjacent knowledge.
+family-adjacent knowledge. Arnhem is now the default physical-residue route.
+Lommerwoud / `The Guest Wall` is downgraded to optional quarry only.
 
 The older post-midpoint notes below are quarry and may contradict the current V4
 route. They preserve usable scenes, pressure and residue, not binding sequence.
