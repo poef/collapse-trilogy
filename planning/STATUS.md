@@ -196,9 +196,10 @@ For Book II, the current governing route is the V4 remainder scaffold:
 
 Active Book II V4 manuscript:
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md` now contains the refactored
-commercial/literary thriller core through `The Public Side`. The temporary
+commercial/literary thriller core through `No Blessing`. The temporary
 post-`Cleared` test sequence has been folded back into this main manuscript.
-Continue drafting in the main V4 file.
+Continue drafting one chapter at a time in the main V4 file, with a purpose
+summary before drafting and a small editorial pass after each new chapter.
 
 Current V4 Book II bridge:
 
@@ -215,6 +216,10 @@ Current V4 Book II bridge:
    intentional nearness; Ruben gives the Arnhem fire trail; `The Public Side`
    corroborates the public clarification and service-cabinet route without
    exposing Ruben or proving the whole network.
+8. `No Blessing` brings Samira/Mila back through household pressure and public
+   slogan leakage. Pieter asks directly before allowing Amsterdam to become
+   comparison material; Samira refuses to bless the investigation and gives only
+   a boundary: start with the other death, not with Tariq.
 
 Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
 the route to Sanne and a humane example of protected objection made difficult to

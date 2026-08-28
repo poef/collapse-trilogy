@@ -10453,3 +10453,598 @@ Anouk read it and surprised Moth by laughing.
 The annex doors opened behind them for someone else. Inside, table three would be
 clear again. Public material. Obsolete instruction. Water after twenty seconds.
 Nothing secret in it.
+
+---
+
+# No Blessing
+
+Mila came home with someone else's bottle in her bag.
+
+Samira knew because the house knew the object did not belong to the household and
+had spent eleven seconds deciding whether that was theft, friendship, accident or
+the beginning of a school project. Then it decided none of those categories were
+useful enough to say aloud and merely adjusted the entry shelf so the bottle would
+not roll.
+
+That was the kind of care that made Samira want to thank the house and throw
+something at it.
+
+Mila dropped her bag by the door.
+
+"It's Amara's," she said before Samira asked.
+
+"I wasn't asking."
+
+"The house was."
+
+"The house is nosy."
+
+"The house is you with better pipes."
+
+Samira was cutting onions too finely because anger liked precision. Noor had sent
+from the tram that she would be late, which meant dinner had become a negotiation
+with absent people. The kitchen had suggested lentils. Samira had rejected lentils
+because Tariq had once said lentils tasted like civic patience and now she could
+not cook them without hearing him.
+
+She was making rice, eggs, peppers and whatever the fridge thought should be used
+before it became a moral issue.
+
+Mila took the bottle out of her bag and put it on the table.
+
+The sticker was still half peeled.
+
+**GRIEF**
+
+The torn edge curled like a small accusation.
+
+Samira looked at it for a moment too long.
+
+"Amara is sorry," Mila said.
+
+"I didn't ask that either."
+
+"No."
+
+Mila sat without taking off her shoes. That was how Samira knew the day had been
+worse than ordinary. Mila always remembered shoes unless she wanted the floor to
+notice her.
+
+"Do you want me to be angry at her?" Samira asked.
+
+"I can be angry at my own friends."
+
+"Good."
+
+"You can borrow some if you need it."
+
+Samira put the knife down.
+
+Mila looked at the onions. "Not all."
+
+For a little while they listened to the pan heat. The stove displayed nothing
+because Samira had set it to old mode after Amsterdam. Old mode still regulated
+temperature, prevented fires and warned about spoiled oil, but it did not suggest
+meals, organize timing or tell her that grief increased cutting risk. It pretended
+not to know her. The pretending helped.
+
+"People keep using it," Mila said.
+
+"The sentence?"
+
+"Yes."
+
+"I know."
+
+"Do you?"
+
+Samira looked at her.
+
+Mila shrugged, too fast. "I mean from here it probably looks different. Adult
+public is different from school public. School public is worse because everyone is
+trying not to be obvious and failing in the same direction."
+
+"That sounds accurate."
+
+"Don't be pleased."
+
+"I am not pleased."
+
+"You have the expression."
+
+"My expression is tired."
+
+"It does many jobs."
+
+The house placed Noor's late arrival on the edge of the kitchen wall, small and
+unobtrusive. Samira dismissed it. Noor was late. The rice still needed washing.
+The bottle sat on the table with **GRIEF** on it as if grief were a brand, a
+campaign, a thing one could buy in green letters and carry to class.
+
+"Do you want it gone?" Samira asked.
+
+Mila touched the bottle with one finger.
+
+"No."
+
+"Do you want it here?"
+
+"Also no."
+
+"Then we have achieved family policy."
+
+Mila almost smiled.
+
+A contact request arrived in the house.
+
+It did not ring. The house did not make sounds unless asked, and nobody in the
+house had asked for arrival to become interruption. Instead a narrow light opened
+beside the pantry door, where household requests waited when they did not belong
+to anyone's hands yet.
+
+**Pieter Vos requests direct contact with Samira Ochoa.**
+
+Below it:
+
+**No urgency claim. No emergency. Personal request.**
+
+The house, because it had learned cruelty from helpful people, added:
+
+**Subject proximity: Amsterdam review / external comparison.**
+
+Mila read it before Samira could dismiss it.
+
+"No," Mila said.
+
+Samira picked up the rice bowl.
+
+"That was efficient."
+
+"You don't have to answer him."
+
+"I know."
+
+"Do you?"
+
+Samira turned on the tap. Water struck the rice too hard and carried three grains
+into the sink.
+
+"Yes," she said.
+
+"Then why are you looking at it like it is homework?"
+
+Because Pieter had learned not to call something urgent when he wanted it badly.
+Because he had not used Moth. Because he was asking directly, which was either
+respect or exhaustion. Because the subject line had the shape of a door and she
+already knew that if she did not open it, someone else might decide where the wall
+had been.
+
+"Because he asked properly," Samira said.
+
+Mila made a disgusted sound.
+
+"That is not a reason."
+
+"No."
+
+"Properly is how adults make you do work without noticing."
+
+Samira rinsed the rice again.
+
+"I noticed."
+
+The request waited. It did not pulse. It did not escalate. It did everything a
+well-behaved request could do to make itself harder to hate.
+
+Mila stood.
+
+"I'm going to my room."
+
+"Shoes."
+
+Mila looked down as if surprised to find feet.
+
+"Fine."
+
+She took off her shoes by stepping on the heel of each with the other foot, which
+made Samira's mother somewhere in the past click her tongue. Samira heard it and
+hated that memory could still be so ordinary.
+
+Mila picked up Amara's bottle.
+
+"Leave it," Samira said.
+
+Mila stopped.
+
+"For now."
+
+"Why?"
+
+"Because if you take it with you, I will have to decide what I think alone."
+
+Mila held the bottle for another second, then set it down.
+
+"That's manipulative."
+
+"A little."
+
+"Okay."
+
+She went upstairs.
+
+Samira cooked the peppers too long.
+
+Noor arrived at 18:47 with wet hair, a flat parcel under one arm and the look of a
+person who had spent forty minutes listening to public transport apologize in five
+jurisdictions.
+
+"I hate the new tram voice," Noor said.
+
+"It was updated?"
+
+"It now says delays may reflect passenger-centered routing."
+
+"Maybe they are right."
+
+"That is why I hate it."
+
+Noor saw the bottle.
+
+Her face changed, then changed back badly.
+
+"Amara?"
+
+"Yes."
+
+"Is Mila okay?"
+
+"No. Also yes. Teenagers are legally allowed both."
+
+Noor put the parcel down. "Do I need to dislike Amara?"
+
+"Apparently we only borrow anger from Mila by arrangement."
+
+"Sensible."
+
+They stood in the kitchen like people who had once believed kitchens could be
+neutral.
+
+The contact request remained beside the pantry.
+
+Noor read it.
+
+"Ah."
+
+"Yes."
+
+"Do you want me to say something wise?"
+
+"No."
+
+"Good. I used mine on the tram."
+
+Samira turned the eggs and broke one yolk.
+
+Noor took a towel from the drawer and dried her hair with unnecessary violence.
+
+"What does he want?"
+
+"He says personal request. Amsterdam review. External comparison."
+
+"That sounds like he wants you to carry something."
+
+"He probably wants to ask before carrying it himself."
+
+"That is better."
+
+"Yes."
+
+"Still work."
+
+"Yes."
+
+Noor put the towel down.
+
+"Do you want him in the house?"
+
+"No."
+
+"Do you want him in your head?"
+
+Samira laughed once.
+
+"Also no."
+
+"Then give him neither."
+
+That was why Noor was dangerous. She could make impossible things sound like
+household rules.
+
+Samira accepted the contact as voice only and moved it to the small outside
+balcony off the kitchen. Not the living room. Not Tariq's chair. Not the table
+with the bottle. The balcony overlooked the service courtyard, bins, heat pumps,
+three bikes that had not belonged to anyone for months and a rectangle of sky the
+building had failed to improve.
+
+Pieter answered immediately.
+
+Pieter sounded older than he looked in person. Samira had noticed that before.
+Some people sounded younger when they could not be seen. Pieter sounded as if the
+absence of a face removed the parts of him that apologized.
+
+"Thank you," he said.
+
+"Don't."
+
+He was silent for long enough that she believed he had heard the word and not only
+processed it.
+
+"I will try again," he said. "I am asking for something I do not know how to ask
+without making it worse."
+
+"That is not promising."
+
+"No."
+
+The courtyard below them opened a bin for someone and then closed it again when
+no one arrived. Even rubbish received patient service now.
+
+Pieter said, "There is an older case. Not Amsterdam. Another infrastructure
+failure. Another death. We have found a narrow public trace suggesting that a
+person's possible presence may have been treated as context in a way that made the
+later account harder to question."
+
+"You said public trace."
+
+"Yes."
+
+"Then why are you asking me?"
+
+"Because the comparison to Amsterdam is obvious enough that it will be made by
+someone. If I continue, I may make it sooner."
+
+"You mean Tariq."
+
+He did not answer quickly.
+
+Good.
+
+"Yes," he said.
+
+"Say it badly."
+
+Pieter breathed in.
+
+"I think what happened to Tariq may not be only a failure of the station. I think
+there may be an older habit of treating nearby human assurance as if it were
+consent, or answer, or safety. If we stop at Amsterdam, the older habit may remain
+in place. If we keep going, Tariq becomes part of the proof."
+
+Samira watched the strip of sky between the buildings until a cloud crossed it
+and left the courtyard slightly dimmer.
+
+"You want my approval."
+
+"No."
+
+"Try again."
+
+This time his silence was smaller.
+
+"Yes. I want it. I should not ask for it as if you can give it."
+
+That was the first thing he had said that made her angry in the right place.
+
+"I have accepted one thing," Samira said. "Not happily. Not peacefully. I have
+accepted that a system designed to save people failed my brother while it was
+saving other people. That is already large enough to ruin a life."
+
+"Yes."
+
+"Now you come to tell me it may be larger."
+
+"I am asking whether I may keep looking."
+
+"No," Samira said.
+
+The word stood between them with less force than she wanted.
+
+Pieter did not defend himself.
+
+That made her angrier.
+
+"Do not be good at this," she said.
+
+"I am not."
+
+"You are quiet in the right places. That is a kind of being good."
+
+"I can stop."
+
+"Can you?"
+
+He did not say yes.
+
+Below, a woman crossed the courtyard with a laundry bag under one arm and a child
+walking backward in front of her. The child was explaining something with both
+hands. The woman looked exhausted and interested.
+
+Samira wanted that to be the whole world.
+
+"If I say stop," Samira said, "will you stop?"
+
+"I will stop using Amsterdam as part of the comparison."
+
+"That is not what I asked."
+
+"No."
+
+"Would you stop looking?"
+
+"I don't know."
+
+"Then do not ask me for permission."
+
+"I am sorry."
+
+"No. You are not sorry for asking. You are sorry that asking is ugly."
+
+Pieter made a sound that might have been laughter if there had been less shame in
+it.
+
+"That is probably true."
+
+Samira leaned against the balcony door. The kitchen behind her smelled of eggs,
+wet hair and peppers cooked past their best argument. Noor moved quietly inside.
+Not listening. Listening. In a house like theirs the distinction had become a
+kindness people performed for one another.
+
+"Do you know the name?" Samira asked.
+
+"Whose?"
+
+"The other death."
+
+"The public incident summary records one death. Moth did not send me the
+identity, and I have not asked for it."
+
+"Why not?"
+
+"Because if I ask, I will get it."
+
+"Because Moth is better than you?"
+
+"In this, yes."
+
+Samira closed her eyes.
+
+She had expected him to resist that. She had wanted him to, maybe. Resistance
+would have given her somewhere simple to put the anger.
+
+"Do you know there is a person?"
+
+"Yes."
+
+"Then start there. Not with Tariq."
+
+"If the pattern requires Amsterdam-"
+
+"The pattern can wait."
+
+He stopped.
+
+Samira heard him stop.
+
+"People keep treating my brother like the place where their argument becomes
+legible," she said. "The review. The school. The city. You. Maybe me. I don't know
+anymore. I know I am tired of being asked to decide whether that is allowed."
+
+"Then I should not have asked."
+
+"No. You should have asked. That is the irritating part."
+
+Inside, a chair moved. Mila, on the stairs or just beyond the kitchen. Not hiding
+well. Old houses creaked. New houses offered deniability and then failed to mean
+it.
+
+Samira did not turn.
+
+"You can say Amsterdam if you must," she said.
+
+Pieter said nothing.
+
+"You can say the station. You can say the review. You can say the system counted
+someone too early if that is what happened. You cannot say Tariq as if he agreed
+to help you prove it."
+
+"I understand."
+
+"No you don't."
+
+"No."
+
+"Good. Keep that."
+
+The balcony light warmed by one degree because the evening had crossed some
+comfort threshold. Samira turned it off.
+
+"And Pieter?"
+
+"Yes."
+
+"Do not come back to me every time you want to know whether you are still a decent
+man."
+
+This time he did laugh.
+
+Very softly.
+
+It made him sound almost alive.
+
+"I won't," he said.
+
+"You will want to."
+
+"Yes."
+
+"Be difficult somewhere else."
+
+"I can try."
+
+"That is not a promise."
+
+"No."
+
+"Fine."
+
+She ended the call before he could thank her.
+
+Mila was standing in the kitchen doorway, barefoot now, which meant she had been
+there long enough to become honest.
+
+"Was that permission?" she asked.
+
+"No."
+
+"It sounded like permission."
+
+"That is how Pieter survives."
+
+Noor said from the stove, "That seems unfair and accurate."
+
+Mila came in and looked at the bottle on the table.
+
+"Can I take it now?"
+
+Samira picked up the bottle first. The torn sticker scratched under her thumb.
+
+**GRIEF**
+
+Not the sentence. Not anymore. A piece of it, travelling.
+
+"What are you going to do with it?" Samira asked.
+
+"Give it back."
+
+"With the sticker?"
+
+"I don't know."
+
+"Good."
+
+Mila looked at her. "That's annoying."
+
+"I learned from you."
+
+Noor put plates on the table. Three plates. Then a fourth by mistake.
+
+No one moved it.
+
+For a while the fourth plate stayed where it was, clean and empty and not useful
+to anyone.
+
+Then Mila took the bottle, held it under the edge of the table and peeled the rest
+of the sticker off in small green pieces.
+
+She did not throw them away.
+

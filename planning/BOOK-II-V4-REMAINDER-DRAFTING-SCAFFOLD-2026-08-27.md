@@ -104,9 +104,9 @@ preparation world, not to JASON as a single moral actor.
   fully controlled. Review later only if test readers experience it as Moth
   violating consent rather than as the world already knowing too much.
 
-28 August current alignment after `The Public Side`:
+28 August current alignment after `No Blessing`:
 
-The live manuscript now runs through `The Public Side`, folded back into the main
+The live manuscript now runs through `No Blessing`, folded back into the main
 V4 manuscript. Treat everything from the older full draft after that point as
 stale until re-earned. The current load-bearing post-midpoint sequence is:
 
@@ -122,13 +122,16 @@ stale until re-earned. The current load-bearing post-midpoint sequence is:
 6. `The Public Side` - Moth and Anouk corroborate the clarification and cabinet
    twelve through public training material; the evidence route becomes watched
    without exposing Ruben.
+7. `No Blessing` - Pieter reaches Samira directly before Amsterdam/Tariq becomes
+   comparison material. Samira does not become the ethical helpdesk; she refuses
+   to grant permission, allows only bounded language, and pushes him to begin
+   with the other death rather than Tariq.
 
 The next movement should not automatically ask for signatures. Pieter wants them,
-but wanting must not become plot permission. First decide whether the book needs a
-human/emotional handoff back to Samira and Mila so the investigation does not
-begin consuming people in exactly the way it is criticizing.
-
-Working next chapter candidate: Samira/Mila return by agency.
+but wanting must not become plot permission. `No Blessing` has now supplied the
+human/emotional handoff back to Samira and Mila and has set a boundary: the
+investigation may use Amsterdam, the station and the counting failure, but not
+Tariq as if he agreed to become proof.
 
 Completed Arnhem beat: `The Public Side` corroborates Ruben's direction through
 public training material. The clarification is real; cabinet twelve existed in
@@ -137,15 +140,14 @@ friction; Moth stops before making Daan carry the investigation; Pieter receives
 only the public diagram and maintainer line.
 
 Do not automatically continue by asking for signatures. That is Pieter's desire,
-not yet plot permission. The book should now decide whether the evidence engine
-needs a human/emotional handoff before it continues.
+not yet plot permission. After `No Blessing`, the next chapter should decide what
+action follows Samira's boundary: likely proof movement from the other death /
+Arnhem route, not a broad ethical council and not immediate use of Tariq as a
+public argument.
 
-Samira warning: Samira should re-enter by agency now or very soon, not as a
-detective. Her reason is Tariq: public/JASON-adjacent summaries are beginning to
-make him useful again, or the proof architecture wants to route around him as if
-his death were merely context. She refuses that use and changes what the
-investigation is allowed to become. Mila can return inside this pressure as lived
-consequence and Book III preparation, not as setup furniture.
+Samira warning: Samira has re-entered by agency, not as a detective. Preserve
+that boundary. Mila returned as lived consequence and Book III preparation, not
+as setup furniture.
 
 ## JASON Handling Rules
 
