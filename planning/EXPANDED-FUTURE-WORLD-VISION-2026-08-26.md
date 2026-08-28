@@ -109,6 +109,51 @@ Do not make Ukraine "the war that ended war." Better:
 > Ukraine teaches the world that war can still destroy, but no longer reliably
 > settles.
 
+### Europe as the defence operating layer
+
+By 2048, Europe should feel like an evolved European Union, not a generic
+future-state with Dutch labels.
+
+The EU is not a full federal state and not merely the old market bloc. It has
+become the operating layer for defence readiness and civil continuity:
+procurement, logistics, military mobility, cyber resilience, AI assurance,
+satellite and space infrastructure, border crisis coordination, medical surge,
+civil defence and strategic stockpiles are coordinated through European
+structures first.
+
+NATO still exists. It remains treaty, nuclear umbrella and Atlantic military
+architecture. But for European day-to-day defence readiness, NATO no longer
+speaks primarily to a loose bundle of separate EU member states. It increasingly
+speaks to Europe through an EU defence representative or council-level interface.
+
+This is not a clean settlement:
+
+- some member states resent the loss of practical sovereignty;
+- some non-EU NATO members distrust the EU interface;
+- the United States welcomes burden-sharing and resents reduced leverage;
+- eastern member states want hard defence and fear western hesitation;
+- France likes the sovereignty language;
+- smaller states like the guarantees;
+- everyone complains about the paperwork until the next crisis proves why it
+  exists.
+
+Useful formulation:
+
+> NATO remains the treaty and nuclear umbrella; the EU becomes Europe's operating
+> system for defence readiness.
+
+This matters for Books I and II because the European setting is not scenery. It
+is a social operating system: dense public infrastructure, municipal competence,
+consensus habits, cross-border standards, trains, water management, housing
+pressure, public care and quiet technocratic coercion. Anglophone readers may
+experience this as fresh; Dutch readers may barely notice it. Lean into it where
+scenes need texture or ordinary-life pressure, but avoid postcard Europe.
+
+JASON does not need to control "Europe." It needs trusted humans near the
+interfaces where European readiness, care, civil continuity, AI assurance and
+emergency legitimacy require human authorization. The wider and more humane the
+coordination layer becomes, the more valuable those prepared humans become.
+
 ### Russia's continuity crisis
 
 A more surprising but plausible route: after military and economic exhaustion,
@@ -648,4 +693,3 @@ Before revising Book II or replanning Book III, test candidate pressures with:
 5. Does this pressure give Book II/III action without becoming battlefield action?
 6. Does it deepen JASON/JANUS without making them the single cause of the future?
 7. What remains unclaimed by the system or the theme?
-

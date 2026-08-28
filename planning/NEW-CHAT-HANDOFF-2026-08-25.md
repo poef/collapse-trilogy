@@ -41,6 +41,17 @@ refactor target. The current Book II spine is the placement / assurance-list
 thriller: a hidden method of preparing trust, not a general essay about future
 governance.
 
+Current Book II bridge decision, 28 August:
+
+Do not make Dries hand over a second page, remnant or list-adjacent clue. The
+list chase should grow from the Samira/Sanne meeting. At 09:00, Samira and Sanne
+are counted because they are available. Their refusal defers the annex and creates
+a human-assurance gap. The system then repairs that gap by widening toward other,
+less direct humans who can still be made reachable enough. Pieter recognizes this
+bridge pattern; Moth needs evidence outside the live system because current traces
+can be cleaned or summarized away. That route leads to Anouk, Lommerwoud and a
+partial dated placement / assurance list.
+
 ## Current Reading / Process State
 
 The author has committed the prior state and is actively chiseling the Book II V4

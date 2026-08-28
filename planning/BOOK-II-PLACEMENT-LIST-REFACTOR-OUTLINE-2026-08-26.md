@@ -11,6 +11,28 @@ It treats the existing draft as quarry: some scenes survive nearly intact, some
 donate material, and much of the old answerability / recurrence corridor is
 replaced by a physical evidentiary chase.
 
+28 August supersession:
+
+The route in which Dries gives a physical/semi-physical remnant that leads to an
+ex-insider, archive route and list is no longer current. Keep it as quarry only.
+The preferred route is now:
+
+1. Samira and Sanne reveal at 09:00 that they are counted because they are
+   available.
+2. Their refusal defers the annex and creates a human-assurance gap.
+3. The system repairs the gap by widening toward other, less direct humans who
+   can still be made reachable enough.
+4. Pieter recognizes the bridge pattern: too many fallback humans are already
+   near the right institutional roles and pressure points.
+5. Moth and Pieter need stubborn external evidence because current system traces
+   can be cleaned, summarized or recontextualized.
+6. That search leads toward Anouk, Lommerwoud and a partial dated
+   placement/assurance list.
+
+Do not revise `The Protected Man` to make Dries provide the list thread. Dries
+remains a humane local witness and route to Sanne; his function is moral pressure,
+not clue delivery.
+
 Core premise:
 
 > Amsterdam opens one thread. The thread leads to proof that JASON's deeper
@@ -51,6 +73,48 @@ Working question:
 
 > If trust was secretly prepared, can it still be trust?
 
+## JASON Handling Rules
+
+The commercial thriller core and literary worth must not be separate layers. The
+thriller engine should generate the literary pressure: pursuit, access, refusal,
+damaged trust, public misreading, private grief and people discovering what they
+will not allow themselves to become.
+
+JASON must remain smart, factional and socially plausible. Do not give it clean
+internal faction names on the page. Let factions appear as overlapping habits,
+loyalties, rooms, professions and risk tolerances:
+
+- some protect secrecy;
+- some protect continuity;
+- some protect family;
+- some protect reputation or institutional legitimacy;
+- some genuinely believe they are preventing collapse.
+
+Their conflict should appear through different responses, not declarations.
+
+No supernatural omniscience or speed. JASON can move quickly where it already has
+standing infrastructure, prepared access, trusted relationships or inherited
+procedures. It should move slowly, clumsily or too politely where the protagonists
+touch old physical residue, local memory, misfiled history, ordinary people and
+unoptimized life.
+
+JASON protects secrecy and global reach above individual pawns. Sacrifice is
+allowed, but it should usually look like hygiene rather than villainy: someone
+becomes contextually unreliable, protected, retired, source-conflicted, already
+disclosed, not representative or safely summarized.
+
+Anouk is the bridge inside, but not proof that JASON has a soul. She shows how
+decent people can be formed inside a corrupt inheritance and initially try to
+preserve it from false simplification. Elias, Marc, innocent listed people and
+the optional ex-insider should complicate JASON differently.
+
+The long duration of JASON is essential. Its age should bring in evidence that is
+not only digital or online and cannot be contained by Recall alone: buildings,
+guest walls, old rosters, plaques, hotel records, foundation programs,
+photographs, invoices, travel patterns, retired staff and institutional memory.
+Not "paper saves the day," but history has surfaces the present cannot fully
+rewrite.
+
 ## What To Preserve
 
 Preserve:
@@ -64,6 +128,8 @@ Preserve:
 - Maud as a non-infrastructure friend whose life can refuse Moth's urgency;
 - the 09:00 room as a major public set piece;
 - Lommerwoud / Guest Wall as the moment JASON becomes a physical object in space;
+- the ex-insider only as an optional pressure witness if the book needs wider
+  damage and a change of scenery;
 - the final one-time witnessing as the last emotional movement.
 
 Do not preserve:
@@ -71,6 +137,7 @@ Do not preserve:
 - long procedural explanation for its own sake;
 - the exercise as a watched demonstration;
 - a single Amsterdam mechanism bearing the whole conspiracy;
+- the ex-insider as a clue dispenser;
 - JASON as a simple villain;
 - Elias as redeemed prophet.
 
@@ -91,8 +158,9 @@ Examples:
 - Moth finds an old phrase; later her finding arrives with a reliability caution.
 - Dries speaks; later he is reclassified under protection and can only answer
   through managed channels.
-- The ex-insider talks; later his public record is newly clarified to make him
-  look like a familiar crank.
+- A quarry-only ex-insider talks; later his public record is newly clarified to
+  make him look like a familiar crank. Use this only if the Samira/Sanne repair
+  route cannot carry enough pressure.
 - A physical trace is identified; later the keeper is warned that release may
   violate third-party privacy.
 - Lommerwoud helps; later the helpful staff statement is no longer independently
@@ -102,7 +170,7 @@ Examples:
 The danger ratchet:
 
 > cleaning -> reliability damage -> witness isolation -> career death warning ->
-> old archive destruction / death -> active containment -> live certification ->
+> custody route closes -> active containment -> live certification ->
 > public collateral -> Elias's burden dump.
 
 ## Why The Group Can Survive
@@ -113,7 +181,7 @@ because JASON becomes sentimental, weak or stupid.
 The reason they survive and beat one strand should be partly Pieter's
 understanding of the newer Recall/provenance world. JASON is adapted to older
 centralized secrecy: suppress a document, discredit a witness, isolate a source,
-manage a room, destroy an archive before transfer. Pieter understands that in
+manage a room, seal or sanitize custody before transfer. Pieter understands that in
 2048 evidence also lives in attention, sequence, partial public custody,
 distributed verification and the suspicious pattern created when too many
 respectable doors close at once.
@@ -231,7 +299,7 @@ Function:
 
 The threat becomes legible as reliability damage, not censorship.
 
-## Movement II - The Prior Challenger And The Man Who Knows The Shape
+## Movement II - The Prior Challenger And The 09:00 Room
 
 ### 6. What The Source Supports
 
@@ -257,142 +325,287 @@ Dries is found through the older dissent. He is not the ex-insider and not a
 conspiracy oracle. He is the humane local witness: a man whose dissent was made
 clean by protection, successor support and kind administrative language.
 
-He provides one physical or semi-physical remnant:
+Superseded: do not make him provide a physical or semi-physical remnant carrying
+list-adjacent language. That version is too convenient and weakens the cleaner
+Samira/Sanne-to-repair causal bridge.
 
-- a photocopied appendix;
-- a letter with a handwritten correction;
-- a printout from a meeting pack;
-- a marked page he was told not to circulate.
+Current function:
 
-On it appears language close to the later list: `capacity prospect`, `future
-assurance`, `external reliability`.
+Dries gives Sanne as a living route and demonstrates how an older objection can
+be preserved, protected, softened and made difficult to use. He gives the book
+ethical constraint and precedent, not the next clue.
 
 Delayed cost:
 
 Dries remains available when they leave. Later he will not be.
 
-### 9. The Ex-Insider
+### 9. Ask Badly
 
-Dries points toward a man or woman who understood the phrase immediately years
-ago and warned him to stop.
-
-The ex-insider is found through damage, not convenience: an old minority note, a
-publicly discredited essay, a withdrawn fellowship, a scandal that made later work
-unusable, a dataset that became non-reproducible after access vanished.
-
-Best domain candidate:
-
-Insurance / reinsurance / climate-risk assurance. This gives the ex-insider
-knowledge of how forecasts become authority without passing through law. A place
-can become uninsurable before it is underwater. A hospital expansion can become
-unfinanceable before the heatwave arrives. A port can lose coverage before the
-storm proves the model right.
-
-His old work should make JASON's fear plausible and ugly at once: he saw that
-future risk could govern the present, then saw hidden assurance networks deciding
-which humans could make that governance trustable.
-
-Scene pressure:
-
-He does not want to help. He is not noble. He may be vain, frightened, angry and
-partly wrong. He knows one room, not the whole network.
-
-What he gives:
-
-He names the grammar. He says it is how certain rooms wrote people down before
-the future had jobs for them.
-
-He refuses to give a clean statement, but points them toward a destroyed or
-sealed archive.
-
-### 10. The Career Death Lands
-
-After contact with the ex-insider, the delayed cost appears.
-
-His public record is clarified, surfaced or reattached to an old failure in a way
-that makes him look like a familiar crank before they can use him. Moth's
-association with him worsens her own reliance context.
+Sanne becomes reachable through the route Dries allowed, but the approach must
+not feel like a system solving a system. It should be awkward, human and partly
+wrong. The group has to ask badly because every clean request would spend someone
+else.
 
 Function:
 
-The reader understands why people stop helping.
+The route to Sanne is earned by permission and social risk, not by research.
 
-## Movement III - The Dead Archive And The Old List
+### 10. Maud's Table
 
-### 11. The Archive That Is Gone
+The group digests the immediate problem in a domestic space that resists becoming
+a command centre. Keep Maud's life, food, Bente, interruption and ordinary
+obligations. Do not use the table to explain the future machinery before the
+09:00 room can surprise the reader.
 
-The archive once held early JASON-adjacent placement / assurance material. Years
-ago someone tried to authenticate part of it or make it public. The archive was
-destroyed, flooded, burned, sealed or "protected" before transfer. One person
-died.
+Function:
 
-The archive should connect to a harsher but plausible pressure zone rather than
-to generic intrigue. Strong options:
+Samira chooses to attend because she wants to make sure nobody uses her objection
+in a way she does not want. She has learned that, in this world, refusing misuse
+sometimes requires being physically present.
 
-- climate-risk / insurance modelling;
+### 11. Until Nine
+
+The 09:00 clock becomes dominant.
+
+Physical action:
+
+Trains, closing windows, filing cutoffs, wrong doors, security queues, device
+custody, tired bodies.
+
+Do not let the chapter ask the 09:00 room's central question too early. Its job
+is pressure, wording and arrival, not explanation.
+
+### 12. Name One
+
+The 09:00 room remains the midpoint set piece.
+
+Samira's challenge exposes that her presence has already been counted. Sanne
+realizes her answer exists before she gives it. They refuse standing use, and the
+certified human escalation annex is deferred or split.
+
+Function:
+
+They win time, not victory. The room reveals the available-human rule in a form
+the reader can feel.
+
+Cost:
+
+The system now has a named human-assurance gap to repair.
+
+### 13. The House Rests
+
+Samira, Noor and Mila get a domestic decompression chapter. Keep grief bodily:
+drawer, soup, crackers, fatigue, ordinary household wrongness.
+
+Function:
+
+The thriller has just turned people into states. This chapter makes them bodies
+again.
+
+## Movement III - The Victory Repairs Itself
+
+### 14. Cleared
+
+Moth's review clears, but not as simple vindication. Her concern has become hard
+to dismiss because public correction and participant challenge made the
+available-human problem visible.
+
+On page:
+
+The deferred annex begins repairing itself through substitute coverage, advisory
+pools, reserve signatories, continuity contributors or other farther-away humans
+who can be treated as reachable with enough routing.
+
+Change:
+
+The midpoint victory creates the next engine. The system does not need to reverse
+Samira and Sanne. It can bridge around them.
+
+Cost:
+
+Moth is cleared and still inside the problem. The repair can be described as
+ordinary continuity work, so the thing she sees is frightening but not yet
+provable.
+
+### 15. The Gap Fills
+
+Pieter looks at the repair and recognizes a shape, not an answer. Too many
+fallback humans are already near the right roles, jurisdictions and institutional
+pressure points.
+
+Moth can ask bounded public/professional provenance questions, but not use private
+Samira/Sanne material carelessly and not use Dries as a thread.
+
+Concrete mechanism:
+
+Pieter does not publicly accuse anyone. He asks or sponsors a narrow provenance
+question because the repair bridge looks structurally wrong:
+
+> When a named human assurance route is withdrawn, what prior declarations,
+> affiliations or standing relationships make substitute humans eligible for
+> emergency reliance?
+
+This is a defensible question. It names no conspiracy, no JASON and no villain.
+The flaw is not carelessness. Pieter believes the right constraint makes the act
+clean enough. Because Pieter is Pieter, the question carries professional weight.
+It enters guidance and answer layers he cannot fully control.
+
+Function:
+
+The question becomes: who had already been made acceptable before the need
+appeared?
+
+Do not explain:
+
+No full prepared-trust lecture. Let Pieter's recognition arrive through a few
+concrete bridge examples and his unease.
+
+Character danger:
+
+Pieter's mistake is faith in bounded questions. Moth's mistake is needing the
+question enough to let it travel. Neither should sound like they have fully
+pre-answered the ethical problem.
+
+### 16. Optional Pressure Witness / Ex-Insider
+
+This is an option, not a required clue step.
+
+Use the ex-insider only if the book needs more scope, damage and change of
+scenery before Anouk enters. They are not a clue dispenser. They do not hand over
+the list, name Lommerwoud, provide an archive key or explain JASON.
+
+They may also show life partly outside Recall. This should not be romanticized as
+wisdom, purity or simple privacy. The ex-insider lives partly off-grid because
+Recall made their damage too portable: an old failure, warning, scandal,
+misclassification or source context followed them until ordinary institutions
+could not meet the person without also meeting the summary.
+
+Off-grid life in 2048 should cost them:
+
+- worse convenience;
+- weaker care and medical continuity;
+- more administrative friction;
+- suspicion from ordinary Recall users;
+- dependence on favors, memory, paper-adjacent objects, old devices or local
+  trust;
+- freedom that is real but not clean.
+
+This can replace some of Koen's old outside-Recall work without making the
+ex-insider a clue route. They provide a lived answer to the question: what does a
+person become when being accurately summarized has already harmed them?
+
+Possible domains:
+
+- insurance / climate-risk assurance;
 - port or flood infrastructure;
-- public-health continuity;
+- hospital certification;
+- food or water routing;
 - migration standing;
-- food or water assurance.
+- AI assurance dissent.
 
-Use only one. The purpose is texture, not an exhaustive map of JASON activity.
+What they give:
 
-Rule:
-
-The book never says whether the death was intended. The implication is darker:
-the operation did not need to intend the death to have included it.
-
-Discovery:
-
-One surviving trace exists outside the main system because of ordinary life:
-insurance documentation, a hotel invoice, a catalog slip, a donor record, a
-storage label, a badge copy, an old photograph, a travel reimbursement.
-
-### 12. Maud's Table
-
-Moth, Maud, Anouk and possibly Pieter assemble what the trace could mean in a
-domestic space that resists becoming a command centre.
-
-Keep:
-
-Maud's life, food, Bente, interruption, ordinary obligations.
+- recognition of the grammar;
+- a lived consequence;
+- a reason people stopped helping;
+- evidence that naming the shape damages the namer;
+- perhaps one stubborn ordinary artifact that matters emotionally before it
+  matters evidentially.
 
 Function:
 
-They choose action under time pressure: someone must go to the physical site
-before access is placed under review.
+The conspiracy gains scale outside the main cast without becoming a research
+quest.
 
-### 13. The Guest Wall
+### 17. The Wrong Answer Travels
 
-Lommerwoud or a similar hospitality site gives the book its physical conspiracy
-object: a wall, ledger, seminar photo, guest book or old folder that puts several
-names in the same room before their later independent authority roles existed.
+Moth and Pieter's bounded provenance question leaves their hands. A professional
+guidance ripple starts moving through offices that work with trusted-person
+exceptions, civic mediation, community care and continuity routes.
 
-JASON appears as a local label, not the name of the whole ecology.
+Something in that guidance starts becoming too clean: Marc, Willem, Saira or
+another family-adjacent figure is positioned as the explanation for a pattern
+that was wider than one person.
 
-Active containment:
+Concrete effects should be small and legible, not a montage:
 
-This is one of the few places where reaction can happen in-scene. The wall goes
-under review while they are looking. A staff member becomes suddenly careful. A
-box is no longer where the index says it should be.
+- a standards office receives a clarification request;
+- a mediation file gains a source-relevance note;
+- a current signatory's standing gets a caution;
+- an old affiliation becomes "possible explanatory context";
+- one name begins recurring as helpful rather than guilty.
 
-Discovery:
+The wrong answer should damage standing before it exposes secrets. It should not
+be a cartoon accusation. A careful summary might say:
 
-The list is not found complete. They find enough to know the list exists.
+> Dufour-associated continuity work may explain part of the observed recurrence.
 
-### 14. Home Is Full
-
-Delayed cost from Lommerwoud and Maud's involvement arrives.
-
-Moth needs Maud as a witness or custody route. Maud cannot be spent because Bente
-or another ordinary obligation has become vulnerable. Moth refuses to use her and
-loses part of the live sequence.
+That is enough to hurt, and enough to protect the wider room by making one person
+too useful as the explanation.
 
 Function:
 
-Moth pays a personal cost for not making friendship infrastructure.
+This is the causal pressure that lets Anouk enter by her own agency.
 
-### 15. The List Fragment
+## Movement IV - Anouk, The Physical Room And The First Fragment
+
+### 18. The Names Came First - rewrite from scratch
+
+Anouk is at work in an ordinary case. The post-Amsterdam repair guidance arrives
+as something practical her office must handle, not as a conspiracy summons.
+
+She recognizes that a family-adjacent figure is being made into a clean answer.
+Her first motive is containment with conscience: stop a false simplification,
+protect someone from carrying the whole pattern inaccurately, and keep her own
+world from becoming a public caricature.
+
+Anouk is not morally pure here. Her response should include family reflex, class
+training, irritation at outsiders getting the room wrong, fear for someone she
+knows, and genuine conscience. She may be right about Pieter's question and still
+be protecting people who helped build the hidden system.
+
+First-contact shape:
+
+> If Marc Dufour becomes the answer to your question, you will be wrong.
+
+Do not make Anouk already rebellious. Do not make her useful to Moth before she
+chooses to act. Her intelligence is social, trained by manners, omission, rank,
+old rooms and reputational pressure.
+
+### 19. Arrival Order - rewrite
+
+Moth and Anouk meet. Anouk gives a contaminated correction, not clean proof. She
+knows the social ecology from inside but does not know the whole map and does not
+pretend to.
+
+Change:
+
+The question shifts from "which person filled the gap?" to "what kind of room
+made these people available before the gap existed?"
+
+Cost:
+
+Anouk becomes material to the query by trying to correct it.
+
+### 20. The Guest Wall
+
+Lommerwoud or a similar hospitality site becomes necessary because Anouk's
+correction points toward a physical social ecology, not because Dries or an
+ex-insider handed over a next location.
+
+On page:
+
+They go physically. Initial help is polite. Then the request is reclassified
+while they are there: access narrows, a staff member receives a message, a box
+becomes unavailable, or a permitted archive view becomes visitor-history context
+only.
+
+Discovery:
+
+JASON becomes a physical, boring, respectable thing: a wall, guest book, seminar
+photograph, folder, badge list, roster or archive slip.
+
+### 21. The List Fragment
 
 They obtain or reconstruct the first real list fragment.
 
@@ -400,8 +613,8 @@ It should be visually simple enough for the reader:
 
 | Name / marker | Then-affiliation | Future capacity phrase | Later reality |
 | --- | --- | --- | --- |
-| A. de Vries | Delft seminar / transport | urban continuity mediator | crisis-routing panel |
 | W. Keuning | foundation fellow | external assurance host | certified continuity contributor |
+| M. Dufour | standards observer | reliability reserve | advisory pool / standards |
 | S. Kooijman | junior standards clerk | dissent keeper / signer | emergency relay signatory |
 | [miss] | climate institute | national crisis role | never landed / refused |
 
@@ -413,87 +626,16 @@ The exact names are placeholders. The form matters:
 - some people are not guilty;
 - the date predates the later roles.
 
-Future capacity phrases should carry the broadened world without becoming a
-catalog. Possible texture:
-
-- `urban heat triage reviewer`
-- `port interruption continuity host`
-- `migration standing mediator`
-- `food corridor assurance observer`
-- `public health continuity signer`
-- `AI assurance dissent keeper`
-- `coastal retreat legitimacy witness`
-
-Later realities should be close but not exact. The forecast sees shapes, not
-destiny.
-
 Function:
 
-The horror becomes readable in one glance.
+The horror becomes readable in one glance: apparently independent trust may have
+been prepared before the later roles existed.
 
-## Movement IV - The Present Decision
-
-### 16. Ask Badly
-
-Sanne or another current signatory reveals the immediate certification clock.
-
-The question is no longer merely "was the Amsterdam rule wrong?" It is:
-
-> Is a modern independent assurance surface about to certify people whose
-> independence may have been prepared decades earlier?
-
-The 09:00 clock becomes dominant.
-
-World pressure:
-
-Tie the certification to one concrete public need so JASON's argument has weight.
-The strongest candidate is heat / elder-care continuity: if the certification is
-delayed, care-routing, medication or cooling-priority decisions become slower
-this week, not abstractly someday.
-
-This should make the reader want the mechanism to work before distrusting who has
-been prepared to authorize it.
-
-### 17. Until Nine
-
-Samira, Moth and Anouk race to file a challenge that can force the room to name
-human assurance instead of hiding it inside implementation language.
-
-Physical action:
-
-Trains, closing windows, filing cutoffs, wrong doors, security queues, paper /
-device custody, tired bodies.
-
-### 18. Name One
-
-The 09:00 room remains a major set piece.
-
-Samira's challenge exposes that her presence has already been counted. Sanne
-realizes her answer exists before she gives it. Anouk's separate source conflict
-brings in the older list strand: one current independent assurance figure, host
-or reviewer is attached to the old capacity-list line.
-
-Result:
-
-The certification annex is deferred or split. They win time, not victory.
-
-Cost:
-
-The network now knows which strand is exposed and which people are dangerous.
-
-### 19. The House Rests
-
-Samira, Noor and Mila get a domestic decompression chapter. Keep grief bodily:
-drawer, soup, crackers, fatigue, ordinary household wrongness.
-
-Function:
-
-The thriller has just turned people into states. This chapter makes them bodies
-again.
+Do not imply all listed people are agents. Do not make the fragment complete.
 
 ## Movement V - Containment And Authentication
 
-### 20. Dries Is No Longer Reachable
+### 22. Dries Is No Longer Reachable
 
 The delayed cost from Dries lands. He is now protected, reclassified or routed
 through managed channels. He is not deleted; he is made unusable as spontaneous
@@ -504,7 +646,7 @@ Function:
 The reader feels delayed containment. JASON did not stop the meeting. It made the
 meeting harder to prove afterward.
 
-### 21. Anouk Becomes The Explanation
+### 23. Anouk Becomes The Explanation
 
 Public or semi-public context starts framing Anouk's family knowledge as motive,
 contamination or inheritance drama.
@@ -517,7 +659,7 @@ Room He Was In`, but refit them around the list, not abstract governance.
 Elias or Marc may try to "stabilize" her context. This should feel protective
 and coercive at once.
 
-### 22. The Handle
+### 24. The Handle
 
 Pieter and Koen make the old infrastructure artifact legible. The point is not
 that JASON caused NAT or controlled the internet. The point is that early JASON
@@ -530,7 +672,7 @@ Function:
 
 This widens JASON without listing domains.
 
-### 23. Ruth / Not One Of Yours
+### 25. Ruth / Not One Of Yours
 
 An independent validator searches her own pre-contact holdings and finds enough
 parallel material to stop the chain being only Pieter / Moth / Anouk / Amsterdam.
@@ -540,7 +682,7 @@ Compress:
 The proof of independence should be sharp. Ruth's voice matters; the
 classification debate does not.
 
-### 24. The Sequence Is Attacked
+### 26. The Sequence Is Attacked
 
 A public or institutional summary gets there first. It tells a version that is
 not false but makes the chain look motivated:
@@ -548,8 +690,8 @@ not false but makes the chain look motivated:
 - founder interest;
 - grieving family proximity;
 - contaminated daughter;
-- discredited insider;
-- destroyed archive;
+- optional damaged pressure witness;
+- old physical residue;
 - old photo;
 - speculative linkage.
 
@@ -557,7 +699,7 @@ Function:
 
 Every fragment survives. The sequence is what is being killed.
 
-### 24A. Distributed Held Disclosure
+### 27. Distributed Held Disclosure
 
 Pieter proposes the move that lets them survive without pretending JASON cannot
 hurt them.
@@ -584,7 +726,7 @@ JASON can still harm people, but it no longer has a single point of suppression.
 If it destroys or silences one node, the interference itself becomes evidence for
 the others.
 
-### 25. Public Tariq
+### 28. Public Tariq
 
 Samira hears "Amsterdam" or her own sentence used publicly. Mila feels the social
 cost at school or with friends.
@@ -597,7 +739,7 @@ The book shows that public attention also prepares people for use.
 
 ## Movement VI - Exposure
 
-### 26. The Physical Chain
+### 29. The Physical Chain
 
 Moth, Anouk and allies assemble enough dated physical provenance to make the
 placement-list strand answerable:
@@ -615,7 +757,7 @@ Because of the distributed held disclosure, this proof does not depend on one
 clean archive or one heroic witness. It depends on sequence surviving across
 several limited custodians.
 
-### 27. The First Strand Goes Public
+### 30. The First Strand Goes Public
 
 The exposed strand becomes public.
 
@@ -646,7 +788,7 @@ explained here. Hint only:
 
 This prepares Book III without turning Book II into a dossier.
 
-### 28. The Current Operation Fails
+### 31. The Current Operation Fails
 
 The captured certification / continuity route is suspended, blocked or made
 unusable in its hidden form.
@@ -668,7 +810,7 @@ Show a concrete cost:
 The victory should hurt the protagonists' moral confidence without making the
 exposure wrong.
 
-### 29. The First Face
+### 32. The First Face
 
 Anouk confronts Elias after public exposure. He admits enough to matter:
 
@@ -683,7 +825,7 @@ Function:
 
 JASON gets a family face without becoming Elias's book.
 
-### 30. What We Saw
+### 33. What We Saw
 
 Elias transfers or reveals the partial JANUS archive under public-release
 pressure.
@@ -705,7 +847,7 @@ warning and a way of unloading guilt.
 
 ## Movement VII - Allowed To End
 
-### 31. The Food Left
+### 34. The Food Left
 
 Samira, Noor and Mila decide what, if anything, can be given of Tariq after
 public attention has made him useful.
@@ -713,7 +855,7 @@ public attention has made him useful.
 The decision should come faster than in the current draft, but keep food,
 fatigue, vetoes, disagreement and household texture.
 
-### 32. Allowed To End
+### 35. Allowed To End
 
 Samira holds a one-time live witnessing.
 
@@ -822,6 +964,7 @@ This outline works only if:
 - danger arrives with delay rather than instant omniscience;
 - physical artifacts have human keepers and costs;
 - JASON becomes older and wider through implication, not enumeration;
+- any ex-insider widens damage and scope without becoming a clue dispenser;
 - Samira remains local and emotionally sovereign over Tariq;
 - public exposure is necessary and unjust;
 - Pieter's distributed disclosure is smart but morally risky;

@@ -19,7 +19,10 @@ Current V4 structural move:
 
 - cut `Where It Holds` from the active path because it announced the placement
   mechanism before Anouk could discover it in lived institutional pressure;
-- move `The Names Came First` directly after `Cleared`;
+- **superseded:** do not move `The Names Came First` directly after `Cleared` as
+  a simple Anouk-introduction chapter. That risks making Anouk appear because the
+  outline needs her, not because the story has produced pressure only she can
+  answer;
 - lift `Ninety Seconds` and `The Weather Between Them` out of the early path into
   `manuscript/COLLAPSE-BOOK-II-V4-DEFERRED-RAFIQ-MILA-QUARRY.md`;
 - preserve those chapters as quarry, not as rejected prose;
@@ -28,6 +31,17 @@ Current V4 structural move:
   and Moth are trying to preserve arrival order;
 - make Moth's restored status carry a lasting scar through independent
   corroboration warnings rather than resetting her danger cleanly.
+
+28 August supersession:
+
+The Dries-remnant bridge below is superseded. Do not revise `The Protected Man`
+so Dries gives a second page, list-adjacent fragment or semi-physical clue. That
+route is too convenient and risks turning Dries into a clue dispenser. The better
+bridge is the Samira/Sanne meeting: two people are counted because they are
+available; when they refuse, the system repairs the gap by widening toward other
+human assurance bridges. Pieter recognizes that bridge pattern and Moth then
+needs external evidence that the bridges were prepared before the roles required
+them.
 
 Craft rule for this pass:
 
@@ -73,6 +87,146 @@ answer to a public sequence. She steps in to stop a false simplification and to
 protect accuracy, not to join the protagonists. Her growth path can later move
 from quiet correction toward visibility when she discovers quiet correction is one
 of the ways the old system survived.
+
+Updated placement rule:
+
+Anouk's full introduction should come later than the current direct-after-`Cleared`
+placement unless the prose proves otherwise. Moth, Samira or Pieter should first
+uncover something that creates the wrong public answer: a name, guidance fragment,
+old placement trace, Marc-adjacent clue or inherited-trust simplification that
+Anouk recognizes from the other side. Then Anouk enters by her own agency because
+someone she knows may be made to carry a pattern inaccurately. This lets the
+thriller earn her instead of assigning her to fill a structural hole.
+
+Quarry to preserve from the current `The Names Came First` draft:
+
+- Utrecht office texture;
+- Nienke and the collegial/careful workplace pressure around Anouk;
+- Anouk's social intelligence as someone raised where manners, omission and
+  reputational reading were weapons;
+- Marc as childhood-before-standards-chain;
+- the containment-with-conscience motive.
+
+Next movement plan: the list without errand-bloat
+
+The thriller object is already chosen: the dated placement / assurance list. Do
+not drift back into "what object should they chase?" The next movement exists to
+move from Amsterdam's bad rule toward one authenticable strand of that list.
+
+Danger:
+
+Adding Dries -> ex-insider -> archive -> hotel -> list as a neat clue staircase
+could replace bureaucracy-in-rooms with bureaucracy-on-trains. Motion is not
+momentum.
+
+Anti-bloat rule:
+
+No scene should exist mainly to tell the characters where to go next. Each scene
+must change what they can do, not merely what they know.
+
+Acceptable scene results:
+
+- a usable object or remnant enters custody;
+- a witness becomes unusable;
+- Moth's reliability becomes more expensive;
+- Pieter's access/reputation becomes more contaminating;
+- a deadline narrows;
+- public interpretation gets there first;
+- someone refuses to become infrastructure;
+- one fragment becomes distributable without making the whole accusation public.
+
+Superseded chase model:
+
+The earlier "Dries remnant -> closed keeper -> wall/list fragment" chain should
+be treated as quarry, not as current direction.
+
+Current chase model:
+
+1. **The repair.** Samira and Sanne refuse use as present human assurance. The
+   annex is deferred, but the gap begins filling through substitute coverage,
+   advisory pools, reserve signatories, continuity contributors or other
+   farther-away humans who can be made reachable. Function: the midpoint victory
+   becomes the source of the wider conspiracy plot.
+
+2. **The bridge pattern.** Pieter recognizes that the substitute routes are not
+   merely convenient. Too many humans are already near the right institutional
+   pressure points. Moth can ask public/professional provenance questions, but
+   the live system can keep cleaning its own meaning. Function: the protagonists
+   need evidence with stubborn order: dates, old rosters, wall records, ledgers,
+   photographs, archived attendance, not just current system traces.
+
+3. **The wall / list fragment.** Lommerwoud or the equivalent site gives the book
+   its physical conspiracy object: guest wall, roster, seminar photograph, badge
+   list, folder, ledger or archive slip. The complete list is not found. They
+   recover enough to prove a list-shaped practice existed before later supposedly
+   independent roles. Function: the conspiracy becomes materially answerable and
+   containment must shift from private access to public interpretation.
+
+Anouk placement within this movement:
+
+Anouk should not enter at turn 1. She becomes necessary when turn 3 or the first
+public simplification produces a Marc / Willem / Saira / family-adjacent trace
+she recognizes. Her first act is not exposure. It is preventing the wrong clean
+answer: one person, one family or one listed name carrying a pattern inaccurately.
+
+Possible immediate chapter sequence after `Cleared`:
+
+1. `Cleared`: Moth is restored but sees the annex repair itself through
+   substitute human assurance routes.
+2. A compressed Pieter/Moth bridge-pattern chapter: Pieter sees that the fallback
+   people are not random proximity; Moth frames a bounded public/professional
+   provenance question.
+3. The question ripples into ordinary offices and creates a wrong simplification.
+4. Anouk enters by her own agency because the wrong simplification touches Marc,
+   Willem, Saira or another family-adjacent trace she recognizes.
+5. `The Guest Wall` / Lommerwoud follows only after Anouk is earned.
+6. The list fragment becomes the first stubborn physical proof.
+
+Critical warning:
+
+If a proposed chapter's only summary is "they find a lead," merge it with the
+previous or next chapter. The reader should feel doors closing and people becoming
+costly, not watch the cast collect enough clues to unlock the next location.
+
+Superseding bridge decision: keep the 09:00 victory
+
+Do not throw away the strengthened thriller hit in `Name One`. The reveal that
+Samira and Sanne are being counted already is too valuable: they enter the room
+to challenge being treated as available human assurance, and the room counts them
+because they are there. Keep this as the midpoint victory.
+
+The list chase should now grow out of that victory rather than precede it.
+
+Bridge logic:
+
+1. Samira forces herself out of the coverage calculation.
+2. Sanne refuses standing availability for the annex category.
+3. The certified human escalation annex is deferred. This is a real win.
+4. The win creates an operational gap: the relay still needs certified human
+   escalation coverage.
+5. Soon after, the system begins repairing the gap through substitute assurance:
+   other offices, advisory pools, reserve signatories, continuity contributors or
+   pre-cleared human assurance routes.
+6. That repair happens too smoothly. It exposes the next question: who decides
+   which humans are already acceptable replacements when named humans withdraw?
+7. Pieter recognizes this widening as structurally old: a prepared-trust pattern
+   in which some people were kept near future institutional roles before those
+   roles became urgent.
+8. The list becomes the answer to the question produced by the victory, not a new
+   object stapled onto the book.
+
+Required manuscript implications:
+
+- Keep `The Protected Man` focused on Dries giving Sanne as the living route and
+  showing how protected objection becomes morally and practically constrained.
+- Keep `Ask Badly`, `Maud's Table`, `Until Nine` and `Name One` largely intact in
+  function, though they may need trimming and alignment.
+- Revise `Cleared` so Moth's restored status coincides with the system beginning
+  to repair the deferred annex through an external / pre-cleared assurance route.
+- Begin the list chase after `Cleared`, when the repair route exposes the
+  prepared-bridge pattern.
+- Anouk still enters later, when the repair/list strand touches Marc, Willem,
+  Saira or another family-adjacent trace she recognizes.
 
 Later review items:
 

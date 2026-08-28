@@ -77,6 +77,11 @@ large war no longer reliably settles what it destroys. Drones, missiles,
 sanctions, supply-chain fragility, climate stress and insurance retreat make
 conquest ruinously expensive without making leaders humane.
 
+Europe rearms and integrates defensively before it can fully name the political
+shape of that integration. NATO remains essential, especially as treaty,
+Atlantic command culture and nuclear umbrella, but the EU begins becoming the
+practical operating layer for European defence readiness.
+
 2034-2042:
 
 Climate moves from warning into administration. Heat, water, food, migration,
@@ -91,6 +96,18 @@ infrastructure in wealthy and organized regions. They spread first through care,
 disability, medicine, emergency routing, climate adaptation and cross-border
 trust. Different cultures build different moral machines around the same base
 capacity.
+
+In Europe, defence readiness and civic continuity now touch: heat emergencies,
+flood movement, medical surge, cyber disruption, sanctions, migration pressure,
+food corridors, transport priority and civil defence all require comparable
+assurance chains. The EU becomes more humane by making more things
+interoperable, and more coercive because access to shared capacity depends on
+shared proof.
+
+Useful 2048 formulation:
+
+> NATO remains the treaty and nuclear umbrella; the EU becomes Europe's operating
+> system for defence readiness.
 
 2048-2052:
 
@@ -147,6 +164,30 @@ Book use:
 
 This is Book I/II background, not a chapter lecture. It gives Pieter's later
 world a reason to need systems that can act before consensus catches up.
+
+European focus:
+
+Books I and II should use the Netherlands and Europe as more than location. The
+setting gives the future a specific civic temperament: dense infrastructure,
+municipal competence, public care, water management, trains, housing pressure,
+consensus procedure, multilingual friction, EU standards and quiet technocratic
+coercion. Lean into this when a scene needs texture or ordinary-life pressure.
+Do not add postcard Europe or explain Dutch normality as tourism.
+
+Defence integration:
+
+The EU's defence-readiness turn accelerates after years of war, shortages,
+industrial bottlenecks and American strategic distraction. Joint procurement,
+military mobility, air and missile defence, cyber resilience, satellite/space
+infrastructure, dual-use transport and AI assurance become European problems
+before anyone has agreed what European sovereignty means.
+
+NATO still matters. But in practice, NATO increasingly coordinates European
+readiness through an EU defence representative or council-level interface rather
+than through separate bilateral conversations with every EU member state. This
+creates exactly the kind of semi-sovereign coordination surface JASON would study:
+not a world government, not a national ministry, but an interface where trusted
+people can move large systems.
 
 ### 2030-2034 - Assurance Becomes Infrastructure
 
@@ -679,4 +720,3 @@ Use these as prompts, not mandatory beats.
 If a timeline event cannot produce a person wanting something in a room, vehicle,
 clinic, port, kitchen, queue, field, school, bedroom, court, shelter, workshop or
 street, it is not yet novel material.
-

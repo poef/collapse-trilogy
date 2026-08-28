@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-27
+Last updated: 2026-08-28
 
 ## Current phase
 
@@ -37,36 +37,37 @@ For a compact restart in a new chat, begin with
 21. `planning/BOOK-II-COMMERCIAL-COLD-READ-REFACTOR-DOSSIER-2026-08-26.md` — stored commercial cold-read feedback for a possible Book II refactor; not implementation authorization
 22. `planning/BOOK-II-PLACEMENT-LIST-THRILLER-ENGINE-2026-08-26.md` — provisional Book II thriller engine: dated placement / assurance list that predates later supposedly independent institutional roles
 23. `planning/BOOK-II-PLACEMENT-LIST-REFACTOR-OUTLINE-2026-08-26.md` — provisional Book II refactor outline built around the placement-list chase, delayed containment, partial exposure and final witnessing
-24. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
-25. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
-26. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
-27. `planning/JASON-FICTIONAL-HISTORY-AND-BOOK-II-REVEAL-2026-08-26.md` — provisional JASON origin/history, institutional drift, harder Book II action, and Book II reveal / Book III public-argument boundary
-28. `planning/EXPANDED-FUTURE-WORLD-VISION-2026-08-26.md` — provisional expanded 2026-2060 pressure history: climate, war, demography, food/water, energy, health, AI/Recall, provenance and assurance as possible Book II/III propulsion
-29. `planning/FUTURE-WORLD-TIMELINE-GUIDE-2026-08-26.md` — provisional 2026-2170s guide timeline, integrating near-future pressure with older long-future reception/noosphere quarry while refusing prophecy-proof authority
-30. `planning/RECALL-LIKE-TECHNOLOGY-ROLLOUT-OUTLINE-2026-08-26.md` — provisional general rollout outline: Recall as convergence of AI interface, context, assurance, identity, care, forecasting and silent-intention layers rather than one product
-31. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
-32. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
-33. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
-34. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
-35. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
-36. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-37. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-38. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-39. `CANON.md`
-40. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-41. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-42. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-43. `themes/THEMES.md`
-44. `themes/PREMATURE-CRYSTALLIZATION.md`
-45. `PROJECT.md`
-46. `WORKFLOW.md`
+24. `planning/BOOK-II-V4-REMAINDER-DRAFTING-SCAFFOLD-2026-08-27.md` — active Book II V4 remainder scaffold: from 09:00 victory through annex repair, Anouk earned by consequence, list fragment, public exposure and final witnessing
+25. `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md` — current provisional cross-book structure
+26. `planning/BOOK-I-CHAPTER-ARCHITECTURE.md` — current detailed Book I map
+27. `planning/BOOK-II-GOVERNANCE-CONFLICT-2026-08-18.md` — current strong provisional Book II central conflict / operation concept
+28. `planning/JASON-FICTIONAL-HISTORY-AND-BOOK-II-REVEAL-2026-08-26.md` — provisional JASON origin/history, institutional drift, harder Book II action, and Book II reveal / Book III public-argument boundary
+29. `planning/EXPANDED-FUTURE-WORLD-VISION-2026-08-26.md` — provisional expanded 2026-2060 pressure history: climate, war, demography, food/water, energy, health, AI/Recall, provenance and assurance as possible Book II/III propulsion
+30. `planning/FUTURE-WORLD-TIMELINE-GUIDE-2026-08-26.md` — provisional 2026-2170s guide timeline, integrating near-future pressure with older long-future reception/noosphere quarry while refusing prophecy-proof authority
+31. `planning/RECALL-LIKE-TECHNOLOGY-ROLLOUT-OUTLINE-2026-08-26.md` — provisional general rollout outline: Recall as convergence of AI interface, context, assurance, identity, care, forecasting and silent-intention layers rather than one product
+32. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
+33. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
+34. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+35. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+36. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+37. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+38. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+39. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+40. `CANON.md`
+41. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+42. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+43. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+44. `themes/THEMES.md`
+45. `themes/PREMATURE-CRYSTALLIZATION.md`
+46. `PROJECT.md`
+47. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
 ## Current structural hypothesis
 
 - **Book I:** no-Elias long-life character novel. Two-line confession → Berlin → first JANUS echo as visible Pieter/fake-collective mystery → compressed company/finance corridor → 2002–2023 accumulating defeat → instrument → Samira/Recall as genuine apparent triumph → Amsterdam. Hidden-side / Elias-world chapters are removed from active Book I and preserved as quarry for Book II or later.
-- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. JASON is real, factional and historically porous. The central governance conflict is now narrowed: JASON favors durable authenticated emergency/control surfaces in the federated coordination layer growing out of Recall; Pieter favors revocable decentralized federation with no permanent sovereign center. A capture faction makes Pieter's fear real; stewardship/accommodation factions make JASON's case real. A covert campaign to shape that topology is stopped; convergence continues anyway.
+- **Book II:** Moth-led mystery becoming conspiracy thriller. Begins before Amsterdam. Amsterdam exposes the available-human rule: Tariq's death becomes legible because Samira's mere availability could be treated as enough human assurance before she answered. The 09:00 Samira/Sanne meeting is the midpoint victory: they are counted because they are present, refuse that use, and defer the annex. The victory creates the next engine. The system repairs the human-assurance gap by widening toward other, less direct people who can still be made reachable enough. Pieter recognizes this as a prepared-bridge pattern, not a single bad rule. Moth and Pieter then need stubborn external evidence that such bridges were prepared before the roles required them, leading toward Anouk, Lommerwoud and a partial dated placement / assurance list. JASON is real, factional and historically porous, but Book II exposes one strand and one method, not the whole map. Convergence continues anyway.
 - **Book III:** provisional title **Chrysalis**. Current strongest form is a
   time-jump mosaic / inverse Canterbury rather than another linear
   investigation. Roughly eight to twelve years after Book II, JANUS-style
@@ -190,32 +191,56 @@ reader tests prove Pieter's Book II awareness cannot be carried off-page or insi
 Book II. The no-Elias route works partly because Book I leaves the hidden side
 unexplained.
 
-For Book II, use the Book II contract and reveal ledger to develop the missing
-middle without letting the closing destination overdetermine the path. Use
-`planning/BOOK-II-POST-MIDPOINT-OUTLINE-2026-08-22.md` as the current sequencing
-instrument after chapter 16; the Book II portion of the older trilogy chapter
-board is now quarry where it conflicts. Chapters
+For Book II, the current governing route is the V4 remainder scaffold:
+`planning/BOOK-II-V4-REMAINDER-DRAFTING-SCAFFOLD-2026-08-27.md`.
+
+Current V4 Book II bridge:
+
+1. Keep the 09:00 midpoint victory in `Name One`.
+2. Samira and Sanne are counted because they are present; they refuse that use and
+   defer the certified human escalation annex.
+3. That victory creates a human-assurance gap.
+4. The system repairs the gap by widening toward less direct humans who can still
+   be made reachable enough.
+5. Pieter recognizes this as a prepared-bridge pattern, not proof of a list yet.
+6. Moth and Pieter need stubborn external evidence because live system traces can
+   clean, summarize or recontextualize themselves.
+7. The chase then leads toward Anouk, Lommerwoud and a partial dated placement /
+   assurance list.
+
+Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
+the route to Sanne and a humane example of protected objection made difficult to
+use. Do not introduce Anouk because the outline needs her; she enters when the
+repair/guidance path produces a wrong simplification that touches her own
+family-adjacent knowledge.
+
+The older post-midpoint notes below are quarry and may contradict the current V4
+route. They preserve usable scenes, pressure and residue, not binding sequence.
+
+Earlier V3/V4 quarry:
+
+Chapters
 15 (`Until Nine`) and 16 (`Name One`) now provisionally test the 09:00 operation:
 the group forces a named-human challenge into the room; Anouk independently makes
 an inherited assurance reference visible; Samira and Sanne show what the language
 does to people; the relay survives while its certification annex is deferred.
 Chapters 17-33 now provisionally test the immediate post-midpoint movement:
 Samira, Mila and Noor get a household decompression chapter; Moth's review clears
-as absorption rather than vindication; Anouk's Utrecht work shows contaminated
-standing without broad public scandal; Pieter finds old `standing availability`
-language and the returning `continuity settlement`; Moth, Pieter and Anouk begin
-to align around fulcrums without becoming a frictionless team; Rafiq Benali
+as absorption rather than vindication; Pieter finds old `standing availability`
+language and the returning `continuity settlement`; Moth and Pieter identify
+enough of the wrong public answer to create a pressure point Anouk cannot ignore;
+Anouk should enter by her own agency from containment with conscience, not because
+the outline needs her on stage; Rafiq Benali
 appears as one ordinary person among many who maintains durable emergency
 delegation while stating what his yes is not; Mila, Amara, Tijn and Lio get a
 roof chapter where Samira's public visibility affects friendship, parent settings
-and school care without turning the children into investigators; Anouk returns to
-her Utrecht office in `The Names Came First`, where colleagues become careful
-around her, repair guidance appears in fragments, and Marc Dufour becomes
-frightening because he was part of childhood before he was part of a standards
-chain; Moth and Anouk meet in `Arrival Order`, where preserving fragments as
-sequence immediately triggers source-contamination context and Moth's restored
-reliability is amended with an independent-corroboration warning; Pieter receives
-the shape without names in `Without Names`, calls Maren Holt, and learns the next
+and school care without turning the children into investigators; the current
+`The Names Came First` draft is quarry for Anouk's later entrance rather than a
+settled placement. When she does enter, Marc Dufour should become frightening
+because he was part of childhood before he was part of a standards chain. Moth and
+Anouk may still need an `Arrival Order`-type meeting, but only after the
+investigation has earned the fragment Anouk is correcting; Pieter receives the
+shape without names in `Without Names`, calls Maren Holt, and learns the next
 method: grammar first, names later, independent repetition across unrelated public
 needs, and a validator outside Pieter / Amsterdam / Anouk / Moth contamination;
 Ruth Damhuis tests that route in `Not One of Yours` from her own pre-contact
@@ -223,6 +248,7 @@ public-interest holdings, but the result is still only a bounded possible note
 caught between misfiling and controversy contamination; `Not Solely` moves that
 note one public-answerability notch forward, making the recurrence question
 supportable with constraints while Anouk's inherited access summary begins
+
 offering family/source stabilization before Elias has acted; `Family-Adjacent`
 shows Marc pressing Elias to shape Anouk's source context before others do, and
 Elias becoming complicit by editing the harmful sentence into a cleaner route;
