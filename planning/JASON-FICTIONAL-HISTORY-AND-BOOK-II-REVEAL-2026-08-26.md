@@ -680,6 +680,40 @@ He knows which branch will hear those words. He knows their history. His guilt i
 not that he ordered murder. His guilt is that he used people whose definition of
 "prevent" included tools he preferred not to name.
 
+Arnhem / Korenmaat hidden motive:
+
+The archive fire should be understood in backstory as a containment action against
+correlation, not as a simple attempt to destroy a master file. Room 2.14 held old,
+fragmented Korenmaat custody material that was safe while local, partial,
+physically obscure, badly harmonized and readable only to people with prior
+context. In 2041, ordinary modernization, migration or consolidation threatened
+to merge that material into a searchable cross-domain system. That would have
+made placement, care, training, custody and assurance residues inferable as a
+pattern.
+
+From the hard-containment faction's view, the danger was not that the room held a
+complete secret. The danger was that disconnected residue was about to become
+connected enough to ask its own questions. Destroying the custody bundle before
+migration prevented pattern discovery. Ruben's public clarification mattered
+because it made the fiction of an unoccupied wing harder to rely on. Mira van
+Oost was not the target; she was the human person made invisible by the
+clearance-state fiction.
+
+This was the extreme solution to a familiar problem. Usually JASON did not need
+destruction. Old evidence could be made harmless by merger, closure, bankruptcy,
+successor-label harmonization, programme retirement, insurance settlement,
+jurisdictional transfer, quiet archive loss or the ordinary decay of institutional
+memory. These methods are more characteristic than sabotage: they let a fragment
+stop being searchable in its dangerous old form without anyone needing to burn a
+building.
+
+Such cleanup still leaves residue: late name changes, missing custody intervals,
+dead roles still influencing authority, inherited standing without living staff,
+assets transferred for odd reasons, old rosters that do not match current
+summaries, or an organization that disappears too neatly into a successor. Use
+these as optional texture and inference paths, not as a new sequence of archive
+hunts.
+
 ## Book II Commercial Gain
 
 This direction lets Book II almost feel like a traditional conspiracy novel:

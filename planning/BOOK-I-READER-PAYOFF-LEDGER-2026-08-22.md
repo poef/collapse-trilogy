@@ -64,3 +64,24 @@ municipal-design figure is now **Iris de Bruin**.
 - If Recall starts to sound ominous before it has been loved, slow down.
 - If Amsterdam feels like proof of a thesis, restore simultaneous truths: the
   system worked, people helped each other, someone interfered, Tariq died.
+
+## Later Pass Note - Dead Company Retune
+
+28 August Book II V4 alignment note: when the next Book I editorial pass resumes,
+consider one small retune to the final Amsterdam / dead-company anomaly. Do not
+retrofit Book I around Korenmaat, JASON, placement, fellowships, Elias, Marc or
+Book II's hidden network. The rest of Book I already prepares Book II through
+Sidetone, ownership during incidents, right-to-opacity, Samira/Noor separation,
+Recall's genuine kindness and Amsterdam's mixed success/failure.
+
+The targeted change is to shift the dead-company beat away from "a dead company
+renewed itself" as an impossible credential/resurrection mystery and toward the
+current Book II logic: valid surrounding systems can preserve authority across
+institutional death.
+
+Possible direction, not final prose:
+
+> Nothing had renewed the company. The chain had renewed its authority.
+
+Goal: make Book I's ending rhyme with Veld, dead rooms and institutional residue
+without planting Book II's solution or turning Book I into setup machinery.

@@ -5,7 +5,8 @@
 **Provisional Book II refactor outline. Not canon. Not manuscript-change
 authorization.**
 
-This outline follows the 26 August placement-list thriller-engine discovery, revised by the 28 August laundering-path correction. It
+This outline follows the 26 August placement-list thriller-engine discovery, revised by the 28 August laundering-path correction and
+29 August shape-plus-intention correction. It
 does not attempt to preserve the current Book II chapter sequence as structure.
 It treats the existing draft as quarry: some scenes survive nearly intact, some
 donate material, and much of the old answerability / recurrence corridor is
@@ -26,9 +27,11 @@ The preferred route is now:
    near the right institutional roles and pressure points.
 5. Moth and Pieter need stubborn external evidence because current system traces
    can be cleaned, summarized or recontextualized.
-6. That search leads toward Anouk, the Arnhem fire trail, a laundering path
-   through legitimate surfaces, and eventually a partial dated
-   placement/assurance list. Lommerwoud is optional quarry only.
+6. That search leads toward Anouk, the Arnhem fire trail and a laundering path
+   through legitimate surfaces. The active chase is no longer "find the list."
+   It is: prove that the shape exists and was intentionally prepared, not merely
+   emergent. A partial dated placement/assurance list may become a later proof
+   object, but it is not the engine. Lommerwoud is optional quarry only.
 
 Do not revise `The Protected Man` to make Dries provide the list thread. Dries
 remains a humane local witness and route to Sanne; his function is moral pressure,
@@ -109,11 +112,18 @@ Track surfaces before masterminds:
 - archive classification;
 - reputation / source-context notes.
 
-The partial placement / assurance list still matters, but its evidentiary role
-shifts. It is not simply proof that future trusted decision-makers were
-prepared. It is proof, if they can authenticate it, that people and institutions
-were prepared near future laundering surfaces: respectable places where illegal
-action, failed systems or uncomfortable warnings could later be made ordinary.
+The partial placement / assurance list can still matter, but its evidentiary
+role shifts. It is not the treasure map or the thing the book is chasing. The
+active chase is to prove two things at once:
+
+1. the shape exists across cases; and
+2. the shape was intentionally prepared, not merely produced by normal emergent
+   coordination.
+
+The list, if found and authenticated, is one possible proof object showing that
+people and institutions were prepared near future laundering surfaces:
+respectable places where illegal action, failed systems or uncomfortable
+warnings could later be made ordinary.
 
 Amsterdam should connect only after the Arnhem laundering path has become
 visible. The strong link is not Mira and Tariq as matching victims. The strong
@@ -122,22 +132,37 @@ link is the same kind of respectable machinery appearing around both events.
 Core premise:
 
 > Amsterdam opens one thread. Arnhem gives the thread a body. The thread leads to
-> proof that JASON's deeper method was not one rule or one operation, but the
-> preparation of legitimacy around future crises: people and institutions placed
-> near the surfaces where illegal acts, failed systems and uncomfortable warnings
-> could later be made ordinary.
+> a harder question: did a hidden human ecology prepare legitimacy around future
+> crises, or are the protagonists merely discovering the normal emergent
+> resemblance of a highly coordinated world?
 
-The thriller object is a dated placement / assurance list: names, institutions
-or markers positioned before those people or bodies later appear, seemingly
+The thriller object is therefore not a list but an evidentiary threshold:
+enough independent residue to show preparation. A dated placement / assurance
+list may appear later as one ugly artifact among several: names, institutions or
+markers positioned before those people or bodies later appear, seemingly
 independently, near standards bodies, archives, assurance panels, emergency
 certification chains, infrastructure rooms, liability routes and public-interest
 review roles.
 
-The list must remain partial, fallible and morally dangerous. It is not prophecy.
-It is not a master map. It contains misses, wrong future role names, people who
-never landed, people who refused, people who did good work, people who did not
-know they had been cultivated, and enough accurate later convergence to destroy
-the appearance of independence.
+If used, the list must remain partial, fallible and morally dangerous. It is not
+prophecy. It is not a master map. It contains misses, wrong future role names,
+people who never landed, people who refused, people who did good work, people who
+did not know they had been cultivated, and enough accurate later convergence to
+destroy the appearance of independence.
+
+Shape-plus-intention test:
+
+- Pattern alone is not guilt in this world. Emergent coordination is normal.
+- Intention cannot be proved by one clever graph.
+- Proof must come from converging residues: timing before harmonization,
+  repeated cleanup direction, dead authority surviving institutional death,
+  warnings made bad with context, prepared humans near later assurance surfaces,
+  sacrificial simplifications such as Marc, and at least one hard-containment
+  action whose violence makes secrecy materially visible.
+- The protagonists must keep asking whether they are discovering agency or
+  inventing it.
+- JASON's danger is that shape-plus-intention, once publicly supportable,
+  destroys the fiction that distributed legitimacy remained openly accountable.
 
 The new future-world background should enrich this outline only through pressure
 inside scenes. Do not add a future-history tour. Climate, care, insurance,
@@ -145,6 +170,78 @@ food/water, migration, compute, health and AI assurance matter when they make a
 person need something now: a bed, route, credential, crop clearance, medication
 record, witness, archive, signer, cooling room, school protection or trusted
 handoff.
+
+Bridge principle - residue exposes hiding:
+
+The post-Arnhem bridge to the list does not require a new clue dispenser or a
+single hidden archive. JASON can hide placement and involvement, but the real
+world makes hiding expensive. The investigation should turn from secrets to the
+cost of secrecy.
+
+Moth and Pieter have excellent noses for drag: places where records were cleaned
+but categories stayed odd, access became expensive, warnings became bad with
+context, identifiers remained active too long, successor names arrived late, or
+public answers grew strange safeguards. Anouk has a different archive: private
+Recall holdings and lived family/social memory that were never public records
+and cannot be retroactively cleaned in the same way.
+
+This echoes the philosophical core rather than decorating it. What matters is
+the remainder: the thing that refused to become fully hidden, fully useful, fully
+summarized or fully owned by the current explanation. The conspiracy should be
+made visible by residue, not by omniscience.
+
+Guardrail: do not make residue itself too convenient. Most leftovers should
+remain ordinary or unclaimed. The book should follow only those remainders whose
+consequences have made them unavoidable.
+
+29 August endgame arc refinement:
+
+The exposure plot should not become "the detectives win." The public reveal
+should force different kinds of agency and cost:
+
+- Samira supplies moral consequence without endorsing the investigation. She
+  refuses to let Tariq become either proof that JASON murdered him or convenient
+  context that leaves JASON's old meddling innocent of his death conditions.
+- Anouk becomes publicly uncategorizable: daughter, insider, beneficiary,
+  objector, source, contamination and witness. The world will try to simplify
+  her; her arc resists that simplification.
+- Moth is less publicly useful and more inwardly shaken. Her life's work in
+  careful review and accountability must become suspect to herself, not because
+  it was wrong, but because it may have provided maintained surfaces hidden
+  preparation could use.
+- Pieter returns as necessary pattern-maker and moral risk. He can help make the
+  proof survive, but every successful synthesis should remind the book why his
+  kind of seeing is dangerous.
+
+This is now the preferred public/emotional shape of the endgame.
+
+29 August refinement - Pieter's archive as speed bridge:
+
+Book I has already established Pieter's private/institutional habit of preserving
+messy sources, failed forecasts, original records, old formats, source chains and
+institutional states beside later normalized models. Book II may now use that
+history, but only in a bounded way.
+
+Pieter's archive should not contain JASON. It should contain older public,
+semi-public or lawfully retained states of the world before later cleanup made
+them smooth. Its thriller value is comparison. Pieter can ask: what looked
+different before a foundation dissolved, a room identifier died late, a custody
+chain migrated, a company disappeared, a credential survived, or a successor body
+inherited authority?
+
+This improves the outline if used to accelerate from Korenmaat toward the partial
+placement/assurance list without another sequence of archive rooms. Pieter can
+do the slow comparison off-page and return with a small, ugly cluster whose shape
+suggests that Korenmaat was not unique. That cluster is not proof. Moth must
+choose what can be supported outside Pieter's private holdings. Anouk may supply
+private social memory or family context that explains why one residue point is
+dangerous. The next thriller move should be a live test of one mismatch in the
+world.
+
+Guardrail: Pieter brings pattern, not proof. If the archive produces a complete
+map, the mystery collapses and Pieter becomes a systems wizard again. Include
+benign explanations, false positives or leftovers that remain unclaimed. The
+story should become physical again when live validation triggers risk.
 
 ## Governing Tension
 
@@ -160,6 +257,30 @@ novel thematically because the threat is still premature interpretation:
 Working question:
 
 > If legitimacy was secretly prepared, what else did it make possible?
+
+Political shock of exposure:
+
+The future world is no longer a normal democratic society in which a single vote
+count obviously determines a single future direction. Democracy has diffused into
+continuous pressure across parliaments, councils, courts, standards bodies, care
+systems, public-interest reviewers, local mediators, European coordination layers,
+professional trusts and Recall-assisted participation. Unequal influence is
+tolerable only because it is supposed to be accountable, temporary, role-bound and
+visible enough to challenge.
+
+JASON's scandal is not that a secret cabal controlled everything. That would be
+too simple and too weak. The shock is that some actors learned to exploit the
+distributed legitimacy ecosystem itself: putting people and institutions near
+many small surfaces where later trust, review, certification, welfare, liability
+or emergency authority would gather. They were not elected, appointed or openly
+mandated, yet they acquired more influence than the world believed its systems
+allowed.
+
+The public horror should be legible without explaining JANUS or convergence:
+complexity was supposed to be protected by visibility and contestability, but
+JASON learned to hide inside normal-looking coordination. The core accusation is
+not "they ruled us." It is "they prepared influence where no one had authorized
+them to stand."
 
 ## JASON Handling Rules
 

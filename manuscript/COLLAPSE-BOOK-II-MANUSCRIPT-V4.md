@@ -4357,7 +4357,13 @@ She wrote:
 
 Moth answered after twenty-six seconds.
 
-**No. Not unless you authorize it.**
+**I will not disclose it.**
+
+Samira wrote:
+
+**Could they find it?**
+
+**Probably. Not from me.**
 
 Samira wrote:
 
@@ -5295,9 +5301,7 @@ Moth did not move.
 
 Samira said, "Do not use his name."
 
-"I don't know it."
-
-"Keep it that way."
+"I won't."
 
 "Good."
 
@@ -12080,3 +12084,1801 @@ after it becomes kinder than it was."
 Anouk crossed the bronze line before answering.
 
 "No," she said. "It wasn't."
+
+---
+
+# Not Care
+
+Anouk wrote the correction on the train back from Arnhem.
+
+She did not write it quickly. That would have made it brave, and bravery was too
+generous a name for what she was doing. She wrote a sentence, removed the part
+that sounded like anger, put anger back where removing it had made the wording
+false, and watched the train pass a warehouse roof where rainwater had gathered in
+long silver strips between the panels.
+
+Moth sat opposite her with both hands around a cup she had bought because the
+machine had looked offended by refusal. She had not asked to see the correction.
+Anouk appreciated that enough to resent it.
+
+The first version said:
+
+**Korenmaat Continuity Fellowship was not a care body.**
+
+That was what she meant and not enough.
+
+The second said:
+
+**Do not classify Korenmaat Continuity Fellowship under care or welfare continuity
+without contested source context.**
+
+That sounded like something a person could approve without feeling accused.
+
+The third said:
+
+**Korenmaat Continuity Fellowship should not be used as care context for the
+Arnhem temporary custody desk without noting that its relevant function in 2041
+was continuity placement, review preparation and institutional assurance.**
+
+Anouk disliked every word after **noting**. She disliked most of the words before
+it. She sent it anyway.
+
+The correction did not enter as accusation. It entered as source context from a
+qualified participant with possible conflict.
+
+Possible conflict was fair.
+
+Qualified participant was less fair. It made childhood sound like training.
+
+Moth looked up when Anouk's hand left the field.
+
+"Done?"
+
+"Attached."
+
+"Do you want it captured?"
+
+"No."
+
+"Good."
+
+Anouk almost smiled.
+
+"You are learning manners."
+
+"I have always had manners."
+
+"That is not a universal view."
+
+Moth accepted that as if it had been entered into the record with adequate
+support.
+
+The correction returned with a hold marker before the train reached Ede.
+
+**Received. Context conflicts with current successor classification. Pending
+source-weight review.**
+
+Below it, another line appeared.
+
+**Internal continuity relevance detected.**
+
+There it was.
+
+Not danger. Not yet. A door opening somewhere she could not see, by someone who
+would later be able to say they had only followed the handle.
+
+Moth read the line from Anouk's face.
+
+"Do you know what that means?"
+
+"No."
+
+"But?"
+
+"But I know who will."
+
+She did not call her father. Calling Elias from a train after attaching a
+correction would make both of them characters in the kind of story other people
+liked telling. She sent one sentence instead.
+
+**I corrected Korenmaat.**
+
+He answered after four minutes.
+
+**How small?**
+
+Anouk typed:
+
+**Small enough to be true.**
+
+This time he answered at once.
+
+**Then other people will decide whether it is small.**
+
+She closed the message.
+
+Moth did not ask.
+
+The train arrived in Utrecht with the weary competence of a system that had
+stopped expecting gratitude. People stood before the doors opened. A child in a
+yellow coat informed his grandmother that the train had chosen the wrong side for
+the platform. The grandmother said trains had unions and one had to be careful.
+
+Anouk let them pass first.
+
+By the time she reached the office, her case list had reorganized itself.
+
+The bicycle was still there. That was how she knew the day had not become wholly
+dramatic. Mr. Demir's mother had accepted the six-metre movement if the painted
+bird faced the stairs on Tuesdays and the window the rest of the week. Marije had
+called this rotational theology. Harun had marked it as workable because Harun
+believed some jokes deserved public infrastructure.
+
+But Anouk was no longer first reviewer.
+
+Not removed. Balanced.
+
+**Lead reviewer: Harun Meijer.**
+
+**Context participation: Anouk van der Velde.**
+
+Nienke saw her see it.
+
+"I argued," she said.
+
+"With whom?"
+
+"The case assistant."
+
+"Then you argued with the office."
+
+"It lost."
+
+Anouk looked again. Lead reviewer remained Harun. Context participation remained
+hers.
+
+"Did it?"
+
+Nienke made a face.
+
+"It agreed to stop calling you family-relevant."
+
+"That is something."
+
+"It felt bigger ten minutes ago."
+
+Marije came from the small kitchen carrying two cups and the expression of someone
+who had been waiting to be unnecessary.
+
+"You look like you have done a principled thing and discovered administration was
+there first."
+
+"I attached a correction."
+
+"I know."
+
+Anouk should not have been surprised. She was surprised anyway.
+
+"How?"
+
+Marije handed her one cup. "Because Harun suddenly became the bicycle, Nienke
+argued with the office, and my practice list asked whether I would prefer to
+avoid cases involving old continuity families for the next forty-eight hours."
+
+She said it lightly. That was kind. It was also a warning.
+
+"Did you say yes?"
+
+"I said I would prefer many things."
+
+"Marije."
+
+"No."
+
+Anouk held the cup without drinking.
+
+"You should have."
+
+"Probably."
+
+Harun appeared at the doorway. He did not stand too carefully this time. That was
+an effort. She noticed the effort and hated noticing it.
+
+"The corridor meeting is in twelve minutes," he said. "I can take it alone."
+
+"No."
+
+"That was not an offer to exile you."
+
+"It was an offer to protect the case from me."
+
+"Also you from the case."
+
+"I am not contagious."
+
+He considered that with insulting seriousness.
+
+"No," he said. "But attention is."
+
+Anouk put the cup down.
+
+Then Marije said, "If we are done inventing public health categories for gossip,
+the bicycle still has a Tuesday problem."
+
+They went to the corridor meeting.
+
+It lasted eighteen minutes and produced a solution that pleased nobody enough to
+be durable. Mr. Demir's mother would see the bird from the window in the morning.
+The Vink family's grandson could repaint the lost feather on the visible side if
+he came in person and did not turn the corridor into a memorial workshop. The
+bicycle would not be called relocated, retired, archived or resolved.
+
+Harun led. Nienke kept the table from offering old Amsterdam guidance. Marije
+corrected **resident attachment** into **resident preference** with such force the
+system briefly suggested a tone break.
+
+Anouk said four sentences.
+
+After the meeting, all four sentences appeared under her name with unusually
+careful source boundaries.
+
+At 16:20 Marc's name returned.
+
+Not as a message. Not as contact. As public context.
+
+**Dufour-associated continuity advisory: relevance stabilized.**
+
+Below it:
+
+**Individual standing review opened. No wider sequence dependency established.**
+
+Anouk read the second line twice.
+
+Marc had become available as a place to put the mess. Not condemned. Not cleared.
+Stabilized.
+
+If she accepted that, everyone could discuss him carefully and the rest could go
+back to work.
+
+She opened her father's message and did not write anything.
+
+She opened Moth's public contact and did not write anything there either.
+
+Then Pieter sent to both of them.
+
+No greeting. No apology. That made Anouk like him less and trust the message more.
+
+**I compared Korenmaat against old institutional states I retained before later
+successor harmonization.**
+
+A second line followed.
+
+**This is not evidence.**
+
+Moth answered first.
+
+**Then do not send evidence-shaped material.**
+
+Pieter waited almost a minute.
+
+Good, Anouk thought. Let him be old enough to be told no.
+
+His next message was shorter.
+
+**Korenmaat is not unique.**
+
+Anouk sat down.
+
+The office did not soften the chair. She was grateful for that.
+
+Pieter sent five entries. No names. No people. Only dead structures and dates:
+
+**Foundation dissolved fourteen months before identity credential renewal.**
+
+**Training body retired two weeks before liability archive migration.**
+
+**Emergency language group renamed after public challenge, prior version retained
+only in local cache.**
+
+**Continuity desk active after host institution closed.**
+
+**Reviewer pool authority preserved through dissolved consultancy chain.**
+
+Under them:
+
+**Three benign explanations likely. Two unknown. Of those, one resembles
+Korenmaat too closely.**
+
+Moth wrote:
+
+**Which one can be tested without your archive?**
+
+There was a small pause.
+
+Anouk imagined Pieter wherever he was, surrounded by old versions of things the
+present had improved out of danger. She imagined him pleased by the question and
+ashamed of the pleasure.
+
+**Continuity desk.**
+
+Then:
+
+**It has a current public obligation. Annual physical verification. Not a record
+request. A visit.**
+
+Moth answered:
+
+**Where?**
+
+Pieter sent the location.
+
+Anouk knew it before the city name finished resolving.
+
+Not from records.
+
+From a summer afternoon when she was twelve, sitting in the back seat with melted
+chocolate on her fingers, while her father's phone kept lighting in the cup
+holder and her mother said, without raising her voice, "No, Elias. You promised
+us today."
+
+She had forgotten the sentence for thirty-six years.
+
+Recall offered the whole memory.
+
+Anouk refused the offer.
+
+Memory did not need to become more accurate to become worse.
+
+Moth wrote:
+
+**Anouk?**
+
+Anouk looked across the office. Harun was listening to Mr. Demir's mother explain
+why Tuesday had always been the wrong day for stairs. Nienke was cleaning sugar
+from the scanner with the concentration of a surgeon. Marije was pretending not
+to watch her.
+
+Anouk typed:
+
+**I know the place.**
+
+Then she added:
+
+**I don't know what it means.**
+
+Marc's stabilized relevance waited beside her case list.
+
+Anouk closed it.
+
+The bicycle remained unresolved.
+
+---
+
+# Vacant But Covered
+
+The place was called Rijnpoort because at some point every Dutch institution
+beside water had decided the river needed a metaphor and a door.
+
+It stood outside Wijk bij Duurstede, low and brick and too well maintained to be
+interesting from the road. A retired pumping station sat behind it like an older
+relative no one had permission to remove. The canal beyond the fence carried a
+thin brown line of weed along one edge. Two cyclists passed without looking at
+the building, then looked back when Moth and Anouk stopped at the gate.
+
+"Do you remember it?" Moth asked.
+
+"No."
+
+Moth waited.
+
+"I remember not stopping."
+
+**Annual physical verification window: Rijnpoort Continuity Witness.**
+
+**Public observation permitted. No active case consultation. No source expansion.**
+
+The gate recognized Moth's observer request, checked Anouk's name, hesitated over
+the part of her that had become context, and opened anyway.
+
+Inside, the lobby smelled faintly of warm dust, cleaned stone and old flood maps
+kept for people who liked seeing disaster made colourful. A wall display showed
+water levels, soil moisture, lock status, heat shelters, bird nesting periods and
+three public notices about work being done elsewhere. The fourth notice was the
+one they had come for.
+
+**Rijnpoort Continuity Witness**
+
+**Status: vacant.**
+
+**Coverage: active.**
+
+Below that:
+
+**Verification due today.**
+
+Moth looked at Anouk.
+
+"Don't," Anouk said.
+
+"I have not said anything."
+
+"You were about to become exact."
+
+"That is frequently my job."
+
+"Today it may be a symptom."
+
+The woman at the reception desk had grey hair in a short braid, a tablet propped
+against a mug and the expression of someone who had been promised a quiet shift
+by people with no authority over mornings. Her name field offered **Hanneke
+Verzaal** and nothing else until she touched it and permitted **building
+custody**.
+
+"Observation?" she asked.
+
+"Yes," Moth said.
+
+"For the witness?"
+
+"Yes."
+
+Hanneke looked between them. "Most people come for the old sluice model."
+
+"Is it better?"
+
+"It moves."
+
+"Then probably."
+
+Hanneke considered Moth for one second longer than politeness required.
+
+"You can stand where the green line ends. Do not ask me what the witness means
+while I'm verifying it. I don't know in a way that helps."
+
+Anouk trusted the irritation more than she wanted to.
+
+"Who usually asks?" Moth said.
+
+"Nobody. A regional lawyer asked in 2042 and left unhappy. A school group asked
+whether vacant meant haunted. They left satisfied."
+
+"And today?"
+
+"Today two women who are not from here have come to watch me confirm a job no one
+holds."
+
+She stood, took a key from the drawer and waited for the desk to acknowledge its
+absence. The acknowledgement arrived with no drama.
+
+**Custody key removed by H. Verzaal. Purpose: physical verification.**
+
+"There," Hanneke said. "Now we are all official enough to become boring."
+
+They followed her through a corridor lined with photographs of floods, repairs,
+committee dinners, a youth rowing team and one mayor who had clearly regretted
+the boots. At the end, a glass door opened into a room too narrow for ceremony.
+There was a table, two chairs, a locked cabinet and a wall terminal old enough to
+have been preserved deliberately. A brass label beside the cabinet read:
+
+**Rijnpoort Continuity Witness**
+
+Under it, smaller:
+
+**Discontinued public-interest bodies / residual obligations**
+
+Hanneke unlocked the cabinet.
+
+It contained no archive. No secret ledger. No packet tied with ribbon. Only a
+sealed equipment case, a maintenance tag, two blank witness tokens and a ceramic
+cup with a crack through the glaze. The cup had been repaired badly and kept
+anyway.
+
+Moth leaned closer to the cabinet without crossing the green line.
+
+"The role is vacant?"
+
+"Has been since before I worked here."
+
+"Who held it last?"
+
+"No active holder. Coverage sits with building custody during the verification
+window."
+
+"With you."
+
+"With the desk," Hanneke said. "Today that is me. Tomorrow it is no one again
+unless someone asks a system the wrong question."
+
+Anouk watched her say it. Irritation, mostly. A woman fitting an absurd duty
+between more immediate work.
+
+Hanneke set one blank token on the terminal.
+
+The old screen woke reluctantly.
+
+**Physical role condition check.**
+
+**Role holder: vacant.**
+
+**Coverage route: host custody desk.**
+
+**Residual authority classes: obligation preservation, custody witness, dormant
+assurance availability.**
+
+Moth said nothing.
+
+Hanneke did not look back.
+
+"I told you not to ask while I was doing it."
+
+"I didn't."
+
+"You breathed professionally."
+
+Anouk looked at the cracked cup instead of smiling.
+
+The terminal asked Hanneke to confirm the room, cabinet, key, local power and
+manual fallback. It asked whether the witness tokens were physically present. It
+asked whether the host desk could be reached during public hours. It asked
+whether unresolved obligations remained attached to discontinued bodies. Hanneke
+answered yes, yes, yes, yes, yes, yes, and then no to a question about active
+case consultation.
+
+The terminal accepted each answer as if none of them mattered very much.
+
+Then it displayed:
+
+**Coverage state maintained.**
+
+**Responsible human continuity route available through host custody during
+defined verification windows.**
+
+Moth's face changed by almost nothing.
+
+Anouk saw Hanneke notice.
+
+"What?" Hanneke asked.
+
+"Has that phrase always been there?"
+
+"Which phrase?"
+
+"Responsible human continuity route."
+
+Hanneke leaned in. Her braid slid over one shoulder. "No idea."
+
+"Can you check the prior wording?"
+
+"During verification? No."
+
+"After?"
+
+"No."
+
+Moth accepted the refusals too cleanly. Hanneke narrowed her eyes.
+
+"I can tell you what it used to ask me."
+
+"From memory?" Moth said.
+
+"From boredom. That is not the same thing, but it is sometimes more durable."
+
+Anouk looked at her then.
+
+Hanneke touched the cracked cup with one finger, turned it until the crack faced
+the wall, and thought.
+
+"It used to say residual obligation route. Then covered obligation route. A few
+years ago it started saying human continuity. I complained because it made me
+sound pastoral."
+
+"To whom?"
+
+"The terminal. We are close."
+
+Moth did not smile.
+
+Hanneke sighed.
+
+"Building services. They told me the wording came from the successor language
+pack and did not alter function."
+
+"Did it?"
+
+"I still open the cabinet once a year and say yes to questions written by someone
+who has never smelled this room."
+
+"That is not no," Anouk said.
+
+Hanneke looked at her for the first time without the desk between them.
+
+"No," she said. "It isn't."
+
+The terminal requested final confirmation.
+
+**Maintain covered vacancy for next annual period?**
+
+Hanneke rested her hand above the field.
+
+"This is where people usually make jokes about government."
+
+"Do they help?"
+
+"No. But they pass the time."
+
+She confirmed.
+
+The coverage remained active for another year.
+
+Vacant.
+
+Covered.
+
+Available.
+
+Moth asked, "Does that coverage satisfy anything outside Rijnpoort?"
+
+Hanneke closed the cabinet.
+
+"It shouldn't satisfy anything important."
+
+"That was not the question."
+
+"I know. I am deciding whether I like you enough to answer."
+
+"Don't."
+
+"Good advice."
+
+Hanneke locked the cabinet and returned the key to her pocket instead of the wall
+slot.
+
+"There are old cooperative bodies tied to this place. Flood funds, land-use
+promises, two discontinued care transport arrangements, one citizens' equipment
+pool from before every object learned how to introduce itself. The witness
+existed so those obligations could not disappear just because the committee did."
+
+"That sounds good," Anouk said.
+
+"It is good."
+
+Hanneke said it sharply enough that both of them believed her.
+
+"But?"
+
+"But last year a regional assurance bundle tried to use the covered vacancy as
+evidence that a responsible human route existed for a dependency I had never
+seen."
+
+Moth went still.
+
+Not dramatically. The way a hand goes still near a burn.
+
+"What dependency?"
+
+"I don't know. The desk rejected it."
+
+"Why?"
+
+"Because I was eating soup."
+
+Anouk blinked.
+
+Hanneke looked almost pleased.
+
+"The request arrived during lunch closure. Coverage exists during public hours
+and verification windows. I marked host desk unavailable until thirteen hundred.
+The bundle found someone else or gave up. I did not ask which, because I like my
+life."
+
+"Is the rejection public?"
+
+"No. It is operational dust."
+
+"Can you give it to us?"
+
+"No."
+
+Moth nodded.
+
+Hanneke watched that too.
+
+"You people are getting less annoying."
+
+"Practice," Anouk said.
+
+"The public part is the existence of the role and the wording today. You can
+observe that. You can say I verified it. You cannot have my lunch."
+
+"We do not need your lunch," Moth said.
+
+"Everyone says that before becoming hungry."
+
+They left by the same corridor. On the wall, the youth rowing team grinned from a
+summer older than most current infrastructure. Someone had put a sticker on the
+frame that said **do not migrate: original joke depends on uncle**. The sticker
+had survived at least three cleaning regimes.
+
+Outside, the cyclists had returned and were arguing with a route surface about
+whether the ferry counted as leisure or delay.
+
+Moth stopped beside the fence.
+
+"It exists."
+
+"The role?"
+
+"Yes."
+
+"And last year it almost did."
+
+"According to Hanneke."
+
+"You believe her?"
+
+"I believe she was annoyed in the correct places."
+
+Anouk looked back at Rijnpoort. Nothing about the building changed. It had not
+become sinister. The brick was still brick. The retired pumping station still
+looked like a practical thing spared by sentiment and procurement delay.
+
+Moth sent Pieter only the public observation: role, status, coverage wording,
+annual verification, no Korenmaat link, no operational rejection.
+
+He answered after three minutes.
+
+**It matches. It still proves nothing about why.**
+
+Moth showed Anouk.
+
+Anouk read it, then looked at the gate, the canal, the old pump house, the road
+where her father had once not stopped.
+
+"Good," she said.
+
+Moth put the device away.
+
+"You disagree?"
+
+"No. I hate that he is right."
+
+They walked back toward the road before they asked the building for more.
+
+---
+
+# No Longer Small
+
+Elias did not call until evening.
+
+Anouk had gone home, changed her shoes, burned the first side of an omelette and
+eaten it anyway because waste required an optimism she did not currently possess.
+Her house had put the corridor case on the least visible wall and offered
+to dim all Amsterdam-adjacent material until morning.
+
+She told it no.
+
+The house obeyed with the faint wounded dignity of a servant in a play nobody had
+asked to see.
+
+When Elias's request arrived, it did not come through family priority.
+
+**Elias van der Velde requests contact. Personal. No household standing.**
+
+Anouk accepted voice only.
+
+"You went to Rijnpoort," he said.
+
+She looked at the blank wall.
+
+"Good evening to you too."
+
+"Did you go inside?"
+
+"That sounds like a question you already know how to answer."
+
+Her father was silent.
+
+The silence did not frighten her. The fact that he allowed it to remain ordinary
+did.
+
+"I know enough," he said.
+
+"From whom?"
+
+"Not from a person watching the gate, if that is what you are imagining."
+
+"I was imagining three people, one gate and a bad lunch."
+
+"Then no."
+
+Anouk sat down on the floor because the chair had begun to feel negotiated.
+
+"How?"
+
+"Amsterdam. Your Korenmaat correction. Rijnpoort. Three separate touches in
+systems that were built not to notice one another casually."
+
+"Built by whom?"
+
+"By many people. For many reasons. Some of them good."
+
+"You always reach for good before anyone asks."
+
+"Because you reach for guilt before you know what kind."
+
+That was unfair enough to be familiar.
+
+Anouk let it pass. Not forgiveness. Triage.
+
+"What happens now?"
+
+"That depends on whether you keep making the method visible."
+
+She hated him for having found it, then hated herself for caring.
+
+"So there is a method."
+
+"There are habits. Arrangements. Old obligations. People kept near things because
+later someone might need a responsible human answer before ordinary legitimacy had
+time to arrive."
+
+"A method."
+
+"Yes."
+
+The word came out tired.
+
+Anouk had wanted a victory. She received her father aging instead.
+
+"Was Rijnpoort yours?"
+
+"No."
+
+"Marc's?"
+
+"No."
+
+"Then whose?"
+
+"Not every old tool belongs to the first hand you recognize."
+
+"Do not talk to me like a child who found scissors."
+
+"Then do not hold them by the blade."
+
+Elias breathed in.
+
+"Marc is willing to carry more of this than he should."
+
+"Willing."
+
+"Yes."
+
+"Did he offer, or was he taught how an offer should look?"
+
+"Both."
+
+Anouk closed her eyes.
+
+"So he becomes the correction."
+
+"He becomes a reviewable surface."
+
+"A person."
+
+"Yes."
+
+"Say it worse."
+
+"He becomes a person large enough to hide a pattern behind."
+
+"And you are warning me because you don't want that?"
+
+"I am warning you because if Marc cannot carry it, someone will look for the next
+available person."
+
+"Me."
+
+"You are already becoming one."
+
+"What does that mean?"
+
+"It means people will stop treating you as my daughter."
+
+She had expected the sentence. She had not expected the pain.
+
+"That sounds almost like equality."
+
+"No."
+
+"No," he said again, quieter. "It means the family relation stops protecting you
+and starts explaining you. Every correction you attach will arrive with motive.
+Every refusal will arrive with injury. Every accurate thing you say will be
+weighed beside the fact that I am your father."
+
+"That was already true."
+
+"Not like this."
+
+"Because I touched Rijnpoort?"
+
+"Because you touched something that did not belong to Amsterdam and made it
+recognizable."
+
+Anouk looked at the empty wall. Her case list waited behind it. The bicycle, the
+stairs, Tuesday, a painted bird.
+
+"What do you want me to do?"
+
+"Stop."
+
+She laughed.
+
+"You came all this way to say stop?"
+
+"I did not come anywhere."
+
+"You know what I mean."
+
+"Yes."
+
+"Then you know I won't."
+
+"I know you may not be able to tell the difference between courage and momentum
+for several more days."
+
+"What are you not telling me?"
+
+"Enough to remain your father."
+
+"You keep using that word as if it protects me."
+
+"No," Elias said. "I use it because I have so little else left."
+
+"There are people who think I have failed twice," Elias said.
+
+"With Marc?"
+
+"With you."
+
+"Twice?"
+
+"Amsterdam was the first."
+
+Anouk did not understand immediately.
+
+Then she did.
+
+"You were supposed to keep this from becoming visible after Amsterdam."
+
+"I was supposed to help keep it bounded."
+
+"By giving them Marc."
+
+"By letting Marc carry the visible part."
+
+"And now?"
+
+"Now you have made Marc too small."
+
+She stood. The house offered light by the door. She refused that too.
+
+"Are those people dangerous?"
+
+"Yes."
+
+"To me?"
+
+He did not answer.
+
+"Elias."
+
+"They are dangerous to whatever carries the risk. Usually that is not a body."
+
+"Usually."
+
+"Usually matters less to the body that proves unusual."
+
+"Is that what happened in Arnhem?"
+
+The silence changed.
+
+Not much. Enough.
+
+"I am not answering that tonight."
+
+"Because you don't know?"
+
+"Because if I answer it now, you will use it before you understand what it costs."
+
+"I am so tired of men protecting the price tag."
+
+"Then stop for tonight."
+
+"Do not approve me."
+
+"I am not. I can hear it."
+
+"You make everything sound like a lesson."
+
+"That is one of the reasons I failed."
+
+Anouk had no prepared place for that.
+
+Elias said, "If you continue, do not let Pieter make this beautiful."
+
+"He hasn't."
+
+"He will try by accident. He has always been dangerous around patterns that let
+him feel responsible."
+
+"And Moth?"
+
+"She will make it admissible."
+
+"You say that like an insult."
+
+"No. Like fear."
+
+Anouk looked toward the kitchen. The pan still sat in the sink, blackened on one
+side, soaking badly. Tomorrow the house would suggest a better method. Tonight it
+had the decency to leave the failure visible.
+
+"What should I tell them?"
+
+"Nothing from me."
+
+"Convenient."
+
+"Yes."
+
+"And if I do?"
+
+"Then you will have made me a source, and they will know how to use that against
+you."
+
+"They."
+
+"Yes."
+
+"Still no name."
+
+"Names are what happens when the public needs a handle."
+
+"Maybe the public deserves one."
+
+"Maybe."
+
+Anouk sat down again, more slowly.
+
+"You think it should become public."
+
+"I think secrecy has begun costing more than it protects."
+
+"But you still want me to stop."
+
+"I want you alive, employable and not turned into an explanatory note attached to
+my biography."
+
+"That is almost love."
+
+"It is love. Almost is the part I deserve."
+
+She hated him then. Briefly, cleanly. It helped.
+
+"Good night," she said.
+
+"Anouk."
+
+"No."
+
+"If Marc contacts you again, do not answer kindly."
+
+"Why?"
+
+"Because kindness is the route he knows best."
+
+She ended the call.
+
+For a while nothing in the flat moved.
+
+Then the house asked whether she wanted to reopen the corridor case.
+
+Anouk looked at the dark kitchen, the burned pan, the invisible city around her,
+and the empty place where her father's warning had not become advice.
+
+"Yes," she said.
+
+The bicycle returned.
+
+---
+
+# The Question Arrives Before Us
+
+By morning, nobody had attacked Pieter.
+
+Moth wrote it down differently.
+
+She wrote:
+
+**Vos context entering unrelated public interpretation surfaces. Track
+separately. Do not assume coordination.**
+
+Then she deleted **unrelated**, because it had become a wish.
+
+Anouk arrived at Maud's table with wet hair, one earring and the expression of a
+person who had decided breakfast was a future institution.
+
+"You look terrible," Maud said.
+
+"Thank you."
+
+"Not a compliment."
+
+"I received it locally."
+
+Moth had already placed three requests on the table. Not packets. Not exhibits.
+Requests. One for the successor wording at Rijnpoort, one for the Arnhem
+training-package provenance, one for the public boundary around Marc Dufour's
+individual standing review. She had written each one in a different hand because
+Maud said a table should not have to watch a person become a department.
+
+Maud had given her a pencil for the second hand and an old hotel pen for the
+third. The pen leaked slightly.
+
+"Good," Maud had said. "Now it has an opinion."
+
+Anouk sat down and read the first request.
+
+"This is too clean."
+
+"It is a wording question."
+
+"Nothing is a wording question after yesterday."
+
+Moth took the page back.
+
+The Rijnpoort route had one living maintainer left in the public chain. Not a
+decision-maker. A language technician. The kind of person who had once changed
+**covered obligation route** into **responsible human continuity route** because
+someone else had approved the migration, the form had required a fit, and coffee
+had been available.
+
+Her name was **Ilse Faber**. She now worked two days a week for a translation
+cooperative in Amersfoort and three days for a local school cluster that had
+discovered children trusted language less when it arrived too smoothly.
+
+Ilse answered at 08:17.
+
+**I can discuss general successor wording. I cannot discuss active cases or
+private source interpretation. Eleven thirty, platform garden, Amersfoort. No
+capture.**
+
+"Platform garden?" Anouk asked.
+
+"A waiting area with plants," Maud said. "Humanity reached for Eden and found
+commuter rail."
+
+Moth accepted the terms.
+
+At 08:31 the Arnhem request returned with a delay.
+
+**Training-package provenance temporarily queued for standards-harm review.**
+
+Anouk read over her shoulder.
+
+"Standards harm?"
+
+"If a correction to an old training package damages reliance on current training
+without changing current practice."
+
+"Does it?"
+
+"No."
+
+"Can they say it might?"
+
+"Yes."
+
+Moth opened the boundary note.
+
+**Recent Amsterdam-adjacent attention may alter ordinary reception of this
+request. Consider staged clarification.**
+
+"That is for you?" Anouk asked.
+
+"For the request."
+
+"I asked what I asked."
+
+Moth looked at the clock. "We have a train."
+
+They left Maud with two pages, one pen and a pear Maud said had become too soft
+for diplomacy.
+
+On the tram to Centraal, Moth received the first article because four people sent
+it to her with different degrees of apology.
+
+The headline did not name Pieter.
+
+**WHEN FOUNDERS REMAIN IN THE SYSTEM THEY BUILT**
+
+The image did.
+
+Not a recent one. Pieter at sixty, not eighty-six, standing beside a glass wall
+with his sleeves rolled and one hand raised as if he had just remembered that
+language existed for other people. Behind him, younger engineers watched him with
+the concentration of children near fire.
+
+Moth closed the image before it finished resolving.
+
+Anouk had seen enough.
+
+"Old?"
+
+"Old enough to flatter."
+
+"That is not usually what old photographs do."
+
+"Of famous men, yes."
+
+The article was careful enough to be hard to ignore. It said Pieter Vos had spent
+his life building systems that remembered more gently than institutions once did.
+It said gratitude was not governance. It said founding intelligence could become
+late interference if a society kept treating the original architect as an
+emergency interpreter. It said no person, however brilliant or beloved, should
+remain the private conscience of public infrastructure.
+
+All true enough to travel.
+
+At the bottom, in paragraph twelve, Amsterdam appeared.
+
+Not accusation. Context.
+
+Anouk watched Moth read it twice.
+
+"Do you want to defend him?"
+
+"No."
+
+"Do you?"
+
+Moth put the article away.
+
+"Also no."
+
+The train was late by six minutes because a luggage surface at Bijlmer had
+refused to be separated from a violin. The platform accepted this with unusually
+good humour. A man beside them said the violin was probably right. No one asked
+him why.
+
+Pieter sent one message before they reached Hilversum.
+
+**Do not answer anything for me.**
+
+Moth showed Anouk.
+
+Anouk disliked him for sending the right sentence.
+
+At Amersfoort, the platform garden occupied a glass strip between two tracks. The
+plants were real, overwatered and labeled with both species and maintenance
+temperament. A child in a blue coat was reading the labels aloud to a grandparent
+who had stopped pretending to listen. On the far bench, a woman with cropped white
+hair and red shoes held a paper cup as if paper had personally disappointed her.
+
+"Ilse Faber?" Moth asked.
+
+"For eleven more minutes."
+
+"You set a timer?"
+
+"I have a class at twelve."
+
+Anouk sat beside Moth. Ilse looked at her, then at the space above the bench where
+their public introductions could have opened.
+
+"No," Anouk said.
+
+Ilse blinked.
+
+"I did not ask."
+
+"You were deciding whether to."
+
+"I was deciding whether declining would be rude."
+
+"Decline," Moth said.
+
+Ilse looked relieved. That made Anouk like her and trust her less. Relief could
+be copied from too many sources.
+
+Moth began with the small question.
+
+"Rijnpoort."
+
+"Yes."
+
+"The role wording changed through a successor language pack."
+
+"A lot of things did."
+
+"From residual obligation to human continuity."
+
+Ilse frowned toward a tray of mint. "That sounds like ours."
+
+"Yours?"
+
+"Not mine. Our vocabulary set. We were one of the teams cleaning old cooperative
+and foundation language after the 2043 inheritance rules."
+
+"Cleaning," Anouk said.
+
+"You can make that sinister if you like. Most of it was pension funds with names
+longer than their remaining membership."
+
+"Did the wording change function?"
+
+Ilse checked the time. Ten minutes.
+
+"The approved sentence was that successor wording did not materially alter
+function."
+
+Moth wrote nothing.
+
+"Who approved the sentence?"
+
+"Not us."
+
+"Who?"
+
+Ilse smiled with one side of her mouth. "That is where I stop."
+
+At the next platform, someone laughed too loudly into a private feed and then
+apologized to the air. The train beside them closed its doors, reopened one, and
+waited for a woman who was carrying flowers in a bucket.
+
+Ilse watched the bucket.
+
+"There was a mark," she said.
+
+"What kind?"
+
+"Assurance mark. We used to joke that it meant an adult had been found."
+
+"Can you name it?"
+
+"No."
+
+"Can you describe it?"
+
+"I can say what it did. It let the old public role stay where it was while
+dependencies could resolve it under human continuity."
+
+Moth's pencil stopped.
+
+Ilse saw it and shook her head.
+
+"Don't make me the person who said that."
+
+"We won't."
+
+"You say that now because this has not travelled yet."
+
+Anouk said, "Why agree to meet?"
+
+Ilse turned the cup between her hands. The seam faced Anouk, then Moth, then no
+one.
+
+"Because Hanneke called me after you left."
+
+Moth's face did not move.
+
+"You know Hanneke?"
+
+"I know everyone who has ever complained to a language desk in complete
+sentences."
+
+"What did she say?"
+
+"That two people had come asking about the old witness and one of them breathed
+like an audit."
+
+Anouk looked at Moth.
+
+"Professionally," Moth said.
+
+"Yes," Ilse said. "She was specific."
+
+Then Ilse's request field opened above her cup.
+
+Not fully. Enough for her to see it.
+
+Her face changed.
+
+"I have to go."
+
+"Your class is in eight minutes," Moth said.
+
+"Now I have seven."
+
+Anouk looked away before she could read what Ilse had not offered. Moth did the
+same.
+
+Ilse stood.
+
+"This is not because of you."
+
+"It never is," Anouk said.
+
+Ilse almost smiled. "No. It is because I still need next term."
+
+She walked away through the plants, red shoes too bright against the damp floor.
+
+Moth waited until Ilse had reached the stairs.
+
+"We have enough."
+
+"For what?"
+
+"For the next question."
+
+Anouk hated how little that sounded like victory.
+
+By afternoon, the article had become three articles and a standards note. The
+second article cited the first.
+
+Anouk did not read them all. She saw their titles because the city had become
+helpful in the specific way she disliked most.
+
+**Late Founders And Interpretive Drag**
+
+**Memory Infrastructure Needs Succession, Not Reverence**
+
+**Amsterdam, Vos And The Problem Of Personal Authority**
+
+The standards note was the worst because it was short.
+
+**Where questions rely on founder-adjacent interpretation, independent sequence
+support is recommended before public dependency.**
+
+No accusation. No name in the sentence. Everyone knew whose name had been left
+out so the note could travel further.
+
+At 15:04 Harun asked Anouk whether she had three minutes.
+
+He asked in person, from the doorway, which meant he had already refused a cleaner
+route.
+
+"No," she said.
+
+"Good. I need two."
+
+She followed him to the small kitchen. Nienke was there, washing a spoon with
+unnecessary attention. Marije sat on the counter eating something orange from a
+sealed cup and looking angry at the cup.
+
+"If this is about the bicycle," Anouk said, "I am resigning from wheels."
+
+"It is not about the bicycle," Harun said.
+
+Marije raised the cup. "Everything is about the bicycle if you lack ambition."
+
+Nienke put the spoon down.
+
+"The Groenveld intake asked whether your involvement would attach Amsterdam
+context to their agreement."
+
+Anouk waited for the next sentence. None arrived.
+
+"That is a garden dispute."
+
+"Boundary hedge," Harun said.
+
+"Of course. Sorry."
+
+"They still want you."
+
+"But?"
+
+"They want a note saying Pieter Vos has no connection to the mediation."
+
+Marije stabbed the orange thing with a fork.
+
+"As one does, when trimming municipal ivy."
+
+Anouk leaned against the counter. The surface warmed, decided better of it, and
+went still.
+
+"Tell them no."
+
+"I did."
+
+"Tell them yes."
+
+Harun looked tired. "I did that too, in my head. It was a busy morning there."
+
+"Then take my name off it."
+
+"That solves them."
+
+"Yes."
+
+"It does not solve us."
+
+Nienke said, "Nobody thinks you did anything wrong."
+
+Anouk laughed once.
+
+"Please never begin a sentence like that near me again."
+
+Marije held out the orange cup. "Do you want to risk this?"
+
+"No."
+
+"Probably wise. It is not good."
+
+Harun said, "We can carry a few cases without you."
+
+"How noble."
+
+"Not noble. Practical. Also annoying, because you are good at boundary hedges."
+
+That helped more than kindness would have.
+
+Moth sent from Amersfoort station:
+
+**Ilse's phrasing matches Rijnpoort. She withdrew after a live prompt. No capture.
+No name.**
+
+Anouk wrote:
+
+**Pieter?**
+
+Moth answered:
+
+**He knows not to touch this.**
+
+At 18:40 he sent one message anyway.
+
+**If my name closes a route, remove my name. If removing my name helps the route,
+do not make that an act of care.**
+
+Moth sent nothing back for almost an hour.
+
+Anouk read the message three times and still could not decide whether it was
+generous or controlling. That made it probably both.
+
+The next day, the Arnhem provenance delay ended by becoming more polite.
+
+**Training-package sequence available with caution. Public reliance chain
+incomplete. Founder-associated interpretation should not determine ordering.**
+
+Moth read the note outside a pharmacy while Anouk bought throat tablets she did
+not need because the machine had suggested them after listening to her cough
+twice. The tablets were honey, which Anouk disliked, but the machine had not known
+that because she had declined preference sharing in 2039 out of spite and
+principle.
+
+"It did not block us," Moth said.
+
+"No."
+
+"It gave us what we asked for."
+
+"And told everyone how to distrust it."
+
+"Not everyone."
+
+"Enough people."
+
+They stood under the pharmacy awning while rain tapped the pavement.
+
+Moth opened the sequence.
+
+The training package had three public versions. The first named cabinet twelve.
+The second removed the cabinet and added staff-impact language. The third
+retained the staff-impact boundary and cited current care-continuity practice.
+None of it mentioned Korenmaat.
+
+At the bottom sat Ilse's sentence, or a cousin of it.
+
+**No material function alteration identified during successor-language
+harmonization.**
+
+"There," Moth said.
+
+"That is not proof."
+
+"No."
+
+"I am saying that for myself."
+
+"I know."
+
+Anouk put one honey tablet in her mouth and immediately regretted every moral
+decision that had brought her there.
+
+By the third morning, Ilse's sentence had appeared in two other places.
+
+Not verbatim. It did not have to be. A care transport appendix said successor
+language had preserved material effect. A dissolved equipment-pool note said
+coverage modernization did not alter public reliance. Neither was hidden. Neither
+was dramatic. Both sat near roles that had outlived the bodies built to hold
+them.
+
+Moth did not send Pieter the three notes.
+
+Anouk noticed because Moth's silence had acquired edges.
+
+"You are punishing him," she said.
+
+They were walking beside the canal toward Utrecht's old municipal storehouse,
+where a retired equipment-pool custodian had agreed to let them see the public
+front of a discontinued scooter-and-lift program. The custodian had asked for
+fourteen conditions, including that nobody call the program charming.
+
+"No," Moth said.
+
+"You are protecting the route from him."
+
+"Yes."
+
+"Does he know?"
+
+"Yes."
+
+"Did he agree?"
+
+"He told me not to make agreement beautiful."
+
+Anouk stopped. A delivery cart adjusted around her, complained softly, and
+continued toward a cafe.
+
+"He is starting to sound like my father."
+
+"That is not a recommendation."
+
+Moth looked back.
+
+"You want me to say he is not doing that."
+
+"I want him to stop being right in ways that make everyone else smaller."
+
+Moth considered this. The canal beside them carried two leaves and a plastic lid
+with the solemnity of a procession.
+
+"He is smaller this week," she said.
+
+Anouk did not answer.
+
+At the storehouse, the custodian was not there.
+
+His assistant, a young man with beautiful nails and no patience for historical
+emotion, told them the visit had been shortened to public frontage only.
+
+"The back inventory is not available."
+
+"It was public yesterday," Moth said.
+
+"It is public with sequencing cautions today."
+
+"Because of Pieter Vos?"
+
+The assistant looked offended by the directness. Not personally. Professionally.
+
+"Because current attention may cause unsupported dependency between old
+infrastructure evidence and present public claims."
+
+Anouk said, "That sentence was written by someone who was not standing here."
+
+He almost smiled despite himself.
+
+"Probably not."
+
+"Did someone tell you to say it?"
+
+"No."
+
+"Did the visit terms change before or after you saw our names?"
+
+His face closed.
+
+Moth said, "You do not have to answer."
+
+"I know."
+
+He looked past them to the old doors. They were painted green and had been
+scraped in too many places to look historic on purpose.
+
+"My supervisor says you can see the public frontage. If you ask about original
+coverage, I have to end the visit."
+
+"Original coverage," Anouk said.
+
+"Now I have to end the visit."
+
+Moth turned to her.
+
+"You did that on purpose."
+
+"I wanted to know if the sentence had teeth."
+
+The assistant unlocked the outer display anyway.
+
+Inside were four photographs, a dead logo and a list of objects the city had once
+thought people could share without a system remembering who deserved what. Most
+of the objects were boring. Two lift chairs. Three adapted scooters. A winter
+ramp. A kitchen rail. A portable cooling sheet with one corner patched in yellow
+thread.
+
+Below them:
+
+**Coverage modernization, 2044: no material alteration to public reliance.**
+
+Moth looked once, then stepped back.
+
+"Thank you," she said.
+
+The assistant nodded.
+
+"For what?"
+
+"For letting us see what we were allowed to see."
+
+"I didn't help you."
+
+"No."
+
+Outside, Anouk said, "We have three."
+
+"Three cousins of one sentence."
+
+"And one sentence attacking the order."
+
+"Not attacking."
+
+"Fine. Training it."
+
+Moth did not correct her.
+
+At the corner, a public display beside the crossing refreshed. It showed road
+works, heat-shelter availability, a missing bracelet last seen near the library,
+and a civic note about late founders and interpretive authority. Pieter's name
+was not visible until the third panel.
+
+Anouk watched three people glance at it and look away. Not because they did not
+understand. Because they understood enough to continue their day.
+
+Moth's face had gone quiet.
+
+"What?" Anouk asked.
+
+"The question arrives before us now."
+
+Anouk looked at the crossing, the storehouse, the people waiting for the light to
+change.
+
+"Then we stop asking it as one question."
+
+Moth turned.
+
+"We split the routes."
+
+"No," Anouk said. "Not yet. That is Pieter's instinct with a cleaner name."
+
+The light changed. No one crossed for half a second because a child had dropped a
+red glove and three adults disagreed about whether helping would embarrass him.
+
+"Then what?" Moth asked.
+
+Anouk crossed when the child did.
+
+"We let them think they have changed the question."
+
+"And?"
+
+"And we find who approved the old answers."
+
+Moth followed her across.
+
+Behind them, the public display moved on to the bracelet.

@@ -11,7 +11,7 @@ chapter and update this scaffold.
 Purpose:
 
 - preserve the 09:00 Samira/Sanne counting victory;
-- make that victory generate the laundering-path chase that can later expose a partial placement/assurance list;
+- make that victory generate the laundering-path chase that can prove shape plus intention, with any partial placement/assurance list demoted to possible later proof;
 - delay Anouk until the consequences reach her life;
 - avoid a long clue staircase;
 - keep Samira/Tariq emotionally sovereign while the conspiracy plot widens.
@@ -51,12 +51,12 @@ If the answer is only "the outline needs them", do not write it yet.
 
 28 August refinement:
 
-The list chase should grow from the Samira/Sanne meeting itself, not from Dries
-handing over a second clue. The midpoint already shows two people counted because
-they are physically and socially available. Once they refuse that use, the system
-does not collapse; it repairs the gap by looking for other human assurance
-bridges farther away: less direct, less emotionally visible, but still reachable
-with enough institutional work.
+The shape-plus-intention chase should grow from the Samira/Sanne meeting itself,
+not from Dries handing over a second clue. The midpoint already shows two people
+counted because they are physically and socially available. Once they refuse that
+use, the system does not collapse; it repairs the gap by looking for other human
+assurance bridges farther away: less direct, less emotionally visible, but still
+reachable with enough institutional work.
 
 That repair behavior is what Pieter can recognize. He should not immediately know
 there is a list. He recognizes a laundering shape: illegal or extra-legal action
@@ -158,11 +158,35 @@ friction; Moth stops before making Daan carry the investigation; Pieter receives
 only the public diagram and maintainer line.
 
 Do not automatically continue by asking for signatures. That is Pieter's desire,
-not yet plot permission. After `Dead Rooms`, the next chapter should decide
-whether Anouk actually attaches the correction and how quickly the old network
-notices. Do not make this a speech or public accusation. The stronger route is a
-narrow source-context correction that protects accuracy and unexpectedly marks
-Anouk as internal context.
+not yet plot permission. After `Dead Rooms`, the next movement should use two
+related turns:
+
+1. Anouk decides whether to attach a narrow source-context correction that
+   protects accuracy and unexpectedly marks her as internal context. Do not make
+   this a speech or public accusation.
+2. Pieter uses his old independent archive off-page to compare older
+   institutional states against current cleaned public states. This should not
+   produce proof or a secret list. It produces an ugly hypothesis: Korenmaat is
+   not unique.
+
+The archive turn is a speed bridge, not a new solution engine. Pieter can notice
+system drag because Book I established his habit of retaining messy sources,
+failed forecasts, old institutional states and original records beside cleaner
+models. He must bring pattern, not verdict. Moth should force the question of
+which point can be tested without relying on Pieter's private holdings. Anouk may
+recognize one social or family residue in the small cluster. That selected point
+becomes the next live test, where the thriller can become physical again.
+
+Guardrail: do not let Pieter solve the book in private. His archive should reveal
+the cost of cleanup, not JASON's hidden contents. Use false positives, benign
+cleanup and unresolved leftovers so the pattern remains morally and evidentially
+dangerous rather than magically exact.
+
+Parallel guardrail for Anouk: her childhood and family memory may get the group
+to a door, but it must not also contain what is behind the door. She can recognize
+places, social weather, old names and the cost of belonging. The evidence must
+come from the place, people or obligation now encountered, not from Anouk
+conveniently remembering every useful thing.
 
 Samira warning: Samira has re-entered by agency, not as a detective. Preserve
 that boundary. Mila returned as lived consequence and Book III preparation, not
@@ -179,6 +203,82 @@ record. Future evidence chapters must justify any physical desk or archive by
 making standing, custody, consequence, human refusal or uncleanable residue
 attach to the place. After `Dead Rooms`, prefer consequences in life, reputation,
 work, family, public attention and fear before another retrieval scene.
+
+Residue as bridge:
+
+The bridge from `Dead Rooms` to the endgame is not a missing secret document. It
+is a method: stop looking for secrets and start looking for the cost of hiding
+them. A smart JASON-linked network can clean direct records, rename institutions,
+make warnings bad with context, sacrifice a Marc-shaped simplification and route
+embarrassing facts into welfare, liability or reputation. But hiding creates
+drag somewhere else: an identifier kept alive too long, a successor name applied
+late, a correction converted rather than erased, a public package that loses a
+cabinet between versions, a helper becoming suddenly expensive, an old social
+memory that no current label can quite absorb.
+
+This is also the thematic bridge. The conspiracy becomes visible through
+remainder: what refuses to become cleanly useful, hidden or summarized. Moth
+finds procedural residue. Pieter finds systems drag. Anouk finds social and
+family residue. Samira protects human residue. The protagonists should solve the
+conspiracy through residue, not omniscient hidden knowledge.
+
+Guardrail: residue is not a new magic clue machine. Do not make every ordinary
+object, memory or leftover meaningful. Preserve genuine residue that remains
+unclaimed. Use only the few remainders that pressure, character and consequence
+have made load-bearing.
+
+Pieter's archive can accelerate this bridge. It should contain independent
+snapshots, failed forecast inputs, old registries, source chains, institutional
+states and "why this was excluded" material from before later harmonization. It
+should not contain JASON secrets. Its value is comparison: what did a company,
+foundation, room, custody chain, role or credential look like before it was
+closed, merged, renamed, summarized or made respectable?
+
+This lets the novel skip more archive dredging. Pieter can do the boring
+comparison off-page and return with a limited cluster of mismatches. The story
+re-enters when the group must choose one mismatch that can be tested in the
+world. That test, not the private archive, should create the next danger ratchet.
+
+Hidden Arnhem / Korenmaat backstory:
+
+Room 2.14 should not contain a convenient master archive proving JASON. The
+danger was subtler and more native to the project. Old, fragmented Korenmaat
+material was safe and even useful while it remained local, boring, partial,
+physically obscure, badly harmonized and legible mainly to people who already
+knew what they were seeing. In 2041, a modernization / migration / consolidation
+process threatened to merge those fragments into a searchable, successor-linked,
+cross-domain archive. That ordinary improvement would have made old placement,
+care, training, custody and assurance residues correlate with one another.
+
+From the hard-containment faction's point of view, the escalation was not that
+the room held a complete secret. It was that the room was about to become
+inferable. Destroying the custody bundle before migration would prevent old
+residue from becoming pattern. Ruben's clarification mattered because it blocked
+the necessary fiction that the wing could be treated as unoccupied from remote
+state alone. Mira was not the target; she was the human reality the clearance
+state made inconvenient.
+
+Do not make this fully explicit until the prose earns it. It may surface later
+through partial explanation, contradiction or Pieter/Anouk inference, but not as
+villain confession.
+
+Broader cleanup pattern:
+
+Arnhem is an extreme instance of a recurrent JASON problem: old safe fragments
+become dangerous when later systems can merge, harmonize or correlate them. Most
+instances should not involve fire or violence. Over decades, easier cleanup
+usually happened through mergers into larger organizations, foundation closures,
+bankruptcies, obsolete programme retirement, successor-label harmonization,
+quiet archive loss, insurance settlement, jurisdictional transfer or simple
+institutional forgetting. Those routes create their own residue: late successor
+names, missing custody periods, inherited authority without living staff,
+bankruptcy notices, mismatched rosters, discontinued roles, assets transferred
+for odd reasons, or public summaries that became too smooth after consolidation.
+
+Use this as background logic and optional evidence texture, not as permission for
+more archive hunting. The main story should feel the consequences of these
+cleanup habits through pressure, reputation, availability and public belief
+unless a physical route is uniquely necessary.
 
 28 August laundering-path correction:
 
@@ -198,12 +298,25 @@ status, review language, archive classification, ownership/custody routes and
 reputation notes. The protagonists are not looking first for the mastermind.
 They are mapping where the crime touched legitimate systems.
 
-The partial placement / assurance list remains useful, but its meaning shifts. It
-is not mainly a list of people secretly empowered to decide. It is evidence that
-people, institutions and family-adjacent routes were prepared near future
-laundering surfaces before anyone knew which crisis would need them. Some listed
-people may be guilty, some merely useful, some innocent, some resistant. That is
-why the list is dangerous rather than simple.
+The partial placement / assurance list remains possible, but its meaning shifts.
+It is no longer the chase. The chase is shape plus intention: prove that the
+repeated laundering pattern exists across cases and that it was prepared by human
+actors, not merely produced by normal emergent coordination in a highly connected
+world.
+
+A list, if the book still needs one, is one proof object among several. It would
+matter because it shows people, institutions and family-adjacent routes prepared
+near future laundering surfaces before anyone knew which crisis would need them.
+Some listed people may be guilty, some merely useful, some innocent, some
+resistant. That is why the list is dangerous rather than simple.
+
+Pattern alone is not enough. In this world, similar rules, similar institutions,
+similar trusted people and similar crisis language can emerge without a hidden
+hand. Proof of intention must come from converging residue: timing before
+harmonization, repeated cleanup direction, dead authority surviving institutional
+death, warnings made bad with context, prepared humans near later assurance
+surfaces, sacrificial simplifications such as Marc, and at least one
+hard-containment action whose violence makes secrecy materially visible.
 
 Amsterdam should return only after the Arnhem laundering path has a shape. The
 link becomes powerful if the same respectable surfaces, families, institutions,
@@ -268,6 +381,16 @@ decent people can be formed inside a corrupt inheritance and initially try to
 preserve it from false simplification. Elias, Marc, innocent listed people and
 Ruben should complicate JASON differently.
 
+Elias guardrail after `No Longer Small`: his warning is a source, not proof. He
+may know enough to make the danger feel real, but the manuscript must not treat
+his account as settled fact until Moth, Pieter, Anouk or public residue
+independently tests it. In particular, "I was supposed to help keep it bounded"
+should remain morally and procedurally ambiguous for now: explicit order, tacit
+expectation, favour, old loyalty, shared professional instinct and Elias's own
+self-justifying compression are all still possible. Do not let Elias explain the
+next movement. Rijnpoort's successor-language trail and other external residues
+should test his account without using him as a clue dispenser.
+
 Ruben should not be a clue dispenser. He may
 live partly outside Recall because Recall made his damage too portable. Use
 him to show the cost, friction and limited freedom of off-grid life in 2048, not
@@ -319,7 +442,7 @@ The following V4 sequence remains structurally valuable with trims/alignment:
 - `Before the Package`: Maud route and school/family pressure; may need later
   compression.
 - `The Protected Man`: Dries gives Sanne as living route and demonstrates the
-  moral problem of protected testimony; he does not hand over the list chase.
+  moral problem of protected testimony; he does not hand over the central chase.
 - `Ask Badly`: route to Sanne.
 - `Maud's Table`: private digestion; keep domestic resistance to command-centre
   logic.
@@ -601,6 +724,64 @@ source contamination, not merely access.
 
 ## Movement E - Containment Becomes Public
 
+Drafted bridge after `No Longer Small`: `The Question Arrives Before Us`.
+
+Function now covered: the first containment pressure is not one visible attack
+but a chorus around Pieter that rises over several days while Moth and Anouk try
+to keep multiple routes alive. The chapter makes Pieter's standing suspect
+without making him travel or defend himself, shows Anouk's ordinary work becoming
+more expensive, and lets Moth begin excluding Pieter tactically from evidence
+routes. It also finds the successor-language phrase: `No material function
+alteration` / no material alteration to public reliance. Do not repeat this beat
+as a new discovery. The next movement should either deepen the cost, move toward
+Marc/Elias-side containment, or return to Samira/Tariq when public simplification
+starts pulling Tariq back toward usefulness.
+
+## Endgame Character Arc Authority
+
+As the reveal becomes public, the characters must not collapse into "the team
+that exposes JASON." The endgame should make different kinds of agency visible.
+
+Samira is the moral consequence, not an investigative endorsement. She should
+not become the patron saint of the proof chain or the person who blesses Moth,
+Pieter and Anouk's work. Her force is narrower and stronger: Tariq died in a
+world where a person's availability could be counted before that person had
+answered. When the hidden-lever story becomes public, Samira refuses both easy
+claims: that JASON simply murdered Tariq, and that its old meddling had nothing
+to do with the conditions that made his death possible. Her final witnessing
+protects Tariq from becoming a slogan, proof object or usable moral token.
+
+Anouk becomes the visible contradiction. Public interpretation will try to make
+her one clean thing: daughter, insider, beneficiary, traitor, source,
+contamination, witness or public face of a conspiracy. Her arc is not martyrdom
+or vindication. It is choosing visibility while refusing to become only the
+category the world needs most conveniently. Because she helped reveal the hidden
+ecology, she cannot be dismissed as simply its defender; because she came from
+inside it, she cannot be treated as cleanly outside it.
+
+Moth should usually remain less publicly useful. Her cost is inward. The exposure
+forces her to reinterpret her life's work: accountable judgment, provenance,
+source boundaries and careful review may also have supplied a maintained surface
+through which prepared trust could operate. Her question is not only whether she
+did the right thing here, but whether earlier damage made this kind of rightness
+feel inevitable to her. Do not turn this into confession or therapy. Let it
+appear through choices, restraint, anger, and moments where she keeps doing the
+work while no longer trusting the innocence of the work.
+
+Pieter is necessary synthesis and a standing danger. He can see pattern at a
+scale others cannot, and the investigation needs that; but pattern-finding is
+also his appetite, his guilt and his route to using people. His endgame work
+should help make the proof survivable while also showing why Book III must remain
+suspicious of any person who can make many lives cohere into one beautiful
+account.
+
+Public shape to preserve:
+
+- Samira: moral consequence without ownership of the investigation.
+- Anouk: visible contradiction, impossible to categorize cleanly.
+- Moth: hidden conscience, forced to reinterpret her own work.
+- Pieter: pattern-maker, necessary and suspect.
+
 ### E1. Rewrite / preserve `Family-Adjacent`
 
 **Pressure:** Marc or Elias sees that Anouk's warning and the fragment may make
@@ -683,6 +864,16 @@ necessary, partial and morally uncomfortable.
 one strand.
 
 ## Movement F - Exposure And Its Damage
+
+Exposure should land as a political shock native to this future world. Democracy
+has not vanished, but it has diffused into continuous pressures across public,
+professional, care, review, standards, local, European and Recall-assisted
+systems. Unequal influence is accepted only when it is accountable, temporary,
+role-bound and visible enough to challenge. JASON's exposed method violates that
+settlement: not by ruling everything, but by preparing influence near many small
+legitimacy surfaces before anyone authorized those people or institutions to
+stand there. The public horror is distributed legitimacy being gamed from inside
+its own normal-looking coordination.
 
 ### F1. Working title: `The Physical Chain`
 
