@@ -12,11 +12,10 @@ Use that discovery as method, not dogma.
 
 ## Active manuscripts
 
-- Book I prose changes now target `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md`.
-- Book I V3 is preserved as the complete reference draft after the pre-Amsterdam
-  standards-chapter cut.
-- Book II prose changes target `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.md`.
-- Book II V2 remains the preserved complete provisional draft.
+- Book I prose changes now target `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md`.
+- Book I V4 is preserved as the prior hidden-side / Elias-world comparison route.
+- Book II prose changes now target `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md`.
+- Book II V3 and V2 remain preserved comparison / quarry drafts.
 
 ## Core test
 
@@ -282,6 +281,9 @@ one-time witnessing.
 
 ## Book I V4 first chisel log - 24 August 2026
 
+Historical note: this section records the V4 chisel pass. The later no-Elias
+Book I V5 route supersedes its hidden-side non-actions where they conflict.
+
 This pass began after closing Book II V3 for reading. The rule remains: cut only
 where a mechanism continues after the emotional or character function has already
 landed. Do not make Book I a cleaner Book II setup machine.
@@ -309,9 +311,8 @@ Actions taken:
 
 Deliberate non-actions:
 
-- Do not cut all Elias / hidden-room material. It gives Book I a second line of
-  agency, a darker moral analogue to Pieter's leverage instinct, and a cleaner
-  emotional handoff to Book II.
+- Superseded by Book I V5: the earlier choice not to cut all Elias / hidden-room
+  material is no longer current. Those chapters remain quarry, not active Book I.
 - Leave `There is now` for now, despite being the least favourite hidden insert.
   It arrives at a point where the reader may otherwise wonder where the second
   pressure line has gone.
@@ -324,3 +325,64 @@ Deliberate non-actions:
 - Do not treat every meeting chapter as guilty. Some meetings are the arena where
   Pieter's authority is constrained, refused or redirected; those are novel
   pressure, not merely bureaucracy.
+
+## Late cold-read additions - 29 August 2026
+
+These are the current refinement pressures after the completed Book II V4 test
+draft and the latest cross-book cold read. They add precision to the earlier
+audit; they do not authorize indiscriminate cuts.
+
+### Book I middle compression
+
+Book I's middle remains structurally sound, but several corridors may repeat the
+same moral pressure with different machinery. The target is not to remove the
+slow accumulation that makes Pieter's life feel large. The target is to trim
+episodes or passages once they have already shown:
+
+- Pieter turning relation into system;
+- money, ownership or institutional form changing what people can do;
+- the company becoming less like friendship and more like infrastructure;
+- Recall becoming desirable before it becomes dangerous.
+
+In practice, look for a modest compression pass through the biography/company/
+finance/provenance middle. Preserve lived cost, Renske's pressure, Koen's
+counterweight, and the sense that the future is built by ordinary continuations.
+Cut only where a scene is mostly proving again what the prior scene already made
+felt.
+
+### Rhetorical mannerism reduction
+
+Across both books, reduce the visible recurrence of compressed corrective
+patterns by roughly a fifth unless the specific character has earned the rhythm
+in that scene. Watch especially:
+
+- `not X, Y`;
+- `not wrong, worse`;
+- `That was the problem` / `That was the insult` / similar isolated reversals;
+- `Good. Not good.` variants;
+- `That helped` and near equivalents;
+- aphoristic two-line exchanges where both speakers sound like the narrator.
+
+Do not flatten every sharp line. The pass should make the best aphorisms rarer
+and therefore stronger.
+
+### Late Book II emotional continuity
+
+Book II's institutional expansion works better now that it has a thriller spine,
+but Samira and Tariq must not vanish emotionally while the public conspiracy
+becomes larger. Their presence can be absence, pressure, public misuse,
+household fatigue or a name arriving somewhere it should not. Do not make Samira
+the investigation's moral checkpoint, and do not let Tariq become a clue. Keep
+their late function separate:
+
+- the conspiracy reveals unelected hands near the levers;
+- Samira gives the reveal moral weight because those hands helped create the
+  world in which Tariq could be counted before he answered;
+- the final witnessing answers public appetite without becoming proof.
+
+### Tariq specificity
+
+Do not over-explain Tariq in the editorial pass. His strange, annoying, domestic
+specificity is stronger than any thematic clarification. If a revision turns him
+into "the victim of the system" more than Noor and Samira's particular brother,
+undo it.

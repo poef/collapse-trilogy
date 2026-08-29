@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-28
+Last updated: 2026-08-29
 
 ## Current phase
 
@@ -196,10 +196,13 @@ For Book II, the current governing route is the V4 remainder scaffold:
 
 Active Book II V4 manuscript:
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md` now contains the refactored
-commercial/literary thriller core through `Dead Rooms`. The temporary
-post-`Cleared` test sequence has been folded back into this main manuscript.
-Continue drafting one chapter at a time in the main V4 file, with a purpose
-summary before drafting and a small editorial pass after each new chapter.
+commercial/literary thriller core through the provisional ending, `Allowed To
+End`. The temporary post-`Cleared` test sequence has been folded back into this
+main manuscript, and the post-`Dead Rooms` movement through public Pieter
+pressure, Tariq terminology, separated public statements, poisoned disclosure,
+public source-order exposure, JANUS/convergence handoff and Samira's one-time
+witnessing is now live. Treat this as a readable full V4 test draft, not as
+structural signoff.
 
 Current V4 Book II bridge:
 
@@ -237,6 +240,64 @@ Current V4 Book II bridge:
     attach Hester's desk if accepted. Moth and Anouk preserve only public headers.
     Pieter names the pattern as a laundering path, and Anouk considers attaching
     her own correction so Korenmaat cannot remain disguised as care.
+11. `Not Care` makes that correction public enough to cost Anouk. Pieter's old
+    archive compares cleaned current states against older retained institutional
+    states and shows Korenmaat is not unique, but only as pattern, not proof.
+12. `Vacant But Covered` tests one mismatch in the world: Rijnpoort's vacant but
+    covered witness role shows dead authority remaining operationally available.
+13. `No Longer Small` lets Elias warn Anouk that Marc can no longer carry the
+    visible part. His warning confirms danger and factional pressure but remains
+    source, not proof.
+14. `The Question Arrives Before Us` shows public pressure around Pieter becoming
+    a chorus while Moth and Anouk run one active test around original coverage.
+    The investigation shifts from collecting examples to finding who approved the
+    old answers.
+15. `The Part That Helped` returns to Mila, Samira and Tariq as public
+    terminology spreads. `Not One Statement` then has Pieter, Anouk and Moth
+    answer separately, refuse Pieter's forecast test because it would model
+    Samira's household, and open the historical-equivalence route by limiting
+    their own authority.
+16. `Already Disclosed` has a JASON-adjacent firewall faction pre-empt the opened
+    route with a respectable public disclosure. It admits true material around
+    Korenmaat, Marc, covered vacancies and Elias's circle, but orders it as
+    bounded legacy overreach while leaving Arnhem sabotage, Mira, Ruben and the
+    pre-fire clarification outside the frame. The protagonists lose control of
+    sequence rather than gaining a new clue.
+17. `What They Gave Us` forces a public source-order session instead of another
+    private investigation layer. Ruth carries the challenge under limits; Pieter
+    is reduced rather than made central; Arnhem cause, unnamed living
+    participants, family memory and active emergency architecture remain excluded.
+18. `The Floor Opens` gives Book II its future-courtroom exposure scene. Elias
+    enters as a surprise voluntary source and refuses the poisoned disclosure's
+    boundary: his circle is real, but not the whole boundary. JASON becomes a
+    public handle. The Arnhem timing question enters as source order, not as a
+    clean public sabotage allegation. Integration is stayed and the disclosure
+    expands, but the public summaries immediately simplify what happened.
+19. `What We Saw` reuses the preserved Elias/JANUS handoff after the public
+    exposure. Elias transfers a partial forecast archive under public release
+    hold. JANUS/convergence becomes the Book III problem: exposing JASON's method
+    does not answer the fear that produced it.
+20. `Allowed To End` remains the final emotional answer. Samira gives a one-time
+    bounded witnessing for Tariq, with no replay, query, model or release package.
+    It does not serve the proof chain; it answers the public appetite for meaning
+    by allowing something to be given and then ended.
+
+Current landing rule: V4 should now be read as a full test draft. Do not keep
+opening new provenance layers before the author has read the ending sequence.
+Next work should be reader response, continuity check, and then a targeted
+editorial pass for compression, voice, anachronism, room/furniture metaphors,
+hand/finger metaphors, over-careful ethics dialogue, and any place where the
+thriller machinery shows through the prose.
+
+29 August cold-read addition: the next editorial pass should also include the
+new dated layers in
+`planning/BOOK-I-II-ESSAY-FUNCTION-AUDIT-2026-08-24.md` and
+`planning/BOOK-I-II-CONTINUITY-VOICE-AUDIT-2026-08-24.md`: modest Book I middle
+compression, Book II dialogue/failure-mode distinction, rhetorical mannerism
+reduction, late Book II Samira/Tariq emotional continuity without making either
+serve the proof chain, and protection of Tariq's particularity from explanatory
+smoothing. The separate Book III guardrail about refusing master-answer /
+mastermind closure is already covered elsewhere and was not duplicated here.
 
 Do not make Dries provide a second page, remnant or list-adjacent clue. Dries is
 the route to Sanne and a humane example of protected objection made difficult to

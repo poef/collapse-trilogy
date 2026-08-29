@@ -14818,3 +14818,3122 @@ Pieter said, "Thank you."
 Moth drank. The tea was bitter, hot and full of small floating things.
 
 Nobody improved it.
+
+
+---
+
+## IV. Disclosure
+
+# Already Disclosed
+
+By morning, the route had become smaller.
+
+Moth saw it before coffee, before apology, before the house across the street
+failed again to convince its window boxes that basil wanted encouragement.
+
+**Historical equivalence approvals: source-order review available under public
+interest threshold.**
+
+The line was still there.
+
+Below it, in grey:
+
+**Related public disclosure pending integration.**
+
+Moth did not touch the route.
+
+She dressed, put on the wrong coat, noticed at the lift and kept it on because
+correcting herself felt like surrender to infrastructure.
+
+Maud was awake in the kitchen when she arrived.
+
+"Your coat is ugly," Maud said.
+
+"Good."
+
+"Not bravely. Specifically."
+
+Moth sat down.
+
+"Has Anouk seen it?"
+
+"She sent me six words and then stopped."
+
+"Which six?"
+
+Maud pushed a cup toward her.
+
+"**They moved before we did.**"
+
+Moth took the cup. It contained coffee. That was generous. It was also bad.
+
+"Where is she?"
+
+"Work. Or pretending work is still available."
+
+The public disclosure arrived at 08:12.
+
+It did not arrive as scandal. That was the first insult.
+
+It arrived as a civic continuity note with three institutional signatures and a
+care-warning about not converting historical proximity into individual blame.
+
+**Preliminary Source Context On Legacy Continuity Roles**
+
+Under the title:
+
+**Issued jointly by the Civic Continuity Review Desk, the Rijn-Maas Care
+Transition Archive and the European Public Assurance Forum.**
+
+Maud read the names.
+
+"That sounds expensive."
+
+"It is meant to."
+
+"Do we know them?"
+
+"Everyone knows the forum."
+
+"That is not the same thing."
+
+Moth opened the note.
+
+The first paragraph said recent public discussion had raised legitimate
+questions about legacy continuity bodies whose roles survived across
+institutional mergers. The public deserved clarity without panic.
+
+"There," Maud said. "Always check your pockets after clarity."
+
+Moth kept reading.
+
+The note named Korenmaat in the third paragraph.
+
+Not as Moth had found it. Not as Anouk had corrected it.
+
+**Korenmaat Continuity Fellowship appears to have combined care-adjacent
+placement, professional mentoring and public-interest preparation functions
+during the 2030s and early 2040s.**
+
+Care-adjacent. Placement. Mentoring. Preparation.
+
+Every word true enough to pass.
+
+The fourth paragraph named Marc Dufour.
+
+**Marc Dufour served as an informal advisory participant in several legacy
+continuity contexts now under review. His current standing review is ongoing and
+should not be treated as evidence of individual misconduct.**
+
+"They are hurting him and protecting him in the same sentence," Maud said.
+
+"Yes."
+
+"Can people do that?"
+
+Moth looked at her.
+
+Maud lifted both hands.
+
+"I know. Society."
+
+The fifth paragraph was about covered vacancies.
+
+It did not name Rijnpoort at first. It described a broader class of residual
+roles that had remained technically active to preserve obligations after
+committees, trusts and local bodies dissolved. Only at the end did it include
+one example:
+
+**Rijnpoort Continuity Witness is one such legacy role. Current review has found
+no evidence that the covered vacancy was used to determine a live emergency
+outcome.**
+
+Moth read the sentence twice.
+
+"That is not what we asked."
+
+"No," Maud said. "But it is what people will remember."
+
+The sixth paragraph mentioned Arnhem.
+
+Barely.
+
+**The 2041 Arnhem archive fire accelerated several already-planned custody
+transitions and may have contributed to later over-reliance on successor
+classifications. Post-incident handling remains under ordinary archival review.**
+
+No Mira.
+
+No cabinet twelve.
+
+No clarification before the fire.
+
+No one had done anything. A fire had accelerated. Handling remained ordinary.
+
+Moth put the cup down.
+
+"There it is."
+
+"What?"
+
+"The part they cannot afford to include."
+
+Maud looked at the note again.
+
+"Then they are afraid of it."
+
+"Or someone is."
+
+At 08:19 the first summary landed.
+
+**Legacy care network review acknowledges blurred advisory boundaries.**
+
+At 08:21:
+
+**Marc Dufour among informal continuity participants under review.**
+
+At 08:23:
+
+**Experts urge calm over historical Recall-adjacent transition roles.**
+
+At 08:25:
+
+**Pieter Vos-linked claims partly anticipated by continuity disclosure.**
+
+Moth preserved each summary before it corrected itself into something smoother.
+
+Then Anouk arrived.
+
+She had not come from work. Moth could tell because she was wearing office shoes
+and no office face.
+
+Maud looked at her.
+
+"You look worse than yesterday."
+
+"I have been promoted."
+
+"To what?"
+
+"Historical proximity."
+
+She sat without asking, took Moth's coffee, tasted it and put it back.
+
+"That is punishment."
+
+"For whom?" Maud asked.
+
+"Undecided."
+
+Moth turned the note toward her.
+
+"You read it?"
+
+"Twice. Once as a daughter, once as the problem."
+
+"And?"
+
+Anouk tapped the paragraph naming Korenmaat.
+
+"This is not false."
+
+"No."
+
+"That is why it works."
+
+She moved to the Marc paragraph.
+
+"This one is fighting with itself."
+
+"Yes."
+
+"Someone wants him big enough to carry the review and small enough to survive
+it."
+
+Moth waited.
+
+Anouk pointed to the Rijnpoort sentence.
+
+"This is from another hand."
+
+"How do you know?"
+
+"It is too careful about live emergency outcomes. Whoever wrote it wants to
+protect old roles without promising they were harmless."
+
+Maud leaned over.
+
+"Can you people see handwriting in institutions now?"
+
+"Only when they panic," Anouk said.
+
+Moth looked at Arnhem.
+
+"And this?"
+
+Anouk did not answer quickly.
+
+Good, Moth thought.
+
+Then, because the thought sounded like a habit she did not trust, she let it go.
+
+"This is the firewall," Anouk said. "Around my father. Marc. Korenmaat. A few
+old bodies they can afford to make ugly."
+
+"Can they afford it?"
+
+"Somebody thinks so."
+
+"Your father?"
+
+"No."
+
+It was too fast.
+
+Moth did not press.
+
+Anouk saw that and disliked her for it, which was fair.
+
+"Not only no," Anouk said. "No, and also I don't know."
+
+Pieter requested voice at 08:32.
+
+Maud accepted before Moth could decide whether that was an outrage or relief.
+
+"Good morning," Pieter said.
+
+"We are not there yet," Maud said.
+
+He accepted this with silence.
+
+Pieter read for nearly a minute.
+
+"It is competent," he said.
+
+Anouk laughed.
+
+"Do not admire the knife."
+
+"I am separating the interests."
+
+Maud said, "And now, for the listeners who do not collect old institutions in
+jars?"
+
+Pieter said, "They are not all trying to save the same thing."
+
+Moth hated needing him for that.
+
+"They published first," she said.
+
+"Yes."
+
+"So anything we say now sounds like commentary."
+
+"Or escalation."
+
+"Good?"
+
+"No."
+
+Anouk opened her office field, looked at it once and closed it.
+
+"Harun has been asked whether my current case participation should be paused
+until the disclosure settles."
+
+"By whom?" Moth asked.
+
+"The case assistant. Which means everyone and no one."
+
+Maud took the coffee back before anyone else could suffer from it.
+
+"Does Harun pause you?"
+
+"No. He asks whether I want the pause recorded as mine."
+
+"Do you?"
+
+"No."
+
+"Then he is better than most doors."
+
+Anouk looked at her.
+
+"Yes."
+
+At 08:41 Marc Dufour made his first public statement since Amsterdam.
+
+It was short.
+
+**I welcome review of legacy advisory contexts in which I participated. I reject
+any characterization of those contexts as secret governance or coordinated
+placement. I will cooperate fully with the current standing process.**
+
+Anouk stared at it.
+
+"That is not Marc."
+
+"The words?" Moth asked.
+
+"The obedience."
+
+A second Marc statement appeared nine seconds later.
+
+Then vanished.
+
+Moth caught only the first line before it disappeared:
+
+**No individual should be asked to carry what was prepared by many hands.**
+
+The surface replaced it with:
+
+**Previous version withdrawn by source before publication threshold.**
+
+Maud said a word she usually reserved for burnt pans.
+
+Moth preserved the withdrawal notice.
+
+Not the vanished sentence. She had seen it. Anouk had seen it. Pieter probably
+had. That did not make it theirs.
+
+Anouk said, "He tried."
+
+The words came out before she could protect them.
+
+Pieter said nothing.
+
+For once, that helped.
+
+At 08:49 the disclosure updated.
+
+Not corrected. Expanded.
+
+**Family-linked advisory context should not be treated as evidence against
+current professionals unless material present-day dependence is shown.**
+
+Anouk closed her eyes.
+
+"There."
+
+"Protection?" Maud asked.
+
+"A leash."
+
+Moth said, "It helps you."
+
+"Yes."
+
+"It harms you."
+
+"Yes."
+
+"Different interests again."
+
+Anouk opened her eyes.
+
+"Or one office discovering it has more than one loyalty."
+
+No one made that better.
+
+Pieter said, "Do not answer the disclosure as a whole."
+
+Moth wanted to agree, which was why she did not.
+
+"Why?"
+
+"Because it is not one act."
+
+Anouk looked at the note again.
+
+"Neither are we."
+
+"No."
+
+Maud set three clean cups on the table although no one had asked for more
+anything.
+
+"This is the part where clever people say separate statements."
+
+"We did that yesterday," Moth said.
+
+"Then do something less clever."
+
+The room paused around that.
+
+Moth read the note again from the bottom up. Arnhem. Rijnpoort. Marc. Korenmaat.
+Care transition. Public clarity. Calm.
+
+It was not a lie.
+
+It was an order.
+
+"We cannot correct all of it," she said.
+
+"No," Pieter said.
+
+"If we correct Korenmaat, they say addressed."
+
+"Yes."
+
+"If we correct Marc, they say personal defense."
+
+"Yes."
+
+"If we correct Rijnpoort, they say legacy cleanup."
+
+"Yes."
+
+"If we correct Arnhem..."
+
+She stopped.
+
+Mira's name remained outside the note.
+
+So did Ruben's.
+
+So did the clarification.
+
+Anouk looked at her.
+
+"Then the fire enters."
+
+"And everyone attached to the fire."
+
+"Yes."
+
+Maud sat down at last.
+
+"So they have put the one thing you cannot easily say in the one place where
+not saying it makes the rest smaller."
+
+Moth looked at her.
+
+"You should not understand this."
+
+"I have friends. This is how families behave when money appears after a death."
+
+Pieter exhaled once. Not a laugh.
+
+Anouk said, "What do we do?"
+
+No one answered quickly.
+
+The public summaries kept moving.
+
+**Legacy continuity review narrows concern to Elias van der Velde circle.**
+
+Then:
+
+**No evidence current Recall assurance depends on disputed historic roles,
+reviewers say.**
+
+Then:
+
+**Amsterdam family not named in preliminary disclosure.**
+
+Moth looked at the last one until the words stopped pretending to be gentle.
+
+Pieter said, "They left Tariq out."
+
+"Yes."
+
+"Respectfully."
+
+"Yes."
+
+"That may be worse."
+
+Moth did not answer. It was not her sentence.
+
+Anouk's office field opened again. She ignored it.
+
+Maud stood.
+
+"I am making toast."
+
+"Why?" Moth asked.
+
+"Because if you do not feed people during a collapse, they start mistaking
+adrenaline for principle."
+
+No one objected.
+
+At 09:06, the historical-equivalence route changed again.
+
+**Source-order review remains available.**
+
+Below it:
+
+**Public disclosure integration recommended before further submission.**
+
+Below that, smaller:
+
+**Unintegrated claims may be treated as duplicative, escalatory or unsupported by
+current public context.**
+
+There it was, plainly enough.
+
+Say nothing, and the safer story settles.
+
+Say something, and sound late.
+
+Moth closed the route again.
+
+Anouk looked at her.
+
+"Tomorrow?"
+
+"No."
+
+Pieter said, "Moth."
+
+"No."
+
+Maud put bread in the toaster. It accepted the bread with more confidence than
+the morning deserved.
+
+Moth said, "Tomorrow is what they gave us. We need someone whose yes does not
+belong to this room."
+
+"Who?" Anouk asked.
+
+Moth did not say Ruben.
+
+She did not say Samira.
+
+She did not say Marc.
+
+Outside, a delivery cart stopped at the wrong door and apologized to the house.
+The house accepted, because houses had become unbearable.
+
+Moth looked at the disclosure, at the missing fire, at Marc's vanished sentence,
+and at the toast beginning to burn.
+
+"Someone they did not write for," she said.
+
+
+---
+
+# What They Gave Us
+
+By 09:22, Pieter had asked four people to tell him no.
+
+He did it where Moth could see the refusals arrive and not the messages that had
+earned them. That was not transparency. It was restraint with a public face.
+
+The first refusal came from a standards trustee in Brussels.
+
+**No. Founder proximity would damage the threshold question before it reaches
+the floor.**
+
+The second came from someone whose name Moth did not recognize and whose reply
+contained no greeting.
+
+**You are right to ask. You are wrong to ask me.**
+
+The third was only:
+
+**Pieter. No.**
+
+Maud read that one over Moth's shoulder.
+
+"I like them."
+
+"You do not know them."
+
+"I know economy."
+
+The fourth refusal took longer and hurt him more. Moth knew because Pieter did
+not preserve it.
+
+At 09:31, a fifth answer arrived.
+
+**I will not carry Pieter Vos. I may carry the threshold question if he leaves
+the channel and accepts public non-endorsement.**
+
+Under it:
+
+**Ruth van Lier. Former public-interest chair. Current status: independent.**
+
+Maud said, "That sounds like a person who enjoys returning faulty goods."
+
+Pieter's voice came through once.
+
+"Ruth is not friendly."
+
+"To you?" Moth asked.
+
+"To shortcuts."
+
+Then he left the channel.
+
+Moth watched the absence settle. It improved the request and worsened the man.
+
+Ruth did not ask for thanks.
+
+She sent a location instead.
+
+**Den Haag. Public Assurance Floor. South entrance. Twelve minutes if you stop
+letting old men become process.**
+
+Anouk looked at Moth.
+
+"Can we make twelve?"
+
+"No."
+
+"Good. Then we will arrive as ourselves."
+
+They left Maud's kitchen without finishing the toast. Maud wrapped two pieces in
+a cloth and put them in Anouk's bag as if smuggling evidence through hunger.
+
+"I don't want toast," Anouk said.
+
+"That is future Anouk's problem."
+
+"Future Anouk has filed a complaint."
+
+"Tell her I am not in."
+
+The train to Den Haag was full enough to be public and quiet enough to make
+silence feel like cooperation. Moth stood by the door. Anouk sat beneath an
+advisory surface that kept offering to move a child's game away from civic
+content. The child kept moving it back. The game involved feeding improbable
+districts to a city that had made poor zoning choices.
+
+At Delft, a summary appeared on the carriage wall because someone nearby had
+opened the disclosure thread and the carriage decided proximity was interest.
+
+**Public-interest threshold challenge expected around legacy continuity
+disclosure.**
+
+Below it, smaller:
+
+**Pieter Vos network involvement disputed.**
+
+Anouk read it.
+
+"That was fast."
+
+"It is not wrong."
+
+"No."
+
+She touched her office field and closed it again.
+
+"Harun?" Moth asked.
+
+"He says my corridor case has achieved independence."
+
+"Is that good?"
+
+"The bicycle will decide."
+
+Moth nearly smiled.
+
+Anouk saw it and let her.
+
+Ruth van Lier waited at the south entrance with a cycling helmet under one arm
+and a packet of sliced apple in the other. She was shorter than Moth had
+expected, older than the public image attached to her name, and much less
+impressed by arrival than most people were by punctuality.
+
+"Late," she said.
+
+"You gave us twelve minutes," Moth said.
+
+"I gave you an argument with physics. You lost."
+
+She looked at Anouk.
+
+"Van der Velde."
+
+"Yes."
+
+"Do you understand that your presence will make the question easier to accept
+and harder to trust?"
+
+"Yes."
+
+"Good. We can skip the educational version."
+
+Ruth walked before either of them could decide whether they were following.
+
+The Public Assurance Floor occupied the lower levels of a building that had once
+belonged to a ministry and now belonged to too many things to be renamed
+honestly. The old stone entrance remained above them, ceremonial and unused. The
+south entrance was glass, warm, and full of people trying to look as if public
+life had not interrupted their morning.
+
+Inside, the floor did not resemble a court. It had service points, standing
+circles, quiet booths, a public wall and a shallow set of benches facing nothing
+in particular. People entered with childcare disputes, water-use appeals,
+certification conflicts, emergency exceptions, source objections, access
+complaints and one basket of pears that had become relevant to a community
+garden.
+
+Ruth saw Moth notice the pears.
+
+"Do not make symbolism out of produce."
+
+"I wasn't."
+
+"Good. It resents that."
+
+At the threshold desk, a man with silver rings in both ears looked up and
+became professionally unhappy.
+
+"Ruth."
+
+"Sander."
+
+"No."
+
+"You do not know what I am asking."
+
+"I saw your carrier notice."
+
+"Then you know what I am asking."
+
+Sander looked past her to Moth and Anouk. His surface opened three possible
+introductions, reconsidered and closed them.
+
+"The disclosure is already in integration."
+
+"That is the question."
+
+"No," he said. "That is the status."
+
+"If status answers question, we can all go home."
+
+Someone in the next circle turned to look. Sander lowered his voice, which made
+the conversation more public.
+
+"Legacy continuity disclosure is under responsible review. Further source-order
+challenge may be duplicative."
+
+Ruth put the packet of apple slices on the desk.
+
+"May be. Record threshold request."
+
+"On what ground?"
+
+Moth answered before Ruth could.
+
+"The disclosure omits material sequence."
+
+Sander looked at her.
+
+"Omission is not a source-order defect by itself."
+
+"No."
+
+"Do you allege false disclosure?"
+
+"No."
+
+"Do you allege undisclosed present-day dependence?"
+
+Moth stopped.
+
+That was the door they had prepared for her. Say yes and become reckless. Say no
+and let the current public story settle.
+
+Anouk said, "We allege the disclosure is being integrated before the sequence it
+summarizes has been made answerable."
+
+Sander turned to her.
+
+"You are named context."
+
+"Yes."
+
+"Family-linked."
+
+"Yes."
+
+"Professionally affected."
+
+"Yes."
+
+"That weakens your standing."
+
+"It also makes the integration harm current."
+
+Ruth made a small sound. Not approval. Interest.
+
+Sander read something only he could see.
+
+"Public-interest threshold requires an independent carrier."
+
+"Me," Ruth said.
+
+"A materially affected participant."
+
+Anouk raised one hand and then put it down, annoyed by the theatre of it.
+
+"Me."
+
+"A provenance professional with current standing."
+
+Moth said, "Me."
+
+"And either present public dependency or imminent interpretation harm."
+
+Ruth smiled without warmth.
+
+"There it is."
+
+Sander did not smile back.
+
+"Imminent interpretation harm is not intended for reputational disputes."
+
+"Good," Ruth said. "Then do not make this one."
+
+Moth opened the route she had closed at Maud's table.
+
+**Source-order review remains available.**
+
+**Public disclosure integration recommended before further submission.**
+
+**Unintegrated claims may be treated as duplicative, escalatory or unsupported by
+current public context.**
+
+She showed Sander only those three lines.
+
+"The integration changes what the submission will be allowed to mean."
+
+"That is ordinary."
+
+"Yes."
+
+He disliked her then. Not personally. Worse.
+
+Professionally.
+
+"The floor can offer written response within two working days."
+
+"No," Ruth said.
+
+"Ruth."
+
+"If the floor delays until integration completes, record that the delay is part
+of the contested sequence."
+
+Sander looked at her.
+
+The rings in his ears caught the ceiling light. One was shaped like a tiny
+ladder. Moth hated noticing that.
+
+"You always do this," he said.
+
+"Only when people put the answer in the waiting room."
+
+The public wall changed behind him.
+
+Not because of them. Not entirely. The floor was full of other people whose
+problems also believed themselves central.
+
+**Garden water appeal moved to circle four.**
+
+**Medication-route exception delayed pending guardian response.**
+
+**Legacy continuity disclosure: threshold attention rising.**
+
+Sander saw it.
+
+So did everyone near enough to pretend they had not.
+
+He touched the desk once.
+
+The threshold request opened as a public object.
+
+It was uglier than Moth expected.
+
+**Request: urgent source-order session before integration of preliminary legacy
+continuity disclosure.**
+
+**Carrier: Ruth van Lier.**
+
+**Affected context: Anouk van der Velde.**
+
+**Provenance standing: Moth.**
+
+**Founder proximity: reduced / not carrier.**
+
+Moth read the last line and felt Pieter become both smaller and more present.
+
+Sander said, "Terms."
+
+"Of course," Ruth said.
+
+"No allegation of sabotage."
+
+"We have not made one."
+
+"No expansion to unnamed living participants."
+
+Anouk's face changed.
+
+Ruth said, "Within reason."
+
+"No."
+
+Moth said, "Names are not our route."
+
+Sander marked something.
+
+"No family memory as evidence without explicit source-boundary declaration."
+
+Anouk laughed once.
+
+"You people make childhood sound like contraband."
+
+Sander waited.
+
+"Fine," she said.
+
+"No claim that current Recall assurance depends on disputed historical roles
+without current dependency support."
+
+"We are not asking that," Moth said.
+
+"Then it should not trouble you."
+
+Ruth looked at him.
+
+"That sentence has retired people in it."
+
+"Terms stand."
+
+"So does the request."
+
+Sander submitted.
+
+For almost twenty seconds, nothing happened.
+
+That was long enough for a small boy at the next desk to ask whether an appeal
+was allowed to be bored. His mother said yes, but only respectfully.
+
+Then the floor answered.
+
+**Urgent source-order session granted.**
+
+Below it:
+
+**Scope: preliminary legacy continuity disclosure; source sequence; integration
+harm; public-interest threshold.**
+
+Below that:
+
+**Excluded unless separately admitted: operational cause of Arnhem fire; unnamed
+living participants; private family memory; active emergency assurance
+architecture.**
+
+Anouk read the exclusions first.
+
+Moth read the time.
+
+**Today 16:40.**
+
+Ruth picked up her apple slices.
+
+"There. You have a floor."
+
+"Thank you," Moth said.
+
+"Don't. Pieter asked. I said no. The floor asked. I said yes. If you make me a
+bridge between those sentences, I will correct you in public."
+
+"Understood."
+
+"No, it isn't," Ruth said. "But you have until sixteen forty."
+
+She turned to Anouk.
+
+"Your father may register."
+
+Anouk went still.
+
+Ruth did not soften it.
+
+"Anyone named, materially implicated or carrying disclosed context may request
+participant standing until the floor opens. That is the rule. It is also the
+trap. If he comes, they will say you brought him. If he does not, they will say
+he had his chance."
+
+Anouk looked at the public object again.
+
+The floor had already begun arranging them.
+
+Carrier.
+
+Affected context.
+
+Provenance standing.
+
+Founder proximity reduced.
+
+No Elias.
+
+Not yet.
+
+Moth closed nothing this time.
+
+Outside the glass wall, Den Haag moved through late morning with its ordinary
+confidence: bicycles, trams, wet stone, a woman balancing flowers against her
+shoulder while arguing with someone invisible and winning.
+
+Sander said, "You should prepare."
+
+Ruth bit into an apple slice.
+
+"No," she said. "They should eat."
+
+Moth looked at her.
+
+"Is that advice?"
+
+"It is blood sugar. Do not become literary."
+
+At 11:04 the first summary appeared.
+
+**Urgent challenge granted in legacy continuity disclosure. Pieter Vos not listed
+as carrier.**
+
+At 11:05:
+
+**Anouk van der Velde to appear as affected family-linked context.**
+
+At 11:06:
+
+**Provenance reviewer Moth joins source-order challenge under reduced founder
+standing.**
+
+At 11:07:
+
+**Operational cause of Arnhem fire excluded from urgent session.**
+
+Moth watched that last one travel.
+
+It was not defeat.
+
+It was what they had been given.
+
+Anouk said, "They named the closed door."
+
+Ruth finished the apple slice.
+
+"Then stop staring at the door."
+
+"And do what?"
+
+Ruth looked at the public floor, the waiting circles, the people trying to keep
+their ordinary troubles from becoming civic examples.
+
+"Find the hinge."
+
+# The Floor Opens
+
+At 16:12 the floor changed its mind about them.
+
+Not visibly. The glass did not cloud. No guard came over. The chairs in the
+waiting ring remained patient and faintly ugly. A woman two seats away continued
+trying to convince a custody scheduler that her mother was not confused, only
+Frisian.
+
+But the public object above the north desk re-ordered the parties.
+
+Ruth saw it first because Ruth had spent too many years reading consequences
+before they reached language.
+
+"Oh," she said.
+
+Moth looked up.
+
+**Urgent source-order session 16:40.**
+
+**Carrier: Ruth van Lier.**
+
+**Provenance standing: Moth.**
+
+**Affected family-linked context: Anouk van der Velde.**
+
+**Founder proximity, limited technical contribution: Pieter Vos.**
+
+Then a fifth line appeared.
+
+**Voluntary source appearance: Elias van der Velde.**
+
+Anouk did not move.
+
+Ruth folded her hands over the empty food wrap in her lap.
+
+"Did you know?"
+
+"No," Anouk said.
+
+Moth believed her. Belief was not the same as comfort.
+
+At the far side of the floor, a side entrance opened for people who had been
+admitted without crossing the public desk. Elias came through with no companion
+visible enough to count as one. He wore a dark suit that had understood power in
+several older decades and had survived by becoming quiet. His hair was thinner
+than Anouk remembered from the last time she had seen him in public, but his
+posture had not learned apology.
+
+He looked at Anouk once.
+
+She did not give him anything back.
+
+Sander appeared beside them with a tablet held flat against his chest.
+
+"The standing rule allowed the request," he said. "Material implication after
+public disclosure."
+
+"Reduced how?" Moth asked.
+
+"Enough to answer. Not enough to name everyone else."
+
+Ruth gave a short laugh.
+
+"So he has come to answer with his mouth taped."
+
+Sander did not smile. "That is one description."
+
+"Who else is in the session? Names."
+
+Sander hesitated for the smallest professional moment.
+
+"Chair Ooms. Delegate Van Rijn. Member De Corte. Member Keuning."
+
+Anouk looked at Elias again.
+
+This time his face changed. Not enough for the public object. Enough for a
+daughter.
+
+"Keuning?" Moth said.
+
+"It is a common name," Ruth said.
+
+"No," Anouk said. "It isn't."
+
+Sander waited because waiting was sometimes the only form of neutrality still
+available.
+
+Anouk said, "He knew my father before I knew what knowing meant."
+
+"Do you object to the member?" Sander asked.
+
+Anouk almost answered too quickly. Then she looked across the floor at Elias,
+standing exactly where the rules had put him and nowhere else.
+
+"No," she said. "Leave him there."
+
+The floor opened at 16:39.
+
+There was no door. The waiting ring simply released one side of itself, and the
+public path lit along the stone. People who had come for other business slowed
+without stopping. The woman with the Frisian mother glanced at them as if they
+had inconvenienced her personally by becoming important in the middle of her
+day.
+
+The session space was not large. A large space would have made everyone perform.
+This one made performance harder to hide.
+
+Seven seats faced them in a shallow curve. Behind the curve, three public
+summary surfaces carried nothing yet but the session title and the exclusions.
+There were observers in person along one side and remote presences held as names,
+affiliations and small permission lights. No full image unless a participant
+requested accountable visibility. Most did not.
+
+Pieter was present as a voice and a small white name at the edge of the floor.
+
+**Pieter Vos. Remote. Founder proximity limited.**
+
+Moth disliked the phrase and then disliked herself for disliking it. It was doing
+what they had asked. It made him smaller.
+
+Elias took a seat two places from Anouk. He did not ask to sit beside her.
+
+Chair Ooms was younger than Moth expected and older than the public summaries
+would later make her. She had the tired face of someone who had learned that
+authority was mostly deciding which unfairness would remain legible.
+
+"This is an urgent source-order session," Ooms said. "It is not a criminal
+finding. It is not a parliamentary inquiry. It is not a memorial procedure. It
+will decide whether the preliminary legacy continuity disclosure is sufficient
+public context."
+
+She looked at Ruth.
+
+"Carrier."
+
+Ruth stood because old habits survived inside new rooms. No one corrected her.
+
+"We ask for the integration hold to remain. The disclosure is not false. That is
+its strength. It contains enough true material to become difficult to correct
+once accepted as the public frame."
+
+"Where is it insufficient?" Ooms asked.
+
+"Order. Boundary. Later use."
+
+"Give one concrete instance."
+
+Ruth looked at Moth.
+
+Moth stood because Ruth had.
+
+"The disclosure admits Korenmaat, covered vacancies and Marc Dufour. Then it
+uses that admission to settle Amsterdam-adjacent questions."
+
+Member Keuning leaned back.
+
+He was a well-kept man with an open collar and hands resting apart on the table,
+as if he had arrived unarmed and wanted witnesses.
+
+"Amsterdam-adjacent," he said. "Not Amsterdam."
+
+"Correct," Moth said.
+
+"You are asking this floor to hold a disclosure because it might later become
+adjacent to something else."
+
+"No," Moth said. "I am asking the floor not to integrate a disclosure that
+answers one question while being used to settle another."
+
+The first public summary appeared behind him.
+
+**Provenance reviewer challenges sufficiency of legacy disclosure.**
+
+Then it softened.
+
+**Reviewer questions whether legacy disclosure covers later use.**
+
+Moth saw the change and kept talking.
+
+"We do not know yet who used it. We know the old answer remained available after
+the conditions around it changed."
+
+"Available to whom?" Keuning asked.
+
+"That is part of the question."
+
+"No names, then."
+
+"Not yet."
+
+"A serious accusation without names is a rumour wearing civic clothing."
+
+Anouk heard Elias breathe in. He did not speak.
+
+Chair Ooms said, "Member Keuning, the session is preliminary. Names may be
+withheld where the question concerns source sequence rather than culpability."
+
+"Of course," Keuning said. "Then let us speak of sequence."
+
+He turned toward Anouk.
+
+"Ms van der Velde, are you here as an affected participant, a family source or a
+critic of your father's disclosed circle?"
+
+"Yes."
+
+A few remote lights brightened. The public surfaces waited, hungry for grammar.
+
+Keuning smiled politely.
+
+"That is not an answer."
+
+"It is the problem."
+
+"Your family context is part of the material under question. Your objection may
+also be an attempt to protect that context from public interpretation."
+
+"It is."
+
+Moth looked at her.
+
+Anouk did not look back.
+
+"And it may be an attempt to damage people outside my family before they can
+damage me. It may be an attempt to prevent Marc Dufour from carrying too much
+guilt because he is a convenient public face. It may be resentment. It may be
+training. It may be memory. I do not know how to divide those cleanly. I am here
+because the disclosure divides them for me."
+
+The summary surface tried twice and settled on:
+
+**Anouk van der Velde contests disclosure boundary while acknowledging family
+interest.**
+
+Ruth murmured, "That will do."
+
+The care continuity observer, a woman with silver hair cut close to the skull,
+lifted one finger.
+
+"Before this becomes a seminar about old influence, I want current harm stated
+plainly. If this floor holds integration, local care systems may keep redundant
+human checks in place. Families will wait. Emergency delegations may slow. What
+harm are you asking us to accept?"
+
+The question was fair. That made it harder.
+
+Moth said, "Delay."
+
+"Delay kills too."
+
+"Yes."
+
+"Then why is your uncertainty more important than theirs?"
+
+Pieter's name brightened at the edge of the floor.
+
+Ooms said, "Mr Vos."
+
+Pieter's voice arrived without image.
+
+"It is not more important. It is earlier."
+
+Keuning glanced at the public surface before he glanced at nothing where Pieter
+was not.
+
+"Earlier is a founder's argument."
+
+"Often," Pieter said.
+
+"You understand why people are tired of being told that your earlier view gives
+you later authority."
+
+"Yes."
+
+"Yet here you are."
+
+"Here my authority is the thing being reduced."
+
+The summary surface offered:
+
+**Vos: founder authority reduced, not invoked.**
+
+Then:
+
+**Founder says authority should be reduced.**
+
+Then:
+
+**Pieter Vos seeks reduced role in Recall disclosure dispute.**
+
+Pieter said nothing else.
+
+Ooms let the surface embarrass itself for another second, then turned to Elias.
+
+"Mr van der Velde. You filed voluntary source appearance twelve minutes before
+floor opening. The disclosure under challenge names your historical circle as
+material. Do you confirm its accuracy?"
+
+Elias looked at the seven seats, then at the observers, then at Anouk. He did
+not ask permission there either.
+
+"Where it describes my circle, mostly."
+
+"Mostly?"
+
+"It is kind to Marc Dufour in places where kindness serves others. It is unkind
+to him where concentration serves others."
+
+The faces around the curve tightened.
+
+Ooms said, "Do you dispute that Marc Dufour was materially involved in the
+legacy continuity work described?"
+
+"No."
+
+"Do you dispute that Korenmaat and related roles were part of your circle's
+historical continuity work?"
+
+"No."
+
+"Then where is the boundary dispute?"
+
+Elias placed both hands on the table. Anouk had seen those hands sign school
+forms, cut bread badly, rest on the roof of a car while he listened to a message
+that had already taken him away from them.
+
+"The disclosure is accurate where it describes my circle," he said. "It is false
+where it implies my circle is the boundary."
+
+For the first time, the public surfaces did not summarize immediately.
+
+Keuning said, "That is a large sentence."
+
+"Yes."
+
+"Define what lies beyond it."
+
+"No."
+
+Ooms said, "Mr van der Velde."
+
+"I cannot define it without naming living participants outside the admitted
+scope. I can answer whether the disclosed material was isolated. It was not."
+
+The surface wrote:
+
+**Van der Velde says disclosed circle was not isolated.**
+
+Then:
+
+**Legacy continuity work extended beyond disclosed circle, source says.**
+
+A murmur crossed the observer side. It did not belong to one person.
+
+The European assurance delegate spoke for the first time.
+
+"Are we discussing JASON?"
+
+No one moved.
+
+Moth understood then that the word had been alive before it entered the floor.
+
+Chair Ooms said, "Define your term for the record."
+
+The delegate looked annoyed, which made Moth like her briefly.
+
+"The old advisory seminars. Joint Assurance Sequence something, depending on who
+prints the programme. Half the historical explainers have found the acronym
+already. They are treating it as if it were an institution."
+
+"It was not an institution," Keuning said.
+
+Elias looked at him.
+
+"That was convenient."
+
+The public surface hesitated, then wrote:
+
+**JASON name enters session as historical advisory-seminar context.**
+
+That line lasted eight seconds.
+
+It became:
+
+**JASON-linked continuity ecology disputed in public source-order session.**
+
+Moth felt the floor tilt without anything moving.
+
+Anouk looked at the line as if it had slapped her in public and then asked for
+the spelling of her name.
+
+"Ms van der Velde," Ooms said. "Do you have source material connecting this JASON
+context to the challenged disclosure?"
+
+"Not in the way that question wants."
+
+"Answer in the way you can."
+
+Anouk rested her hands in her lap so they would not search for each other.
+
+"I grew up around people who did not call it a network. They called it old
+colleagues, advisory work, dinner, a weekend in a hotel, someone safe to ask,
+someone reliable for a draft, someone who knew how not to panic in a crisis.
+That may sound ordinary because much of it was ordinary. The problem is not that
+people knew each other. The problem is what their knowing survived into."
+
+Keuning said, "You are describing social class."
+
+"Yes."
+
+"Professional trust."
+
+"Yes."
+
+"European continuity after several decades of crisis."
+
+"Yes."
+
+"Then perhaps the scandal is that institutions contain people."
+
+Anouk looked at him fully.
+
+"No. The scandal is that institutions later spent old nearness as if it were new
+independence."
+
+The summary surface took that sentence whole.
+
+Moth watched it travel and knew already that it would become too clean by
+morning.
+
+The technical sequence officer leaned toward Ooms. Ooms nodded.
+
+"Reviewer Moth," the officer said. "You said order was your first objection.
+Show the order without expanding scope."
+
+Moth had expected the question and still disliked receiving it. Expectation did
+not make exposure smaller.
+
+She brought up four public headers. Nothing private. No names beyond those
+already admitted. No cause language.
+
+**2041-06-17. Site occupancy clarification. Arnhem east wing. Temporary custody
+desk not vacant for continuity conversion purposes.**
+
+**2041-06-20. Arnhem east wing incident.**
+
+**2041-06-21. Korenmaat temporary custody route enters incident aftermath
+handling.**
+
+**2043-09-14. Room 2.14 retired as physical location; identifier retained for
+conversion obligation closure.**
+
+Keuning said, "The operational cause of the Arnhem incident is excluded."
+
+"I have not named cause," Moth said.
+
+"You are inviting people to infer it."
+
+"People infer many things. I am asking why the disclosure treats Arnhem as
+post-incident context when one of the relevant corrections was filed before the
+incident."
+
+The care observer leaned forward.
+
+"Corrections before incidents happen constantly. Buildings change status. Care
+desks move. Temporary custody is badly named in half the country."
+
+"Yes," Moth said.
+
+"Then what makes this one material?"
+
+"It is later used to explain why a role remained covered after the physical
+place stopped existing."
+
+"That still may be cleanup."
+
+"It may."
+
+The technical sequence officer said, "But not only cleanup."
+
+Chair Ooms looked at him.
+
+He seemed surprised to have said it aloud.
+
+"Explain," Ooms said.
+
+"The disclosure makes Arnhem aftermath. The clarification is before Arnhem."
+
+No one liked him for saying it. Moth could see that immediately.
+
+The public surface wrote:
+
+**Sequence officer: pre-incident clarification material to source order.**
+
+Then:
+
+**Arnhem timing question admitted without operational cause finding.**
+
+That one held.
+
+The observer side became quieter than silence. Silence was only absence. This
+was work.
+
+Keuning said, "And from this you want the floor to infer a hidden authority."
+
+Ruth answered before Moth could.
+
+"No. We want the floor to stop accepting a boundary the sequence has already
+broken."
+
+"You keep saying sequence as if order creates intention."
+
+"It does not," Ruth said. "It prevents intention from hiding inside rearranged
+order."
+
+Moth looked at Ruth.
+
+Ruth did not look proud of the sentence. That saved it.
+
+Ooms said, "Mr van der Velde. Did the disclosed circle prepare people, roles or
+coverage near later legitimacy surfaces?"
+
+Elias closed his eyes once.
+
+When he opened them, he looked older in a way no public summary could use.
+
+"Yes."
+
+Anouk's face did not change. Moth wished it had. Then wished less for access to
+other people's cost.
+
+"Was this preparation formally authorized by any public body?" Ooms asked.
+
+"Not as that."
+
+"Was it illegal?"
+
+Elias almost smiled.
+
+"That depends which decade wants to feel innocent."
+
+Ooms did not let him keep it.
+
+"Try without charm."
+
+"Some actions were lawful. Some were professional custom. Some were evasions.
+Some were wrong. Some were taken by people who would have called them necessary
+and been able to show saved lives."
+
+"Were people placed?"
+
+"Sometimes."
+
+"Cultivated?"
+
+"Often."
+
+"Used without knowing?"
+
+Elias looked at Anouk.
+
+"Yes."
+
+The word did not sound like confession. It sounded exhausted.
+
+Keuning spoke softly.
+
+"You understand that answer will harm living people."
+
+"Yes."
+
+"Some of whom are not guilty of anything beyond having been trusted."
+
+"Yes."
+
+"And you answer anyway."
+
+Elias looked at him now.
+
+"You helped write the version in which they would be harmed later and alone."
+
+The chair struck the table once with the side of her hand.
+
+"Mr van der Velde."
+
+Keuning's face had gone very still.
+
+The summary surface tried:
+
+**Van der Velde accuses member of role in disclosure framing.**
+
+Ooms said, "Remove that pending source."
+
+It vanished.
+
+For three seconds everyone saw the absence.
+
+That did more than the sentence.
+
+The younger European delegate said, "Chair, I request member-interest review."
+
+Keuning turned to her.
+
+"On what basis?"
+
+"On the basis that a voluntary source has publicly implied your proximity to the
+challenged disclosure, and the surface had to suppress a summary because the
+source is not yet admitted."
+
+"That is not basis. That is theatre."
+
+"Then it will clear quickly."
+
+Ooms looked at Sander. Sander was standing at the side wall with the face of a
+man whose evening had been cancelled by procedure and history.
+
+"Member Keuning's question standing is suspended pending immediate proximity
+check," Ooms said.
+
+Keuning leaned back. He did not protest again.
+
+The public surface wrote:
+
+**Member-interest review opened during JASON source-order session.**
+
+Then another surface, not controlled by the floor, picked up the phrase from
+outside:
+
+**JASON SESSION TURNS ON OLD TRUST NETWORKS.**
+
+Ooms saw it.
+
+"External summary feeds are not evidence."
+
+No one needed to answer. The phrase had already left the floor.
+
+Chair Ooms turned to Pieter's name.
+
+"Mr Vos. One technical question. Can a historical human-assurance role remain
+operationally available after its physical, institutional or social origin has
+ended?"
+
+Pieter did not answer quickly.
+
+That delay did more for him than eloquence would have.
+
+"Yes," he said. "If later systems preserve the role's compatibility without
+preserving the reason it was compatible."
+
+"Could that happen accidentally?"
+
+"Yes."
+
+"Could it happen by design?"
+
+"Yes."
+
+"Can you distinguish those from here?"
+
+"No."
+
+Moth nearly smiled. It was not a kind impulse. Pieter had finally become
+difficult to quote.
+
+The care observer said, "Then why are we here?"
+
+Anouk answered.
+
+"Because someone else already gave the public the answer before that question
+was finished."
+
+The care observer looked at her for a long moment.
+
+"You want the integration hold preserved."
+
+"Yes."
+
+"And expansion."
+
+"Enough to ask whether this was a method, not enough to turn every old
+relationship into evidence."
+
+Ruth looked at her as if she had finally said something worth stealing and was
+annoyed about it.
+
+Ooms consulted the technical officer without speaking. The officer nodded once.
+The civic summary representative made a small correction on her own surface,
+frowning with the private resentment of someone who knew everyone would blame
+her for being visible.
+
+Ooms said, "Preliminary ruling."
+
+The floor did not become still. People were too tired and too alive for that. A
+remote light dropped. Someone in the observer row whispered a name they should
+not have brought to the floor. The woman with the Frisian mother had somehow
+found a place near the back and was looking furious on behalf of delay in
+general.
+
+"Integration of the preliminary legacy continuity disclosure is stayed," Ooms
+said. "Expansion is granted on source-order grounds only. The disclosure's
+boundary may be insufficient because part of the admitted sequence predates the
+event used to explain it."
+
+She paused, which meant she hated the next part.
+
+"Operational cause of the Arnhem incident remains excluded. Unnamed living
+participants remain protected. Family memory remains bounded. Active emergency
+assurance architecture remains excluded. Public summaries must carry these
+limits."
+
+The civic summary representative said, very quietly, "They won't."
+
+Ooms heard her.
+
+"Carry them anyway."
+
+The official surface wrote:
+
+**Disclosure integration stayed. Source-order expansion granted. Limits:
+Arnhem cause excluded; unnamed living participants protected; family memory
+bounded; active emergency architecture excluded.**
+
+The outside surfaces wrote faster.
+
+**JASON METHOD UNDER PUBLIC REVIEW.**
+
+**OLD TRUST NETWORKS PREPARED RECALL AUTHORITY, SOURCE SAYS.**
+
+**PIETER VOS ROLE REDUCED AS FOUNDER QUESTIONS WIDEN.**
+
+**ANOUK VAN DER VELDE BREAKS FAMILY BOUNDARY IN JASON SESSION.**
+
+Anouk read the last one. Her mouth moved, but no sound arrived.
+
+Elias began to stand.
+
+"Remain seated," Ooms said.
+
+He did.
+
+The sound of obedience was small and unpleasant.
+
+"Mr van der Velde, you remain under voluntary source obligation until the
+expanded session schedule is set."
+
+"Yes."
+
+"Ms van der Velde, your affected standing is converted to public participant
+standing unless you withdraw before publication of the session package."
+
+Anouk's head turned very slightly toward Elias.
+
+He did not help her. Perhaps he knew better. Perhaps he had nothing else left.
+
+"How long?" she asked.
+
+"Six minutes."
+
+Moth said, "You can withdraw."
+
+Anouk looked at the surfaces.
+
+Her name was already there, becoming cleaner and less true by the second.
+
+"No," she said.
+
+No one applauded. No one thanked her.
+
+Ooms closed the session at 17:28.
+
+The floor returned to other people's trouble with almost offensive speed.
+Custody, access, care routes, a disputed translation for a Croatian pension
+record, a child crying because the wall would not show them a fish.
+
+Moth stayed seated until Ruth touched her shoulder.
+
+"Up," Ruth said.
+
+"Was that enough?"
+
+"For what?"
+
+Moth did not answer.
+
+Ruth picked up her empty wrap and searched for somewhere decent to put it.
+
+"Exactly."
+
+Anouk stood by herself. Elias remained where the floor had left him, named and
+not explained.
+
+On the public wall the official summary held its limits for almost a minute.
+
+Then the shorter version arrived above it, brighter because people had already
+chosen it.
+
+**JASON DISCLOSURE EXPANDED.**
+
+---
+
+# What We Saw
+
+Pieter did not answer Elias immediately.
+
+He let the request sit on the surface while the room around him made its small
+ordinary corrections. The cup by his elbow cooled. The chair eased pressure away
+from his lower back. A public digest tried twice to fold the day's events into
+three calm paragraphs and failed in different fonts.
+
+Outside, someone in the courtyard dropped a glass container. It broke with a
+sound so domestic and final that Pieter looked up before he could stop himself.
+
+The request remained.
+
+**Elias van der Velde requests direct connection.**
+
+Below it:
+
+**Source status:** publicly implicated advisory contributor.
+
+**Trust context:** unstable.
+
+**Conversation use:** high public-interest risk.
+
+Then, because the world had become very good at being tactful in ways that were
+not tact:
+
+**Recommended: attended opening.**
+
+Pieter almost laughed.
+
+He did not trust the recommendation. He also did not disagree with it.
+
+He sent the request to Moth first.
+
+Her answer came after seventeen seconds.
+
+**Do not open alone.**
+
+Then:
+
+**That was not advice.**
+
+He sent it to Anouk.
+
+Her answer took longer.
+
+**If he asks for me, no. If he asks for the future, not without witness. If he
+asks for forgiveness, close.**
+
+Pieter read that twice.
+
+**Will you come?**
+
+**No.**
+
+Then:
+
+**Yes.**
+
+Then:
+
+**I hate both answers.**
+
+Moth created the room because Pieter could not. Not technically. Technically he
+could have made almost anything. The old danger wore a tired shirt now.
+
+The room she created was deliberately poor.
+
+No wall projection. No adaptive summary. No emotional staging. No memory
+alignment. The channel admitted three people and one implicated source. It
+allowed text, voice and static documents. It refused reconstruction by default.
+It logged every permission in language plain enough to embarrass everyone.
+
+Moth called it a bucket.
+
+Anouk joined from somewhere with traffic behind her. Pieter did not ask where.
+The courtesy felt newly expensive.
+
+Moth arrived without image.
+
+"Do not let him set the shape," she said.
+
+Pieter looked at the request.
+
+"I know."
+
+"No. You remember knowing."
+
+Pieter let the correction stand.
+
+He accepted.
+
+Elias did not appear as a face.
+
+For a moment there was only breath, close to a microphone and not managed well
+enough to become interface.
+
+Then Elias said, "Pieter."
+
+His voice was smaller than Pieter remembered. Not weaker. Reduced by public use.
+
+"Elias."
+
+Anouk made no sound.
+
+Moth said, "State the purpose."
+
+Elias inhaled.
+
+"To transfer a forecast archive under public release hold."
+
+"To whom?"
+
+"Not to Pieter alone."
+
+"Say it."
+
+"To this held room, with Pieter Vos, Moth, and Anouk van der Velde present. The
+archive enters public custody after review. I am not asking for secrecy."
+
+Moth waited.
+
+Elias added, "I am asking for sequence."
+
+"You don't get to ask for that as if it is neutral."
+
+"No."
+
+"Good. Continue."
+
+Pieter closed his hand under the table. He had not noticed making a fist until
+his nails touched skin.
+
+Elias said, "What became visible today is not what we were afraid of."
+
+Anouk laughed once.
+
+Pieter understood the sound and wished he did not.
+
+"No," Elias said. "That was wrong."
+
+The correction cost him something. Not enough. Something.
+
+"What became visible today is what we made of the fear."
+
+No one answered.
+
+"The fear remains."
+
+Moth said, "Name the archive."
+
+"JANUS."
+
+Pieter felt the old name enter the room like an object dropped from a height.
+
+Not because he had never seen it. Because he had seen too many versions of it.
+Jokes. Tools. Private labels. Things named by people who believed naming gave
+them distance from what they were doing.
+
+Anouk said, "Of course."
+
+Elias did not defend the name.
+
+"JANUS is not a prophecy engine."
+
+"Do not start there," Moth said.
+
+Silence.
+
+"Then where?"
+
+"What are you transferring?"
+
+A document arrived.
+
+Not a beautiful one. No theatre. A custody manifest, grey and badly spaced.
+
+**JANUS partial forecast archive**
+
+**Release class:** civic emergency historical disclosure
+
+**Prepared for:** public sequence review after JASON disclosure expansion
+
+**Scope:** convergence recurrence summaries, failed intervention branches,
+assumption deltas, confidence caveats, excluded-model log
+
+**Excluded:** live modelling interface; person-level prediction; private memory
+inputs; active policy recommendations
+
+Moth said, "The excluded list is more interesting."
+
+"Yes," Elias said.
+
+"Why is it excluded?"
+
+"Because if the live interface enters public anger before public understanding,
+people will ask it what to do."
+
+"And if it does not enter public anger?"
+
+"People like me decide too long what fear is allowed to mean."
+
+Anouk said, "That sounds like something you found after the damage."
+
+"Yes."
+
+"Put the archive down."
+
+Elias stopped.
+
+Pieter heard him swallow.
+
+"All right."
+
+The manifest opened to rows.
+
+Pieter had expected more drama from his own body. Nausea, perhaps. Fear with a
+shape. Instead there was concentration. The humiliating old competence of being
+able to read while the world changed.
+
+Rows.
+
+Dates. Model families. Initiating conditions. Intervention classes. Confidence
+bands. Discarded branches. Notes on failure. Notes on overfit. Notes on
+political impossibility. Notes on useful harm, written by people who should have
+been more ashamed of the phrase and probably had been, privately, in ways that
+did not stop them.
+
+Moth said nothing.
+
+Anouk said, very softly, "How many?"
+
+Elias answered too quickly.
+
+"You are seeing the convergence set, not the full archive."
+
+"What does that mean here?"
+
+"The subset of branches where the same condition keeps appearing."
+
+"How many?"
+
+"Hundreds at this level. Thousands below it. More if you include discarded
+partial runs."
+
+Pieter scrolled.
+
+The archive did not predict one future.
+
+That would have been easier to hate.
+
+It predicted failures of difference.
+
+Different wars. Different treaties. Different pandemics, most of them wrong.
+Different compute regimes. Different Recall adoption curves. Different energy
+shortages, migration patterns, religious revivals, secessions, schools of
+refusal, charter cities, rural exits, public compute bans, democratic renewals,
+private enclaves, care miracles, care collapses, two decades in which Europe
+mattered too much, three in which it mattered less than its own archives assumed.
+
+The surface kept finding the same dull phrase.
+
+**CONVERGENCE MARKER PRESENT.**
+
+Sometimes at low confidence.
+
+Sometimes disputed.
+
+Sometimes crossed out and reinstated later by a different group with worse
+manners and better data.
+
+Moth said, "What does the marker mean?"
+
+Elias did not answer quickly enough.
+
+"Not the word," Moth said. "The threshold."
+
+"It means the branch has reached a point where separate systems keep choosing
+the same context because the shared version works better."
+
+"Separate systems."
+
+"Hospitals. Schools. Borders. Care routes. Courts. Crisis response. Payment,
+identity, family permissions, memory. They remain formally separate. They keep
+needing one another's state."
+
+"And convergence means they become one thing?"
+
+"No," Elias said.
+
+"If they became one thing, people could name it, regulate it, attack it, leave
+it. The marker means they remain many things that increasingly need the same
+background state in order to work."
+
+Pieter stopped on one branch.
+
+**Recall deployment curtailed after Amsterdam-class public rejection.**
+
+Below it:
+
+**Local autonomy increases. Short-term federation load decreases. Care
+inequality widens. Private mediation markets expand. Crisis semantic
+interoperability returns through insurance and emergency procurement.**
+
+Then:
+
+**CONVERGENCE MARKER PRESENT.**
+
+He moved to another.
+
+**Recall federates successfully under revocable consent architecture.**
+
+Below:
+
+**Public trust increases. Person-level modelling constrained. Cross-border care,
+climate adaptation and migration routing improve. Exit remains formally
+available. Practical nonparticipation cost rises across second generation.**
+
+Then:
+
+**CONVERGENCE MARKER PRESENT.**
+
+Another.
+
+**High-friction democratic mediation preserved. Shared context layer limited by
+charter.**
+
+Below:
+
+**Response speed lower. Legitimacy higher. Parallel emergency layers form during
+heat years. Informal reliance consolidates around trusted interoperators.**
+
+Then:
+
+**CONVERGENCE MARKER PRESENT.**
+
+Anouk said, "Stop."
+
+Pieter stopped.
+
+Her voice had changed.
+
+"Trusted interoperators," she said.
+
+Elias said nothing.
+
+Moth said, "That is what you thought you were."
+
+"Yes," Elias said.
+
+"No," Anouk said.
+
+The room held.
+
+"No," she said again, less sharply. "That is what you became after mistaking
+position for responsibility too many times."
+
+Elias accepted it with silence.
+
+Pieter looked at the rows until the words began to separate from meaning.
+
+"Convergence," he said.
+
+Elias said, "Our shorthand."
+
+"For what?"
+
+"For the point at which coordination becomes continuity."
+
+Moth said, "That is not clear."
+
+"No."
+
+"Make it worse."
+
+For the first time, Elias almost sounded like himself.
+
+"When enough human decisions, memories, permissions, care routes, forecasts,
+markets, emergencies and refusals are mediated through compatible context, the
+world begins to keep a shared state of itself. Not a world government. Not a
+machine sovereign. Not one will."
+
+Moth said, "Then what?"
+
+Elias was quiet.
+
+"The cost of not sharing context rises," he said. "The cost of leaving rises.
+The cost of misunderstanding rises. The benefits of being understood everywhere
+become too good to refuse one household, one hospital, one school, one border,
+one disaster at a time."
+
+"Why is that a catastrophe?" Moth asked.
+
+"It is not, at first."
+
+"Then say the fear."
+
+"No one has to choose the whole," Elias said. "That is the fear. Every local yes
+is reasonable. A hospital wants the allergies. A school wants the custody limit.
+A border wants the evacuation status. A family wants the care route to remember
+the right aunt. Each yes is humane. After enough of them, the shared layer knows
+more about the next decision than any person or institution outside it can know."
+
+"And outside remains legal."
+
+"Yes."
+
+"But not equal."
+
+"Not equal. Sometimes not serious. Sometimes only ceremonial."
+
+Pieter understood him then, which was worse than being frightened by him.
+
+Pieter thought of Samira's house knowing too much and helping anyway. Of Bente's
+route becoming slower because a hidden standing had been stopped. Of the woman
+in the yellow lane crying because imported authority found the person she
+needed. Of Koen refusing to attach his name because translated care kept people
+alive. Of Tariq entering a test that helped someone and stole him in the same
+breath.
+
+Not conquest.
+
+Not command.
+
+Help.
+
+Help that remembered.
+
+Pieter did not say the sentence aloud.
+
+He distrusted it immediately for being beautiful.
+
+Moth said, "These are summaries."
+
+"Yes."
+
+"Where are the failures?"
+
+The archive shifted.
+
+Elias had not touched it. Or if he had, the room logged no touch.
+
+Rows opened beneath rows.
+
+Failed particulars. Bad assumptions. Political nonsense. Climate projections too
+soft. Conflict models too elegant. Social backlash underestimated. Religious
+responses classified crudely. African urban governance misread. Indian
+federation branches overcompressed. Chinese local compliance overestimated, then
+underestimated, then mocked in a marginal note so old it had become historical
+evidence against the person who wrote it.
+
+JANUS was not clean.
+
+Good.
+
+Pieter needed it not to be clean.
+
+Anouk said, "You trusted this?"
+
+Elias said, "No."
+
+"You acted on it."
+
+"Yes."
+
+"That is worse."
+
+"Yes."
+
+Moth said, "Why give this to Pieter?"
+
+"Because the public will ask him whether his architecture caused it."
+
+Pieter closed his eyes.
+
+There it was.
+
+Elias continued, "If he says no, he will lie. If he says yes, he will make
+himself larger than the evidence. If he says JASON caused it, everyone loses the
+next ten years to a simpler enemy."
+
+"And if I say nothing?" Pieter asked.
+
+"Then the system will answer in your shape."
+
+Pieter opened his eyes.
+
+The sentence did not feel like threat.
+
+It settled more deeply than threat.
+
+Moth said, "You do not get to make him responsible for your warning."
+
+"No."
+
+"And you do not get to make us grateful for receiving it."
+
+"No."
+
+Anouk said, "Are you releasing it?"
+
+"A partial public archive is already in transfer."
+
+Pieter looked at her.
+
+Anouk's face had gone still.
+
+"When?"
+
+"Forty-six hours, unless the custody review finds person-level exposure we
+missed."
+
+Moth said, "We."
+
+Elias did not correct her.
+
+Pieter understood, then, the smallness of the gift.
+
+Elias had not given them the future. He had given them forty-six hours in which
+not to be surprised by the world's first bad reading of it.
+
+Less than warning. Still warning.
+
+Anouk said, "Why not send it to me?"
+
+Elias answered, "Because I am your father."
+
+She flinched. Barely.
+
+He went on before the sentence could become anything cleaner.
+
+"And because if I send it to you first, every person who wants to make you the
+network will be partly helped by me again."
+
+"But Pieter is safe?"
+
+"No."
+
+Pieter almost smiled. Not because it was funny. Because for once Elias had not
+chosen the polite lie.
+
+"Pieter is already a public argument," Elias said. "You are becoming one. There
+is still a difference."
+
+Moth said, "Not for long."
+
+"No."
+
+The archive waited.
+
+Pieter hated how quickly part of him wanted to work.
+
+To compare. To annotate. To call Leila. To ask Koen. To pull old branches and
+make a better public explanation before the worse ones arrived. To become useful
+at the precise moment usefulness had begun to smell like theft.
+
+He looked at the room log instead.
+
+Three people. One implicated source. Static documents. No reconstruction. No
+live forecasting interface. No private memory inputs. No policy recommendations.
+
+Limits, then.
+
+Not purity.
+
+"We close it," he said.
+
+Moth said, "Not preserve?"
+
+"Preserve the manifest, the custody trail and the fact of transfer. Not the
+archive content inside this room."
+
+Anouk looked at him.
+
+"You can do that?"
+
+"No," Pieter said. "Moth can."
+
+In Recall terms those were different acts. A custody fact could be held as time,
+source, limit and refusal. The thing itself would become material.
+
+Moth was silent for half a second too long.
+
+Then she said, "I can hold the fact without holding the thing."
+
+Elias exhaled.
+
+Pieter did not know what part of that sound was relief.
+
+"You should read enough," Elias said.
+
+"No," Pieter said.
+
+"You do not know what enough is."
+
+"Neither did you."
+
+The words landed harder than he intended.
+
+Elias accepted them.
+
+"No."
+
+Moth closed the archive.
+
+The room became poorer again.
+
+Only voice. Only breath. Only three living witnesses and one man whose usefulness
+had become dangerous even to himself.
+
+Elias said, "Pieter."
+
+"No."
+
+"I have not asked."
+
+"You are about to ask me to understand."
+
+Silence.
+
+"Yes."
+
+"I will not do that for you."
+
+"Good."
+
+The answer was too quick.
+
+Pieter almost hated him for still being able to approve the refusal.
+
+Anouk said, "Dad."
+
+The word entered the room and changed all its permissions without asking.
+
+Elias made a sound Pieter could not classify.
+
+Anouk said, "Do not send me any sentence before it is public."
+
+"I won't."
+
+"Do not protect me from the bad reading."
+
+"I won't."
+
+"Do not make yourself clean by letting us carry this."
+
+Elias did not answer.
+
+"Say it."
+
+"I won't."
+
+Moth said, "The transfer fact is held."
+
+Pieter looked at the closed archive marker.
+
+He had expected the room to feel safer with the archive closed. It did not. It
+felt more honest about its danger.
+
+Outside, somewhere beyond his window, someone was still cleaning up the broken
+glass. The sound came in small practical scrapes.
+
+Pieter thought of Samira's message he had not received because he had not been
+owed one.
+
+He thought of Tariq in the public clip, laughing before anyone needed him to
+mean anything.
+
+He thought of the phrase on the rows, present across futures that otherwise
+refused to agree.
+
+Elias said, "They will ask what the forecast means."
+
+Moth said, "Let them ask badly first."
+
+No one laughed.
+
+Not because it was not funny.
+
+Because it was no longer hers alone.
+
+Pieter ended the room before anyone could improve the silence.
+
+---
+
+# Allowed To End
+
+The witnessing began six minutes late because someone objected correctly.
+
+She stood near the second row with both hands on the back of the chair in front
+of her and said her sister could not attend live events. She said memory-only
+access punished disability. She said a one-time act, however carefully meant,
+still sorted the public into people whose bodies and lives could be present and
+people who had to accept absence as ethics.
+
+Live meant the theatre and the held channel around it. People had entered from
+homes, wards, schools, night desks, care routes, quiet kitchens in countries
+Samira had refused to list. They could be present once. They could carry sound,
+image, caption and attendance away as memory. They could not replay, query,
+export or ask Tariq to answer.
+
+The room did not become impatient.
+
+Samira had asked the room for that much restraint.
+
+No countdown. No calming light. No advisory summary. No ambient grief support
+unless someone requested it by hand. No system voice explaining that all
+concerns had been heard.
+
+Only the woman, angry and right, and the room with no good answer ready.
+
+Samira stood beside Noor at the front. Mila sat in the first row with Amara on
+one side and an empty chair on the other because Tijn had decided at the last
+minute that he did not want his memory of Tariq to include strangers. He had
+sent a message with six apologies and one terrible drawing of a table wearing
+shoes. Mila had laughed at the drawing and then turned her surface over without
+answering.
+
+Noor had wanted to answer for her.
+
+She had not.
+
+Samira looked at the woman in the second row.
+
+"You're right," she said.
+
+The woman blinked. Anger did not know where to go when it was not resisted.
+
+"We talked about it," Samira said. "We could not make it fair."
+
+"Then why do it?"
+
+Noor looked at Samira.
+
+Mila looked down.
+
+Samira had practiced two answers and trusted neither now.
+
+"Because fair is not the only form of wrong," she said.
+
+The sentence sounded too much like something people would quote.
+
+She stopped.
+
+"No," she said. "Sorry. That was me trying to sound ready."
+
+A few people shifted. Someone in the back coughed.
+
+Samira tried again.
+
+"Because if we make him available, they will keep asking him. If we make nothing
+available, they will keep using what they already took. This is not the solution
+to that. It is only what we can bear."
+
+The woman held her gaze for another moment.
+
+Then she sat down.
+
+Not satisfied.
+
+Present.
+
+The room had been a small theatre once, before theatres became flexible civic
+spaces and flexible civic spaces became places where walls tried to understand
+why chairs had been arranged in rows. Samira had insisted on rows anyway. A row
+let a person face forward without pretending to face everyone.
+
+There were cameras, because otherwise the objection would have been right in a
+crueller way. They were live only: no buffer, no private capture route, no
+stills that could become evidence, comfort or bait.
+
+There was one live caption stream, held by a human interpreter whose work would
+not be stored as an authorized record. There were two civic custodians present
+to certify that no replayable material had been released. There were eighty-one
+people in the theatre, though Samira had refused to see the larger number until
+after.
+
+Private Recall could remember attendance as attendance.
+
+It could not claim access to Tariq.
+
+They had been able to hold that much.
+
+Not the whole line.
+
+One line.
+
+Pieter was not there.
+
+Samira had not forbidden him. She had only not asked.
+
+At the side of the room, the old dark bread tray rested on a plain table beside
+a game controller, a cracked measuring cup, and a bowl of cucumber cut too
+thickly. Noor had cut it badly on purpose and then complained that doing a bad
+job on purpose was still a job.
+
+Mila had brought the controller.
+
+At the door she had almost taken it back.
+
+Noor had touched her wrist.
+
+"You can still veto."
+
+"I know."
+
+"Knowing is allowed to change."
+
+Mila had nodded, and kept walking.
+
+Now the controller sat where everyone could see it and no one could touch it.
+
+Samira stepped to the table.
+
+The room quieted badly. Not all at once. Human quiet, made of late coats,
+throats, a child whispering and being answered, someone shifting a mobility
+brace, a surface being turned off with unnecessary violence.
+
+"This is not a memorial archive," Samira said.
+
+Noor closed her eyes.
+
+Samira heard it too. The public sentence trying to form.
+
+She put the prepared page face down.
+
+"No," she said.
+
+A few people looked up.
+
+Samira picked up one piece of cucumber.
+
+"He stole these," she said.
+
+Mila made a small sound.
+
+"All the time. Not when he was hungry. That would have been reasonable, and
+Tariq was never satisfied with reasonable theft. He stole cucumber from yoghurt
+because Noor hated it."
+
+"I hated fingers in yoghurt," Noor said.
+
+The room made a sound that wanted to be laughter and asked permission too late.
+
+Noor looked at them.
+
+"You may laugh. It was disgusting."
+
+They laughed then.
+
+Too much, one man near the aisle. Too relieved. He laughed as if the room had
+given him a safe place to put discomfort and he intended to use all of it.
+
+Mila turned in her chair.
+
+The man stopped.
+
+Samira felt anger rise so cleanly it almost became useful.
+
+Noor spoke first.
+
+"That is enough from you."
+
+The man lowered his head.
+
+He was ashamed. He was also still a person who had laughed wrongly because wrong
+laughter was one of the things people did with grief that was not theirs.
+
+Samira put the cucumber back.
+
+"He denied it with evidence in his mouth," she said.
+
+This time the laughter was smaller and more careful. Worse in one way. Better in
+another.
+
+Mila did not turn around again.
+
+Samira touched the controller.
+
+Mila's hand moved.
+
+Samira stopped.
+
+There. Not a spoken veto. Not dramatic enough for anyone else to understand. Her
+daughter's fingers had closed on air.
+
+Samira took her hand away.
+
+Noor looked at Mila.
+
+Mila shook her head once.
+
+No controller, then.
+
+The room did not know anything had changed. Good.
+
+Let them miss something.
+
+Samira moved to the tray.
+
+"This tray is bad."
+
+Noor exhaled.
+
+"One corner lifts. Things slide toward it. Bread catches there. My sister has
+tried to throw it away four times."
+
+"Five," Noor said.
+
+"Five."
+
+"Six if you count the time I put it in the hall."
+
+"That was not throwing it away."
+
+"It was an invitation to fate."
+
+The room laughed.
+
+Noor did not stop them. Her mouth had betrayed her first.
+
+"Tariq said bread tasted better from it because heat needed drama," Samira said.
+"He said this as if he had studied heat personally and found it
+underchallenged."
+
+Mila smiled.
+
+Not for the room.
+
+Samira kept her eyes on the tray.
+
+"He had many theories like that. Tables were cowards. Chairs had opinions. Taps
+could apologize but only if nobody believed them. A lift that arrived too
+quickly was trying to hide something."
+
+Someone near the back laughed before the line had finished and then covered her
+mouth. This time the laugh had surprised the person who made it. It sounded like
+recognition.
+
+Samira let it stand.
+
+"He was not making a philosophy," she said.
+
+Noor opened her eyes.
+
+Samira had not planned that sentence.
+
+"He was avoiding chores."
+
+The room laughed properly then, and it hurt less because it was less afraid of
+itself.
+
+Mila leaned toward Amara. Amara whispered something. Mila shook her head, then
+smiled without looking ashamed of it.
+
+Samira looked at the cracked measuring cup.
+
+Noor's face changed.
+
+Veto.
+
+This one spoken only in the face because sisters had older interfaces than
+rooms.
+
+Samira left the cup alone.
+
+She had wanted that one.
+
+The wanting stayed.
+
+Good. Let something stay.
+
+She had one memory left that was not an object.
+
+Not best. Not last. Not brave.
+
+Only a Tuesday.
+
+"Once," Samira said, "he made Mila cry."
+
+Mila looked up sharply.
+
+Noor turned.
+
+Samira waited.
+
+Mila's face changed twice. First alarm. Then memory arriving from somewhere not
+quite hers and not quite anyone else's.
+
+"Because of the moon?" Mila asked.
+
+Samira nodded.
+
+Noor's shoulders loosened.
+
+"You were small," Samira said. "You asked whether the moon followed the tram.
+Tariq said yes. You liked that. Then he said it followed the tram because it had
+made a serious administrative error and was trying to apologize before morning."
+
+Someone laughed.
+
+Mila did too, once, disbelieving.
+
+"Then," Samira said, "he explained that if the moon failed to apologize by
+morning, all round things would be reviewed. Plates. Wheels. Coins. Your aunt's
+earrings."
+
+"My earrings were not round," Noor said.
+
+"They were round-adjacent."
+
+"Do not use his legal standard against me."
+
+The room laughed again.
+
+Mila's eyes were wet now, but she was smiling.
+
+"I cried," she said.
+
+"Yes."
+
+"Because I thought plates would be taken away."
+
+"Yes."
+
+"He was terrible."
+
+"Yes," Samira said.
+
+"He fixed it."
+
+Samira looked at her.
+
+Mila wiped her face with the back of her hand and did not seem to notice she had
+done it like Noor.
+
+"He told me bowls were safe because they had chosen a side."
+
+Noor made a sound that was almost pain.
+
+Samira had forgotten that part.
+
+Or not forgotten. Not held where she could reach it until Mila put it back.
+
+For a moment, the witnessing belonged to the person it had exposed.
+
+Mila looked frightened by what she had given.
+
+Samira stepped away from the table and sat beside her daughter in the first row.
+
+The room waited.
+
+No one improved the silence.
+
+At last, Noor came down from the front and sat on Mila's other side.
+
+This left the table unattended.
+
+The tray, the controller, the cracked measuring cup, the bowl of badly cut
+cucumber.
+
+Objects without a speaker.
+
+Someone in the back began to cry. Someone else left quietly. The woman who had
+objected correctly at the beginning stayed with both hands folded in her lap and
+an expression Samira could not read.
+
+The live caption interpreter stopped typing.
+
+The civic custodian near the door looked at Samira, then at the table, then at
+the floor.
+
+Noor said, not loudly, "Is that all?"
+
+Samira did not know if she was asking as sister, guard, or witness.
+
+"No," Samira said.
+
+Mila tensed.
+
+"But it is enough."
+
+Noor nodded.
+
+The custodian approached after another minute, because institutions could learn
+timing only by being forgiven repeatedly.
+
+"Do you authorize conclusion?"
+
+Samira almost said yes.
+
+Then she looked at Mila.
+
+Mila looked at Noor.
+
+Noor looked at the table.
+
+"We do," Noor said.
+
+The custodian accepted the correction.
+
+"Conclusion authorized by family."
+
+"No," Mila said.
+
+Everyone looked at her.
+
+Her voice shook. She used it anyway.
+
+"By us."
+
+The custodian's mouth opened.
+
+Samira waited.
+
+Noor waited.
+
+The room waited with them.
+
+The custodian looked down at the surface in his hand, then turned it off.
+
+"Conclusion authorized," he said. "By us."
+
+The record would be untidy.
+
+Outside the theatre, the world would misremember almost immediately. Someone
+would say Tariq believed the moon apologized. Someone would say the family had
+rejected all public use. Someone would say the sister had laughed. Someone would
+say the child had given the real memory. Someone would ask whether bowls
+choosing a side proved anything about systems under review, because the world
+was ill and clever and could not be stopped from reaching.
+
+Inside, for another few seconds, no one asked.
+
+Samira stood.
+
+She picked up the tray.
+
+Noor took the cup.
+
+Mila took the controller with both hands.
+
+They left the cucumber.
+
+At the door, the woman from the second row said, "My sister would have hated
+this."
+
+Samira stopped.
+
+The woman wiped her face angrily.
+
+"She also would have laughed at the moon."
+
+Samira did not know what to do with that.
+
+So she did nothing.
+
+The woman nodded as if nothing had been the answer she wanted least and trusted
+most.
+
+Outside, the afternoon had the mild, washed light of a day continuing without
+permission.
+
+Mila leaned against Samira's side.
+
+"Bowls chose a side?"
+
+"Apparently."
+
+"I don't remember if he said that."
+
+"You remembered it now."
+
+"Is that the same?"
+
+Samira looked back once at the doors closing behind them.
+
+No replay. No model. No answer waiting for the next question.
+
+Only people leaving with what they had heard, what they had missed, what they
+would damage by needing it.
+
+"No," Samira said.
+
+Mila nodded.
+
+"Good."
+
+Noor shifted the cracked cup under her arm.
+
+"Food?"
+
+Samira looked at her.
+
+"Again?"
+
+"We are still alive and unbearable."
+
+Mila laughed.
+
+It was not Tariq's laugh.
+
+For once, nobody needed it to be.

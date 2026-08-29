@@ -15,6 +15,9 @@ Purpose:
 - delay Anouk until the consequences reach her life;
 - avoid a long clue staircase;
 - keep Samira/Tariq emotionally sovereign while the conspiracy plot widens.
+- finish the novel before the full editorial pass by converting investigation
+  into agency: enough understanding to act, not enough certainty to become
+  comfortable.
 
 ## Agency Rule
 
@@ -145,7 +148,92 @@ stale until re-earned. The current load-bearing post-midpoint sequence is:
    laundering path. Anouk considers a correction that would make her visible to
    the old network by refusing to let Korenmaat remain disguised as care.
 
-The next movement should not automatically ask for signatures. Pieter wants them,
+29 August current alignment after `Already Disclosed`:
+
+The live manuscript now runs through `Already Disclosed`. The instructions below
+about what should happen after `Dead Rooms` have mostly been fulfilled by the
+drafted `Not Care`, `Vacant But Covered`, `No Longer Small`, `The Question
+Arrives Before Us`, `The Part That Helped`, `Not One Statement` and `Already
+Disclosed` sequence. Do not replay those beats as if they are still missing.
+
+10. `Not Care` - Anouk attaches a narrow Korenmaat source-context correction.
+    The correction is accurate but makes her childhood and professional standing
+    part of the evidence. Pieter's archive accelerates the bridge by showing
+    Korenmaat is not unique, but only as pattern, not proof.
+11. `Vacant But Covered` - Rijnpoort shows a dead role / covered vacancy whose
+    human-continuity route almost became operationally useful. This gives the
+    pattern another body without making the building sinister.
+12. `No Longer Small` - Elias warns Anouk that Marc can no longer carry the
+    visible part. His warning confirms danger and factional pressure but remains
+    source, not proof.
+13. `The Question Arrives Before Us` - public pressure around Pieter rises over
+    several days while Moth and Anouk run one active test around original
+    coverage. The question shifts from collecting examples to finding who
+    approved old answers.
+14. `The Part That Helped` - Mila and Samira show Tariq becoming public
+    terminology. This keeps the emotional centre alive and makes public
+    usefulness itself a form of pressure.
+15. `Not One Statement` - Pieter, Anouk and Moth answer separately to avoid
+    becoming one clean public object. Pieter refuses a forecast test once it
+    would require modelling Samira's household. The historical-equivalence route
+    opens because separate limits make it harder to pretend one person is the
+    question.
+16. `Already Disclosed` - a JASON-adjacent firewall faction pre-empts the opened
+    route by issuing a respectable public disclosure. It admits true material
+    around Korenmaat, Marc, covered vacancies and Elias's circle, but orders it
+    as bounded legacy overreach while keeping Arnhem sabotage, Mira, Ruben and
+    the pre-fire clarification outside the frame. The protagonists do not gain a
+    clue; they lose control of sequence. Factional cracking becomes visible
+    through contradictions: Marc is both protected and sacrificed, Anouk is both
+    shielded and leashed, and Arnhem is treated unlike the other paragraphs.
+
+Current landing rule:
+
+The next movement must convert epistemology into agency. Do not keep opening new
+provenance layers simply because the world can generate them. Every new evidence
+step must force a choice: release, hold, protect, refuse, distribute, name, stay
+silent or accept public cost. The question is no longer "can they find another
+layer?" but "what are they willing to do with incomplete but actionable
+understanding?"
+
+The historical-equivalence route is now poisoned by public disclosure
+integration. Use it to reach a decision point, not another archive maze. The
+next action should preserve sequence against a safer public story, probably by
+finding or using someone "they did not write for." That person should not be a
+convenient clue dispenser; their agency must cause the chapter.
+
+29 August exposure-route refinement:
+
+See `planning/BOOK-II-PUBLIC-EXPOSURE-SETPIECE-OUTLINE-2026-08-29.md`. The
+strongest current interpretation of "someone they did not write for" is Elias,
+not a narrow technical approver. The firewall disclosure tried to use Elias's
+circle as the perimeter. Elias can now step through that perimeter by filing or
+offering a voluntary source appearance in a public, parliamentary-style
+source-order / historical-equivalence forum. This should not become a private
+confession or a one-question elegance trick. Elias may set scope boundaries, but
+the forum's adversarial interrogators can contest and weaponize those boundaries.
+Some interrogators may themselves be insider-adjacent or beneficiaries of the old
+ecology, allowing JASON-linked interests to fight in public through process,
+scope and standing.
+
+Guardrails from the latest chapters:
+
+- Do not let Pieter's synthesis become the answer. His usefulness should always
+  reveal why his kind of usefulness is dangerous.
+- Do not let Anouk's correction turn into a clean accusation. She becomes more
+  visible and less categorizable.
+- Do not let Moth preserve everyone else's limits as if learning the language
+  grants authority over it.
+- Do not make Samira endorse the investigation. She may give moral weight later
+  precisely because she refuses to become its ethical helpdesk.
+- Keep public summaries half-true, fast and distorting. They should create
+  pressure without requiring long explanation.
+- The endgame proof should expose one strand / one method strongly enough to
+  break JASON's old legitimacy, not solve the whole network.
+
+Historical note: the following post-`Dead Rooms` instruction is now mostly
+fulfilled, but remains useful provenance for why the latest chapters work.
+Pieter wanted signatures,
 but wanting must not become plot permission. `No Blessing` has now supplied the
 human/emotional handoff back to Samira and Mila and has set a boundary: the
 investigation may use Amsterdam, the station and the counting failure, but not
@@ -724,7 +812,8 @@ source contamination, not merely access.
 
 ## Movement E - Containment Becomes Public
 
-Drafted bridge after `No Longer Small`: `The Question Arrives Before Us`.
+Drafted bridge after `No Longer Small`: `The Question Arrives Before Us`, `The
+Part That Helped` and `Not One Statement`.
 
 Function now covered: the first containment pressure is not one visible attack
 but a chorus around Pieter that rises over several days while Moth and Anouk try
@@ -732,10 +821,19 @@ to keep multiple routes alive. The chapter makes Pieter's standing suspect
 without making him travel or defend himself, shows Anouk's ordinary work becoming
 more expensive, and lets Moth begin excluding Pieter tactically from evidence
 routes. It also finds the successor-language phrase: `No material function
-alteration` / no material alteration to public reliance. Do not repeat this beat
-as a new discovery. The next movement should either deepen the cost, move toward
-Marc/Elias-side containment, or return to Samira/Tariq when public simplification
-starts pulling Tariq back toward usefulness.
+alteration` / no material alteration to public reliance. `The Part That Helped`
+has now returned to Samira, Mila and Tariq as lived public consequence, not as
+investigation. `Not One Statement` has made the protagonists answer separately,
+refuse Pieter's forecast test, and open the historical-equivalence route by
+limiting their own authority. Do not repeat these beats as new discoveries. The
+next movement should use the opened route to force a choice about public proof,
+held disclosure or exposure under incomplete certainty.
+
+Earlier planned `Family-Adjacent` / `A Cleaner Route` material is now quarry
+unless the endgame specifically needs Marc/Elias-side containment or Anouk's
+ordinary work cost again. The live manuscript has already shown substantial
+Anouk cost and Elias warning; do not restore older versions merely because the
+outline once had slots for them.
 
 ## Endgame Character Arc Authority
 

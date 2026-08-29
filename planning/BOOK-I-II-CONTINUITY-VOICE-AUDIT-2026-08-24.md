@@ -143,6 +143,45 @@ kind of thought. Without active Recall context or a character-specific habit, it
 reads like authorial fog and makes different characters sound as if they share the
 same private grammar.
 
+## Late Cold-Read Voice Additions - 29 August 2026
+
+Book II V4 is stronger because the thriller spine now gives the institutional
+material pressure. That also makes the remaining voice problem more visible:
+too many intelligent characters can still sound excellent in the same way.
+
+Next voice pass: do not merely "differentiate dialogue" by adding verbal quirks.
+Give each major speaker a different failure mode, especially under stress.
+
+- **Moth** should default to procedure, suspicion and ugly practical nouns. Her
+  errors should come from over-narrowing, mistrust and damage mistaken for
+  discipline, not from philosophical fluency.
+- **Anouk** should read social danger faster than evidentiary danger. Her
+  exactness comes from growing up where politeness, standing and family
+  nearness were weapons. Her failures should be delay, inherited caution,
+  class/family blindness and a tendency to protect people before judging them.
+- **Pieter** should remain tempted by models, archives and comparison. His older
+  restraint matters only if the old appetite is still visible.
+- **Samira** should be tired, angry, domestic and exact about permission. Do not
+  let her become the book's clearest philosopher every time she enters.
+- **Noor** should keep puncturing solemnity through practical irritation, food,
+  tools, family impatience and jokes that are not secretly thesis statements.
+- **Mila and friends** should sound Recall-native without becoming miniature
+  theorists. Their speech can be quick and context-rich, but should still include
+  embarrassment, status anxiety, distraction and adolescent unfairness.
+- **Officials / clerks / public facilitators** should not all be morally elegant.
+  Some can be tired, bored, vain, rushed, procedural, defensive, kind in a
+  limited way, or simply having a bad day.
+
+Also scan for dialogue that shows the cast being ethically careful in the same
+performed way. The reader does not need every boundary demonstrated every time.
+Once trust has been earned, later scenes can let the boundary exist through
+choice, consequence or omission.
+
+Preserve one important counterpressure: Recall and civic language really do make
+some people more precise and mutually legible. The revision target is not
+contemporary naturalism. The target is to prevent assisted precision from turning
+into a single authorial mouth.
+
 ## Editorial Pass To Add: Room / Furniture Metaphor Tic
 
 The room/building/environment language is one of the trilogy's useful future-world
