@@ -361,6 +361,9 @@ in that scene. Watch especially:
 - `That was the problem` / `That was the insult` / similar isolated reversals;
 - `Good. Not good.` variants;
 - `That helped` and near equivalents;
+- metaphorical `wearing` constructions where an abstraction is dressed in a
+  social costume: accusations, rumours, answers, authority, kindness or
+  procedure "wearing" civic clothing, suits, faces, etc.;
 - aphoristic two-line exchanges where both speakers sound like the narrator.
 
 Do not flatten every sharp line. The pass should make the best aphorisms rarer

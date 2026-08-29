@@ -15825,9 +15825,8 @@ harm; public-interest threshold.**
 
 Below that:
 
-**Excluded unless separately admitted: operational cause of Arnhem fire; unnamed
-living participants; private family memory; active emergency assurance
-architecture.**
+**Excluded unless separately admitted: unnamed living participants; private
+family memory; active emergency assurance architecture.**
 
 Anouk read the exclusions first.
 
@@ -15850,18 +15849,18 @@ bridge between those sentences, I will correct you in public."
 
 She turned to Anouk.
 
-"Your father may register."
-
-Anouk went still.
-
-Ruth did not soften it.
-
-"Anyone named, materially implicated or carrying disclosed context may request
-participant standing until the floor opens. That is the rule. It is also the
-trap. If he comes, they will say you brought him. If he does not, they will say
-he had his chance."
+"One more thing. Anyone named, materially implicated or carrying disclosed
+context may request participant standing until the floor opens."
 
 Anouk looked at the public object again.
+
+"Anyone?"
+
+"Anyone the floor accepts."
+
+"That is broad."
+
+"That is why it works. Also why it hurts."
 
 The floor had already begun arranging them.
 
@@ -15873,9 +15872,9 @@ Provenance standing.
 
 Founder proximity reduced.
 
-No Elias.
+Moth read the list twice.
 
-Not yet.
+It was enough trouble already.
 
 Moth closed nothing this time.
 
@@ -15909,46 +15908,27 @@ At 11:06:
 **Provenance reviewer Moth joins source-order challenge under reduced founder
 standing.**
 
-At 11:07:
-
-**Operational cause of Arnhem fire excluded from urgent session.**
-
-Moth watched that last one travel.
+Moth watched the summaries travel.
 
 It was not defeat.
 
 It was what they had been given.
 
-Anouk said, "They named the closed door."
+Anouk said, "They named what we cannot use."
 
 Ruth finished the apple slice.
 
-"Then stop staring at the door."
-
-"And do what?"
-
-Ruth looked at the public floor, the waiting circles, the people trying to keep
-their ordinary troubles from becoming civic examples.
-
-"Find the hinge."
+"Then use what they gave you."
 
 # The Floor Opens
 
-At 16:12 the floor changed its mind about them.
+At 16:12 the floor had not changed its mind.
 
-Not visibly. The glass did not cloud. No guard came over. The chairs in the
-waiting ring remained patient and faintly ugly. A woman two seats away continued
-trying to convince a custody scheduler that her mother was not confused, only
-Frisian.
+The glass did not cloud. No guard came over. The chairs in the waiting ring
+remained patient and faintly ugly. A woman two seats away continued trying to
+convince a custody scheduler that her mother was not confused, only Frisian.
 
-But the public object above the north desk re-ordered the parties.
-
-Ruth saw it first because Ruth had spent too many years reading consequences
-before they reached language.
-
-"Oh," she said.
-
-Moth looked up.
+The public object above the north desk still showed the same four names.
 
 **Urgent source-order session 16:40.**
 
@@ -15960,56 +15940,15 @@ Moth looked up.
 
 **Founder proximity, limited technical contribution: Pieter Vos.**
 
-Then a fifth line appeared.
-
-**Voluntary source appearance: Elias van der Velde.**
-
-Anouk did not move.
-
 Ruth folded her hands over the empty food wrap in her lap.
 
-"Did you know?"
-
-"No," Anouk said.
-
-Moth believed her. Belief was not the same as comfort.
-
-At the far side of the floor, a side entrance opened for people who had been
-admitted without crossing the public desk. Elias came through with no companion
-visible enough to count as one. He wore a dark suit that had understood power in
-several older decades and had survived by becoming quiet. His hair was thinner
-than Anouk remembered from the last time she had seen him in public, but his
-posture had not learned apology.
-
-He looked at Anouk once.
-
-She did not give him anything back.
-
 Sander appeared beside them with a tablet held flat against his chest.
-
-"The standing rule allowed the request," he said. "Material implication after
-public disclosure."
-
-"Reduced how?" Moth asked.
-
-"Enough to answer. Not enough to name everyone else."
-
-Ruth gave a short laugh.
-
-"So he has come to answer with his mouth taped."
-
-Sander did not smile. "That is one description."
 
 "Who else is in the session? Names."
 
 Sander hesitated for the smallest professional moment.
 
 "Chair Ooms. Delegate Van Rijn. Member De Corte. Member Keuning."
-
-Anouk looked at Elias again.
-
-This time his face changed. Not enough for the public object. Enough for a
-daughter.
 
 "Keuning?" Moth said.
 
@@ -16024,18 +15963,14 @@ Anouk said, "He knew my father before I knew what knowing meant."
 
 "Do you object to the member?" Sander asked.
 
-Anouk almost answered too quickly. Then she looked across the floor at Elias,
-standing exactly where the rules had put him and nowhere else.
-
 "No," she said. "Leave him there."
 
 The floor opened at 16:39.
 
-There was no door. The waiting ring simply released one side of itself, and the
-public path lit along the stone. People who had come for other business slowed
-without stopping. The woman with the Frisian mother glanced at them as if they
-had inconvenienced her personally by becoming important in the middle of her
-day.
+The waiting ring simply released one side of itself, and the public path lit
+along the stone. People who had come for other business slowed without stopping.
+The woman with the Frisian mother glanced at them as if they had inconvenienced
+her personally by becoming important in the middle of her day.
 
 The session space was not large. A large space would have made everyone perform.
 This one made performance harder to hide.
@@ -16053,8 +15988,6 @@ Pieter was present as a voice and a small white name at the edge of the floor.
 Moth disliked the phrase and then disliked herself for disliking it. It was doing
 what they had asked. It made him smaller.
 
-Elias took a seat two places from Anouk. He did not ask to sit beside her.
-
 Chair Ooms was younger than Moth expected and older than the public summaries
 would later make her. She had the tired face of someone who had learned that
 authority was mostly deciding which unfairness would remain legible.
@@ -16068,7 +16001,7 @@ She looked at Ruth.
 
 "Carrier."
 
-Ruth stood because old habits survived inside new rooms. No one corrected her.
+Ruth stood because old habits survived new procedure. No one corrected her.
 
 "We ask for the integration hold to remain. The disclosure is not false. That is
 its strength. It contains enough true material to become difficult to correct
@@ -16125,7 +16058,9 @@ the conditions around it changed."
 
 "A serious accusation without names is a rumour wearing civic clothing."
 
-Anouk heard Elias breathe in. He did not speak.
+Anouk looked at Ruth.
+
+Ruth did not help her.
 
 Chair Ooms said, "Member Keuning, the session is preliminary. Names may be
 withheld where the question concerns source sequence rather than culpability."
@@ -16225,13 +16160,71 @@ Then:
 
 Pieter said nothing else.
 
-Ooms let the surface embarrass itself for another second, then turned to Elias.
+Ooms let the surface embarrass itself for another second.
 
-"Mr van der Velde. You filed voluntary source appearance twelve minutes before
-floor opening. The disclosure under challenge names your historical circle as
-material. Do you confirm its accuracy?"
+Keuning said, "So the floor has no names, no current dependency and one
+affected participant whose objection is inseparable from her father's disclosed
+circle."
 
-Elias looked at the seven seats, then at the observers, then at Anouk. He did
+Anouk said, "No."
+
+Keuning turned back to her.
+
+"No?"
+
+"There is a source."
+
+For half a second nobody spoke.
+
+Ooms said, "Named source?"
+
+Ruth stood.
+
+"Reserved before opening. Held until admission."
+
+Sander checked the public object from the side wall. For once, he did not look
+pleased by accuracy.
+
+"Valid if admitted by carrier or affected participant before preliminary
+ruling."
+
+Ooms looked at Anouk.
+
+Anouk did not look at Ruth. She did not look at Moth. She did not look at the
+small white place where Pieter had made himself reduced.
+
+"Elias van der Velde," she said.
+
+Keuning's hand moved toward his glass and stopped. Member De Corte looked at him
+before remembering to look at Anouk. Sander lowered the tablet a little.
+
+The side entrance opened for people who had been admitted without crossing the
+public desk.
+
+Elias came through with no companion visible enough to count as one. He wore a
+dark suit that had understood power in several older decades and had survived by
+becoming quiet. His hair was thinner than Anouk remembered from the last time
+she had seen him in public, but his posture had not learned apology.
+
+He looked at Anouk once.
+
+She did not give him anything back.
+
+The public object added him.
+
+**Source standing admitted: Elias van der Velde.**
+
+For a moment the remote permissions stopped changing.
+
+Elias took the empty seat two places from Anouk. He did not ask to sit beside
+her.
+
+Ooms waited until he was still.
+
+"Mr van der Velde. The disclosure under challenge names your historical circle
+as material. Do you confirm its accuracy?"
+
+Elias looked at the curve of seats, then at the observers, then at Anouk. He did
 not ask permission there either.
 
 "Where it describes my circle, mostly."

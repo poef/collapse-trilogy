@@ -198,6 +198,12 @@ or vary the ones that merely restate social/intellectual structure. Watch phrase
 like people becoming furniture, rooms recruiting people, arguments arranging
 furniture, clean rooms, important rooms, and similar variants.
 
+Add related diction watch: metaphorical **wearing**. It can be sharp once, but it
+is becoming part of the shared narrator-mouth when many characters describe
+abstract things as wearing suits, civic clothing, faces, kindness, legality or
+procedure. Keep only where the image belongs to the speaker and scene; replace
+elsewhere with plainer pressure.
+
 ## Editorial Pass To Add: Archive / Desk-Crawl Pattern
 
 Book II's thriller refactor currently needs public learning annexes, registries,
