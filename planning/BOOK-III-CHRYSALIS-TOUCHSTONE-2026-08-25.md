@@ -227,6 +227,19 @@ moment but make different characters share the same authorial intelligence and
 turn lived scenes back into essay. Prefer action, refusal, silence, misreading or
 specific social pressure over a neat equivalence.
 
+For Book III especially, ask of each aphoristic reversal or finished sentence:
+is this the viewpoint character noticing, or is this *Collapse* noticing itself?
+If the answer is mainly the second, loosen or cut. Do not make the prose less
+intelligent; make it less already-complete in its interpretation.
+
+Do not let the Book I/II dialogue cadence become the default for new lives.
+Pieter, Moth, Anouk, Maud and Noor can speak in compressed, highly mediated
+forms because their world and histories have earned it. Other communities should
+have their own pressure and rhythm. In quieter Body chapters especially, adults
+may think longer, speak less often, and take the time to say the whole thing
+plainly. Do not use a short clever sentence where a longer, more socially rooted
+one would make the character more distinct.
+
 ## Inside The World
 
 Book III must show the reader what the future feels like from inside, not explain

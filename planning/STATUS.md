@@ -48,20 +48,21 @@ For a compact restart in a new chat, begin with
 32. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
 33. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
 34. `planning/BOOK-III-PROVISIONAL-MATERIAL-QUARRY-AUDIT-2026-08-30.md` — current boundary for old Book III prose: useful quarry only, with chapter-level salvage/cut verdicts
-35. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
-36. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
-37. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
-38. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-39. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-40. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-41. `CANON.md`
-42. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-43. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-44. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-45. `themes/THEMES.md`
-46. `themes/PREMATURE-CRYSTALLIZATION.md`
-47. `PROJECT.md`
-48. `WORKFLOW.md`
+35. `planning/BOOK-III-OPENING-MEDICAL-POST-RESEARCH-2026-08-30.md` — research note for the possible Book III opening: conflict-edge medical post, care under coercion, health-care neutrality, power/cold-chain and digital visibility risks
+36. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+37. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+38. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+39. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+40. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+41. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+42. `CANON.md`
+43. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+44. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+45. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+46. `themes/THEMES.md`
+47. `themes/PREMATURE-CRYSTALLIZATION.md`
+48. `PROJECT.md`
+49. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 

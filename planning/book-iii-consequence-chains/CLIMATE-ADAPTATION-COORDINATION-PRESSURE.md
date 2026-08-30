@@ -74,6 +74,8 @@ as one catastrophe.
 - wildfire/smoke where geographically appropriate;
 - managed retreat as legitimacy crisis;
 - Sahel greening / adaptation success creating land value and conflict;
+- coastal salt-shade / seawater-greenhouse infrastructure creating local
+  microclimates, food/cooling dependence, salt residue and maintenance politics;
 - European civil-continuity structures expanding because disasters cross borders.
 
 ## Book III Use
@@ -92,6 +94,10 @@ Possible rhythm across the book:
 - later food/land conflict;
 - later emergency exception that has become normal.
 
+See also:
+`planning/book-iii-consequence-chains/SALT-SHADE-COASTAL-CLIMATE-INFRASTRUCTURE.md`
+for a Body candidate where air itself has become patched civic infrastructure.
+
 Do not make climate only catastrophe. Successful adaptation is often stronger
 for this trilogy because it proves the system works, and because it works, people
 accept more shared coordination.
@@ -105,4 +111,3 @@ accept more shared coordination.
 - Do not use climate merely to raise stakes for abstract arguments.
 - Keep each climate pressure attached to a local want: water, work, shelter,
   medicine, food, cooling, a route, a body, a home, a promise.
-

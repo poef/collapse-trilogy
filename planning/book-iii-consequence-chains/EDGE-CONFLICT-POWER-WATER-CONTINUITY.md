@@ -156,6 +156,66 @@ It can later connect to:
 - meaningful opacity;
 - privilege elsewhere in the system.
 
+## Opening Candidate: The Medical Post
+
+This is the current strongest Book III opening test.
+
+Local setup:
+
+- a village or small settlement in a hostile, conflict-pressured landscape;
+- a modest medical post with limited power, refrigeration, supplies and
+  intermittent continuity access;
+- a village elder or respected negotiator who has authority through reputation,
+  not command;
+- a local medic, nurse, technician or health worker whose job is practical care,
+  not moral exposition;
+- an armed combatant from a warlord / rebel / coercive faction brought in because
+  the post is closest.
+
+The combatant's escorts "ask" for treatment. The request is quiet because everyone
+understands what refusal would mean.
+
+The local chapter question:
+
+> Will they treat him, and what will that make them?
+
+The chapter should not show war as spectacle. The violence is mostly offstage.
+The pressure is what war does to ordinary obligations: a clinic exists to treat
+bodies, a village exists by negotiated trust, and then a wounded body arrives
+whose treatment changes the village's political meaning.
+
+Possible tensions:
+
+- treating him may mark the village as cooperative;
+- refusing him may endanger the post;
+- calling external medical support may make the village more visible;
+- recording honestly may affect future supplies, security attention or aid;
+- hiding the record may protect the village now and harm the post later;
+- a wider system may offer translation, treatment advice, evacuation routing or
+  supply help, but accepting help makes local context travel.
+
+The elder should not become a wise archetype. The medic should not become a
+transplanted liberal conscience. The combatant should not become a generic
+villain. All need social specificity and off-page life.
+
+Good residue candidate:
+
+- a treatment or supply category like **coerced neutrality**;
+- a conflict-adjacent care marker;
+- a record that protects the clinic locally while becoming useful elsewhere;
+- a supply-routing exception that later helps strangers but makes similar places
+  more legible to security systems.
+
+The interstitial after this chapter, if used, should show the residue after it
+has travelled. It should not explain what the chapter meant.
+
+Important guardrail:
+
+Do not let this opening imply that Europe has nuance while the edges of the world
+have only survival. The settlement must have its own intelligence, politics,
+humor, status, obligations and moral complexity. Survival pressure does not mean
+social simplicity.
+
 ## Dangers
 
 - Do not use this as exotic misery scenery.
@@ -165,4 +225,3 @@ It can later connect to:
 - Do not name the country or culture before doing enough research.
 - Do not let the scene become a lecture about failed states.
 - Keep the center on a person with an off-page life and an immediate bodily want.
-
