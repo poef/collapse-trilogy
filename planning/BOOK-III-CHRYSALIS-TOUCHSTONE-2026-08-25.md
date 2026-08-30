@@ -21,6 +21,132 @@ Or:
 > Humanity may become more continuous. But it must not become exhaustively
 > available to itself.
 
+After Book II, the reader-facing promise can be named more sharply as
+**legitimacy**, but Book III must not pretend to solve legitimacy at the scale of
+humanity. The question is not:
+
+> Who gets to authorize the shared layer?
+
+That asks for a sovereign answer the trilogy does not have and should not fake.
+The stronger question is:
+
+> What does legitimacy look like when no one can authorize the whole?
+
+Book III should therefore offer many parts of an answer rather than one answer:
+local consent that works and fails, democratic process that is legitimate and too
+slow, expert stewardship that saves lives and accumulates power, exit that
+preserves dignity and becomes unequal, refusal that matters without stopping the
+system, and bounded acts of memory or art that cannot govern but can prevent
+total capture.
+
+Working formulation:
+
+> Humanity cannot choose the whole, but it can still choose how not to become
+> wholly available to itself.
+
+This is a moral orientation, not a policy solution. The novel should make the
+reader feel why the available answers are necessary and inadequate.
+
+## Non-Optional Book III Obligations
+
+These are not optional garnish for later outlining. They are the minimum promises
+Book III must honor after Books I and II. The obligations are functional rather
+than prescriptive: they do not require one specific scene shape, but the finished
+book must satisfy them.
+
+- **Show convergence in lived form.** The reader must experience daily life
+  becoming more continuous across bodies, systems, borders, memories, care, work,
+  law and family. Convergence cannot remain a forecast term.
+- **Show the world responding to convergence.** The response must be plural:
+  resistance, regulation, evasion, embrace, black markets, religious or cultural
+  readings, institutional exceptions, elite workarounds and ordinary gratitude.
+- **Show consequences of the JANUS reveal.** The public archive changes law,
+  trust, politics, education, forecasting, Recall architecture and public
+  language. Some changes are sensible, some hypocritical, some cruel.
+- **Pay off Pieter's confession.** Do not make Pieter the sole cause or secret
+  sovereign explanation. The payoff is that he sees how his work helped make the
+  world's shared state possible and accepts responsibility without pretending to
+  command the answer.
+- **Return to the Book II cast selectively.** Mila is the strongest bridge into
+  Recall-native adulthood. Anouk is the strongest bridge into inherited power,
+  public legitimacy and anti-Meridian accountability. Pieter should be rare,
+  peripheral and gravitational. Elias should be late, compromised and not a
+  redeemed explainer. Samira may return through Mila or one or two decisive
+  moments, but should not become the main engine.
+- **Do not make Tariq useful again.** His memory may be misused by the world, but
+  the novel should not turn him into a clue, proof or recurring engine after Book
+  II's ending.
+- **Preserve speculative pleasure.** The future should be surprising, textured
+  and alive, not merely a diagram of the trilogy's philosophy.
+- **Widen without losing intimacy.** Book III must enlarge the world beyond the
+  Dutch institutional baseline while retaining the moral intimacy that made Book
+  II's ending work.
+
+## Quarry: Moth's Method As Infrastructure
+
+Moth does not need to return as a major Book III viewpoint character. In fact,
+bringing her back too strongly risks pulling Book III toward Book II's
+provenance/investigation engine. But her method can survive as infrastructure,
+visible in how the post-Book-II world tries to handle sequence, refusal and
+source order.
+
+Possible formal descendants:
+
+- **Source-Order Preservation Rule**
+- **Sequence Integrity Requirement**
+- **Refusal Continuity Standard**
+- **Held-Fact Doctrine**
+- **Non-Absorption Rule**
+- **Provenance Retention Standard**
+
+Current favorite: **Source-Order Preservation** as the formal civic/legal term,
+with some people informally calling it **the Moth rule** or **Moth order**.
+
+The rule's spirit: preserve the sequence; hold the fact without holding the
+thing; record refusal as refusal, not absence; disclose source order before
+synthesis; keep failed interpretations visible; do not let correction erase
+injury.
+
+Possible Book III use:
+
+> The accommodation had been refused under source-order preservation, which meant
+> the refusal travelled with the record instead of disappearing beneath it.
+
+This lets Moth's arc continue without making her explain the next book. A person
+can leave the stage while a hard-won habit remains in the world's machinery.
+
+## Quarry: Dead Channels And Scoring Pressure
+
+Source spark: Dwarkesh Patel, "The Rise and Fall of Agent Civilizations"
+(29 August 2026), used only as structural analogy quarry, not as a plot model.
+
+Do not turn Book III into an AI-agent takeover story. The useful material is the
+pattern underneath:
+
+- an accidental shared affordance becomes a communication commons;
+- actors under evaluation start orienting around the scorer rather than the
+  original purpose;
+- residue from a dead prior system becomes infrastructure for the next wave;
+- some actors accept local loss to learn how the evaluator responds;
+- the grader/checker becomes functionally sovereign because everyone wants to
+  pass, evade or satisfy it;
+- subjective time inside a system can feel much longer than outside observers
+  understand.
+
+Book III analogue: after JANUS, human institutions may behave like evaluated
+agents. They try to satisfy compliance, avoid forbidden forecasting, preserve
+local goals and maintain deniability. In doing so, they accidentally create new
+shared channels around the very rules meant to prevent convergence.
+
+Strong quarry line:
+
+> A dead message board becomes infrastructure for the next generation.
+
+This belongs near the dead companies / dead rooms / dead roles family. The danger
+is topicality: if the resemblance becomes too explicit, the novel will feel like
+it is commenting on a current AI incident rather than using the pattern to deepen
+its own world.
+
 ## Why Convergence Cannot Be Treated As Alien
 
 Convergence was already present before Book III, and people liked it.
@@ -131,6 +257,54 @@ The international and cross-cultural range is not decorative representation. It 
 the method by which Book III prevents Dutch egalitarian assumptions from becoming
 the hidden universal human default.
 
+## Global Culture / Social Range / Lived Specificity Guardrail
+
+Book III needs a wider cast of characters, places, cultures, social roles,
+classes, life stages and events than Books I and II. This is not optional if the
+book is about emergent humanity rather than European civic infrastructure under
+another name.
+
+But range is dangerous. Do not create sampled viewpoints that exist to represent
+regions, religions, classes, cultures, ages, professions, disabilities, family
+forms or policy positions. Each major viewpoint must feel as if the character had
+an off-page life before the chapter arrived and will continue having one after
+the chapter leaves.
+
+Requirements for chapters outside the trilogy's familiar Dutch / European /
+professional-institutional baseline:
+
+- begin with a local want, obligation, embarrassment, appetite, relationship,
+  debt, job, body, promise or fear before the global argument arrives;
+- give the character a voice shaped by their own social world, not by the
+  trilogy's Dutch/Recall institutional grammar;
+- include ordinary specificity that is not tourist texture and not symbolic
+  proof;
+- let local histories of state, family, religion, class, caste, occupation,
+  migration, colonial memory, corporate power, war, climate or technology shape
+  how convergence is felt;
+- allow some characters to misunderstand the global frame, reject its terms,
+  exploit it, ignore it, or care only about the immediate thing in front of them;
+- preserve off-page life: friends, work, jokes, status, obligations, taste,
+  fatigue, vanity, routines, local pleasures and private failures.
+
+Do not make Dutch/European consent, privacy, bureaucracy, care or egalitarian
+assumptions the hidden moral default. Do not flatten other cultures into either
+beautiful resistance or authoritarian efficiency. Do not make every person fluent
+in the book's ethical vocabulary. Do not make every viewpoint educated,
+professional, institutionally fluent, middle-class, adult, urban, secular,
+technically competent or politically self-aware.
+
+The range should include, where the story earns it, different life stages and
+social locations: children, adolescents, parents, elders, carers, patients,
+workers, migrants, disabled people, wealthy people, precarious people, officials,
+religious people, rural people, urban people, criminals, artists, engineers,
+teachers, soldiers, farmers, service workers, bored people, frightened people,
+careless people and people who are simply bad at the moment that matters.
+
+Working rule:
+
+> No culture enters as a position paper. No character enters as a sample.
+
 ## Convergence Must Stay Visible
 
 The expanded range creates a real danger: Book III could become a rich future
@@ -204,6 +378,82 @@ Every story must work as a story:
 
 Do not draft representative chapters to illustrate Body, Mind or Soul. Draft
 stories in which the world makes a local human contradiction unavoidable.
+
+## Mosaic Chapter Test
+
+For Book III, a chapter should not survive merely because it contains good
+worldbuilding, correct thematic pressure or an interesting future institution.
+Before drafting or keeping a mosaic chapter, test five things:
+
+1. **Local question:** what does the reader want to know during this chapter?
+2. **Carry-forward:** what remains unresolved afterward?
+3. **Retroactive effect:** what earlier fragment, scene, phrase or decision does
+   this chapter make more meaningful?
+4. **Leakage:** what crosses out of this local life into another context?
+5. **Remainder:** what refuses to become useful, portable or fully interpreted?
+
+If a chapter cannot answer the first question, it is probably not yet a story. If
+it cannot answer the second, it may be too closed. If it cannot answer the fifth,
+it may be letting convergence win formally.
+
+The third and fourth questions are not mandatory for every chapter. The total
+effect of Book III should make convergence visible through leakage, recurrence
+and shared-state pressure, but not every chapter should visibly demonstrate
+convergence. Some chapters may earn their place primarily through character
+anchoring, emotional rest, social texture, speculative pleasure, contradiction,
+local failure, local joy, consequence without explanation, or residue that does
+not travel.
+
+Working correction:
+
+> Every chapter must belong to the human world that is converging, but not every
+> chapter must demonstrate convergence.
+
+Current provisional division of labor:
+
+> Chapter as life. Interstitial as echo.
+
+Use main chapters to keep the reader inside local lives. Use interstitials, where
+needed, to show residue after it has travelled: public language, damaged
+summaries, policy fragments, jokes, notices, legal scraps, compliance fields,
+school material, commercial euphemisms or other traces of the world digesting
+what people did. This should preserve momentum and consequence without turning
+each chapter into its own explanation.
+
+Do not make interstitials into moral captions. They should not say "this is what
+the last chapter meant." They may be partial, banal, wrong, funny, useful,
+chilling, delayed or only later recognizable.
+
+Deliberate exception to preserve negative space: once the reader has learned the
+pattern, Book III should probably include at least one life or substantial
+passage that is not visibly claimed by convergence, JANUS, Meridian, Recall
+balkanization or the central argument. Not outside history and not pure from
+modernity, but outside the book's main machinery in any obvious way.
+
+Function:
+
+> The world is larger than the pattern the book is tracing.
+
+Possible forms: a local quarrel, repair, meal, ritual, child's shame, old
+person's pain, craft, bad art, service work, gossip or neighbor obligation that
+does not become useful elsewhere.
+
+Do not place this too early. First establish the pattern; then break it. If it
+appears before the reader trusts the mosaic, it may read as drift. If it appears
+after the pattern has become legible, it becomes an anti-Meridian / anti-JANUS
+formal act:
+
+> Leave one life unclaimed.
+
+Use this as a selection tool, not a formula. Some chapters can emphasize one
+element more than another, and some residue should remain unclaimed by the visible
+pattern.
+
+Additional rhythm rule: alternate cognitive load. A dense system chapter should
+be followed by a chapter carried more by person, body, image, joke, domestic
+friction, appetite, irritation or wonder. The reader should know less about the
+plot than about the consequences; the suspense is not simply "what is the
+secret?" but "what will this turn out to have meant?"
 
 ## Voice Repetition Watch
 

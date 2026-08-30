@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-29
+Last updated: 2026-08-30
 
 ## Current phase
 
@@ -47,20 +47,21 @@ For a compact restart in a new chat, begin with
 31. `planning/RECALL-LIKE-TECHNOLOGY-ROLLOUT-OUTLINE-2026-08-26.md` — provisional general rollout outline: Recall as convergence of AI interface, context, assurance, identity, care, forecasting and silent-intention layers rather than one product
 32. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone: not stopping convergence, but preserving what must remain unavailable or unabsorbed for convergent humanity to remain human
 33. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
-34. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
-35. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
-36. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
-37. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-38. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-39. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-40. `CANON.md`
-41. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-42. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-43. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-44. `themes/THEMES.md`
-45. `themes/PREMATURE-CRYSTALLIZATION.md`
-46. `PROJECT.md`
-47. `WORKFLOW.md`
+34. `planning/BOOK-III-PROVISIONAL-MATERIAL-QUARRY-AUDIT-2026-08-30.md` — current boundary for old Book III prose: useful quarry only, with chapter-level salvage/cut verdicts
+35. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+36. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+37. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+38. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+39. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+40. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+41. `CANON.md`
+42. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+43. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+44. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+45. `themes/THEMES.md`
+46. `themes/PREMATURE-CRYSTALLIZATION.md`
+47. `PROJECT.md`
+48. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
@@ -169,6 +170,16 @@ for the conservative tidying/chiseling pass, copied from the locked V2 draft. It
 current reading EPUB is `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub`.
 `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V1.md` remains preserved as the pre-pass
 reference copy. This planning pass does not authorize silent prose revision.
+
+`manuscript/COLLAPSE-BOOK-III-MANUSCRIPT-PROVISIONAL.md` and
+`manuscript/book-3-provisional-chapters/` are now quarry only. Do not continue
+that five-chapter sequence. `manuscript/COLLAPSE-BOOK-III-MANUSCRIPT-V1.md` is
+the active blank Book III restart draft. Current specific verdicts: keep **Mila**
+as a character but not the provisional Mila hospital chapter; treat **The
+Borrowed Shift** as the strongest salvage candidate; keep **The Quiet Table**
+aside as tonal / negative-space quarry; leave out **The Better Room** in its
+current form; leave out **Blue Thread** unless prison material is rebuilt with
+the prisoner's viewpoint carrying real weight.
 
 For AI cold reads before the Book II V3 chisel pass, use
 `planning/BOOK-I-II-COLD-READ-PROMPTS-2026-08-24.md`. Prefer at least one true
@@ -544,9 +555,12 @@ Elias's handoff and the Convergence reveal, then return the final word to Samira
 bounded human act. Book II should not end by explaining the next problem; it should
 end by refusing to let explanation have the last word.
 
-The immediate Book III work is still quarry-level: Mila and a Recall-native friend
-group, a first life-saving coordination event, the political-economy/capacity-floor
-texture, and the final plurality operation.
+The immediate Book III work is now a restart from the new V1 manuscript. Old
+provisional prose is quarry, not a draft to extend. The next work is to choose
+the first Body consequence chain and test one chapter under the newer rule:
+chapter as life, interstitial as echo. **The Borrowed Shift** is the strongest
+existing candidate to revise into that route; Mila remains important, but should
+not open through the old hospital chapter.
 
 The Book I V4 prose is now the active manuscript when Book I prose revision resumes.
 Do not add later-book explanations to it merely because the cross-book map is clearer.

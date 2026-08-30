@@ -4,6 +4,11 @@
 
 **Strong provisional Book III form. Not yet a locked outline.**
 
+Revised 30 August 2026: anything already written for Book III is quarry, not
+canon. Do not treat earlier Book III fragments, chapter attempts or equal-sized
+movement boards as binding. The current task is to discover the map of
+consequences that can carry the novel.
+
 This document records the current strongest shape for Book III, provisionally
 titled **Chrysalis**. It supersedes the older instinct to make Book III primarily
 a linear post-JANUS crisis novel, while preserving the underlying concerns:
@@ -38,6 +43,62 @@ This is not a puzzle-box. The reader should not feel invited to solve a hidden
 chart. The desired feeling is closer to:
 
 > Oh no. This is how connection happens.
+
+## Provisional Interstitial Function
+
+The strongest current use for interstitials is not explanation but residue.
+
+Main chapters should remain lived, local and human: someone wants something,
+fears something, needs something, misunderstands something, loses something,
+helps someone, or refuses a pressure in front of them.
+
+Interstitials can then show what escaped the chapter:
+
+- a policy phrase altered by the event;
+- a public slogan or joke after it has lost its original ownership;
+- a form field, warning, compliance note or legal exception;
+- a training fragment, school exercise, care notice or commercial euphemism;
+- a damaged statistic, mistranslation, partial summary or institutional habit;
+- an object, gesture or phrase turning up somewhere it was never meant to go.
+
+Working rule:
+
+> Chapter as life. Interstitial as echo.
+
+This lets Book III show consequence, mutation, public distortion and
+institutional uptake without forcing every chapter to explain its own aftermath.
+It also gives the mosaic a detectable organizing principle: the reader gradually
+sees that lives do not stay local, but neither do they return cleanly.
+
+Danger: do not make interstitials into captions that tell the reader what the
+previous chapter meant. The echo should be partial, banal, funny, chilling,
+wrong, useful or misused. Some interstitials may point back clearly; others may
+only rhyme with earlier material or prepare a later pressure. Not every residue
+should pay off, and not every interstitial should be traceable to one source.
+
+## Highest Formal Ambition: Collective Motion
+
+Books I and II have already used leaderless collective movement as a deep formal
+rhyme: Berlin in 1989, then Amsterdam Centraal in 2048. Book III may need a third,
+larger instance, not as spectacle or apocalypse, but as the reader's recognition
+that humanity is moving as a partly coordinated thing without any one person,
+institution or model commanding it.
+
+The ambition is to show collective motion across a mosaic of chapters. The book
+should let the reader experience three scales at once:
+
+- a person doing something immediate;
+- that act crossing into another context;
+- the world becoming slightly more coordinated because of it.
+
+By the end, the reader may realize the book has been showing a crowd forming
+before anyone inside the book could name it as a crowd.
+
+Danger: if every chapter hands off too neatly, every local act becomes a visible
+gear, and the pattern is too clean, the form will agree with the logic it
+critiques. The target is:
+
+> enough pattern to feel emergence; enough residue to remain human.
 
 ## Not An Ensemble Novel
 
@@ -209,6 +270,40 @@ Book III should provisionally have three large sections:
 These titles are simple enough to orient the reader through a formally ambitious
 mosaic. They should not become a syllabus. Each section can foreground one layer
 while the other layers leak in.
+
+Current revised shape: the movements do not need to be equal.
+
+- **Body** can be broad, mobile and sensory: many shorter lived cases across
+  bodies, care, heat, movement, food, disability, housing, migration, borders and
+  material necessity.
+- **Mind** can tighten: fewer domains than Body, more recurrence, more visible
+  political, legal, intellectual and forecasting consequence.
+- **Soul** should narrow and deepen: fewer chapters, likely longer, with more
+  room for return characters, silence, refusal, art, memory, Pieter's requests
+  and the final physical book. Soul should gather meaning rather than introduce a
+  new syllabus of ideas.
+
+Approximate working ratio: **Body 12-14 chapters, Mind 10-12 chapters, Soul 6-8
+chapters**, with short interstitials only where they add pressure, texture or
+contradiction. This is a planning rhythm, not a page-count contract.
+
+The next planning step is not to fill these slots. It is to map consequences and
+test which ones are novel, consequential, emotionally alive, and capable of
+carrying second- or third-order effects.
+
+Useful consequence-selection questions:
+
+- What consequence follows from Book II's Meridian/JANUS disclosures?
+- What independent world pressure makes this consequence harder to avoid?
+- What local human want does it touch before it becomes thematic?
+- What second-order effect does it create elsewhere?
+- What third-order effect might return later in changed form?
+- Does it reveal convergence, resistance to convergence, or the cost of either?
+- What residue remains after the consequence has been used?
+
+Do not select consequences merely because they are clever future extrapolations.
+Select the ones that can make people act, refuse, lose, misunderstand, benefit,
+hide, exploit, grieve, love or change.
 
 ## Distributed Plot Functions
 

@@ -182,6 +182,14 @@ some people more precise and mutually legible. The revision target is not
 contemporary naturalism. The target is to prevent assisted precision from turning
 into a single authorial mouth.
 
+Positive model from the revised Book II ending: do not make intelligent
+characters less intelligent merely to differentiate them. Instead, make more of
+their intelligence fail to control the scene. A precise answer can be summarized
+wrongly, weaponized by an opponent, integrated by the public layer, ignored by
+ordinary pressure, or made to cost the speaker something they did not intend to
+spend. This preserves the future's assisted precision while keeping dialogue from
+becoming a sequence of author-approved thesis moves.
+
 ## Editorial Pass To Add: Room / Furniture Metaphor Tic
 
 The room/building/environment language is one of the trilogy's useful future-world

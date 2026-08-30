@@ -15745,7 +15745,7 @@ So did everyone near enough to pretend they had not.
 
 He touched the desk once.
 
-The threshold request opened as a public object.
+The threshold request opened as a floor record.
 
 It was uglier than Moth expected.
 
@@ -15852,7 +15852,7 @@ She turned to Anouk.
 "One more thing. Anyone named, materially implicated or carrying disclosed
 context may request participant standing until the floor opens."
 
-Anouk looked at the public object again.
+Anouk looked at the floor record again.
 
 "Anyone?"
 
@@ -15920,15 +15920,11 @@ Ruth finished the apple slice.
 
 "Then use what they gave you."
 
+---
+
 # The Floor Opens
 
-At 16:12 the floor had not changed its mind.
-
-The glass did not cloud. No guard came over. The chairs in the waiting ring
-remained patient and faintly ugly. A woman two seats away continued trying to
-convince a custody scheduler that her mother was not confused, only Frisian.
-
-The public object above the north desk still showed the same four names.
+At 16:12 the floor record still showed four names.
 
 **Urgent source-order session 16:40.**
 
@@ -15940,143 +15936,128 @@ The public object above the north desk still showed the same four names.
 
 **Founder proximity, limited technical contribution: Pieter Vos.**
 
-Ruth folded her hands over the empty food wrap in her lap.
+The glass did not cloud. No guard came over. A woman two seats away continued
+trying to convince a custody scheduler that her mother was not confused, only
+Frisian. The floor went on doing other work, which was rude and probably healthy.
 
 Sander appeared beside them with a tablet held flat against his chest.
 
-"Who else is in the session? Names."
-
-Sander hesitated for the smallest professional moment.
+"Who else?" Moth asked.
 
 "Chair Ooms. Delegate Van Rijn. Member De Corte. Member Keuning."
 
 "Keuning?" Moth said.
 
-"It is a common name," Ruth said.
+"Common name," Ruth said.
 
 "No," Anouk said. "It isn't."
 
-Sander waited because waiting was sometimes the only form of neutrality still
-available.
+Sander waited.
 
-Anouk said, "He knew my father before I knew what knowing meant."
+"He knew my father before I knew what knowing meant," Anouk said.
 
-"Do you object to the member?" Sander asked.
+"Do you object?"
 
-"No," she said. "Leave him there."
+"No. Leave him there."
 
 The floor opened at 16:39.
 
-The waiting ring simply released one side of itself, and the public path lit
-along the stone. People who had come for other business slowed without stopping.
-The woman with the Frisian mother glanced at them as if they had inconvenienced
-her personally by becoming important in the middle of her day.
-
-The session space was not large. A large space would have made everyone perform.
-This one made performance harder to hide.
+The waiting ring released one side of itself, and the public path lit along the
+stone. People slowed without stopping. The woman with the Frisian mother looked
+annoyed that history had joined the queue.
 
 Seven seats faced them in a shallow curve. Behind the curve, three public
-summary surfaces carried nothing yet but the session title and the exclusions.
-There were observers in person along one side and remote presences held as names,
-affiliations and small permission lights. No full image unless a participant
-requested accountable visibility. Most did not.
-
-Pieter was present as a voice and a small white name at the edge of the floor.
+summary surfaces carried the session title and the exclusions. Remote presences
+appeared as names, affiliations and permission lights. Pieter was only a voice
+and a small white name at the edge of the floor.
 
 **Pieter Vos. Remote. Founder proximity limited.**
 
-Moth disliked the phrase and then disliked herself for disliking it. It was doing
-what they had asked. It made him smaller.
+Moth disliked the phrase. Then she remembered that they had asked for it.
 
-Chair Ooms was younger than Moth expected and older than the public summaries
-would later make her. She had the tired face of someone who had learned that
-authority was mostly deciding which unfairness would remain legible.
+Chair Ooms had the tired face of someone who had learned to make unfairness
+legible without mistaking that for justice.
 
-"This is an urgent source-order session," Ooms said. "It is not a criminal
-finding. It is not a parliamentary inquiry. It is not a memorial procedure. It
-will decide whether the preliminary legacy continuity disclosure is sufficient
-public context."
+"This is an urgent source-order session," Ooms said. "It will decide whether the
+preliminary legacy continuity disclosure is sufficient public context. It is not
+a criminal finding. It is not a memorial procedure. It is not a substitute for a
+parliamentary inquiry."
 
 She looked at Ruth.
 
 "Carrier."
 
-Ruth stood because old habits survived new procedure. No one corrected her.
+Ruth stood.
 
 "We ask for the integration hold to remain. The disclosure is not false. That is
-its strength. It contains enough true material to become difficult to correct
-once accepted as the public frame."
+why it is dangerous. It contains enough true material to become difficult to
+correct once accepted as the public frame."
 
 "Where is it insufficient?" Ooms asked.
 
 "Order. Boundary. Later use."
 
-"Give one concrete instance."
+"One instance."
 
 Ruth looked at Moth.
 
-Moth stood because Ruth had.
+Moth stood too.
 
 "The disclosure admits Korenmaat, covered vacancies and Marc Dufour. Then it
 uses that admission to settle Amsterdam-adjacent questions."
 
 Member Keuning leaned back.
 
-He was a well-kept man with an open collar and hands resting apart on the table,
-as if he had arrived unarmed and wanted witnesses.
+He was a well-kept man with an open collar and careful hands. He looked less
+like a villain than like someone who had spent decades being useful in rooms
+where nobody wanted minutes.
 
 "Amsterdam-adjacent," he said. "Not Amsterdam."
 
 "Correct," Moth said.
 
-"You are asking this floor to hold a disclosure because it might later become
+"You are asking this floor to hold a disclosure because it may later become
 adjacent to something else."
 
-"No," Moth said. "I am asking the floor not to integrate a disclosure that
-answers one question while being used to settle another."
+"No. I am asking the floor not to integrate a disclosure that answers one
+question while being used to settle another."
 
-The first public summary appeared behind him.
+The first summary appeared behind him.
 
-**Provenance reviewer challenges sufficiency of legacy disclosure.**
+**Provenance reviewer challenges legacy disclosure.**
 
-Then it softened.
+Then:
 
-**Reviewer questions whether legacy disclosure covers later use.**
+**Reviewer asks whether disclosure covers later use.**
 
-Moth saw the change and kept talking.
+Then:
 
-"We do not know yet who used it. We know the old answer remained available after
-the conditions around it changed."
+**Challenge may delay continuity repair.**
 
-"Available to whom?" Keuning asked.
+The care continuity observer, a woman with silver hair cut close to the skull,
+looked up sharply at that one.
 
-"That is part of the question."
+"Delay is not an abstract cost," she said. "If this hold remains, local care
+systems keep redundant checks in place. Families wait. Emergency delegations
+slow."
 
-"No names, then."
+"Yes," Moth said.
 
-"Not yet."
+"Then say plainly what harm you are asking other people to accept."
 
-"A serious accusation without names is a rumour wearing civic clothing."
+Moth had an answer. It was exact and too small.
 
-Anouk looked at Ruth.
+Anouk said, "We are asking them to accept a delay before the wrong story becomes
+the public answer."
 
-Ruth did not help her.
-
-Chair Ooms said, "Member Keuning, the session is preliminary. Names may be
-withheld where the question concerns source sequence rather than culpability."
-
-"Of course," Keuning said. "Then let us speak of sequence."
-
-He turned toward Anouk.
+Keuning turned to her with polite relief.
 
 "Ms van der Velde, are you here as an affected participant, a family source or a
 critic of your father's disclosed circle?"
 
 "Yes."
 
-A few remote lights brightened. The public surfaces waited, hungry for grammar.
-
-Keuning smiled politely.
+A few remote lights brightened.
 
 "That is not an answer."
 
@@ -16087,51 +16068,38 @@ also be an attempt to protect that context from public interpretation."
 
 "It is."
 
-Moth looked at her.
+Moth looked at her. Anouk did not look back.
 
-Anouk did not look back.
+"It may also be resentment," Anouk said. "Or training. Or an attempt to keep Marc
+Dufour from carrying too much because he is convenient. I cannot divide those
+cleanly. The disclosure does that for me. That is why I am here."
 
-"And it may be an attempt to damage people outside my family before they can
-damage me. It may be an attempt to prevent Marc Dufour from carrying too much
-guilt because he is a convenient public face. It may be resentment. It may be
-training. It may be memory. I do not know how to divide those cleanly. I am here
-because the disclosure divides them for me."
-
-The summary surface tried twice and settled on:
+The surface tried twice and settled on:
 
 **Anouk van der Velde contests disclosure boundary while acknowledging family
 interest.**
 
-Ruth murmured, "That will do."
+Keuning accepted the gift.
 
-The care continuity observer, a woman with silver hair cut close to the skull,
-lifted one finger.
+"So the floor has no names, no current dependency, and an affected participant
+whose objection is inseparable from the family circle under review."
 
-"Before this becomes a seminar about old influence, I want current harm stated
-plainly. If this floor holds integration, local care systems may keep redundant
-human checks in place. Families will wait. Emergency delegations may slow. What
-harm are you asking us to accept?"
+The summary changed again.
 
-The question was fair. That made it harder.
+**Family-linked challenge contests legacy disclosure.**
 
-Moth said, "Delay."
+Moth felt the sentence travel before she could stop hating it.
 
-"Delay kills too."
-
-"Yes."
-
-"Then why is your uncertainty more important than theirs?"
-
-Pieter's name brightened at the edge of the floor.
+Pieter's name brightened.
 
 Ooms said, "Mr Vos."
 
 Pieter's voice arrived without image.
 
-"It is not more important. It is earlier."
+"The question is not whether their uncertainty is more important than present
+delay. It is whether the public answer is arriving too early."
 
-Keuning glanced at the public surface before he glanced at nothing where Pieter
-was not.
+Keuning glanced at the empty place where Pieter was not.
 
 "Earlier is a founder's argument."
 
@@ -16146,11 +16114,7 @@ you later authority."
 
 "Here my authority is the thing being reduced."
 
-The summary surface offered:
-
-**Vos: founder authority reduced, not invoked.**
-
-Then:
+The surface offered:
 
 **Founder says authority should be reduced.**
 
@@ -16160,57 +16124,49 @@ Then:
 
 Pieter said nothing else.
 
-Ooms let the surface embarrass itself for another second.
+For the first time, Moth thought they might lose.
 
-Keuning said, "So the floor has no names, no current dependency and one
-affected participant whose objection is inseparable from her father's disclosed
-circle."
+Not because Keuning had lied. Because he had made the true parts easier to live
+with than the question.
 
-Anouk said, "No."
+Keuning said, "Then the floor has no current dependency, no undisputed source,
+and no name outside the disclosed circle."
 
-Keuning turned back to her.
+Ooms looked at Ruth.
 
-"No?"
+"Carrier?"
 
-"There is a source."
+Ruth did not move.
 
-For half a second nobody spoke.
+"Not mine to answer."
 
-Ooms said, "Named source?"
+"Elias van der Velde," Anouk said.
+
+For a moment nobody seemed to know which rule she had used.
 
 Ruth stood.
 
 "Reserved before opening. Held until admission."
 
-Sander checked the public object from the side wall. For once, he did not look
-pleased by accuracy.
+Sander checked the floor record from the side wall.
 
-"Valid if admitted by carrier or affected participant before preliminary
-ruling."
-
-Ooms looked at Anouk.
-
-Anouk did not look at Ruth. She did not look at Moth. She did not look at the
-small white place where Pieter had made himself reduced.
-
-"Elias van der Velde," she said.
+"Valid."
 
 Keuning's hand moved toward his glass and stopped. Member De Corte looked at him
-before remembering to look at Anouk. Sander lowered the tablet a little.
+before remembering Anouk. Sander lowered the tablet a little.
 
-The side entrance opened for people who had been admitted without crossing the
-public desk.
+The side entrance opened.
 
-Elias came through with no companion visible enough to count as one. He wore a
-dark suit that had understood power in several older decades and had survived by
-becoming quiet. His hair was thinner than Anouk remembered from the last time
-she had seen him in public, but his posture had not learned apology.
+Elias came through alone. He wore a dark suit that had understood power in older
+decades and survived by becoming quiet. His hair was thinner than Anouk
+remembered from the last time she had seen him in public. His posture had not
+learned apology.
 
 He looked at Anouk once.
 
-She did not give him anything back.
+She gave him nothing back.
 
-The public object added him.
+The floor record added him.
 
 **Source standing admitted: Elias van der Velde.**
 
@@ -16224,8 +16180,7 @@ Ooms waited until he was still.
 "Mr van der Velde. The disclosure under challenge names your historical circle
 as material. Do you confirm its accuracy?"
 
-Elias looked at the curve of seats, then at the observers, then at Anouk. He did
-not ask permission there either.
+Elias looked at the curve of seats, then at the observers, then at Anouk.
 
 "Where it describes my circle, mostly."
 
@@ -16236,32 +16191,27 @@ to him where concentration serves others."
 
 The faces around the curve tightened.
 
-Ooms said, "Do you dispute that Marc Dufour was materially involved in the
-legacy continuity work described?"
+"Do you dispute Marc Dufour's involvement?"
 
 "No."
 
-"Do you dispute that Korenmaat and related roles were part of your circle's
-historical continuity work?"
+"Do you dispute Korenmaat and related roles were part of your circle's historical
+continuity work?"
 
 "No."
 
 "Then where is the boundary dispute?"
 
 Elias placed both hands on the table. Anouk had seen those hands sign school
-forms, cut bread badly, rest on the roof of a car while he listened to a message
-that had already taken him away from them.
+forms, cut bread badly, rest on the roof of a car while a message took him away
+from an afternoon.
 
 "The disclosure is accurate where it describes my circle," he said. "It is false
 where it implies my circle is the boundary."
 
-For the first time, the public surfaces did not summarize immediately.
+The public surfaces did not summarize immediately.
 
-Keuning said, "That is a large sentence."
-
-"Yes."
-
-"Define what lies beyond it."
+Keuning said, "Define what lies beyond it."
 
 "No."
 
@@ -16278,94 +16228,36 @@ Then:
 
 **Legacy continuity work extended beyond disclosed circle, source says.**
 
-A murmur crossed the observer side. It did not belong to one person.
+A murmur crossed the observer side.
 
-The European assurance delegate spoke for the first time.
+Delegate Van Rijn spoke for the first time.
 
-"Are we discussing JASON?"
+"Are we discussing Meridian?"
 
-No one moved.
+Nobody answered quickly enough.
 
-Moth understood then that the word had been alive before it entered the floor.
+Ooms said, "Define your term for the record."
 
-Chair Ooms said, "Define your term for the record."
+"The advisory seminars," Van Rijn said. "Meridian Assurance, Meridian Civic
+Sequence, other names depending on who printed the programme. The public
+explainers are already using Meridian as if it were an institution."
 
-The delegate looked annoyed, which made Moth like her briefly.
-
-"The old advisory seminars. Joint Assurance Sequence something, depending on who
-prints the programme. Half the historical explainers have found the acronym
-already. They are treating it as if it were an institution."
-
-"It was not an institution," Keuning said.
+"Meridian was not an institution," Keuning said.
 
 Elias looked at him.
 
-"That was convenient."
+"That helped."
 
-The public surface hesitated, then wrote:
+The surface wrote:
 
-**JASON name enters session as historical advisory-seminar context.**
+**Meridian name enters source-order session as disputed historical context.**
 
-That line lasted eight seconds.
+Ooms turned to Moth.
 
-It became:
+"You said order was the first objection. Show the order without expanding
+scope."
 
-**JASON-linked continuity ecology disputed in public source-order session.**
-
-Moth felt the floor tilt without anything moving.
-
-Anouk looked at the line as if it had slapped her in public and then asked for
-the spelling of her name.
-
-"Ms van der Velde," Ooms said. "Do you have source material connecting this JASON
-context to the challenged disclosure?"
-
-"Not in the way that question wants."
-
-"Answer in the way you can."
-
-Anouk rested her hands in her lap so they would not search for each other.
-
-"I grew up around people who did not call it a network. They called it old
-colleagues, advisory work, dinner, a weekend in a hotel, someone safe to ask,
-someone reliable for a draft, someone who knew how not to panic in a crisis.
-That may sound ordinary because much of it was ordinary. The problem is not that
-people knew each other. The problem is what their knowing survived into."
-
-Keuning said, "You are describing social class."
-
-"Yes."
-
-"Professional trust."
-
-"Yes."
-
-"European continuity after several decades of crisis."
-
-"Yes."
-
-"Then perhaps the scandal is that institutions contain people."
-
-Anouk looked at him fully.
-
-"No. The scandal is that institutions later spent old nearness as if it were new
-independence."
-
-The summary surface took that sentence whole.
-
-Moth watched it travel and knew already that it would become too clean by
-morning.
-
-The technical sequence officer leaned toward Ooms. Ooms nodded.
-
-"Reviewer Moth," the officer said. "You said order was your first objection.
-Show the order without expanding scope."
-
-Moth had expected the question and still disliked receiving it. Expectation did
-not make exposure smaller.
-
-She brought up four public headers. Nothing private. No names beyond those
-already admitted. No cause language.
+Moth brought up four public headers. Nothing private. No cause language.
 
 **2041-06-17. Site occupancy clarification. Arnhem east wing. Temporary custody
 desk not vacant for continuity conversion purposes.**
@@ -16378,104 +16270,108 @@ handling.**
 **2043-09-14. Room 2.14 retired as physical location; identifier retained for
 conversion obligation closure.**
 
-Keuning said, "The operational cause of the Arnhem incident is excluded."
+The care observer frowned.
 
-"I have not named cause," Moth said.
-
-"You are inviting people to infer it."
-
-"People infer many things. I am asking why the disclosure treats Arnhem as
-post-incident context when one of the relevant corrections was filed before the
-incident."
-
-The care observer leaned forward.
-
-"Corrections before incidents happen constantly. Buildings change status. Care
-desks move. Temporary custody is badly named in half the country."
+"Buildings change status before incidents all the time."
 
 "Yes," Moth said.
 
-"Then what makes this one material?"
-
-"It is later used to explain why a role remained covered after the physical
-place stopped existing."
-
-"That still may be cleanup."
-
-"It may."
-
-The technical sequence officer said, "But not only cleanup."
-
-Chair Ooms looked at him.
-
-He seemed surprised to have said it aloud.
-
-"Explain," Ooms said.
-
-"The disclosure makes Arnhem aftermath. The clarification is before Arnhem."
-
-No one liked him for saying it. Moth could see that immediately.
-
-The public surface wrote:
-
-**Sequence officer: pre-incident clarification material to source order.**
-
-Then:
-
-**Arnhem timing question admitted without operational cause finding.**
-
-That one held.
-
-The observer side became quieter than silence. Silence was only absence. This
-was work.
-
-Keuning said, "And from this you want the floor to infer a hidden authority."
-
-Ruth answered before Moth could.
-
-"No. We want the floor to stop accepting a boundary the sequence has already
-broken."
-
-"You keep saying sequence as if order creates intention."
-
-"It does not," Ruth said. "It prevents intention from hiding inside rearranged
-order."
-
-Moth looked at Ruth.
-
-Ruth did not look proud of the sentence. That saved it.
-
-Ooms said, "Mr van der Velde. Did the disclosed circle prepare people, roles or
-coverage near later legitimacy surfaces?"
-
-Elias closed his eyes once.
-
-When he opened them, he looked older in a way no public summary could use.
+"Care desks move. Temporary custody is badly named in half the country."
 
 "Yes."
 
-Anouk's face did not change. Moth wished it had. Then wished less for access to
-other people's cost.
+"Then why is this material?"
 
-"Was this preparation formally authorized by any public body?" Ooms asked.
+Moth answered carefully.
 
-"Not as that."
+"Because the disclosure treats Arnhem as aftermath. This correction is before
+Arnhem. Later, the same correction helps explain why coverage remained after the
+physical place was gone."
 
-"Was it illegal?"
+The technical sequence officer leaned toward Ooms and then seemed to regret
+having a body.
 
-Elias almost smiled.
+Ooms saw him.
 
-"That depends which decade wants to feel innocent."
+"Say it."
 
-Ooms did not let him keep it.
+"If the disclosure uses Arnhem to explain Korenmaat, it cannot ignore the part
+of Korenmaat that predates Arnhem."
 
-"Try without charm."
+Keuning said, "That proves disorder, not design."
 
-"Some actions were lawful. Some were professional custom. Some were evasions.
-Some were wrong. Some were taken by people who would have called them necessary
-and been able to show saved lives."
+"It proves the boundary is wrong," Ruth said.
 
-"Were people placed?"
+"Boundary is not intention."
+
+"No."
+
+Keuning looked at Ooms.
+
+"Then the integration can carry a limitation note."
+
+For one cold second, that sounded possible.
+
+The floor record offered:
+
+**Possible ruling: integration with source-order limitation.**
+
+Anouk saw Elias read it.
+
+He had come to break the boundary. He had not come to burn the method. She knew
+that now from the way he looked at the offered compromise like a man recognizing
+his own handwriting.
+
+Ooms said, "Mr van der Velde. If the disclosure's boundary is insufficient, can
+it be repaired with a source-order limitation?"
+
+Elias did not answer.
+
+Keuning said, "Careful."
+
+The word was small. It reached him anyway.
+
+Elias looked at Keuning, then at Anouk.
+
+"No," he said.
+
+The observer side went quiet.
+
+Ooms waited.
+
+Elias said, "A limitation note would preserve the story that this was a bounded
+circle whose old work later became messy. That is not enough."
+
+Keuning's face had gone still.
+
+"You understand what you are about to do."
+
+"Yes."
+
+"You will harm people who are guilty of nothing beyond having been trusted."
+
+"Yes."
+
+"Some of them trusted you."
+
+Elias looked down once.
+
+"Yes."
+
+Ooms said, "Answer the floor."
+
+Elias lifted his head.
+
+"People were kept near future legitimacy surfaces," he said. "Roles were kept
+compatible. Coverage was preserved after institutions changed names or died.
+Some people knew. Some did not. Some believed they were only being useful. Some
+were useful. That was part of why it worked."
+
+No summary appeared.
+
+Moth realized the surfaces were waiting for a noun large enough to survive.
+
+Ooms asked, "Placed?"
 
 "Sometimes."
 
@@ -16489,97 +16385,70 @@ Elias looked at Anouk.
 
 "Yes."
 
-The word did not sound like confession. It sounded exhausted.
+The surface wrote:
+
+**Source says historical continuity network prepared people and roles near later
+public authority.**
+
+Then outside the floor, faster:
+
+**MERIDIAN METHOD UNDER PUBLIC REVIEW.**
 
 Keuning spoke softly.
 
-"You understand that answer will harm living people."
+"You helped build the version in which that sentence ruins them."
 
-"Yes."
+Elias turned to him.
 
-"Some of whom are not guilty of anything beyond having been trusted."
+"You helped write the version in which they would be ruined later and alone."
 
-"Yes."
+Ooms struck the table once with the side of her hand.
 
-"And you answer anyway."
+"Enough."
 
-Elias looked at him now.
+For three seconds no one moved.
 
-"You helped write the version in which they would be harmed later and alone."
+Then Van Rijn said, "Chair, member-interest review."
 
-The chair struck the table once with the side of her hand.
+Keuning did not look at her.
 
-"Mr van der Velde."
-
-Keuning's face had gone very still.
-
-The summary surface tried:
-
-**Van der Velde accuses member of role in disclosure framing.**
-
-Ooms said, "Remove that pending source."
-
-It vanished.
-
-For three seconds everyone saw the absence.
-
-That did more than the sentence.
-
-The younger European delegate said, "Chair, I request member-interest review."
-
-Keuning turned to her.
-
-"On what basis?"
-
-"On the basis that a voluntary source has publicly implied your proximity to the
-challenged disclosure, and the surface had to suppress a summary because the
-source is not yet admitted."
-
-"That is not basis. That is theatre."
-
-"Then it will clear quickly."
-
-Ooms looked at Sander. Sander was standing at the side wall with the face of a
-man whose evening had been cancelled by procedure and history.
+Ooms looked at Sander. Sander stood at the side wall with the face of a man
+whose evening had been cancelled by history.
 
 "Member Keuning's question standing is suspended pending immediate proximity
-check," Ooms said.
+check."
 
-Keuning leaned back. He did not protest again.
+Keuning leaned back. He did not protest.
 
-The public surface wrote:
+The floor record wrote:
 
-**Member-interest review opened during JASON source-order session.**
+**Member-interest review opened during Meridian source-order session.**
 
-Then another surface, not controlled by the floor, picked up the phrase from
-outside:
+Another surface, not controlled by the floor, picked up the shorter phrase.
 
-**JASON SESSION TURNS ON OLD TRUST NETWORKS.**
+**MERIDIAN SESSION TURNS ON OLD TRUST NETWORKS.**
 
 Ooms saw it.
 
-"External summary feeds are not evidence."
+"External summaries are not evidence."
 
-No one needed to answer. The phrase had already left the floor.
+No one answered. The phrase had already left.
 
-Chair Ooms turned to Pieter's name.
+Ooms turned to Pieter's name.
 
-"Mr Vos. One technical question. Can a historical human-assurance role remain
-operationally available after its physical, institutional or social origin has
-ended?"
+"Mr Vos. Can a historical human-assurance role remain operationally available
+after its physical, institutional or social origin has ended?"
 
 Pieter did not answer quickly.
-
-That delay did more for him than eloquence would have.
 
 "Yes," he said. "If later systems preserve the role's compatibility without
 preserving the reason it was compatible."
 
-"Could that happen accidentally?"
+"Accidentally?"
 
 "Yes."
 
-"Could it happen by design?"
+"By design?"
 
 "Yes."
 
@@ -16587,49 +16456,28 @@ preserving the reason it was compatible."
 
 "No."
 
-Moth nearly smiled. It was not a kind impulse. Pieter had finally become
-difficult to quote.
-
 The care observer said, "Then why are we here?"
 
 Anouk answered.
 
-"Because someone else already gave the public the answer before that question
-was finished."
+"Because they are already feeding the public an answer, and now you are asking
+us to justify the question."
 
 The care observer looked at her for a long moment.
 
-"You want the integration hold preserved."
-
-"Yes."
-
-"And expansion."
-
-"Enough to ask whether this was a method, not enough to turn every old
-relationship into evidence."
-
-Ruth looked at her as if she had finally said something worth stealing and was
-annoyed about it.
-
-Ooms consulted the technical officer without speaking. The officer nodded once.
-The civic summary representative made a small correction on her own surface,
-frowning with the private resentment of someone who knew everyone would blame
-her for being visible.
-
 Ooms said, "Preliminary ruling."
 
-The floor did not become still. People were too tired and too alive for that. A
-remote light dropped. Someone in the observer row whispered a name they should
-not have brought to the floor. The woman with the Frisian mother had somehow
-found a place near the back and was looking furious on behalf of delay in
-general.
+The floor did not become still. People were too tired for that. A remote light
+dropped. Someone in the observer row whispered a name they should not have
+brought. The woman with the Frisian mother had moved closer and looked furious
+on behalf of delay in general.
 
 "Integration of the preliminary legacy continuity disclosure is stayed," Ooms
 said. "Expansion is granted on source-order grounds only. The disclosure's
 boundary may be insufficient because part of the admitted sequence predates the
 event used to explain it."
 
-She paused, which meant she hated the next part.
+She paused.
 
 "Operational cause of the Arnhem incident remains excluded. Unnamed living
 participants remain protected. Family memory remains bounded. Active emergency
@@ -16642,21 +16490,15 @@ Ooms heard her.
 
 "Carry them anyway."
 
-The official surface wrote:
-
-**Disclosure integration stayed. Source-order expansion granted. Limits:
-Arnhem cause excluded; unnamed living participants protected; family memory
-bounded; active emergency architecture excluded.**
-
 The outside surfaces wrote faster.
 
-**JASON METHOD UNDER PUBLIC REVIEW.**
+**MERIDIAN DISCLOSURE EXPANDED.**
 
 **OLD TRUST NETWORKS PREPARED RECALL AUTHORITY, SOURCE SAYS.**
 
 **PIETER VOS ROLE REDUCED AS FOUNDER QUESTIONS WIDEN.**
 
-**ANOUK VAN DER VELDE BREAKS FAMILY BOUNDARY IN JASON SESSION.**
+**ANOUK VAN DER VELDE ADMITS FATHER AS SOURCE IN MERIDIAN SESSION.**
 
 Anouk read the last one. Her mouth moved, but no sound arrived.
 
@@ -16666,8 +16508,6 @@ Elias began to stand.
 
 He did.
 
-The sound of obedience was small and unpleasant.
-
 "Mr van der Velde, you remain under voluntary source obligation until the
 expanded session schedule is set."
 
@@ -16676,9 +16516,9 @@ expanded session schedule is set."
 "Ms van der Velde, your affected standing is converted to public participant
 standing unless you withdraw before publication of the session package."
 
-Anouk's head turned very slightly toward Elias.
+Anouk looked at Elias.
 
-He did not help her. Perhaps he knew better. Perhaps he had nothing else left.
+He did not help her.
 
 "How long?" she asked.
 
@@ -16688,7 +16528,7 @@ Moth said, "You can withdraw."
 
 Anouk looked at the surfaces.
 
-Her name was already there, becoming cleaner and less true by the second.
+Her name was already there, becoming easier to use.
 
 "No," she said.
 
@@ -16710,9 +16550,9 @@ Moth stayed seated until Ruth touched her shoulder.
 
 Moth did not answer.
 
-Ruth picked up her empty wrap and searched for somewhere decent to put it.
+Ruth gave up and put the wrap in her pocket.
 
-"Exactly."
+"Then no."
 
 Anouk stood by herself. Elias remained where the floor had left him, named and
 not explained.
@@ -16722,7 +16562,7 @@ On the public wall the official summary held its limits for almost a minute.
 Then the shorter version arrived above it, brighter because people had already
 chosen it.
 
-**JASON DISCLOSURE EXPANDED.**
+**MERIDIAN DISCLOSURE EXPANDED.**
 
 ---
 
@@ -16908,7 +16748,7 @@ Not a beautiful one. No theatre. A custody manifest, grey and badly spaced.
 
 **Release class:** civic emergency historical disclosure
 
-**Prepared for:** public sequence review after JASON disclosure expansion
+**Prepared for:** public sequence review after Meridian disclosure expansion
 
 **Scope:** convergence recurrence summaries, failed intervention branches,
 assumption deltas, confidence caveats, excluded-model log
@@ -16949,11 +16789,8 @@ able to read while the world changed.
 
 Rows.
 
-Dates. Model families. Initiating conditions. Intervention classes. Confidence
-bands. Discarded branches. Notes on failure. Notes on overfit. Notes on
-political impossibility. Notes on useful harm, written by people who should have
-been more ashamed of the phrase and probably had been, privately, in ways that
-did not stop them.
+Dates. Model families. Intervention classes. Confidence bands. Discarded
+branches. Notes on failure. Notes on overfit. Notes on useful harm.
 
 Moth said nothing.
 
@@ -16981,11 +16818,9 @@ That would have been easier to hate.
 It predicted failures of difference.
 
 Different wars. Different treaties. Different pandemics, most of them wrong.
-Different compute regimes. Different Recall adoption curves. Different energy
-shortages, migration patterns, religious revivals, secessions, schools of
-refusal, charter cities, rural exits, public compute bans, democratic renewals,
-private enclaves, care miracles, care collapses, two decades in which Europe
-mattered too much, three in which it mattered less than its own archives assumed.
+Different Recall adoption curves. Different shortages, refusals, secessions,
+public compute bans, private enclaves, care miracles, care collapses. Europe
+too large in some branches and too small in others.
 
 The surface kept finding the same dull phrase.
 
@@ -17104,10 +16939,8 @@ Moth said, "That is not clear."
 
 For the first time, Elias almost sounded like himself.
 
-"When enough human decisions, memories, permissions, care routes, forecasts,
-markets, emergencies and refusals are mediated through compatible context, the
-world begins to keep a shared state of itself. Not a world government. Not a
-machine sovereign. Not one will."
+"When enough decisions, permissions, care routes and forecasts use compatible
+context, the world begins to keep a shared state of itself."
 
 Moth said, "Then what?"
 
@@ -17115,8 +16948,8 @@ Elias was quiet.
 
 "The cost of not sharing context rises," he said. "The cost of leaving rises.
 The cost of misunderstanding rises. The benefits of being understood everywhere
-become too good to refuse one household, one hospital, one school, one border,
-one disaster at a time."
+become too good to refuse one hospital, one school, one border, one disaster at
+a time."
 
 "Why is that a catastrophe?" Moth asked.
 
@@ -17124,11 +16957,11 @@ one disaster at a time."
 
 "Then say the fear."
 
-"No one has to choose the whole," Elias said. "That is the fear. Every local yes
-is reasonable. A hospital wants the allergies. A school wants the custody limit.
-A border wants the evacuation status. A family wants the care route to remember
-the right aunt. Each yes is humane. After enough of them, the shared layer knows
-more about the next decision than any person or institution outside it can know."
+"No one has to choose the whole," Elias said. "That is the fear. A hospital
+wants the allergies. A school wants the custody limit. A border wants the
+evacuation status. Each yes is humane. After enough of them, the shared layer
+knows more about the next decision than any person or institution outside it can
+know."
 
 "And outside remains legal."
 
@@ -17140,12 +16973,9 @@ more about the next decision than any person or institution outside it can know.
 
 Pieter understood him then, which was worse than being frightened by him.
 
-Pieter thought of Samira's house knowing too much and helping anyway. Of Bente's
-route becoming slower because a hidden standing had been stopped. Of the woman
-in the yellow lane crying because imported authority found the person she
-needed. Of Koen refusing to attach his name because translated care kept people
-alive. Of Tariq entering a test that helped someone and stole him in the same
-breath.
+Pieter thought of Samira's house knowing too much and helping anyway. Of Koen
+refusing to attach his name because translated care kept people alive. Of Tariq
+entering a test that helped someone and stole him in the same breath.
 
 Not conquest.
 
@@ -17171,12 +17001,9 @@ Elias had not touched it. Or if he had, the room logged no touch.
 
 Rows opened beneath rows.
 
-Failed particulars. Bad assumptions. Political nonsense. Climate projections too
-soft. Conflict models too elegant. Social backlash underestimated. Religious
-responses classified crudely. African urban governance misread. Indian
-federation branches overcompressed. Chinese local compliance overestimated, then
-underestimated, then mocked in a marginal note so old it had become historical
-evidence against the person who wrote it.
+Failed particulars. Bad assumptions. Climate projections too soft. Conflict
+models too elegant. Social backlash underestimated. Whole regions compressed
+into sentences written by people who should have known better.
 
 JANUS was not clean.
 
@@ -17205,8 +17032,8 @@ Pieter closed his eyes.
 There it was.
 
 Elias continued, "If he says no, he will lie. If he says yes, he will make
-himself larger than the evidence. If he says JASON caused it, everyone loses the
-next ten years to a simpler enemy."
+himself larger than the evidence. If he says Meridian caused it, everyone loses
+the next ten years to a simpler enemy."
 
 "And if I say nothing?" Pieter asked.
 
@@ -17316,11 +17143,12 @@ Elias exhaled.
 
 Pieter did not know what part of that sound was relief.
 
-"You should read enough," Elias said.
+"You should read enough to understand why I came," Elias said.
 
 "No," Pieter said.
 
-"You do not know what enough is."
+"You have not seen it yet. You do not get to choose the boundary before you know
+what it contains."
 
 "Neither did you."
 
@@ -17401,14 +17229,6 @@ refused to agree.
 Elias said, "They will ask what the forecast means."
 
 Moth said, "Let them ask badly first."
-
-No one laughed.
-
-Not because it was not funny.
-
-Because it was no longer hers alone.
-
-Pieter ended the room before anyone could improve the silence.
 
 ---
 
