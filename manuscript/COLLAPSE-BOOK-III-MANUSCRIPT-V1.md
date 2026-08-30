@@ -866,13 +866,304 @@ not metaphorically. actual goats.
 
 --
 
-Meridian didn't place your cousin in procurement, Daniel. Your cousin is just
-annoying.
+The Meridian settlement didn't place your cousin in procurement, Daniel. Your
+cousin is just annoying.
 
 --
 
 The choir feed is down again. Before someone says "use local memory," half the
 alto section is eighty and the other half lies about tempo.
+
+# The Crossing Window
+
+The call reached Lieke de Ruiter while she was still deciding whether getting out
+of bed would make her more awake or only more vertical.
+
+Rain moved against the windows in long hard sheets. Her room smelled of damp
+coat, sleep and the coffee she had forgotten to drink before lying down after
+the night round. On the chair, her home-care bag stood open because she had been
+too tired to close it properly. Two wound packs showed at the top like small
+white accusations.
+
+The call pulsed again.
+
+**Manual crossing mediation requested. West approach. Thirty-eight minutes to
+structural window.**
+
+Lieke closed her eyes.
+
+"No," she said to the ceiling.
+
+The ceiling, which had never mediated anything in its life, allowed the answer.
+
+The call did not repeat. After a moment, it added the old bridge tone, three low
+notes that had once meant the regional flow model had found an answer and now
+meant the model had not been allowed to find one.
+
+She sat up.
+
+Her daughter had left a cup of tea beside the bed before school, covered with a
+saucer to keep warmth in. It was cold now. Lieke drank it anyway because it had
+been made by a child who believed covering things helped.
+
+Downstairs, the hall display showed the flood map in the narrow permitted form:
+water height, deck stress, wind load, approach soil, estimated safe interval for
+light vehicles. All of that was still legal. Nobody had banned rain from being
+rain or concrete from saying how tired it was.
+
+The missing part was the old answer.
+
+It used to say: open westbound first; hold the school bus at Veldkade; send
+clinic traffic through the ferry road; keep freight out until the second drop;
+notify the dairy before drivers began lying. It said who would move because of
+the warning, and where the people who heard it would go, and what the people who
+heard about those people would do after that. It had been good at that. Everyone
+hated how good.
+
+Since the Meridian settlement, the region was allowed to ask what the bridge
+could carry. It was not allowed to ask who would hear that answer and move
+because of it.
+
+Lieke pulled on yesterday's trousers, found the yellow vest folded over the
+banister and sniffed one sleeve. It smelled of wet road and another person's
+storage room. The vest had a blue stitched strip at the breast:
+
+**LOCAL SEQUENCE MEDIATION - HUMAN PRESENT**
+
+Below that, in smaller letters, was the civic limits mark everyone called Van der
+Velde's apology, though Anouk van der Velde had not designed the vest and
+probably had better things to do than apologize to wet Dutch villages before
+six in the morning.
+
+At the west approach, six vehicles already waited with their lights on. The
+bridge itself lay ahead in the rain, low and black, more road than object until
+the water under it lifted a pale shoulder. Red barrier arms held both lanes
+closed. On the far side, beyond the span, another yellow vest moved between
+headlights.
+
+Lieke's ear piece crackled.
+
+"West side, do you receive?"
+
+"I receive. Who are you?"
+
+"Twan. East side. I have slept less than you."
+
+"You cannot know that."
+
+"I have twins."
+
+Lieke looked at the line of vehicles and conceded the point privately.
+
+The bridge service came in as a flat official voice, remote and careful.
+
+"Structural window opens in twenty-nine minutes if water remains within current
+fall. Light vehicles only. No stopping on span. No convoy above four vehicles.
+No emergency override requested."
+
+Twan said, "That is the bridge speaking. Now we do the people."
+
+The first person out of a car was Erik van Lent, who owned two repair vans, half
+of one boat and the habit of assuming weather had been arranged against his
+business. He had a son in the passenger seat with a lunchbox on his knees and a
+face arranged for patience because children learned their parents' arguments
+before they learned the roads.
+
+"I have to get him to school," Erik said. "And then I have Moerdijk at eight."
+
+"The school bus is behind you?"
+
+"They cancelled the bus."
+
+Lieke checked the permitted board. The bus had not been cancelled. It had been
+held two roads back because someone had decided twelve children were easier to
+hold in one dry place than in twelve wet ones. That someone had not come to the
+bridge to explain this to Erik.
+
+"You can wait in the first school group," she said.
+
+"There is a group?"
+
+"There is now."
+
+"I was here first."
+
+"Yes."
+
+He looked at her as if the yes had been a trick.
+
+Behind him, a green clinic car flashed once. Lieke knew the driver, and that
+made it harder, not easier. Femke had been on the night round too. Her hair was
+still flattened on one side from the hood of her coat. She lowered the window
+only far enough for rain to enter and annoyance to leave.
+
+"I have dialysis supplies for Bovenpolder."
+
+"Scheduled or urgent?"
+
+"If I say urgent, you will ask me for proof I should not give you in front of
+Erik."
+
+Erik turned. "I can hear you."
+
+"Yes," Femke said. "That is one of the difficulties."
+
+Lieke made herself look at the next vehicles before answering. A bakery van. A
+private car with fogged windows. A municipal maintenance pickup. A small red car
+she did not recognize. At the back, two cyclists stood under the narrow shelter,
+one of them laughing too loudly because they had already got wet and wanted that
+to count for something.
+
+On the far side, Twan said, "I have a funeral party, three workers from the
+water board, a refrigerated van that refuses to say what it carries, and a man
+who says I will know his reason when I see him."
+
+"Do you?"
+
+"Unfortunately."
+
+Lieke almost smiled. Then the bridge service said, "Twenty-two minutes," and
+the smile went away by itself.
+
+The old model would have made this ugly in private. It would have assigned
+sequence, sent apologies, adjusted arrival estimates, lowered the number of
+people arriving at the barrier and allowed everyone to complain about a decision
+that had no face.
+
+Now the face was hers.
+
+She walked to the private car. An old woman sat in the back, wrapped in a brown
+coat with both hands on a walking stick. Her son lowered the front window before
+Lieke knocked.
+
+"Hospital," he said.
+
+"Treatment?"
+
+"Appointment."
+
+"Can it move?"
+
+"She will say yes. I will say no. Then you will make us explain her bladder in
+the rain."
+
+The old woman leaned forward. "My bladder has had more interesting mornings."
+
+Lieke knew the woman then: Mevrouw Koster, who had once refused a stair sensor
+because it spoke too sweetly when she fell. She also knew that her son would
+shout if held too long and that his shouting would spread faster than any
+warning the region was still allowed to model.
+
+There was no way to put that on the permitted board without making the board
+sound as tired and prejudiced as the people standing beside it.
+
+She returned to the barrier and opened the west list.
+
+Across the bridge, Twan was arguing with the refrigerated van.
+
+"It is medical or it is fish," he said. "Pick which lie improves your morning."
+
+"I do not need to hear that," Lieke said.
+
+"Then do not ask me to share context."
+
+"I didn't."
+
+"Good. I was about to refuse."
+
+The bridge service interrupted them. "Window in fourteen minutes. Recommend
+first crossing group prepare."
+
+Recommend was the largest word it was allowed to use.
+
+Lieke made the first group wrong, because there was no right one available. She
+put Femke's clinic car first, then the school father, then Mevrouw Koster, then
+the maintenance pickup because the far approach needed someone with cones and a
+wet saw if the shoulder broke again. She held the bakery van. She held the red
+car because no one had come out to claim a need, which was unfair to shy people
+and useful against liars. She held the cyclists because they were already wet
+and therefore politically weak.
+
+Erik did not thank her. That helped.
+
+At the barrier, the son in his passenger seat lifted one hand in a small serious
+wave, as if accepting appointment to a committee. Lieke waved back before she
+could stop herself.
+
+On the east side, Twan sent his four. The two groups met in the middle of the
+span with exactly the slow politeness that caused trouble. Nobody stopped, but
+everyone slowed to inspect everyone else. Rain ran along the bridge rails and
+fell in ropes. The water below carried branches, foam and one blue plastic chair,
+turning slowly in the brown water.
+
+"Keep moving," Lieke said into the public speaker.
+
+The bridge repeated her in a cleaner voice, which made people obey it instead.
+
+When the first group cleared, the far barrier dropped badly and stuck halfway.
+For four seconds nobody moved. Then an old man got out on the east side and
+pushed it up with both hands while Twan shouted at him to get back in his car.
+
+"That," the bridge service said, "was not permitted."
+
+"Put it in your memoir," Twan said.
+
+The second crossing was worse because everyone had learned the first crossing
+had happened. A woman arrived on foot with a child under her coat and said the
+school bus had moved without them. The bakery driver admitted he had insulin
+coolant in the back beside the bread because the pharmacy van had broken its
+charge pin. The red car contained a man who had been sleeping after a double
+shift and had woken to six missed notices he did not understand.
+
+Lieke changed the list. Then she changed it again because the list was not the
+morning. The bridge service warned her that the window had narrowed to nine
+minutes. Twan stopped joking.
+
+"West side," he said, "if you have one more, send them now."
+
+She looked at the waiting vehicles.
+
+The woman with the child had stopped asking. That counted against her in public
+and for her in Lieke's mind. The bakery driver had opened his back doors and was
+showing everyone the coolant pack, which made him both honest and unbearable.
+The man from the red car was leaning against his bonnet with both hands over his
+face.
+
+Lieke sent the woman and the child.
+
+The bakery driver shouted once. Erik, already across, shouted back from the far
+side though he no longer needed anything. The old model had also been good at
+removing people from arguments after their own part had ended.
+
+When the final barrier came down, the bridge looked exactly as it had before:
+wet and unchanged, held in place by work done elsewhere. On Lieke's side, people
+began to become reasonable because there was no longer anything to win.
+
+The crossing record arrived for her confirmation before she reached her bicycle.
+
+**Community-mediated priority sequence completed. Local recognizer: L. de Ruiter.
+Variance note: child transport reclassified under school continuity. Bakery /
+pharmacy combination held. Barrier intervention by unaffiliated elder logged.**
+
+Below that, the system offered three possible summaries: one that made her look
+competent, one that made the region look resilient and one that made the bakery
+driver look selfish, which was not fair, though it had been emotionally available.
+
+Lieke selected none of them. She opened the free field and wrote with cold
+thumbs:
+
+**We crossed some people because we knew some of them and guessed at the rest.
+Do not reuse as clean priority guidance.**
+
+The system objected to the word guessed.
+
+She kept it.
+
+At home, her daughter had left another cup of tea beside the bed, under the same
+saucer. Lieke took off the yellow vest and hung it over the chair.
+
+Only then did she see the smear of bridge grease on her sleeve, just below Van
+der Velde's blue strip.
 
 # The White Run
 
@@ -2100,3 +2391,415 @@ He almost argued. Then did not.
 
 The rain kept coming under the curtains. Joana lifted the first empty crate away
 from the stopped belt and set it where no one would trip.
+
+# The Quiet Table
+
+Steam moved across the cafe window in slow white patches.
+
+The cups were thick and brown, the counter was dark wood worn pale at the edges,
+and the man behind it had the careful posture of someone who had been serving
+coffee longer than most software had been allowed to remember coffee. A small
+bell hung above the door. It did not ring when people entered. It moved once and
+let the room notice by itself.
+
+Airi arrived four minutes early and almost left.
+
+He was not there yet, which gave being early its small advantage and its larger
+cruelty. She could inspect the empty chair, decide it was wrong, decide the table
+was too small, decide the light from the side window would make his mouth hard to
+read after sunset, decide the old bell was charming in a way she might later
+resent, and leave before disappointing anyone except a door layer that had
+already noticed she was early.
+
+The door surface offered:
+
+**Reserved table: back left. Acoustic load low. Visual sightline adequate.
+Companion comprehension rental active from 17:00.**
+
+Then, because it was learning from a thousand other people who had been early for
+things they might flee:
+
+**Would you like arrival delay assistance?**
+
+She closed the prompt.
+
+The owner looked up from polishing a spoon. He saw her glasses, then her hands,
+then her face, in that order. It was not the worst order. He bowed the exact
+amount required by the room and pointed to the back table without making the
+gesture large.
+
+Airi liked him for that and distrusted the liking. First dates made gratitude too
+cheap.
+
+She sat where she could see the door and the counter reflection. The table was
+small enough that two cups would make occupation look intentional. She put her
+bag on the chair beside her, then moved it to the floor, then back to the chair
+because floor hooks in old cafes always looked cleaner than they were. The glasses
+noticed the movement and offered a private label:
+
+**settling behaviour**
+
+"Don't," she said.
+
+The label vanished.
+
+Kenji came in at seventeen-two.
+
+He saw her through the steam on the window first, then through the room, then
+through whatever his borrowed layer was telling him about how not to greet a deaf
+woman as if she were a building he had been warned about. He half-bowed, stopped
+halfway, lifted one hand, lowered it, smiled with visible pain and walked to the
+table as if the floor had become narrower in front of everyone.
+
+For three seconds, the caught posture charmed her.
+
+Then he pulled at the chair opposite her and nearly struck his knee on the table
+leg.
+
+The owner saw this and looked away with professional mercy.
+
+"Sorry," Kenji said.
+
+She read the word clearly. His mouth faced her. Good.
+
+He sat too carefully. The chair gave a small wooden complaint.
+
+"I practiced not apologizing first," he said.
+
+She signed slowly enough for his rented comprehension layer to follow. It hovered
+near his right sleeve, discreet and pale. It was still there.
+
+You apologized for practicing.
+
+He looked at the rendering, then back at her hands.
+
+"Yes."
+
+She waited.
+
+"I am trying not to do it again."
+
+She smiled because that was a better answer than the system would have suggested.
+
+The owner came with water and did not address Kenji first. He set both glasses
+down, looked at Airi, and spoke with his face turned toward her without widening
+his mouth.
+
+Her glasses caught the room sound, separated grinder from voice, guessed lip
+shape from the reflection in the metal filter holder and gave her:
+
+**Today's cake is chestnut. Toast service ends at eighteen-thirty.**
+
+Then, after a pause:
+
+**Low confidence: toast may be egg toast.**
+
+Airi nodded.
+
+Egg toast mattered. Sometimes technology understood the important things.
+
+Kenji leaned forward. "Did you get that?"
+
+She looked at him.
+
+He colored immediately. "Sorry. I mean, you looked like you did. I asked because
+I wanted to order without making you carry the room and me at the same time, and
+now I have made you carry the question too."
+
+The rented layer turned this into three neat clauses. Airi ignored it and watched
+his mouth, which had done the work more honestly.
+
+She signed:
+
+Coffee first. Rescue later if I ask.
+
+The layer offered him:
+
+**Coffee first. Assistance can be postponed.**
+
+Kenji read it, blinked, and said, "That sounds less funny than your face."
+
+Good, she signed.
+
+"Good that it is less funny?"
+
+Good that you noticed.
+
+They ordered coffee. He chose too quickly, changed his mind, asked whether
+changing his mind was irritating, then recognized from her expression that this
+was also a question she did not need. He pressed his lips together, looked at the
+menu again and chose the first coffee after all.
+
+Airi chose chestnut cake because if the date failed, cake would not have done
+anything wrong.
+
+The cafe had been his suggestion. His profile had known enough to avoid music
+bars, train-station restaurants, places with projected menus, open kitchens,
+tables under speakers and any venue whose reviews praised atmosphere. It had not
+known that quiet could become another kind of pressure.
+
+In a loud place, everyone worked to understand everyone.
+
+Here, every missed word belonged to her.
+
+Kenji's hands stayed flat on the table except when he remembered they existed and
+moved them into his lap. Then back to the table. Then one hand around the water
+glass. He had trimmed nails and a small burn near the base of his thumb.
+
+Cook, she guessed.
+
+Or careless with kettles.
+
+She wanted to ask. She did not want the first ten minutes to become a sequence of
+good questions. Her sister said good questions were why dates failed in expensive
+places: people mistook curiosity for extraction and then wondered why everyone
+went home tired.
+
+Kenji said, "I looked up signs."
+
+There it was.
+
+Airi put down her cup.
+
+His face changed. "Too much?"
+
+Yes.
+
+No.
+
+Both answers would make the date about the answer.
+
+Show me, she signed.
+
+Kenji swallowed. He lifted both hands, checked the layer without meaning to, then
+made the sign for nice to meet you with the solemnity of a man handling someone
+else's grandmother's bowl.
+
+The sign was wrong in two ways and sweet in one.
+
+Airi tried not to smile.
+
+Failed.
+
+Kenji saw the failure and relaxed too much. "I practiced."
+
+I see that.
+
+"Bad?"
+
+Careful.
+
+"Is careful bad?"
+
+Often, she signed.
+
+The layer rendered it as:
+
+**Carefulness may be socially counterproductive in intimate contexts.**
+
+Kenji stared at the line.
+
+"I don't think I should say that aloud."
+
+No.
+
+"But I understand what it is trying to help me not do."
+
+She had not expected him to defend it. She liked that less quickly than the joke,
+which made it safer.
+
+The owner returned with cake and said something to Kenji because Kenji was the
+one facing him.
+
+Kenji looked at the owner. Airi lost his mouth.
+
+Her glasses caught:
+
+**Would you like two forks?**
+
+Then:
+
+**Possible social context: shared dessert.**
+
+Airi almost laughed.
+
+The system asked privately:
+
+**Apply date-context assistance?**
+
+No.
+
+It asked, with less confidence:
+
+**Adjust companion prompts toward lower intervention?**
+
+Not yet.
+
+The answer surprised her. Apparently she wanted the evening to remain imperfect
+in a way she could still blame on the evening.
+
+Kenji said something.
+
+She missed it because she was refusing help.
+
+He saw that she had missed it and did the worst possible thing: he repeated it
+louder.
+
+The cafe did not turn to look. It became aware by smaller means.
+
+Airi raised her eyebrows.
+
+Kenji stopped with his mouth still open.
+
+"Same voice," she said.
+
+He took one breath. His ears had gone red.
+
+"I asked whether two forks was too forward."
+
+Airi laughed before she could decide not to. No sound. Shoulders first, then
+mouth, then one hand covering her face because she did not want to like him this
+soon.
+
+Kenji smiled before he understood he had survived.
+
+The cake arrived with two forks.
+
+For several minutes the date improved by becoming food. Chestnut cake was dense,
+not too sweet, with a bitter edge under the cream. Kenji turned his chair a
+little so his mouth stayed visible without making a performance of it. Airi
+adjusted the glasses so the captions dropped lower and stopped hovering beside
+his face like a chaperone who had read too much.
+
+He told her about the burn. Kettle, yes. His sister's apartment, not his. He had
+been trying to impress a nephew who did not yet know adults could be impressive.
+
+She told him about the worst first date she had ever had, which involved a man
+who had requested her access preferences in advance and arrived with three
+prepared conversation modes. Kenji looked so horrified that she forgave him one
+future mistake in advance.
+
+The owner turned on the grinder.
+
+The room filled with hard noise.
+
+Airi's captions jittered, corrected, apologized, corrected again. Kenji's mouth
+moved. She caught maybe half.
+
+He noticed and stopped mid-sentence.
+
+Then he looked at her hands.
+
+She signed:
+
+Wait.
+
+He waited.
+
+The grinder stopped.
+
+The room settled.
+
+He repeated the sentence, same volume, same mouth, no apology first.
+
+The date might have survived on that alone if her sister had not messaged.
+
+Not directly. Hana would never interrupt a date directly unless fire, flood or
+mother. The message arrived through Airi's home context, folded small:
+
+**Do you want your old hand profile available tonight?**
+
+Airi stared at it.
+
+Kenji followed her gaze and politely saw nothing.
+
+Home context was not part of the date. It had still noticed the rented layer, the
+late route home and Hana's old permission to help after dark.
+
+Hana called it a hand profile, but it had begun after their father died, when
+official interpreters kept rendering his home signs as errors. It held twenty
+years of family signs, touch permissions, jokes, corrections, anger shortcuts and
+the way Airi's left hand slowed before a migraine.
+
+It made communication less work.
+
+It also brought her family with it.
+
+No, she sent.
+
+Hana replied:
+
+**Good. He should work.**
+
+Airi put her cup down too hard.
+
+Kenji looked at the cup, then at her.
+
+"Family?"
+
+She nodded.
+
+"Bad?"
+
+She should have said no.
+
+Instead she signed:
+
+My sister is annoying.
+
+The layer gave him:
+
+**My sister is intrusive.**
+
+Airi corrected it with one finger.
+
+Annoying.
+
+Kenji looked relieved. "Mine too."
+
+It was not the same. It was close enough for a date.
+
+The second coffee came.
+
+This time, when the owner spoke, Kenji did not turn away from her. He watched the
+owner in the reflection behind Airi's shoulder and repeated, badly but clearly:
+
+"He says the rain is worse."
+
+Airi looked at the window. It was. Water ran down the glass in steady lines. The
+street outside had gone silver and blurred.
+
+The city offered route assistance.
+
+Kenji saw the prompt because his rented layer showed companion-relevant
+interruptions unless she blocked them.
+
+"I can walk you to the station," he said, then immediately looked as if he wanted
+to retrieve the sentence from the air and check it for pressure.
+
+Airi waited.
+
+He did not add unless you don't want me to or only if that is acceptable or I do
+not wish to imply you require assistance.
+
+He only sat there, red-eared, looking at her.
+
+She liked him for longer this time.
+
+Outside, under the narrow awning, rain struck the street hard enough that every
+voice lost its advantage. Kenji opened his umbrella and held it badly, half over
+her, half over a bicycle.
+
+Airi took the handle from him and corrected the angle.
+
+Their hands touched.
+
+His fingers went still.
+
+The access layer offered:
+
+**Touch context available.**
+
+Airi closed it.
+
+She kept the umbrella.

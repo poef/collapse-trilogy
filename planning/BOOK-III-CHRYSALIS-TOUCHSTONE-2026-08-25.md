@@ -200,15 +200,27 @@ Working rule:
 
 > Body handoffs should be sensory before they are structural.
 
-Current Chapter 3 direction: hands should move from work injury into access,
-touch, desire and social awkwardness. A deaf character on a first date is a strong
-candidate because it changes the tonal register after Chapter 2 and shows Recall
-accessibility as already capable while balkanized continuity makes ordinary
-intimacy more effortful.
+Current Body opening state: the first three principal chapters now form a useful
+sequence around record, body and discretion. Aicha withholds a name; Hassan gives
+the system a narrower truth; Joana records the body and her own prior failure.
+This complicates the moral pattern, but it also makes the formal pattern visible:
+competent local adult, vulnerable person, system category, difficult
+discretionary act.
 
-Working Chapter 3 touchstone:
+Strong option for the next Body tile: **do not leave Body yet; leave the
+steward.** The next chapter may need to remove the reassuring mediator position:
+no one present has authority to make the exception, too many bodies need
+incompatible things at once, local knowledge becomes part of the harm, the system
+knows something true that the community wants hidden, or the workaround fails and
+leaves an irreversible cost. This is an option, not a locked next-chapter plan.
 
-> Can she be accessible without becoming explained?
+Current candidate for an early Book-II-consequence baseline: a bridge / flood-road
+chapter from the affected side. Do not make a local structural forecast itself the
+forbidden act; that would cheapen the JANUS ban. The banned or frozen object is a
+regional coordination model that links infrastructure, weather, transport, care,
+freight, emergency routing and expected human/institutional responses. The chapter
+should let readers feel the cost of losing shared coordination at a crossing while
+understanding why that coordination became suspect after JANUS/Meridian.
 
 ## Formal Discipline
 

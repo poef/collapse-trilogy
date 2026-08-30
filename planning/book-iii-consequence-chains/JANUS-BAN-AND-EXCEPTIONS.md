@@ -99,6 +99,34 @@ without requiring an opening history lecture. Characters can encounter it throug
 blocked tools, compliance language, missing forecasts, necessary exceptions,
 black-market bridges, elite workarounds or enforcement pressure.
 
+### Candidate Early Baseline: Bridge / Frozen Regional Model
+
+A strong early affected-side use-case is not a local bridge forecast. Treating
+"will this bridge hold tonight?" as the forbidden object would make the JANUS ban
+look foolish and small.
+
+The dangerous object is the regional coordination model around the bridge: water
+levels, structural risk, school transport, clinic access, freight, ferry
+rerouting, emergency services, insurance/liability, public warnings and expected
+human or institutional responses. Before the ban or review, that model helped a
+region move around weather. After JANUS, the same model is suspect because it no
+longer only predicts concrete and water. It predicts how people and institutions
+will change because of the prediction.
+
+The chapter should stay with someone affected by the freeze, not inside the
+enforcement agency. The agency may appear as a notice, missing affordance,
+delayed permission, disabled tool or overly narrow answer. The story belongs at
+the crossing: bodies, vehicles, rain, appointments, impatience, local knowledge,
+bad judgment and the cost of deciding with less shared context than people have
+become used to.
+
+Use this chapter to establish time and consequence after Book II: the JANUS /
+Meridian revelations are now old enough to have produced law, enforcement and
+ordinary inconvenience, but not old enough for the world to have settled cleanly.
+Do not make the scene a policy debate. Make the ban feel serious by showing both
+truths at once: the forbidden coordination was dangerous because it was too useful,
+and losing it hurts people immediately.
+
 Strong question:
 
 > How do you prohibit a kind of knowing when survival keeps requiring pieces of
@@ -112,4 +140,3 @@ Strong question:
 - Do not define the law so cleanly that it stops producing story.
 - Do not turn this into a policy essay. The ban matters only where it changes
   what people can do, refuse, hide, prove or survive.
-
