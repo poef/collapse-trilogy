@@ -166,22 +166,130 @@ If Book III treats convergence as a simple external threat, it betrays Books I a
 II. The danger is strongest because the convergent world is useful, humane and
 often lovable.
 
-## Body / Mind / Soul
+## Book III Spine: Body / Mind / Soul
 
-**Body:** the world discovers again that bodies make anti-convergence purity
-impossible. Heat, medicine, disability, migration, shelter, food, care and family
-obligation require coordination.
+Current structural spine, promoted 31 August 2026:
+
+Book III is the coming-of-age of convergent humanity. The "young person" becoming
+legible is not one protagonist alone and not a certified organism, god or world
+mind. It is humanity learning, through many partial lives, what kind of relation,
+self-knowledge and restraint it can bear.
+
+**Body:** humanity discovers that bodies make anti-convergence purity impossible.
+Heat, medicine, disability, migration, shelter, food, care, repair and family
+obligation require coordination. Body begins with relation as survival pressure
+and may end with relation as chosen cooperation: shared systems that are locally
+trusted, argued with, repaired and materially good enough that people choose them.
+
+Key formulation:
+
+> Non-convergence is not freedom. It is one possible way of distributing harm.
 
 **Mind:** once coordination is necessary, memory, planning and prediction return.
-JANUS-shaped cognition is rebuilt through exceptions, compliance, care, climate,
-schools, borders, stewardship and emergency systems.
+The childish settlement is to say that forecasting with humanity included is
+forbidden. The mature settlement has to admit that humans are inside every serious
+plan: evacuation, care, food, migration, labor, disease, violence, energy and
+education all contain human behaviour.
 
-**Soul:** once coordination and knowing are both necessary, the real question is
-what must remain unavailable, partial, unqueried, unoptimized, badly remembered,
-locally owned, personally risked or allowed to end.
+But exact human-inclusive forecasting becomes unstable and morally dangerous.
+Raw detail about humanity changes quickly because people see models, respond to
+them, resent them, game them, identify with them or are wounded by them. The
+forecast becomes part of the system it tries to describe.
+
+Mind's possible mature answer is a **mesh gestalt**: many partial, idealized,
+contestable and revisable self-models that let humanity plan toward futures it is
+willing to inhabit, without pretending to predict itself exactly. Not one Human
+Gestalt. Not JANUS with better manners. Many overlapping public self-images,
+connected enough to coordinate and separate enough to disagree.
+
+Working formulation:
+
+> Exact human forecasting collapses under self-awareness. A mesh gestalt lets
+> humanity plan with chosen self-images instead of pretending to predict itself.
+
+Useful Mind rules:
+
+- Planning is not domination.
+- Prediction is not permission.
+- A person is not their modeled future.
+- The model is a commitment instrument before it is an oracle.
+
+**Soul:** once bodies require relation and minds require models, the real question
+is what must remain unavailable, partial, unqueried, unoptimized, badly
+remembered, locally owned, personally risked or allowed to end. Even a chosen
+self-model can become coercive if everything must fit inside it.
+
+Soul should inhabit the trilogy's old review-check rule:
+
+> Responsibility without sovereignty.
+
+Or, in the newer phrasing:
+
+> Responsibility without governance.
+
+This makes Soul the moral centre of the trilogy. It is where the project tests the
+principle at civilizational scale: being causally implicated in another person,
+system or emergent humanity does not automatically grant the right to control its
+choices or determine its future. Responsibility can still require action,
+warning, repair, resistance, refusal, witness or cost. What it cannot honestly
+claim is automatic jurisdiction over becoming.
+
+Pieter's final physical book belongs to Soul. It is not proof that paper defeats
+Recall, art defeats convergence or Pieter has found the answer. It is a
+theatrical, finite and slightly embarrassing human act: an offering that begins
+outside live correction, cannot keep answering in his voice, and contributes to
+plurality without governing the future.
 
 Body, Mind and Soul are stages of one developing historical event, not three
 themed boxes.
+
+## Provisional Body Arc: From Survival Mesh To Chosen Cooperation
+
+Possible new Body movement, 31 August 2026:
+
+> Body may begin with mesh as survival and end with mesh as chosen cooperation.
+
+This answers a current uncertainty about what Book III needs to show in its first
+movement. Body should not only demonstrate that bodies make anti-convergence
+purity impossible. It may also show that some shared systems become worth choosing
+because they work, because they are locally trusted, and because they let bodies
+flourish without waiting for a national or imperial centre to become competent.
+
+The current Book III opening, **The Shaded Line**, already fits the first half of
+this arc. Tansala's clinic, water wall, cold room, restoration plots, power
+cooperative, drone bell, shaded weapons boundary and regional health mesh form a
+practical civic layer around weak or absent state authority. It is not romantic:
+sterile packs are misused, insulin competes with seed, armed men understand the
+record as leverage, and the category that gets medical help also exposes the
+town. The mesh saves a body, but every connection creates risk.
+
+A possible late-Body echo should show the same principle no longer merely as
+resilience or survival, but as voluntary cooperation. The system works well enough
+that people choose it:
+
+- a cross-border food or seed network routes harvests fairly enough that farmers
+  no longer wait for rescue or charity;
+- a regional nurse / clinic continuity system recognizes patients across local
+  authority lines without converting them into state property;
+- apprenticeship or repair credentials travel through trusted practical networks
+  before national ministries can standardize them;
+- mini-grid, water, cooling and maintenance cooperatives interoperate because the
+  local record has become reliable;
+- diaspora capital, merchant trust and local audit practice create an emergency
+  fund that pays before official relief arrives;
+- a market day, repair convoy, vaccine route or school/care exchange shows
+  ordinary abundance produced by chosen interdependence.
+
+The end of Body should not say "the mesh solves Africa" or "the state no longer
+matters." The stronger claim is smaller and more human:
+
+> Shared systems do not have to mean absorption. They can also mean people building
+> enough trust for bodies to flourish.
+
+This arc connects to
+`planning/FRACTIONAL-POWER-FRAGILITY-OPPORTUNITY-2026-08-31.md`, especially the
+sections on African mesh civilization and opportunity in the same fractured world.
+It should be treated as a candidate arc, not a locked promise.
 
 ## Body Handoffs
 

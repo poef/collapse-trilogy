@@ -19,12 +19,20 @@ them.
 
 ## Overall Movement
 
-**Body:** the world needs coordination to keep people alive.
+**Body:** humanity discovers it has a body. Bodies make pure separation false:
+care, food, heat, medicine, migration, repair and survival require relation. The
+movement may begin with mesh as survival and end with mesh as chosen cooperation.
 
-**Mind:** coordination requires memory, planning and prediction.
+**Mind:** humanity discovers it has a mind. Coordination requires memory, planning
+and prediction; serious planning cannot exclude human behaviour. But exact
+human-inclusive forecasting collapses under self-awareness. A mesh gestalt may
+emerge: plural, idealized, revisable self-models used for planning futures people
+are willing to inhabit, not pretending to predict humanity exactly.
 
-**Soul:** not everything that can be remembered, planned or predicted should
-become available.
+**Soul:** humanity discovers that even chosen self-models can consume too much.
+Not everything that can be remembered, planned, predicted or idealized should
+become available. Pieter's final physical book belongs here as finite,
+theatrical contribution rather than command.
 
 The plot should have recognizable movement, but the functions are distributed
 across stories rather than carried by one protagonist:
@@ -222,4 +230,3 @@ For every proposed chapter/story, ask:
 - What residue travels, if any?
 - Does the story work if the reader ignores the macrostructure?
 - Does it preserve some remainder, or does everything become too useful?
-

@@ -76,6 +76,49 @@ wrong, useful or misused. Some interstitials may point back clearly; others may
 only rhyme with earlier material or prepare a later pressure. Not every residue
 should pay off, and not every interstitial should be traceable to one source.
 
+### Body Interstitial Form - Public Comment Fragments
+
+31 August 2026 refinement:
+
+For **Body**, the default interstitial form should remain public/forum-style
+comment fragments, like the current excerpt after **The Shaded Line**. They should
+feel cut from public threads, local feeds, complaint chains, community boards,
+mutual-aid channels, professional forums or public comment layers.
+
+This is right for Body because the movement is still close to appetite, illness,
+weather, children, work, transport, care, embarrassment, irritation and ordinary
+help. Public comments let the world metabolize bodily pressure without turning it
+into policy explanation. They also keep plurality alive: many voices, many
+regions, many degrees of seriousness, jokes beside grief, practical requests beside
+ideology.
+
+Use the comment fragments to show residue after life has crossed into shared
+attention:
+
+- a category becomes slang;
+- a local phrase travels badly;
+- a bodily inconvenience becomes a public argument;
+- a practical workaround is misnamed as ideology;
+- someone asks a real logistical question inside a theoretical fight;
+- humor survives where official language has become too clean;
+- a person, animal, route, food, song, medicine or small object reveals that the
+  system did not understand the local world.
+
+Tone target:
+
+> embodied public noise, not explanatory archive.
+
+Possible placement rhythm: roughly every 5,000 words, often after one or two
+chapters depending on chapter length. The current instinct that the next Body
+interstitial may sit after chapter 2 is structurally sound because **The Shaded
+Line** plus **The Crossing Window** create enough shared pressure for public echo.
+
+Mind may change format. Once Book III enters Mind, interstitials can become more
+formal, reflexive or institutional: definitions, compliance fragments, model
+summaries, school materials, public self-model excerpts, adversarial annotations
+or mesh-gestalt arguments. Do not decide that switch too early; let Body's public
+comment form establish the living world first.
+
 ## Highest Formal Ambition: Collective Motion
 
 Books I and II have already used leaderless collective movement as a deep formal

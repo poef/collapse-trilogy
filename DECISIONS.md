@@ -2,6 +2,55 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-08-31 — Book III spine is the coming-of-age of convergent humanity
+
+**Status:** CURRENT BOOK III STRUCTURAL SPINE
+
+**Decision:** Promote the Body / Mind / Soul movement into the governing
+developmental spine for Book III. The "young person" coming of age is emergent
+convergent humanity, not one protagonist or a certified higher-order being.
+
+Current spine:
+
+- **Body:** humanity discovers that bodies make pure separation impossible.
+  Relation begins as survival pressure, then can mature into chosen cooperation
+  when shared systems are locally trusted and materially work. Key formulation:
+  **Non-convergence is not freedom. It is one possible way of distributing harm.**
+- **Mind:** humanity accepts that serious planning cannot exclude human behaviour,
+  but also that exact human-inclusive forecasting becomes unstable and morally
+  dangerous once humans see, contest, game or inhabit the forecast. The mature
+  answer is a **mesh gestalt**: plural, idealized, revisable self-models that let
+  humanity plan toward futures it is willing to inhabit rather than pretending to
+  predict itself exactly.
+- **Soul:** once bodies require relation and minds require models, the remaining
+  question is what must stay unavailable, finite, unoptimized, unqueried,
+  locally owned or allowed to end. Soul inhabits the trilogy's old rule of
+  **responsibility without sovereignty** / **responsibility without governance**:
+  causal implication and superior understanding do not grant moral jurisdiction
+  over what another person, system or emergent humanity may become. Pieter's final
+  physical book belongs here as a theatrical, finite contribution to plurality,
+  not as anti-convergence doctrine or proof that art defeats systems.
+
+**Reason:** This resolves a major Book III uncertainty. Book III should not ask
+whether convergence can be stopped as if non-convergence were automatically
+freedom. It should show humanity maturing out of that false dichotomy. Fighting
+convergence as such would let Pieter repeat the same capability-to-authority error
+from the other side: using his fear, guilt and insight to claim moral jurisdiction
+over the future society humanity may choose to build.
+
+**Consequences:** Book III's chapters and interstitials should now be tested
+against the movement arc, not only against topic coverage. Body needs at least one
+late echo where mesh cooperation works by choice, not only under duress. Mind
+needs to progress beyond "forecasting ban fails" toward the mesh gestalt as a
+mature but dangerous planning settlement. Soul becomes the moral centre of the
+trilogy by testing responsibility without sovereignty at civilizational scale:
+what even chosen self-models cannot be allowed to consume, and how implicated
+people can act without claiming the right to rule becoming. Pieter's final act
+should contribute without governing, and should remain a strange, human, partly
+theatrical gesture.
+
+See `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md`.
+
 ### 2026-08-27 — Book I no-Elias route is current canon
 
 **Status:** CURRENT BOOK I STRUCTURAL DECISION
