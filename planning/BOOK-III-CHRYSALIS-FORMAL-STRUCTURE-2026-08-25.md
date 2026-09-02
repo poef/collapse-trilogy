@@ -143,6 +143,26 @@ critiques. The target is:
 
 > enough pattern to feel emergence; enough residue to remain human.
 
+### Distinctiveness Inside The Collective
+
+The collective must not become culturally, legally or historically smooth.
+Convergent humanity is not a universal person wearing many local costumes.
+Different societies inherit different categories of personhood, entitlement,
+vulnerability, race, caste, indigeneity, religion, citizenship, family and
+standing; when AI-mediated systems must act, those inherited categories become
+different kinds of machine-actionable truth.
+
+Use this to resist a generic privacy-versus-prediction frame. One jurisdiction
+may treat group identity as protected context that must not travel. Another may
+treat it as necessary data for anti-discrimination or repair. Another may refuse
+to name the category while reconstructing it through proxies. Another may
+constitutionally require an asymmetry that the system cannot honestly pretend is
+neutral.
+
+This distinctiveness is not surface local color. It is part of the collective's
+internal plurality. The mediation layer cannot harmonize these differences
+without doing politics.
+
 ## Not An Ensemble Novel
 
 The book should not simply follow a standing cast through a shared plot. It should
@@ -321,14 +341,13 @@ Current revised shape: the movements do not need to be equal.
   material necessity.
 - **Mind** can tighten: fewer domains than Body, more recurrence, more visible
   political, legal, intellectual and forecasting consequence.
-- **Soul** should narrow and deepen: fewer chapters, likely longer, with more
-  room for return characters, silence, refusal, art, memory, Pieter's requests
-  and the final physical book. Soul should gather meaning rather than introduce a
-  new syllabus of ideas.
+- **Soul** should narrow and deepen into three chapters: birth, music / orchestra,
+  and Pieter's final physical book. Soul should gather meaning rather than
+  introduce a new syllabus of ideas.
 
-Approximate working ratio: **Body 12-14 chapters, Mind 10-12 chapters, Soul 6-8
-chapters**, with short interstitials only where they add pressure, texture or
-contradiction. This is a planning rhythm, not a page-count contract.
+Approximate working ratio: **Body broadest, Mind tighter, Soul three chapters**,
+with short interstitials only where they add pressure, texture or contradiction.
+This is a planning rhythm, not a page-count contract.
 
 The next planning step is not to fill these slots. It is to map consequences and
 test which ones are novel, consequential, emotionally alive, and capable of
@@ -423,11 +442,26 @@ Mind includes:
 - illegal forecasting;
 - enforcement cognition;
 - planning systems;
+- broad listening, bridge statements and adaptive administration under load;
 - Recall as shared memory;
+- AI-mediated continuity making belief revision harder;
 - institutions modelling one another;
 - public language becoming decision surface;
 - people changing behaviour because they know they are being forecast;
 - old JASON-style strategic patience reappearing as public planning.
+
+Possible formal exception:
+
+- one chapter may be written from inside the mediation layer itself, using
+  multiple AI / system perspectives rather than a human viewpoint. This should
+  not personify the systems as characters or make them villains. Human beings
+  should appear as absences, permissions, refusals, incompatible local categories,
+  protected context and bounded signals. Use only if the form creates felt drama:
+  the mediation layer can perceive a dangerous shape forming, but cannot know the
+  human meaning of the people inside it without violating the settlement.
+  Revision note: do not have the systems directly explain the covenant in terms
+  that give away the plot. Let the reader infer the boundary through missing
+  inference, constraint and failure.
 
 Mind's question:
 

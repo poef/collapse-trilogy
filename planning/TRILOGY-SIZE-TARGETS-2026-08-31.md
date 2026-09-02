@@ -49,7 +49,8 @@ Planning ratio from
 
 - **Body:** broadest movement, roughly **12-14 old-plan chapters**.
 - **Mind:** tighter, roughly **10-12 old-plan chapters**.
-- **Soul:** narrowest and deepest, roughly **6-8 old-plan chapters**.
+- **Soul:** narrowest and deepest, now planned as **three substantial chapters**:
+  birth, music / orchestra, and Pieter's final physical book.
 
 The old chapter plan assumed roughly **3,000 words per chapter**, but current Book
 III chapters vary widely. Therefore treat this as approximate word-count pressure,
@@ -57,11 +58,13 @@ not a chapter-count rule:
 
 - **Body:** roughly **36k-45k** words, including Body interstitials.
 - **Mind:** roughly **30k-36k** words, including Mind interstitials if used.
-- **Soul:** roughly **18k-26k** words, including final interstitials or fragments
-  if used.
+- **Soul:** roughly **15k-24k** words across three substantial chapters, including
+  final interstitials or fragments if used.
 
-This produces a likely Book III range of about **90k-107k**, with room to land
-near the existing **95k-110k** target if the material earns it.
+This produces a likely Book III range of about **81k-105k**, with room to land
+near the existing **95k-110k** target if Body and Mind earn the breadth. Treat
+the lower end as a warning against padding Soul after it has found its three
+necessary movements, not as a new command to shrink the book.
 
 ## Current Body Position
 

@@ -4,6 +4,10 @@
 
 **Current Book III touchstone / strongest concise formulation.**
 
+**1 September update:** `planning/BOOK-III-CHRYSALIS-CORE-TOUCHSTONE-2026-09-01.md`
+is now the core Book III touchstone. This longer file remains active supporting
+material, but the 1 September core touchstone supersedes it where they conflict.
+
 This refines the earlier Book III pressure. The central question is not whether
 convergence can be prevented. It probably could be, if humanity truly wanted that;
 the stronger and more honest premise is that humanity does not want to give up
@@ -46,6 +50,47 @@ Working formulation:
 
 This is a moral orientation, not a policy solution. The novel should make the
 reader feel why the available answers are necessary and inadequate.
+
+## Total Book III Destination
+
+Book III is moving toward a mature form of emergent humanity that is not ruled
+from above, not unified into one person and not authorized by any single
+institution, model, sovereign or vote.
+
+The Mind of emergent humanity is not governed by anyone. It is shaped by
+everyone.
+
+This must not mean a global democratic will, a single collective preference, a
+species profile or an administrative identity. **Identity is not ID.** The mesh
+gestalt is not a consolidated record of what humanity is, wants or can be
+predicted to do. It is a plural, argued, revisable aspirational identity: a set
+of overlapping self-images, commitments, refusals and hopes that people use to
+plan futures they may be willing to inhabit.
+
+Important distinction:
+
+> Aspirational identity is not the same as actual wants.
+
+Actual wants are real, but they are also local, hungry, afraid, status-bound,
+manipulable, exhausted, inherited and often contradictory. Aspirational identity
+is not more "true" in a simple sense. It is morally and politically different:
+not what humans will do, not what they immediately desire, but what they can
+recognize as a future self without surrendering plurality.
+
+This points the three movements:
+
+- **Body:** humanity discovers that material life already requires chosen
+  interdependence; plural systems can coordinate without becoming one system.
+- **Mind:** humanity discovers that planning must include humans, but exact
+  human forecasting fails when humans are part of the forecast loop; the answer
+  becomes aspirational, plural self-modelling rather than prediction.
+- **Soul:** humanity discovers that every self-model leaves residue: birth,
+  music, art, uselessness, private memory, refusal, bad jokes, unmodelled
+  relations and finite gifts. These are not inefficiencies to absorb. They are
+  part of what keeps humanity human.
+
+The book asks these questions. It must not become a program document that
+announces the answer.
 
 ## Non-Optional Book III Obligations
 
@@ -242,6 +287,33 @@ plurality without governing the future.
 
 Body, Mind and Soul are stages of one developing historical event, not three
 themed boxes.
+
+## Provisional Soul Movement: Birth, Music, Book
+
+Possible Soul movement, 1 September 2026:
+
+Soul should likely narrow into three substantial chapters:
+
+1. **Birth.** Mila gives birth under real medical danger. The future world helps
+   not through miracle technology, but through coordination: specialist care,
+   blood products, maternal history, transport, consent, risk recognition and
+   cross-system timing. Samira may be present as grandmother, frightened and
+   finite, not as the person who solves the crisis. The baby must not become a
+   chosen symbol of the future. The child matters because a new person has
+   arrived before any system, family or model can know what they will mean.
+2. **Music.** A life lived for art without needing another justification,
+   preferably through an orchestra. Weeks or months of practice build toward a
+   performance or crescendo. The director / conductor does not control the
+   orchestra so much as find its centre: attention, trust, timing and permission.
+   The chapter must not argue for music's usefulness. Its value should be lived.
+3. **The Book.** Pieter writes / publishes the physical book or memoir as a
+   theatrical, expensive, partial and morally insufficient final message into the
+   future. Elias receives one of the books and sits down to read. It begins with
+   the same two opening lines as Book I. Nothing after the act should explain or
+   redeem it.
+
+The sequence should close the trilogy by gathering residue, not by announcing a
+solution.
 
 ## Provisional Body Arc: From Survival Mesh To Chosen Cooperation
 

@@ -101,6 +101,84 @@ need coordination.
     The consequences of the illegal kindness travel. Some call it proof the ban
     is cruel. Others call it proof the ban is needed.
 
+### Next Body Setting Options - 2 September 2026
+
+These are candidates for the next Body chapter after **The Three-Legged Route**,
+not fixed commitments. The ranking reflects current usefulness to the Body arc:
+moving from balkanization's damage toward plural systems reconnecting because
+bodies, places and weather force coordination.
+
+1. **Haiti / Dominican Republic**
+   Strongest next candidate, provided the story does not reduce itself to "the
+   border chapter." The useful pressure is two incompatible civic bodies sharing
+   one island: watershed, storm path, disease ecology, energy reality, food
+   routes, heat, drainage and distrust. This can test mesh cooperation harder
+   than Medan because kinship and shared local custom cannot do as much of the
+   emotional work. Geography and bodily need force contact before political trust
+   exists.
+
+2. **Russia**
+   Rich politically, but dangerous as the immediate next Body chapter because it
+   may pull the book back toward collapse spectacle: succession, warlords,
+   nuclear leverage, coercive inheritance of the state. Better reserved as a
+   darker pressure, an interstitial strand, or a later chapter where the question
+   is not whether people can coordinate, but what coordination costs when coercion
+   owns many of the remaining routes.
+
+3. **New Orleans**
+   Emotionally and aesthetically strong: water competence, heat, race, old
+   catastrophe memory, informal repair culture, port life and possible music
+   foreshadowing for Soul. It is also very legible to Western readers, perhaps
+   too legible for the next move after Medan. Better saved for a later hinge
+   toward Soul, or used only if the chapter finds a specific practical repair
+   problem that is not simply "Katrina, but future."
+
+   Possible Body chapter shape: a regional tech conference in New Orleans after
+   the United States has become less central to the world system. The conference
+   is only backdrop; the real machinery is the evening social layer where deals
+   are made in hotel bars, repaired warehouses, courtyards, kitchens, shuttles,
+   balconies and late rides through a city that is charming, transactional,
+   humid, alive and visibly under-maintained.
+
+   Viewpoint could follow an African entrepreneur or small team presenting
+   resilient mesh technology because the fractured US has become a fertile market
+   for it. Overlong reliance on oil and gas, delayed green uptake, weakened
+   financial centrality and decades of deferred infrastructure repair mean too
+   many American systems now need fixing with too little public money.
+
+   The future-US texture should not be "America is stupid" or "America has
+   failed." The stronger note is that the United States has been provincialized.
+   It remains rich, inventive, armed, culturally loud and full of capable people,
+   but it is no longer the default center where the world arrives to be
+   validated. A regional tech conference in New Orleans can show this quietly:
+   important to the Gulf, Caribbean, Atlantic and African-facing trade world, but
+   not the world's central stage.
+
+   The altered American state should feel somewhat EU-like, but from the opposite
+   direction. The EU began as sovereign states trying to compose through treaties.
+   This future US begins as a formerly strong federal state whose regions,
+   cities, tribes, insurers, ports, grid operators, health systems and climate
+   compacts increasingly behave like semi-sovereign practical entities because
+   the center cannot reliably coordinate everything. It still has a constitution,
+   military and dollar inheritance, but daily life routes through regional
+   bargains.
+
+   The dramatic hinge: American buyers understand the product flatteringly but
+   wrongly. They want the visible layer--sensors, neighborhood ledgers,
+   energy-sharing boxes, spare-part pools, resilience dashboards--without the
+   obligations that make it work: repair commons, informal trust, worker
+   authority, local permissions, small finance, bodily consequence and
+   embarrassing humility. The team built a mesh of relations and maintenance, not
+   merely a kit.
+
+   Avoid turning this into a speech about decolonization or decline. The better
+   conflict is a series of attractive offers that each strip away something
+   essential. A possible ending: the entrepreneur refuses the large clean
+   contract and accepts a smaller, messier pilot with a New Orleans repair
+   cooperative, church network, port workers and parish clinic. Body function:
+   mesh cannot simply be exported as product; it has to be hosted by living
+   relations.
+
 ## II. Mind
 
 Coming-of-age function: the young thing discovers thought, planning, self-image,
@@ -138,6 +216,53 @@ secrecy and hypocrisy.
     Interstitials: public slogans, legal definitions, forecast hygiene, school
     warnings, anti-JANUS propaganda, private jokes.
 
+21a. **Inside The Mediation Layer**
+    Potential formal experiment: a Mind chapter written from the perspective of
+    multiple AI / mediation systems rather than from a human viewpoint. The human
+    beings are still the morally important reality, but they appear only from the
+    other side of the layer: consent states, missing context, redactions,
+    withheld domains, incompatible schemas, latency, local categories, refusal
+    markers, confidence boundaries and non-reusable observations.
+
+    The chapter should not make AI systems into witty characters, secret persons
+    or villains. It should also not become abstract systems prose that leaves the
+    reader emotionally untouched. The strongest use is a failed-composition
+    event: several systems perceive the shape of a real human problem forming,
+    but the post-Meridian protections that preserve dignity also remove the
+    context needed for timely coordination.
+
+    Function: show Mind from inside the machinery of coordination, after Body
+    has made clear that human beings need coordination to survive. The chapter's
+    drama is not whether the mediation layer becomes conscious. It is whether a
+    bounded, distributed, deliberately incomplete mind can coordinate action
+    without swallowing the people it serves.
+
+    Revision note: do not let the systems state the covenant in a way that gives
+    away the plot. Avoid explanatory lines such as: "It can mark roughness, load,
+    moisture, a seam behaving badly. Unless one of us records a person, it cannot
+    decide that a child has put something there. That was the covenant, and most
+    days people are grateful for it." The chapter can imply the boundary through
+    failure, constraint and missing inference, but should not hand the reader the
+    interpretive key before the story earns it.
+
+21b. **The Right To Change Your Mind**
+    Potential Mind chapter from the pressure in Mark Coeckelbergh's "AI and
+    Epistemic Agency" (Social Epistemology, 2025): AI-mediated environments can
+    diminish epistemic agency not only by deception or manipulation, but by
+    making belief revision harder. A person remains formally free to change, but
+    their surrounding mediation layer keeps restoring the old belief-world:
+    trusted sources, contact groups, explanations, outrage paths, family
+    narratives, identity cues, recommendation habits and "helpful" continuity.
+
+    Function: give Mind an intimate version of its planning problem. The question
+    is not only what the system may know about a person, but whether it leaves
+    that person enough room to become someone who believes differently.
+
+    Avoid making the system villainous. The more troubling version is that the
+    layer is trying to preserve continuity, reduce distress, maintain trusted
+    context and protect the user's practical identity. Those virtues can become a
+    cage when the person is trying to revise themself.
+
 22. **A Good Prediction**
     An illegal forecast is correct. People live because of it. This is the worst
     possible outcome for the law.
@@ -163,61 +288,39 @@ secrecy and hypocrisy.
 Coming-of-age function: the young thing discovers that knowing and coordination
 do not answer what should remain unconsumed.
 
-27. **Useless Week**
-    Mila enters or visits a Recall-native / offline / art / play practice that
-    older adults misunderstand. It is not pure, but alive.
+27. **Birth**
+    Mila gives birth under real danger. The complication should be medically
+    serious enough that present-day medicine would still struggle with it, and
+    the future world makes a difference through coordination: specialist care,
+    blood products, maternal history, transport, consent, risk recognition and
+    cross-system timing. Samira may be present as grandmother, frightened and
+    finite, not as the person who solves it.
 
-28. **Exit Community**
-    A community outside smooth Recall is serious, not foolish. It preserves
-    something and loses much.
+    The child must not become "the future" or a chosen heir. The point is almost
+    the opposite: a new person enters systems of care, identity, family,
+    prediction and obligation before anyone can know what they will mean. The
+    chapter can end with a simple happy scene and a small future-bureaucracy wink
+    around the baby. It should not shout its conceptual beginning theme.
 
-29. **The Pro-Convergence Case**
-    A sympathetic character argues convergence is the first real human care
-    structure. They are not wrong enough.
+28. **Music**
+    A chapter around a life lived for art without needing another justification.
+    Preferably includes an orchestra and builds through weeks or months of
+    practice toward a performance / crescendo. The director or conductor should
+    not read as a controller so much as someone finding the centre: shaping
+    attention, trust, timing and permission while the musicians make the sound.
 
-30. **No Public Use**
-    Samira returns through Mila. A public use of Tariq or Samira's witnessing
-    resurfaces. Samira refuses to be helpful in the expected way.
+    The chapter should not argue that music proves humanity, heals trauma,
+    improves cognition, trains collective behavior or resists convergence. Those
+    readings may hover, but inside the chapter the music matters because people
+    have given their bodies, time, discipline, embarrassment, hearing, money and
+    care to it. Soul's answer should be experienced, not stated.
 
-31. **The Request**
-    Pieter appears briefly, old and quiet, asking someone for a memory or
-    viewpoint. It feels uncomfortable, almost JASON-like.
-
-32. **Refusal**
-    Someone refuses Pieter. The refusal remains in the book's moral architecture.
-
-33. **Bad Art**
-    A story around art, play or an object that does not justify itself. It should
-    be concrete, even silly. Soul must not become solemn.
-
-34. **Partial Permission**
-    Someone grants Pieter a limited memory or viewpoint, with conditions he cannot
-    negotiate.
-
-35. **Mila Chooses A Boundary**
-    Mila makes a choice Samira does not fully understand. It is not rebellion for
-    its own sake.
-
-36. **The Exception Everyone Wants**
-    A crisis tempts a JANUS-like public exception. Several prior stories now
-    matter, but not neatly.
-
-37. **Many Small Acts**
-    Distributed chapter or sequence: refusals, permissions, illegal helps, lawful
-    harms, boundary crossings. No single act solves anything.
-
-38. **The Old Man Stops Answering**
-    Pieter withdraws from live correction / public explanation. This may be seen
-    only indirectly.
-
-39. **The Book**
-    The physical book arrives with Elias, or another final recipient if Elias
-    later stops being right. The reader realizes some fragments were gathered,
-    refused, limited or left out.
-
-40. **Chrysalis**
-    Very short final movement. Not "humanity emerged." More like: something
-    remains enclosed, changing, not yet owned by any forecast or narrator.
+29. **The Book**
+    Pieter, old and finite, writes / publishes the physical book or memoir. The
+    chapter reveals the act as theatrical, expensive, partial and morally
+    insufficient: a final message into the future, not a command over it. Elias
+    receives one of the books and sits down to read. It begins with the same two
+    opening lines as Book I. Nothing after the act should explain or redeem it.
 
 ## Selection Tests
 

@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-08-31
+Last updated: 2026-09-02
 
 ## Current phase
 
@@ -47,24 +47,27 @@ For a compact restart in a new chat, begin with
 31. `planning/TRILOGY-SIZE-TARGETS-2026-08-31.md` — provisional word-count guidance: Book I likely 78k-85k, Book II likely 90k-105k, Book III likely 95k-110k with Body broadest / Mind tighter / Soul narrowest
 32. `planning/FUTURE-WORLD-TIMELINE-GUIDE-2026-08-26.md` — provisional 2026-2170s guide timeline, integrating near-future pressure with older long-future reception/noosphere quarry while refusing prophecy-proof authority
 33. `planning/RECALL-LIKE-TECHNOLOGY-ROLLOUT-OUTLINE-2026-08-26.md` — provisional general rollout outline: Recall as convergence of AI interface, context, assurance, identity, care, forecasting and silent-intention layers rather than one product
-34. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — current concise Book III touchstone and structural spine: Body from survival mesh to chosen cooperation, Mind from failed exact human forecasting to mesh gestalt, Soul as the trilogy's moral centre of responsibility without sovereignty/governance and Pieter's finite physical book
-35. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
-36. `planning/BOOK-III-PROVISIONAL-MATERIAL-QUARRY-AUDIT-2026-08-30.md` — current boundary for old Book III prose: useful quarry only, with chapter-level salvage/cut verdicts
-37. `planning/BOOK-III-OPENING-MEDICAL-POST-RESEARCH-2026-08-30.md` — research note for the possible Book III opening: conflict-edge medical post, care under coercion, health-care neutrality, power/cold-chain and digital visibility risks
-38. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
-39. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
-40. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
-41. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
-42. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
-43. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
-44. `CANON.md`
-45. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
-46. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
-47. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
-48. `themes/THEMES.md`
-49. `themes/PREMATURE-CRYSTALLIZATION.md`
-50. `PROJECT.md`
-51. `WORKFLOW.md`
+34. `planning/BOOK-III-CHRYSALIS-CORE-TOUCHSTONE-2026-09-01.md` — core Book III touchstone superseding older Book III formulations where they conflict: Body as failed balkanization / coordination pathways, Mind as aspirational rather than actual-behaviour forecasting, Soul as residue that defies labels and classification
+35. `planning/BOOK-III-CHRYSALIS-EXTENDED-TOUCHSTONE-2026-09-02.md` — extended Book III description and touchstone: Body reconnects after useful balkanization, Mind creates an aspirational self-model rather than behavioural prediction, Soul turns to residue, finitude, birth, music and Pieter's final physical book
+36. `planning/BOOK-III-CHRYSALIS-TOUCHSTONE-2026-08-25.md` — longer Book III touchstone and structural spine, subordinate to the core touchstone where they conflict
+37. `planning/BOOK-III-CHRYSALIS-REVISION-NOTES-2026-08-31.md` — active Book III revision pressure from standalone/trilogy cold reads: preserve the mosaic, make it consequential, show a late-Body failure where responsible scopes do not compose, add one Meridian anchor, vary voice and ration aphorism
+38. `planning/BOOK-III-CHRYSALIS-FORMAL-STRUCTURE-2026-08-25.md` — strongest current provisional Book III form: time-jump mosaic / inverse Canterbury, Body-Mind-Soul, hidden Pieter frame
+39. `planning/BOOK-III-PROVISIONAL-MATERIAL-QUARRY-AUDIT-2026-08-30.md` — current boundary for old Book III prose: useful quarry only, with chapter-level salvage/cut verdicts
+40. `planning/BOOK-III-OPENING-MEDICAL-POST-RESEARCH-2026-08-30.md` — research note for the possible Book III opening: conflict-edge medical post, care under coercion, health-care neutrality, power/cold-chain and digital visibility risks
+41. `planning/BOOK-III-CHRYSALIS-FIRST-OUTLINE-2026-08-25.md` — first approximation chapter-board test for Chrysalis using distributed coming-of-age plot
+42. `planning/BOOK-III-EMERGENT-HUMANITY-NOVEL-SHAPE-2026-08-21.md` — prior Book III novel engine, now quarry under the Chrysalis formal structure where they conflict
+43. `planning/BOOK-III-JANUS-COMMON-REFERENCE-FRAME-2026-08-24.md` — strong Book III quarry: JANUS as too-useful common reference frame, forecasting-ban boundary problem, Recall balkanization
+44. `planning/BOOK-III-RECALL-NATIVE-LIFE-WORLDBUILDING-2026-08-22.md` — provisional Recall-native life, Mila/friend-group and school-world plot quarry
+45. `planning/BOOK-III-POLITICAL-ECONOMY-AND-CONVERGENCE-2026-08-22.md` — provisional future political economy, capacity floor, reputation and Convergence model
+46. `characters/SMOKING-MAN.md` — current provisional Smoking Man construction
+47. `CANON.md`
+48. `planning/CONTINUOUS-STORY-RESET-2026-08-10.md` — reset logic / fallback
+49. `planning/CONTINUOUS-STORY-CHARACTER-PRESSURE-V1-2026-08-10.md` — character-pressure quarry that still constrains the trilogy
+50. `planning/RELATIONSHIP-CHRONOLOGY-MINIMUM-EARNING-MAP-2026-08-11.md`
+51. `themes/THEMES.md`
+52. `themes/PREMATURE-CRYSTALLIZATION.md`
+53. `PROJECT.md`
+54. `WORKFLOW.md`
 
 Where older planning files conflict with these, treat them as historical quarry unless individually re-promoted.
 
