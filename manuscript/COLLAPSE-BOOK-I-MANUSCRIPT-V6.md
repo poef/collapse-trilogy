@@ -7776,21 +7776,23 @@ The first term sheet put both headings under **PRODUCTS**.
 
 **PERSONAL FEEDBACK PLATFORM.**
 
-Leila crossed out *legacy* and *platform* before she took off her coat.
+Leila crossed out *legacy* and *platform*, then wrote three things in the
+margin before she took off her coat:
+
+**HENK HOME UNIT.**
+
+**SASKIA REVIEW.**
+
+**HOSPITAL GRANT REPORT.**
 
 “Those weren’t mine,” I said.
 
 “They were in the document you sent.”
 
-“The investor’s people edited it. I checked the numbers and the clauses about control. I didn’t—”
+“The investor’s people edited it. I checked the numbers and the clauses about
+control.”
 
-“Read the headings?”
-
-“I read the document.”
-
-She waited.
-
-“Most of it.”
+“Then start with Tuesday,” she said. “Which version of Tuesday survives this?”
 
 The meeting room stood across the corridor from the laboratory. Paper covered the glass wall after a participant complained that people waiting for coffee could watch calibrations without knowing what they were seeing. It stopped short of the floor because nobody had moved the cabinet when they put it up.
 
@@ -7845,11 +7847,16 @@ Under **FEEDBACK**:
 - return uncertainty to user;
 - timing before interpretation.
 
-“What happens first?” she asked.
+Leila tapped the three names in the margin.
+
+“Noor is redesigning Henk’s calibration because his home unit failed. Saskia’s
+review is due. The hospital wants a new grant report because its agent has
+merged three outcomes that are not the same.”
 
 “We keep the current work running and start the second programme.”
 
-“With whom? Noor is redesigning Henk’s calibration because his home unit failed. Saskia’s review is due. The hospital wants a new grant report because its agent has merged three outcomes that are not the same. You can’t write *hire* in the margin and pretend the new people arrive already knowing what the old ones know.”
+“With whom? You can’t write *hire* in the margin and pretend the new people
+arrive already knowing what the old ones know.”
 
 “We hire around the existing team.”
 
@@ -7871,7 +7878,7 @@ He explained that operational restrictions in a term sheet could make ordinary m
 
 “That will require a definition,” he said.
 
-“Most useful things do.”
+“Then define the protected work before you define who can be borrowed from it.”
 
 The data clause mattered more.
 
@@ -10079,13 +10086,40 @@ The chair said responses should come from the applicant group.
 
 “She is the applicant group.”
 
-Iris approached the side microphone. She described the product meeting, the salary review and the awkward fact that asking Pieter to wear the device was easier than asking him to behave differently without it.
+Iris approached the side microphone.
 
-She did not make the company look safe.
+“In May I asked him to wear it during my salary review,” she said. “I had three
+points I wanted heard before the meeting became polite. Field support hours.
+Manual calibration. My pay, obviously.”
 
-The infrastructure reviewer interrupted. “Is this an argument against deployment?”
+A panel member looked up at *obviously*.
 
-Iris hesitated. “No. It is an argument against pretending the effect belongs only to the wearer. When he listens better, the rest of us change how we speak to him. When he takes it off, we notice what we lost. That does not mean he owes us a medical device on his face. It means the company has not decided what anybody owes anybody.”
+Iris noticed and lost half a second.
+
+“He heard the first two earlier than he usually would have,” she said. “Maybe the
+third. I don’t know. The review went better. That is not the whole answer.”
+
+The infrastructure reviewer interrupted. “So the device improved managerial
+responsiveness.”
+
+Iris looked at me.
+
+I had done that to her. Not the question. The need to answer it without making
+the company safer than it was.
+
+“It improved that meeting,” she said.
+
+The reviewer began to mark something.
+
+“But afterward,” Iris said, “people asked whether he would wear it before other
+difficult meetings. We asked. Not he asked. That matters, I think.”
+
+“Is this an argument against deployment?”
+
+“No.” She gripped the side of the microphone stand. “Or not only. It is an
+argument against counting only the person wearing it. The rest of us learn the
+instrument too. We start arranging ourselves around the version of him that hears
+sooner.”
 
 The reviewer began another question.
 
@@ -10095,7 +10129,7 @@ Too quickly.
 
 The chair looked at the clock again.
 
-Iris did finish.
+Iris stopped.
 
 The hearing had reached the point where an ordinary proposal began moving toward refusal. We had no simple path to scale. The applicant had introduced labour rights into a healthcare programme. The panel was behind schedule.
 
@@ -10191,21 +10225,39 @@ The music divided into a low split.
 
 “After you changed the company.”
 
+The line landed, then became work.
+
+“Who writes the governance proposal?” she asked.
+
+“We do.”
+
+“No. You and I do not write the first version and ask participants to improve our
+generosity. Bilal gets the first call. Iris gets to decide whether her testimony
+is in it. Noor reviews the calibration commitments before anybody promises her
+hours to Europe.”
+
+“All right.”
+
+“Which work stops?”
+
+I had an answer ready and disliked it.
+
+“We postpone the unsupervised field expansion.”
+
+“Say it without making it temporary.”
+
+“We stop the unsupervised field expansion.”
+
+“Good.”
+
 People passed carrying hearing folders and coffee. Above them, the perfume bottle appeared for its two contracted minutes.
 
 I removed the glasses.
 
 “I’m sorry.”
 
-Leila sat on the edge of an empty display platform. “About doing it, or about the fact I noticed?”
-
-“Using the moment.”
-
-“Not the proposal.”
-
-“No.”
-
-“I know. That is why the apology is not finished.”
+Leila sat on the edge of an empty display platform. “Put that in the board
+minutes before you apologize to me.”
 
 I sat beside her.
 
