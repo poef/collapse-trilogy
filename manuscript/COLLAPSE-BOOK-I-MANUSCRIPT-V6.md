@@ -37,12 +37,17 @@ Naming decisions:
 - StudentNet: the student association governing the student side of CampusNet.
 -->
 
-# The confession
+<div class="page-break"></div>
 
-This is the third time I’ve seen the world end.
-This time, it was because of me.
+<div class="confession-page">
 
----
+<p><em>This is the third time I’ve seen the world end.</em></p>
+
+<p><em>This time, it was because of me.</em></p>
+
+</div>
+
+<div class="page-break"></div>
 
 # There was no back — 9 November 1989
 
@@ -306,7 +311,6 @@ I felt the movement pass through the people around me, no longer strong enough t
 
 Then it released them again.
 
----
 
 # Almost there is not there
 
@@ -396,7 +400,7 @@ After she hung up, I remained in the booth until the tone stopped.
 
 Then the fear arrived. Not much. Enough to make the coins difficult to pick up from the return tray, though the machine had not returned any.
 
----
+<div class="page-break"></div>
 
 Two years later I met Koen because he was on a roof.
 
@@ -702,7 +706,6 @@ I drank the coffee.
 
 Outside, the new cable disappeared over the edge of our roof.
 
----
 
 # One important ingredient
 
@@ -1012,7 +1015,6 @@ On the way back to my room, I carried the container in both hands because the li
 
 Warm onion smell escaped into the cold stairwell.
 
----
 
 # The crypt is still broken — 1991
 
@@ -1052,7 +1054,7 @@ She ignored him and showed me where north failed to reverse south.
 
 “Show me.”
 
-I sat at the terminal in Koen’s room. My character carried a lantern, two stale rolls, a brass key and *Eva’s numbered copper coin (4)*.
+I sat at the terminal in Koen’s room. My character carried a lantern, two stale rolls, a brass key and *numbered copper coin (4)*.
 
 Most rooms lied in several ways but offered pressure toward the centre. Floors sloped. Water ran. Air moved. Sounds came through walls. I followed what remained consistent across the contradictions.
 
@@ -1107,7 +1109,6 @@ The world was imaginary.
 
 Its boundaries were unusually clear.
 
----
 
 # The information stopped — Canterbury, 1992
 
@@ -1151,7 +1152,6 @@ Outside, he complained that the cassette contained too much music and not enough
 
 I agreed with him.
 
----
 
 # Not an access problem
 
@@ -1402,7 +1402,7 @@ It jammed halfway.
 
 Koen opened the lid, pulled out the strips and tore the rest by hand.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Not long afterward, unauthorized access acquired a clearer legal meaning.
 
@@ -1434,7 +1434,6 @@ He poured water into two mugs and handed me one.
 
 “Do you still have my blue screwdriver?”
 
----
 
 # Two rectangles and a line
 
@@ -1669,7 +1668,7 @@ For once, the line did not look like an obstacle.
 
 It looked like the solution.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first time the university called StudentNet because one student appeared to be disabling Internet access for almost everyone, we assumed the student was doing something impressive.
 
@@ -1813,7 +1812,6 @@ She looked back toward the room.
 
 StudentNet lasted.
 
----
 
 # Including zero
 
@@ -1873,7 +1871,7 @@ Marit remained dissatisfied but allowed the software to live.
 
 That was approximately how governance worked.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first message mentioning Janus arrived from Sweden.
 
@@ -1963,7 +1961,7 @@ We stopped.
 
 At least I thought we did.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Marit was waiting when I arrived at her room.
 
@@ -2109,7 +2107,7 @@ I did.
 
 It did not improve the sentence.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 For several weeks I tried to work out who had adopted it first.
 
@@ -2159,7 +2157,7 @@ They asked which cell I belonged to.
 
 I disconnected.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The Internet kept getting larger.
 
@@ -2297,7 +2295,6 @@ I looked at the message.
 
 That was the first time Janus stopped feeling like a joke.
 
----
 
 # The first thing we built was a queue
 
@@ -2892,7 +2889,7 @@ She wrote a telephone number on the back of an outdated site map and handed it t
 
 I folded the map along an existing crease and put it in my pocket.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 By Monday morning, HIP looked less like a failed festival than a successful evacuation.
 
@@ -3054,7 +3051,7 @@ I walked toward the road with my backpack, the empty bucket and Renske’s folde
 
 The road had seemed narrow when thousands of people arrived. With the traffic gone, it looked unnecessarily wide.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The shuttle to Almere carried nine volunteers, fourteen pieces of luggage, three desktop computers, one rolled banner and the red boot.
 
@@ -3323,7 +3320,7 @@ I did not know which part of my message she was answering.
 
 Before going home, I changed the title three times and reloaded the page. The image stayed where it was.
 
----
+<div class="page-break"></div>
 
 I created my first company because a form had been missing for four months.
 
@@ -3943,7 +3940,7 @@ The refrigerator started in the kitchen.
 
 She pushed one of the containers toward me. “Eat before it gets colder.”
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 At eleven fifty-eight, every clock in the room showed a different time.
 
@@ -4536,7 +4533,7 @@ One of them asked Bram to postpone our invoice until after a funding round sched
 
 He put the request beside my account statement and went to make coffee.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 
@@ -5788,7 +5785,7 @@ When I finished, she pointed to the balcony door.
 
 The next morning I invested.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 That summer the apartment held heat after the street had cooled.
 
@@ -5840,7 +5837,7 @@ The balcony handle tapped against the frame.
 
 Neither of us got up.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first deployment contained twelve shops.
 
@@ -6110,7 +6107,7 @@ Renske went to Spain with a colleague from the municipal network coalition. She 
 
 I enlarged the roof.
 
----
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The settlement came in 2010. Vitrine paid part of Framewerk’s outstanding invoices. Framewerk released its claims concerning the rollout. The investors retained the remaining installations and the right to use a frozen version of the software. Neither side admitted responsibility.
 
@@ -7076,6 +7073,8 @@ I disliked the word.
 
 “That neither of us is satisfied.”
 
+<p class="scene-break">&#42; &#42; &#42;</p>
+
 A year later, a researcher normalized every incident into the same event schema. The twenty-three actions aligned more cleanly. The model found three similar cases in energy networks and one in public transport.
 
 Nadia restored the original records beside the normalized ones.
@@ -7086,6 +7085,8 @@ The North Sea table became smaller.
 
 The normalized version and the incident notes remained beside one another. They disagreed in four columns.
 
+
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 By 2023, the institute had accumulated enough failed forecasts to become useful.
 
@@ -12983,6 +12984,8 @@ The station report classified his presence as maintenance activity undertaken af
 The report offered to reconstruct the most likely sequence.
 
 Samira refused.
+
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Three days later, Leila asked me to examine the incident state.
 

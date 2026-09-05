@@ -2977,6 +2977,32 @@ At the bottom, under tax and loyalty credit, there was a small grey line.
 Her sister picked up the cup and put it in front of Moth as if moving evidence out
 of the road.
 
+"It asked me whether I wanted this contact marked family support."
+
+Moth looked at her.
+
+"My own surface," her sister said. "Not yours. Mine."
+
+"You can refuse."
+
+"I know what buttons do."
+
+Moth said nothing.
+
+"I came for coffee," her sister said. "I can do coffee. I can even do sister, if
+you behave unusually well. I am not joining your review by sitting at the wrong
+table."
+
+"I did not ask you to."
+
+"You were going to."
+
+"No."
+
+"Then I am early and convenient."
+
+Moth wanted to object to both words.
+
 "Who did you upset?"
 
 "That is not the question."
@@ -3125,6 +3151,22 @@ Her sister said, "Can you fight it?"
 "That is not the same question."
 
 "I know. I asked both."
+
+She pushed Moth's cup back into the ring it had left on the table.
+
+"I can sit here until the coffee is finished," she said. "After that I have a
+life in which people are allowed to meet me without your warning label entering
+first."
+
+"It should not follow you."
+
+"There. That word."
+
+Moth looked at the grey line on the receipt.
+
+"Should."
+
+"Yes."
 
 Moth closed the archive.
 
