@@ -213,9 +213,10 @@ A message arrived from Pieter at 09:42.
 Not a call. Not a visit request. Text, because he had known better than to make her
 refuse his face.
 
-**There is an unstable state in the Amsterdam record at 14:07. I do not understand
-it yet. I am not asking you to answer today. I am asking permission to preserve
-that state before the correction chain makes it ordinary.**
+**There is an unstable pre-review state in the Amsterdam record at 14:07. I do
+not understand it yet. I am not asking you to answer today. I am asking permission
+to preserve that state before the correction chain makes it ordinary, for any
+later review you permit.**
 
 Samira looked at the message until the house dimmed the panels.
 
@@ -879,9 +880,9 @@ Pieter's reply arrived at 11:31.
 Then:
 
 **There is a version of the Amsterdam record from before the review began. It
-includes the message he sent at 14:07 and the system state around it. At 17:00,
-that version will be folded into the reviewed record. Nothing will be deleted. That
-is not the problem.**
+includes the message he sent at 14:07 and the early escalation state around it. At
+17:00, that version will be folded into the reviewed record. Nothing will be
+deleted. That is not the problem.**
 
 Samira read it twice.
 
@@ -965,7 +966,7 @@ region.**
 **Message retained. Escalation unchanged. Routing unchanged.**
 
 **14:07:31**  
-**Decision closed.**
+**Escalation threshold closed.**
 
 Samira read the lines until they became only times.
 
@@ -979,6 +980,9 @@ Pieter wrote:
 already being linked to later findings. Soon it will look as if the system knew
 then what reviewers know now.**
 
+**The policy package was already present. 14:07:14 is where it touched this
+message.**
+
 A pause.
 
 **It is not becoming false. It is becoming correct.**
@@ -990,6 +994,10 @@ Samira did not ask what it meant. She had enough meanings.
 Someone, or something, had decided that a message like Tariq's should not move
 people. The message had not been deleted. It had not been disbelieved. It had
 remained present and unresolved and non-causal.
+
+Not the door. Not yet. The door closed later, after Samira's claim entered other
+rooms and failed to become enough. This was earlier: the moment his message became
+something preserved rather than something that could still change the route.
 
 And she was in it.
 
@@ -2329,7 +2337,7 @@ At 14:07:04, contact was pending.
 
 At 14:07:14, the threshold changed.
 
-At 14:07:31, the decision closed.
+At 14:07:31, the escalation threshold closed.
 
 None of this was new.
 
@@ -3200,9 +3208,9 @@ She wrote nothing.
 
 Across the city, Samira's house offered help.
 
-It did so gently, after Noor had left the room to answer a message from their
-mother and had come back with a face that said the message had contained care in a
-form no one could use yet.
+It did so gently, after Noor had left the room to answer a message from Leila and
+had come back with a face that said the message had contained care in a form no
+one could use yet.
 
 The advisory waited beside the closed timer.
 
@@ -5344,13 +5352,13 @@ should.
 
 He looked at Samira.
 
-"Your brother was made reachable."
+"You were counted as reachable."
 
 The room tightened.
 
 Moth did not move.
 
-Samira said, "Do not use his name."
+Samira said, "Do not use him."
 
 "I won't."
 
@@ -6879,8 +6887,8 @@ Pieter read slowly. He asked Moth for the exact order in which public questions 
 appeared. He asked Samira which wording the panel had suggested and which wording
 she had refused. He asked Maud whether the consultation room had displayed themes
 before or after identifying family-status participation. Maud told him he could
-have said thank you for the pears first. He said thank you for the pears. She told
-him it was too late. He accepted this.
+have said thank you for dinner first. He said thank you for dinner. She told him
+it was too late. He accepted this.
 
 He did not ask what Dries had said in Rotterdam.
 
@@ -7717,7 +7725,7 @@ Samira said, "No one called me."
 
 The room had no place to put that sentence except the one she had made for it.
 
-"My brother sent an appeal," she said. "Your record says I was reasonably
+"My brother sent me a message," she said. "Your record says I was reasonably
 reachable. No one called me. You used the fact that I existed as if it were an
 answer."
 
@@ -9745,13 +9753,21 @@ Ruben closed his eyes.
 
 "Poor Marc."
 
+Ruben opened his eyes again.
+
+"Leave him smaller than that," he said.
+
+Anouk waited.
+
+"Explanation is too large a word for Marc. He was useful, frightened, vain in
+harmless places, kind in stupid ones. He answered phones he should have let ring.
+That is not an answer."
+
 "That sounds like affection."
 
 "It is. That is allowed to survive accuracy."
 
 "Is he the answer?"
-
-Ruben opened his eyes again.
 
 "No."
 
@@ -14063,7 +14079,7 @@ She had learned that stillness frightened Mila more than anger.
 
 Mila looked at the bottle. "The Tariq Test."
 
-Noor said a word their mother would have pretended not to know.
+Noor said a word Leila would have pretended not to know.
 
 Samira felt the phrase arrive and fail to find a place in her body. It was too
 small. Too useful. Too ugly for how harmless it sounded.
