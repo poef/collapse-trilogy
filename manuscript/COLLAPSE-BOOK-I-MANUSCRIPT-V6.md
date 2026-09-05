@@ -1520,23 +1520,25 @@ I looked at the two rectangles.
 
 It was an unusually clean division.
 
-Marit saw me looking.
+Marit looked at the line between them.
 
-“No.”
-
-“I haven’t said anything.”
-
-“You are about to.”
-
-“I was going to say the boundary makes sense.”
-
-“That is worse.”
+“Who gets called?”
 
 The man from the university looked between us.
 
-“Is there a problem?”
+“Called when?”
 
-“Yes,” Marit said. “This is not what our association does.”
+“When the thing from a student room is breaking things for everybody else.”
+
+“The responsible contact.”
+
+“At two in the morning?”
+
+He hesitated.
+
+“If necessary.”
+
+“Then this is not what our association does,” Marit said.
 
 He glanced at his papers.
 
@@ -1564,9 +1566,10 @@ The man picked up the marker again.
 
 “That is why we are asking whether the association would be willing to expand its role.”
 
-Marit looked at me.
+Marit opened the folder she had brought for the association accounts.
 
-I understood the look.
+“The people in here elected us to keep Crosslink working,” she said. “Not to
+answer for every room with CampusNet.”
 
 Two years earlier I would have started finding ways to make the wording fit.
 
@@ -1634,7 +1637,7 @@ Marit gave me a look.
 
 Eva leaned forward.
 
-“The existing association has obligations to its members already. If it accepts this, those obligations change. People joined it to run Crosslink, not to adjudicate Internet access for everybody else.”
+“The difference is consent,” she said.
 
 The network man nodded slowly.
 
@@ -4250,7 +4253,10 @@ We were eating chips in the loading area. Ivo did not sound offended. He sounded
 
 “I know.”
 
-“No. You know now. Before I said it, you had a pattern you liked.”
+“Then know the rest. If you say *quiet racks* outside this room, someone will
+attach names I did not give you. Some of those machines are backups, some are
+waiting for customers, some belong to people with lawyers. I still have to
+answer the phone on Monday.”
 
 One of his partners offered me a chip.
 
@@ -10435,13 +10441,10 @@ Ilse asked whether the family requested it.
 
 > One family member contacted us. Another is not ready. I am trying to prevent pressure.
 
-The sentence preserved every fact required for the action.
-
-It omitted the fact that should have prevented it.
-
 Ilse booked the slot.
 
-I told myself I had not involved Renske’s mother. No data had been shared. No clinician had reviewed a case. Nobody would call Renske. Her brother could use or release the appointment.
+No data had been shared. No clinician had reviewed a case. Nobody would call
+Renske. Her brother could use or release the appointment.
 
 The option existed for forty-eight hours.
 
@@ -10532,8 +10535,6 @@ Renske turned to her. “Did he tell you I agreed?”
 “No. He said one family member asked and another was not ready. I understood that as disagreement inside the family. I did not know somebody had explicitly told him not to act.”
 
 Ilse looked at me.
-
-The distinction I had made had become her mistake.
 
 She cancelled the slot.
 
@@ -13071,9 +13072,9 @@ Samira watched the curve.
 
 I opened the source assumptions. Unknown occupancy had contributed to the risk state, but less than a confirmed person would have. Tariq’s own presence had been weighted by the probability that he had left through another service route after sending the message.
 
-The model had not erased him.
+“It did not assign none,” I said.
 
-It had made him uncertain in every direction available.
+Samira did not look away from the curve. “It assigned not enough.”
 
 Noor moved the paper timeline closer to the wall display.
 
