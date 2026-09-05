@@ -9290,7 +9290,8 @@ Sanna said, “I’ll go.”
 
 “That isn’t a fair division.”
 
-“No. It is the division available in the next five minutes. You can feel guilty after the call.”
+“No. It is the division we have. Make the call while he still remembers why you
+asked for it. If she shouts at me, I’ll text in capitals.”
 
 Renske did not thank her.
 
@@ -9358,15 +9359,15 @@ The sentence had once belonged to both of them. Now her mother used it without n
 
 “Sometimes,” Renske said.
 
-“Bring it.”
+“Does he still come for tea?”
 
-“No.”
+“Sometimes.”
 
-“Why not?”
+“Tell him to bring it.”
 
-“Because it is not for you.”
+“Why?”
 
-“I did not say it was.”
+“Because I am tired of hearing about a music thing nobody brings.”
 
 Her mother set the pan by the sink and left.
 
@@ -11715,7 +11716,74 @@ Tariq changed the last part to **LIFT BEHAVIOUR DOCUMENTED**.
 
 Iris changed it back from the hallway.
 
-The rain had stopped. Nobody reopened the picnic plan.
+Tariq left with the olives because he said nobody had assigned them and because
+Noor was too slow to stop him.
+
+After the lift doors closed, the apartment became quieter in stages. The game
+figures waited on the wall beside the bell. The blue controller still ran gently
+to the right whenever anyone touched it.
+
+Noor sat cross-legged on the floor with a cloth around one finger and tried to
+remove cheese from beneath the trigger.
+
+“We can buy another one,” Samira said.
+
+“That is not an answer to cheese.”
+
+“It is one of the better answers to electronics.”
+
+Noor looked up. “You only say that because you did not get cheese in yours.”
+
+Samira held out her controller.
+
+Noor inspected it. “You hid it.”
+
+“I preserved evidence.”
+
+There was a smear along the seam, narrow and yellow, exactly where Samira’s thumb
+would cover it during play.
+
+Noor leaned forward and wiped it away. Her hair fell against Samira’s wrist. The
+contact lasted no longer than the task required, then slightly longer.
+
+“You are very annoying,” Noor said.
+
+“You invited my brother.”
+
+“I was talking about the cheese.”
+
+“I was not.”
+
+Noor smiled before she decided whether to.
+
+The household channel offered to reschedule the picnic for the next dry interval.
+Noor dismissed it without looking.
+
+“Tomorrow?” Samira asked.
+
+“Tomorrow you have the municipal thing.”
+
+“After.”
+
+“After, you will say your head contains too many people and lie down on the rug
+as though the rug has wronged you.”
+
+“Thursday.”
+
+Noor considered this with visible seriousness. “Thursday we buy coriander and
+throw it away in front of the shop.”
+
+“Romantic.”
+
+“I adapt to local conditions.”
+
+Samira reached across the table and took the cloth from her.
+
+“You are making it worse,” Noor said.
+
+“Yes.”
+
+The rain had stopped.
 
 
 # The shared account — Utrecht, 2039
