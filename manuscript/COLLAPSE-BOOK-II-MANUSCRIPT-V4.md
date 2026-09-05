@@ -3256,6 +3256,15 @@ Noor did not retreat.
 "Maybe you should," she said again. "You do not owe that woman anything. You do not
 owe the review your hands."
 
+"And Mila will see it before you are ready," Noor continued.
+
+"Not the file. I know that. But the shape of it. Every room in this house has
+learned to be careful around your grief."
+
+Noor looked toward the hall.
+
+"That teaches her where it is."
+
 Samira looked at the controller on the table.
 
 It was still in everyone's way.
@@ -3292,7 +3301,7 @@ She could leave.
 
 The system would help her leave without shame.
 
-The help was the dangerous part.
+The help had no villain in it.
 
 Samira opened a response field.
 
