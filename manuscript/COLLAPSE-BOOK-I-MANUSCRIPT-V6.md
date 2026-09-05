@@ -11355,6 +11355,144 @@ Recall offered no context.
 
 She felt something like envy.
 
+That evening, Samira took the notebook to Pieter.
+
+The review meeting had ended forty minutes earlier. Jules had gone home angry
+about a microphone array. Leila was still inside with the municipal lawyers.
+Pieter sat alone in the kitchen, eating soup from a cup because the bowls had
+been borrowed by another floor and not returned.
+
+Samira put the notebook beside his cup.
+
+She looked at him. “What is it?”
+
+“A notebook.”
+
+“Try harder.”
+
+Pieter wiped his spoon on the edge of the cup and opened the cover without
+touching the torn pages.
+
+“A record that includes the fact of its own loss.”
+
+“That is your impressive answer?”
+
+“It was the first one.”
+
+“Would you archive it?”
+
+“If Noor asked me to.”
+
+“As what?”
+
+He looked again. The cut edges were uneven. Whoever had removed the pages had
+done it with impatience, or care, or a knife that was not sharp enough. The
+notebook did not say.
+
+“As itself,” Pieter said.
+
+Samira sat across from him. “That is not a class.”
+
+“No.”
+
+“Your systems dislike that.”
+
+“My systems dislike many things. They are young.”
+
+She almost smiled. “You are not.”
+
+“I have other faults.”
+
+The kitchen light changed because the building had mistaken stillness for
+fatigue. Pieter looked up and told it no. The light returned to its previous
+temperature. For a moment the room felt embarrassed by its own concern.
+
+Samira turned the notebook so the torn pages faced him.
+
+“I want to know what was there.”
+
+Pieter waited.
+
+“Not enough to ask her,” she said.
+
+“Then that is the answer for tonight.”
+
+“You make that sound clean.”
+
+“I do not mean to.”
+
+He closed the notebook and pushed it back with two fingers. He did not ask what
+Noor had removed. He did not ask whether Samira wanted him to make a tool for
+this. That was almost more irritating than being offered one.
+
+“You were easier when you were wrong,” she said.
+
+“I was very easy.”
+
+His soup had gone cold.
+
+Samira stood and picked up the notebook.
+
+Then she noticed the cup. “Are you eating dinner from that?”
+
+“I am eating soup from it.”
+
+“That is worse.”
+
+“The bowls have migrated.”
+
+“Bowls do not migrate.”
+
+“Not in nature, no. In research buildings they develop ambitions.”
+
+Samira picked up the cup and smelled it. “This has ambitions too.”
+
+“Careful. Jules made it.”
+
+“That explains the microphone array.”
+
+Pieter took the cup back from her. “He says my palate lacks resolution.”
+
+“Does it?”
+
+“Probably. I once failed to notice that Jules had replaced half my coffee with
+the emergency blend for three weeks.”
+
+“Why?”
+
+“He wanted to prove I could not distinguish coffee from office supplies.”
+
+Samira sat down again with the notebook in her lap.
+
+“And?”
+
+“I asked him where he bought it. I thought we should order more.”
+
+She laughed. Pieter smiled into the cup as though he had been given something he
+did not want to frighten away.
+
+“Noor says I interrogate people when I am trying not to ask the real question,”
+Samira said.
+
+“She sounds observant.”
+
+“She is unbearable.”
+
+“Those are not opposites.”
+
+The cut pages rested against her palm.
+
+Pieter said, “If you bring me another thing that does not know what it is, I may
+try not to name it too quickly.”
+
+“Probably too slowly.”
+
+“I have other faults.”
+
+She stayed until Leila came in, found them arguing about whether soup became
+more or less soup when eaten with bread, and left without asking why Samira was
+still there.
+
 
 # The cheese is not neutral — Amsterdam, 2037
 
