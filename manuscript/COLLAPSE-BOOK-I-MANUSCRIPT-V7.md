@@ -6986,32 +6986,17 @@ Nadia El Idrissi was brought in to reconstruct the chain.
 
 She had built archives for investigative journalists, a parliamentary inquiry and a medical research consortium whose principal investigator changed the hypothesis after seeing the results and later remembered only the revised version.
 
-Nadia recovered cached advertisements, email attachments and a copy of the analyst’s working directory from an old backup. The hiring cluster survived, but it became smaller. A recruitment syndicator had copied the same vacancy under several company names. Two firms shared a maintenance contractor. One advertisement had remained online for eleven months because nobody removed it.
+Nadia recovered cached advertisements, email attachments and a copy of the analyst's working directory from an old backup. The hiring cluster survived, but it became smaller. A recruitment syndicator had copied the same vacancy under several company names. Two firms shared a maintenance contractor. One advertisement had remained online for eleven months because nobody removed it.
 
 The pattern was not false.
 
 It was no longer the one in the report.
 
-Nadia's first contract required us to retain received files and record every
-transformation applied to them. That seemed sufficient.
+After that, Nadia made us keep the things that made our work slower: received files, transformations, failed queries, original formats, aliases, identifiers and the code version that had touched each table.
 
-It was not.
+I objected to the failed queries.
 
-The next failures arrived without drama. A translated safety bulletin multiplied
-into a false trend. A software product changed names and made municipalities look
-as if they had changed models. An old spreadsheet recalculated itself with a
-formula written two years later. We began preserving lineage, aliases, identifiers
-and code with the version of the data they had touched.
-
-The failed-query argument came last.
-
-One researcher searched several hundred combinations of infrastructure terms and found a striking association between port delays and municipal water restrictions. In the presentation, the search appeared to have begun with those two variables.
-
-Nadia asked for the earlier queries.
-
-The researcher had kept only the successful notebook.
-
-“Queries are not evidence,” I said when Nadia proposed logging them.
+“They are not evidence,” I said.
 
 “They are part of the odds.”
 
@@ -7019,36 +7004,17 @@ The researcher had kept only the successful notebook.
 
 “Yes.”
 
-“They will make it slower to search.”
-
-“Yes.”
-
 She did not pretend the cost was imaginary.
-
-We retained them anyway. Storage bills increased. Exports became larger. Researchers complained that every useful table now arrived with a family history. One left after spending three weeks documenting a pipeline he believed should have taken three days.
-
-Nadia’s archive also made some comparisons harder. Records remained in original formats, with incompatible units, names and assumptions. A network researcher normalized several incident reports against her advice and found similarities the raw documents had concealed.
-
-Nadia checked the result, found two conversion errors and accepted the remaining pattern.
-
-After that we kept both versions.
 
 The organization became the Institute for Contingent Systems because Nadia said *pattern* named the thing we hoped to find, while *contingent* admitted the conditions under which it appeared. The economist objected that no funder would understand the name.
 
-He was right. We spent the next five years explaining it.
+He was right. We spent years explaining it.
 
-The institute rented part of an old insurance office near Utrecht Centraal. The
-building had deep floors, sealed windows and a ventilation system that changed
-temperature according to meetings in rooms we did not occupy. Nadia chose a
-corner with no direct sunlight for the physical archive. The researchers chose
-desks near the windows and complained about glare.
+The institute rented part of an old insurance office near Utrecht Centraal. The building had deep floors, sealed windows and a ventilation system that changed temperature according to meetings in rooms we did not occupy. Nadia chose a corner with no direct sunlight for the physical archive. The researchers chose desks near the windows and complained about glare.
 
-Our projects remained mostly ordinary.
+Our projects remained mostly ordinary. Several apparent signals disappeared when their history was restored. Others became weaker and more useful.
 
-A city wanted early indicators that neighbourhood heat plans were failing. A
-hospital consortium wanted to detect supply shortages before purchasing systems
-classified them as shortages. Several apparent signals disappeared when their
-history was restored. Others became weaker and more useful.
+Once, a normalized table found a pattern Nadia's originals had concealed. She checked the conversions, found two errors and accepted what survived them.
 
 Nadia had a daughter studying architecture in Rotterdam and a father who telephoned during meetings because he believed calendars were evidence that people had stopped prioritizing one another. Nadia answered when she could and left when she said she would.
 
@@ -7078,64 +7044,11 @@ She left.
 
 The hashes matched.
 
-The first result we could not dismiss came from a network failure in the North Sea.
-
-A fibre route began degrading several hours before a complete break. The physical damage was not visible to operators. Each network saw only local symptoms: small changes in latency, intermittent errors, one path becoming less stable, a monitoring system reporting values below its alert threshold.
-
-Before the break became public, twenty-three organizations altered behaviour.
-
-One postponed maintenance. Three increased cache times. Two shifted backup traffic. A hospital’s network team disabled an optimization that depended on the affected route. Several did nothing technical but placed staff on call because the evening “felt wrong,” a phrase appearing independently in four incident notes.
-
-Together, the changes reduced the disruption when the cable failed.
-
-No one had coordinated them.
-
-I called the pattern anticipatory recovery.
-
-Nadia called it operators responding to symptoms.
-
-“The symptoms did not cross alert thresholds,” I said.
-
-“People do not require thresholds.”
-
-“The actions form a coherent response.”
-
-“Now that we know which response mattered.”
-
-We counted.
-
-More than four hundred organizations had observed some related symptom. Most changed nothing. Others made changes that increased exposure. Several decisions we had classified as preparation were ordinary scheduled work. One operator had extended cache times because an employee was going to a concert and did not want to be called.
-
-The pattern weakened.
-
-It did not disappear entirely.
-
-Nadia created a folder named **NORTH SEA / RESIDUE**.
-
-I disliked the word.
-
-“What does residue mean?”
-
-“That neither of us is satisfied.”
-
-<p class="scene-break">&#42; &#42; &#42;</p>
-
-A year later, a researcher normalized every incident into the same event schema. The model found three similar cases in energy networks and one in public transport.
-
-Nadia restored the original records beside the normalized ones. Two cases came from identical software defaults. One came from a shared consultant. The transport case depended on a timestamp converted from local time twice.
-
-The North Sea table became smaller. Both versions remained. They disagreed in four columns.
-
-
 <p class="scene-break">&#42; &#42; &#42;</p>
 
 By 2023, the institute had accumulated enough failed forecasts to become useful.
 
-Governments sent us scenarios after the policy decisions they were meant to
-inform. Companies sent predictions whose pessimistic versions had never reached
-senior management. Researchers sent models with confidence intervals and later
-described the midpoint as what they had expected all along. Nadia required the
-original files. Often they no longer existed.
+Governments sent us scenarios after the policy decisions they were meant to inform. Companies sent predictions whose pessimistic versions had never reached senior management. Researchers sent models with confidence intervals and later described the midpoint as what they had expected all along. Nadia required the original files. Often they no longer existed.
 
 A climate-adaptation group delivered a report predicting that a city would need cooling shelters within five years. The report had been revised seventeen times. The final version contained the sentence. The first did not.
 
@@ -7177,33 +7090,13 @@ Nadia looked at the folders occupying the table.
 
 “It was before you arrived.”
 
-The institute built a forecast ledger.
+“I am not satisfied.”
 
-Every entry kept the earliest verifiable version, later revisions, possible matches, pre-event readers, actions taken because of it, alternative matches and failures under generous and strict readings.
+“No,” Nadia said. “Neither of us is.”
 
-The ledger made dramatic forecasts less dramatic and modest warnings more interesting.
+The institute built a forecast ledger. Every entry kept the earliest verifiable version, later revisions, possible matches, pre-event readers, actions taken because of it, alternative matches and failures under generous and strict readings.
 
-Several predictions succeeded because people acted on them. Several failed for the same reason. A warning about a software dependency caused maintainers to replace it; the predicted outage never occurred. A financial forecast triggered sales that helped produce the fall it anticipated. A public-health model changed behaviour enough that its central estimate became wrong.
-
-The institute held a seminar titled **WHEN BEING WRONG WORKS**.
-
-Nadia objected to the title.
-
-“It is accurate,” I said.
-
-“It is advertising.”
-
-“People will attend.”
-
-“That is advertising.”
-
-They attended.
-
-During the discussion, a doctoral researcher asked whether a prediction should be evaluated against the world that would have existed without it. A statistician, a policy analyst and a historian spent twenty minutes using *counterfactual* to mean three different things.
-
-Nadia left at six because her daughter was presenting a housing project.
-
-The next morning she added the audio, the incomplete slide capture and the room booking to the archive without summary.
+The ledger made dramatic forecasts less dramatic and modest warnings more interesting. Some predictions succeeded because people acted on them. Others failed for the same reason.
 
 Among the institute’s incoming material was a box of paper from a dissolved forecasting consultancy.
 
@@ -7213,7 +7106,7 @@ One folder contained a 2006 report about distributed decision systems.
 
 The report’s predictions were broad: institutions would delegate narrow questions dynamically; software would mediate conflicting constraints; people would participate through models of their preferences rather than periodic votes.
 
-By 2023, several statements looked perceptive.
+By the time we read it, several statements looked perceptive.
 
 Others were wrong.
 
