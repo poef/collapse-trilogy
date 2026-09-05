@@ -8660,29 +8660,54 @@ Jules noticed my hand move toward the resonator. “You missed it.”
 
 “It was irritating.”
 
-“I did not ask whether it was pleasant.”
+“I need the same trace rendered two other ways.”
 
-Renske’s observation returned in another person’s words.
+“Why?”
+
+“Because I do not know whether you missed the signal, the sound, or the habit of
+having something to listen for.”
+
+He unplugged the resonator from the amplifier before I could answer.
+
+“Also because this mix is awful.”
 
 “We don’t map states,” I said.
 
-Leila was cleaning gel from a lead. “No.”
+Leila was cleaning gel from a lead. “Not from this.”
 
 “We map change. Continuous. Personal. No shared dictionary.”
 
-“Perhaps,” she said. “And we write down that *personal* does not mean *private truth*. It means the user learns a relation between the sound and their own experience.”
+“Perhaps.”
 
-Jules nodded. “Also no pleasantness target. If we optimize it to feel good, it will hide what you are trying to notice.”
+Jules put the headphones back around his neck. “No pleasantness target. If I make
+it comfortable now, you will start trusting comfort.”
 
 “We still need outcomes.”
 
-Noor stood in the doorway. “Use it with people.”
+Noor stood in the doorway. Saskia’s session had ended while we were still arguing
+in my office. Her partner carried the food bag past the glass and did not look in.
 
-Leila turned. “Not yet.”
+“Saskia lost twelve minutes before we cleared the room,” Noor said.
 
-“I did not say outside a protocol. I am not the one who keeps hearing a product whenever somebody says user.”
+“I apologized.”
 
-The reasonable owner persona offered a smile and reassurance.
+“And twenty-five while I rebuilt the setup without the display stand. Her
+hospital slot ends at four.”
+
+Leila turned. “Is she all right?”
+
+“Tired. Annoyed. She finished the jaw sequence and skipped the partner run.”
+
+Noor looked at me. “If you want timing, use it with people whose time you have
+not already taken.”
+
+“Under protocol.”
+
+“That was for Leila. For you, I am saying not in my room unless the calendar
+survives contact with you.”
+
+The reasonable owner persona offered a smile and reassurance. Noor had seen it
+too often for it to work.
 
 “I can wait for the protocol,” I said.
 
@@ -8690,23 +8715,35 @@ Leila watched me long enough for the line to lose polish. “How long?”
 
 “I don’t know.”
 
-“That is at least measurable.”
+“Good,” she said. “Then we will not put a date in the investor update.”
 
 She took the proposal and wrote across the state list:
 
 > NO MEANING ASSIGNED BY SYSTEM.
 
-Below:
+Then she wrote beneath it, smaller:
 
-> USER MAY LEARN RECURRING CORRELATIONS.
+> NEXT TEST: TWO PARTICIPANTS. JULES PRESENT. NO STATE NAMES. NO ROOM DISPLACEMENT.
 
-“The second sentence will keep trying to eat the first,” she said.
+“Review after five sessions,” Noor said.
 
-“Yes.”
+“Three,” I said.
+
+“Five,” Leila said.
+
+Jules looked at the state list. “And I get the trace from today.”
+
+“The signal trace,” Leila said. “Not the conversation.”
+
+“I need both to know what I am hearing.”
+
+“No.”
+
+He accepted that with visible dissatisfaction.
 
 I understood.
 
-I also wanted to know what it would taste like.
+I also wanted the second line.
 
 
 # Bad music — 2026
