@@ -1,4 +1,4 @@
-# New Chat Handoff - Collapse Trilogy - 27 August 2026
+# New Chat Handoff - Collapse Trilogy - 5 September 2026
 
 ## Use
 
@@ -12,7 +12,7 @@ and do not turn every scene into optimized thematic machinery.
 
 ## Active Manuscripts
 
-- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md`
+- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V6.md`
 - Book II active working copy: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md`
 - Book I preserved reference: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md`
 - Book II preserved reference: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md`
@@ -20,11 +20,11 @@ and do not turn every scene into optimized thematic machinery.
 Current EPUB reading copies:
 
 - `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.epub` is the older Book I reading
-  copy; regenerate from V5 before relying on it.
+  copy; regenerate from V6 before relying on it.
 - `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub` is the older Book II reading
   copy; regenerate from V4 before relying on it.
 
-Book I V5 is now the no-Elias canon route. It removes the hidden-side /
+Book I V6 is now the no-Elias canon route. It removes the hidden-side /
 Elias-world chapters from active Book I:
 
 - `Yesterday they were younger`

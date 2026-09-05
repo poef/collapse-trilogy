@@ -10557,13 +10557,17 @@ We argued over verbs.
 
 By lunch we had removed every button except **KEEP**, **CHANGE** and **NOT THIS**. The labels sounded childish and survived because nobody misunderstood them.
 
-Samira arrived while we were testing whether an unfinished articulation should remain visible after attention moved elsewhere.
+Samira arrived while we were testing whether an unfinished articulation should
+remain visible after attention moved elsewhere.
 
-I knew she was Leila’s daughter before Leila introduced us. They had the same way of waiting through a confident explanation until the speaker became aware of its shape.
+She was twenty. She wore a narrow recorder behind her right ear and carried a
+paper notebook with different coloured tabs extending from the top. The recorder
+belonged to the old assistive programme. It captured conversations, locations and
+deliberate spoken notes. Later, software organized them into context she could
+search.
 
-Samira was twenty. She wore a narrow recorder behind her right ear and carried a paper notebook with different coloured tabs extending from the top. The recorder belonged to the old assistive programme. It captured conversations, locations and deliberate spoken notes. Later, software organized them into context she could search.
-
-Leila had mentioned a daughter who remembered facts without reliably possessing the episodes that connected them. She had not given me a name.
+Leila had mentioned a daughter who remembered facts without reliably possessing
+the episodes that connected them. She had not given me a name.
 
 “This is Pieter,” Leila said.
 
@@ -10575,75 +10579,97 @@ Leila had mentioned a daughter who remembered facts without reliably possessing 
 
 “I was,” I said.
 
-Samira looked at the yellow sign.
+Samira did not smile until Noor did. Then she looked at the three buttons on the
+test screen.
 
-“What happens to something I do not confirm?”
+“Which one keeps a thing I probably meant to keep but did not finish keeping?”
 
-“It disappears,” I said.
+Leila’s expression changed by one careful degree.
 
-“When?”
+“What thing?”
 
-“After one hour in the research system. Immediately in the eventual personal system.”
+Samira opened the notebook to an orange tab and held it at an angle that let her
+read the page and nobody else. She had written one line across the top, hard
+enough that the pressure showed through the paper.
 
-“Why not immediately here?”
+“My recorder has a private note from yesterday,” she said. “It kept the first
+part as a label. Then it asked before storing the rest, because I had told it to.
+I did not answer.”
 
-“Because we need to see why it failed.”
+“Good,” Leila said.
 
-“So failure has more memory rights than I do.”
+“Unclear.”
 
-Noor laughed. Leila did not.
+Noor moved the second chair closer with her foot. “Do you want us to leave?”
 
-“We can separate technical traces from interpreted content,” I said.
+“Not yet.”
 
-“How separate?”
+Samira put the recorder on the table. The old programme displayed the fragment
+only to her until she turned the face outward.
 
-“Different storage, different keys, no participant identity attached to the raw signal.”
+> orange tab not today
 
-“Can you prove it came from the same person twice?”
+“I know what the orange tab is,” she said. “I do not know why not today.”
 
-“For calibration.”
+Leila said, “Then we do not use it.”
 
-“Then it has an identity.”
+“That is easy for you. You still get to be the person who chose.”
 
-“A pseudonymous one.”
+Leila stopped.
 
-“That is an identity with a coat on.”
+I liked it more than I should have.
 
-I began explaining why repeated person-specific signals required continuity. Samira read the screen while I spoke.
+“The system can attempt completion from available context,” I said.
 
-The unfinished articulation still waited there:
+“Pieter,” Leila said.
 
-> I think I should
+“Only if she asks.”
 
-The participant had looked away nineteen minutes earlier. The model offered no completion now, but the fragment remained available for resumption.
+Samira looked at the yellow sign above the sink.
 
-“Who is keeping that open?” Samira asked.
+“What happens if I ask and then hate what it gives me?”
 
-“The user may return to it.”
+“You reject it,” I said.
 
-“Did they ask you to wait?”
+“Does it remember being rejected?”
 
-“No.”
+“For error analysis.”
 
-“Then you have not stored a memory. You have stored a possibility.”
+“For how long?”
 
-The Buffer was silent behind my ear. I had stopped wearing the glasses after Renske’s visit, but the resonator remained implanted beneath the skin. Sometimes a trace emerged without the frame and I could not tell whether it came from present input or the device completing an old pattern.
+“Today, one hour.”
 
-I deleted the fragment.
+“Why does the failed thing get an hour when the private thing did not get a
+night?”
 
-Noor said, “We still need to know whether interruption is different from rejection.”
+Noor did not laugh this time.
 
-“We ask.”
+We ran the fragment through the experimental completion model because Samira told
+us to.
 
-“Every time?”
+The version arrived after the model drew on a calendar entry, two previous notes
+and the intake phrase *private review*.
 
-“Yes.”
+> orange tab not today because if I read it today I will call Tariq before I know
+> whether I want help
 
-“That will become unbearable.”
+Samira reached for the notebook, then stopped herself.
 
-“Then we make asking easier.”
+“That could be true,” she said.
 
-Samira turned the yellow sign over. On the blank side she wrote with a marker:
+“That is not enough,” Leila said.
+
+Samira looked at her. “I know.”
+
+She sounded angry about knowing it.
+
+No one moved to save the line.
+
+“I do not want a **KEEP** button for that,” she said.
+
+“What do you want?” Noor asked.
+
+Samira turned the yellow sign over. On the blank side she wrote:
 
 **NO CONFIRMATION, NO MEMORY.**
 
@@ -10652,6 +10678,8 @@ Leila read it twice.
 “Memory for whom?” she asked.
 
 Samira capped the marker. “That is the next argument.”
+
+She closed the notebook with the orange tab folded inside the cover.
 
 We put the sign back above the sink.
 
@@ -10669,7 +10697,8 @@ For several months the last line on every screen was:
 
 > UNCONFIRMED — NOT STORED
 
-I believed the architecture could not move into anyone’s maybes before they did.
+I believed the architecture could not reach past the point where a person had
+stopped.
 
 
 # The red mug — Amsterdam, 3 April 2034

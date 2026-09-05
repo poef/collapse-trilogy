@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-09-02
+Last updated: 2026-09-05
 
 ## Current phase
 
@@ -161,8 +161,11 @@ These remain quarry where useful.
 `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md` is the preserved complete Book I
 reference draft after the pre-Amsterdam standards chapter cut. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.md`
 is preserved as the prior Book I chisel copy with hidden-side / Elias-world
-chapters still present. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md` is now the
-active Book I manuscript: the no-Elias route. The removed hidden-side chapters
+chapters still present. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V5.md` is the
+immediate comparison copy for the no-Elias route. `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V6.md`
+is now the active Book I manuscript: it preserves the no-Elias route, the revised
+Samira entrance, selected restored human/domestic texture, the restored Enschede
+communications scene, and the agreed V6 cleanup cuts. The removed hidden-side chapters
 `Yesterday they were younger`, `There is now — 1997`, `Leave the objection in`
 and `Who shaped this? — 2047` remain quarry, not current Book I chapters. An
 attempted boring-JASON seed in the 2023 archive material was removed again to
