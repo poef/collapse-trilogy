@@ -11349,13 +11349,20 @@ Iris looked at the result.
 
 “This is why we bought the semantic service,” she said.
 
-Samira disliked *bought* and disliked that the statement was true.
+Samira disliked *bought* and disliked that the statement was true. She also
+liked the plan. The shops remained in the street. The heat-storage deadline
+survived. Residents would keep routes they understood. Across the table, Hassan
+had stopped holding his pen like a weapon.
+
+The meeting wanted to end.
 
 Mevrouw Smit had not spoken since the beginning. Her declaration remained in the record:
 
 > I am not moving again.
 
 The system treated the new plan as satisfying it because her apartment would remain accessible throughout construction.
+
+Samira let the status stand for three seconds.
 
 Samira asked for the source recording.
 
