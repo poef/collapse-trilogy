@@ -17451,7 +17451,7 @@ Samira moved to the tray.
 
 Noor exhaled.
 
-"One corner lifts. Things slide toward it. Bread catches there. My sister has
+"One corner lifts. Things slide toward it. Bread catches there. Noor has
 tried to throw it away four times."
 
 "Five," Noor said.
@@ -17508,8 +17508,8 @@ Noor's face changed.
 
 Veto.
 
-This one spoken only in the face because sisters had older interfaces than
-rooms.
+This one spoken only in the face because people who had survived a household had
+older interfaces than rooms.
 
 Samira left the cup alone.
 
@@ -17551,7 +17551,7 @@ Someone laughed.
 Mila did too, once, disbelieving.
 
 "Then," Samira said, "he explained that if the moon failed to apologize by
-morning, all round things would be reviewed. Plates. Wheels. Coins. Your aunt's
+morning, all round things would be reviewed. Plates. Wheels. Coins. Noor's
 earrings."
 
 "My earrings were not round," Noor said.
@@ -17621,7 +17621,7 @@ the floor.
 
 Noor said, not loudly, "Is that all?"
 
-Samira did not know if she was asking as sister, guard, or witness.
+Samira did not know if she was asking as former lover, guard, or witness.
 
 "No," Samira said.
 
