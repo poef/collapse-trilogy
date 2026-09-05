@@ -226,7 +226,11 @@ If every Tariq appearance concerns edge cases, manual systems or future death, h
 
 ### Current status
 
-**STRONGLY FAVOURED RELATIONSHIP — retention not yet mandatory.**
+**STRONGLY FAVOURED ROMANTIC RELATIONSHIP — retention not yet mandatory.**
+
+Working canon: Samira and Noor are romantic partners / former partners /
+continuing chosen family, not sisters. Samira is Tariq's sister. Any
+sister-language around the household should be checked against this distinction.
 
 ### Strong inherited material
 

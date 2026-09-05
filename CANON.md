@@ -75,6 +75,7 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** Recall is the major humane technological achievement of Pieter's middle life and must be shown being developed, negotiated and lived before its systemic implications dominate the story.
 - **PROVISIONAL CURRENT:** The music/context device is an earlier personal seed, not a predestined Recall prototype.
 - **PROVISIONAL CURRENT:** Renske, Leila, Samira, Noor and Tariq are high-value existing characters through whom Recall can acquire specific human meaning and limits.
+- **PROVISIONAL CURRENT:** Samira and Noor are romantic partners / former partners / chosen family, not sisters. Samira is Tariq's sister. Noor may be household-adjacent family by care, history and permission, but not by sibling relation unless a later draft explicitly changes this canon.
 - **PROVISIONAL CURRENT:** Recall must save or materially improve named people's lives. Its benefits cannot remain abstract.
 - **PROVISIONAL CURRENT:** Later JANUS counterfactuals in which Recall never exists remain strong because they force Pieter to confront the loss of those concrete goods without eliminating convergence.
 

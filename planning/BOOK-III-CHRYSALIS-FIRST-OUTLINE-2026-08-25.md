@@ -117,6 +117,15 @@ bodies, places and weather force coordination.
    emotional work. Geography and bodily need force contact before political trust
    exists.
 
+   Backstory seed: `book-iii-consequence-chains/HISPANIOLA-WATER-NON-INSTITUTION.md`.
+   Haiti develops waterboard-like function without a reliable state: local
+   agreements, repair custodians, diaspora finance, mobile-money treasuries,
+   churches, clinics, farmers and physical trust technologies such as gates,
+   pump pods, chlorine heads, seals, pins and couplers. By the 2050s, Dominican
+   institutions begin accepting parts of this non-institution through limited
+   interfaces, not because they trust the whole system but because water, disease,
+   drought and flood make total separation impossible.
+
 2. **Russia**
    Rich politically, but dangerous as the immediate next Body chapter because it
    may pull the book back toward collapse spectacle: succession, warlords,
@@ -178,6 +187,21 @@ bodies, places and weather force coordination.
    cooperative, church network, port workers and parish clinic. Body function:
    mesh cannot simply be exported as product; it has to be hosted by living
    relations.
+
+### Optional Body Chapter: Bounded Robots
+
+Backstory and chapter seed:
+`book-iii-consequence-chains/BOUNDED-ROBOTS-AND-ANTI-AUTONOMY.md`.
+
+Use if Book III needs one chapter that explains why robots are present but have
+not infested ordinary civic life. The pre-Meridian answer: cascade failures,
+anti-autonomy doctrine and backlash against humanoid / socially occupying robots
+made general civic autonomy politically toxic before Meridian. Robots survived
+as bounded tools in industry, agriculture, infrastructure, rescue, military
+systems, hospital logistics and narrow domestic maintenance. The possible
+chapter centres on a rescue robot that stops at the edge of a morally loaded
+physical act around a trapped person. Body function: machines can bear force;
+humans bear responsibility.
 
 ## II. Mind
 

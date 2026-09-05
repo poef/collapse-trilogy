@@ -324,8 +324,8 @@ The room noticed anyway.
 The archive coordinator stood beside the door, not at the front, and read the
 boundary in a voice that did not ask to be liked.
 
-"You are present for a one-time witnessing authorized by Samira Ochoa, Noor Ochoa
-and Mila Ochoa under family limit. You may remember. You may speak in your own
+"You are present for a one-time witnessing authorized under family limit by
+Samira Ochoa, Noor, and Mila Ochoa. You may remember. You may speak in your own
 name. You may not capture, replay, reconstruct, simulate, train from, test from
 or request family interpretation of what is witnessed here. The archive will
 retain only the boundary, the date, the attendance conditions and the fact that

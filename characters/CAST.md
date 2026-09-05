@@ -121,7 +121,7 @@ Strong inherited candidates that must still re-earn inclusion:
 
 - later right-to-opacity work and resistance to synthetic authoritative autobiography;
 - a career identifying people excluded by universal civic systems;
-- Noor as close friend/partner/former partner/chosen family;
+- Noor as romantic partner, former partner and continuing chosen family;
 - the green notebook and related opacity material.
 
 **Not current requirements:** Leila being Samira's mother, a 2013 birth year, the exact old medical specification, or the old clean “trusted person aligns with Janus” function.
@@ -136,6 +136,7 @@ Current diagnostic biography:
 
 - works in Leila's assistive programme before Pieter's acquisition and notices the embodied conditions the software misses;
 - later becomes Samira's close friend and partner, then former partner and continuing chosen family;
+- is not Samira's sister; sister-language around this household should refer to Samira and Tariq unless a later draft deliberately changes the relationship canon;
 - gives Samira the green paper notebook with removed pages;
 - wants some shared history to decay without making herself responsible for maintaining Samira's continuity;
 - remains technically and emotionally involved without becoming the designated conscience of the system.
