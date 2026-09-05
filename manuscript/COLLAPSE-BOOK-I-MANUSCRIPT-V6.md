@@ -12357,9 +12357,11 @@ The hearing channel displayed them as one stable position:
 
 “Then what is missing?”
 
-“The people who do not arrive as a category before they arrive as a problem.”
+“A wet test. Run water through conduit four, close the lower junction and have
+someone call the refuge while you are inside it. Then show me the substitute
+route with the telephone dead.”
 
-The lawyer waited for the mediation layer to clarify.
+The lawyer waited for the mediation layer to shorten that.
 
 It did not.
 
@@ -12381,7 +12383,12 @@ The station representative asked whether these uses were authorized.
 
 “Because it is a station.”
 
-Tariq looked at Samira. “That sentence believes it has answered.”
+Tariq looked at the station representative. “Who signs that?”
+
+“Signs what?”
+
+“The substitute. If the refuge goes, who signs that a person with no route, no
+phone and a dog still has somewhere to go?”
 
 The hearing concerned more than one room. Hospitals wanted permission to retain contradictory patient statements without resolving them into treatment preference. Courts wanted a way to record that a person had refused semantic clarification without treating the refusal as non-cooperation. Schools wanted to distinguish a child’s silence from consent to the default plan. Personal systems needed a common way to say: this meaning is intentionally incomplete; do not infer through it.
 
