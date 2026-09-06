@@ -149,6 +149,18 @@ Specific lines to inspect later:
 
 These may not all be wrong. The point is to trust the scene more often.
 
+## Temporary Motif Constraint
+
+For the next two drafted chapters after **Ninety Days Old**, treat **cooling
+chairs** as prohibited vocabulary and prohibited default machinery. Do not use
+them as quick heat stakes, clinic shorthand or vulnerability markers unless the
+chapter has a specific new reason to spend that image.
+
+This is not a worldbuilding ban. Cooling chairs can exist in the future. The
+craft issue is repetition: they have become too convenient as a recurring object
+that instantly connects heat, age, care, clinics and infrastructure load. Future
+chapters should find different bodily anchors.
+
 ## Interstitials
 
 The public-thread fragments are not merely chorus or comic worldbuilding. In
