@@ -4,12 +4,134 @@ Ninety days old was old enough to be lawful.
 
 It was not old enough to be true.
 
-Nikhil Sawant had repeated that sentence so often inside his own head that it no
-longer sounded clever, which improved it. Clever sentences made bad operating
-rules. They entered meetings too easily and returned later in training slides
-with three examples missing and a logo in the corner.
+Nikhil Sawant knew that before the movement model opened, because he had crossed
+the city to reach it.
 
-The movement model for Visarjan week opened at 06:00 with a green border around
+He left home before the morning heat acquired manners.
+
+The corridor outside his building was still in night mode, which meant the air
+curtain ran low, the floor sweeper owned the center line, and the people sleeping
+against the closed pharmacy had arranged themselves with the expertise of anyone
+who had learned not to block a fire door, a shrine alcove or the auntie from 7B.
+Nikhil stepped over a charging cable, apologized to a man who was not awake, and
+waited while Mrs. D'Souza argued with the building access panel in three
+languages and one hand gesture.
+
+"Heat bulletin," she told the panel.
+
+"Recognized," the panel said in English.
+
+"Then open like you recognized."
+
+The panel did not open. It was waiting for the society secretary's override
+because the tower had, fourteen years earlier, lost a case about whether private
+buildings on certified cool corridors could lock their side gates during public
+heat periods. The residents had lost. Then they had appealed. Then they had lost
+again and installed a panel that obeyed the court order with theatrical
+reluctance.
+
+Everybody hated the panel.
+
+Everybody used the gate.
+
+Nikhil showed his municipal wrist.
+
+The panel opened for him, which made Mrs. D'Souza angrier.
+
+"Government people," she said.
+
+"Only until salary review," he said.
+
+"Then after review also."
+
+She was carrying two garlands in a steel tiffin because the corridor air dried
+flowers badly if they were left uncovered. That was not a transport concern.
+Nikhil noticed it anyway: marigolds hidden inside lunch steel, the smell escaping
+in brief warm breaths whenever the lid knocked against her hip.
+
+The cool corridor took him toward Parel first, because direct routes belonged to
+maps and people with clean shoes. At 05:18 the corridor belonged to cleaners,
+milk delivery, nurses changing shifts, two boys pushing a dhol on a trolley,
+three office workers pretending festival week would not make them late, and a
+vendor who had opened early because devotion needed tea before regulation woke
+up.
+
+The official signs said COOL CORRIDOR 7A.
+
+The shop shutters said BKC SHADE WALK.
+
+Someone had written thandi galli in blue marker on the maintenance hatch, then
+someone else had written BROKEN FAN GALLI below it, then a third hand had added
+NOT BROKEN, JUST MUNICIPAL.
+
+The maintenance crawler paused under the graffiti, considered a square of
+spilled sugar, and chose not to involve itself.
+
+Announcements moved through the ceiling in Marathi, Hindi and English, then
+returned in corridor speech, clipped by use:
+
+Water left side.
+
+Darshan crowd no fast lane.
+
+Office-fast closed after seven.
+
+Wheel route through clinic mouth.
+
+Do not stop for photos under Air Curtain Three.
+
+Nobody obeyed the last one. Air Curtain Three had become famous during the heat
+wave two years earlier because a film actor fainted there, recovered, and then
+posted thanks to the wrong ward office. Since then, visiting cousins took
+pictures under it with one hand raised into the falling air. It had no planning
+value. It changed movement every festival anyway.
+
+At Parel the corridor opened into a transit throat wide enough to make architects
+proud and narrow enough to make drivers curse. Suburban rail below. Metro above.
+Buses on the outer loop. Delivery bikes in the tolerated strip. A prayer alcove
+beside the lift because the lift had once stopped for three hours with an idol
+inside and the argument afterward had outlived three administrators.
+
+Nikhil crossed through the lower level instead of the official transfer deck.
+
+It saved no time. It told him more.
+
+The new Parel mouth was already visible in behavior before it was visible on any
+planning layer. Two volunteers in white cotton were taping a hand-lettered arrow
+to a pillar where no sign was permitted. A woman with silver hair watched them
+until the arrow was straight, then moved it three centimeters left. A water-cart
+boy had written HOSPITAL SAYS ASK TRANSPORT on the side of his tank in chalk.
+
+Beside the escalator, a flower seller had moved her baskets out of the direct air
+because the cool stream browned the jasmine edges. She would move again by noon.
+So would the people buying from her. So would the queue that pretended it was not
+a queue until somebody tried to join from the wrong side.
+
+The model would not know any of this.
+
+It could know the corridor width. It could know fan power, lift state, gate
+counts once they aged, ticket volumes once they passed review, and whether the
+floor tiles had been replaced with the rougher kind after last monsoon's lawsuit.
+It could not know that the flower seller had moved before sunrise and that three
+hundred people would follow the empty space she left because Mumbai trusted
+absence when it looked intentional.
+
+By the time Nikhil reached Bandra-Kurla, the eastern sky had gone white and the
+city had already made several decisions that would become data in December.
+
+The Mumbai Integrated Mobility Cell occupied a civic tower whose lobby had been
+renovated five times without anyone managing to remove the old BEST complaint
+window. It remained between the biometric entry and the coffee kiosk, staffed
+from 09:00 to 11:00 by a man who accepted no digital filings and wrote bus route
+numbers on paper with the seriousness of a priest.
+
+Nikhil liked the window. He had never once found it useful.
+
+The planning room was on the fifth floor, overlooking a cooling deck full of
+people who came there at lunch because it was free, filtered and close enough to
+work to pretend not to be public welfare.
+
+At 06:00, the movement model for Visarjan week opened with a green border around
 its source age.
 
 HUMAN MOVEMENT DATA: MINIMUM AGE SATISFIED.
@@ -40,12 +162,6 @@ The old railway men distrusted her because she trusted the model too little and
 the young metro engineers distrusted her because she trusted it at all. Nikhil
 liked both reactions. They suggested she might last.
 
-The planning room occupied the fifth floor of the Mumbai Integrated Mobility
-Cell, above Bandra-Kurla and overlooking a cooling deck full of people who came
-there at lunch because it was free, filtered and close enough to work to pretend
-not to be public welfare. Through the glass on the west side, the city lay under
-a white morning already too hot for devotion and too early to say so.
-
 Ganpati was not an event. Events had tickets, gates, owners, start times,
 insurance categories and exits. Ganpati had households, vows, neighborhood
 mandals, musicians, boys carrying rope, old women refusing vehicles, children
@@ -57,28 +173,11 @@ did not fit inside the city's scheduling layer.
 The scheduling layer tried anyway. It had to.
 
 Mumbai could not move by memory alone anymore. Too much of the old city had
-become interior without admitting it. The shaded walks that began as heat relief
-after the forties had joined, roofed, thickened, cooled and acquired rent. They
-ran from stations into hospitals, from metro nodes through office basements, from
-bus bays into markets, from ferry terminals under the roads and into malls whose
-owners discovered that public survival could lease very well. People still said
-cool corridor because the municipal files said cool corridor. People who used
-them every day had shorter names, most of them unprintable when the fans failed.
-
-On good days the corridors were mercy: twelve degrees cooler than the street at
-the high noon edge, shaded enough for schoolchildren, wide enough for wheelchairs
-if vendors kept their promises, lined with water points, clinic desks, prayer
-alcoves, charging ribs, sleeping fines nobody enforced before 05:00, and shops
-whose owners complained about footfall in the same breath as they asked for more
-police.
-
-On bad days the corridors were desire machines.
-
-Mark one as safe and people came.
-
-Mark it as cool and people came faster.
-
-Mark it as official and people brought their parents.
+become interior without admitting it: stations joined to hospitals, metro nodes
+to office basements, bus bays to markets, ferry terminals to malls whose owners
+had discovered that public survival could lease very well. In the model, the
+cool corridors were orange capacity. In use, they were mercy, frontage, shortcut,
+sleeping edge, prayer space, rumor path and a reason to bring your parents.
 
 Nikhil enlarged the Dadar-Parel layer and watched last year's river of bodies
 split into colors. Suburban rail in blue. Metro in yellow. Electric buses in

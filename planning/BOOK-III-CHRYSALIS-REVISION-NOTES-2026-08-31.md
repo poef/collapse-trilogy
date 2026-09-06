@@ -161,6 +161,79 @@ craft issue is repetition: they have become too convenient as a recurring object
 that instantly connects heat, age, care, clinics and infrastructure load. Future
 chapters should find different bodily anchors.
 
+## Mind Opening Guidance
+
+For the next Mind chapters, prefer openings that feel immediately alive and
+inhabited before the plot mechanism arrives. This is guidance rather than a rule:
+Mind may need formal variation, compression or networked structures, but the
+movement is at high risk of becoming abstract unless each chapter first gives the
+reader a person already living inside a place, routine, irritation, pleasure,
+weather, food, language, work rhythm or useless local detail.
+
+The useful pattern is not "delay the plot for atmosphere." It is: let lived
+reality establish what the planning, forecast, model or compliance problem is
+about to disturb. The Mumbai commute works because Nikhil reaches the model
+already carrying knowledge the model cannot lawfully absorb.
+
+## Mind Formal Experiment: Spatial Displacement
+
+Worth testing somewhere after the reader understands the Mind-era planning rules:
+a chapter that deliberately interleaves pieces of different chapters or scenes
+across space rather than time. This should not read as shuffled pages, dream
+sequence, or a move into a separate digital realm. The effect should be attention
+moving across a living network at roughly the same historical moment.
+
+Possible shape:
+
+- one forecast category, proxy, public phrase or compliance question appears in
+  several locations during the same planning cycle;
+- a cognitive action begun in one place is answered, resisted, translated or
+  misread somewhere else;
+- each fragment remains concrete and inhabited, but the chapter's "thought" is
+  the pattern formed between them;
+- the reader begins to feel a self-aware entity forming out of humanity without
+  any character, narrator or system announcing that fact.
+
+This experiment should not be attempted before the section has given the reader
+enough grammar to follow it. Likely sequence: one grounded Mind opener
+(`Ninety Days Old`), perhaps one more grounded stress case, then a more networked
+spatially displaced chapter.
+
+Literary precedent exists in modernist montage, city novels, collage novels and
+network novels, but that is both permission and warning. Do not imitate the
+difficulty of a book like *Ulysses*. Borrow the principle of spatially distributed
+attention, not the opacity. A safer target is cinematic cross-cutting: three to
+five locations, each locally clear, returning in a rhythm the reader can learn.
+
+Opportunity:
+
+- Book III has already trained the reader for mosaic structure, shifting
+  geography and consequence by echo;
+- this chapter can therefore read as acceleration rather than a radical formal
+  rupture;
+- the form can make Mind feel faster, more recursive and more networked than
+  Body;
+- the reader may begin to experience distributed cognition before any character
+  names it.
+
+Warning:
+
+- the fragments should be simpler than ordinary chapters, not denser;
+- the complexity should arise between fragments, not inside each fragment;
+- every fragment still needs place, person, want and cost;
+- the reader should always know where they are and why the local action matters;
+- if the reader has to solve the structure before caring about the people, the
+  experiment has failed.
+
+Guardrails:
+
+- keep character, want, cost and physical place in every fragment;
+- avoid making the form look like cleverness for its own sake;
+- do not let fragments become policy examples;
+- do not certify a single world mind or speaking emergent entity;
+- preserve contradiction rather than smoothing every local answer into one clean
+  synthesis.
+
 ## Interstitials
 
 The public-thread fragments are not merely chorus or comic worldbuilding. In
