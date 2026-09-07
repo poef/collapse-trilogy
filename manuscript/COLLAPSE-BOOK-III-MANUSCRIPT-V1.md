@@ -1852,10 +1852,6 @@ would thicken faster than the surrounding cloth. It knew full fencing would
 reduce unauthorized contact by an amount no one in the office would find easy to
 ignore.
 
-It did not know Hibo was leaving.
-
-It did not know Safiya had been rude because goodbye had found her too early.
-
 It did not know Hassan had worn a torn glove because he disliked admitting that
 small protections failed before men did.
 
@@ -3237,8 +3233,7 @@ That sounded more foolish aloud than it had in his head. He put the cap back on.
 "We stop the steam entering return. We give them another path if there is one.
 If there is not one, we make less damage."
 
-Jun nodded slowly, not because this was profound, but because it had become a
-list of tasks. Tasks were generous. They allowed a person to move.
+Jun nodded slowly.
 
 They found the alternate path behind the old sound booth. Half-height, dusty,
 once used for cabling, later sealed by a panel with six missing screws and one
@@ -3377,10 +3372,6 @@ a close reading because offices loved evidence more when it came in threes.
 Approval arrived with a warning:
 
 Early replacement will reduce reserve.
-
-Everything reduced reserve. That was what heat meant. The future was a store of
-things being spent carefully enough that people could sleep through one more
-night.
 
 In the lung room, the drums sat behind a curved access wall at the heart of the
 block. The name had begun as contractor language, then become resident language,
@@ -3554,9 +3545,6 @@ Two degrees.
 
 Not salvation. Margin.
 
-Margin was what civilization called mercy when it had been engineered by tired
-people.
-
 By late afternoon, the lung room had begun to sound right. Not quiet. Quiet was
 not the goal. Quiet often meant stopped. It sounded uneven but directional:
 draw at the lower throat, pull through the west bypass, drip into the correct
@@ -3615,8 +3603,6 @@ Jun did.
 
 The old woman looked at Arvind for a long moment. Then she nodded once and set
 the cardboard fan beside her mat.
-
-That was all the ceremony repair deserved.
 
 On level twelve, the kitchen had resumed. Steam went into the ugly new duct
 behind the sound booth and away to the west stack. It would condense there if
@@ -3802,11 +3788,7 @@ Old tools collected things. Tape. Skin oil. Bad repairs. Better ones. A little
 red did not make the hook wiser. It did make it easier to find in a dark case.
 
 Outside, the night air was still too warm. The city kept breathing badly. Better
-in some rooms, worse in others. No system had been saved. No future had been
-made gentle. A wet tower had been cleared, a kitchen had been given a throat, a
-roof had been shaded against an accidental second sun, and for one night several
-floors of Block Seventeen would sleep without learning the exact temperature at
-which a room became an argument.
+in some rooms, worse in others.
 
 Arvind walked through the lower gate beside Jun. The district notice repeated
 itself overhead, calm and useless and not entirely wrong.
@@ -4367,18 +4349,11 @@ Mery was already moving.
 She stepped away from the west gate table, took Farid's place for the camera
 angle, and lifted one of the water cups. Beside her, a mosque committee boy
 laughed at something an older church woman had said. The laugh looked ordinary.
-That was its genius.
 
 Mery sent one public line to the neighborhood channel:
 
 Farid carried pump parts so the Sunday guards do not faint after protecting your
 grandmothers. Drink water.
-
-It was a terrible public statement.
-
-Too specific. Too local. Too impossible to translate cleanly into the outside
-argument. It named the work and refused the story. It was also exactly how Mery
-spoke when annoyed, which made it difficult to accuse her of messaging strategy.
 
 The outside post slowed.
 
@@ -4387,10 +4362,6 @@ one after that gained a local reply about Pasar Merah pumps. Someone uploaded a
 picture of the dead pump display. Someone else complained that the hall had been
 too hot since yesterday and if agitators wanted a conspiracy they could come fix
 the drainage.
-
-The lie became work.
-
-Work was not immune to lies. It was heavier for them to carry.
 
 At 11:07, Riko reached Pasar Merah.
 
@@ -4456,8 +4427,6 @@ it to the church woman beside her without asking whether that was allowed. The
 woman drank too.
 
 Nobody photographed that, or if they did, the picture did not travel far.
-
-Some things still knew how to remain small.
 
 At noon, the call with Lim Cold Movement ended.
 
@@ -5180,8 +5149,7 @@ thing to thank.
 At noon the rain broke into smaller rain. The market exhaled without admitting
 it. Drivers began inventing reasons they had never been worried. A woman selling
 beans sent Mireille a picture of her stall still dry and then sent another of
-her grandson making a face behind the sacks. The second picture was the useful
-one. It meant people had begun wasting attention again.
+her grandson making a face behind the sacks.
 
 At 12:18, the first outside summary appeared.
 
@@ -5252,10 +5220,6 @@ would remain until the sleeve was replaced at review. If anyone wanted to know
 whether second gate had opened, they could know. If anyone wanted to know which
 hand had done what, they would have to come ask people capable of refusing badly
 and remembering why.
-
-That was not secrecy.
-
-It was weight.
 
 "We send conditions," she said.
 
@@ -6399,8 +6363,7 @@ Preye entered it.
 The form accepted the phrase.
 
 Inside the warehouse, the music found its way back to the room. Outside, the
-pump kept running. No one applauded that, which was how Ayo knew the repair had
-entered ordinary life.
+pump kept running.
 
 
 # The Exercise Layer
@@ -6740,8 +6703,6 @@ by Rua Dois, he reaches the ferry in six minutes."
 
 "No. I know Rua Dois from this morning."
 
-That was worse because it was better.
-
 Moura said, "Duarte."
 
 "No."
@@ -7002,8 +6963,6 @@ Okonkwo looked up.
 
 "Usually no one," he said.
 
-That did more damage than the commander's doctrine.
-
 The review room had been designed for screens. It was very bad at silence.
 
 Colonel Fortes walked to the display and touched the gray block where the roof
@@ -7073,8 +7032,6 @@ He lowered the tablet.
 "No," he said. "It is not."
 
 The next two hours went badly.
-
-That was the point.
 
 The cable sled launched late and returned with incomplete inspection data
 because the harbor pilot would not clear a route based on masked pier-weight
@@ -7223,8 +7180,6 @@ battery case, a son who had reached the gate late and a mother who no longer
 needed the cooling chair.
 
 "Yes," Lia said.
-
-The answer did not forgive anything.
 
 Moura nodded once.
 
@@ -7980,16 +7935,9 @@ with one hand around a cup of tea gone gray at the surface.
 
 No one pretended not to hear.
 
-Nikhil looked at the final map. The legal layers were all there: source age,
-heat infrastructure variance, equipment-state review, ambulance access,
-expiration, public-language limits. So were the unlabeled things: his sister's
-video, Iqbal's turning radius, Prakash's suspicion, Jaya's borrowed nerve,
-Aditi's eight minutes, the crowd's knowledge of cool air, the city's memory of
-forty-nine people who had trusted a forecast too well.
+Nikhil looked at the final map.
 
 "Parts of it," Aditi said.
-
-That was kinder than yes and more frightening than no.
 
 The system requested a closing category.
 

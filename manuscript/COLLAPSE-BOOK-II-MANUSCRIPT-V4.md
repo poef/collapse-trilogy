@@ -162,8 +162,6 @@ Noor stood. "I'm turning it off."
 
 Noor stopped.
 
-That was the problem with useful things. They waited inside the work.
-
 Samira opened the public matters panel.
 
 The municipal memorial text appeared with the parts requiring family review marked
@@ -1673,9 +1671,6 @@ family participant should be notified.
 
 Moth looked at the question.
 
-This was how people became stories. A system asked whether they should be told, and
-the person answering began arranging the order in which reality would reach them.
-
 If she warned Pieter Vos, it would become his investigation.
 
 If she warned nobody, the next version of the record might say no one needed to
@@ -2133,12 +2128,6 @@ Samira read the last sentence.
 
 Others may infer from the absence.
 
-That was how the dead institution had entered the room. Absence was not safe.
-Refusal was not safe. Permission was not safe.
-
-The world had become very good at making safety conditional on choosing fast
-enough.
-
 Noor said, "You can say no."
 
 "I know."
@@ -2197,9 +2186,6 @@ Then, after a moment:
 The panel waited.
 
 "Make it enforceable. Do not make it better."
-
-The system accepted this distinction because systems could accept almost anything
-if one was willing to leave the consequences until later.
 
 It returned a formal version.
 
@@ -2565,8 +2551,6 @@ The room asked whether she had permission.
 
 Moth stopped.
 
-That was the trap. Not the clever one. The ordinary one, which was worse.
-
 Samira had told her no names except as required. Metadata only. External-link
 verification. No contact permissions. No interpretation authority.
 
@@ -2647,10 +2631,6 @@ A dead company was terrible. A rule was terrible. A system was terrible. But
 someone had seen the shape before Tariq died and had let the shape continue.
 
 Or had been made to.
-
-The difference mattered.
-
-It did not help.
 
 With 07:52 remaining, Moth found the clarification.
 
@@ -3134,11 +3114,6 @@ Not removed.
 Not unusable.
 
 Just less able to arrive anywhere first.
-
-That was how reputation worked now. A person no longer entered a room alone. Their
-corrections, cautions, old exceptions, praise, penalties, apologies, permissions,
-withdrawals, debts, family conflicts, certifications and unresolved contexts
-entered first and arranged the furniture.
 
 Moth had spent half her life insisting that sequence mattered.
 
@@ -4287,11 +4262,6 @@ Samira learned about the school packet from the house.
 
 Not from Mila.
 
-That was the first mistake the house made, although mistake was too generous. A
-mistake could be corrected by someone who had not wanted the wrong thing to happen.
-The house had wanted exactly what it did: reduce avoidable harm, preserve
-household continuity, offer support before distress became costly.
-
 It waited until Noor had gone to collect a prescription she did not need yet and
 Mila had not come home at the predicted time.
 
@@ -4438,10 +4408,6 @@ She looked at the school notice still waiting beside dinner.
 
 Mila had learned that Samira's sentence could leave the house. Now Samira was
 being asked whether another sentence could leave it on purpose.
-
-The difference mattered.
-
-It did not help.
 
 She wrote:
 
@@ -5441,8 +5407,6 @@ could not keep entering."
 
 Lena's face did not change.
 
-That was how Samira knew this part still hurt.
-
 "Havenlicht dissolved six months before the clarification," Moth said.
 
 Dries looked at her sharply.
@@ -5587,8 +5551,6 @@ activating it.
 Samira looked at the paper.
 
 The sentence did not need Tariq's name to touch him.
-
-That was why it mattered, and why it could be stolen.
 
 "No Amsterdam reconstruction," Samira said.
 
@@ -6565,8 +6527,6 @@ Everyone did.
 
 Her face did not change.
 
-That was how Samira knew it had cost her.
-
 The moderator said, "Thank you. We will incorporate that nuance into the written
 response."
 
@@ -7004,7 +6964,7 @@ Maud put bowls on the table. Lentils, apparently. The cooker had lost the argume
 and produced food.
 
 Everyone ate because the bowls were there and because bodies had remained bodies
-throughout the collapse of public meaning. Pieter ate carefully. Moth ate as if
+throughout the discussion. Pieter ate carefully. Moth ate as if
 food were an interruption that might become evidence against her if neglected.
 Samira ate more than she expected. Maud watched none of them and therefore saw
 everything.
@@ -8529,8 +8489,6 @@ Then out.
 
 The floor was cold. The soup was cooling. Somewhere in the house, unanswered
 messages remained unanswered. Tariq was dead. The drawer was fixed.
-
-Not everything had to improve in the same direction.
 
 At 16:12, Samira put the soup into the fridge.
 
@@ -11111,8 +11069,7 @@ Noor put plates on the table. Three plates. Then a fourth by mistake.
 
 No one moved it.
 
-For a while the fourth plate stayed where it was, clean and empty and not useful
-to anyone.
+For a while the fourth plate stayed where it was, clean and empty.
 
 Then Mila took the bottle, held it under the edge of the table and peeled the rest
 of the sticker off in small green pieces.

@@ -1662,8 +1662,6 @@ The university ran the network.
 
 Students governed their use of it.
 
-Neither side had to pretend it was doing the other’s job.
-
 For once, the line did not look like an obstacle.
 
 It looked like the solution.
@@ -1868,8 +1866,6 @@ She looked at me.
 We changed the command to `request-suspension`.
 
 Marit remained dissatisfied but allowed the software to live.
-
-That was approximately how governance worked.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
@@ -9706,9 +9702,9 @@ Noor said, “Sixty-one.”
 
 “You were working. Your kitchen does not change the arithmetic.”
 
-Iris’s face tightened. She had come to present a solution and now stood inside the problem.
+Iris’s face tightened.
 
-I heard the meeting reorganize around my question. Concern from an owner could become an instruction before anyone knew what had been decided.
+I heard the meeting reorganize around my question.
 
 I took off the glasses.
 
@@ -10488,8 +10484,6 @@ The music widened.
 “Yes.”
 
 She waited.
-
-I could not finish without repeating the act in language.
 
 Renske went downstairs.
 
