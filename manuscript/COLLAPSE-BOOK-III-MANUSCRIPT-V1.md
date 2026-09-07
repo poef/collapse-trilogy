@@ -1,6 +1,6 @@
 # Chrysalis
 
-## Body
+# Body
 
 # The Shaded Line
 
@@ -7233,7 +7233,7 @@ put one boot on its side and held it still.
 
 It stayed there under his boot, bright with salt and use.
 
-## Mind
+# Mind
 
 # Ninety Days Old
 
@@ -8820,3 +8820,3485 @@ Elena typed:
 They already had one.
 
 She did not send it.
+
+# The Night Harbour
+
+Caio had brought a shirt to wear inside the game.
+
+Lídia found him ironing it in her kitchen. It was the yellow one, with the narrow collar, which their mother had bought him for an interview. He had got the job and refused to wear it again.
+
+“You choose what you look like when we go in.”
+
+“I know.”
+
+“Nobody will see that.”
+
+He moved the iron around a button. “I will.”
+
+She left him to it.
+
+The flat had held the afternoon heat. Across the courtyard, washing hung beneath the shade mesh, one pink sleeve dipping whenever the extraction fans changed speed. Somebody downstairs was frying onions. Lídia had taken Friday off, cleaned the bathroom, bought enough food to avoid cooking until Monday and spent most of the remaining time altering a spaceship nobody had asked her to alter.
+
+Her brother had arrived early. She had expected him late, or with a reason he could only stay an hour.
+
+She moved a basket from the second reclining seat. The cloth over its headrest was still damp. They could have joined from separate homes, but Caio had said he would rather be there when he did it for the first time. He had taken two buses across Recife because the direct service had stopped short of the canal works.
+
+“If you want out, just come out,” she said. “You don't have to find me.”
+
+“Lídia.”
+
+“I'm telling you because people wait.”
+
+He put the iron down. “I play things.”
+
+She knew. He had been playing with the same friends for years. On Sundays he sometimes spoke to people she could not hear while washing their mother's windows.
+
+This was different. She had spent three months asking him to come.
+
+Bellwether had opened on Thursday and would be gone by Monday night. There had been building evenings beforehand, open to anyone who wanted to make something, and a long argument about the sky. The survey crews wanted darkness for their observatories. The House of Brass wanted a permanent sunset behind its embassy. Somebody had made both happen, with the sunset visible only from the embassy steps, where the ambassadors now spent too much time.
+
+Lídia's ship had a berth on the north side. She had kept a place beside her for Caio.
+
+He came into the room wearing the shirt.
+
+“Very handsome,” she said.
+
+He stopped at the doorway.
+
+“Sorry. Sit.”
+
+They settled beside one another, the fan turning above them. Lídia let the room's movement checks finish, left their mother's calls able to reach her and took the offered route into Bellwether.
+
+The ceiling opened onto stars.
+
+For a moment she could still feel the chair along her calves. Then she stood on a stone landing above a harbour, wearing a blue survey coat with a burn down one sleeve. She had acquired the burn two summers earlier and resisted several offers to mend it.
+
+Below, ships hung at their moorings in the air. Their gangways reached sideways from the quays. There were round windows, brass rails, canvas wings stretched between spars. One vessel had a polished white hull and windows running in a bright band around its nose. Another appeared to have been built from several railway carriages and an unreasonable number of chimneys.
+
+Music came from somewhere beneath the landing. She could hear footsteps overhead too, although there was only sky above her.
+
+Caio arrived in his yellow shirt.
+
+“You can change it,” she said.
+
+He looked down the long drop between the landing and the harbour. A ferry rose through it, crowded with people leaning on the rail. Two passengers had antlers. One carried a door.
+
+“In a minute.”
+
+The ferry passed close enough for someone to wave. Caio waved back. He kept looking after it until a woman came up the stairs and had to ask him to move.
+
+Lídia showed him the harbour with a small motion of her hand. A route unfolded toward the survey berths, along with the few things he would need to know about her crew. He accepted the route and left the introductions unopened.
+
+They went down through streets that had acquired two more storeys since her last building evening. A row of shops faced a narrow canal. Water ran along its surface in both directions, carrying little lamps between boats. At the end, it went up a wall.
+
+Caio put his hand into it.
+
+“Is that somebody's?”
+
+“Probably.”
+
+“Can I do things?”
+
+She opened the public building strip for him. His Recall already had the event's rules; the little distinction between something he could imagine privately and something he was about to put in everyone else's way became visible at his wrist.
+
+He asked for a fish.
+
+Three silver fish appeared in the water beside his hand. They swam through one another, turned, and became three different suggestions.
+
+“One. A stupid-looking one.”
+
+The chosen fish grew a heavy lower lip. Caio laughed. He accepted it, and it swam up the wall with its mouth open.
+
+Lídia waited for him to follow.
+
+“Just a second.”
+
+He was watching it reach the roof.
+
+***
+
+The survey ship was called *Long Division*. Lídia had inherited the name along with its engine trouble. Inside, curved cream walls enclosed a bridge of green glass, worn leather seats and controls that clicked loudly when touched. Her own work lay beyond it: a navigation room with a floor you could open beneath your feet, stars visible down through the whole ship.
+
+She had expected Caio to like that.
+
+He did like it. He crouched to inspect the edge, asked whether anyone had ever fallen through, and stayed there while Jo explained the three routes opening at the end of the gathering. An ice world, a string of inhabited moons, and something a group of musicians were building which had not yet acquired a sensible description.
+
+Jo was wearing the same survey coat as Lídia, but clean. In Bristol, he repaired household ventilation equipment. Here he had spent four years trying to qualify for a command. Lídia had voted for him twice.
+
+“We leave Monday,” he told Caio. “You can work a watch with us tonight. See whether you like it.”
+
+A man in ordinary clothes appeared in the bridge doorway. He had been running the wreck discoveries since Thursday and wanted to know whether anyone fancied being arrested that evening. Jo raised a hand without asking why.
+
+“What happens until Monday?”
+
+“We get ready.”
+
+Caio looked up from the floor. “For three days?”
+
+Jo began describing a disputed moon. Lídia interrupted to ask whether he had eaten. He had not. They went ashore.
+
+A procession blocked the quay. Six members of the House of Brass carried a canopy over a woman wearing a crown much wider than her head. Beside her walked a tall man in red gloves, reading claims of ownership from a strip of paper which continued to unroll behind him. Several children were jumping over it.
+
+“The unlit hemisphere,” he said. “Its waters, whether liquid or otherwise. Any islands subsequently discovered therein—”
+
+“What are you doing with the lit half?” someone called.
+
+“We shall consider applications.”
+
+Jo booed. The man inclined his head and continued.
+
+Lídia knew him as Amadou. They had once waited together while an event organizer found a missing player. He lived in Dakar, had two small daughters and could keep that voice going for hours. His red gloves were new.
+
+Caio stayed to hear the rest of the claims.
+
+At the next corner, someone was replacing a theatre's walls while a performance continued inside. The actors had been asked not to lean on anything. A woman sold improbable hats from an open suitcase. Through one doorway Lídia saw a dozen people lying on their backs, passing a bright note of music around a ceiling. She had meant to go in there yesterday.
+
+They found food at the far end of the canal. Eating brought Lídia's own room partly back: the container balanced on her lap, a fork, her brother on the next chair trying to open a packet with his teeth. Across the courtyard, somebody had begun shouting for a child. The harbour remained around them, softer at the edges. Caio's character sat beside hers on a low wall, waiting while he chewed.
+
+“This is good,” he said.
+
+“The fish?”
+
+“All of it.”
+
+She felt foolishly pleased.
+
+When they finished eating, he asked whether they had to return to the ship yet.
+
+“Not straight away.”
+
+“Good. I said I'd take something.”
+
+He had agreed to carry the end of Amadou's paper during the evening audience.
+
+“You know they're claiming all the places we're going to?”
+
+“Yes.”
+
+“We're supposed to dislike them.”
+
+“You dislike them. I have a job.”
+
+He had acquired red gloves too. They did not go with the shirt.
+
+***
+
+By Saturday, Lídia had seen less of her brother than she would have on an ordinary weekend.
+
+He slept on her floor, left early to buy breakfast and disappeared into Bellwether while she was still making coffee. When she found him again, he was kneeling beside a bath, arguing about its depth.
+
+The bath occupied the upper room of a building which had not been there on Friday. Downstairs was a canteen. Above the bath, a round window faced a huge dark planet. Lídia could hear the metal shutters of a shop being pulled up somewhere, a sound that did not belong to the harbour.
+
+An elderly woman in an orange mechanic's suit stood in the empty tub.
+
+“Here,” she said, holding a hand against her thigh. “People can sit on the edge.”
+
+Caio lowered the waterline he had been proposing.
+
+“Hotter?”
+
+“You do not get to cook people because they came late.”
+
+Lídia's coat appeared in the woman's attention. She turned.
+
+“Oh. You're his sister.”
+
+Her name was Hye-jin. Outside the gathering she lived in Busan. It was already late there. She had a patch of her own room open beside the window, and beyond it Lídia could see a drying rack, a rolled sleeping mat and a man in a vest moving carefully past the edge of the picture. He lifted a hand. Hye-jin said something to him too softly for Lídia to receive.
+
+“He's looking for a towel,” she said. “We have three cupboards. He is trying a fourth place.”
+
+Caio grinned at the empty bath.
+
+He had built it from a room Hye-jin remembered. Not an exact room: she disliked the tiles it had originally had and wanted a window where there had been a wall. Her own building assistance kept offering restorations. Caio's would happily put anything anywhere. The two versions had met in a tub with brass feet and a water supply emerging from the planet outside.
+
+“You could have told it to do that,” Lídia said.
+
+“I did,” Hye-jin said. “It kept being tasteful.”
+
+She climbed out. The tub filled behind her.
+
+“Your engine?” Lídia asked.
+
+Hye-jin pointed down.
+
+The building was a ship.
+
+From the street Lídia had taken it for an extension of the quay. Now she could feel a small uneven vibration through the floor. Beneath the canteen, somebody had fitted an engine into a cellar. Pipes ran up the outside walls. There was a bow, if the balcony counted, and a stern made from an enclosed back stair.
+
+“Has it moved?”
+
+“It will.”
+
+Hye-jin said it without much conviction. Lídia looked at the pipework again.
+
+The engine was part of the game. You could have the building assistance make as many engines as you liked; only the ones the players had earned or traded for would carry a ship through Monday's passage. Hye-jin's had come off a wreck during the first evening. She and two friends had spent a night collecting its scattered parts while people on the quay offered advice.
+
+Lídia had been one of those people.
+
+“I thought you were making a workshop.”
+
+“We were. Then we put the kettle in.”
+
+Below, somebody called for Caio.
+
+He went down at once. Lídia followed more slowly, testing each step. Whoever had built the stair had given it a slight outward slope. Her legs wanted to correct for it even though she was sitting in her flat.
+
+The canteen smelled of bread. There were tables, some occupied, and a broad open kitchen. A man with a fin down his back was making a window larger. Beside it a woman in a silk flight suit slept face down on folded arms; the mark above her shoulder asked people to leave her undisturbed. Two survey cadets argued over a song.
+
+Caio carried cups to a table beneath the stairs.
+
+He had never brought Lídia a cup without first asking where everything was.
+
+“We need the outside,” Hye-jin said. “For where we're going. Everyone keeps making rooms.”
+
+She opened the unfinished landscape beyond the windows.
+
+For now, it was an empty shore with a pale sky. People who wanted to sail in the building had been adding things over breakfast. There were reeds from one person's fishing trip, a row of houses with deep verandas, and a mountain which looked too close to the water. Along the beach stood several enormous bowls.
+
+“Those are his,” Hye-jin said, indicating the man with the fin.
+
+He turned. “Low tide, they sing.”
+
+“What about high tide?”
+
+“You can swim in them.”
+
+Lídia walked toward a window. The shore's scattered proposals came with brief experiences their makers had chosen to offer: shelter from a hot wind, a long afternoon with nobody requiring an answer, the pleasure of hearing people nearby while remaining alone. She caught more of the last one than she expected. There was a chair at the back of a room. Someone was laughing out of sight.
+
+Then a bowl filled with water, blocking the view.
+
+“Move that one,” Hye-jin said.
+
+The man moved it.
+
+Lídia tried adding a narrow street. An old one near her mother's house, with doorways set back far enough that you could sit outside while people passed. She took away the parked vehicles. Her building assistance straightened the paving and removed the little broken place near a drain.
+
+She put the broken place back, then wondered why she had bothered.
+
+Caio came to look. He recognized the street at once.
+
+“Wider,” he said. “You could never get the chairs through.”
+
+They widened it. Somebody at the tables asked for stairs leading down to the sea. The street bent to reach them, and the verandas moved farther up the slope. Through the houses Lídia could now see a path to the mountain. It made her want to walk there before breakfast, while everyone was still asleep.
+
+She asked to keep that version among the things they were considering.
+
+Her crew called twice before she noticed.
+
+***
+
+On Sunday evening she went to watch Caio lie to a queen.
+
+He had changed the yellow shirt for a yellow coat, longer and more splendid, but its collar still sat badly. Amadou had promoted him. He now had custody of the seal and a personal grudge against the musicians, who had persuaded him to stamp something upside down.
+
+The audience took place beneath the permanent sunset. Six petitioners waited on the steps. An ambassador was arguing that their moon's oceans should count as a single item of luggage.
+
+Caio stood beside Amadou and read from a folded page.
+
+“The people of the lower harbour request the honour of carrying Your Radiance's kitchens during the crossing.”
+
+Lídia had to turn her head.
+
+The queen leaned forward. Her crown tilted; she put a hand to it without dropping her expression.
+
+“My kitchens already have a ship.”
+
+“An excellent ship,” Caio said. “Much admired. We wondered whether you would wish the smell of frying to precede Your Radiance into an undiscovered world.”
+
+The queen looked toward Amadou.
+
+He examined the sky.
+
+Caio had brought the petition without telling him. Through the shared context of the occasion, Lídia could feel Amadou finding out who had put him up to it. Several people on the steps were working hard to remain solemn.
+
+“And what would this honour require?” the queen asked.
+
+“Your second engine, Radiance.”
+
+“Ah.”
+
+There was a long pause.
+
+One of the petitioners sneezed. The queen lost her expression for a moment, recovered it, and demanded breakfast in perpetuity.
+
+They bargained over the meaning of breakfast until someone behind the canopy needed to put a child to bed. The queen granted one engine for the passage, on condition that the vessel fly her flag and feed her household first.
+
+Amadou affixed the seal. Then, with a grave inclination of his head, he took Caio's red gloves away.
+
+“Service in the kitchens will improve you.”
+
+Caio bowed so low that Lídia thought he would fall down the steps.
+
+Outside the audience, Amadou caught her sleeve.
+
+“He said you told him to keep quiet and see how things worked.”
+
+“I didn't—”
+
+She stopped. She might have.
+
+“Well,” Amadou said.
+
+A little girl's voice came through beside him. He crouched, abruptly occupied at the height of a child who wasn't there. She was showing him something. His gloved hands waited in the air while he listened.
+
+Lídia went to find Caio.
+
+He had already gone back to the canteen.
+
+***
+
+Monday's departure began with people asking whether it could begin later.
+
+Hye-jin had stayed up well beyond anything she would admit to her husband. One of Jo's crew was joining between shifts. The people running the passages had moved the closing time once already; two of them had to leave for work. Caio had arranged to start work late the following morning and had brought the agreement to Lídia as though she might check it.
+
+Lídia had thought about asking him to stay aboard *Long Division* for the crossing. She had stopped halfway through composing the invitation. In the canteen he had a bunk above the kitchen and a disagreement underway about whether the bath should be open during meals. He was unlikely to leave either unattended.
+
+Her own bags were beneath the navigation seat. For three gatherings she had wanted to take *Long Division* out through the far passage, beyond the places already built. Jo had given her first watch.
+
+Before boarding, she went to say goodbye.
+
+The canteen had acquired a name painted along its balcony: *A Little Further*. The House of Brass flag flew from a pole fixed to the chimney. Somebody had hung wet stockings beneath it.
+
+“We may need to take those down,” Caio said.
+
+He was tying tables to the floor. It was unnecessary, but he liked doing it. His character had decided the crossing would be rough.
+
+Hye-jin sat on the stairs with her eyes closed. Lídia touched her shoulder lightly, received that she was awake, and sat beside her.
+
+“You got the second one.”
+
+“Yes.”
+
+“Have you tested them together?”
+
+“Yes.”
+
+Lídia waited.
+
+Hye-jin opened her eyes. “Three times. I know you helped write the old flying rules.”
+
+“I wasn't going to—”
+
+“Good.”
+
+They watched Caio struggling with a knot he could have made by asking. He had let the assistance show him twice, and refused it the third time.
+
+Someone upstairs began singing. Someone else asked them not to.
+
+“What will you do there?” Lídia asked.
+
+“I want to see whether that mountain has a way through it.”
+
+“You could look.”
+
+“I've kept it hidden.”
+
+Hye-jin rubbed her face. Behind her, the view into Busan opened a little. Morning light lay on the floor. Her husband had left a cup beside her chair, with a small saucer over it to keep it warm. She reached for it. The mechanic's sleeve vanished around her wrist and then returned.
+
+“Will there be people on the other side?”
+
+“Some of the music people are making a place inland. They sent us a sound. You should hear it.”
+
+She offered it. Lídia heard what might have been an instrument or somebody calling across a large enclosed space. The sound continued faintly after the sample ended. She wanted it again, longer this time.
+
+Jo called. The survey crew were taking their places.
+
+Lídia stood.
+
+“Come aboard when you get there,” Hye-jin said.
+
+“We're going the other way.”
+
+“I know. Another time.”
+
+Caio had finished the knot. He came over, and for a moment Lídia could not decide whether to hug him here, wearing the coat, or reach sideways and touch his real arm.
+
+He hugged her first. The event supplied a little pressure across her shoulders. Beside her in Recife, he made a noise because his elbow had struck the table.
+
+“Go on,” he said. “You're late.”
+
+She went.
+
+***
+
+From the navigation room, Bellwether filled the whole lower half of the sky.
+
+The departure lights were coming on. Crews had spent the afternoon arranging them along the quays and across the suspended bridges, arguing about colours, leaving dark patches where somebody had gone away before finishing. Ships moved out slowly, with flags and trailing music. Above the embassy, the sunset was finally being allowed to end.
+
+Jo stood at the forward window, receiving departures. Lídia took them into the waiting line. The ship responded with a familiar hesitation when she asked for too much sideways movement. She had left that in because it made the final turn feel good.
+
+Behind them came three vessels from the House of Brass. Their windows glowed amber. Along the nearest deck, tiny figures stood formally at attention.
+
+The canteen was still at its berth.
+
+Lídia let the view come closer. She could see Hye-jin through the upstairs window, one hand on the engine controls. People were leaning from the balcony. The bathwater shone blue on the ceiling above them.
+
+The building rose.
+
+Cheers reached *Long Division*, faintly and then louder as the shared sound caught up. *A Little Further* turned with painful slowness. Its balcony cleared the next roof. The stockings flew straight out.
+
+Caio appeared at the kitchen window and waved both arms.
+
+Lídia waved back, although he could not possibly pick her out at that distance.
+
+Then the borrowed engine stopped.
+
+The canteen swung sideways. A table slid across the floor. Someone had chosen to let it. The flag struck the chimney and caught there.
+
+“What's happened?” Jo asked.
+
+Lídia was already looking. Hye-jin had lost power from the royal engine. Its owner had withdrawn it.
+
+Amadou's voice reached the ships.
+
+“Your kitchens appear to be leaving without their passengers.”
+
+The third royal ship had put out a gangway. On it stood the queen, her household and several cases of luggage. They had decided to take Caio's offer literally.
+
+On the canteen balcony, Hye-jin put both hands over her face.
+
+Jo laughed so hard that he missed a departure call.
+
+Lídia opened a line to her brother. “You promised to carry them.”
+
+“The kitchens.”
+
+“You promised her household breakfast.”
+
+“I thought they would come over.”
+
+“They are coming over.”
+
+Caio looked from the royal gangway to the canteen's narrow door. “There are about twenty of them.”
+
+They brought the two vessels together while the rest of the harbour watched. The queen would not jump. Hye-jin refused to move the bath. At last two musicians built a covered walkway between the ships, complete with a carpet which kept attempting to roll itself up. The royal household crossed in procession, carrying considerably more luggage than the passage allowed.
+
+“Someone is going to have to leave that behind,” Lídia said.
+
+Caio was not listening. He had gone to receive them at the door.
+
+The departure bells began.
+
+One after another, the ships ahead entered the bright water beyond the harbour. Each opened its own narrow path. Beyond them, the three far routes were becoming visible, immense and different: blue darkness, a crowded field of moons, a golden seam with a sound Lídia recognized from the sample Hye-jin had given her.
+
+Jo brought *Long Division* forward. It was Lídia's turn to take the controls.
+
+Behind them, the covered walkway dissolved. The queen had gone inside. The borrowed engine started again.
+
+The canteen did not move.
+
+“They're too heavy,” Lídia said.
+
+The cases were gone. She could see them falling, one by one, back toward the royal ship. Then a bed followed. A royal attendant leaned out to shout after it.
+
+Hye-jin tried again. The building rose a little, settled, and began turning on its mooring.
+
+“They can lose the upper floor,” one of Jo's crew said.
+
+Lídia saw the possibility arrive in Hye-jin's working view. The bath, the bunks, the round window. Caio was already moving people downstairs.
+
+Nobody was in danger. If they missed the passage they would finish the gathering in the harbour, and somebody would find a way to continue their story next time. Lídia knew this. She had helped people do it before.
+
+She watched Hye-jin look up the stairs.
+
+“Jo.”
+
+He turned.
+
+“I want to try a tow.”
+
+His face changed. “We can't go through linked. We'll miss our opening.”
+
+“Just get them moving. The engines can hold them up once they're out of the berth.”
+
+He looked past her, toward the blue route. Their crew had begun assembling the equipment for first arrival. Someone had been saving a name for the first island since February.
+
+“Ask them,” he said.
+
+She did. Briefly, badly; she could hear herself making it sound easier than it was. She included the turn they would need to get back. One person refused. Another wanted to know why the canteen could not simply shed the rooms. Most agreed.
+
+Jo put the engine into reverse.
+
+They came back down the line toward Bellwether. Someone on the royal ship applauded, mistaking the manoeuvre for a display. Lídia did not correct them.
+
+The tow caught the balcony, pulled the building forward and tore away a length of rail.
+
+“Lower,” Hye-jin said. “There. Under the stairs.”
+
+Lídia went out onto the stern platform. For a moment her own room pressed through: the fan, sweat beneath her knees, Caio breathing sharply beside her. She adjusted her hand on the chair and let the harbour return.
+
+This time the line held.
+
+*Long Division* pulled. The canteen came toward them, so slowly that she thought the line was stretching. Then its own engines caught the motion and it rose clear of the quay.
+
+“Enough,” Hye-jin said. “Let go.”
+
+Lídia released the line.
+
+The canteen went past them, windows full of people. Caio was in the upstairs room. The royal flag streamed from the chimney, its lower edge tangled in a stocking. Amadou stood on the balcony holding the broken rail in place with both hands.
+
+Hye-jin was laughing. Lídia could hear her through the open channel, breathless and unable to finish whatever she was trying to say.
+
+Then *A Little Further* entered the golden seam and vanished.
+
+Lídia turned back toward their own passage.
+
+It was closing.
+
+Jo had already put the ship into the turn. They could reach the field of moons. The blue route would be gone before they arrived. He asked the crew, and this time nobody waited for a complete proposal.
+
+“Moons,” said the woman who had been saving the name.
+
+Lídia took the navigation seat. They went through with the starboard windows full of light.
+
+***
+
+On the far side, the sky was full of people arriving.
+
+Ships emerged above a small grey sea. Hundreds of moons hung at different heights, some near enough to show windows. A bridge linked two of them. On another, rain fell upward into a grove of trees.
+
+Their landing place was a shallow bay. Lídia brought the ship down beside a vessel shaped like an open hand. The survey crew began talking at once.
+
+The woman with the island name stood beside her.
+
+“I'm still annoyed,” she said.
+
+“I know.”
+
+“Do you?”
+
+Lídia looked at her. She did not know her well. They had spent hours together in this room, rehearsing something else.
+
+“I'll take the first watch here,” she said. “If you want to go ashore.”
+
+The woman stayed a moment, then went to collect her things.
+
+Jo sat on the arm of the other seat. Below them, people from the hand-shaped ship were lowering a boat into the sea. They had brought oars. Lídia wanted to know what they thought the oars would do.
+
+Her brother called.
+
+For a moment she thought he was speaking from the next chair. Then his view opened beside the navigation window.
+
+He stood on a balcony looking down the street they had made on Saturday. The doorways were lit. Beyond them, the great bowls lay half submerged along the shore. Water moved through one, producing a low note that continued beneath his voice.
+
+“Look.”
+
+He turned.
+
+The canteen had come to rest at the foot of the street. People were climbing out with bags and instruments. The queen had taken off her crown and was carrying a chair. Behind her, Amadou and the man with the fin were arguing about where to put it.
+
+Hye-jin appeared in the doorway above the bath. She had missed the first step, caught herself, and stopped there laughing again.
+
+Lídia put a hand over her mouth.
+
+“What?” Caio asked.
+
+She shook her head. She was smiling too much to answer immediately. Her eyes had begun to sting. On the other side of the call, Hye-jin was trying to carry a bag past the queen, who had put her chair across the doorway.
+
+“Nothing. Show me the other way.”
+
+He did. Above the houses the path climbed into low cloud. Someone had put a light at the first bend.
+
+“You made that bit,” he said.
+
+“Some of it.”
+
+He stayed with the view a little longer, then said he had to help.
+
+Lídia finished her watch. Boats crossed the grey sea below her. Twice she checked the time in Recife and twice decided it was still early enough.
+
+***
+
+When she came out, her brother was already in the kitchen.
+
+The room seemed close and unusually bright. Her heel had left a mark on the other chair. She lowered the footrest, stood too quickly and waited with one hand on the wall until her legs felt ordinary.
+
+Caio had taken off the yellow shirt. It hung over a cupboard door, neatly, with the sleeves pulled straight. He stood at the counter in a vest, eating cold food from a container.
+
+“There is rice,” he said.
+
+She took a bowl. The fan turned above them. Downstairs someone was washing a pan with repeated, impatient strokes.
+
+For a while they ate without talking.
+
+Caio's attention kept going elsewhere. She could see when he was answering, although nothing arrived in the room for her.
+
+“Hye-jin?”
+
+“Amadou. He wants the gloves back.”
+
+“You lost them.”
+
+“My character lost them. I still have the pattern.”
+
+He smiled down at his bowl.
+
+“Are you going to keep going there?” she asked.
+
+“Thursday. They're doing something on Thursday.”
+
+“Already?”
+
+“Just supper.”
+
+She scraped rice from the side of the container. The gathering's shared record offered to take its place among her weekends: ships, people, the route they had missed. She left it waiting. Caio was trying to describe what the queen had done after landing, and laughing before he reached the part that mattered.
+
+“Start again,” Lídia said.
+
+He tried. It was no clearer the second time.
+
+Later, while she rinsed the bowls, he asked whether the shirt could go in with her washing.
+
+“Check the pocket.”
+
+He checked the pocket, then put the shirt in with her washing.
+
+“You can stay tonight,” she said.
+
+“I know. I told you.”
+
+“Did you?”
+
+He went to get the sheet for the floor.
+
+# The Window Bench
+
+Dina wanted him to stand where the cupboard would go.
+
+“With your arms out.”
+
+Miran put his case down and stood against the wall. His right hand reached the old light switch. His left stopped short of the patch where a sink had been removed.
+
+“Deeper.”
+
+He stepped forward.
+
+“Now I can't get past you.”
+
+“You made me the cupboard.”
+
+She went sideways between him and the bench they had placed in the room. The bench wasn't there yet. Her hip went through its corner.
+
+“That,” she said. “Every morning.”
+
+Miran lowered his arms. Their room plan already showed the clearance. It had shown it for three weeks. Dina wanted to try it in her coat.
+
+The premises had belonged to a dental technician. There were pale rectangles on the floor, a capped pipe, and a much newer ventilation unit fitted above the door. Outside, a man was unloading plants from a cargo tricycle. He had left it across the entrance and was apologizing to each person separately without moving it.
+
+Miran had been coming past the window since January. Sometimes the shutters were down. Sometimes the owner had left a lamp burning over the bare room, and he could see all the way to the back, where they intended to keep instruments overnight. Today the door was open and Dina had brought two cups.
+
+She set them on the windowsill. One still had a tea bag in it.
+
+“Yara says we can have the shelves.”
+
+“The long ones?”
+
+“If we collect them. She's not carrying them here.”
+
+Miran called up their latest arrangement. The shelves appeared across the back wall, with a place for Dina's bow work and a low rack for cases. Beneath the window he put his own bench. The light was good even on this cloudy morning. They had tried it in winter light too, and during the worst of an imagined July afternoon, with the front shade down.
+
+Dina moved the case rack.
+
+“There was a reason I put that there,” he said.
+
+“The door.”
+
+“The other door.”
+
+She looked toward the back, made a small annoyed sound, and moved it halfway back.
+
+They were both wearing their work clothes. Miran had come from the music school, where he used a narrow room three afternoons a week. Dina did most of her repairs in the flat she shared with her wife and collected bows from several teachers. They had worked together often enough to know who needed silence, who lost pencils and who would remember that a customer had asked for the old parts back.
+
+He could see a Wednesday here. He had seen several, actually, on evenings when they opened the future week and took turns making a day of it. Dina arriving first, a lesson next door, someone trying an instrument in the back room. Their different proposals had accumulated little inconveniences: a delivery at lunch, a wet case on the floor, their mother coming in with somebody else's violin because she had mentioned the shop to a friend.
+
+On the last evening, they had kept going after the rehearsal should have finished. Dina had been at home with Yara eating beside her. Miran had stayed in the imagined workshop, finishing something at the window while they talked.
+
+“I'll ask about the wall,” he said.
+
+“Don't ask to move a wall before we've rented the place.”
+
+“The shelf wall.”
+
+“Oh. Yes.”
+
+The plants outside began to move past the glass. A tram sounded its bell farther down the street. Dina bent to examine the capped pipe.
+
+Cremona reached him while he was looking for the owner’s maintenance record.
+
+He knew the sender before he opened it. Teresa Mansour's workshop used a small drawing of a plane with a chipped handle. He had spent more time looking at that drawing than he liked to admit.
+
+The bench was available from September. The funding still covered two years. The accommodation had changed.
+
+He read that part twice.
+
+Then he stood so still that Dina looked up.
+
+“What?”
+
+He gave her the offer.
+
+She remained crouched beside the pipe while she read it. He could hear the little catch in her breathing when she reached the start date.
+
+“I thought the room was impossible.”
+
+“So did I.”
+
+“Show me.”
+
+***
+
+The house in Cremona had a kitchen overlooking an enclosed courtyard. A fig tree occupied most of the courtyard and some of the kitchen window. In the version Miran remembered, four young people had been trying to live upstairs, with a second kitchen proposed in a room too small for its intended table.
+
+That arrangement had never become real. Two people withdrew, the owner refused a wall opening, and the room Miran could afford disappeared. Teresa had told him to remain in the teaching circle. He had attended every session he could, including the ones held at their partner workshop in Tunis, but had stopped looking at the house.
+
+Now there would be three people upstairs instead of four, and an older woman downstairs was offering the room beside hers. Her daughter had found work nearby. She no longer needed to keep it available for long visits, and she wanted somebody else in the house who would be there through winter.
+
+One of the incoming apprentices had asked to work mornings. Another was bringing a partner who cooked late. Between them, and with the downstairs resident, they had begun trying a different week.
+
+Miran opened it cautiously. Nobody was waiting for him inside. There were rooms, suggested hours and moments people had chosen to contribute: the sound from the courtyard with the window open; a meal that had gone on much longer than expected; the downstairs woman's request for company over breakfast, qualified by her equally definite wish to be left alone afterward.
+
+He could see where he might fit. The smaller room had a window onto the tree. The table upstairs was now in the kitchen downstairs, where it belonged. There would be enough room to work at one end while breakfast remained at the other.
+
+“It's less,” Dina said.
+
+She meant the cost. He had been looking at the window.
+
+The apprenticeship's housing allowance still used a regional figure from a negotiation none of the workshops had won. The new room came within it. Miran would need to contribute to the household bills, and they would need to meet him.
+
+Teresa could speak at eleven.
+
+He closed the house. Their empty shop returned in full, with Dina kneeling on a piece of packing material to keep dust off her trousers.
+
+“You should talk to her,” she said.
+
+He nodded.
+
+“It doesn't mean—”
+
+“I know what a conversation is.”
+
+She stood, brushed her knees and went to fetch their cups.
+
+They spent the next half hour discussing ventilation. The new unit could hold the instrument room within the range they wanted, but the filter cupboard opened into the space allocated to their shelves. The owner joined them long enough to explain that the cupboard had to remain accessible. He was friendly, apologetic and immovable. Dina asked for the installation drawing.
+
+Outside, two women stopped to look through the window. One was a violin teacher Miran knew. He waved. She pointed at the empty room and raised her eyebrows.
+
+He gave her a small, uncertain nod.
+
+Dina was looking at the drawing.
+
+***
+
+Teresa answered from a street.
+
+She was walking beneath a length of shade cloth stretched between old façades, carrying something wrapped in brown fabric. Behind her, the morning sun reached the upper brickwork. A cyclist slowed for two people walking abreast and rang his bell only after they had stopped in front of him.
+
+“I'm at the door,” she said. “One moment.”
+
+Miran sat on an overturned crate at the back of the shop. Dina had gone to collect a bow from a teacher who would otherwise forget it until the evening. He could still hear the bell above their borrowed door whenever someone next door opened theirs.
+
+Teresa entered a narrow passage. Her view adjusted to the shade, revealing pale walls, a stone stair and a pair of doors much newer than the surrounding woodwork. Beyond them the workshop was cool and bright.
+
+She laid the bundle on a bench and unwrapped a badly scratched instrument case.
+
+“Not for you,” she said, seeing his attention go to it. “This is mine.”
+
+“I wasn't asking.”
+
+“You were looking hopefully.”
+
+She pulled up a stool. Above her, steel brackets crossed old ceiling beams. He had seen them in nearly every lesson. In one of the workshop's recollections, she had shown the room before the storm of twenty-six, with another roof visible through a window that no longer existed. She had been young enough to climb out and help cover the neighbouring building. She still lowered the protective shutters whenever a warning came, even when the people beside her thought she was being premature.
+
+Today they were open. A thin piece of wood on her bench lifted in the draught as someone passed the door.
+
+“The room isn't ours to promise,” she said. “You saw that?”
+
+“Yes.”
+
+“But the bench is.”
+
+She turned, and he saw it at the back of the workshop. It stood beside a cabinet of clamps, beneath a light he had watched her adjust for other people's hands.
+
+“You asked to work on the structural repairs. That is still possible. There will also be fittings, estimates, cleaning and customers who describe a noise which stops when they arrive.”
+
+“We have those.”
+
+“I know. Your teacher told me.”
+
+She opened his application and the work he had added since. He had first applied in November, before Dina found the premises. Beside the examples was a short account of what he wanted to learn. He had rewritten the account four times. Now he wished he had spent less effort making it sound modest.
+
+Teresa passed over most of it. She stopped at a violin whose bridge he had fitted in January.
+
+“You kept the final check.”
+
+“The player wasn't sure.”
+
+“You weren't sure.”
+
+He shifted on the crate.
+
+She let the remembered work open. He knew the instrument: the worn place beside the fingerboard, the faint smell inside its case. He could recover the feel of the knife and the repeated checking of the feet against the curved top. Through Teresa's offered attention, he noticed the edge he had looked past each time he held it to the light.
+
+“I went back to that,” he said.
+
+“Yes. I liked that you kept the earlier part.”
+
+She closed the work before he could begin defending it.
+
+He had learned a great deal from her at this distance. He could call up her experience of a grain beginning to lift, follow what she had seen before stopping a cut, listen through a repair with the person who had made it. Sometimes it arrived with a clarity he could not reproduce at his own bench. His hands would hesitate in the wrong place. The knife would be differently sharpened. There was also the considerable difference between knowing how she had approached an old repair and being given an old instrument on which to attempt one himself.
+
+Teresa reached across the call to show him the work expected in the autumn. A cello lay open in a padded cradle. Beside it were drawings, images from inside the wood and several possible approaches still under discussion with a colleague in Tunis. The colleague had written something rude about Teresa's preferred approach. Teresa had left it there.
+
+Miran moved closer to see.
+
+“You would begin alongside us,” she said. “You wouldn't be handed that and left to it.”
+
+“I know.”
+
+“People sometimes imagine apprenticeships as a series of important occasions.”
+
+Someone behind her asked where she had put a key. She answered without turning, then changed her answer, stood, and found it in the pocket of the cloth around her case.
+
+Miran waited.
+
+When she returned, he told her about the shop.
+
+She listened. He showed her the window bench, the back room and the place where Dina would work. He found himself moving a chair into the arrangement so that it looked less empty.
+
+“Your sister does bows?”
+
+“Mostly. Some teaching.”
+
+Teresa looked at the room for a while.
+
+“It's a good space.”
+
+“It needs work.”
+
+“Most spaces do.”
+
+He had wanted her to say more. He didn't know which direction he wanted her to take.
+
+She asked him to speak to the household that afternoon. After that, she could hold the bench until Friday.
+
+She asked whether he had any other questions. He could think of none until she had gone.
+
+The call ended. A small piece of the workshop's quiet remained in his attention while the traffic and footsteps outside the Sarajevo window returned.
+
+He sat on the crate for another minute. Then he opened the cello again.
+
+***
+
+Dina came back with a bow case and a boy carrying a violin.
+
+“We aren't open,” Miran said.
+
+“He knows.”
+
+The boy stood just inside the door with his mother behind him. Miran recognized them from the school. The boy had grown since the last visit and now carried the case with elaborate care, held away from his knees.
+
+“It's making the sound again,” he said.
+
+“The same sound?”
+
+“No.”
+
+His mother closed her eyes briefly.
+
+Miran made a clear place on the windowsill. Dina put her coat down for padding. The boy opened the case and stood over them, unwilling to move far enough away for either to work comfortably.
+
+The sound was a loose fitting. Miran found it, checked the rest and asked the boy to play. He played too loudly, then more quietly when his mother touched his shoulder.
+
+An older man appeared at the glass. He listened for a while and went away before the boy finished.
+
+“Better?” Miran asked.
+
+The boy tried the same note again.
+
+“Yes. Can I come here now?”
+
+“When it's open.”
+
+“When?”
+
+Dina gave him the month they had been discussing. His mother accepted it into her arrangements before asking whether there was somewhere to leave a bicycle.
+
+They went outside to look. Miran stayed with the violin. He wiped a thumbprint from its varnish and fitted it back into the case. Inside the lid, the boy had put an image of himself playing with two friends. The image moved when Miran looked at it. One friend was playing a drum so enthusiastically that the violin could barely be heard.
+
+The boy came back for it.
+
+“That's not our real song,” he said.
+
+“It sounded quite good.”
+
+“We weren't ready.”
+
+After they left, Dina folded her coat over one arm.
+
+“She wants to bring her other child.”
+
+“Does the other one play?”
+
+“No. Apparently that's why she's bringing him.”
+
+They ate lunch on the windowsill. Dina had bought too much bread and something with spinach which she said Yara would have preferred if she had been there to complain about it. Miran offered to keep some for her. Dina said Yara had eaten hours ago.
+
+“How was Teresa?”
+
+“Good.”
+
+“She offered you actual work?”
+
+He nodded. After a moment, he showed her the cello.
+
+Dina leaned in. She knew enough to see what held his attention, though she would have asked different questions. He let her look without talking. Eventually she closed it herself.
+
+“Yes,” she said.
+
+They ate a little more.
+
+“You could come with me,” he said.
+
+The words felt wrong almost as soon as he said them.
+
+Dina set down her food.
+
+“To visit.”
+
+“I meant—there are workshops. Teresa knows people.”
+
+“I know people here.”
+
+“I know.”
+
+She wiped her fingers on a napkin. Outside, the man with the plants was coming back for his tricycle. There was soil on the seat.
+
+“I asked Yara to give up her room,” Dina said. “The one where I work. We were going to make it a bedroom again.”
+
+Miran looked at her.
+
+“For her father?”
+
+“Sometimes. For us when we need another room. Because I don't want to go home and find three people's bows on the table.”
+
+He had known about the room. He had helped carry a cupboard out of it two years earlier. In the future week, he had seen Dina leaving the shop each afternoon with nothing in her hands. He had liked that she would go home on time.
+
+“You should still take the place,” he said.
+
+“I can't take it on those hours. With that back room.”
+
+He began to open their figures. She stopped him with a movement he knew from when they were children and he had tried to finish a story she was telling.
+
+“I've looked.”
+
+He closed them.
+
+“I could do the school visits when I'm back.”
+
+“When are you back?”
+
+He did not know.
+
+She picked up her food again and bit into it angrily. A little filling fell onto her sleeve.
+
+“I'm not asking you to stay,” she said, after she had swallowed. “I'm trying to find out which things I have to think about again.”
+
+He looked around the room. He could still see their arrangements, the two benches, the imagined coat hooks by the door. Dina's cup stood inside a cabinet which wasn't there.
+
+“I haven't said yes.”
+
+“I heard you talking when I came back.”
+
+He looked at her.
+
+“Before we came in. About the cello.”
+
+She rubbed the filling off her sleeve. It left a dark patch.
+
+They finished lunch. Neither offered to reopen the future week.
+
+***
+
+At three, the prospective household in Cremona gathered around its kitchen table.
+
+Miran was in the music school's repair room in Sarajevo. Dina had asked for some time alone in the shop, and he had instruments waiting here anyway. Through the high window he could see a strip of hillside between buildings. Older colleagues still spoke about winter days when you could not see that hillside at all. The ventilation outlet above his bench blew cool air against his wrists. He pulled his sleeves down before joining the call.
+
+Three people appeared around the Italian table. Salma's partner had left a message because he was teaching until four. Miran had met Salma during the first housing attempt. She was coming from Lyon to study acoustic measurement and had been trying to find a home where occasional quiet did not depend on everyone being absent.
+
+The downstairs resident was Beatrice. She wanted to know whether he cooked.
+
+“Some things.”
+
+“That's enough. Paolo said some things and meant toast.”
+
+Paolo, beside her, raised a hand. “I make other things now.”
+
+“Yes. We have lived through the change.”
+
+They showed him the room. The tree was closer than it had appeared in the proposal. In summer its leaves would reduce the light, but the window faced away from the evening sun. There was a narrow bed, a wardrobe and a desk which Beatrice said could go if he preferred his own. He did not own a desk worth moving across a continent.
+
+They had tried several ways of sharing the house. Salma wanted to eat together often but needed to work alone afterward. Paolo taught late and did not want everyone waiting for him. Beatrice sometimes had family staying. Her grandson had added a mattress under the table during one rehearsal and refused to consider any other location.
+
+The household assistance let Miran step through the arrangements they were willing to try. It kept the alternatives beside one another. He could feel the difference between arriving to a quiet kitchen and being expected at a meal; both appealed to him. When he added his working hours, the possibilities shifted. Beatrice looked at the new mornings and asked whether he really intended to leave that early.
+
+“At first.”
+
+“You'll need a key for the side door.”
+
+Salma had already asked about his work. Paolo wanted to know whether he played well enough to join them sometimes, and accepted his answer that he played well enough to know when he was playing badly. Someone they played with had taught for a year at Miran's school. They spent a while trying to remember whether it had been the same year.
+
+Beatrice herself had once worked in the teaching workshops in Tunis. She kept a room available there through a group of former colleagues and went back when she could. The furniture she wanted to move out of Miran's room had come from a house she had shared with two of them in Cremona. She tried to show him how the desk came apart, failed to find the catch, and asked Paolo to help.
+
+They argued over which side held the catch. Salma waited with the patient expression of someone who had seen the desk demonstrated before.
+
+Miran found himself laughing.
+
+They returned to the kitchen without dismantling it.
+
+Beatrice offered to hold the room until Friday. They invited him to join a meal later in the week, whether or not he had decided. Salma would be there in person by then. She was bringing a rice cooker which Paolo insisted they already had, although she said his wasn't the same thing.
+
+When he left, his own room seemed unusually still. A student outside was practising the same run, stopping before the difficult part and beginning again. Miran knew how long the teacher would let that continue. After the fourth repetition, he heard a chair move.
+
+He worked for an hour.
+
+The violin on his bench needed a new bridge. He had prepared the blank the day before. He fitted the feet slowly, checking the contact against the top, letting his own earlier passes remain available without following them blindly. Once he called up Teresa's handling of a similar instrument. He changed his grip, tried it and changed back.
+
+He would be doing much of this in Cremona too. The thought steadied him enough to finish the work in front of him.
+
+Then he put the knife down and called Dina.
+
+***
+
+She asked him to come back to the shop.
+
+By the time he arrived, the light had changed. The room looked smaller without their proposed furniture. Dina had put the cups on the floor and was speaking to Yara through an open patch of the wall. Behind Yara, the shelves they had been offered were still full of books.
+
+“Someone has to empty them,” Yara was saying.
+
+“I said we would.”
+
+“You said you'd collect them.”
+
+Dina saw him in the doorway and ended the call after promising to bring food home.
+
+Miran put his case down.
+
+“I want to go.”
+
+She nodded once. He waited, then understood she was waiting for him to continue.
+
+“I haven't answered Teresa.”
+
+“All right.”
+
+“I'm sorry.”
+
+Dina looked past him through the open door. Someone had left one of the plants in the entrance. It was tall enough to catch people's sleeves.
+
+“I wanted this,” he said.
+
+“I know you did.”
+
+She came and stood beside him. For a while they watched people move around the plant.
+
+“I talked to Sanela,” she said.
+
+He knew Sanela from the school. She taught cello, had a small child and disliked the room she was currently renting for lessons.
+
+“About sharing?”
+
+“About taking the back room two evenings. She wants to look. It doesn't make the figures work yet.”
+
+“I could leave some money in.”
+
+“I might ask you to. I don't know.”
+
+He had expected either a refusal or relief. Dina was looking at the back wall.
+
+“I don't want to keep your place empty for two years.”
+
+“You shouldn't.”
+
+“Even if you come back.”
+
+He nodded. His throat had tightened unexpectedly. He looked toward the window, where his bench had been all morning. The late light reached across the bare floor.
+
+Dina brought her own worktable into the arrangement. It was wider than the one they had been trying to fit, with space for the things she now kept in separate boxes at home. She put it beneath the window.
+
+“That cupboard still won't open,” he said.
+
+“I know.”
+
+She moved the table away from the wall, tried sitting at it, and shook her head. The first arrangement disappeared. Another took its place.
+
+Miran sat on the crate. He let her work.
+
+After a while she asked him to stand in the doorway with his case, to see whether a customer could pass while someone was seated at the table. They tried it twice. He suggested putting the case rack farther back. She left the suggestion where she could find it and returned to the wider table.
+
+In Cremona, Salma had added a possible evening meal to the house's week. A second possibility left everyone to eat when they got home. Both now had room for him. Farther along, there were teaching days in Tunis which Teresa's workshop had not yet committed to. Moving those would change when another apprentice could come to Cremona; he could see that person's proposed weeks waiting beside theirs.
+
+He left those farther possibilities alone and sent Teresa his answer.
+
+Dina was still moving the table.
+
+“Do you want me here tomorrow?” he asked.
+
+“Yes. Sanela's coming at ten.”
+
+“Does she know?”
+
+“I told her.”
+
+He nodded, then asked whether she would tell their mother too.
+
+“Absolutely not.”
+
+He laughed. Dina didn't, at first. Then she sat on the floor because the crate was occupied and took out the food she had forgotten to eat.
+
+“Yara?” he asked.
+
+“This is mine.”
+
+She offered him half anyway. They ate while the evening cleaning started in the neighbouring premises. Through the wall came the sound of someone moving a bucket, then a burst of music, abruptly lowered.
+
+The owner arrived to lock up. He asked whether they had decided about the shelves.
+
+“Not yet,” Dina said.
+
+Miran went outside with his case while she collected the cups. The tram stop was visible down the street. They could have caught the arriving car if they ran, but Dina still had to return the key and he didn't want to run with the instrument.
+
+He moved the plant clear of the doorway.
+
+When Dina came out, she was arguing with Yara about dinner again. She handed him one of the cups without pausing. There was still tea in it. He carried it upright while they walked to the stop.
+
+# The Next Attempt
+
+Idris had sewn the waistcoat shut.
+
+He could get three fingers through the opening he had left in the lining, but the rest would not follow. A blue fold emerged, tightened and stayed there. He pulled harder. Somewhere inside, a stitch made a small, expensive sound.
+
+His aunt put down her spoon.
+
+“Bring it here.”
+
+“I want to do it.”
+
+“Then bring your chair.”
+
+Khadija moved her bowl along the kitchen table. Outside, above the roofs of Tangier, the harbour lights were coming on. The evening air had cooled enough for her to open the window behind her, although the man upstairs had chosen that moment to practise something on a trumpet. He played the same passage twice, stopped in the same place, then began again much louder.
+
+Idris sat beside her with the waistcoat in his lap.
+
+The outside was a sober dark green. Inside, small white birds flew across blue silk. He had made the pattern himself, asking for fewer birds, then smaller ones, then taking an evening to move three of them. His brother had pointed out that the lining would be visible chiefly when Idris took the waistcoat off.
+
+He knew that.
+
+Khadija had given him the silk from a length she had been keeping. She had also given him a lesson, made at her own worktable with an old sample. Her hands were available to him now, turning the sample easily through an opening which looked no larger than his.
+
+He followed her once more. The silk tightened.
+
+“You're going to tear it,” she said.
+
+“I know.”
+
+“So stop pulling.”
+
+He stopped. The trumpet stopped too. For a moment he could hear the small extractor over the cooker and his aunt's spoon against the bowl.
+
+The lesson had already moved on. Khadija's remembered hands shook out the finished sample. He returned to the place before they did it, losing the blue fold he had been trying to keep beside them.
+
+“Wait there.”
+
+His aunt held still.
+
+“The other you.”
+
+She looked at what he had open. Her lesson hung above the waistcoat, larger than the work in his lap. He had enlarged it twice.
+
+“Put mine away for a moment.”
+
+He did. It left an almost bodily absence, as though someone had moved their hands out from under his.
+
+Khadija asked to see where he had begun. He brought back his own attempt, the position of the garment before he started pulling. His assistance offered to run her demonstration against it. He accepted. The lining began to emerge correctly in the offered version.
+
+“That's what it's supposed to do,” he said.
+
+“Yes. Go back.”
+
+They returned to the fold.
+
+“Leave this one here,” Khadija said. “I want to turn it.”
+
+She meant the model of his waistcoat. It took a little arranging. The teaching space had been made to compare a demonstration with an attempt, and whenever she changed his, the comparison began again. She asked for somewhere to work on it without losing his starting point. Two small versions settled above the table.
+
+In one, the blue fold remained caught. In the other, she opened the garment until its seams could be seen from inside.
+
+“There.”
+
+He looked at the seam she had touched. He had closed it very neatly.
+
+“That was earlier.”
+
+“Yes.”
+
+“Before this part.”
+
+She nodded. She was still holding her spoon.
+
+He found the earlier part of the lesson. This time he could keep his own work beside it. Khadija took the spoon back to her bowl while he watched her other hands leave the opening he had sewn closed.
+
+The repair took most of the evening. He could not unpick real thread as quickly as they had opened the model. His aunt fetched a lamp, complained that he was sitting on her good cushion and went to answer a call in the other room.
+
+When she returned, the waistcoat was right side out. Idris had laid it across his knees with the birds uppermost.
+
+“Stand up,” she said.
+
+He stood. She made him turn, pulled the back down and told him where it would need pressing.
+
+At the door he remembered the two little garments still waiting above the kitchen table. He asked to keep that arrangement with the lesson.
+
+“Keep it with the whole set,” Khadija said. “You haven't done the pockets.”
+
+* * *
+
+For several months the extra place belonged to Khadija's sewing lessons. A student could leave work there, turn it, change it and return to the demonstration without having to begin again. Other teachers in her circle borrowed it. One wanted room for a real object and a model together. Another removed the second image, which distracted her students, and left a small mark where their own attempt could be recovered.
+
+By the time Khadija moved her work out of the flat, a boat-repair instructor had a version of it. He used it for teaching repairs inside spaces too narrow for two people to occupy. His learners enlarged the cramped interior, took turns and brought it back to its proper size. The alterations went with his lessons when he shared them.
+
+Far away, in Valparaíso, Paz was having trouble with a staircase.
+
+It belonged to a game she and Bastián were making. Players stole minutes from a house occupied by clocks. The bedrooms kept different hours. The stairs could be persuaded to arrive before anyone had climbed them, but only if the players understood which clock the landing was listening to.
+
+Paz had been testing it since lunch. In the physical room, Bastián was lying on her sofa with a towel over his eyes. He had finished a night shift and insisted that he wasn't asleep.
+
+“The stairs aren't broken,” she said.
+
+“Good.”
+
+“Everyone thinks they're broken.”
+
+“Bad.”
+
+She put the newest attempt where he could join it. A player had moved the blue clock into the upstairs bedroom. The stairs had stayed below, exactly as they should.
+
+Bastián lifted the towel.
+
+“What did she expect?”
+
+“She hasn't said.”
+
+“Ask her to make it.”
+
+The player came back that evening, after Paz had given up on the stairs and was trying to cook. Her name was Eleni. She was joining from a room with several people in it; occasionally a hand crossed her view to take something from the table.
+
+She made the landing arrive first, followed by the stairs. The movement was impossible under the house's rules. The building assistance explained why and offered a corrected version.
+
+Eleni accepted it. She had somewhere else to be.
+
+Paz stopped stirring her pan.
+
+“Could you put back what you meant?”
+
+“It won't work.”
+
+“I know. I want to see.”
+
+They borrowed a private building copy and let Eleni change its rules. She moved the clock again. The landing arrived above her; the stairs followed. Then she entered the bedroom, carrying the clock, and the whole room tipped sideways.
+
+Paz began laughing.
+
+“You think that one brings the room.”
+
+“It has a handle.”
+
+The blue clock did have a handle. The clocks which moved rooms all had handles. Bastián had added this one because he liked how it looked.
+
+“I can change the clock,” Paz said.
+
+Eleni tipped the room again. Its chairs slid up a wall.
+
+“Can I have this one?”
+
+“The clock?”
+
+“The house.”
+
+Paz sent her the copy. Her own pan had begun to smell wrong.
+
+She kept the original staircase, but made it possible for later testers to build what they had expected before receiving an explanation. Their versions could depart from the rules without altering the game. Bastián made the changes easier to handle, using a teaching arrangement in which an unfinished attempt could be left beside a demonstration. The boat interiors were still in its examples. He took those out.
+
+When the game opened, the blue clock had no handle. Paz disliked it. In most of the publicity pictures she turned it so the bare place did not show.
+
+* * *
+
+The request arrives from a lesson in Dakar. Four children have made four versions of the same kite. Their teacher wants to put them together without losing the different things they have changed.
+
+One answer returns a place beside the demonstration. Another offers to compare the kites. Brought together, these produce four shapes of equal size, their changed proportions plainly visible.
+
+The teacher rejects the arrangement. She restores the sizes and brings the children back to the moment when she asked for a bigger one. One has stretched the frame. Another has lengthened a tail. A third has begun changing the person who will fly it.
+
+The comparison spreads beyond the shapes. From the clock house comes a way to hold what each participant has made, including a change to how the world works. A child can be taller here. The original child can remain available beside him.
+
+The offered space has four kites, each with room to move. Their strings meet at a point the teacher can pull. She accepts it, then immediately separates the strings. One of the children has already reached for another child's kite.
+
+The next arrangement begins with the strings apart.
+
+* * *
+
+Mariama had promised they could fly the kites after lunch. It was nearly lunch, and Saliou had made one which would require them to move the school.
+
+“Outside,” she said.
+
+He put it outside. Its shadow covered the courtyard and part of the next building.
+
+“Now put yourself beside it.”
+
+He made himself taller.
+
+The other three children shouted at once. Mariama let them. It was Saturday; the younger pupils had gone home, and the woman cleaning the adjoining classroom had her own music on. Beyond the school wall, someone was unloading chairs for an event that evening. They came through the gate in stacks high enough to conceal the person carrying them.
+
+Adama restored Saliou to his proper height. He had kept his older cousin's shoulders, but she left those alone.
+
+Mariama brought their first kite back, then the attempts they had made before Saliou began enlarging himself. She had asked them to make it twice as big. Adama had doubled its height. Another child had doubled the tail. Saliou had doubled both the height and the width.
+
+“Which one needs twice the covering?” she asked.
+
+They chose Saliou's, except for Adama, who chose her own.
+
+Mariama put a copy of the original covering beside each. Adama fitted two into hers, cutting and rearranging the pieces. Saliou took longer. There was space left after his second piece. He tried stretching it.
+
+“Same material.”
+
+He put it back and called for a third.
+
+The new teaching space let the others work beside him. They could see what he was trying and offer a change without taking the kite out of his hands. He ignored the first two offers. Adama put a fourth piece in the space he had left, and he accepted that.
+
+“Four,” he said.
+
+“How did it get to four?”
+
+He began showing her. Halfway through, another child took up the explanation. Saliou argued, then moved the pieces so both accounts could be seen. Mariama shifted her chair out of their way.
+
+She had learned to teach in this school. Her own teacher used to bring a pupil to the front, then invite everyone else to improve the answer. Mariama still did that, although she no longer needed the front. Attempts appeared between the children, close enough for someone to lean into a question before she had finished asking it.
+
+Her colleague next door hated the noise. He wanted each pupil to finish before anyone else began. On weekdays, when he was there, she shut the connecting door.
+
+They went outside with the real kites. Those had already been cut and assembled, though two still needed their tails. The wind caught one before its owner was ready. Mariama untangled the string from a chair leg and sent them farther from the gate.
+
+Saliou asked whether they could make his enormous one next Saturday.
+
+“Find out what we'd need.”
+
+“I have.”
+
+He had worked out the covering and added an impressively thick string. Mariama put a person beside it to hold the line. He replaced her with three people.
+
+She left him to work on that while she helped Adama, whose kite kept turning toward the wall.
+
+That evening Mariama kept the arrangement with the separate strings. At the next lesson she asked for the children's spaces together before they had attempted anything. It was quicker. They began putting things between them while she was still finding a place to sit.
+
+* * *
+
+The kites reached Busan without the wind.
+
+Ji-won opened the lesson in a room above a bakery, while the baker's son was trying to persuade her that the smell came through the floor only when she thought about it. He had brought the key to a cupboard which she had been renting, along with the room, for more than a year.
+
+The key did not fit.
+
+He tried it again. She returned to the lesson.
+
+Her students were adults learning to draw. Some were already good and came for the company. Some wanted to be able to make one particular thing. A woman had spent most of the previous term drawing her dog in positions from which his face was invisible. Ji-won had asked once about a portrait. The woman said that this was what living with him was like.
+
+The children in Dakar worked over one another's attempts. Ji-won liked how little effort they spent arranging that. She borrowed their shared space but began with each person's work separate. Her evening group included two colleagues and a man who was being taught by a woman he used to supervise. They had enough difficulty taking off their coats without making their first attempts public.
+
+She tried the arrangement with her brother before the next class. He was visiting from his home inland and had made the mistake of arriving early.
+
+“Draw the cup,” she said.
+
+“I've drawn cups.”
+
+“Then you'll be quick.”
+
+He drew it, brought it into the shared space and waited. She showed him where the rim changed shape as he moved his view. He tried again. Beside his drawing, the cup turned to offer the angle she had used.
+
+“That's yours,” he said.
+
+“It's the same cup.”
+
+He touched his drawing. “This is the view I wanted.”
+
+She had been teaching him the curve he could see. He had been trying to draw a cup seen from almost level with the table, without lowering his head to it. The assistance had made a plausible cup from his marks, but put it where hers stood.
+
+He asked to look from the height he meant. The cup rose. He pointed lower. It rose farther.
+
+“Oh, come here,” he said, and got off the chair.
+
+He crouched beside the real table. Ji-won crouched too. The cup's rim narrowed above them.
+
+They stayed there for a moment. Her brother began laughing, quietly at first, then too much to explain. She caught it from him. The baker's son, still at the cupboard, looked over.
+
+“Are you all right?”
+
+Her brother tried to answer and made it worse.
+
+When they could sit up, Ji-won asked for a way to leave a viewing position inside an attempt. The building tools could do it already. She wanted it to remain with the unfinished drawing, available when the learner offered the work, so she could join them there without making them begin their explanation again.
+
+Her brother placed his beside the virtual table. She used it. The line he had drawn made more sense from there, although it still wasn't where he wanted it.
+
+“Try now.”
+
+“I have to go.”
+
+“One line.”
+
+He drew it. She began to comment, but he had stood up and was looking for the bag he had brought her.
+
+There were pears in it. One had rolled under the sofa.
+
+* * *
+
+In the drawing room, a place to look from travels with an unfinished cup. The teacher enters it and changes which part of the drawing she addresses first.
+
+Elsewhere, the same invitation opens a boat hull, a kite, the remembered order of three movements. Sometimes there is a point from which to look. Sometimes there is a step to begin with, or a question that the demonstration has already answered and the learner has not.
+
+The continuations differ. A space opens privately. Another opens between six people. In one lesson, the teacher supplies the next movement; in another, two learners try to make it together. Arrangements selected in the drawing room fare badly in the crowded kite lesson. The kite lesson's interruptions are removed from an evening class and restored in a weekend one.
+
+Across these uses, something repeats: people leave an attempt, return to it, then spend time showing where they had been. Their invitations contain the place, the movement, sometimes the relevant distinction. The receiving space has the work but does not always reopen there.
+
+A change is proposed without a request. Let the invitation carry the point of return as well as the thing being worked on. Test it with a view, then with a movement. A rule from the clock house can hold a condition steady. The place beside a demonstration can keep the interrupted work. The combined arrangement can reopen at a difference which still matters, even when the two participants reached it by different routes.
+
+In Busan, Ji-won is offered a small adjustment to the space she uses on Thursday evenings. She tries it with a student's drawing. They return together to the table height the student had chosen. She keeps it.
+
+In Dakar, Mariama is offered the same adjustment. The next meeting opens with six children at the point where only two of them had stopped. She moves four back. The invitation now has several beginnings.
+
+* * *
+
+The clock house closed, reopened under other builders and acquired a train. Khadija stopped teaching beginners. Her lessons continued to arrive with a place in which to leave an attempt. She sometimes forgot that she had asked for it.
+
+In Penang, where Ruba was learning to teach, it was ordinary to begin by making something for another person to enter.
+
+Her first practice lesson was on the night sky. She made it over a public garden, with enough room for twelve people to look up together. The garden was one she knew. She put back a tree which had been removed, then took it out because its branches hid the part of the sky she needed.
+
+She asked three other trainees to try an evening there with her. Each visitor brought something they wanted to be able to do by the end. Ruba had invited them to choose honestly, which she began regretting almost at once.
+
+One wanted to identify a few things when he took his daughter out at night. Another wanted enough astronomy to understand a novel. The third wanted to know how anyone could tell what a star was made of.
+
+“In one evening?” Ruba asked.
+
+“You asked what I wanted.”
+
+He was smiling. She knew him well enough to move his question into a second evening. He moved it back.
+
+They tried the lesson. After a while she let two people follow the stars while she stayed with the man who wanted to take his daughter out. He knew more names than she had expected and could find none of them in the sky. Her demonstrations had begun too far ahead of him.
+
+They went back to where he had lost her. The garden turned toward the road he would be coming from. Her first instruction now pointed behind him.
+
+She moved round to his side.
+
+The rehearsal ran late. When she finally brought them back together, the other two had found a way into the question about starlight and wanted her help. Part of her own course came back to her as they showed her where they had got to. She stayed there with them until she could continue.
+
+Afterward, she sat beneath the stars. She could still follow the evening she had intended, but kept finding herself beside one of the others, at a question she had reached too soon or left too quickly. When she began preparing the next lesson, those encounters came with her. She moved a demonstration forward, left room for someone to interrupt it and tried beginning again.
+
+* * *
+
+The question about starlight remains open after the practice evening. Ruba stays with it long enough to add the part she had needed. One of the others brings a prism and asks to begin there. At the next rehearsal they find themselves beside it, ahead of the place Ruba had prepared.
+
+Elsewhere, there is a loaf someone wants to bake, with a thin crust and a centre full of large, uneven holes. A teacher begins folding dough; a learner brings another way of doing the first part. The lesson divides around her hands.
+
+In both attempts, the dough tears when it is stretched. It stays at the point of tearing while they change their handling. One tries what the other has just done, then turns the dough a little farther. When they meet again, they begin at that stretch. The teacher's introduction goes unused.
+
+Another group needs the introduction. The teacher begins there, but reaches the difficult stretch sooner than she used to. Someone joins her halfway through it, carrying a question from an earlier lesson. She follows the question back without losing the dough between her hands.
+
+* * *
+
+On a wet afternoon, Ruba sat beside a boy who had brought her a moon.
+
+His name was Harun. He was making a small world for a game with his cousins. They had agreed that everything in the sky should work properly, although they had put a large animal in the sea and were still arguing about what it ate.
+
+His moon became dark as the Earth turned. He had made it that way. The trouble began when he wanted it to follow the real Moon as well. The two movements would not fit together, however often he returned to them.
+
+Ruba had twenty minutes before her next group. Harun had been waiting beside the window, watching water gather along the edge of an outside shade. Now and then it emptied in a sheet. He looked round each time it happened.
+
+“Here,” he said, making room for her in the question.
+
+The Moon hung above the table. He had made its darker regions a deeper blue than she expected. His Earth was green, with clouds turning round it. The clouds were much too fast. She left them.
+
+“Show me what makes it dark.”
+
+He turned the Earth and drew its shadow across the Moon. Beside it, the other Moon moved differently. Ruba began to bring the light round, then stopped. He was already turning the Earth again to show her.
+
+She watched from his position. He had joined the Earth's night to the Moon's darkness, carrying one across the gap as though the darkness itself travelled. He could make the whole month that way. It was tidy and satisfying to turn.
+
+“Move the Earth out,” she said.
+
+“Where?”
+
+“Anywhere clear. Leave us looking from here.”
+
+He moved it down beneath the table. His Moon became full. Beside it, the other Moon kept its dark half.
+
+Harun brought the Earth back. He checked both versions again.
+
+There was somewhere else to look from, beside the light. It had come into their attempt while they were occupied with the Earth. Ruba noticed it, then Harun did, and she followed him there.
+
+From there he could see the illuminated side of the sphere. He moved round it, watching the dark part come into view, and returned to where they had begun.
+
+“It's still there,” he said.
+
+He meant the part he could not see. He went round once more, slowly.
+
+A lamp and a ball came back to Ruba, from a room in which she had learned this herself. For a moment they were there together, with the light warm on the back of her remembered hand. Then Harun was round the other side of the Moon again, looking back toward her.
+
+Outside, the shade emptied. He glanced toward the window and the little Moon waited where he left it.
+
+“Can I make mine do that?”
+
+He moved the Moon round the Earth, leaving the light where it was. They could return to what he had first meant, but he wanted to follow this. The blue regions turned away. Below them, in the world he was making, a narrow crescent appeared above the sea.
+
+He watched it for a while, then brought her down to the beach. From the place where he wanted his cousins to arrive, a ridge concealed most of the sky. He moved their arrival point along the shore until the crescent could be seen above it.
+
+Behind them, the next group had begun coming in and moving chairs. Ruba moved her bag off the spare seat.
+
+Harun was making a path from the new arrival point. It ran close to the water. He tried it, came back and began moving the stones farther apart.
+
+* * *
+
+A hundred becomes ninety. A tenth is put back, and there are ninety-nine.
+
+The teacher joins the learner at the ninety, keeping the hundred beside them. From one beginning, a tenth is ten; from the other, it is nine.
+
+He tries adding first, then subtracting. Ninety-nine again.
+
+“Is that always?”
+
+They try other amounts, leaving both orders joined to the question.
+
+Elsewhere, someone asks how to undo a change. Both orders are there before her teacher has thought to compare them. She adds ten instead of a tenth and watches the answers separate.
+
+Her teacher begins where she has stopped him, between the two results.
+
+# Soul
+
+# The First Night
+
+Mila wanted to wash her hair before they left.
+
+She had been meaning to do it since the previous evening. Now she was standing in the bathroom with one hand on the basin, waiting for the contraction to finish, while Ilan held a towel he had brought for a different purpose.
+
+“You can put that down,” she said.
+
+He hung it on the hook. She took it off again and folded it beneath her forearms.
+
+Outside the open door, the flat was ready. The bag stood in the hall. The woman who would be with them at the birth had their morning already, including the pool of fluid on the kitchen floor and the interval when Mila had gone quiet over her breakfast. A car would come when they went downstairs. Ilan kept looking toward the hall, checking the bag through the open door.
+
+She turned on the shower.
+
+“Do you want me here?”
+
+“In the flat.”
+
+He went to the kitchen.
+
+The water felt good on her back. Washing her hair was more difficult. She had to stop with the shampoo worked into one side and wait, leaning against the tiles, her belly hanging heavily in front of her. When she could move again she rinsed too quickly. A slippery place remained behind her ear.
+
+Ilan was eating her unfinished toast when she came out.
+
+“Sorry,” he said.
+
+She shook her head. The sight of food made her feel briefly, violently sick. Then it passed and she wanted the toast back.
+
+He offered it. She ate a corner while he helped her into her shoes.
+
+Her mother reached her as they were getting into the lift.
+
+Samira had been awake since Mila's first message. She was trying to keep the morning ordinary; Mila could feel the effort through the brisk little account of where she was and how soon she could leave. Noor was coming too. They had eaten. They would bring the other bag.
+
+Mila had forgotten there was another bag.
+
+“Don't bring all the food,” she said aloud.
+
+“I've already taken some out.”
+
+The lift stopped on the floor below. A neighbour came in with two children and a folded scooter. He looked at the bag, then at Mila, and began moving everyone back out.
+
+“There's room,” she said.
+
+His younger child watched her for the rest of the journey. Mila watched the numbers above the door. Just before the ground floor, the next contraction began, and Ilan moved behind her so she could lean her weight against him.
+
+The child said something. She missed it.
+
+Downstairs, they had to wait for a delivery vehicle to clear the entrance. The car stopped beyond it, with its seat already turned and raised. Ilan put their bag inside. Mila stood under the building's shade, irritated by the few metres she still had to walk.
+
+Then the pain loosened. She looked back and found the neighbour holding the door, although they no longer needed it.
+
+“Good luck,” he said.
+
+She lifted a hand.
+
+On the way, Ilan found the tie she wanted in the side pocket of the bag. She gathered her wet hair and asked him to loop it through. He caught some of it under the fastening of her dress. She freed it herself.
+
+Amsterdam moved past the window in pieces. The pale underside of a canopy. A cyclist riding with a long parcel balanced against one shoulder. People waiting outside a bakery where the morning shade had not yet come down. At a crossing, their car paused for a woman who had stopped to retrieve something from her child's shoe.
+
+Mila shut her eyes. When she opened them, the crossing was behind them and Ilan's hand was waiting beside hers.
+
+* * *
+
+Safa met them in the room.
+
+Mila knew her face and the low, slightly rough voice. They had met twice in person, often enough for her to be relieved that it was Safa who took the bag from Ilan and asked whether she would like to stand or sit first.
+
+“Stand.”
+
+“Here, then.”
+
+There was a padded rail at the end of the bed. Mila leaned over it while Safa adjusted its height. Beyond the window, a planted roof sloped toward another wing of the hospital. Somebody had left a yellow jacket on the far side of the glass. She spent most of the next contraction looking at it.
+
+The journey and the last part of the morning were already in Safa's attention. She asked about the pain anyway. Mila showed her where it was worst, pressing both hands against the bottom of her back.
+
+Safa put a hand beside hers.
+
+“Here?”
+
+Mila moved it lower.
+
+The pressure helped. She stayed folded over the rail while Ilan learned where to put his hands.
+
+There was almost nothing in the room to watch. The fine mesh against the side of her belly went on following the baby as she moved. Safa had what she needed from it. Mila had chosen one small assurance at the edge of her awareness, and for a while she kept checking that it was there.
+
+Between contractions, she could talk. That surprised her each time. She would be unable to imagine wanting anything again, and then she wanted a drink, or the window shade moved, or for Ilan to stop rubbing the same patch of skin.
+
+He stopped at once.
+
+“You can leave your hand.”
+
+He did.
+
+Her mother arrived carrying the smaller bag. Noor followed with the one that was mostly food.
+
+Mila was sitting on the edge of the bed. She had been cold a moment earlier and was now too hot. Samira came close enough for Mila to take her hand, bent to kiss her, and remained bent because Mila did not let go.
+
+Neither of them said anything until the contraction had passed.
+
+“Your hair's wet,” Samira said.
+
+“I washed it.”
+
+“I can see that.”
+
+Mila laughed once, with no air behind it. Her mother smoothed a strand away from her mouth.
+
+Noor found space for the bags. She asked Safa where they could put the food, then took off her jacket and sat down. Her knee would not have let her stand for long. Mila was glad she had not tried.
+
+For a time, having them there made the room easier. Ilan could go to the toilet. Noor could find the lip balm without emptying everything onto the bed. Her mother knew how to hold her hair when she was sick.
+
+Then there were too many people.
+
+Ilan was saying something to Safa. Her mother was wiping the side of her face. Noor had opened a container, and the smell reached Mila before she knew what it was.
+
+“Please stop.”
+
+They all did.
+
+She could not explain which thing she meant. Another contraction was starting. She caught at the rail and someone closed the container. Samira moved away. Mila wanted to call her back, but by then there was no room to do anything except breathe.
+
+Afterward, Safa stayed in front of her.
+
+“Do you want the pain relief we talked about?”
+
+“Yes.”
+
+“I'll arrange it.”
+
+Mila nodded, then nodded again when Safa was already making room beside the bed.
+
+The anaesthetist came while Noor and Samira were outside. He had warm hands. Mila had to sit still through a contraction, curled forward with Ilan in front of her, and for several seconds she hated them both for asking it.
+
+Then it was done. They helped her onto her side.
+
+The relief arrived unevenly. One place in her back held on after the rest had eased. Safa changed her position and waited with her. Gradually the last hard edge went too.
+
+Mila listened to herself breathing.
+
+Ilan was still standing beside the bed. She moved her foot, and he reached for the cover before she had decided whether she wanted it off.
+
+“Sit down,” she said.
+
+He sat. His hair had dried in a small crest where she had caught hold of it earlier. She reached out and flattened it.
+
+“Did I hurt you?”
+
+“A little.”
+
+“Sorry.”
+
+“It's all right.”
+
+She left her hand on his head. He leaned forward until his forehead rested against the mattress.
+
+Samira came back alone. Noor had gone to get something hot to drink. The room had lowered its light, although outside it was still bright.
+
+“You should sleep if you can,” Safa said.
+
+Mila thought she could not possibly sleep with everything still happening. Then she woke and her mother's chair had moved.
+
+Samira was beside the window, looking out. Ilan had left the room. For a moment Mila did not know whether she had missed something.
+
+“Mum?”
+
+Her mother turned immediately.
+
+“He's getting food. Safa's just outside.”
+
+“Come here.”
+
+Samira brought the chair back.
+
+Mila shifted a few centimetres and discovered that she could not get comfortable by herself. Her mother helped with the pillow behind her shoulder. A strand of Samira's hair caught on Mila's lip. She blew it away, and Samira tucked it back.
+
+“Is it very slow?” Mila asked.
+
+“Safa says it's going well.”
+
+“That's different.”
+
+“It is.”
+
+Mila watched her mother's hand on the bed. She was rubbing the edge of the sheet between her finger and thumb.
+
+“Are you worried?”
+
+Samira looked at her.
+
+“Yes. A bit.”
+
+The answer made Mila's throat tighten. She had not wanted a lie, but she had not quite wanted that either.
+
+“Don't tell me anything bad.”
+
+“I wasn't going to.”
+
+“Even if you think it's useful.”
+
+Her mother nodded. She put her hand over Mila's, and after a while Mila stopped watching the door.
+
+* * *
+
+By the time Safa brought the back of the bed up, the yellow jacket outside had gone.
+
+There was pressure now, deep and insistent. Mila could feel where the contraction was going even through the relief. Following it took effort she had not understood she would need. After the first few pushes, her arms were trembling.
+
+“Rest this one,” Safa said.
+
+Mila rested. Someone held a cup for her. She drank too much and coughed, angry with the water, with the cup, with the cough that used up part of the interval.
+
+Ilan dried her chin.
+
+On the next contraction she tried again.
+
+The room had become very close. Safa, the assistant beside her, Ilan at Mila's shoulder. Her mother was on the other side. Noor had stepped out earlier and Mila could no longer remember when.
+
+Safa changed the support under her leg. The assistant caught a brief exchange from her and moved before Mila had understood it. They were quiet with each other. When Safa needed Mila, she said her name.
+
+There were stretches when Mila wanted everyone to be quiet, and others when Safa's voice was the only thing she wanted. She could not tell which it would be until the next contraction began.
+
+“I can't do another.”
+
+“Have a rest.”
+
+“I mean it.”
+
+“I know. Let everything go for a moment.”
+
+She let her head fall back. Ilan put a cool cloth across her forehead. She could smell his shirt, which had been clean when they left home.
+
+Her mother was still holding her hand. Mila opened her fingers and Samira loosened her grip, but stayed there.
+
+Then the pressure began again. Mila lifted her head before anyone asked.
+
+The baby moved lower. Safa told her so. Ilan looked, and his face changed in a way that annoyed her because she could not see what he was seeing.
+
+“What?”
+
+“Her hair.”
+
+Mila looked at him.
+
+He was smiling and frightened and trying to stop doing both.
+
+“Lots?” she asked.
+
+“I can't—some.”
+
+It was such an inadequate answer that she almost laughed. Then she needed the breath.
+
+Safa's voice brought her through the next part. Slower now. Wait. A few small breaths. Mila could feel herself making a sound she had never heard before. Her mother pressed her cheek briefly against Mila's temple.
+
+There was a pause. Mila wanted to push into it and Safa asked her to wait again.
+
+Then the rest of the baby came, with a sudden easing and movement and a wet weight being lifted toward her.
+
+“Mila. Put your hands here.”
+
+She put them where Safa showed her.
+
+Her daughter lay on her chest, slippery beneath the towel, one leg drawn up and one arm making a slow, furious movement beside her face. She was crying. Mila could feel the cry against her skin before she could properly look at her.
+
+“Hello,” Ilan said.
+
+He said it again.
+
+Mila tried to see the whole face. There was too much of the baby's cheek against her and too much towel. She moved a corner away, and the assistant helped her settle the little head higher.
+
+The baby's mouth opened. Her tongue was astonishingly small.
+
+Mila began to cry, which made looking more difficult. She wiped her face with the heel of one hand and was immediately afraid she had not left enough hands beneath the baby.
+
+“I've got her,” Ilan said.
+
+He had one hand there, barely touching, while Mila's other arm held most of the weight. It was enough. She wiped her eyes again.
+
+Her mother had let go of her hand. Samira was sitting back in the chair, both palms over her mouth.
+
+“Mum.”
+
+Samira leaned forward.
+
+Mila did not know what she had meant to say. She wanted her mother to look, but her mother was already looking. She wanted to show her the baby she had been holding for less than a minute.
+
+“I know,” Samira said, although Mila had said nothing else.
+
+She kissed Mila's damp hair. Then she had to take a tissue from the assistant and blow her nose.
+
+Below the towel, the baby's toes opened against Mila's stomach.
+
+Things were still happening at the other end of the bed. There was another cramp, smaller and unwelcome. Safa told her the placenta was coming. Mila had known about that and had somehow forgotten it entirely.
+
+She wanted everyone to leave her alone. She also wanted them to finish whatever remained to be done so she would not have to think about it.
+
+Safa explained the small repair she needed and checked that Mila was comfortable before beginning. Ilan sat close enough for their shoulders to touch. The baby had stopped crying. She made little movements with her mouth against Mila's skin.
+
+“Is she looking for milk?” Mila asked.
+
+“She may be,” the assistant said. “We can help you try.”
+
+Mila looked down at the damp, dark top of her daughter's head.
+
+“In a minute.”
+
+There was a minute. Perhaps more. Ilan's hand rested on the towel, and Mila could hear her mother speaking quietly to Noor through the open door.
+
+* * *
+
+Noor came in carrying nothing. That was the first thing Mila noticed. All day there had been bags, cups, clothing, things being found and moved. Noor stood just inside the room with her hands empty.
+
+“Come and see,” Mila said.
+
+She came to the bed.
+
+The baby had fed for a little while, with more help than Mila had expected to need. Now her mouth was open against Mila's breast. One ear had been folded under the edge of the towel. Noor freed it gently with a fingertip.
+
+“Selma?”
+
+Mila looked at Ilan. He nodded.
+
+“Selma.”
+
+Noor said it very quietly, looking at the baby. Then she bent and kissed Mila on the forehead, keeping her hand beside Mila's face for a moment afterward.
+
+Mila had been kissed there by Noor for almost as long as she could remember. As a child she had sometimes ducked it, especially when there were people around. Now she turned into the palm without thinking, and Noor stroked her cheek with her thumb.
+
+“You're tired,” she said.
+
+Mila nodded. She had begun crying again. Nobody seemed surprised this time.
+
+They stayed until the room grew dim. Ilan ate standing beside the window, looking back at the bed between mouthfuls. Samira put things within reach that had already been within reach. Noor moved a chair out of Safa's way.
+
+Before she left, Samira asked if Mila wanted her in the morning.
+
+“Yes.”
+
+“Early?”
+
+“I don't know.”
+
+“I'll be awake.”
+
+Mila wanted to tell her to sleep. She was too tired to get through the small argument that would follow.
+
+Safa's shift ended soon afterward. The woman taking over had been with them briefly during the afternoon. She came close so that Mila could see her, said her name again, and asked whether the soreness had eased since the last change in her relief. Safa touched Mila's shoulder before she went.
+
+The room belonged to the three of them now, with help on the other side of the door.
+
+Ilan lay down in the chair that had unfolded beside the bed. He fell asleep while Mila was still arranging a pillow. She listened to him for a while. One of his breaths was different from the others, a small rough catch she knew from home.
+
+She was exhausted. The light was low. Selma slept in the cot beside her, close enough for Mila to reach without sitting up.
+
+Mila could not sleep.
+
+Every time she closed her eyes, some part of the birth happened again. Not in order. Ilan's face when he had seen the hair. The sudden movement of the baby arriving. The cup against her teeth. Then a place in her body would hurt and she would be awake, listening.
+
+She looked into the cot.
+
+Selma's face had changed already. Or perhaps she was only seeing it from a different angle. The swelling around her eyes made her look cross. Her lower lip shone. She had one hand beside her head, the fingers loose now.
+
+Mila brought her own hand to the edge of the mattress and left it there.
+
+She had seen Selma often before today. She and Ilan had looked at the little face turning in the womb, argued amiably about the nose, watched a foot push out and draw back. Once, much later than either of them should have been awake, they had followed her through a long quiet interval in which she did almost nothing. Ilan had fallen asleep then too.
+
+Mila knew where that memory was. She could open it from either side of the bed at home. For now she watched the mouth in front of her, which made a sucking movement and went still.
+
+The room was warm enough for the baby and too warm for her. She moved the cover off one foot. Somewhere along the corridor a door closed, followed by two people speaking so quietly she could hear only the rise and fall of their voices.
+
+Selma began moving her head.
+
+Mila waited. A small sound came, then another. She woke Ilan because she could not safely lift her from that position yet.
+
+He was on his feet before he had understood where he was.
+
+“She's here,” Mila said. “Can you give her to me?”
+
+He bent over the cot. They had both practised this, including the astonishing looseness of a newborn's head, but he took his time. Mila was grateful and impatient. She held out her arms while he sorted the blanket.
+
+Selma began to cry.
+
+“Just bring her.”
+
+He brought her.
+
+Getting comfortable took longer than it had in the afternoon. The pillow was wrong. Mila's shoulder hurt. Selma turned her face into the cloth and became furious with it.
+
+The woman on duty came when Mila called. Her name was Vera. She watched for a few moments, then helped Mila move Selma closer without pressing the back of her head.
+
+Mila could receive the small change in angle before she managed it with her arms. Vera let her feel it again, more slowly, and steadied her elbow while she tried.
+
+This time Selma latched, and the sharpness of it made Mila pull in her breath.
+
+Vera stayed. They adjusted once more. The pain eased enough for Mila to lower her shoulders.
+
+“Better?”
+
+“Yes.”
+
+“I'll be nearby.”
+
+For several minutes, it worked. Ilan sat beside them, holding the water where Mila could reach it. Selma's ear moved faintly as she swallowed.
+
+Then she stopped. Mila waited. She began again.
+
+The room offered to darken further, and Mila let it, leaving the light over her shoulder. The day's messages had collected somewhere out of the way. Food, the journey home, the first visits from the maternity team: arrangements she and Ilan had made weeks ago were moving around the actual hour of the birth. Someone would come to the flat tomorrow. Her mother's morning could remain undecided a little longer.
+
+Selma's fingers closed against her.
+
+Mila bent as far as she comfortably could and put her lips on the baby's hair. It was softer than it looked. She stayed there until her neck began to ache.
+
+When Selma let go, Ilan held her upright against his chest. Mila needed to go to the toilet. Vera came back to help her stand, waiting while she found out how much her legs could do.
+
+It was a short journey and she was glad to sit down at the end of it. She did not look at her body for long. There would be time to understand the swelling and the unfamiliar weight and the blood. At the basin, she discovered dried shampoo behind her ear and rubbed it away with a wet fingertip.
+
+Through the door she could hear Ilan talking.
+
+He was telling Selma about the curtains. Mila had no idea why. He described the small gap where they did not meet, then moved on to the window behind them. His voice was low and almost level, with none of the upward lilt people had been using all afternoon.
+
+“Your mum's coming back,” he said.
+
+Mila stood still, one hand on the basin.
+
+He kept talking. She could not hear the next few words because Vera was asking whether she felt dizzy.
+
+“No,” Mila said. “I'm all right.”
+
+Vera walked beside her anyway.
+
+At the bed, Mila reached for Selma before she had properly sat down. Ilan waited until she was settled, then laid the baby in her arms.
+
+He asked if she wanted anything else.
+
+“Stay here a bit.”
+
+He sat on the edge of the bed. Selma had her eyes open. She seemed to be looking somewhere between them, at the light or the shadow of Ilan's head. Mila watched until the eyes closed, and then watched a little longer.
+
+Eventually Ilan returned her to the cot. He lay down again, with his hand resting on the rim, and this time Mila slept first.
+
+* * *
+
+On the third afternoon, Pieter arrived with a bag of oranges and a dish he had been told to keep level.
+
+Mila was on the sofa. Sitting there required two cushions and a careful approach from the left. Getting up required help or considerably more time than she was willing to give it. She had begun leaving things on the floor because bending to put them on the low table hurt more than dropping them.
+
+Samira let Pieter in. He kissed her, then held out the dish with both hands.
+
+“Careful. The lid doesn't seal.”
+
+She took it from him and looked through the lid.
+
+“That can go straight in.”
+
+He took off his coat. Samira was already going toward the kitchen when he caught her sleeve and handed over the oranges too.
+
+“And these.”
+
+“Thank you.”
+
+Mila had seen Pieter twice during the pregnancy. At the second visit, he and her mother had occupied most of the kitchen while trying to agree where to go for lunch. He had wanted somewhere Samira said was closed. She had been right, but only about the old entrance. By the time they left, Mila had eaten.
+
+Now he stood at the end of the sofa and looked at Selma, who was asleep against Ilan.
+
+“Hello, Mila.”
+
+“Hello.”
+
+“How are you?”
+
+She considered saying fine. It was easier, but she would have to keep saying it for the rest of the visit.
+
+“Sore. She's been feeding most of the day.”
+
+“Have you managed to eat?”
+
+“Yes,” Ilan said, at the same time as Mila said, “Barely.”
+
+They looked at each other.
+
+“I ate standing up,” she said.
+
+“You said that was more comfortable.”
+
+“It was.”
+
+Ilan looked down at the baby, then back at her. He was trying to work out what he had missed. Mila could not have explained it very well. The maternity assistant had made her a plate and found a position that did not hurt, and she had eaten half of it before Selma wanted her again. It was nobody's fault. She would have liked a whole meal.
+
+Her mother put the dish in the kitchen and came back for Pieter's coat, which he still had over one arm.
+
+“Sit,” she told him. “I'll get you something.”
+
+“I've only just had lunch.”
+
+“Tea.”
+
+He sat in the armchair. Ilan asked whether he wanted to hold Selma.
+
+“Yes, please.”
+
+“She won't notice.”
+
+Selma noticed. Her face drew together as soon as Ilan lifted her away from his chest. By the time Pieter had her settled in the crook of his arm, she was making the little preliminary sounds Mila had learned to hear from another room.
+
+“She might need feeding,” Mila said.
+
+Ilan fetched the pillow from the other chair and put it beside her.
+
+Pieter looked down at Selma. One of her feet had escaped its covering. He laid the edge back over it and she pushed it out again.
+
+“All right,” he murmured.
+
+The sound stopped. Selma opened her mouth enormously, yawned, and relaxed into the same displeased expression she wore asleep.
+
+Mila left her where she was.
+
+Samira came back with the tea. She set Pieter's cup on the table and stood beside his chair, looking down.
+
+“Her face changes every time I see her.”
+
+“You've been here since nine,” Mila said.
+
+“Yes.”
+
+Samira touched the baby's loose sleeve. Pieter turned his arm a little so she could see her better.
+
+For a moment Mila remembered the two of them at a table long ago, talking while she waited for something she had been promised. The kitchen had been different. She could have found which one, and what she had wanted. She was tired, and left it at that: her mother's voice, Pieter leaning back with his hands around a cup, herself annoyed at how long grown people could take to finish a conversation.
+
+Ilan brought her a plate. This time she ate on the sofa, with the plate resting on a cushion and both hands free.
+
+Pieter and Samira talked about someone whose name Mila recognised but could not place. A move had gone badly. There were boxes in two cities and a bed in neither. Pieter had seen the room with the boxes. He was describing how their friend had made a passage through them, and Samira began laughing because she knew the room and had been trying to imagine where he could possibly sleep.
+
+Selma stirred. They lowered their voices without stopping.
+
+Mila finished everything on the plate. Ilan took it away and returned with more water. Then he sat on the floor beside the sofa, leaning against her legs.
+
+The room grew quiet. Pieter's tea cooled on the table.
+
+“You can give her back,” Mila said.
+
+He looked up.
+
+“If your arm's tired.”
+
+“In a minute.”
+
+She let him have the minute.
+
+When he did return Selma, he needed Ilan to take her while he got out of the chair. The baby objected to this transfer too. Mila opened her dress and settled her with less rearranging than yesterday, although she still needed the pillow.
+
+Pieter stayed long enough to drink some of the cold tea. Then Samira went with him to the door.
+
+Mila heard them speaking in the hall. She caught her own name, then her mother's tired laugh. Pieter said something about Thursday. Samira said she would let him know.
+
+After the door closed, Samira remained in the hall for a little while.
+
+“Mum?”
+
+“Yes?”
+
+“Are you going too?”
+
+Samira came back into view. She had her shoes in one hand.
+
+“I thought I'd leave you to rest.”
+
+Mila looked at Ilan, who was asleep against the sofa with his mouth slightly open. He had been awake for most of the previous night, walking Selma between feeds. There was a damp patch on his shoulder that neither of them had bothered to change.
+
+“Could you stay until she's finished?”
+
+Samira put her shoes down.
+
+She sat at the other end of the sofa and lifted Mila's feet onto her lap. One sock had worked halfway off. She pulled it back over the heel, then rested her hands on Mila's ankles.
+
+For a while they watched Selma.
+
+“Is that hurting?” Samira asked.
+
+“Less.”
+
+Mila shifted her wrist. The baby swallowed, paused, began again. Outside, someone on a balcony was calling down to a person in the courtyard. The same name, several times, with increasing irritation. Eventually the person below answered.
+
+Selma let go. A little milk remained at the corner of her mouth.
+
+Mila wiped it with the cloth and waited to see if she wanted more. She had learned not to decide too quickly. The baby's face moved against her once, then settled, warm and damp.
+
+“Mum.”
+
+Samira looked up.
+
+“Will you take her?”
+
+“Of course.”
+
+Her mother moved carefully so as not to wake Ilan. She helped Mila close her dress, took Selma, and settled back at the other end of the sofa.
+
+Mila lay down. She could see the side of her daughter's face above her mother's forearm. Samira was saying something to her, too quietly for Mila to hear. The baby made a small sound in reply.
+
+Mila meant to ask what she had said. Her eyes closed before she did.
+
+# The Second Violin
+
+Pieter had moved the tall lamp because he thought Ilan would need room for his bow.
+
+“It doesn't usually go that far,” Ilan said.
+
+“Good.”
+
+The lamp stood in the doorway now. Pieter considered it, then called for Adela, who came from the kitchen drying her hands.
+
+“Where was it?” she asked.
+
+Pieter pointed.
+
+She put it back.
+
+Ilan laid his case on a chair. The room was larger than the living room and kitchen of his own flat together. Beyond three tall windows, the tops of trees moved in the courtyard. He could see someone watering a balcony opposite, holding the nozzle out at an angle to reach a pot on the wrong side of the rail.
+
+He had brought his own stand. There was no score waiting in the room, no suggestion of where he should sit or how the sound might carry. Pieter's home had received him as far as the front door. After that, Pieter had had to come and open it.
+
+“You can use the connection here,” Pieter said. “Until you finish.”
+
+Ilan placed his small practice unit beside the case. He kept the room out of it and opened only his music and the family channel. The morning's message from the orchestra arrived with a correction to Friday's rehearsal time. Nothing else came forward.
+
+He tightened the bow and drew it over the strings.
+
+The sound returned from the far end of the room with a little more body than he expected. He tried another note, listened, then moved half a step away from the window.
+
+Pieter was watching him.
+
+“Too loud?”
+
+“No.”
+
+“I can close the door.”
+
+“Leave it for now.”
+
+It was the first time Ilan had played without a mute since Selma came home. In the flat, even with the sound reduced, he listened for her through everything he did. A high note from the violin could turn into a cry before he had finished it. Sometimes there had been no cry. Sometimes Mila had been calling him for several seconds.
+
+She had found Pieter's offer more acceptable than his proposal to practise in the bathroom.
+
+“Go,” she had said. “Noor's here. Be back by four.”
+
+Then she had handed him a cloth he had been looking for with one hand while holding the baby with the other. It was over his shoulder.
+
+Now he had both arms and a whole room. He began with slow notes, getting the weight out of his right shoulder. He had carried Selma for much of the night. The muscles wanted to hold the bow as firmly as they had held her.
+
+Pieter sat down near the open door. Adela brought him a glass of water and spoke quietly about an appointment. Ilan played through their conversation. That helped. He had no desire to give a concert while discovering which parts of his body were still asleep.
+
+He worked on a short run from the last movement of Bach's D minor concerto for two violins, first slowly, then with different stresses. The notes were easy to find. At speed, his third finger was arriving heavily and making the turn sound laboured. He loosened his hand and began again.
+
+On the sixth repetition Pieter got up.
+
+“Am I bothering you?” Ilan asked.
+
+“I'm going to get a pear.”
+
+He returned with two, but Ilan's hands were occupied. Pieter put the second on the table.
+
+After the fast movement, Ilan opened the slow one.
+
+His part began it. A held note, then the line descending by small steps before turning upward again. He had known the notes since he was a boy. Back then he had wanted to make them last as long as possible, as though speed alone distinguished this music from the exercises his teacher made him play.
+
+He knew better now and still sometimes did it.
+
+The other violin would enter before his phrase had finished. He heard Daria's entrance in his head, bright at the front of the note, already drawing the music onward. He tried letting his own line continue without leaning so heavily on it.
+
+For a moment it worked. Then he used too much bow and had to hurry the end.
+
+He stopped.
+
+Pieter looked up.
+
+Ilan tried again, beginning farther back. His left hand knew the route. His right had to be persuaded to leave enough for what came next.
+
+He stopped in the same place.
+
+“Is there more of that?” Pieter asked.
+
+“Quite a lot.”
+
+“I wondered.”
+
+Ilan lowered the violin.
+
+“Would you like me to play it through?”
+
+“Eventually.”
+
+Pieter picked up his pear. Ilan went back to the place where he had spent the bow too soon.
+
+* * *
+
+By the following Tuesday, Adela no longer came to see who was playing.
+
+Ilan knew which chair could take the case without making Pieter move something. There was water beside it, and a plate he was expected to use if he ate. He had left a smear of pear juice on the stand the first afternoon. Pieter had found this considerably more interesting than his intonation.
+
+The visits occupied two afternoons a week. At home, Ilan took Selma when he returned, and Mila went out or lay down or sat in the kitchen eating something he had reheated twice. He liked the hour with the baby against him after practising. He would still be hearing a passage and she would be occupied with the lamp or the inside of her mouth. He had tried humming the Bach to her. She preferred the noise he made while finding a clean nappy.
+
+Today he was late. Selma had filled the last clean outfit in the bag just as he was leaving. He arrived at Pieter's to find a woman in the hall putting on her coat.
+
+She had one glove between her teeth and was trying to free the other from a sleeve. Pieter held the sleeve for her. Neither spoke until she had her hand through.
+
+“Next week, then,” she said.
+
+“If you're sure.”
+
+She nodded, glanced at Ilan's case, and went out.
+
+Pieter stood beside the door after it had closed.
+
+“I've brought the thing Mila mentioned,” Ilan said. “For the window.”
+
+“What thing?”
+
+“The catch.”
+
+“Oh. Yes.”
+
+Ilan put it on the kitchen counter. Adela would know where it belonged. He began unpacking in the other room while Pieter remained in the hall.
+
+After a few minutes, he came and sat down.
+
+Ilan played the fast passage again. It was easier now, although he could spoil it by trying to prove that to himself. He took it below performance speed and listened for the separate notes.
+
+When he paused, Pieter asked about Selma.
+
+“She's beginning to look at us.”
+
+“She looked at me.”
+
+“You were in front of a window.”
+
+“I thought she was interested.”
+
+“She may have been.”
+
+Pieter smiled. Ilan took a drink.
+
+“Do you want the rest of the slow one?”
+
+“Yes.”
+
+This time he let the accompaniment sound in the room. His practice system supplied the lower strings and the other solo part at the pace he asked for. It knew the places where he tended to wait, and followed him without making the support sound hesitant. Daria had given him a recent rehearsal take to work with. Her recorded playing remained available separately; for now he used an adjustable partner that could try the passage several ways.
+
+The second violin was Ilan's. He began, and the other part entered above him. He could feel his attention wanting to turn toward the absent player.
+
+Pieter leaned forward in his chair.
+
+Ilan played through the first long exchange. The two lines rose at different times. While one moved, the other seemed to hang above it, and the changing sound below made the held note acquire an ache it had not possessed a moment before. He reduced the pressure of the bow. The phrase continued, softer now, with enough left to reach its end.
+
+He kept going.
+
+Halfway through, Pieter closed his eyes. Ilan looked away. Being watched had never troubled him as much as seeing someone begin to listen.
+
+When he finished, Pieter remained still until the accompaniment had ended.
+
+“That's what was missing.”
+
+“The other violin?”
+
+“Among other things.”
+
+Ilan put the instrument down. He was hungry enough now to eat whatever Adela had left for them.
+
+Over lunch, Pieter asked whether the other player would sound like that.
+
+“Some of it.”
+
+“Will she let you go that slowly?”
+
+Ilan looked at him.
+
+Pieter reached for the bread.
+
+“It seemed to be waiting for you.”
+
+“It was.”
+
+“I liked it.”
+
+“So did I.”
+
+He could already hear what Daria would say.
+
+* * *
+
+Daria said nothing about the pace until they had played the opening twice.
+
+Then she took her violin from her shoulder and rubbed the mark beneath her jaw.
+
+“I can't get across there.”
+
+She gave him the place. Ilan opened it beside his own memory of what they had just played. He could hear her line trying to rise while his still held the weight of the previous phrase.
+
+“You can come through.”
+
+“Then you come through with me.”
+
+They tried it. He made room sooner. Her answer lifted, and for three or four bars he liked it very much. Then she carried the movement forward and he felt rushed.
+
+He stopped before she did.
+
+“Too much?” she asked.
+
+“For me.”
+
+She nodded, considering. They were in a rehearsal room with a dead patch near the door and a radiator that had survived three replacements of the building's heating. It no longer heated anything. Someone had put a small succulent on it.
+
+Daria moved away from the dead patch.
+
+“Again.”
+
+They had played together since they were teenagers. Daria had been the first person his age who could make him forget to admire his own playing. He would be concentrating on producing a beautiful sound and she would do something beside him that made him want to answer before he had decided how.
+
+For several years she had also been his brother's wife.
+
+When that ended, Ilan had continued seeing his brother and stopped knowing how to call her. She had asked for help moving out. He had said he would check the day. By the time he answered, she had done it.
+
+They had worked together since. There had been tours and recordings and long afternoons when they could still make each other laugh. She no longer told him much about her life. He sometimes discovered things from someone else and had to decide whether asking her would make it worse.
+
+Today she wore a shirt he remembered from before the marriage. A tiny repaired place beside the cuff had been worked in a brighter thread.
+
+They started again.
+
+This time Daria held back at the top of her phrase. Ilan felt the loss of movement before he knew what he wanted to change.
+
+“No,” he said.
+
+She lowered her bow.
+
+“You liked it the other way,” she said.
+
+“Up to there.”
+
+“Yes. So did I.”
+
+She sang his line under her breath, beating the pulse against her leg. Her singing voice was low and unreliable. At the difficult place she abandoned the pitch and made a small pushing sound.
+
+Ilan laughed.
+
+“Do that,” she said.
+
+“The noise?”
+
+“Please don't.”
+
+He set his bow on the string.
+
+They spent another twenty minutes on the slow movement. Their practice layer held the alternatives where they could return to them, and could supply the lower parts when they wanted to hear what a change did to the harmony. Once, it offered a bow distribution that saved Ilan from the cramped change he had been making. He tried it and kept it.
+
+They did not settle the pace. They found a way through the opening that both wanted to play again.
+
+Then Hanne came in and asked why they were still there.
+
+“We have the room until three,” Daria said.
+
+“It is three.”
+
+Hanne stood aside while they gathered their things. She conducted the chamber orchestra and taught on afternoons when the orchestra did not need her. Today three young wind players waited behind her, each holding a different objection to the arrangement they were about to rehearse. One of them was eating an apple as if it had offended him.
+
+In the corridor, Daria checked the time.
+
+“I have to go.”
+
+“Of course.”
+
+She was already walking when she turned back.
+
+“Has she got a name?”
+
+“Selma.”
+
+“You didn't tell me.”
+
+“I thought—”
+
+He had put the announcement where friends would see it. He did not know whether Daria still received things from there.
+
+“Selma,” she said. “That's good.”
+
+“Would you like to see her?”
+
+“Yes. Send me something.”
+
+He sent a few seconds from breakfast, Selma awake in Mila's arms, her face turning toward a sound just outside the frame. Daria watched beside him.
+
+“She's got your ears.”
+
+“Poor child.”
+
+“Your ears are fine.”
+
+She touched his sleeve and went down the stairs. He stood where she had left him, then remembered that he was supposed to buy mushrooms.
+
+* * *
+
+The orchestra made their opening sound too careful.
+
+Ilan felt it before Hanne stopped them. The two solo parts had fitted beautifully over the accompaniment they had used alone. Here, with the lower strings in the room, he could hear how much the phrase wanted to move. He was lingering over something the harmony had already left behind.
+
+Hanne turned to the cellist.
+
+“From there. Just you and the keyboard.”
+
+Petra sat forward. The harpsichord answered her, its clear attacks filling the spaces around the cello's longer sound. Without the upper parts, the pulse was easy to hear.
+
+Ilan listened with his violin lowered.
+
+“Now join,” Hanne said.
+
+They joined. He found somewhere different to place the weight of his opening. Daria entered, and the two lines crossed without the little loss of motion they had been working around.
+
+Hanne let them continue.
+
+He had expected her to stop at the next turn. She didn't. He looked up and found that her hand had become smaller, indicating the pulse while her attention moved among the players. The room carried them into the middle of the movement.
+
+At the first break, Daria leaned toward him.
+
+“That.”
+
+“Yes.”
+
+They opened the few seconds together. Petra's bow changed direction beneath them. Ilan had heard her countless times from inside the violin section; standing out here, he had been concentrating so hard on Daria that he had scarcely listened to her.
+
+The break ended before he had finished his drink.
+
+They were also rehearsing a new work, written for this ensemble, which asked the two violinists to spend long passages inside a sound that changed its apparent distance as they played. The first time Ilan had tried it, he had turned to find the musician behind him and discovered an empty chair. Today the real viola supplied the close edge of the sound, with its altered continuation arriving from farther out in the room. He liked the join when he could hear it. The composer, attending from Porto, liked it less audible.
+
+They tried both. Daria preferred his version, which was agreeable of her until she began explaining it much better than he had.
+
+By the time they returned to Bach, his neck was stiff and the room had grown warm. A player near the back had taken off both shoes. Hanne noticed when she stepped around a case and nearly stood on one.
+
+“Under your chair, please.”
+
+He moved them with his heel.
+
+The last movement went faster than Ilan expected. He followed close behind Daria, the same figure beginning again before she had finished with it. He had to resist the desire to hurry and catch her. Then the music widened. Their bows worked hard at the repeated chords while the moving lines passed into the ensemble.
+
+Petra was grinning.
+
+Ilan felt the beat in his forearm. The sound had weight now, the lower instruments driving beneath the strings, and he wanted more of it. He glanced toward Daria. She was already looking at him.
+
+They came out of the passage together.
+
+Hanne stopped them several bars later.
+
+“Again from before the chords.”
+
+Ilan reset his bow immediately. Daria did the same. Someone behind them groaned because it was almost time to leave.
+
+They played it again.
+
+Afterward, Ilan walked with Daria as far as the tram stop. She was buying food on the way home and asked whether the market at the next stop was still open late. He knew it was. Mila had sent him there twice in the previous week.
+
+His brother reached him while Daria was looking for her tram.
+
+Ilan moved the call out of his attention. He had done it quickly enough that he hoped she had not noticed. Then he saw her face.
+
+“You can answer,” she said.
+
+“It can wait.”
+
+Her tram was arriving. She stepped toward it, then stopped beside the open door.
+
+“Friday. Same opening?”
+
+“Yes.”
+
+She nodded. Inside, she found a place to stand with the case between her feet. He could see her through the window as the tram pulled away. She was looking down, reading something.
+
+He called his brother back after he had crossed the road.
+
+* * *
+
+On the last afternoon before the concert, Pieter asked him to wait.
+
+Ilan had just set down the practice unit.
+
+“Before you connect that.”
+
+“All right.”
+
+Pieter went into the room beyond the kitchen. Ilan heard his voice, a pause, then his voice again. He unpacked the violin and checked the bow hair. One loose hair caught against the case lining. He removed it while he waited.
+
+When Pieter returned, he closed the inner door.
+
+“Go ahead.”
+
+Ilan opened the session until four and called up the rehearsal. He wanted the lower strings today, with enough of Daria's part to hear where he met it. Pieter stood beside the window, watching the man on the opposite balcony work a collapsed shade back into its track.
+
+“Will you be comfortable tomorrow?” Ilan asked.
+
+“Why?”
+
+“The seat. I asked for an aisle.”
+
+“That should be fine.”
+
+“Mila's beside you.”
+
+“She told me.”
+
+Ilan adjusted the stand, although he knew the whole part. He liked having the score in a fixed place while he played. The small marks from the last rehearsal were there, with Daria's suggested bowing beside his.
+
+Pieter came away from the window.
+
+“You don't have to play quietly.”
+
+“I wasn't going to.”
+
+“You look as though you're about to.”
+
+Ilan laughed and began.
+
+The slow movement passed without interruption. He had intended to stop at the troublesome change, but it came easily enough and he wanted to hear what followed. In the room, the accompaniment moved with the pace of their rehearsal. His own part rested inside it more comfortably now.
+
+At the end, Pieter let out a breath.
+
+“You've changed it.”
+
+“A little.”
+
+“I liked the other one.”
+
+“You may like this one tomorrow.”
+
+“I like it now.”
+
+Ilan put down the bow. Pieter was frowning at his own explanation.
+
+“You used to stay longer in that place.” He moved one hand, unable to locate it more precisely. “Near the beginning.”
+
+Ilan played a few notes.
+
+“Yes. There.”
+
+He went back and played it as he had on the first afternoon. It was still beautiful. In this room, with nobody else trying to carry a phrase across his, he could let it spread.
+
+Pieter sat back.
+
+Ilan continued a little farther than he needed to. Then he put the violin in its case and loosened the bow.
+
+Pieter asked if he had time to eat.
+
+He checked. Mila was out with Selma and Samira; they would be home at four. There was time.
+
+They ate at the kitchen table. Adela had left something in the oven and instructions Pieter could see from where he sat. He obeyed the first and forgot the second until Ilan asked about the sauce.
+
+“Underneath,” Pieter said.
+
+They found it. Ilan poured too much onto his plate, and Pieter passed him another piece of bread.
+
+For most of lunch they talked about a neighbour who wanted to grow a lemon tree in the courtyard. Pieter thought the place he had chosen would never get enough light. He had said so. The neighbour had planted it anyway.
+
+“Has it died?” Ilan asked.
+
+“No.”
+
+“How long has it been there?”
+
+Pieter considered.
+
+“Three years.”
+
+Ilan began laughing. Pieter tried to explain that survival was not the difficulty, but by then Ilan was laughing too much to help him.
+
+* * *
+
+In the hall by the IJ, Ilan could hear the audience before he could see them.
+
+They had played the new work from inside the violin section. Now the chairs were being moved for Bach, and he had come offstage with Daria to leave room. The composer had received her applause from Porto, standing in a rehearsal room with one hand resting on the back of a chair.
+
+He had always liked that part: the indistinct conversation, an occasional laugh close enough to be separate, chairs moving. Someone out there was still deciding where to put a coat. Someone else had brought the wrong glasses or was explaining why they disliked the piece he was about to play.
+
+Daria stood beside him, checking the fastening at her cuff. The violin rested against her hip.
+
+“Can you do this?”
+
+He held his instrument away from her and closed the fastening with his free hand. It took two tries.
+
+“Too tight?”
+
+She rotated her wrist.
+
+“Fine.”
+
+Petra went past carrying her cello. There was a short delay while a chair was moved. Then the door ahead opened and Daria stepped through.
+
+Ilan followed her into the light.
+
+Pieter was easy to find. He had dressed more formally than anyone around him and was sitting very straight, with Mila beside him. She lifted her hand a little. Ilan smiled at her before turning toward the orchestra.
+
+The other musicians were already seated. He could see the harpsichordist's hands resting above the keys and Hanne waiting until the room had settled. The sounds from the audience diminished without disappearing entirely.
+
+Ilan set the violin beneath his jaw.
+
+The opening came briskly, the figure entering among the strings and travelling through the ensemble. Under his fingers, the familiar notes felt unusually near. He could hear the little bite at the beginning of each one, more clearly than he wanted to. He lightened his bow and listened outward.
+
+Daria was there. Petra farther back. The viola sound entered beneath the violins, rougher at its edge than anything the rehearsal room had given him.
+
+He had performed this concerto often enough to know where he tended to get ahead of himself. As their lines began to trade, he felt the temptation and let it pass. Daria's sound was more brilliant in the hall, and he found the next phrase waiting beneath his fingers.
+
+The audience was gone from his immediate attention. He was aware of the room through what it gave back. A note lasted differently here. The chord behind him released and left his own line exposed for a fraction longer than in rehearsal. He could use that, provided he did not begin admiring it while he played.
+
+They reached the end of the first movement. Someone clapped once, then stopped. Ilan lowered the violin and eased his thumb.
+
+Hanne waited. Daria looked at him. Her face was flushed.
+
+He put the instrument back under his jaw.
+
+The slow movement began in his own hands.
+
+He gave the opening less weight than he had at Pieter's. The lower strings moved beneath it, and he felt how little he needed to press for the sound to reach. He followed the descending notes through the low turn and up again. Before his phrase could settle, Daria entered.
+
+He knew her entrance so well that its softness surprised him.
+
+She was not holding back. The note had a clear centre, but its edge arrived gently, and his own line seemed suddenly too emphatic beside it. He eased the pressure without losing the bow's movement. For an instant he heard them almost as if he were sitting elsewhere.
+
+Then he had to change strings and the work returned to his hand.
+
+The phrase passed between them. A held note in Daria's part grew tense against the harmony underneath; his moving notes crossed it, then gave her somewhere to descend. He heard her take that descent without slowing, carrying its softness onward. He answered more lightly than he had intended.
+
+At the place Pieter liked, he wanted to linger.
+
+Petra's line was already moving. Daria had begun the rise they had spent so long trying to reach. Ilan let his bow travel, saving the weight until later in the phrase. The sound opened there. He had not expected the later note to feel so generous.
+
+Hanne's left hand remained lifted. He could see her listening toward the lower strings. The pulse held, spacious enough now for the two violins to move around it without dragging it after them.
+
+Daria drew a little more sound from her instrument. Ilan followed. Their lines crossed again, one continuing through the other's pause, until he could no longer attend to his own part without hearing what she was doing beside it.
+
+There were things he wanted to ask for. A little less here. Wait there. Once, she gave him exactly the space he had wanted. Another time she went on, and he went with her and preferred it.
+
+He felt an unreasonable delight in that.
+
+The long phrases began their way toward the end. His right shoulder was tired. He moved his elbow slightly and let the bow do more of the work. Daria's sound thinned above his, then strengthened as the harmony changed beneath them. He knew every note still to come. He wanted to play all of them.
+
+They reached the last chord with the orchestra. Hanne held the ending until the sound had room to fade, then lowered her hand.
+
+Ilan breathed out. Daria looked down, smiling at something he could not see.
+
+The final movement began before he had quite let go of the slow one.
+
+Now the two violins followed each other so closely that the figure seemed to be catching itself. The short notes had spring. Daria pressed forward, and he answered with more bite than he had used in rehearsal. Behind them, Hanne brought the ensemble in firmly.
+
+The first passage of repeated chords arrived. Ilan set the bow across two strings and felt the resistance against his fingers. Daria was beside him, bow moving with his, while the running lines went into the orchestra.
+
+Petra's whole upper body moved with the phrase. The young violinist behind Daria leaned into his part. Ilan could hear the sound gathering across the stage and wanted to laugh, but he needed his jaw where it was.
+
+Then they were out of it and moving again.
+
+Daria turned toward him at the next entrance. Her eyes were bright. He had seen that look in a school room, in a cold hall before an audience of eleven, at a recording session that had gone on long past midnight. He answered her before the thought had finished.
+
+The music rushed onward. He lost the clean edge of two notes in a crossing and was already beyond them, listening for the return of the ensemble. It came with enough force to lift him into the last stretch.
+
+When they finished, his bow was still raised.
+
+The applause arrived through the ringing in his ears. He lowered his arm and looked at Daria. She was laughing now, silently, trying to get her breath back.
+
+He bowed when she did. Someone in the orchestra tapped a foot against the floor. Hanne brought Petra up with the others, and Ilan stepped aside so the audience could see them.
+
+Mila was clapping with her hands high. Pieter had leaned forward, his coat open now, and was looking past Ilan toward the players behind him.
+
+* * *
+
+They had the interval before Ilan had to return to the violin section for the second half.
+
+In the corridor, he and Daria stood beside a window that did not open. He wanted cold air on his face. The air in the building was comfortable and entirely insufficient.
+
+“Your entrance,” he said.
+
+“Which?”
+
+“The slow one.”
+
+She made a small movement with her shoulder.
+
+“I heard how you started.”
+
+He nodded. He had been about to explain something and found that he would rather keep standing there with her.
+
+Petra passed them and asked whether they were coming out afterward. Daria said yes. Ilan said he could stay for one drink if Mila was comfortable with the time.
+
+“Bring her,” Petra said.
+
+“She's probably going home at the interval.”
+
+“Ah. Of course.”
+
+Daria asked Petra where they were going. While they discussed it, Ilan opened the family channel. Selma was asleep. Noor had sent a picture of Samira asleep in another chair, with the baby safely in her cot beside her. Mila was in the foyer, looking for him.
+
+He found her with Pieter near the stairs.
+
+She kissed him and kept a hand on his arm afterward.
+
+“I liked watching you.”
+
+“You couldn't hear me?”
+
+“I could hear you. I liked watching you.”
+
+Pieter was holding a glass of water. His other hand rested on the rail.
+
+“That last part,” he said. “You never played me that.”
+
+“I did. You went to get a pear.”
+
+“All of it?”
+
+“Probably not.”
+
+Pieter shook his head, smiling. Mila reached over and straightened a folded corner of Ilan's collar.
+
+They talked until he had to go back. Mila would stay for the second half after all; Samira and Noor had told her to enjoy the evening. She might come for the drink too. Ilan wanted that very much and tried not to make her promise.
+
+Before he left them, Pieter asked about Tuesday.
+
+“You can still come.”
+
+“I was hoping to.”
+
+“Good. Adela wants to know whether to cook for you.”
+
+“Tell her yes.”
+
+He returned to the corridor. Daria had her case open and was searching one of its narrow pockets.
+
+“What have you lost?”
+
+“Cloth.”
+
+He gave her his. She wiped the rosin from beneath her strings, then held it out.
+
+“Keep it until the end.”
+
+She put it on the chair beside the case. He took a drink and rolled his right shoulder once.
+
+From the stage, the harpsichord sounded a few separate notes. Someone was checking its tuning. Daria listened, then hummed the beginning of the slow movement under her breath.
+
+Ilan came in above her.
+
+She stopped and laughed.
+
+“Too high.”
+
+“That's where it is.”
+
+“For you.”
+
+He began again, lower this time. She found the other part, and they sang badly together until the call came to take their places.
+
+# The Morning
+
+Pieter had meant to be dressed before Renske arrived.
+
+At half past ten he was still at the desk in his dressing gown. He had gone back to change a sentence and found he had deleted something he still needed. It was in an earlier version. There were several of those, and he had started reading one instead of looking for the missing passage.
+
+Adela came to the door.
+
+“Half an hour.”
+
+“I know.”
+
+“You knew at ten as well.”
+
+He found it and copied it across. The sentence below it no longer made sense.
+
+“Don't wait for me,” he said.
+
+“I'm not going anywhere.”
+
+She was waiting to change the bed. He had forgotten that.
+
+He saved the passage and stood up. For a few seconds his legs wanted him to reconsider. He put a hand on the desk, waited, then went through to the bedroom.
+
+The shirt he had chosen was lying on the chair. Adela had put another beside it.
+
+“What's wrong with that one?”
+
+“Nothing. You said the collar bothered you.”
+
+“It does.”
+
+He took the second shirt.
+
+He could still lose an entire morning in work. What had changed was the afternoon. Once he had spent the morning, he could not always have that too. The previous day he had gone to a meeting he had agreed to months earlier, with people who were pleased to see him and careful not to ask too much. Afterwards he had slept. At six he had opened the file and read the same passage three times without finding the place he wanted to change.
+
+He had cancelled the next meeting before going to bed.
+
+In the bathroom mirror his hair was standing out above one ear. He wet it and pressed it down. It rose while he was brushing his teeth.
+
+Renske rang eleven minutes early.
+
+He opened the door still holding the comb.
+
+“I can come back.”
+
+“No.”
+
+She looked at his hair.
+
+“The other way.”
+
+He tried. She took the comb, turned him slightly towards the light and did it herself.
+
+“There.”
+
+“Thank you.”
+
+She gave it back and stepped past him into the hall.
+
+* * *
+
+She had been coming on Tuesday mornings for four weeks. Before that, he had last seen her at lunch more than a year earlier, when she had spent most of the meal telling him about a woman who had moved into the flat below hers and started keeping bees.
+
+He had asked about the bees when she first came here.
+
+“Gone,” she had said. “Both of them.”
+
+“Both bees?”
+
+“The woman and her husband. There were considerably more bees.”
+
+Now she knew where he kept the cups. She put hers on the small table by the window and took out the reading surface he had given her. She preferred its larger type to the one she carried with her.
+
+“I've finished,” she said.
+
+Pieter sat down.
+
+When he had asked her to read it, she had said she was busy until the end of the month. He had told her there was no hurry, then begun counting the days.
+
+“Already?”
+
+“You can't complain about how long I take and then complain that I've finished.”
+
+“I didn't mean to complain.”
+
+“I know.”
+
+She set the surface between them. He could see the places she had marked along its edge. Fewer towards the end. He tried not to read anything into that.
+
+“There's one here.”
+
+He reached to enlarge the text. She moved his hand away and found it herself.
+
+The passage was about the kitchen in the flat they had shared.
+
+“The cupboard opened the other way,” she said.
+
+Pieter read it.
+
+“Did it?”
+
+“You had to close it before you could get to the sink.”
+
+He saw her standing there, a saucepan in one hand, waiting for him to finish whatever he was taking from the cupboard. He had remembered the doors in the next kitchen.
+
+“Yes.”
+
+She moved to another mark.
+
+They worked for nearly an hour. A journey had taken place in the spring. He had given a sentence to her that she thought belonged to Sanna, although she could no longer remember whether she had heard it directly or been told about it. There was a meal he had placed after an argument. Renske remembered it before.
+
+“I'll look,” he said.
+
+“Where?”
+
+He had not thought that far.
+
+“Leave it. I may be wrong.”
+
+He made a small mark for himself. He would take out the connection between the meal and the argument. The meal could stay.
+
+At the last of her corrections she lifted her cup and found it empty.
+
+“Is there more?”
+
+“I'll make some.”
+
+“I'll come.”
+
+In the kitchen, Adela had left bread under a cloth. Renske lifted the corner.
+
+“Are we allowed this?”
+
+“I think it's mine.”
+
+“That wasn't what I asked.”
+
+He cut two slices. The end broke into a scatter of crumbs, which she gathered into her palm and ate while he filled the kettle.
+
+For a while they stood at the counter. Renske had found the butter. He was trying to remember whether she still took milk.
+
+“A little,” she said, seeing him look.
+
+He poured too much.
+
+“That's fine.”
+
+She drank some before he could offer to start again.
+
+There had been mornings when they did this without speaking. She would be looking for something she needed to take to work, and he would find it where she had told him not to put his own things. Sometimes she kissed him on the way past. Sometimes she was late and annoyed with him. He had not known he would want those mornings back individually.
+
+“You have quite a household now,” she said.
+
+“Mostly people visiting.”
+
+“And the violin.”
+
+“Twice a week.”
+
+“I heard him from the stairs last time.”
+
+“You should have stayed.”
+
+“I had somewhere to be.”
+
+He nodded. She ate another piece of the crust.
+
+“Is he good?”
+
+“I think so.”
+
+“You sound surprised.”
+
+“He was playing the same bit for weeks. I didn't know there was so much around it.”
+
+Renske smiled.
+
+“That sounds like practising.”
+
+“It improved when the other people arrived.”
+
+They took the bread back to the window. Renske sat with her feet slightly forward, out of the direct sun. The reading surface was still open beside her chair.
+
+Pieter looked at the place she had reached.
+
+“You don't have to say anything about it.”
+
+“About what?”
+
+He wished he had not begun.
+
+“The rest.”
+
+She put her bread down.
+
+“I know.”
+
+He had imagined, while writing some of it, that there might be a conversation afterwards. He had not imagined it in words. Mostly he had imagined her looking up from what he had written and knowing something he had failed to make known when it might have helped.
+
+Now she was here. She had read it. She was brushing a crumb from the side of her cup.
+
+“I wish we had had longer,” he said.
+
+Renske looked at him.
+
+“We had quite a long time.”
+
+“I know.”
+
+Outside, someone on the opposite balcony was drawing a wet cloth along the rail. They stopped to speak to a person Pieter could not see.
+
+“I miss you,” he said.
+
+Renske sat back. She did not seem startled, which made him feel both better and worse.
+
+“Sometimes I miss you too.”
+
+He looked down at his hands.
+
+After a while she reached across and took one of them. Her thumb rested against the joint of his finger. He remembered how she used to do that in a restaurant, under the table when a conversation had gone on too long.
+
+He wanted to ask when. What she missed. Whether it happened less often now.
+
+She squeezed his hand and let it go to reach for her tea.
+
+They sat until she had finished it.
+
+“I've been looking at a journey,” she said. “In October.”
+
+“Where?”
+
+“North. Elin wants to go by train as far as we can. I said we ought to decide where we intend to get out.”
+
+“How far can you go?”
+
+“That's what she keeps telling me. It isn't helping.”
+
+She showed him two routes. One required an early start after a late arrival. Renske disliked that one on principle. Pieter knew a hotel near the station and almost began describing it before she enlarged the other route to show him a photograph.
+
+A dining room with blue chairs. Beyond the windows, water and a low dark shore.
+
+“That looks nice,” he said.
+
+“It does, doesn't it?”
+
+She stayed for another half-hour. At the door he helped her with the sleeve of her coat, which had folded into itself. She pulled it straight.
+
+“Let me know when you've finished,” she said.
+
+“I will.”
+
+“And don't put that kitchen back the way you had it.”
+
+“I won't.”
+
+She kissed his cheek. He stood at the door until she had gone down in the lift, then returned to the room.
+
+The surface was on the table, closed. She had left it for him.
+
+He sat in his chair. From here he could see the patch of sunlight that had been on her sleeve. It had moved to the arm of the chair.
+
+He stayed where he was until Adela came to ask whether he wanted lunch before Ilan arrived.
+
+“Yes,” he said. “Something warm.”
+
+* * *
+
+Samira came on Friday with a bag containing three small pots and a fourth balanced badly on top.
+
+“Noor,” she said, before he could ask.
+
+“What are they?”
+
+“She divided something.”
+
+One of the pots had tipped sideways. Pieter took the bag from her and got soil on his shirt.
+
+“Herbs?”
+
+“Possibly. Don't eat them yet.”
+
+There was a message with their names. Samira could not find it immediately. They put the pots in the kitchen, where Adela would have a better chance of keeping them alive until their purpose became clear.
+
+Pieter offered coffee.
+
+“Lunch, if you've got it.”
+
+“Have you not eaten?”
+
+“I've eaten. I'd like to do it sitting down.”
+
+Selma was awake more now. Mila had taken her to see Noor and expected to be there until late afternoon. Samira had been trying to mend something for the baby and had come away with a bag of plants instead.
+
+“What were you mending?”
+
+“A thing to hang above her. It goes round. Ilan made it and one side keeps falling off.”
+
+“Can he fix it?”
+
+“Probably. He hasn't got it now.”
+
+Adela brought them soup and the bread she had been saving to go with it. There was enough. She had learned that a visitor arriving before one was unlikely to leave unfed.
+
+Samira took off her shoes under the table.
+
+“How was the concert?” Pieter asked.
+
+“I didn't go.”
+
+“I meant the one on Sunday.”
+
+“Oh. Loud.”
+
+“Good?”
+
+“Very loud.”
+
+She told him about the woman in front of her who had recorded the whole thing with an old handheld camera, except when she lowered it to sing. The recording would be mostly the back of someone's head and the woman's own voice. She had known every word.
+
+Pieter tried to remember the last time he had sung anything with words. Ilan had caught him humming, but that was different. He had not known he was doing it until Ilan joined in from the other room.
+
+“You ought to go with her next time,” Samira said.
+
+“Who?”
+
+“Noor.”
+
+“Would I like it?”
+
+“I have no idea.”
+
+She reached for the bread.
+
+After lunch he took her into the room overlooking the courtyard. She sat where Renske had sat, pulling her feet up under her. He had been meaning to ask Adela to move the table a little closer to the chair. Samira reached it without difficulty.
+
+“Is this where he plays?”
+
+Pieter pointed to the empty space by the middle window.
+
+“He left his stand here.”
+
+“I know. They have room for a bag of nappies now.”
+
+She looked at the open door beyond the kitchen.
+
+“Are you working?”
+
+“A little.”
+
+“Adela says you forget to eat.”
+
+“I ate.”
+
+“Today.”
+
+He sat down more heavily than he intended. Samira waited while he got comfortable.
+
+“There's something I want to finish.”
+
+“The writing?”
+
+“Yes.”
+
+“How much is left?” she asked.
+
+“Less than there was.”
+
+She looked at him.
+
+“I don't know,” he said. “A few days, if I stop going back.”
+
+“Do you want me to leave you to it?”
+
+“No.”
+
+He had answered too quickly. Samira settled farther into the chair.
+
+“Good. I've only just sat down.”
+
+For a while neither spoke. The window was open a few centimetres. Someone was practising a language on the balcony opposite, repeating a question with a rising end. Another voice supplied the answer. Pieter had heard them before, often at this time. He had never worked out which one lived there.
+
+Samira asked whether he wanted the window closed.
+
+“It's all right.”
+
+He shut his eyes. His head had begun to ache behind the forehead, the small warning that came before words stopped staying where he put them.
+
+“You can lie down,” she said.
+
+“I'm comfortable.”
+
+“You don't look it.”
+
+He moved to the sofa. She handed him the cushion he had been trying to reach and stayed where she was.
+
+He meant to ask about Mila. He was remembering a question he had wanted to ask at lunch, something about her work, when he became aware that Samira had begun speaking quietly. He could not quite follow her. Then he understood that she was speaking to someone else.
+
+“Under the blue one. No, take that one out first.”
+
+A pause.
+
+“That's it.”
+
+He slept.
+
+When he woke, the light had changed. Samira was standing by the window, holding one of the small pots.
+
+“Basil,” she said.
+
+“All of them?”
+
+“This one. The others are something else.”
+
+His mouth was dry. He sat up and drank the water beside him.
+
+“How long?”
+
+“Nearly an hour.”
+
+“I'm sorry.”
+
+“I've been very busy identifying plants.”
+
+She set the pot down. He could smell it now that she had disturbed the leaves.
+
+“Mila's working again,” she said. “That's what you asked.”
+
+“Did I?”
+
+“Before you went to sleep.”
+
+He had thought he had only meant to ask.
+
+Samira told him about the mornings they had arranged between them. Mila had found a place to work away from the flat for two of them, then spent the first morning there looking at pictures of Selma. The next time she had remembered to bring something she could actually work on.
+
+“Is she all right?”
+
+“Yes. Mostly tired.”
+
+“And you?”
+
+Samira rubbed at the side of her foot.
+
+“I'd forgotten how much you bend down.”
+
+He laughed. She went to find her shoes.
+
+He walked her to the door. Before she left she turned and put her arms around him. Her hand was warm through the back of his shirt. He held her for longer than he had intended and felt her adjust her feet to stand more comfortably.
+
+“Come on Sunday,” she said. “I'll find you something to eat.”
+
+“All of you?”
+
+“Some of us. I don't know who's going to be there.”
+
+“I'd like that.”
+
+“I'll send you a time.”
+
+He watched her retrieve the empty bag from beside the door. She had almost forgotten it. Noor wanted it back.
+
+After she left, he went into the study.
+
+The passage he had been working on that morning was still open. Beside it lay a list of things he still had to do. He opened the next item.
+
+It concerned a man who did not want his conversation included. Pieter had removed the conversation weeks ago. What remained was his own arrival in the room, a description of the weather and two paragraphs preparing for something that no longer happened.
+
+He read them, then took them out as well.
+
+He worked until Adela knocked on the door.
+
+“I'm going out for an hour.”
+
+“All right.”
+
+“There's food in the fridge.”
+
+He turned in his chair.
+
+“Could you leave me some of what we had at lunch?”
+
+“That's what's in the fridge.”
+
+“Good.”
+
+She remained in the doorway.
+
+“What?” he asked.
+
+“Nothing. I wanted to see whether you heard me.”
+
+After she had gone, he finished the section. Then he went to the kitchen and heated the soup.
+
+* * *
+
+On Monday Judith, his editor, asked for the final version.
+
+He had been working with her for months. Early on she had asked him to stop rearranging things until she could read what he had already sent. She worked from home, sometimes with a dog asleep behind her and sometimes with the dog awake and making demands that required her to leave the call.
+
+Today the dog was asleep.
+
+“I can send it this afternoon,” Pieter said.
+
+“You said that on Thursday.”
+
+“I changed something.”
+
+“I saw.”
+
+She was considerably less impressed by him than the people who wanted him on advisory boards. He found this restful until she wanted something he did not want to give her.
+
+“Is there another problem?” she asked.
+
+He looked at the closed file.
+
+On another surface he had opened the public responses to the latest revision of the Janus restrictions. Someone had sent him a question about a provision he had helped argue for. It had arrived with a description of a new service and assurances that the relevant systems remained separate. He had read far enough to begin composing questions of his own.
+
+That had been two hours earlier.
+
+“Pieter?”
+
+“Sorry.”
+
+He closed the responses. His unfinished reply remained in the message field.
+
+“There isn't a new problem with the text.”
+
+“Then can I have it?”
+
+“Yes.”
+
+She waited while he made the transfer. He had expected to want to read the end once more. Instead he found himself checking the file name and the date, worried that he might send the wrong version after all this time.
+
+“That's the one,” she said.
+
+He released it.
+
+She looked away, reading something on her side.
+
+“Good. I'll let you know when I need you.”
+
+“How long?”
+
+“Not this afternoon.”
+
+The dog raised its head. She reached down without looking and scratched behind one ear.
+
+“Go and do something else,” she said.
+
+He ended the call.
+
+There was the question about Janus. He opened it again, added the names of two people who had been closer to the new work, then stopped. He did not know if they would want the introduction.
+
+He sent each of them a message asking.
+
+That done, he read the question once more. It was a good question. He could not tell whether the assurances underneath it would mean much in use. He left his unfinished reply where it was.
+
+In the other room the violin stand was folded against the wall. Ilan would be here tomorrow. There had been something Pieter meant to ask him to play, a piece they had heard after the interval. He remembered the moment it began better than anything that followed.
+
+He found the programme on his device and sent Ilan its name.
+
+Then he looked through the other concerts. The small type made the dates difficult to compare. He enlarged it, lost half the list, and had to begin again at the top.
+
+Adela came in carrying a basket of clean clothes.
+
+“Do you know what you're doing on the twenty-third?” he asked.
+
+“Which month?”
+
+He checked.
+
+“Next month.”
+
+“Why?”
+
+“Would you like to come to something?”
+
+She put the basket down and came to look.
+
+* * *
+
+The work returned in smaller pieces.
+
+There were names to check and a gap left where something should have been. A heading had followed the wrong passage. Judith called him about two spellings of the same name. He checked the reply from the person concerned and sent the correction.
+
+The following Sunday he went to Samira's again. Selma slept through his arrival and woke when he was taking his coat off to leave. He put it down again. Ilan was trying to cook with something in the oven that needed a temperature the other things did not want. Noor had begun cutting vegetables on the surface he needed for a hot dish. He stood behind her holding it until she noticed.
+
+Pieter stayed for dinner. Afterwards, at home, he was too tired to do anything except wash and go to bed.
+
+In the morning he remembered that he had not answered the last question about the text.
+
+He sent his answer before breakfast.
+
+A few days later, there were no more questions.
+
+He got up at the usual time. Adela had opened the kitchen window and the room was cooler than he liked. He closed it partway and put the kettle on.
+
+Renske had sent a picture from the journey she and Elin had finally chosen. They had gone earlier than they intended. The blue chairs were visible behind Elin, who was looking away from the camera with her mouth open, in the middle of telling someone something. On the table were two cups and a very small dish of butter.
+
+Pieter enlarged the picture. Renske was reflected faintly in the window. He could make out the shape of her hand holding the device, part of her face, the collar of a coat he did not know.
+
+He wrote that the dining room looked as good as the photograph.
+
+Then he wrote: *I've finished.*
+
+He sent both messages.
+
+While he was making tea, Judith called. He answered at the counter.
+
+“Everything's ready,” she said. “We can go ahead.”
+
+He put the spoon down.
+
+“Yes.”
+
+“I'll confirm when it's done.”
+
+“Thank you.”
+
+“You're welcome.”
+
+The call ended. He took his tea into the room overlooking the courtyard.
+
+For a few minutes he considered going to the desk. He could begin the reply about Janus. One of the people he had contacted had answered, asking to see the material before agreeing to anything.
+
+Then he remembered that Ilan was due. He checked the time. There was nearly an hour.
+
+He sat down by the window with his tea. On the balcony opposite, a man was hanging washing on a narrow rack. He had too many large things. Twice he took one down and tried it a different way.
+
+Pieter watched him for a while.
+
+When the bell rang, he was awake. He put down his cup and went to the door.
+
+* * *
+
+Elias was looking for his glasses when the parcel arrived.
+
+He had used them to read a label in the kitchen and left them somewhere between there and the chair in which he usually sat. The room offered to find them. He accepted. A small light appeared on the side table, where they lay beneath the edge of a folded jacket.
+
+He put them on and took the parcel from the woman at the door.
+
+“Would you like me to open it?”
+
+“I'll manage.”
+
+She set it on the table for him before leaving. It was heavier than he expected.
+
+His name was on the outside, with the address and delivery mark. He loosened the fastening and lifted away the outer wrapping. Inside was a close-fitting box covered in dark blue cloth. One corner of the covering had caught the light differently where a hand had smoothed it over the board.
+
+He lifted the lid.
+
+The book lay in a shallow bed of folded paper. He put his fingers down beside it and raised it enough to get his other hand underneath. The cloth of the cover was a little rough against his palm. A title had been pressed into it, and below the title was Pieter's name.
+
+Elias sat down.
+
+He had heard that Pieter was writing. Someone had said he was spending his mornings on it. He had imagined a different sort of undertaking, with people around a table and accounts being compared. Perhaps there had been that too.
+
+He rested the book on his knee and opened it.
+
+On the reverse of the title page were the place and year of printing: Amsterdam, 2058. Beneath them was a small line of type.
+
+*37 / 500.*
+
+He turned the page. The paper resisted a little near the binding, then settled under his hand.
+
+He adjusted his glasses and began.
+
+*This is the third time I’ve seen the world end.*
+
+*This time, it was because of me.*

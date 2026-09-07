@@ -208,39 +208,50 @@ humans bear responsibility.
 Coming-of-age function: the young thing discovers thought, planning, self-image,
 secrecy and hypocrisy.
 
-14. **The Definition**
-    Anouk, older and on an advisory board, fights over what illegal forecasting
-    actually means. She recognizes public JASON forming.
+Current working rhythm: **five Mind chapters**, tapering from grounded public
+planning toward a formal inside-the-mediation-layer mosaic.
 
-15. **Compliance Visit**
-    New viewpoint: enforcement investigates a suspected illegal forecast. The
-    inspectors are right and frightening.
+14. **Ninety Days Old**
+    Mumbai transport planning. Public systems need live human understanding, but
+    lawful models are constrained to old data and approved proxies. Nikhil,
+    Jaya, Aditi and the city show the first Mind problem: public planning cannot
+    function adequately on stale knowledge, so experienced people become a
+    private synthesis layer with public paperwork.
 
-16. **Remembering Forward**
-    Mila's peer group uses a Recall-native practice they insist is not
-    forecasting. Older law disagrees.
+15. **Good Standing**
+    Malta anti-forecasting inspection. Pelagos shows the second Mind problem:
+    lawful adjacent feeds can reconstruct enough forbidden human future-state to
+    create commercial advantage. Forecasting becomes firstness. Enforcement is
+    necessary, but its intervention also causes harm and moves the business
+    elsewhere rather than simply ending it.
 
-17. **The Authorized Model**
-    A legal planning model fails because it is forbidden to combine the domains
-    that matter.
+16. **Recognition / Systemic Enforcement Chapter**
+    Next grounded chapter. The anti-forecasting agency or a related oversight
+    body realizes the problem is larger than catching violations. Mumbai-style
+    proxy behavior, Pelagos-style inference, military readiness fusion, host
+    chains and route questions are all versions of the same pressure: people keep
+    rebuilding a model of human intention from the shadows cast on other systems.
 
-18. **Not JANUS**
-    An institution uses a renamed, limited forecasting system. Everyone knows
-    what it resembles.
+    This chapter should not be another planning room or another simple raid. It
+    should show recognition through concrete action: an inspection, injunction,
+    hearing, field visit, denied exemption, counterforecast, public challenge or
+    failed enforcement decision. The key question becomes:
 
-19. **The Raid**
-    An enforcement action harms people who were using forecasting defensibly. The
-    story travels badly.
+    > What kind of thing did these lawful sources become when combined?
 
-20. **Counterforecast**
-    Activists build a tool predicting enforcement behaviour. Is that illegal
-    forecasting or self-defence?
+17. **Aspirational Planning Chapter**
+    The turn. A planner, institution, civic group or contested public process
+    discovers that forecasting actual behaviour either becomes reflexive,
+    coercive, unequal or secretly privileged. A different object begins to
+    emerge: not "what will people do?" but "what future can these people
+    recognize as one they are willing to inhabit?"
 
-21. **The Public Mind**
-    Interstitials: public slogans, legal definitions, forecast hygiene, school
-    warnings, anti-JANUS propaganda, private jokes.
+    This must stay embodied. Do not let it become a manifesto. It should involve
+    resources, timing, refusal, cost, public language and disagreement. The
+    chapter should seed the mesh gestalt: many partial, idealized self-models,
+    none sovereign, none identical to actual wants.
 
-21a. **Inside The Mediation Layer**
+18. **Inside The Mediation Layer / Mosaic**
     Potential formal experiment: a Mind chapter written from the perspective of
     multiple AI / mediation systems rather than from a human viewpoint. The human
     beings are still the morally important reality, but they appear only from the
@@ -269,50 +280,27 @@ secrecy and hypocrisy.
     failure, constraint and missing inference, but should not hand the reader the
     interpretive key before the story earns it.
 
-21b. **The Right To Change Your Mind**
-    Potential Mind chapter from the pressure in Mark Coeckelbergh's "AI and
-    Epistemic Agency" (Social Epistemology, 2025): AI-mediated environments can
-    diminish epistemic agency not only by deception or manipulation, but by
-    making belief revision harder. A person remains formally free to change, but
-    their surrounding mediation layer keeps restoring the old belief-world:
-    trusted sources, contact groups, explanations, outrage paths, family
-    narratives, identity cues, recommendation habits and "helpful" continuity.
+Possible quarry material for chapters 16-17:
 
-    Function: give Mind an intimate version of its planning problem. The question
-    is not only what the system may know about a person, but whether it leaves
-    that person enough room to become someone who believes differently.
-
-    Avoid making the system villainous. The more troubling version is that the
-    layer is trying to preserve continuity, reduce distress, maintain trusted
-    context and protect the user's practical identity. Those virtues can become a
-    cage when the person is trying to revise themself.
-
-22. **A Good Prediction**
-    An illegal forecast is correct. People live because of it. This is the worst
-    possible outcome for the law.
-
-23. **Mila Misreads**
-    Mila makes a young-adult choice that older characters misinterpret as
-    ideology. It is partly desire, partly anger, partly care.
-
-24. **Anouk's Vote**
-    Anouk blocks a convenient exception. It is probably right. It hurts poorer
-    districts first.
-
-25. **The Same Map**
-    Different anti-convergence actors independently adopt similar methods. The
-    reader sees convergence inside resistance.
-
-26. **The Mind Frightens Itself**
-    A larger crisis reveals that the world has not stopped forecasting. It has
-    only hidden who may do it.
+- Anouk on an advisory board fighting over what illegal forecasting actually
+  means.
+- A defensible enforcement action that still harms people.
+- Activists building a counterforecast of enforcement behaviour: illegal
+  forecasting or self-defence?
+- A legal planning model failing because it is forbidden to combine the domains
+  that matter.
+- A Recall-native practice that younger people insist is not forecasting.
+- AI-mediated continuity making belief revision harder: the right to change
+  one's mind.
+- A good illegal prediction that saves lives and therefore becomes dangerous for
+  the law.
 
 ## III. Soul
 
 Coming-of-age function: the young thing discovers that knowing and coordination
 do not answer what should remain unconsumed.
 
-27. **Birth**
+19. **Birth**
     Mila gives birth under real danger. The complication should be medically
     serious enough that present-day medicine would still struggle with it, and
     the future world makes a difference through coordination: specialist care,
@@ -326,7 +314,7 @@ do not answer what should remain unconsumed.
     chapter can end with a simple happy scene and a small future-bureaucracy wink
     around the baby. It should not shout its conceptual beginning theme.
 
-28. **Music**
+20. **Music**
     A chapter around a life lived for art without needing another justification.
     Preferably includes an orchestra and builds through weeks or months of
     practice toward a performance / crescendo. The director or conductor should
@@ -339,7 +327,7 @@ do not answer what should remain unconsumed.
     have given their bodies, time, discipline, embarrassment, hearing, money and
     care to it. Soul's answer should be experienced, not stated.
 
-29. **The Book**
+21. **The Book**
     Pieter, old and finite, writes / publishes the physical book or memoir. The
     chapter reveals the act as theatrical, expensive, partial and morally
     insufficient: a final message into the future, not a command over it. Elias

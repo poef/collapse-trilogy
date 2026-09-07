@@ -195,9 +195,17 @@ Possible shape:
   any character, narrator or system announcing that fact.
 
 This experiment should not be attempted before the section has given the reader
-enough grammar to follow it. Likely sequence: one grounded Mind opener
-(`Ninety Days Old`), perhaps one more grounded stress case, then a more networked
-spatially displaced chapter.
+enough grammar to follow it. Current intended sequence: grounded public planning
+(`Ninety Days Old`), private/commercial firstness (`Good Standing`), one
+recognition or systemic enforcement chapter, one aspirational-planning chapter,
+then the spatially displaced inside-the-mediation-layer mosaic as the Mind
+culmination.
+
+The mosaic can be the book's direct confrontation with AI, but should not become
+"the AI chapter" in the 2026 chatbot/personality sense. The mediation layer
+should feel like a domain of action shaped by human constraints, permissions,
+refusals, obligations and missing context. It should make the reader experience
+distributed cognition without giving the systems ordinary character psychology.
 
 Literary precedent exists in modernist montage, city novels, collage novels and
 network novels, but that is both permission and warning. Do not imitate the

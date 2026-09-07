@@ -450,6 +450,23 @@ Mind includes:
 - people changing behaviour because they know they are being forecast;
 - old JASON-style strategic patience reappearing as public planning.
 
+Current five-chapter progression:
+
+1. **Mumbai / public planning:** legal planning needs freshness it cannot safely
+   ingest, so human professional judgment becomes a private synthesis layer.
+2. **Malta / private firstness:** lawful adjacent data reconstructs enough human
+   future-state for commercial advantage; forecasting becomes a luxury good.
+3. **Recognition / enforcement:** oversight realizes the problem is systemic,
+   not merely a matter of catching cheaters. The question shifts from "which
+   prohibited source entered?" to "what did these lawful sources become when
+   combined?"
+4. **Aspirational planning:** exact behavioural forecasting proves reflexive,
+   coercive or unequal; a plural self-model of futures people are willing to
+   inhabit begins to emerge.
+5. **Inside the mediation layer / mosaic:** multiple AI-mediated systems are
+   shown directly, not as persons or villains, but as a bounded distributed
+   attention trying to coordinate without consuming the people it serves.
+
 Possible formal exception:
 
 - one chapter may be written from inside the mediation layer itself, using

@@ -157,10 +157,14 @@ Mind progression:
 1. Mumbai: legal planning requires human shadow forecasting.
 2. Inspection chapter: hidden forecasting really can become illicit advantage,
    so enforcement cannot simply be dismissed.
-3. Later Mind: repeated workarounds and enforcement pressures reveal that the
-   world needs a different kind of future thinking.
-4. Mind finale: aspirational, plural self-modelling begins to emerge as an
-   alternative to secret behavioural prediction.
+3. Recognition / systemic enforcement: repeated workarounds reveal that the
+   problem is larger than violations. Lawful sources keep becoming behavioural
+   forecasts when combined.
+4. Aspirational planning: the world begins shifting from prediction of actual
+   behaviour toward plural models of futures people are willing to inhabit.
+5. Mind finale: an inside-the-mediation-layer mosaic lets the reader feel a
+   distributed, bounded, AI-mediated self-model forming without turning it into a
+   single person, ruler or voice.
 
 ## Craft Guardrails
 
