@@ -3302,7 +3302,7 @@ Liu Qian did not blink. "Do not perform."
 
 Good, Arvind thought. Competent.
 
-He bowed his head once, an apology small enough not to become theatre.
+He bowed his head once.
 
 "Four percent," he said. "Six hours. Without it we dry nothing. Without drying,
 temperature number is decoration."
@@ -3663,8 +3663,7 @@ category."
 
 "Only when ignored."
 
-Again, too much. He needed food. He needed to stop speaking in sentences that
-wanted applause from no one.
+Again, too much. He needed food.
 
 Liu Qian surprised him by smiling without pleasure.
 
@@ -5114,7 +5113,7 @@ right to worry.
 
 Then water moved.
 
-It did not rush like a story. It shouldered. Brown water pressed through the
+It shouldered. Brown water pressed through the
 gate, found the old channel, took leaves, wrappers, silt and one white plastic
 chair someone had been meaning to move since Lent. Nadine shouted to lift the
 first board. Two clinic workers carried sacks badly until Jonas cursed them into
@@ -5142,9 +5141,6 @@ Mireille marked:
 NO.
 
 The road held.
-
-Not saved. Held. Saved was a word for afterward, when people wanted one clean
-thing to thank.
 
 At noon the rain broke into smaller rain. The market exhaled without admitting
 it. Drivers began inventing reasons they had never been worried. A woman selling
@@ -8349,7 +8345,7 @@ doorway before the public knew there was a doorway."
 
 The room changed.
 
-Not dramatically. Worse. A number had entered it and stood beside the view.
+A number had entered it and stood beside the view.
 
 Elena said, "What is the public need?"
 

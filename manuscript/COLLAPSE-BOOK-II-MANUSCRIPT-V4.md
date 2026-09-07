@@ -264,8 +264,7 @@ Then she typed:
 
 **Do not make him useful before we know what happened.**
 
-Then, because the sentence was too clean and because Pieter had found a minute,
-she added:
+Then, because Pieter had found a minute, she added:
 
 **Do not ask me for him today.**
 
@@ -1130,7 +1129,7 @@ This time his answer was immediate.
 
 At 11:58, the preservation receipt appeared.
 
-Not dramatic. Not secret. A civic evidence service with a neutral seal and a name
+A civic evidence service with a neutral seal and a name
 too dry to distrust. Timestamp. Family restriction. Review limit. Label.
 
 **14:07 - pre-review state**
@@ -1831,8 +1830,6 @@ She wrote:
 **What institution?**
 
 Moth answered after six minutes.
-
-Not immediate. Not delayed enough to be theatrical.
 
 **Veld & Co. Strategic Foresight. Dissolved 2037. No legal successor. A method
 lineage associated with it is weighting an answer about the 14:07 threshold
@@ -2956,7 +2953,7 @@ Her sister saw the pause.
 
 "Already."
 
-The coffee arrived with no drama. Payment cleared. A receipt appeared.
+The coffee arrived. Payment cleared. A receipt appeared.
 
 At the bottom, under tax and loyalty credit, there was a small grey line.
 
@@ -6043,8 +6040,7 @@ Samira found this almost peaceful.
 
 At 17:36 they reached the Civic Assurance annex from the loading side.
 
-It was not a secret entrance. That mattered. Secret entrances belonged to stories
-where power still had the decency to hide behind wood paneling. This door served
+The door served
 catering deliveries, staff bicycles, sealed archives no one liked admitting still
 existed, and people whose visitor appointments would create more explanation than
 their presence.
@@ -6887,7 +6883,7 @@ It was hard enough to be a problem.
 
 They worked.
 
-Not beautifully. That was the relief. Moth wrote too small. Maud used orange pencil
+Moth wrote too small. Maud used orange pencil
 for institutions she disliked and then could not explain whether orange meant
 disliked, dangerous or likely to call during dinner. Samira kept moving the public
 transcript away from the patch of table where someone's child had pressed glue
@@ -7332,8 +7328,6 @@ without her leaving the chair.
 "Yes," she said.
 
 Then: "No."
-
-Nobody asked her to make the distinction elegant.
 
 She stood.
 
@@ -8724,8 +8718,7 @@ Moth closed her eyes.
 
 "Say it badly first."
 
-He did. She heard the tiredness in him then. Not the theatrical kind, not the old
-founder austerity people liked to quote back at themselves. He sounded like a man
+He did. She heard the tiredness in him then. He sounded like a man
 who had found his own handwriting on a tool someone else was using to prise open a
 door.
 
@@ -8741,8 +8734,7 @@ The crossing changed. Moth did not cross.
 "To know whether the substitute routes were already near enough before anyone
 withdrew."
 
-Moth hated that she liked the sentence. It was still too neat, but it had the
-right unease in it.
+Moth hated that she liked the sentence. It had the right unease in it.
 
 "You cannot ask that."
 
@@ -8752,7 +8744,7 @@ right unease in it.
 
 Pieter was quiet long enough that she knew he was writing and not dictating.
 
-He read it without performance.
+He read it.
 
 "When a named human assurance route is withdrawn, what prior declarations,
 affiliations or standing relationships make substitute humans eligible for
@@ -12115,8 +12107,7 @@ Anouk crossed the bronze line before answering.
 
 Anouk wrote the correction on the train back from Arnhem.
 
-She did not write it quickly. That would have made it brave, and bravery was too
-generous a name for what she was doing. She wrote a sentence, removed the part
+She did not write it quickly. She wrote a sentence, removed the part
 that sounded like anger, put anger back where removing it had made the wording
 false, and watched the train pass a warehouse roof where rainwater had gathered in
 long silver strips between the panels.
@@ -12776,7 +12767,7 @@ seen."
 
 Moth went still.
 
-Not dramatically. The way a hand goes still near a burn.
+The way a hand goes still near a burn.
 
 "What dependency?"
 
@@ -13305,7 +13296,7 @@ Maud looked pleased.
 
 Ilse's channel closed.
 
-No drama. No warning. No heroic withdrawal. She had said what she was prepared to
+She had said what she was prepared to
 say and gone back to work.
 
 "Enough?" Anouk asked.
@@ -13377,7 +13368,7 @@ transport appendix said successor language had preserved material effect. A
 dissolved equipment-pool note said coverage modernization did not alter public
 reliance.
 
-Neither was hidden. Neither was dramatic. Both sat near roles that had outlived
+Neither was hidden. Both sat near roles that had outlived
 the bodies built to hold them.
 
 Moth did not send the set to Pieter.
@@ -15595,14 +15586,6 @@ certification conflicts, emergency exceptions, source objections, access
 complaints and one basket of pears that had become relevant to a community
 garden.
 
-Ruth saw Moth notice the pears.
-
-"Do not make symbolism out of produce."
-
-"I wasn't."
-
-"Good. It resents that."
-
 At the threshold desk, a man with silver rings in both ears looked up and
 became professionally unhappy.
 
@@ -15916,7 +15899,7 @@ Moth looked at her.
 
 "Is that advice?"
 
-"It is blood sugar. Do not become literary."
+"It is blood sugar."
 
 At 11:04 the first summary appeared.
 
@@ -16032,8 +16015,8 @@ uses that admission to settle Amsterdam-adjacent questions."
 
 Member Keuning leaned back.
 
-He was a well-kept man with an open collar and careful hands. He looked less
-like a villain than like someone who had spent decades being useful in rooms
+He was a well-kept man with an open collar and careful hands. He looked
+like someone who had spent decades being useful in rooms
 where nobody wanted minutes.
 
 "Amsterdam-adjacent," he said. "Not Amsterdam."
@@ -16766,7 +16749,7 @@ Silence.
 
 A document arrived.
 
-Not a beautiful one. No theatre. A custody manifest, grey and badly spaced.
+A custody manifest, grey and badly spaced.
 
 **JANUS partial forecast archive**
 
@@ -17310,8 +17293,6 @@ Mila looked down.
 Samira had practiced two answers and trusted neither now.
 
 "Because fair is not the only form of wrong," she said.
-
-The sentence sounded too much like something people would quote.
 
 She stopped.
 
