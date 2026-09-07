@@ -8076,13 +8076,13 @@ That was not in the due-diligence file.
 Elena liked it more than the brass.
 
 Her team was waiting in the shade opposite the door. Four people, no uniforms,
-one sealed equipment case, two counsel tablets, and the posture of professionals
-who had learned not to look dramatic. Tomasz from Warsaw, who could freeze a
-model output without raising his voice. Sofia from Lisbon, whose speciality was
-source-age laundering through infrastructure labels. Miriam from Valletta, on
-secondment from the Maltese Financial Services Authority because the inspection
-needed local standing. And Ben, who said little and made people suddenly remember
-that compute modules were objects with handles.
+one sealed equipment case, two counsel slates, and the posture of professionals
+who had learned not to look dramatic. Tomasz from Warsaw, who could freeze an
+advisory state without raising his voice. Sofia from Lisbon, whose speciality
+was source-age laundering through infrastructure labels. Miriam from Valletta,
+on secondment from the Maltese Financial Services Authority because the
+inspection needed local standing. And Ben, who said little and made people
+suddenly remember that local inference modules were objects with handles.
 
 Miriam offered Elena a paper cup.
 
@@ -8119,38 +8119,39 @@ The good chairs were indeed downstairs.
 
 Pelagos had money, but not the vulgar kind. It had old floors repaired by people
 who cared where the replacement tiles came from, glass meeting rooms held inside
-stone arches, screens that disappeared when idle, a reception desk cut from pale
-wood, and a framed licence wall so complete it felt less like transparency than
-armor. MFSA authorisation. EU continuity advisory passporting. Maritime exposure
-certification. Health-sector scenario limitations. Three external assurance
-letters. One good-standing letter from a supervisory college that had clearly
-cost more than the frame.
+stone arches, advisory panes that slept transparent when idle, a reception desk
+cut from pale wood, and a framed licence wall so complete it felt less like
+transparency than armor. MFSA authorisation. EU continuity advisory passporting.
+Maritime exposure certification. Health-sector scenario limitations. Three
+external assurance letters. One good-standing letter from a supervisory college
+that had clearly cost more than the frame.
 
 A young man at reception smiled as if smiling had been included in the business
 continuity plan.
 
 "May I notify Mr Cassar?"
 
-"After you step away from that interface," Elena said.
+"After you step away from that surface," Elena said.
 
 The smile lost its first layer.
 
 Miriam served the order in Maltese. Sofia served the same order in English.
-Tomasz placed the output freeze on the nearest wall screen. Ben opened the
-equipment case and removed the first set of seals.
+Tomasz placed the inspection key against the reception pane. Across the lobby,
+every advisory surface dropped into holding grey. Ben opened the equipment case
+and removed the first set of seals.
 
 Nothing loud happened.
 
 That was the point.
 
-People at desks stopped typing because other people had stopped typing. A woman
-holding a tray of coffees kept holding it until one cup trembled against its
-saucer. Behind a glass wall, an analyst in shirtsleeves looked at a screen, then
-at Elena, then deliberately put both hands flat on the table.
+People at desks lifted their hands because other people had lifted their hands.
+A woman holding a tray of coffees kept holding it until one cup trembled against
+its saucer. Behind a glass wall, an analyst in shirtsleeves looked at her desk
+pane, then at Elena, then deliberately put both hands flat on the table.
 
 Good, Elena thought.
 
-Named persons stepped away from active interfaces. Live recommendations were
+Named persons stepped away from active surfaces. Live recommendations were
 frozen. Outbound client advisories entered holding status. Incoming data could be
 received but not combined. No staff member was to alter source labels, export
 model summaries, purge temporary caches, contact clients except through the
@@ -8246,10 +8247,10 @@ The inspection moved upstairs.
 
 Pelagos's main advisory floor faced the harbor. By day it would be beautiful.
 At 06:45, under output freeze, it looked like a museum of interrupted advantage.
-Screens held maps, exposure curves, family trees, shipping routes, heat warnings,
-school calendars, clinic availability, port queues, insurance thresholds,
-residency windows and client names replaced by temporary hashes. A row of small
-red flags marked advisories frozen before dispatch.
+Wall panes and desk glass held maps, exposure curves, family trees, shipping
+routes, heat warnings, school calendars, clinic availability, port queues,
+insurance thresholds, residency windows and client names replaced by temporary
+hashes. A row of small red flags marked advisories frozen before dispatch.
 
 One of them blinked with contained urgency.
 
@@ -8309,10 +8310,10 @@ The analyst's mouth tightened.
 "I can answer for myself."
 
 Her voice was soft, local-accented, tired. Late twenties or early thirties.
-Black hair tied badly. No jewelry except a cheap ring on one thumb. Her desk had
-three screens, a chipped mug from the University of Malta, and a paper photograph
-of a woman in a headscarf holding a baby beside a Maltese balcony hung with wet
-laundry. Not decor. A person refusing to become office texture.
+Black hair tied badly. No jewelry except a cheap ring on one thumb. Her station
+had three desk panes, a chipped mug from the University of Malta, and a paper
+photograph of a woman in a headscarf holding a baby beside a Maltese balcony
+hung with wet laundry. Not decor. A person refusing to become office texture.
 
 "Rania Haddad," she said. "Senior scenario analyst."
 
@@ -8320,7 +8321,11 @@ laundry. Not decor. A person refusing to become office texture.
 
 She did.
 
-Ben sealed the compute drawer under her workstation.
+Ben sealed the model drawer under her station.
+
+The drawer was not where Rania worked. It was where the licensed run had lodged,
+a local copy from the building vault kept for failures, disputes and mornings
+like this.
 
 Rania watched the seal go on. Not fear, Elena thought. Grief, perhaps. Or
 calculation. People looked similar at the point where their work became somebody
@@ -8449,11 +8454,11 @@ Sofia did.
 It was called PEARL, which Elena disliked immediately because someone had paid a
 branding firm to make extraction sound marine.
 
-PEARL's surface was clean. Weather entered as a lawful feed. Health files entered
-with client consent. Facility capacity entered through subscription agreements.
-Maritime delay used aged port data. Water price used licensed market forecasts.
-No live human movement. No public-health priority feed. No migration-intent
-source. No policing signal. No social mood surface.
+PEARL's intake surface was clean. Weather entered as a lawful feed. Health files
+entered with client consent. Facility capacity entered through subscription
+agreements. Maritime delay used aged port data. Water price used licensed market
+forecasts. No live human movement. No public-health priority feed. No
+migration-intent source. No policing signal. No social mood surface.
 
 Clean inputs.
 
@@ -8512,7 +8517,7 @@ Safety, yes. Resilience, yes. Preparedness, if you could pay early enough.
 
 Firstness.
 
-Ben placed a second seal on the compute drawer.
+Ben placed a second seal on the model drawer.
 
 Matteo's anger finally lost its manners.
 
@@ -8565,7 +8570,7 @@ Elena said, "Not her."
 
 Everyone looked at her.
 
-"She is separated from active interfaces."
+"She is separated from active surfaces."
 
 "Then who writes it?"
 
@@ -8684,7 +8689,7 @@ Rania said, "That is not JANUS."
 
 Elena looked through the glass wall. Matteo stood near the reception desk,
 speaking to counsel with his back straight and one hand pressed against the
-stone. The office behind him remained frozen: workers away from screens, clients
+stone. The office behind him remained frozen: workers away from panes, clients
 held behind a supervised channel, the harbor brightening outside as if light had
 no compliance obligations.
 
@@ -8708,11 +8713,11 @@ At 09:30, Elena issued the interim containment decision.
 
 Pelagos could continue ordinary client communications, static preparedness
 advice, weather updates and domain-specific scenario planning under supervision.
-PEARL's cross-domain timing layer remained sealed. Priority capture metrics were
-frozen. All pending advisories based on facility availability plus unpublished
-public-status timing were held. Source-order logs were to be preserved. Client
-contracts involving health, water, berth, school or residence pre-positioning
-were to be copied by noon.
+PEARL's cross-domain timing layer remained sealed in the local vault. Priority
+capture metrics were frozen. All pending advisories based on facility
+availability plus unpublished public-status timing were held. Source-order logs
+were to be preserved. Client contracts involving health, water, berth, school or
+residence pre-positioning were to be copied by noon.
 
 Matteo read the order standing in the lobby beneath the licence wall.
 
@@ -8757,7 +8762,7 @@ Matteo heard it. He was too skilled not to.
 "Then why?"
 
 She looked at the good-standing letter in its expensive frame, then at Rania
-standing by the stair with her sealed workstation below and her future held
+standing by the stair with her sealed station below and her future held
 somewhere between guilt and payroll.
 
 "Because when we are wrong," Elena said, "someone can see us being wrong."
