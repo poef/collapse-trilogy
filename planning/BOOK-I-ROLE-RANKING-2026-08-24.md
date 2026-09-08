@@ -4,6 +4,14 @@
 ranking of what each chapter or major chapter segment is doing for Book I as a
 novel and for the trilogy as a whole.
 
+**Author supersession — 8 September 2026:** The A rankings and protection of
+“Neither of us is satisfied” and “The handwriting is not the author” below are
+superseded. Both chapters and the institute are removed from Book I. The general
+instruction to replace an A-ranked chapter’s function does not apply to this cut:
+Pieter no longer needs a preparatory course in the later books’ methods. Preserve
+these rankings as the earlier argument, not as outstanding revision obligations.
+See `DECISIONS.md`.
+
 ## Book I's job
 
 Book I must work first as a self-contained long-life novel: Pieter moves through

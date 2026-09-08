@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-09-05
+Last updated: 2026-09-08
 
 ## Current phase
 
@@ -11,6 +11,50 @@ The 10 August continuous-story reset remains essential design history and fallba
 
 For a compact restart in a new chat, begin with
 `planning/NEW-CHAT-HANDOFF-2026-08-25.md`.
+
+## Book I revision authority — 8 September 2026
+
+The active Book I manuscript is `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`,
+with its matching EPUB. The approved chapter revisions through HIP are integrated.
+
+**The institute is removed.** “Neither of us is satisfied — 2019–2023” and
+“The handwriting is not the author — 2023” are preserved as removed chapters in
+`manuscript/book-1-provisional-chapters/COLLAPSE-INSTITUTE-REMOVED-CHAPTERS.md`.
+The institute is not retained off-page, and its methodological lessons need no
+replacement in Book I. The consultancy can emerge at the ending; Pieter’s
+co-authored algorithm belongs to Recall’s development. This author decision
+supersedes older institute protections in the authority files below. See the
+8 September entry in `DECISIONS.md`.
+
+The business section remains under structural review. Evaluate its contribution
+to this novel rather than preserve preparation for abandoned later-book plans.
+
+## Deferred revision threads — 8 September 2026
+
+When reviewing Burgos or the later convergence recognition, revisit
+`planning/CATHEDRALS-AND-EARLIER-EMERGENCE-REVISION-NOTE-2026-09-08.md`.
+It preserves the author's earlier Canterbury/Burgos connection to emergence across
+generations and to religion, science and states. **Optional: decide later whether
+to develop it.** This is not a promoted structural commitment or a prose revision
+instruction.
+
+When reviewing the movement from HIP through the company years to 9/11, revisit
+`planning/KOEN-HIP-AND-911-REVISION-NOTE-2026-09-08.md`.
+**Author decision: retain Koen’s HIP exchange for now.** Check later whether it
+earns its recurrence by showing his drift into another world and contributing to
+the loss of an earlier hopeful world. The earlier proposed cut is withdrawn.
+The author subsequently approved all three revised HIP chapters; they are now
+integrated into Book I V7 and its rebuilt EPUB, with the comparison copy preserved.
+Koen’s deferred review remains open.
+
+When revising Book I’s Amsterdam ending, consult
+`planning/AMSTERDAM-CREDENTIAL-CONTINUITY-REVISION-NOTE-2026-09-08.md`.
+**Author-approved repair direction:** align “The record” with Book II V4’s
+“Negative Space.” Book I currently gives a dissolved consultancy a new active
+credential; Book II explicitly finds no active credential claimed by that entity.
+Retained methods acquire authority through surrounding systems instead. Preserve
+the distinction between the 2011 predecessor and the company dissolved in 2037.
+The manuscript repair remains pending.
 
 ## Authority order
 

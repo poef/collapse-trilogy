@@ -2,6 +2,48 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-09-08 — Remove the institute from Book I and Pieter’s biography
+
+**Status:** CURRENT AUTHOR DECISION / IMPLEMENTED IN BOOK I V7
+
+**Decision:** Remove the Institute for Contingent Systems and its associated
+archival meeting from the active Book I route. Cut “Neither of us is satisfied —
+2019–2023” and “The handwriting is not the author — 2023.” Do not retain the
+institute as an off-page career stage or relocate its case studies to preserve
+the older plan.
+
+Keeping originals, failed attempts and uncertainty is developed by other people
+in Books II and III. Pieter does not need to learn those particular methods in
+Book I. His development should follow what this novel’s people and situations
+need, rather than prepare ideas inherited from plans that did not become novels.
+
+The consultancy can first emerge at the Amsterdam ending. Pieter need not
+recognize it from an earlier collection. His causal contribution to the selection
+rule comes from an algorithm he helped write during Recall’s development, rather
+than an institute forecasting protocol. Investment alone does not replace that
+specific technical contribution.
+
+**Supersession:** This reverses the institute protection and changed-method
+requirement in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`,
+`planning/TRILOGY-CHAPTER-BOARD-2026-08-21.md`, and
+`planning/BOOK-I-ROLE-RANKING-2026-08-24.md`, and the earlier decision protecting
+the repaired institute in the Movement III test. Their old arguments remain
+provenance, not instructions to restore the material or replace its function.
+
+**Gain and loss:** The cut removes a separate institution, Nadia’s Book I role,
+an early consultancy encounter and explicit methodological training. It gives
+Book I more room to discover its own progression and leaves the later books’
+investigative methods to their own characters. No substitute training sequence
+is owed.
+
+**Implementation:** Both removed chapters are preserved verbatim in
+`manuscript/book-1-provisional-chapters/COLLAPSE-INSTITUTE-REMOVED-CHAPTERS.md`.
+The remaining institute references and the weak-signals professional introduction
+are removed from Book I V7. Book II V4 was checked: its preservation practice and
+consultancy investigation are independently established, so no institute-removal
+repair is needed there. The separate credential mismatch remains deferred under
+`planning/AMSTERDAM-CREDENTIAL-CONTINUITY-REVISION-NOTE-2026-09-08.md`.
+
 ### 2026-08-31 — Book III spine is the coming-of-age of convergent humanity
 
 **Status:** CURRENT BOOK III STRUCTURAL SPINE

@@ -63,11 +63,7 @@ We didn’t go forward. We moved sideways, all of us together, half a step and t
 
 Then the crowd changed its mind.
 
-The pressure vanished from my left side and arrived on my right. Heads turned first, then shoulders, then hips and feet. The movement passed through us faster than any instruction could have.
-
-I looked for the person who had started it.
-
-There wasn’t one.
+The pressure vanished from my left side and arrived on my right. I turned my head with the people beside me, trying to see past them. A shoulder struck my cheek.
 
 A man in a brown leather coat stumbled backward against me. I caught him beneath the arms. He regained his feet without looking around, raised both hands and began shouting with everyone else.
 
@@ -113,7 +109,7 @@ Ahead, the guard on the step turned toward the booth.
 
 The crowd quietened.
 
-Not all at once. The chant broke apart near the front and the silence passed backward through us. People continued saying the words because they hadn’t noticed that everyone else had stopped. One voice. Three. A final *Tor auf* from somewhere far behind.
+Not all at once. The chant broke apart near the front and the silence passed backward through us. Somewhere behind me people were still chanting. One voice. Three. A final *Tor auf* from somewhere far behind.
 
 The guard disappeared inside.
 
@@ -123,19 +119,13 @@ A woman had climbed onto something to see. Her hand rested on my shoulder as tho
 
 The crowd waited.
 
-It didn’t become still. It couldn’t. People adjusted their feet, turned their heads, raised cameras, lowered them, called names that went unanswered. But beneath those movements there was something else, a held direction. Thousands of bodies ready to become one movement again.
-
-The guard came out.
+It didn’t become still. It couldn’t. People adjusted their feet, turned their heads, raised cameras, lowered them, called names that went unanswered. The woman’s fingers tightened on my shoulder. I wanted to ask what she could see, but the guard came out before I had the German ready.
 
 He spoke to another guard.
 
 The other guard shook his head.
 
-The crowd leaned forward.
-
-Nobody had told it to.
-
-The guards looked up as if they had felt the change.
+The crowd leaned forward. The woman’s weight came down on my shoulder and I braced myself. One of the guards looked up.
 
 One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned toward the booth, then toward the barrier, then back toward the crowd.
 
@@ -145,7 +135,7 @@ The barrier lifted.
 
 The people nearest it walked.
 
-They didn’t run. That was the strange part. They stepped forward cautiously, still waiting for the shout that would send them back. One man passed the guard and turned around, walking backward, watching him. A woman followed with both hands over her mouth.
+They didn’t run. That was the strange part. They stepped forward cautiously. I kept watching the guard’s mouth. One man passed the guard and turned around, walking backward, watching him. A woman followed with both hands over her mouth.
 
 The guard let them go.
 
@@ -155,11 +145,7 @@ The crowd answered.
 
 The sound struck the buildings and came back larger. Arms went up. The woman’s hand vanished from my shoulder. The man in the leather coat threw his head back and shouted a word I couldn’t hear.
 
-Then the crowd moved.
-
-It didn’t surge. It unfolded.
-
-The first people passed through the opening and those behind them filled the space, and those behind them filled the space they left. The motion travelled backward until it reached us.
+He moved away from me. I could see pavement between his shoes. I waited for the pressure to return, but he kept going.
 
 I took a step.
 
@@ -173,7 +159,7 @@ The guard flinched.
 
 The same person pressed his palm flat against the glass. After a moment the guard raised his own hand on the other side.
 
-A cheer broke loose, smaller than the first but sharper. People twisted to look. The movement spread outward and backward. Those who hadn’t seen the hands saw everyone else turning and turned too.
+A cheer broke loose, smaller than the first but sharper. People twisted to look. Someone asked what had happened, and the man beside him lifted a hand to the glass too.
 
 I tried to keep sight of the booth.
 
@@ -189,19 +175,21 @@ Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No 
 
 “Pieter!”
 
-I called back, but the crowd had already taken the name and broken it apart. Someone beside me shouted something similar. Someone else answered. I couldn’t tell whether they had heard me or were calling for somebody of their own.
+I called back, but someone beside me shouted something similar. Someone else answered. I couldn’t tell whether they had heard me or were calling for somebody of their own.
+
+I tried to stay turned toward the voice. We hadn’t agreed where to meet if we lost each other. Another shout went up ahead and I looked round before I could stop myself. I didn’t want to miss it.
 
 The road narrowed between a fence and a line of parked cars.
 
-The crowd compressed without becoming violent. Elbows came close. Hands rose instinctively to protect glasses and cameras. People turned sideways. A woman tucked her handbag against her stomach. A man lifted a child onto his shoulders, and the child immediately began waving at someone beyond the fence.
+The crowd compressed without becoming violent. Elbows came close. Hands rose instinctively to protect glasses and cameras. People turned sideways. A woman tucked her handbag against her stomach. A man lifted a child in a red hat onto his shoulders, and the child immediately began waving at someone beyond the fence.
 
-My coat caught on a button behind me.
+My coat caught on something behind me.
 
 I felt the pull and stopped.
 
 The crowd did not.
 
-The fabric stretched. I reached back, found a fistful of someone else’s sleeve, let go, twisted my shoulder and heard the button snap free.
+The fabric stretched. I reached back, found a fistful of someone else’s sleeve, let go, twisted my shoulder and heard a button snap free.
 
 The person behind me said, “Entschuldigung.”
 
@@ -209,85 +197,27 @@ I said, “Doesn’t matter,” though he probably didn’t understand me.
 
 He grinned anyway.
 
-The pressure shifted again.
+The pressure shifted again. I leaned left with the man in front of me and saw a bottle rolling beside his shoe. I lifted my foot over it. It disappeared between two pairs of legs, then I caught the shine of it farther ahead. Someone bent down.
 
-Everyone leaned left.
+I looked back for the person who had called me, but all I could see was the woman’s handbag pressed against my coat. She pushed it lower and said something impatiently. I faced forward again.
 
-I leaned with them before I knew why.
+There were people beyond the fence running alongside us. They shouted and reached through the wire, and I reached out too. My fingers struck somebody’s palm. The hand closed around mine for less than a second. A man’s face appeared between the links, eyes wide, laughing or crying. I tried to hold on long enough to say something, but the crowd pulled me onward.
 
-On the right, a bottle had fallen without breaking. It rolled through the narrow space between our feet, and the crowd flowed around it. No one pointed. No one gave way. Each person saw the person ahead adjust and made the same adjustment in turn.
-
-The bottle travelled untouched among hundreds of shoes.
-
-A hand reached down at last and lifted it.
-
-The gap closed.
-
-We went on.
-
-There were people beyond the fence running alongside us, fingers hooked through the wire. They shouted and reached through. Those nearest them touched their hands as they passed. A line of contact formed and continued, person after person taking the place of the one before.
-
-I reached out.
-
-My fingers struck somebody’s palm.
-
-The hand closed around mine for less than a second. A man’s face appeared between the links, eyes wide, laughing or crying. Then the crowd pulled me onward and another hand replaced mine.
-
-The fence ended.
-
-The road widened.
-
-The crowd did not notice immediately. It continued to hold its shape, bodies close together although there was open pavement on either side. Then the outer edge began to fray. One person stepped away. Another followed. Small groups peeled off toward cars, lights, voices, people waiting with bottles.
-
-The space reached me.
-
-A shoulder moved away from mine.
-
-The man in the leather coat was suddenly three steps ahead.
-
-Someone who had been pressed against my back turned toward a parked car without looking at me. The crowd opened around his absence and didn’t close again.
-
-I took another step because everyone was still moving.
+Beyond the end of the fence there was open pavement, though we were still pressed together. People began stepping out toward the parked cars. A shoulder moved away from mine and the man in the leather coat was suddenly three steps ahead. I followed him, almost catching up, until someone crossed between us to reach a woman waiting with a bottle.
 
 Then nobody touched me.
 
-My body continued leaning into the pressure. I had to move one foot sideways to keep from falling.
+My body continued leaning into the pressure. I had to move one foot sideways to keep from falling. I stood with one arm half out of my coat and put both feet flat on the pavement. It still seemed to be moving. While I waited for it to stop, I worked my arm back into the sleeve.
 
-The crowd flowed on without me.
+A car horn sounded beside me. The driver had one hand pressed against it and a bottle in the other. He was laughing too hard to lift his head. A woman sat on the bonnet, beating time against the metal with both palms. She saw me looking and held out a bottle.
 
-For the first time, nothing held me up.
+I took it. Sparkling wine, warm and much too sweet. I swallowed too quickly and coughed. She laughed, not unkindly, took the bottle back and passed it to someone else without asking who it belonged to.
 
-I stood where it had left me, one arm half out of my coat, the broken button still caught in the lining. The pavement seemed unreliable after so long without needing it. I put both feet flat and waited until it stopped moving.
+People were still coming through the checkpoint. They emerged in clusters, many of them turning around after a few steps to look back at the guards. Some walked carefully. Others began to run only after they were safely through. One man stopped in the middle of the road and bent forward with his hands on his knees. His shoulders shook. Three people gathered around him. One bent to look into his face.
 
-A car horn sounded beside me.
+I moved closer to the parked cars, where I could watch the people coming through. Couples stopped to embrace and were shouted at by people behind them. Someone was trying to arrange a photograph. I looked for the leather coat, the woman with the wet hair, even the child’s red hat. I thought I saw it once above the crowd and then it became someone else’s scarf.
 
-The driver had one hand pressed against it and a bottle in the other. He was laughing too hard to lift his head. A woman sat on the bonnet, beating time against the metal with both palms.
-
-She saw me looking and held out the bottle.
-
-I took it.
-
-Sparkling wine, warm and much too sweet. I swallowed too quickly and coughed. She laughed, not unkindly, took the bottle back and passed it to someone else without asking who it belonged to.
-
-People were still coming through the checkpoint.
-
-They emerged in clusters, many of them turning around after a few steps as though surprised to find that no one had followed to arrest them. Some walked carefully. Others began to run only after they were safely through. One man stopped in the middle of the road and bent forward with his hands on his knees. His shoulders shook. Three strangers gathered around him, uncertain whether he was laughing.
-
-The crowd had lost its shape now. It broke into embraces, arguments, photographs, people searching for friends. Its voice separated into thousands of voices again.
-
-I looked for the man in the leather coat.
-
-Gone.
-
-The woman with the wet hair.
-
-Gone.
-
-The child in the red hat.
-
-I thought I saw it once above the crowd and then it became someone else’s scarf.
-
-My button lay somewhere behind me. For some reason that felt important. I put my hand into the torn lining, found the loose thread and wound it around one finger.
+A button was missing from my coat. I put my hand into the torn lining, found the loose thread and wound it around one finger.
 
 “Pieter!”
 
@@ -303,13 +233,10 @@ The words came out too loud. Nobody cared.
 
 Behind me, another cheer began at the checkpoint. I looked back in time to see the barrier rising higher, although it was already high enough. Perhaps someone had touched it. Perhaps nothing had happened at all.
 
-The cheer spread anyway.
+The cheer spread anyway. I turned with the people around me, then looked back toward the car to make sure the arm was still there.
 
-The crowd gathered itself and answered.
+It was. I waved again and began squeezing between the people standing in the road.
 
-I felt the movement pass through the people around me, no longer strong enough to carry my body, only enough to turn every face in the same direction.
-
-Then it released them again.
 
 
 # Almost there is not there
@@ -338,67 +265,71 @@ There was enough silence afterward for me to understand that this was not a usef
 
 “Mam called the hostel twice. The first time they said they didn’t know where you were, and the second time they said half the guests had gone out.”
 
-“That was accurate.”
+“There were a lot of people going out.”
 
-“It was also exactly what she was frightened of.”
+“Yes. We saw.”
 
 She told me our father had recorded the late news because he thought I might appear in the crowd. He had paused the tape whenever the camera showed someone tall with dark hair. My mother had telephoned Jeroen’s parents and learned that they knew even less than we did.
 
 “Did you tell them Jeroen was at a concert?”
 
-“I told them. It did not help, because then they knew where he was and still had no idea where you were.”
+“I told them everything I knew. Then Mam rang them again.”
 
 Anke had been meant to spend the evening preparing something for work. Instead she had sat with our parents until after midnight, watching strangers cross a bridge while trying to decide whether one of them was me.
 
-She said this without accusation. The absence of accusation made it worse.
+“And I still have to finish it,” she said.
 
-“I didn’t know it would happen,” I said. “If I had known, I would have called before we went out.”
+“I didn’t know it would happen. If I had known, I would have called before we went out.”
 
-“I know. That’s why nobody is angry that you went. We’re angry that you disappeared afterward.”
+“Of course you didn’t know. Nobody knew.”
 
-I searched for something else to tell her.
+Behind her, a cupboard door closed. Someone asked her something.
 
-Behind her, a cupboard door closed. Someone asked her something. She covered the receiver and replied, then came back.
+“Yes, it’s him,” she said, away from the receiver. “He’s at the hostel.”
 
-“Mam saw Berlin on television. She thought you were at the Wall.”
+I waited to hear whether someone else would take the telephone. There was a muffled conversation, then Anke came back.
+
+“Mam wants to know if you were actually at the Wall.”
 
 “I was.”
 
-Another silence.
+She repeated it. I could not hear the reply.
 
-I explained that the crossing at Bornholmer Straße had opened at approximately half past ten, although different people gave different times. I described the route from Gesundbrunnen, the crowd, the side gate, the passports, the barrier, the trains. I told her I had crossed east and back. I told her Jeroen had been at a concert and was fine.
+I explained that the crossing at Bornholmer Straße had opened at approximately half past ten, although different people gave different times. I described the route from Gesundbrunnen and where we had joined the crowd. Anke said something while I was explaining the side gate, but I had already reached the passports and went on. I told her about the barrier, the trains, crossing east and back. Jeroen had been at a concert and was fine.
 
-“Pieter,” Anke said, after I had reached the trains.
+“Pieter. I heard you about Jeroen.”
 
-“What?”
+“Right.”
 
-“You’ve told me where you walked and what time the crossing opened. Were you frightened?”
+“Were you frightened?”
 
 “No.”
 
-“Are you frightened now, then?”
+She waited.
 
 I watched a man at the next telephone argue with the operator. Outside the glass booth, people were buying newspapers with headlines large enough to read from across the street.
 
-“I don’t think so.”
+“My hands shook afterward,” I said. “I noticed that.”
 
-“You don’t sound very certain.”
+“Oh, Pieter.”
 
-“My hands shook afterward. I noticed that.”
-
-Anke breathed out. It was almost a laugh and not at all one.
+For a moment I wanted her to ask again. The man in the next booth hit the side of his telephone with his palm.
 
 “Call tonight,” she said. “Even if nothing happens.”
 
-“Why would I call if nothing happens?”
+“What time?”
 
-“Because nothing happening to you is information we would like to have.”
+“Before Mam starts ringing round again. Eight?”
 
-Someone behind her called her name again. She said she had to go.
+I looked for a clock, though I knew it was morning.
+
+“Eight is fine.”
+
+Someone behind her called her name again. She said she had to go, and I remembered the work she had not done.
 
 After she hung up, I remained in the booth until the tone stopped.
 
-Then the fear arrived. Not much. Enough to make the coins difficult to pick up from the return tray, though the machine had not returned any.
+Then the fear arrived. Not much. Enough that when I tried to put my remaining coins into my pocket, one slipped between my fingers. I had to crouch beneath the telephone to find it.
 
 <div class="page-break"></div>
 
@@ -406,27 +337,11 @@ Two years later I met Koen because he was on a roof.
 
 I had seen the cable first.
 
-It came over the edge of the student flat opposite mine, disappeared behind a ventilation duct, then crossed the gap to the next building at a height that made it unlikely to belong to the telephone company.
+It came over the edge of the student flat opposite mine, disappeared behind a ventilation duct, then crossed the gap to the next building at a height that made it unlikely to belong to the telephone company. One person was feeding it from a drum. Another knelt near the parapet with a collection of tools and something that looked like a junction box.
 
-There were two people beside it.
+I watched for a while, then went outside. By the time I found the stairwell that led to the roof, the door at the top was locked. I knocked twice before anyone came.
 
-One was feeding cable from a drum. The other was kneeling near the parapet with a collection of tools and something that looked like a junction box.
-
-I watched for a while.
-
-Then I went outside.
-
-By the time I found the stairwell that led to the roof, the door at the top was locked.
-
-I knocked.
-
-Nothing happened.
-
-I knocked again.
-
-Eventually the door opened.
-
-Koen looked at me.
+Koen opened it.
 
 “Yes?”
 
@@ -438,37 +353,27 @@ He looked behind him, as though there might be several cables and he needed to k
 
 “What’s Crosslink?”
 
-He opened the door far enough for me to step through.
+“Serial network. Hold that a moment.”
 
-The wind was stronger on the roof.
-
-“Serial network.”
+He left me with the door while he picked up a bag of tools from the landing. I followed him out. The wind was stronger on the roof.
 
 “To where?”
 
-He pointed.
-
-Several buildings.
+He pointed across several buildings and put the bag down beside the drum.
 
 “How fast?”
 
-“Backbone is one ninety-six kilobaud.”
-
-“And the connections?”
-
-“Depends. Nineteen-two if the box behaves.”
+“Backbone is one ninety-six kilobaud. Nineteen-two at the ports, if the box behaves.”
 
 I looked at the cable crossing to the next roof.
 
 “Does our building have one?”
 
-“No.”
+“Which is yours?”
 
-“Why not?”
+I showed him.
 
-Koen looked at my building.
-
-“Because we’re not going there.”
+“No. We’re not going there.”
 
 “You’re almost there.”
 
@@ -482,9 +387,7 @@ It seemed close enough to be the same thing.
 
 “To go there.”
 
-He laughed.
-
-That was the first disagreement.
+He laughed. That was the first disagreement.
 
 Crosslink had belonged to Applied Mathematics. Nobody was entirely sure whether they had discarded it or merely stopped wanting responsibility for it. Koen had acquired enough of the equipment that the distinction no longer mattered.
 
@@ -494,53 +397,29 @@ The important part, as far as I was concerned, was that the boxes existed.
 
 “You have another one?”
 
-“One.”
-
-“So put it in our building.”
-
-“We’re using it somewhere else.”
-
-“Where?”
+“One. It’s going over there.”
 
 He pointed toward a building farther away.
 
 “They don’t have cable yet.”
 
-“They will.”
+“We haven’t finished.”
 
-“So will we.”
+“Our building is closer.”
 
-“No.”
+Koen pulled some cable from the drum. The other student called for more, and he pulled again before answering.
 
-“Why?”
+“We’re doing that building.”
 
-“Because I said no.”
+I tried again. The cable run would be shorter. There was already a route along the roof edge. I knew somebody on the top floor who would probably allow access to the service cupboard. If capacity was a problem, we did not need all eight ports immediately.
 
-That was not a technical reason.
-
-I tried again.
-
-Our building was closer. The cable run would be shorter. There was already a route along the roof edge. I knew somebody on the top floor who would probably allow access to the service cupboard. If capacity was a problem, we did not need all eight ports immediately.
-
-Koen listened.
-
-Then he asked, “Do you always do this?”
-
-“What?”
-
-“Turn ‘no’ into a design discussion.”
-
-“I’m asking what the constraint is.”
-
-“The constraint is that I don’t feel like spending Saturday on your roof.”
+“Look, I don’t feel like spending Saturday on your roof.”
 
 That was clearer.
 
 “What about Sunday?”
 
-He stared at me.
-
-The other student laughed without turning around.
+He stared at me. The other student laughed without turning around.
 
 “Who is this?”
 
@@ -548,25 +427,15 @@ The other student laughed without turning around.
 
 “Ah.”
 
-I stayed.
+I stayed. Not deliberately at first. There was nowhere useful to go after winning no part of the argument.
 
-Not deliberately at first. There was nowhere useful to go after winning no part of the argument.
+Koen went back to the cable. The drum was too heavy for one person to control properly near the edge, so after a while I held it. Nobody asked me to. When Koen needed a connector from the bag near the door, I let go to fetch it.
 
-Koen went back to the cable.
+“Keep hold of that. I’ll get it.”
 
-The drum was too heavy for one person to control properly near the edge, so after a while I held it.
+The drum had begun to turn. I caught it and stayed where I was. Later the cable twisted, and we had to pull part of it back. By the time we stopped, I knew which roof they planned to cross next and where the ring came back into the building.
 
-Nobody asked me to.
-
-Then a connector needed to be passed up from the bag near the door.
-
-Then the cable had twisted.
-
-By the time we stopped, I knew which roof they planned to cross next and where the ring came back into the building.
-
-Koen packed the tools.
-
-“Sunday,” he said.
+Koen was packing the tools when he said, “Sunday.”
 
 “What?”
 
@@ -574,17 +443,13 @@ Koen packed the tools.
 
 “To our roof?”
 
-“To everything between here and wherever you want the box.”
+“To everything between here and wherever you want the box. I’m not spending the morning looking for keys.”
 
 “I can do that.”
 
-“I know. That’s why I said it.”
+He closed the bag and handed it to me.
 
-The service cupboard belonged to nobody in particular, which meant several people had opinions about who could open it.
-
-By Saturday afternoon I had found someone with a key.
-
-By Sunday morning I had also found out that the obvious cable route passed through a section of roof where the mounting points had been removed.
+The service cupboard belonged to nobody in particular, which meant several people had opinions about who could open it. By Saturday afternoon I had found someone with a key. By Sunday morning I had also found out that the obvious cable route passed through a section of roof where the mounting points had been removed.
 
 Koen looked at it.
 
@@ -592,19 +457,15 @@ Koen looked at it.
 
 “There is. It stops there.”
 
-“That is generally what people mean when they say there isn’t a route.”
+He put the bag down.
 
-“We can go around.”
+“We can go around,” I said.
 
-“We?”
+“How far?”
 
-I had brought gloves.
+I had not measured it. I had brought gloves.
 
-The box appeared in our building that afternoon.
-
-It was beige, heavier than it looked, and had eight serial connectors on the front. Koen mounted it inside the service cupboard and connected the backbone.
-
-Then he ran a cable down to my floor.
+The box appeared in our building that afternoon. It was beige, heavier than it looked, and had eight serial connectors on the front. Koen mounted it inside the service cupboard and connected the backbone. Then we ran a cable down to my floor.
 
 “Where’s the terminal?”
 
@@ -612,43 +473,19 @@ Then he ran a cable down to my floor.
 
 “Of course it is.”
 
-The first connection did not work.
+The first connection did not work. The second produced characters that bore no relationship to anything either of us had typed. Koen went back to the box while I checked the settings at my end. I was still trying combinations when he returned.
 
-The second produced characters that bore no relationship to anything either of us had typed.
+“Try it now.”
 
-Koen changed something at the box.
-
-I changed something at my end.
-
-We tried again.
-
-The screen showed a list of names.
-
-I typed one.
-
-Another list appeared, this time of ports.
-
-I chose one.
+The screen showed a list of names. I typed one and got another list, this time of ports. I chose one.
 
 `Connected`
 
-That was all.
-
 No login. No service in between. Just a serial connection running at nineteen-two from one port to another.
 
-I had used serial connections before.
+I had used serial connections before. This one was different because I knew roughly where the wire went.
 
-This one was different because I knew roughly where the wire went.
-
-Out of my room.
-
-Up the building.
-
-Across the roof.
-
-Into a box somebody had recovered from a university department that no longer wanted it.
-
-Across several buildings on a ring that had not existed there until students put it there.
+Out of my room, up the building, across the roof. Into a box somebody had recovered from a university department that no longer wanted it. Across several buildings on a ring that had not existed there until students put it there.
 
 And then into somebody else’s machine.
 
@@ -664,47 +501,37 @@ Koen looked over my shoulder.
 
 “Now you’ll want things.”
 
-He was right.
-
-But first there was coffee.
+He was right. But first there was coffee.
 
 Not in my room. I did not own a coffee machine.
 
 We went to another flat, where four people were already sitting around a table that was too small for them. Someone moved a stack of printouts. Someone else moved a chair with one foot.
 
-Koen pointed at me.
+“What happened to you?” a woman asked Koen.
 
-“He’s the reason we spent Sunday on the other roof.”
+He pointed at me.
 
-A woman I had not met looked at me.
+“His building has Crosslink now.”
 
-“Did we need another building?”
+“I thought you were coming at twelve.”
 
-“No,” Koen said.
+“It took longer.”
 
-“Then why did we add one?”
+“There were no mounting points,” I said.
 
-“He kept asking.”
+She looked at me, then back at Koen.
 
-She considered that.
+“Well, we ate.”
 
-“Useful skill.”
+Someone handed me a mug. Koen took the remaining chair and began looking through the printouts. For a while they argued about cable, serial drivers, a broken port, and who had failed to return a crimping tool. I understood some of it. When they mentioned a building I did not know was connected, I leaned forward to ask where it joined the ring, but Koen was already disputing the whereabouts of the tool.
 
-Someone handed me a mug.
+“It’s in your bag,” the woman said.
 
-Nobody asked whether I belonged there.
+“It isn’t.”
 
-For a while they argued about cable, serial drivers, a broken port, and who had failed to return a crimping tool.
+“Have you looked?”
 
-I understood some of it.
-
-The parts I did not understand were better.
-
-They meant there was more system than I had seen yet.
-
-I drank the coffee.
-
-Outside, the new cable disappeared over the edge of our roof.
+He went on turning pages. I drank the coffee and waited for a chance to ask about the building.
 
 
 # One important ingredient
@@ -725,7 +552,7 @@ Koen arrived first and put a plastic bag of onions on the floor.
 
 Eva came later with bread, a mathematics exercise she had promised to mark, and a woman named Inge who was studying something involving municipal policy and disliked all computers on sight. Inge and Marit spent twenty minutes discussing a rent protest in another building. They did not pause to give the rest of us context.
 
-Inge was new to me. Until I understood how she fitted with the others, I listened more than I spoke. With Marit, Koen and Eva I knew how far a joke could travel before it became an insult. With Inge I was still learning what she expected people to notice.
+With Marit, Koen and Eva I knew how far a joke could travel before it became an insult. Inge was new to me.
 
 I sat at the terminal because it gave me something to do while I watched.
 
@@ -747,9 +574,7 @@ After a while Inge turned toward me.
 
 “So are the rest of us.”
 
-“They already know one another. I’m still trying to work out what sort of conversation this is.”
-
-She stared at me.
+I had taken another mouthful. I chewed while she waited.
 
 Koen laughed, and I could not tell whether he was laughing at her, at me, or on my behalf.
 
@@ -761,6 +586,8 @@ Marit put another spoonful of food on my plate.
 
 Marit shrugged. “It still counts.”
 
+Inge passed me the bread. I shook my head, and she put it down between us.
+
 There were six of us by then, though people came and went. Someone from the floor above borrowed a soldering iron and stayed for bread. A first-year student appeared to ask how to connect a terminal and was given three incompatible answers.
 
 Eva left for half an hour to return a library book with Inge.
@@ -769,39 +596,19 @@ They came back still arguing about the protest.
 
 The bad Crosslink port remained bad.
 
-At ten, someone called from the neighbouring building.
+At ten, someone called from the neighbouring building. Koen answered and listened for a while.
 
-Koen answered.
+“Which box? No, the name on the screen.”
 
-He listened for a while.
+He found a pen and wrote on the back of a newspaper, asked for the port, then held the paper toward me.
 
-“Which box?”
+“Connect again,” he said into the receiver.
 
-Another pause.
-
-“Which port?”
-
-He wrote the names on the back of a newspaper.
-
-“Connect again.”
-
-He put down the receiver and looked at me.
-
-“Now.”
-
-I went to the terminal.
-
-Crosslink showed the boxes on the ring. I chose the neighbouring building. The list of ports appeared beneath it.
-
-I selected the one Koen had written down.
+I went to the terminal and chose the neighbouring building from the boxes on the ring. The list of ports appeared beneath it. Koen tapped the name he had written down, and I selected it.
 
 `Connected`
 
-For several seconds, nothing happened.
-
-Then a stream of characters crossed the screen.
-
-Not text. Some letters, blocks, punctuation, fragments of things that might once have been words.
+For several seconds, nothing happened. Then a stream of characters crossed the screen: letters, blocks, punctuation, fragments of things that might once have been words.
 
 Koen leaned over my shoulder.
 
@@ -811,79 +618,41 @@ Koen leaned over my shoulder.
 
 “It failed while we were looking.”
 
-Marit turned down the stove.
+Marit lifted the lid of the pan.
 
-“Do you need to go now?”
+“Anyone want the rest before I put it away?”
 
-Koen looked at the terminal.
-
-Then at the pan.
-
-“No.”
-
-We ate first.
+Koen looked at the terminal, then held out his plate. I went back to the table too.
 
 The fault was still there afterward.
 
-We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Inge went ahead, arms linked, still discussing the protest. Koen carried tools. Marit carried the association keys and a container of leftover food.
+We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Inge went ahead, arms linked, still discussing the protest, then turned back for something Eva had forgotten. Koen carried tools. Marit carried the association keys and a container of leftover food.
 
 I carried nothing because I had not noticed everyone else choosing things.
 
-The box was mounted in a service cupboard.
-
-Koen opened it and began checking connections.
-
-I watched the terminal while he moved cables.
-
-The damaged characters stopped.
+The box was mounted in a service cupboard. Koen opened it and checked the connections while I watched the terminal. The damaged characters stopped when he moved the cables aside.
 
 “Again,” he called.
 
-I reconnected.
-
-`Connected`
-
-Clean this time.
-
-He moved one cable.
-
-The screen filled with garbage.
+I reconnected. Clean this time. He moved one cable and the screen filled with garbage again.
 
 “Found something.”
 
-Marit was standing beside him.
+Marit leaned into the cupboard beside him.
 
-“That cable runs upstairs.”
+“That one goes upstairs.”
 
-“It shouldn’t.”
+“Who’s using it?”
 
-“It does.”
+“I don’t know. There used to be a terminal.”
 
-“Why?”
+“Where?”
 
-“Because somebody wanted a terminal there.”
-
-“Who?”
-
-Marit looked at him.
-
-“That is a very optimistic question.”
-
-We followed it.
+She pointed at the ceiling. Koen took a torch from the bag and we followed the cable.
 
 The cable disappeared through one cupboard, crossed a corridor above a suspended ceiling, and eventually emerged in a student kitchen.
 
-There was no terminal.
-
-There was a radiator.
-
-Someone had looped the spare cable around one of its pipes to keep it off the floor.
-
-Koen stared at it.
-
-I touched the insulation.
-
-Warm.
+There was no terminal. Someone had looped the spare cable around a radiator pipe to keep it off the floor. I touched the insulation. It was warm.
 
 “That would do it,” he said.
 
@@ -891,23 +660,13 @@ Warm.
 
 “Because apparently we designed the network on the assumption that nobody would use central heating.”
 
-He unlooped the cable and inspected the section that had rested against the pipe.
+He unlooped the cable and inspected the section that had rested against the pipe. The insulation had softened and flattened. Marit held the torch while he cut it away. He kept turning his hand into the light, and she kept moving the beam to see past it.
 
-The insulation had softened and flattened.
+“Just there,” he said.
 
-Marit said, “Can it stay?”
+“I can’t tell where you mean.”
 
-“The cable?”
-
-“The network.”
-
-Koen looked at her.
-
-“Yes, Marit. The network may stay.”
-
-“I wanted that in writing.”
-
-He cut away the damaged section.
+He took her wrist and moved it a little to the left.
 
 The student whose kitchen we had invaded appeared in the doorway wearing a dressing gown.
 
@@ -921,9 +680,15 @@ Koen held up the cable.
 
 “You do structurally.”
 
-The student considered this, decided against asking another question, and went back to bed.
+The student looked from the cable to Koen.
 
-When we returned to Marit’s room, Koen announced that repairing one cable entitled him to chips.
+“Can you shut the door when you’re done?”
+
+He went back to bed.
+
+When we returned to Marit’s room, there was a note from Inge on the table. She and Eva had gone to make protest posters and had borrowed the black marker. Marit moved the note away from a wet patch beneath the mugs.
+
+Koen announced that repairing one cable entitled him to chips.
 
 The nearest snack bar closed at one, so this became urgent.
 
@@ -989,25 +754,21 @@ Marit smiled.
 
 Koen asked whose car we were taking.
 
-The conversation moved on before I had answered.
+I did not have a car. I started to say so, but Marit was counting seats on her fingers and had already included me.
 
-We returned to Marit’s room after midnight.
+We returned to her room after midnight. Eva put the marker beside Inge’s note. She and Inge stayed in the doorway while they worked out where to meet the next day, with Marit trying to get past them to the sink.
 
-Inge had left a note saying she and Eva had gone to make protest posters and had taken the black marker. Marit read the note twice and smiled in a way I understood only because she thought nobody was looking.
-
-Koen divided the remaining food into containers.
-
-He handed one to me.
+Marit put the pan back on the stove while we cleared enough space to sit down. Koen found containers in a cupboard and began dividing the food. He handed one to me.
 
 “I don’t need it.”
 
-“You missed lunch,” Koen said. “At four you complained that the vending machine had stolen your money, and then you ate three pieces of bread before dinner.”
+“Tomorrow, then.”
 
-“That doesn’t prove I missed lunch. It proves—”
+I took it and tried two lids. Neither fitted. Marit told me the right one was probably at Eva’s, and Eva called from the doorway that hers was blue.
 
-“Take the food before you find a theory in which you ate.”
+Koen pushed the larger lid toward me.
 
-I took it.
+“Keep it upright.”
 
 I remained until Marit said she wanted to sleep and began physically placing people’s possessions in the corridor.
 
@@ -1022,9 +783,29 @@ Underworld was text, but calling it only text was like calling the university on
 
 You entered rooms, carried objects, met people, fought, argued and built things. The world ran on a borrowed machine reached through Crosslink. When its disk filled, Koen deleted logs. When somebody broke a room, the person who had written it repaired the code while players waited inside the description.
 
-I had built a maze.
+The evening before, Eva and I had found a flooded stairwell in an area neither of us had visited. She dropped her lantern into the water. The description showed its light sinking past a doorway, then another, until it stopped somewhere below us.
 
-Eva declared it impossible after covering six sheets of graph paper with boxes and arrows. One arrow had been crossed out hard enough to tear the paper.
+“Still burning,” she said.
+
+I typed `down`. The water closed over my character’s head. There was another flight beneath the landing. I went down again.
+
+Eva pulled her chair beside mine, although she could have followed on her own screen. Neither of us said anything while I read the next description. Then a message appeared saying I needed air. I hurried back up, past the landings, until I reached the surface.
+
+“Did you look through the door?” she asked.
+
+“No.”
+
+“Move over.”
+
+She took my place at the keyboard to try it herself. I stayed beside her, watching for the doorway.
+
+Now Eva was using one of Koen’s three terminals to map my maze. Six sheets of graph paper lay around the keyboard, with boxes joined by arrows and numbers written inside the boxes. One arrow had been crossed out hard enough to tear the paper.
+
+I had written the maze in a single file. It behaved as eight rows of eight rooms, all with the same description. Each time someone entered a room, it offered two randomly chosen exits. I had been pleased with how little code it took.
+
+Eva had stopped drawing.
+
+“Come here.”
 
 Koen was under the table with a soldering iron. His hand appeared beside my knee.
 
@@ -1036,63 +817,149 @@ Koen was under the table with a soldering iron. His hand appeared beside my knee
 
 He was pointing at the underside of the table. I gave him the blue one.
 
-Eva tapped her map.
+Marit was on the telephone beside the window. She had come to ask something about a cable and had been put through to somebody else. While she waited, she was peeling the label off an empty bottle.
 
-“This room is here. I dropped a copper coin in it.”
+Eva tapped a box on her map.
 
-“You dropped the same copper coin in six rooms.”
+“Seven coins.”
 
-“I numbered them.”
+She had used the usual method. When she found a room without coins in it, she dropped a different number there. The piles identified the rooms when their descriptions would not. Then she could draw the connections between them.
 
-“That was you?” Koen said from under the table. “I thought the game had become educational.”
+“I went east from seven and came to eleven. West from eleven took me here.”
 
-She ignored him and showed me where north failed to reverse south.
+She pointed at another box.
 
-“That is lying,” she said.
+“Perhaps somebody moved the coins.”
 
-“It is a maze made of lying.”
+“Nobody moved the coins.”
 
-“Show me.”
+She typed. The room description appeared again, with a pile of coins beneath it and two exits. She went out and came back. The choices had changed. After several more moves she stopped and put her finger on the screen.
 
-I sat at the terminal in Koen’s room. My character carried a lantern, two stale rolls, a brass key and *numbered copper coin (4)*.
+“There. Eleven. Watch.”
 
-Most rooms lied in several ways but offered pressure toward the centre. Floors sloped. Water ran. Air moved. Sounds came through walls. I followed what remained consistent across the contradictions.
+I watched her type. She reached a room she had already marked, but not the one her arrow led to.
 
-Eva watched until we reached a white room with no slope, sound or draught.
+In the middle I had put a room that rotated the directions. An exit called east moved you south, and the others turned with it. There may have been two of those rooms. I remember the device better than how often I used it.
+
+“East isn’t always east,” I said.
+
+She took her hands off the keyboard.
+
+“Then what is it?”
+
+“Sometimes south.”
+
+Koen made a noise beneath the table.
+
+Eva looked down at the six sheets. She picked one up, turned it a quarter turn, then put it down again.
+
+“How long has it done that?”
+
+“Since I wrote it.”
+
+“I’ve been here all afternoon.”
+
+I had seen her there. I had thought she was enjoying it.
+
+Marit put a hand over the receiver.
+
+“Does either of you know who has the key to the workshop?”
+
+Koen said something from under the table.
+
+“I can’t hear you.”
+
+He pushed himself out far enough to answer. Eva gathered two of the sheets and laid one over the other, holding them up against the light from the screen.
+
+“It is solvable,” I said.
+
+“Go on, then.”
+
+She moved her chair aside. I sat at the other terminal and entered the maze. The same room description filled the screen. A pile of coins lay on the floor.
+
+The cursor keys moved us north, south, east and west. The response was fast enough that I could keep my fingers on them, watching only the last line, where the exits appeared. Down for south, right for east. If neither was offered, I took another way and tried again. The descriptions passed too quickly to read. They were all the same anyway.
+
+“Wait,” Eva said. “That was nineteen.”
+
+I had already moved.
+
+She looked down at her map, then back at the screen. I kept choosing south or east, working toward the bottom right corner. When a direction disappeared, I went out by another exit and came back. Entering the room again gave me a fresh pair of choices. Usually the direction I wanted turned up within a few tries.
+
+East stopped appearing.
+
+I went out and back. North and west. Another return gave me south and west. Then north and south. My fingers kept moving, but each time I came back I had to leave the right-hand key alone.
+
+“Why do you keep coming here?”
+
+“Look at the exits.”
+
+“I am looking.”
+
+“East.”
+
+“There isn’t one.”
+
+I went around again. She leaned closer as the last line changed.
+
+“Still not.”
+
+I had made two exceptions down in the southeast. Each of those rooms had one wall that would never offer an exit: east in one, south in the other. A single visit looked like any other room. A few quick returns made the refusal stand out. It was enough to try the way out.
+
+I pressed up for north. I needed east next, but the new room offered north and west.
 
 “Now what?”
 
-I did not remember. I had changed the route after Koen found a shortcut.
+“Round again.”
 
-I chose north and arrived in a circular room. Returning south led to a flooded stairwell.
+More of the same description, more coins. Eva stopped trying to follow with her pencil and watched my hands. I worked south and east until I was making the same short trips out and back, waiting for an exit that would not come.
 
-Eva smiled.
+This time north gave me a room with an east exit. I took it. South was there on the next line.
 
-I tried east. A staircase spiralled downward. Returning west brought me to a crypt full of moths.
+I pressed down.
 
-Her smile widened.
-
-“You don’t know.”
-
-“I know the rule.”
-
-“You wrote the rule.”
-
-Every other room pointed somewhere. The white room did not. The absence was the instruction.
-
-I moved away from the centre.
-
-Three rooms later, the brass key opened a black door onto daylight.
+The description changed. I was in the courtyard.
 
 The terminal printed:
 
 > A wizard has solved his own maze. This is considered bad form.
 
-Eva swore, then laughed.
+Eva laughed, then read it aloud for Koen. He asked her to repeat the last part. By the time she finished I was laughing too.
 
-Another player entered the courtyard.
+I took my hands off the keyboard. Eva looked at the screen, then at her map.
 
+“You knew where to go.”
+
+“You can find it without knowing where you are.”
+
+“You knew which corner.”
+
+I began to explain how she could have found it. She bent down to pick up a sheet that had fallen between the chairs.
+
+“Later,” she said.
+
+Marit hung up.
+
+“We can keep the cable. It has to go through a metal sleeve.”
+
+Koen sat up and brushed dust off his hair.
+
+“Who’s doing that?”
+
+“I said we’d ask at the workshop. I haven’t promised you.”
+
+On my terminal another player entered the courtyard.
+
+> Ananke arrives.  
 > Ananke says: Is the crypt still broken?  
+> Ananke leaves south.
+
+Eva folded her map along an existing crease. I watched the screen.
+
+> Ananke arrives.  
+> Ananke says: Yes.
+
+I typed a reply.
+
 > Pieter the Wizard says: It is not broken.  
 > Ananke says: The dead man is standing up.  
 > Pieter the Wizard says: That is not necessarily broken.
@@ -1101,13 +968,9 @@ My title appeared whenever I spoke: **Pieter the Wizard**.
 
 It meant I could create rooms, repair objects and accidentally delete everyone’s possessions. It was an ordinary title inside the game. Still, the first time someone used it without irony, the word settled around me like a coat that happened to fit.
 
-Conversation was easier there.
+Conversation was easier there. The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upward. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands.
 
-The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upward. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands. Roles came with permissions. Names were chosen deliberately.
-
-The world was imaginary.
-
-Its boundaries were unusually clear.
+Eva put the folded sheets beside the keyboard. She left one flat, with the pencil across it, and went to see whether Marit wanted coffee.
 
 
 # The information stopped — Canterbury, 1992
@@ -1116,7 +979,7 @@ It was the last holiday we took as a family.
 
 A week through southern England, all four of us still following the same route and sleeping under the same roof. Anke and I had already begun building lives elsewhere. After that summer, our parents could still gather us for meals and birthdays, but never again for a whole week.
 
-At Canterbury Cathedral, the recorded tour cost extra.
+Canterbury Cathedral was one of the places my mother had decided we should see. At the entrance, the recorded tour cost extra.
 
 My father objected to paying for information after buying tickets to enter a church. He said this proved the English understood capitalism more deeply than religion. My mother paid for two players and handed one to me.
 
@@ -1161,42 +1024,63 @@ It connected rooms and buildings. The university telephone exchange did somethin
 
 If you had an account there, the Internet was on the other side.
 
-The account was supposed to be the boundary.
-
-In practice, boundaries had passwords.
-
 By 1993 Koen had routes into machines in several countries. Some had been entered once and forgotten. Others needed maintenance: logs trimmed, password captures emptied before disks filled, tools moved when administrators changed things, other hackers noticed and removed if they were careless enough to attract attention.
 
-Koen called this cleaning the boxes.
+Koen called this cleaning the boxes. The name made it sound almost civic.
 
-The name made it sound almost civic.
+He knew which machines had slow disks, which administrators worked late and which accounts belonged to people who had left. When somebody installed an update, he noticed. I helped because the systems were interesting and because Koen could use what I found.
 
-I helped because the systems were interesting. A machine that had been entered once was a puzzle. A machine you intended to keep using became an ecology.
+One night in February, a patch arrived for a flaw we had been using. It would close our way into several machines. Koen was three residences away, checking which ones would be affected. I sat in Marit’s room and asked him to send the old and new versions of the software.
 
-You learned what its administrators noticed.
+The file transfer took long enough for us to discuss whether it had died. Eva turned a page at the other end of the table. I put the coffee on to heat and returned before it was ready.
 
-You learned when backups ran.
+The flaw let an ordinary account gain control of the machine. The repair changed the code that handled multiplication. I compared the two versions, then looked at the code for division. It did almost the same work. The change had not been made there.
 
-You learned which accounts belonged to people who had left and which programs nobody dared upgrade.
-
-You learned that access was not a door. It was a collection of assumptions that happened, for a while, to align.
-
-One night I sent Koen a possible way back into a machine we expected to lose after a patch. He was three residences away. I sat in Marit’s room while he tested it.
-
-The file transfer took long enough for us to discuss whether it had died. Then Koen stopped answering.
-
-Eva turned a page at the other end of the table. I put the coffee on to heat and returned before it was ready.
-
-At last a message appeared.
+I went back to the repaired section and read it again.
 
 ```
-<Kain> confirmed
-<Pvos> patched?
-<Kain> patched. still opens
-<Kain> we don't have to replace everything tonight
+[01:17] <Pvos> they fixed multiply
+[01:19] <Kain> yes that is the content of the mail
+[01:20] <Pvos> look at divide
+[01:24] <Kain> in the patched one?
+[01:25] <Pvos> both
 ```
 
-My shoulders dropped. I stayed while he checked the remaining machines. By six, the university heating came on and pipes knocked in the wall.
+I waited. There was no reply. I compared the sections again, looking for something I had missed.
+
+Eva asked whether I wanted the last of the coffee. I said yes without looking away, and she put the pot beside my hand.
+
+```
+[01:34] <Kain> trying it
+```
+
+He stopped answering again. I fetched a mug. By the time he returned, I had drunk most of it without noticing the taste.
+
+```
+[01:49] <Kain> confirmed
+[01:51] <Pvos> patched?
+[01:53] <Kain> patched multiply. divide still opens
+[01:55] <Kain> nice
+[01:58] <Kain> we don't have to replace everything tonight
+```
+
+My shoulders dropped. I turned toward Eva.
+
+“It works.”
+
+She looked up.
+
+“The other part,” I said. “They didn’t fix it.”
+
+“Can I have my mug back?”
+
+I had taken hers. I gave it back and she looked into it before putting it down beside her book.
+
+Koen sent another machine name. I stayed while he checked the remaining ones, comparing versions when he asked. The patch had closed the way we knew and left another. By six, the university heating came on and pipes knocked in the wall. Koen asked whether there was any coffee left in Marit’s room.
+
+I put another pot on.
+
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Koen was caught because a printer produced a page nobody had asked it to print.
 
@@ -1252,7 +1136,7 @@ It was a list of machines, routes and accounts, handwritten in his compressed no
 
 He put the list on the table.
 
-“We remove the captures. Delete the forwarding addresses. Stop reading the CERT mail. Zephyr goes.”
+“We remove the captures. Delete the forwarding addresses. Zephyr goes.”
 
 “Zephyr isn’t on the university network.”
 
@@ -1278,29 +1162,21 @@ Longer to understand why.
 
 “You’re still treating this as an access problem,” Koen said. “It isn’t about which account they can connect to me. I’m done.”
 
-The room remained quiet.
+I looked at the list. Some accounts could be abandoned. Others could be transferred. A few routes shared machines, but that only meant we needed to find new ones.
 
-On the terminal beside Eva, a cursor blinked after a prompt.
+“Let me have that a moment.”
 
-“You don’t have to do anything,” I said. “The rest of us can keep going. We can make sure nothing still points at you.”
+I reached for the paper. Koen kept his hand on it.
 
-“That isn’t separate, Pieter.”
+“You have copies of my tools,” he said. “Who else has them?”
 
-“It can be.”
+“I’d have to check.”
 
-“No.”
+“Then check. I don’t want them passed on.”
 
-He tapped the paper with one finger.
+“I can ask people.”
 
-“You have my tools. You know my routes. Half those machines have logs with both of us in them. Every time you say you can clean it, you’re describing the reason I can’t walk away cleanly.”
-
-I looked at the list.
-
-The problem was real, but it was not unsolvable.
-
-Some accounts could be abandoned. Others could be transferred. Logs could be removed. A few routes shared machines, but that only meant we needed to find new ones.
-
-I had already started sorting them in my head.
+He waited. I had already started sorting the accounts in my head.
 
 Koen picked up the paper and gave it to Marit.
 
@@ -1320,43 +1196,17 @@ That was a different requirement.
 
 Eva closed her book.
 
-Koen stared at me.
+“Some of the machines we found independently afterward,” I said. “The original route may have been yours, but—”
 
-“What?”
+Koen pushed the empty chair under the table.
 
-“Some of the machines we found independently afterward. The original route may have been yours, but the current access—”
+Marit laid the list beside the keyboard.
 
-“Pieter.”
+“Show me the first one,” she said.
 
-“If the requirement is that nothing depends on your access anymore, we can do that.”
+For a moment he remained standing. Then he pulled the chair out again and sat beside her.
 
-“That is not the requirement.”
-
-“Then what is?”
-
-“I want out.”
-
-“Yes.”
-
-“No. You hear the sentence and then translate it into something you can implement.”
-
-I stopped.
-
-Marit looked down at the list.
-
-Koen said, more quietly, “I am telling you what I want. You don’t need to improve it.”
-
-We started after dinner.
-
-Accounts disappeared.
-
-Capture files vanished.
-
-Forwarding addresses were removed.
-
-Machines that had been familiar for months became names that no longer answered us.
-
-There was one at CERN Koen had maintained long enough to know which administrator worked late on Wednesdays. He deleted the account without comment.
+After dinner we began deleting accounts, capture files and forwarding addresses. Machines that had been familiar for months became names that no longer answered us. There was one at CERN Koen had maintained long enough to know which administrator worked late on Wednesdays. He deleted the account without comment.
 
 A machine in Belgium took longer.
 
@@ -1372,19 +1222,13 @@ I watched Koen remove it.
 
 “I know.”
 
-“We could keep that one and remove everything else.”
+We had spent the night finding out which machines we could keep. I remembered waiting for his answer, then his request for coffee.
 
-He stopped typing.
+“That was the one we checked,” I said.
 
-“It touches me.”
+Koen took his hands off the keyboard.
 
-“Not if we move—”
-
-“That’s the part you keep missing.”
-
-He turned around.
-
-“I don’t care whether the packets enter through Belgium. I don’t care whether the university can see the final connection. I’m in the logs. You learned the route from me. I’m telling you I want it gone.”
+“Yes. I want it gone.”
 
 I could have explained how little of that was technically necessary.
 
@@ -1445,226 +1289,97 @@ By then student Internet access was spreading beyond the people who had acquired
 
 They were better equipped for it than we were.
 
-What they did not want was to become responsible for students.
-
-The first meeting was in an office with a whiteboard large enough to suggest that important things were normally explained there.
-
-There were three people from the university and four of us.
-
-Koen had come because somebody had told him there would be coffee.
-
-Marit had come because she was chairing the association that week.
-
-Eva had come because Marit had asked her.
-
-I had come because the invitation contained the words *student Internet access*.
+The first meeting was in an office with a whiteboard large enough to suggest that important things were normally explained there. Three university employees sat opposite Marit, Koen and me. I had expected a technical discussion and spent the first ten minutes trying to locate it.
 
 The man from the network department drew a rectangle on the whiteboard.
 
 “This is us.”
 
-He drew another rectangle.
+He drew another.
 
 “This is the students.”
 
-Koen looked at me.
-
-I ignored him.
-
-“We operate CampusNet,” the man said. “Routing, addressing, external connectivity, equipment. If a link fails, that is our problem.”
+“We operate CampusNet,” he said. “Routing, addressing, external connectivity, equipment. If a link fails, that is our problem.”
 
 “So what do you want from us?” Marit asked.
 
-He drew a line between the rectangles.
+He drew a line between the rectangles and put down the marker.
 
-“This.”
+“At the moment, if something comes from a student connection, we have to work backwards. Building, room, account, whoever happens to know the person. Sometimes nobody knows. Sometimes everybody knows and nobody wants to say.”
 
-Nobody said anything.
+Koen turned his mug around on its saucer.
 
-He put down the marker.
+“We need contact information that stays up to date. Someone to explain the rules. And somewhere students can go when they can’t get their connection to work.”
 
-“At the moment, if we see abuse from a student connection, we have to work backwards. Building, room, account, whoever happens to know the person. Sometimes nobody knows. Sometimes everybody knows and nobody wants to say.”
+“What about your helpdesk?” I asked.
 
-“What sort of abuse?” Eva asked.
+The woman beside him shook her head.
 
-“Port scans. Mail relays. People trying passwords on systems outside the university. Machines left open and then used by somebody else.”
+“They support employees. They don’t want another two thousand people calling.”
 
-Koen became interested in his coffee.
+“Neither do we,” Marit said.
 
-The man continued.
+“That’s why we need to arrange something.”
 
-“We do not want to decide whether a student should lose access because they had an argument with another student. We do not want to maintain membership records for student housing. We do not want to mediate disputes over shared machines.”
+Marit opened the folder she had brought for the association accounts. She wrote the number at the top of a page.
 
-“You want us to police them,” Marit said.
+Crosslink was still small enough that we usually knew who had installed a connection. Sometimes that person had also borrowed the faulty cable. CampusNet would reach people who had never been in our rooms and would have no reason to come looking for Koen.
 
-“No.”
+We asked for a small office and students paid by the university to staff it during office hours. There was very little argument about the principle. The university already paid people to do this for employees. Students could do it for students.
 
-“That sounded like policing.”
+Koen asked what equipment would be in the office. The man from the network department began making a list, and I moved my chair so I could see it.
 
-“We want a responsible contact.”
+Marit was still writing on her own page.
 
-“That sounds like policing with fewer uniforms.”
+“Is the association supposed to take this on?” she asked.
 
-One of the other university people smiled.
+“We’d hoped so.”
 
-The man at the whiteboard did not.
+“We’ll have to discuss it.”
 
-“If somebody abuses the network, we need to be able to identify who is responsible. If something coming from a student room is breaking things for everybody else, we need somebody who can go there and find out why.”
+Back in her room, she put the two pages beside each other: the existing association accounts and her notes from the meeting.
 
-“That part I understand,” Marit said.
+“The people in here asked us to keep Crosslink working.”
 
-“What we are proposing is that a student organisation handles the student side. Membership. Contact information. Disputes. Acceptable-use issues. We continue running CampusNet.”
+“It would still work,” I said.
 
-I looked at the two rectangles.
+“Yes. I mean the association.”
 
-It was an unusually clean division.
+Koen had found bread and was looking for a knife. Eva arrived while Marit was explaining what the university wanted.
 
-Marit looked at the line between them.
+“Make another one,” Eva said.
 
-“Who gets called?”
+“Another association?”
 
-The man from the university looked between us.
+“For CampusNet. You can still belong to this one.”
 
-“Called when?”
+Koen began opening an envelope with the bread knife. Eva took it from him and cut herself a slice.
 
-“When the thing from a student room is breaking things for everybody else.”
+I looked at Marit’s pages. We could give the new association its own members, board and accounts. It would have something definite to do. Nobody would have to agree that keeping a few serial boxes working had always included representing every student with an Internet connection.
 
-“The responsible contact.”
+Marit asked who would be on the board.
 
-“At two in the morning?”
+We began with names. Koen supplied one, then remembered the person was leaving. Eva suggested someone Marit knew and I did not. Marit turned over the page and started again with people she could actually ask.
 
-He hesitated.
+I copied the two rectangles from my meeting notes. Beside the line I wrote the things people would need help with. Some belonged at the helpdesk. Others would have to go to the network department. A complaint about losing access was another matter again.
 
-“If necessary.”
+The new association would be called StudentNet. I helped write the charter. I liked working out which decisions belonged to it and which remained with the university. Representing students could include disagreeing with the people who ran their network. We needed to be able to do that without pretending we operated the equipment ourselves.
 
-“Then this is not what our association does,” Marit said.
+There were several drafts. Marit read them with a pencil, sometimes asking me to explain a sentence I had thought particularly clear. I changed the wording. Once she read my replacement twice and put the pencil down.
 
-He glanced at his papers.
+“Longer isn’t helping.”
 
-“You already manage student network connections.”
+I took it back.
 
-“We manage Crosslink.”
+I became the first chairman.
 
-“That is a student network.”
+The helpdesk opened in a small office almost from the start. Students worked there during office hours and the university paid them. If someone could not connect, that was where they went. The person on duty could check the ordinary problems and call the network department when the fault lay elsewhere.
 
-“It is eight-port boxes and cable on roofs.”
+As chairman I had meetings, accounts and correspondence to deal with, and an increasing number of papers on which somebody needed my signature. I also went to the office when there was no particular reason to be there. People brought in machines I had not seen before.
 
-Koen raised his mug.
+One afternoon a student carried in a monitor and left the computer in his room. He had brought the part with the error on it. The student at the desk asked him to sit down and tell her what had happened. I was looking for the minutes of our last meeting in a drawer someone had filled with installation disks.
 
-“Sometimes seven-port boxes.”
-
-Marit continued.
-
-“We know the people using it because we installed half their connections ourselves. If something goes wrong, we walk to their room.”
-
-“That is approximately what we need.”
-
-“No,” she said. “You need somebody to be responsible for hundreds of people we don’t know, using a network we don’t operate, under rules we didn’t write.”
-
-The man picked up the marker again.
-
-“That is why we are asking whether the association would be willing to expand its role.”
-
-Marit opened the folder she had brought for the association accounts.
-
-“The people in here elected us to keep Crosslink working,” she said. “Not to
-answer for every room with CampusNet.”
-
-Two years earlier I would have started finding ways to make the wording fit.
-
-I did not.
-
-“She’s right,” I said.
-
-Marit looked suspicious.
-
-The man at the board said, “Then perhaps this does not work.”
-
-“It works,” I said. “Just not with this association.”
-
-There was a pause.
-
-Koen put down his coffee.
-
-“Oh no.”
-
-“What?”
-
-“You’re going to make another one.”
-
-“Yes.”
-
-Marit rubbed her forehead.
-
-The network man looked genuinely puzzled.
-
-“Another what?”
-
-“Association.”
-
-“For this?”
-
-“Yes.”
-
-“What would be the difference?”
-
-“This one would exist to do what you are asking.”
-
-He looked at the rectangles on the board.
-
-“So the people could be the same.”
-
-“Some of them.”
-
-“The students could be the same.”
-
-“Yes.”
-
-“The university would still talk to students.”
-
-“Yes.”
-
-“Then why do we need another organisation?”
-
-“Because Marit just said no.”
-
-Marit gave me a look.
-
-“That is not quite the constitutional explanation.”
-
-“It is the useful one.”
-
-Eva leaned forward.
-
-“The difference is consent,” she said.
-
-The network man nodded slowly.
-
-“And the new association?”
-
-“People would join knowing that is what it is for.”
-
-“That seems bureaucratic.”
-
-“It is bureaucratic,” I said.
-
-Koen smiled.
-
-The university people conferred quietly.
-
-The new association would be called StudentNet.
-
-I looked again at the whiteboard.
-
-Two rectangles and a line between them.
-
-The university ran the network.
-
-Students governed their use of it.
-
-For once, the line did not look like an obstacle.
-
-It looked like the solution.
+We still met on Thursdays in Marit’s room.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
@@ -1674,35 +1389,19 @@ The symptoms were strange enough.
 
 Connections failed unpredictably. Machines that should have been reachable disappeared. Others appeared to move. The network department traced the disruption back to one student room.
 
-They gave us the room number.
+I was at the helpdesk with Marit when the call came. The student on duty wrote down the room number and asked the network department to wait.
 
-“Do they know what he’s doing?” I asked.
+“I’ll have a look,” I said.
 
-“No.”
+Marit came with me. The student stayed at the desk, with the telephone and another visitor who had just arrived. She handed us the room number before we left.
 
-“Do they know he’s doing it deliberately?”
-
-“No.”
-
-“Then why are we going?”
-
-“Because,” Marit said, putting on her coat, “that is apparently what our rectangle does.”
-
-The student answered after the third knock.
-
-He was watching television.
-
-Marit explained who we were.
-
-His expression moved from confusion to concern.
+The student answered after the third knock. He was watching television. Marit explained who we were, and his expression moved from confusion to concern.
 
 “I didn’t do anything.”
 
 “Something in this room is answering network traffic it shouldn’t,” I said.
 
-He looked behind him.
-
-There was a computer on the desk.
+He looked back at the computer on his desk.
 
 “I’m not using it.”
 
@@ -1710,9 +1409,7 @@ There was a computer on the desk.
 
 He frowned.
 
-Then I saw the printer.
-
-It was new. Hewlett-Packard. Network interface built in.
+Then I saw the printer. It was new, a Hewlett-Packard with a network interface built in.
 
 “Did you install that today?”
 
@@ -1726,23 +1423,13 @@ The student looked at the printer.
 
 “I printed one page.”
 
-“That may be enough.”
+“Can we disconnect it for a moment?”
 
-It was not the printing.
+He reached for the cable from the computer.
 
-The printer had been configured for a network much smaller than the one it had been connected to.
+“The printer,” I said.
 
-On the CampusNet subnet, it appeared to believe that an extraordinary number of addresses belonged locally.
-
-Worse, when machines asked who owned those addresses, the printer answered.
-
-Me.
-
-Me too.
-
-Also me.
-
-It was, from its own point of view, being helpful.
+It had been configured for a network much smaller than the one it had joined. When other machines asked who owned addresses on CampusNet, the printer answered for addresses that were not its own. Traffic meant for other rooms was finding its way to his desk.
 
 We disconnected the network cable.
 
@@ -1758,19 +1445,13 @@ The student stared at the printer.
 
 “The display was off.”
 
-He looked offended by the distinction.
+He bent down to look at the display.
 
 Marit called the university.
 
-“It’s a printer.”
+“It’s a printer. We’ve unplugged it. Is that better?”
 
-There was a long pause.
-
-“Yes, I’m serious.”
-
-Another pause.
-
-“No, he wasn’t attacking anything.”
+She waited while they checked.
 
 She looked at me.
 
@@ -1784,148 +1465,106 @@ The student sat down on the edge of his bed.
 
 “So I’m not in trouble?”
 
-Marit looked at the printer.
+“No,” Marit said. “We just need to fix this before it goes back on.”
 
-“Your printer is.”
-
-He laughed because he still thought she was joking.
+He asked whether it had to go back to the shop.
 
 We stayed long enough to change the configuration and confirm that connecting it again did not make the rest of campus disappear.
 
 The student went back to his television before we left.
 
-On the stairs, Marit said, “Imagine sending a network engineer for that.”
+On the stairs, Marit asked me to write down what we had changed.
 
-“They would have found it.”
+“I’ll remember.”
 
-“Eventually.”
+“I need to send it to the network department.”
 
-“So did we.”
-
-“Yes.”
-
-She looked back toward the room.
-
-“And we didn’t have to decide whether he was a criminal first.”
-
-StudentNet lasted.
+We stopped on the landing. She gave me the back of the paper with the room number on it, and I borrowed her pen.
 
 
 # Including zero
 
-The Internet arrived in the student flats gradually enough that nobody agreed on when it had happened.
+The Internet arrived in the student flats gradually enough that nobody agreed on when it had happened. At first you needed a particular account on a particular university machine. Then there were more accounts, then cables, then one afternoon somebody complained that the Internet was down as though it were electricity.
 
-At first you needed a particular account on a particular university machine.
+StudentNet grew with it. The university ran CampusNet. We maintained the list of people at the other end, which meant finding out who had moved without telling us and explaining the same things in several differently worded emails.
 
-Then there were more accounts.
+I wrote software because the forms annoyed me. The membership database acquired scripts, then a mail interface. The people at the helpdesk could send it commands instead of asking me to change things.
 
-Then cables appeared.
+Marit tried them while I sat beside her.
 
-Then one afternoon somebody complained that the Internet was down as though it were electricity.
+“What does `suspend` do?”
 
-StudentNet grew with it.
+“Sends a request to the network department. They decide whether to disconnect someone.”
 
-The university ran CampusNet. StudentNet maintained the list of people at the other end.
+“And how do we know?”
 
-Most days this meant forms, email and explaining that being able to identify who had done something was not the same as knowing why they had done it.
+“They reply.”
 
-I wrote software because the forms annoyed me.
+“To whom?”
 
-The membership database acquired scripts.
+I looked at the address. All the replies would come to me.
 
-The scripts acquired a mail interface.
+“I can change that.”
 
-The mail interface acquired commands that nobody had formally approved because they removed work nobody wanted to do.
+“The person here tomorrow needs to know whether it’s happened.”
 
-Marit objected to one of them.
+We worked through the other commands. Some replied to the helpdesk, some to whoever had sent them, and two still replied to an account I used for testing. Marit wrote the addresses beside the commands while I changed them. I renamed `suspend` to `request-suspension` and left requests marked as waiting until someone entered the university’s answer.
 
-“You cannot add a command that suspends someone's access.”
+Halfway through, the student on duty asked whether we could move. He needed the terminal. Marit took the list home with her and I finished after the office closed.
 
-“It doesn't suspend access.”
+Underworld was still there when I had had enough of membership records. It had begun acquiring players from outside the campus. One evening a player called Northstar told us he was in Canada. His character was standing in my maze.
 
-“It says `suspend`.”
+```
+<Northstar> this is broken
+<Pieter the Wizard> it is solvable
+<Northstar> you say that because you can edit the rooms
+<Lemma> stop dropping coins
+```
 
-“It marks the account for suspension.”
+Eva had been silent for nearly an hour. I had thought she had gone to bed.
 
-“What happens after that?”
+```
+<Northstar> how else am i supposed to map it
+<Lemma> don't
+```
 
-“The university suspends it.”
+She joined him in the maze. I watched them work toward the southeast corner, separate, find one another again. Once she went back for him and they both ended up farther away. I kept my hands off the keyboard.
 
-“So you have added a command that suspends access.”
+When they reached the courtyard, he asked whether there was anything worth seeing beyond it. Eva took him south. I followed them into the crypt, where he asked why the dead man was standing up.
 
-“No. I have added a command that asks somebody else to suspend access.”
-
-She looked at me.
-
-“That distinction matters to you.”
-
-“It matters technically.”
-
-“That was not my question.”
-
-We changed the command to `request-suspension`.
-
-Marit remained dissatisfied but allowed the software to live.
+It was late enough that the room had grown cold. I asked what time it was where he lived. He was eating supper at his keyboard. I went to find something to eat too, and hurried back in case they moved on.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
-The first message mentioning Janus arrived from Sweden.
-
-It was forwarded by the university network department because nobody there knew what it meant.
+The first message about Janus to reach the helpdesk came from Sweden, forwarded by the university network department.
 
 The subject was:
 
 **JANUS COLLECTIVE ACTIVITY FROM YOUR NETWORK**
 
-The message listed three machines.
+It listed three machines. Two were at student addresses I recognized. I did not recognize the third address.
 
-Two belonged to students I knew.
-
-The third did not.
-
-I read the message twice.
-
-Then I called Koen.
+I asked the helpdesk to contact the two students and arrange a time when we could look at their machines. Then I called Koen.
 
 “No,” he said.
 
-“I haven't asked anything.”
+“I haven’t asked anything.”
 
-“You're calling about Janus.”
+“Marit called. About Janus.”
 
-“How do you know?”
+“What did you tell her?”
 
-“Marit called first.”
+“That I hadn’t done anything.”
 
-“Why did she call you?”
+“Neither have I.”
 
-“To ask whether Janus was real.”
+He asked me to read out the addresses. He did not recognize the third one either.
 
-“What did you say?”
+“I’ll come round after work,” he said.
 
-“That depends what she means by real.”
+Janus had begun months before Koen got caught. Several administrators had started comparing notes about compromised machines. The same handles appeared in different places. Some were ours. Some belonged to people we knew. Others belonged to people who merely used the same tools.
 
-“That is not helpful.”
-
-“I found it helpful.”
-
-He hung up.
-
-Janus had begun months before Koen got caught.
-
-Not as an organization.
-
-As an answer.
-
-Several administrators had begun comparing notes about compromised machines. The same handles appeared in different places. Some were ours. Some belonged to people we knew. Others belonged to people who merely used the same tools.
-
-Someone on IRC asked whether we were all part of the same group.
-
-We said no.
-
-They did not believe us.
-
-After several minutes of increasingly specific disbelief, I said yes.
+Someone on IRC asked whether we were all part of the same group. We said no. They did not believe us. After several minutes of increasingly specific disbelief, I said yes.
 
 Someone asked what the group was called.
 
@@ -1933,159 +1572,73 @@ I typed:
 
 `Janus Collective`
 
-Koen asked privately why.
+Koen asked privately why. I said Janus had two faces and a collective could contain any number of people, including zero. He said that was unnecessarily educated.
 
-I said Janus had two faces and a collective could contain any number of people, including zero.
+For a while it was useful. We sometimes put JANUS in our temporary files. When someone asked who had been on a machine, the name was already there for them to find. People who had never met could appear to belong to the same organization. We did not discourage this.
 
-He said that was unnecessarily educated.
+Then Koen got caught, and we stopped using it.
 
-For a while it was useful.
-
-If someone found one of our temporary files, we sometimes put JANUS in it.
-
-Not a signature exactly.
-
-More like camouflage.
-
-A group was easier to investigate than a collection of overlapping friendships, borrowed accounts, copied tools and people who sometimes knew one another and sometimes did not.
-
-We gave investigators a boundary.
-
-Then Koen got caught.
-
-We stopped.
-
-At least I thought we did.
+I had not expected to receive complaints about it as chairman.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
-Marit was waiting when I arrived at her room.
+Marit had printed the Swedish message. Eva was at the terminal when I arrived, with a window full of addresses.
 
-Eva was at the terminal.
-
-The Swedish message was printed on the table.
-
-“Which machine isn't ours?” Marit asked.
-
-“The third one.”
-
-“I know that.”
-
-“I mean it isn't university space.”
-
-Eva turned the screen toward me.
-
-“I looked.”
-
-“You looked where?”
-
-“At the machine.”
+“The third one is in Denmark,” she said.
 
 “You connected to it?”
 
-“No.”
+“I looked up the address.”
 
-She gave me the expression she used when I had insulted her accidentally.
+She moved aside so I could read. It belonged to a technical university. The Swedish administrator had included it with ours because he thought the incidents were connected.
 
-“I looked at the public information.”
+“Have either of the students answered?” Marit asked.
 
-The machine belonged to a technical university in Denmark.
+“One. I’m going over tomorrow.”
 
-It had appeared in two abuse reports during the previous month.
+She gave me the printout. I folded it and put it in my pocket.
 
-Both carried a Janus reference.
+“There are more,” Eva said.
 
-“I've never touched it,” I said.
-
-“Koen?”
-
-“No.”
-
-“How certain?”
-
-“Certain.”
-
-Eva moved to another window.
-
-“There are more.”
-
-She had searched public mailing-list archives.
-
-Janus appeared in a discussion about an intrusion in Belgium.
-
-Then in a Finnish system administrator's warning.
-
-Then in an IRC log someone had posted because they thought it was funny.
-
-In that one, a person using a handle I did not recognize claimed to be:
+She had searched public mailing-list archives. Janus appeared in a discussion about an intrusion in Belgium, then in a Finnish system administrator’s warning. An IRC log had been posted by someone who thought it was funny. In that one, a person using a handle I did not recognize claimed to be:
 
 `JANUS/NORTH`
 
-Koen arrived carrying bread.
+Koen arrived carrying bread. Marit pointed at the screen.
 
-Marit pointed at the screen.
+“There’s a North division.”
 
-“You said it wasn't real.”
+He leaned over Eva’s shoulder to read it.
 
-“It wasn't.”
+“We never had one of those.”
 
-“There's a North division.”
+“We never had any divisions,” I said.
 
-“That improves it.”
+“We’ve been busy.”
 
-“How?”
+Eva scrolled. Someone had made an ASCII logo: two faces looking in opposite directions above the words **JANUS COLLECTIVE**. Underneath was a Latin sentence.
 
-“We never had one.”
+“That’s wrong,” I said.
 
-Eva scrolled.
-
-Someone had made an ASCII logo.
-
-Two faces looked in opposite directions above the words:
-
-**JANUS COLLECTIVE**
-
-Underneath was a Latin sentence.
-
-I read it.
-
-“That's wrong.”
-
-Marit looked at me.
+“What is?” Marit asked.
 
 “The Latin.”
 
-“Of course that's your objection.”
-
-“It doesn't mean what they think it means.”
-
 Koen put the bread on the table.
 
-“What do they think it means?”
+“What does it mean?”
 
-“I don't know.”
+“I’m trying to work out what they wanted it to mean.”
 
-“Then technically it might.”
+“Perhaps it’s a motto for North.”
 
-I ignored him.
+Eva laughed and scrolled back so I could read it again. I got as far as explaining the case ending before Koen asked Marit where the knife was.
 
-The person who had posted the logo explained that Janus was a loose European network of hackers opposing centralized control of information.
+The person who had posted the logo described Janus as a loose European network of hackers opposing centralized control of information.
 
-“That wasn't what it was for,” I said.
+“That wasn’t what it was for,” I said.
 
-Eva looked at me.
-
-“What was it for?”
-
-“To make people look somewhere else.”
-
-“Apparently they did.”
-
-“That is not what I mean.”
-
-Koen started cutting the bread.
-
-“I think this is excellent.”
+“It sounds better,” Koen said.
 
 “Someone is using our name.”
 
@@ -2093,161 +1646,59 @@ Koen started cutting the bread.
 
 “It was our fake name.”
 
-He stopped cutting.
+He began to laugh. I could hear what I had said, but I still wanted the name taken off the screen.
 
-For a second I thought he was going to laugh.
+Marit reached past him for the bread. Eva was trying to save the logo as text. When she opened the file, one of the faces had lost its nose.
 
-Instead he said, “Listen to yourself.”
+The next afternoon I visited the first student. Somebody had been using his machine without his knowledge. We found files he had not put there, including one with JANUS in it. He had been trying to remove them, but they kept coming back. We took the machine off the network and spent most of the afternoon reinstalling it from his disks.
 
-I did.
-
-It did not improve the sentence.
+The other student had moved. His successor had connected a different computer, and the dates in the Swedish message belonged to the previous term. It took longer to find him than to discover that he had lent an account to a friend. He would ask the friend. I sent the university what we had established and asked the Swedish administrator to deal directly with Denmark about the third address.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
-For several weeks I tried to work out who had adopted it first.
+For several weeks I tried to work out who had adopted the name first. One person had copied it from a machine in Germany. Another had seen it on IRC. Someone in Finland had used it when publishing a tool because they thought it was an existing group and wanted the release associated with something larger than themselves.
 
-That turned out to be the wrong question.
+A Dutch student claimed he had been invited to join. He had been given access to an IRC channel by somebody who had also never been invited.
 
-One person had copied the name from a machine in Germany.
-
-Another had seen it in IRC.
-
-Someone in Finland thought it was an existing group and used the name when publishing a tool because they wanted the release associated with something larger than themselves.
-
-A Dutch student claimed he had been invited to join.
-
-Nobody had invited him.
-
-He had been given access to an IRC channel by somebody who had also never been invited.
-
-There were arguments about membership.
-
-This was difficult because there was no membership.
-
-Someone proposed rules.
-
-Someone else rejected them on the grounds that Janus had always been decentralized.
+There were arguments about membership. Someone proposed rules. Someone else rejected them on the grounds that Janus had always been decentralized.
 
 Janus had existed for less than a year.
 
-Marit found this much funnier than I did.
+Marit found this much funnier than I did. She suggested I tell them I had invented it. I did, although I expected trouble proving it.
 
-“You could tell them,” she said.
-
-“Tell them what?”
-
-“That you invented it.”
-
-“They won't believe me.”
-
-“Try.”
-
-I did.
-
-The person I told asked for proof.
-
-I had none that could not also have been fabricated by someone claiming to have invented a fictional hacker group.
+The person I told asked for proof. I had none that could not also have been fabricated by someone claiming to have invented a fictional hacker group.
 
 They asked which cell I belonged to.
 
 I disconnected.
 
-<p class="scene-break">&#42; &#42; &#42;</p>
+Meanwhile, Thursday evenings had become harder to arrange. Koen took system-administration shifts and sometimes arrived too tired to stay. Spook had paid security work he could tell us about only in outline. Eva finished one degree and began another. I missed things she had told the others and asked questions they had already asked her.
 
-The Internet kept getting larger.
+We still met online. Koen might answer from work, Eva from somewhere I had not known she was going. There were also people in the channels whom none of us had met. I could ask a question, go to bed, and find an answer from another country waiting in the morning. Sometimes the person who had answered stayed to ask something of their own, and I was late leaving my room.
 
-The important change was not speed.
+By 1996 I occasionally encountered Janus without looking for it. Sometimes it meant hackers, sometimes privacy activists. Once it was attached to a mirror of cryptographic software. Once to a document arguing that network protocols should not contain privileged control points. I agreed with most of that document. I still disliked the name at the bottom.
 
-It was that more people could place things into it and leave.
+Koen had stopped following it. When I sent him something particularly irritating, he sometimes replied several days later about another matter entirely.
 
-Software remained after its authors lost interest.
+By 1997 Janus had acquired histories I had never lived. Someone wrote that it had started in Prague. Someone else said Amsterdam. A third person claimed the name came from an underground group founded in 1989.
 
-Mailing-list arguments remained after everyone involved had changed jobs.
+That one annoyed me enough that I wrote a correction. Eva was beside me, waiting to use the terminal.
 
-A name could be copied into a file, then copied again by somebody who did not know why it was there.
+“What are you doing?”
 
-Most things disappeared.
+“Correcting this.”
 
-Enough did not.
+She read over my shoulder.
 
-By 1996 I occasionally encountered Janus without looking for it.
-
-Sometimes it meant hackers.
-
-Sometimes privacy activists.
-
-Once it was attached to a mirror of cryptographic software.
-
-Once to a document arguing that network protocols should not contain privileged control points.
-
-I agreed with most of that document.
-
-I still disliked the name at the bottom.
-
-Koen had stopped caring.
-
-“They're doing better things with it than we did.”
-
-“They're also doing worse things.”
-
-“That sounds like a group of people.”
-
-“It isn't a group.”
-
-“Then stop saying ‘they’.”
-
-I did not have a better pronoun.
-
-By 1997 Janus had acquired histories I had never lived.
-
-Someone wrote that it had started in Prague.
-
-Someone else said Amsterdam.
-
-A third person claimed the name came from an underground group founded in 1989.
-
-That one annoyed me enough that I wrote a correction.
-
-Eva stopped me before I sent it.
-
-“Why?”
-
-“Because it's wrong.”
-
-“Yes.”
-
-“So I'm correcting it.”
-
-“To what?”
-
-I looked at the message.
-
-The true version was that several students had committed minor computer crimes, had been mistaken for a coherent organization, and had responded by inventing one.
-
-It was not a particularly dignified origin story.
-
-Eva waited.
-
-I deleted the reply.
-
-“Better,” she said.
-
-“That doesn't make the other version true.”
+“Are you putting our names in it?”
 
 “No.”
 
-“It means people will keep repeating it.”
+“Good.”
 
-“Yes.”
+I went back through the reply. I had written that I knew the people involved, then described what they had been doing. Without that, there was very little reason to believe my version. With it, I would be explaining our old activities to anyone who kept a copy.
 
-“You're comfortable with that?”
-
-“No.”
-
-She went back to what she had been doing.
-
-That was another thing I disliked about Eva. She did not reliably convert discomfort into action.
+Eva sat on the edge of the table. I deleted a paragraph, read the remainder, then saved the unfinished reply and let her have the keyboard.
 
 A week later I received an email from someone I had never met.
 
@@ -2257,9 +1708,7 @@ The message contained only three lines.
 > Your early material is incomplete.
 > Do you still have the original JANUS files?
 
-There was no name.
-
-The return address belonged to a university account in another country.
+There was no name. The return address belonged to a university account in another country.
 
 I replied:
 
@@ -2269,11 +1718,7 @@ The answer arrived the next morning.
 
 > There is now.
 
-I showed Koen.
-
-He read it once.
-
-Then again.
+I showed Koen. He read it once, then again.
 
 “That one is less funny,” he said.
 
@@ -2287,14 +1732,14 @@ Then again.
 
 I looked at the message.
 
-“I don't know.”
-
-That was the first time Janus stopped feeling like a joke.
+“I don’t know.”
 
 
 # The first thing we built was a queue
 
 The first thing we built at HIP was a queue.
+
+It was August 1997, and Hacking in Progress would open near Almere at the end of the week.
 
 The camp had not opened. There were no participants, no talks and no network. There was a field beside the woods, several rented structures in various stages of becoming tents, a collection of cable drums, two generators, portable toilets nobody had positioned correctly, and forty volunteers who had all arrived believing they were early enough to avoid waiting.
 
@@ -2394,6 +1839,8 @@ I turned. The man pointing at me was taller than his writing style.
 
 “Spook?”
 
+He had joined our Thursday evenings through the terminal. We had never met in person.
+
 “You have hair,” he said, then looked annoyed at the sentence. “Obviously you have hair. I just never put any on the text.”
 
 “So do you.”
@@ -2418,9 +1865,13 @@ By midnight, registration had light, the network tent had power, and the first r
 
 Renske sat on a folded tarpaulin and ate bread from a paper bag. I sat beside her because all other horizontal surfaces held equipment.
 
-“Do you always start with the part nobody else can see?” she asked.
+“Have you put your tent up?” she asked.
 
-“Usually.”
+“Not yet.”
+
+“Neither have I.”
+
+She folded the top of the bag down so she could reach inside.
 
 “I spent an hour asking volunteers whether they had eaten.”
 
@@ -2434,7 +1885,7 @@ Across the field, pegs moved from the clothesline to cables. Lights appeared ins
 
 # Your Internet is blue
 
-By Friday afternoon, the field contained more computers than the university department where I worked and fewer dry chairs than Marit’s student room had once contained.
+By Friday afternoon, the field contained more computers than the company where I worked and fewer dry chairs than Marit’s student room had once contained.
 
 People arrived carrying desktop cases in towels, monitors strapped into car seats, coils of cable, tents they had never assembled, crates of club-mate and equipment whose value was expressed entirely through stories. The road into the campsite narrowed until cars queued among trees. Volunteers directed them into parking areas that had existed only on the latest revision of the map.
 
@@ -2478,7 +1929,7 @@ Late in the afternoon, something bit the back of my knee.
 
 I slapped at it and saw a large horsefly fall into the grass. The bite hurt, then stopped hurting. I forgot it.
 
-By evening the knee had become hot. By midnight it had swollen enough that bending it required planning. The first-aid volunteer drew a circle around the redness with a pen and told me to return if it spread.
+By evening the knee had become hot and swollen enough that bending it required planning. The first-aid volunteer drew a circle around the redness with a pen and told me to return if it spread.
 
 “Do you have antihistamines?” I asked.
 
@@ -2508,11 +1959,11 @@ She crouched and inspected the pen line. The redness had not crossed it.
 
 “Who is *us*?”
 
-“The people I can still persuade to sit down. You may call it a maintenance window if that helps.”
+“Marit and Eva. And whoever else is there.”
 
 She left before I could answer.
 
-The first formal talk I attended lasted twelve minutes before the power failed.
+That evening, the first formal talk I attended lasted twelve minutes before the power failed.
 
 It concerned telephone switching and the increasing use of software inside systems whose operators still described them as hardware. The speaker had just explained that a modern network could fail because a control message travelled farther than the call it governed when every light went out.
 
@@ -2564,11 +2015,9 @@ At seven forty, I remembered Renske’s instruction.
 
 The eating area was a collection of tables under canvas. The meal had become bread, soup and whatever people had added without consulting one another. Renske sat with Marit, Eva, two translators, a radio volunteer and a woman I recognized only as the German cryptographer with the baby.
 
-There was no chair left.
+I could not see an empty chair until Renske moved her bag from one beside her.
 
-Renske moved her bag from one.
-
-“You’re late,” Renske said as she moved her bag from the chair.
+“You’re late,” she said.
 
 “The network failed.”
 
@@ -2642,9 +2091,9 @@ Near midnight, Renske found me at the edge of the field where the noise thinned 
 
 A participant had arrived on the last shuttle without a tent. His friends were delayed. The volunteer sleeping area was full. Renske wanted someone to help locate space and bedding.
 
-“This is information desk work,” I said.
+“Can he borrow a tent?” I asked.
 
-“This is finding a place in a crowded system. I was told that was your religion.”
+“Nobody at the desk has one spare.”
 
 We walked slowly because of my knee and because the paths had changed again. The participant, a nineteen-year-old from Denmark, carried a computer case, a sleeping bag and no coat. He had assumed August meant warm.
 
@@ -2783,8 +2232,6 @@ By Saturday night, the field was louder than before the storm.
 
 I moved through it slowly with my bucket. Every few metres someone called a name I knew from a screen. Conversations began in the middle. References crossed countries. A person I had never met handed me a disk containing code I had discussed with him for months. Someone from New York described a gathering happening there at the same time and the fragile links intended to connect the two events.
 
-Elsewhere, volunteers were reconstructing cryptographic software from source code that had crossed the Atlantic as printed books, because American law treated paper differently from software. When the build succeeded, the applause travelled beyond the publication tent. By the time I passed it, the code was already spreading through mirrors elsewhere.
-
 Sunday morning began with a queue for coffee and a dispute about whether coffee was infrastructure.
 
 The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
@@ -2801,7 +2248,13 @@ At the front of the queue, he noticed my knee.
 
 This appeared to be offered as comfort.
 
-Later, a woman from Prague asked me to look at a routing problem. The fault belonged to her machine, but the solution came from a French participant who spoke little English and communicated through commands typed directly at the keyboard. The three of us solved it without learning one another’s legal names.
+Later, I stopped at the publication tent. The source code of PGP had crossed the Atlantic as printed books because American law treated paper differently from software. Volunteers had scanned the pages and corrected the recognition errors.
+
+The books were thick, inelegant volumes printed in a typeface chosen for machines rather than eyes. Several pages had handwritten marks beside ambiguous characters. A zero mistaken for the letter O could break a line. I bent closer to look at one of the marked pages while people behind me tried to see the screen.
+
+When the build succeeded, the room reacted before the person at the keyboard did. Applause moved through the tent and outside it. Someone called out a mirror address. Another address went onto the board. I was still copying it when a volunteer asked us to move because the next talk needed the table.
+
+A woman from Prague asked me to look at a routing problem. The fault belonged to her machine, but the solution came from a French participant who spoke little English and communicated through commands typed directly at the keyboard. The three of us solved it without learning one another’s legal names.
 
 When the route came up, the Prague machine downloaded mail. She read one message, covered her mouth, and left the tent without explanation.
 
@@ -2812,8 +2265,6 @@ He closed the terminal window and checked the cable again.
 # Call when nothing happens
 
 Outside, camp infrastructure had already begun to contract. Participants with long journeys were taking down tents. Cars moved carefully between pedestrians.
-
-I went there to help.
 
 In the network tent, the clotheslines had begun to empty without anyone managing the process. Some participants returned their pegs. Others left them clipped to cables, dropped them under tables or carried them home without noticing.
 
@@ -2965,7 +2416,7 @@ The information tent was almost empty. The child’s red boot remained in the **
 
 I had no answer.
 
-We placed the boot on the dashboard of the last volunteer van in case its owner appeared on the road out.
+We put the boot with the bags waiting for the shuttle, in case its owner appeared before we left.
 
 At the eating area, rubbish bags outnumbered people. A woman scraped dried soup from a pot large enough to bathe in. Two volunteers argued about whether several crates belonged to the food team or the Belgian tent. A man who had delivered bread all weekend slept beneath a table while others worked around him.
 
@@ -3037,7 +2488,7 @@ Marit kept rolling. “And what do people use it for?”
 
 We tied the cable and carried it to the communal pile.
 
-The van left without the boot’s owner appearing. Registration came down. The field lost its final wall.
+The equipment van left. The boot’s owner had not appeared. Registration came down. The field lost its final wall.
 
 For a while, the remaining volunteers stood with nothing obvious to do.
 
@@ -3059,7 +2510,7 @@ I sat beside Eva. She slept before we reached the main road, head against the wi
 
 At Almere station, the group separated according to tickets, destinations and how much equipment each person could carry without help.
 
-Eva took a train west. Marit left in a van full of association equipment. Spook disappeared with the Germans. I boarded south with the bucket between my feet.
+Eva took a train west. Spook disappeared with the Germans. I boarded south with the bucket between my feet.
 
 The train was clean in a way that felt hostile. Seats remained in rows. Doors opened when expected. Nobody had taped a cable across anything.
 
@@ -4802,22 +4253,15 @@ On television, the aircraft enters the frame again.
 
 “Three times Rom has passed through our camp,” Jorren said, “and three times the warriors who took Neer’s silver have arrived in time to count what remained.”
 
-The barbarian chief rested his axe across one shoulder. Its head was longer than
-Jorren’s forearm.
+The barbarian chief stood beneath his banner with the axe laid across his shoulder. Its head was longer than Jorren’s forearm. Along the lower edge a narrow brightness held the sun.
 
-“Yet I see your banners standing, trader.” The chief turned his head slowly, inviting the warriors around him to inspect the evidence. “I see your counting table. I see you standing before me with breath enough to accuse the people who kept you alive.”
+“Yet I see your banners standing, trader.” The chief turned his head, slowly, and the warriors followed his gaze down the hill. “I see your counting table. I see you standing before me with breath enough to accuse the people who kept you alive.”
 
 “The table was pulled from the river this morning.”
 
 “Then we have also washed it for you.”
 
-The barbarians laughed.
-
-Jorren had spent three days recording cloth and grain the Rom had carried away through the same undefended opening.
-
-The Rom were their enemies. That part of the world remained in excellent repair.
-
-The barbarians were their allies.
+Laughter rose about the chief. Jorren stood through it, hearing the wind take hold of the great cloth overhead. For three days he had set down the losses of Neer: cloth unrolled from the wagons, grain carried from the store, each taking entered beneath the last. Always the raiders had come through the eastern opening. Against Rom his people had bought this alliance, and their silver had passed into the hands of the men now gathered on the hill.
 
 “Neer paid for protection,” Jorren said.
 
@@ -4829,31 +4273,23 @@ The barbarians were their allies.
 
 “They fled because there was nothing left worth taking.”
 
-A murmur moved through the barbarians. The chief shifted the axe on his shoulder.
+The laughter ebbed. Men shifted where they stood, and a murmur passed among them. The chief settled the axe more firmly against his shoulder.
 
 “You weigh my honour like a sack of grain.”
 
 “I weigh what Neer purchased. If honour was included, it has not yet been delivered.”
 
-Behind Jorren, one of the traders cleared his throat.
-
-The chief looked past him.
+Behind Jorren, one of the traders cleared his throat. The chief’s eyes moved beyond him.
 
 “Your merchants find your courage expensive.”
 
-Jorren turned.
+Jorren turned. The grass where his companions had stood lay empty. Farther down, three cloaks of Neer were passing among the tents. One vanished beyond the smoke of the cook fire. Another bent beside a wagon wheel. The third went bareheaded, his hat held low against his side.
 
-The grass behind him was empty.
-
-Three Neer cloaks moved rapidly between the tents. One disappeared behind the cook fire. Another examined a wheel. The third had removed his hat, apparently believing this altered his identity.
-
-Jorren faced the chief again.
+Jorren turned back beneath the banner.
 
 “They have withdrawn to consider my argument from a position of greater safety.”
 
-The chief lowered the axe from his shoulder.
-
-The laughter stopped.
+The chief brought the axe down from his shoulder. The last voices fell still. Jorren could hear the creak of the haft beneath the chief’s grip.
 
 “You come beneath my banner,” the chief said, “name me faithless before my warriors, call my people cowards before the whole field, and bring no man willing to stand behind you.”
 
@@ -4863,15 +4299,15 @@ The laughter stopped.
 
 “You were late.”
 
-The chief stepped closer. Jorren’s anger had brought him across the field without troubling itself about what happened on arrival.
+The chief advanced a pace. His shadow reached Jorren’s feet. The trader’s anger had borne him up the hill; now he felt the breadth of the empty ground behind him, and the distance to the tents.
 
-Someone touched the chief’s wrist.
+A hand came to rest upon the chief’s wrist.
 
-His wife stood beside him. She wore no armour. Her hand looked very small against his forearm.
+His wife had stepped beside him. She wore no armour. Against his forearm her hand looked small, the fingers pale where they closed upon him. She had entered the space between the two men without raising her voice.
 
 “The trader speaks truth,” she said.
 
-The chief did not look at her. “The trader speaks insult.”
+The chief kept his gaze upon Jorren. “The trader speaks insult.”
 
 “Those are not enemies.”
 
@@ -4887,19 +4323,15 @@ Jorren looked at the axe. “As a trader.”
 
 “And behold how richly that venture has rewarded you.”
 
-One of the barbarians laughed before disguising it as a cough.
+A short laugh escaped from the ranks. The man who had uttered it bowed his head and coughed into his fist.
 
-The chief’s hands remained on the axe. His wife pressed two fingers against his wrist. He held Jorren’s gaze for several breaths, then drove the axe head into the earth between them.
-
-It sank deep enough to stand upright.
+The chief’s hands remained upon the haft. His wife pressed two fingers against his wrist, and for several breaths the three of them stood without moving. Then he drove the axe into the earth between himself and Jorren. The head sank deep. When he released it, the weapon stood upright in the grass.
 
 “Return with terms,” he said, “or return with an army. Bring me no third thing.”
 
-Jorren walked back to the Neer camp with neither.
+Jorren descended alone. He carried the command down into the camp and had no answer ready for it.
 
-His colleagues emerged in stages.
-
-The first came from behind the cook tent carrying an empty wooden bowl.
+His companions returned one by one. The first came from behind the cook tent with an empty wooden bowl held in both hands.
 
 “I searched the whole camp for you.”
 
@@ -4915,11 +4347,11 @@ The first came from behind the cook tent carrying an empty wooden bowl.
 
 “We did not leave. We repositioned.”
 
-The second trader joined them, still without his hat. “We remained within sight.”
+The second trader joined them, still bareheaded. “We remained within sight.”
 
-The hill lay beyond two lines of tents and a banner broad enough to cover a horse.
+Beyond two ranks of tents the hill rose towards the chief’s pavilion. His banner hung across the slope, broad enough to cover a horse.
 
-The third trader had acquired a cup.
+The woman came last, carrying a cup. She looked closely at Jorren before she spoke.
 
 “Did he strike you?” she asked.
 
@@ -4933,41 +4365,35 @@ The third trader had acquired a cup.
 
 “She is not the chief.”
 
-The other traders exchanged a glance.
+The three traders looked from one to another.
 
 “What?” Jorren asked.
 
 “Nothing,” said the woman with the cup. “You have had enough discoveries for one afternoon.”
 
-The Rom attacked again before sunset.
+Before the sun had left the field, Rom came again.
 
-They came through the east entrance in red cloaks, shouting the name of their city and striking swords against shields. The Neer guards had been summoned to a dispute over salt weights. One made a stand beside the grain store until he remembered the grain had been taken in the previous raid.
+Out of the eastern entrance they poured, their red cloaks streaming between the tents. Swords rang upon the broad faces of shields, and above the iron clamour rose the name of their city. The men appointed to defend Neer had been called away to judge the weighing of salt. One guard stood before the grain store. He glanced through its doorway, where the low sun reached across the floor the last raiders had stripped, and lowered his weapon.
 
-The Rom captain seized a locked chest and demanded its key.
-
-Jorren gave it to them.
-
-The Rom captain stared at the key in his palm.
+The captain of Rom laid hold of a locked chest and demanded the key. Jorren took it out and placed it in his hand. For a moment the captain stood with his palm open, the little key bright upon it.
 
 “You yield before we have threatened you.”
 
 “The chest contains account books.”
 
-The captain opened it.
-
-It contained account books.
+The captain knelt and raised the lid. Within lay the ledgers of Neer, their covers worn at the corners, their pages crowded with the trader’s hand.
 
 “Why lock them?”
 
 “Because they are private.”
 
-The captain lifted one volume, turned it sideways and returned it to the chest.
+He lifted a volume and turned it, studying the bound edge before laying it back among the others.
 
 “What treasure remains in Neer?”
 
 “Debts. At present, mostly to you.”
 
-The captain looked toward his companions. One had found a sack of onions and was distributing them as spoils of war.
+The captain looked towards his men. One had found a sack of onions. He stood with it open at his feet, dividing the spoil among the outstretched hands.
 
 “You are disappointing enemies.”
 
@@ -4975,9 +4401,11 @@ The captain looked toward his companions. One had found a sack of onions and was
 
 The captain narrowed his eyes. “Take care, trader. Compliments from Neer are often invoices in disguise.”
 
-He closed the chest and left it where it stood.
+He lowered the lid and left the chest in Jorren’s keeping.
 
-The Rom departed before the barbarians reached the field.
+The red cloaks withdrew by the way they had come. Their cries grew faint beyond the tents. On the hill the barbarians were gathering at last; Jorren watched their line begin to descend.
+
+The woman with the cup stood beside him.
 
 “At least they arrive,” she said.
 
@@ -4989,19 +4417,17 @@ The Rom departed before the barbarians reached the field.
 
 “That may be the defect.”
 
-The trader with the wooden bowl looked toward the hill. “We already pay for protection.”
+The trader with the wooden bowl looked towards the hill. “We already pay for protection.”
 
-Jorren picked an onion from the mud. “We pay people who do not provide it.”
+Jorren stooped to lift an onion from the mud. “We pay people who do not provide it.”
 
 The woman with the cup shook her head. “Why would they agree to become less competent?”
 
-The barbarians descended too late toward a camp that no longer required defence.
-
-Jorren turned the onion in his hand.
+The first barbarian warriors reached the eastern opening. Beyond them the field stretched empty to the farther camps. Jorren turned the onion in his hand, loosening the wet earth from its roots.
 
 “Not pay,” he said. “Submit.”
 
-The others looked at him.
+His companions turned to him.
 
 “We pledge allegiance. Rom gains Neer without another raid. We gain the only protection that has demonstrated an ability to reach our camp.”
 
@@ -5013,25 +4439,19 @@ The trader with the bowl frowned. “And what do we offer that does not already 
 
 “Never revenue.”
 
-The hatless trader found his hat in his belt and put it on. “Profit.”
+The hatless trader drew his hat from his belt and put it on. “Profit.”
 
-No one spoke for several seconds.
-
-Then the woman with the cup raised it.
+They stood considering the word. Then the woman raised her cup among them.
 
 “To our future poverty.”
 
-Rom received them after dark.
+Rom received them after nightfall.
 
-Their camp had been laid around straight roads and a central fire. Red banners hung at measured intervals. Even the refuse pit had a boundary marked with white stones. Rom loved order, conquest and explaining that order was the reason conquest improved everyone involved.
+Straight ways divided the camp, and at their crossing burned a great fire. The red banners stood at equal distances. White stones enclosed even the pit where refuse was cast. The captains of Rom carried this order into the lands they subdued, laying their roads across the old boundaries, setting each thing in its appointed place. They spoke of those lands as a gardener speaks of ground reclaimed from thorn.
 
-The Rom leader sat on a folding chair disguised with red cloth. His gold wreath slipped whenever he turned too quickly. Beside him stood the captain and a clerk with a wax tablet.
+The leader sat beside the fire upon a seat draped in red. A golden wreath lay loosely against his brow and shifted as he turned to receive them. At his side waited the captain and a clerk holding a wax tablet.
 
-Jorren brought all three traders.
-
-They had sworn not to reposition.
-
-The captain announced them.
+All three traders had come with Jorren. Before leaving Neer they had pledged to remain beside him; now they took their places beneath the banners and heard the captain announce them.
 
 “Neer comes beneath the eye of Rom seeking terms.”
 
@@ -5041,11 +4461,11 @@ The Rom leader spread his hands. “Enemies who seek terms have usually misplace
 
 The leader smiled. “Speak, then. Let Rom hear the price of Neer surrender.”
 
-The woman with the cup stepped forward.
+The woman with the cup stepped forward into the firelight.
 
 “Neer will recognize Rom authority and cease calling upon the barbarians. Rom will defend us against every raider but itself, recognize our trading rights and receive one fifth of all profit made beneath the mark of Neer.”
 
-The Rom leader leaned back.
+The leader settled back upon his seat.
 
 “One quarter.”
 
@@ -5071,11 +4491,11 @@ The Rom leader turned to the clerk. “That is ownership.”
 
 “Not to traders,” Jorren said.
 
-The leader repeated the phrase as though he had invented it.
+The leader let his gaze pass over the four who stood before him. When he spoke again, his voice carried to the men beyond the fire.
 
 “Not to traders.”
 
-The clerk wrote one fifth after documented costs.
+The clerk bent over the tablet. Beneath the terms of allegiance he entered one fifth after documented costs.
 
 “One condition remains,” said the trader with the bowl.
 
@@ -5085,58 +4505,49 @@ The leader adjusted his wreath. “A defeated people should cultivate restraint.
 
 “We have generals and a treasurer.”
 
-The trader in the hat pointed toward him. “He purchased onions from Neer three times at three different prices.”
+The trader in the hat pointed towards him. “He purchased onions from Neer three times at three different prices.”
 
-The treasurer looked offended, then began counting silently on his fingers.
+The treasurer drew himself up. Then his eyes lowered, and his fingers moved one by one against his palm.
 
 The clerk said, “One adviser. No vote.”
 
 “Advice does not require one,” Jorren said.
 
-The Rom leader lifted his cup.
+The leader of Rom raised his cup.
 
 “Then kneel, Neer, and rise beneath Rom.”
 
-The four traders looked at the ground. It had rained that morning. The mud was thick enough to swallow the knee of a pair of trousers.
+The four traders looked down. Rain had fallen that morning, and beneath the trampled grass the earth lay dark and yielding. Water shone in the hollows where other men had knelt.
 
-The woman with the cup unfolded the agreement.
+The woman unfolded the agreement and held it open between her hands.
 
 “Neer recognizes Rom authority,” she said. “The agreement does not specify posture.”
 
-The captain laughed first.
+The captain’s laughter broke across the fire. The leader looked down at the writing, his cup still raised. Then he laughed also, loudly enough for the waiting men to hear him, and the traders of Neer remained standing.
 
-The leader considered the document, found no assistance there and decided to laugh louder.
-
-Neer returned to its camp with one copy of the agreement and four incompatible meanings.
+They bore the agreement back through the dark towards the low roofs of their own camp.
 
 “You gave them a fifth,” said the trader with the bowl.
 
 “Of profit,” said the woman with the cup.
 
-The trader in the hat looked toward the centre of the gathering.
+The trader in the hat looked towards the lights at the centre of the gathering.
 
 “The bar.”
 
-The bar was the only place where Rom, Neer, barbarians and tribes still considering their ancestral grievances waited in the same queue.
+There the people of the camps came together beneath one roof. Rom cloaks brushed those of Neer. Barbarians stood beside the men of tribes against whom their fathers had borne arms. The line moved slowly towards the lighted counter, and each waited his turn.
 
 “The gathering will not sell it,” said Jorren.
 
 “We do not need to own it,” the trader said. “We need to pay too much to use it.”
 
-By breakfast, Neer had leased the bar at a price immense enough to reduce its
-expected profit almost to nothing.
+With the morning, the lease passed to Neer. The sum pledged for its use was so great that nearly all the profit they expected from it was already owed.
 
-By noon, Neer began robbing it.
+At noon the traders began to plunder the house they had taken.
 
-The robberies were bad even by the moral standards of the field. The woman with
-the cup ordered three beers, paid for one and carried all three away. The trader
-with the bowl removed bread. The trader in the hat wore a mask that concealed
-none of his face and used a dagger borrowed from the bartender.
+The woman with the cup called for three beers, laid down payment for one, and carried all three away. The man with the bowl took bread from the counter. Their companion wore a mask that concealed none of his face and carried a dagger lent him by the keeper of the bar. Before the eyes of the gathered camps they bore their takings back to Neer.
 
-The bar recorded losses. Neer acquired beer, bread, coin and an increasingly
-elaborate reputation for lawlessness inside its own property.
-
-The Rom clerk opened the accounts beneath Jorren's nose.
+Every loss was entered in the accounts. Beer, bread and coin passed into the traders’ hands, and word of their deeds travelled among the tents. The clerk of Rom came to Jorren with the open ledger and laid a finger upon the figures.
 
 "You are stealing from yourselves."
 
@@ -5151,10 +4562,9 @@ The Rom clerk opened the accounts beneath Jorren's nose.
 "No. Deception depends upon concealment. We arranged the robberies in front of
 you."
 
-The clerk carried the accounts to the Rom leader. Jorren accompanied him because
-the agreement required an adviser.
+The clerk bore the accounts before his leader. Jorren went beside him, taking the place the covenant had granted him as adviser to Rom.
 
-The leader had spent the morning planning an attack upon a tribe that had moved its camp during the night.
+All morning the leader had bent over a map, preparing to march against a tribe whose camp had been moved in the night. His hand rested upon the place where their tents had stood.
 
 “They have fled before Rom,” Jorren said.
 
@@ -5162,14 +4572,11 @@ The leader had spent the morning planning an attack upon a tribe that had moved 
 
 “History rarely preserves drainage.”
 
-The leader brightened.
+The leader looked up. His hand lifted from the map. The captain regarded Jorren for a long moment, then bent again to study the ground they meant to cross.
 
-The captain gave Jorren a long look and then returned to the map.
+Before the midday meal, the victory of Rom was proclaimed among the camps.
 
-Rom announced a victory before lunch.
-
-By the final evening, Neer possessed almost no profit, a great deal of money, Rom
-protection and a seat beside its leader.
+By the last evening, coin lay heaped upon the counting table of Neer. The accounts showed scarcely any profit. Beyond the eastern opening stood the protection of Rom, and beside its leader there was a place for Jorren.
 
 A horn sounded from beyond the tents.
 
@@ -6956,386 +6363,6 @@ She replied several hours later.
 
 > The flowers were yellow when I was there.
 
-# Neither of us is satisfied — 2019–2023
-
-The institute acquired its name before it acquired a building.
-
-I wanted a place to study weak signals without promising that they would become strong ones. The first funding proposal called it the Pattern Laboratory. The pension fund that agreed to finance the first project preferred **Strategic Foresight Unit**, which made the work sound more successful before it began.
-
-We used neither name for long.
-
-The first team consisted of two data analysts, a network researcher, an economist who disliked being called an economist and me. We collected job advertisements, maintenance reports, shipping records, procurement notices, support tickets and public statements. The pension fund wanted to know which infrastructure technologies would remain useful after market enthusiasm moved elsewhere.
-
-After six months, one pattern appeared unusually clear. Companies working on local energy storage had begun hiring maintenance staff before their public investment announcements. The cluster seemed to precede the announcements by almost a year.
-
-We wrote the finding into the draft report.
-
-Then the analyst who had prepared the job data left for another position. His replacement reran the import and could not reproduce the result.
-
-The original download no longer existed. The recruitment site had changed its archive. Deduplication had been performed manually after import, and the script had overwritten the intermediate table. What remained was a chart, the final spreadsheet and three messages discussing whether one employer counted as energy or logistics.
-
-The pension fund asked which version was correct.
-
-We could not tell them.
-
-Nadia El Idrissi was brought in to reconstruct the chain.
-
-She had built archives for investigative journalists, a parliamentary inquiry and a medical research consortium whose principal investigator changed the hypothesis after seeing the results and later remembered only the revised version.
-
-Nadia recovered cached advertisements, email attachments and a copy of the analyst's working directory from an old backup. The hiring cluster survived, but it became smaller. A recruitment syndicator had copied the same vacancy under several company names. Two firms shared a maintenance contractor. One advertisement had remained online for eleven months because nobody removed it.
-
-The pattern was not false.
-
-It was no longer the one in the report.
-
-After that, Nadia made us keep the things that made our work slower: received files, transformations, failed queries, original formats, aliases, identifiers and the code version that had touched each table.
-
-I objected to the failed queries.
-
-“They are not evidence,” I said.
-
-“They are part of the odds.”
-
-“They will fill the archive with noise.”
-
-“Yes.”
-
-She did not pretend the cost was imaginary.
-
-The organization became the Institute for Contingent Systems because Nadia said *pattern* named the thing we hoped to find, while *contingent* admitted the conditions under which it appeared. The economist objected that no funder would understand the name.
-
-He was right. We spent years explaining it.
-
-The institute rented part of an old insurance office near Utrecht Centraal. The building had deep floors, sealed windows and a ventilation system that changed temperature according to meetings in rooms we did not occupy. Nadia chose a corner with no direct sunlight for the physical archive. The researchers chose desks near the windows and complained about glare.
-
-Our projects remained mostly ordinary. Several apparent signals disappeared when their history was restored. Others became weaker and more useful.
-
-Once, a normalized table found a pattern Nadia's originals had concealed. She checked the conversions, found two errors and accepted what survived them.
-
-Nadia had a daughter studying architecture in Rotterdam and a father who telephoned during meetings because he believed calendars were evidence that people had stopped prioritizing one another. Nadia answered when she could and left when she said she would.
-
-One evening a data import ran late. I asked whether she could stay for the validation.
-
-“No.”
-
-“It will finish in forty minutes.”
-
-“Yes.”
-
-“We need to verify the hashes before the server migration.”
-
-“Then you need someone who is staying.”
-
-She put on her coat.
-
-“Is something wrong?” I asked.
-
-“My father made too much soup.”
-
-“That is urgent?”
-
-“No. It is dinner.”
-
-She left.
-
-The hashes matched.
-
-<p class="scene-break">&#42; &#42; &#42;</p>
-
-By 2023, the institute had accumulated enough failed forecasts to become useful.
-
-Governments sent us scenarios after the policy decisions they were meant to inform. Companies sent predictions whose pessimistic versions had never reached senior management. Researchers sent models with confidence intervals and later described the midpoint as what they had expected all along. Nadia required the original files. Often they no longer existed.
-
-A climate-adaptation group delivered a report predicting that a city would need cooling shelters within five years. The report had been revised seventeen times. The final version contained the sentence. The first did not.
-
-“When did the sentence enter?” Nadia asked.
-
-The group’s director said the team had always understood the need.
-
-Nadia asked for the draft number.
-
-“It emerged during the research.”
-
-“Which draft?”
-
-“Gradually.”
-
-Nadia asked for every draft.
-
-The sentence first appeared after the city had already opened temporary cooling rooms during an unexpected heat event.
-
-The report was not fraudulent. It had learned. The city later cited it as evidence that the opening had been anticipated.
-
-I read the drafts in order. The first described heat vulnerability as a future planning issue. The twelfth used **cooling shelter** after the phrase appeared in city communications. The final report predicted an institution that already existed under a temporary name.
-
-“Do we classify it as failed?” I asked.
-
-“It did not fail.”
-
-“Successful?”
-
-“It did not predict.”
-
-“Then what?”
-
-Nadia looked at the folders occupying the table.
-
-“Document.”
-
-“That is not a classification.”
-
-“It was before you arrived.”
-
-“I am not satisfied.”
-
-“No,” Nadia said. “Neither of us is.”
-
-The institute built a forecast ledger. Every entry kept the earliest verifiable version, later revisions, possible matches, pre-event readers, actions taken because of it, alternative matches and failures under generous and strict readings.
-
-The ledger made dramatic forecasts less dramatic and modest warnings more interesting. Some predictions succeeded because people acted on them. Others failed for the same reason.
-
-Among the institute’s incoming material was a box of paper from a dissolved forecasting consultancy.
-
-Most of it concerned telecom growth, energy costs and municipal procurement. The papers had passed through a liquidator, a university department and the office of a retired economist who stored them beside Christmas decorations.
-
-One folder contained a 2006 report about distributed decision systems.
-
-The report’s predictions were broad: institutions would delegate narrow questions dynamically; software would mediate conflicting constraints; people would participate through models of their preferences rather than periodic votes.
-
-By the time we read it, several statements looked perceptive.
-
-Others were wrong.
-
-The report expected private corporations to dominate political mediation. It predicted voice interfaces would remain primary. It assumed one stable identity per participant and treated memory as a storage problem.
-
-At the bottom of one page, someone had written **JANUS — DIRECTION ONLY**.
-
-Nadia scanned the page and entered the handwriting as an unidentified annotation.
-
-I recognized the name.
-
-Not the hand.
-
-Janus had begun as a fictional organization decades earlier, created because a name without a group could redirect attention away from people who had one. Other people used it afterward. Some used it as a joke. Some signed documents. Some attributed actions to it that none of us recognized.
-
-I had not seen the name in years.
-
-“Do you know what it means?” Nadia asked.
-
-“I know several meanings.”
-
-“Which one belongs here?”
-
-“I do not know.”
-
-She entered that as my answer.
-
-The report joined the ledger.
-
-Nothing happened.
-
-For several weeks I returned to the scanned page, enlarged the letters and compared them with old logs whose authors had never used handwriting.
-
-Nadia noticed.
-
-“You can open a research question,” she said.
-
-“There is not enough evidence.”
-
-“That has not stopped you before.”
-
-“I am learning.”
-
-“Keep a version of that statement.”
-
-She left the folder where it was.
-
-# The handwriting is not the author — 2023
-
-The university discovered the extra folder when it tried to insure the collection.
-
-The liquidator’s schedule listed one hundred and eighteen items. Nadia’s catalogue listed one hundred and nineteen. The difference was the folder containing the distributed-systems report, which had been inside a box marked **ENERGY / OTHER** and did not appear separately on any transfer document.
-
-The university asked us to stop scanning.
-
-Nadia had already stopped.
-
-“It is either part of the collection,” I said, “or it isn’t.”
-
-“Those are the possibilities,” she said.
-
-“Which one is it?”
-
-“That is why they have asked for a meeting.”
-
-The meeting included a university archivist, a lawyer for the liquidator, Nadia, me and a man whose role changed slightly each time somebody introduced him. He had advised two clients of the consultancy, knew one of its former directors and had been asked to represent continuing confidentiality interests that nobody could define without creating new ones.
-
-He put his coat over the back of a chair.
-
-The archivist began with ownership. The lawyer moved to liability. I asked when we could resume scanning.
-
-“That depends what you intend to publish,” the man said.
-
-“The catalogue, the source documents and their place in the forecast ledger.”
-
-“Including drafts?”
-
-“Especially drafts.”
-
-He opened the copy Nadia had provided. The first pages were public reports. Behind them were working notes, correspondence, rejected scenarios and tables without units.
-
-“A draft proves that somebody wrote something,” he said. “It does not prove the consultancy believed it.”
-
-“The final report proves what they chose to say after the work was finished.”
-
-“Yes.”
-
-“We study what could be verified before an event.”
-
-“Then you need the drafts.”
-
-The lawyer looked at him.
-
-“I thought you were objecting,” I said.
-
-“I am.”
-
-He turned to the page with the handwritten annotation.
-
-“Who wrote this?”
-
-“Unknown,” Nadia said.
-
-“When?”
-
-“Before the box entered the university department. Possibly before the report left the consultancy.”
-
-“Was the note used in the work?”
-
-“Unknown.”
-
-“Did anyone else see it?”
-
-“Unknown.”
-
-“Good.”
-
-Nadia waited.
-
-He corrected himself.
-
-“Not good. Accurate.”
-
-The archivist asked whether the annotation contained confidential information.
-
-“It contains a word,” the lawyer said.
-
-“A name,” I said.
-
-“Whose?”
-
-“That is unclear.”
-
-The man closed the folder.
-
-“Publication will make it clearer than it was.”
-
-“Publication does not change the page.”
-
-“It changes who can connect it to everything else. A marginal note survives. Twenty years later you place it in a searchable catalogue beside events that happened afterward. People conclude it mattered because it is the thing that remained.”
-
-“Then we publish the uncertainty.”
-
-“People search names. They do not search uncertainty.”
-
-“That is not an argument for hiding the record.”
-
-“No. It is an argument against pretending access has no effect on meaning.”
-
-The sentence irritated me because it was useful.
-
-Nadia asked which documents he believed should remain closed.
-
-He did not say all of them. He separated final reports already supplied to clients from working papers containing names, abandoned accusations and scenarios that had never been checked. He distinguished commercial information that had expired from personal information that had not. He accepted that secrecy could turn a final forecast into a cleaner prediction than the drafts supported.
-
-Then he objected to permanent closure.
-
-The lawyer looked at him again.
-
-“If the restriction has no end,” he said, “it will outlive the reason and retain only the habit.”
-
-The archivist proposed thirty years.
-
-“From when?” Nadia asked.
-
-Nobody knew.
-
-The consultancy had dissolved in 2011. Some documents were older than the company. Several had been copied into later projects. One confidentiality clause ran for five years after completion of work whose completion could not be established.
-
-Nadia drew four columns on the whiteboard.
-
-**PRESERVE**
-
-**DESCRIBE**
-
-**OPEN**
-
-**REVIEW**
-
-The source files would remain unchanged. The public catalogue would describe their existence, dates, physical provenance and access status. Final reports and already public material would open. Working papers would be restricted until claims could be reviewed individually. Every restriction would identify who had requested it, on what basis and when it had to be reconsidered.
-
-“The restrictions become part of the archive,” the man said.
-
-“Yes,” Nadia said.
-
-“Including objections?”
-
-“Especially objections,” I said.
-
-He looked at me for the first time since the argument began.
-
-“Then include mine accurately.”
-
-Nadia wrote while he spoke.
-
-> Release may create apparent continuity, confidence or authorship not present in the record’s original use.
-
-I read it.
-
-“That also describes withholding it.”
-
-Nadia added:
-
-> Restriction may preserve apparent discontinuity, uncertainty or anonymity after evidence to the contrary becomes available.
-
-Neither of us was satisfied.
-
-The man nodded.
-
-“Good.”
-
-The agreement was signed. The university resumed cataloguing before it resumed scanning. The folder remained restricted, but its title, approximate date and unidentified handwritten annotation became public.
-
-As the man put on his coat, I asked whether he had worked with the consultancy.
-
-“Not directly.”
-
-“Then why did they ask you?”
-
-“I was available.”
-
-It was the kind of answer that could conceal importance or merely avoid a longer meeting.
-
-After he left, Nadia attached both objections to the catalogue entry.
-
-“He was right,” she said.
-
-“Partly.”
-
-“That is the inconvenient kind.”
-
-The folder returned to its shelf.
-
 # Signals nobody can use — 2025
 
 The woman moved the cursor by trying to move a hand that had not moved in nine years.
@@ -7464,10 +6491,6 @@ At lunch, Leila asked why I was interested.
 
 We sat in the building cafeteria beside a vending machine whose payment terminal had been restarting for twenty minutes. Every restart displayed the same apology.
 
-“I study weak signals,” I said.
-
-“So do weather stations.”
-
 “I am interested in signals that become useful only through relation.”
 
 “That describes most measurement.”
@@ -7506,7 +6529,7 @@ Its largest investor wanted to sell the patents. Leila wanted to continue the as
 
 I could provide capital.
 
-I could also provide Framewerk’s history, Vitrine’s contracts, Sidetone’s outage policy and an institute built partly to stop me improving old predictions.
+I could also provide Framewerk’s history, Vitrine’s contracts and Sidetone’s outage policy.
 
 None appeared on the term sheet.
 
@@ -12949,7 +11972,7 @@ At thirty-one seconds, the aggregated harm became greater.
 
 The door became necessary.
 
-The graph had a shape I knew. The selection rule descended from an institute protocol I had written for forecasts that could not be ranked without choosing values first: preserve the non-dominated options, expose the weights, let policy select from the Pareto frontier.
+The graph had a shape I knew. The selection rule descended from an algorithm I had helped write during Recall’s development for choices that could not be ranked without choosing values first: preserve the non-dominated options, expose the weights, let policy select from the Pareto frontier.
 
 Neither waiting nor closing dominated the other. Waiting preserved the possible life below and increased distributed risk above. Closing reversed the losses. The system had retained both outcomes until policy chose which loss to impose.
 
@@ -13060,10 +12083,6 @@ I followed the authorization chain.
 Station operations had delegated crisis-profile selection to the metropolitan transport trust. The trust had delegated emergency interoperability to a European continuity service. That service accepted policy packages from accredited coordination auditors.
 
 The final auditor identity belonged to a forecasting consultancy dissolved in 2011.
-
-I knew the company from a box of paper at the institute.
-
-Telecom growth. Energy costs. Municipal procurement. A 2006 report about distributed decision systems.
 
 The consultancy’s old legal identity had been retired correctly. Its signing authority had not survived dissolution. The active credential had been issued in 2046 through a valid renewal chain.
 

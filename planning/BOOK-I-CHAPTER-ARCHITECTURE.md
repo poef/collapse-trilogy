@@ -2,9 +2,17 @@
 
 **Status: CURRENT PROVISIONAL CHAPTER MAP — 20 August 2026**
 
-**Active drafting target:** `COLLAPSE-BOOK-I-MANUSCRIPT-V3.md`. The old continuous
+**Active drafting target:** `COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`. The old continuous
 draft and `COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` (version 2) are frozen comparison
 copies and must not receive further prose revisions.
+
+**Author supersession — 8 September 2026:** The institute and archival-meeting
+chapters (28c and 28d below) are removed from Book I and Pieter’s biography.
+Their descriptions, the required ordinary archival encounter and the institute
+as a changed-method destination remain historical planning only. No replacement
+sequence teaching Pieter the later books’ evidence-preservation methods is owed.
+The consultancy can first emerge at Amsterdam; Pieter’s co-authored algorithm
+comes from Recall’s development. See `DECISIONS.md` and `planning/STATUS.md`.
 
 This map supersedes the earlier 59-card Book I architecture for the next prose pass. It is a working hypothesis, not canon. Chapters may merge, split, move, or disappear when prose proves the rhythm wrong.
 

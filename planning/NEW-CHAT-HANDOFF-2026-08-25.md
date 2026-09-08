@@ -12,19 +12,19 @@ and do not turn every scene into optimized thematic machinery.
 
 ## Active Manuscripts
 
-- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V6.md`
+- Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`
 - Book II active working copy: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.md`
 - Book I preserved reference: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V3.md`
 - Book II preserved reference: `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V2.md`
 
 Current EPUB reading copies:
 
-- `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V4.epub` is the older Book I reading
-  copy; regenerate from V6 before relying on it.
+- `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.epub` is the current Book I reading
+  copy, rebuilt alongside approved V7 changes.
 - `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub` is the older Book II reading
   copy; regenerate from V4 before relying on it.
 
-Book I V6 is now the no-Elias canon route. It removes the hidden-side /
+Book I V7 continues the no-Elias canon route. It removes the hidden-side /
 Elias-world chapters from active Book I:
 
 - `Yesterday they were younger`
@@ -35,6 +35,15 @@ Elias-world chapters from active Book I:
 Those chapters remain quarry in V4 / git history, not current Book I chapters.
 The active Book I opening is now the two-line confession followed directly by
 Pieter in Berlin.
+
+**Book I update — 8 September 2026:** Approved chapter revisions through HIP are
+integrated. The institute and archival-meeting chapters are now removed from V7
+and from Pieter’s biography, with the cut prose preserved separately. Do not
+restore them or relocate their methods to satisfy the older plan. The consultancy
+can first emerge at Amsterdam; Pieter’s co-authored algorithm comes from Recall’s
+development. The business section is under structural review. The credential
+mismatch between the two books remains a deferred repair. Consult
+`planning/STATUS.md` and the 8 September decision in `DECISIONS.md`.
 
 Book II V2 is closed. Book II V4 is the current commercial/literary thriller-core
 refactor target. The current Book II spine is the placement / assurance-list

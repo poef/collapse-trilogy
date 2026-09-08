@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-08-27
+Last updated: 2026-09-08
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -40,6 +40,7 @@ See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
 - **PROVISIONAL CURRENT:** Test *Collapse* as a trilogy again because the continuous-story rebuild now yields three distinct reader contracts and one continuous Pieter arc.
 - **PROVISIONAL CURRENT:** Book I is a no-Elias long-life character novel ending at Amsterdam; Book II is a Moth-led mystery/thriller beginning before Amsterdam; Book III is an existential/political crisis over moral action under uncertainty.
+- **AUTHOR DECISION — 2026-09-08:** The Institute for Contingent Systems and its archival-meeting chapters are removed from Book I and Pieter’s biography. Book I does not owe the later books a training sequence in preserving originals, failed attempts or uncertainty. The consultancy may first emerge at Amsterdam; Pieter’s technical contribution to the selection rule comes from Recall’s development. See `DECISIONS.md` for the explicit supersession of the older institute plan.
 - **OPEN:** Exact titles and exact boundaries inside the overlapping chronology.
 - **OPEN:** Whether Book III can earn a concrete novel-sized external plot; if not, return to the continuous-story form.
 - **QUARRY:** the old fixed nine-act symmetry and cosmic-horror destination.

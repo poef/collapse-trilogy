@@ -2,6 +2,13 @@
 
 **Status: CURRENT PROVISIONAL CROSS-BOOK TEST - NOT CANON**
 
+**Author supersession — 8 September 2026:** Book I’s institute and archival-meeting
+chapters are removed, including the requirement that Nadia teach Pieter the
+methods later developed by other characters. Their entries and associated
+transformation claims below remain provenance. They do not require replacement
+scenes or an off-page institute. The consultancy can emerge at Book I’s ending.
+See `DECISIONS.md` and `planning/STATUS.md` for the current decision.
+
 This board tests whether the current character-pressure work and the newer Book II
 and Book III engines can sustain three novels. It is a division of dramatic work,
 not a commitment to final chapter count, titles, dates or equal chapter length.
