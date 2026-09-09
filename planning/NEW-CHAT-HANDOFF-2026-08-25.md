@@ -10,6 +10,17 @@ The collaborator should act as a critical literary collaborator, not a reflexive
 helpful assistant. Challenge ideas when they weaken the novels, preserve residue,
 and do not turn every scene into optimized thematic machinery.
 
+## Resume point — 8 September 2026
+
+The author paused the sequential Book I prose review after approving “Tuesday —
+2025.” All approved revisions through that chapter are integrated into V7 and
+its verified EPUB; comparison drafts remain in `manuscript/book-1-provisional-chapters/`.
+Resume with **“The room above the exchange — 2025”**, a Renske viewpoint chapter.
+Review first, draft provisionally when requested, and integrate only after approval.
+Do not fill the eight-year gap before the neural-company chapters: the author
+explicitly values Pieter's selection of relevant experiences over complete biography.
+See `planning/STATUS.md` for the chapter-by-chapter decisions and deferred threads.
+
 ## Active Manuscripts
 
 - Book I active working copy: `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`
@@ -41,9 +52,13 @@ integrated. The institute and archival-meeting chapters are now removed from V7
 and from Pieter’s biography, with the cut prose preserved separately. Do not
 restore them or relocate their methods to satisfy the older plan. The consultancy
 can first emerge at Amsterdam; Pieter’s co-authored algorithm comes from Recall’s
-development. The business section is under structural review. The credential
-mismatch between the two books remains a deferred repair. Consult
-`planning/STATUS.md` and the 8 September decision in `DECISIONS.md`.
+development. The author-approved business structural revision is also integrated,
+after comparison with V1. Three standalone chapters are cut/merged, Formerly closes
+The shape changed, and the Framewerk departure and Sidetone incident are rebuilt.
+See `planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md` for the implemented map,
+restored V1 material and before/after comparison copies. The credential mismatch
+between the two books remains a deferred repair. Consult `planning/STATUS.md`
+and the 8 September decisions in `DECISIONS.md`.
 
 Book II V2 is closed. Book II V4 is the current commercial/literary thriller-core
 refactor target. The current Book II spine is the placement / assurance-list

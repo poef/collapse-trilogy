@@ -1,8 +1,45 @@
 # Cathedrals and earlier forms of emergence — revision note
 
-**Status: DEFERRED / OPTIONAL.** The author asked to preserve this thread so we
-can revisit it later and decide whether we still want to develop it. This is not
-a new structural commitment, canon declaration, or instruction to revise prose.
+**Status: SHORTER BURGOS EXPANSION APPROVED / INTEGRATED; WIDER CONNECTION DEFERRED.**
+The earlier trial and discussion below remain provenance.
+
+## Approved Burgos version — 8 September 2026
+
+After critic feedback, the author approved retaining only the first two added
+paragraphs, from the lower notes felt through the seat to “the time harder to keep
+at a distance.” The passage returns directly to the waiting cleaner. Omit the
+trial's explicit speculation about presence and its added Canterbury recollection.
+Pieter's recognition of accumulated human work survives; an explanation of religious
+experience remains available without being stated. The original Canterbury
+reference and Renske's final message remain unchanged.
+
+This is integrated into Book I V7 and its rebuilt EPUB. The approved standalone
+is `manuscript/book-1-provisional-chapters/COLLAPSE-BURGOS-APPROVED-2026-09-08.md`.
+The BEFORE and longer REVISED trial remain unchanged for comparison. This refines
+the experiment rather than committing the trilogy to the wider historical analogy.
+
+## Provisional Burgos pass — 8 September 2026
+
+The standalone trial adds a short passage within the music scene. Pieter imagines
+the work of builders, repairers and people passing on the responses, wonders
+whether some sense of presence could arise through those accumulated lives,
+and remembers his earlier uncomprehending attention at Canterbury. This is new
+prose informed by the author's account, not a recovered autobiographical transcript
+or a factual claim about particular cathedral workers.
+
+The gain sought is a consequential thought Pieter has himself, with generations
+becoming felt through sound and stone. The cost is a longer, more reflective pause
+in a formerly brief observation scene. The draft leaves every original paragraph
+in place, including the seated woman, cleaner, chapel disagreement and Renske's
+reply. The later connection to science, states and convergent humanity remains
+optional and unwritten. Canterbury is unchanged by this pass; its previously
+approved revision is already integrated, superseding the old status below.
+
+At the trial stage, the manuscript and EPUB retained the pre-trial chapter.
+The subsequent approval above supersedes that status.
+
+- `manuscript/book-1-provisional-chapters/COLLAPSE-BURGOS-BEFORE-2026-09-08.md`
+- `manuscript/book-1-provisional-chapters/COLLAPSE-BURGOS-REVISED-2026-09-08.md`
 
 ## Author clarification — 8 September 2026
 
@@ -24,7 +61,7 @@ without that understanding.
 This records the author's experience and earlier creative intention. It does not
 establish emergence as the novel's definitive explanation of religion.
 
-## What is currently on the page
+## What was on the page before the Burgos trial
 
 In `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`:
 

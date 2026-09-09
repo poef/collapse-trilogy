@@ -2,6 +2,13 @@
 
 **Status: CURRENT PROVISIONAL CROSS-BOOK TEST - NOT CANON**
 
+**Business revision supersession — 8 September 2026:** The author-approved V7
+business revision supersedes the individual business chapter containers and
+repeated case-study functions below where they conflict. See
+`planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md` for the implemented keep/merge/cut
+map, V1 restorations and before/after comparison copies. No later-book training
+sequence is owed in place of the removed material.
+
 **Author supersession — 8 September 2026:** Book I’s institute and archival-meeting
 chapters are removed, including the requirement that Nadia teach Pieter the
 methods later developed by other characters. Their entries and associated

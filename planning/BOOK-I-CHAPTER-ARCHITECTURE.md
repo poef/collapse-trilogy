@@ -2,6 +2,15 @@
 
 **Status: CURRENT PROVISIONAL CHAPTER MAP — 20 August 2026**
 
+**Business revision supersession — 8 September 2026:** The author approved a
+structural revision against V1, now integrated in V7. Product-plan/invoice material
+is merged into the company founding; the investment premise into the finance
+chapter. The API chapter is cut; Formerly closes The shape changed (2004–2011).
+Framewerk's founding and Sidetone now emphasise Pieter's choices and changed
+behaviour. Older individual chapter protections and repeated case-study functions
+below are historical where they conflict. The current business map and comparison
+copies are in `planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md`.
+
 **Active drafting target:** `COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`. The old continuous
 draft and `COLLAPSE-BOOK-I-MANUSCRIPT-NEW.md` (version 2) are frozen comparison
 copies and must not receive further prose revisions.

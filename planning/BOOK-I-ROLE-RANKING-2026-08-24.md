@@ -12,6 +12,13 @@ Pieter no longer needs a preparatory course in the later books’ methods. Prese
 these rankings as the earlier argument, not as outstanding revision obligations.
 See `DECISIONS.md`.
 
+**Business revision supersession — 8 September 2026:** The author subsequently
+approved restructuring the business sequence against V1, including removing
+standalone chapters and repeated case-study material without replacing their
+thematic functions. The current implemented map is
+`planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md`. Business rankings below preserve
+the earlier argument; they do not override that revision.
+
 ## Book I's job
 
 Book I must work first as a self-contained long-life novel: Pieter moves through

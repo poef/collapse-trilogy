@@ -2,6 +2,148 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-09-08 — Approve “Tuesday”; pause sequential review
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the provisional “Tuesday” chapter verbatim and rebuild the EPUB.
+Clarify the postponed calibration and brief use of existing settings; retain
+the home-session agreement, laboratory life and cupboard repair. Remove repeated
+judgments of Pieter and the closing exchange about what he bought. Both comparison
+chapters remain preserved. The author paused after this approval; resume with
+“The room above the exchange — 2025.” See
+`planning/BOOK-I-TUESDAY-REVIEW-2026-09-08.md`.
+
+### 2026-09-08 — Approve “Terms”
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the provisional “Terms” chapter verbatim and rebuild the EPUB. Pieter
+catches the broad data clause's conflict with his own intended restriction and
+directs its repair. Retain the staffing disagreement, acquisition terms, Henk's
+unresolved home-device problem and final transport approval. Cut repeated moral
+interpretation and Leila's diagnosis of his social motives. Both comparison
+chapters remain preserved. See `planning/BOOK-I-TERMS-REVIEW-2026-09-08.md`.
+
+### 2026-09-08 — Approve “Signals nobody can use”
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the revised chapter verbatim and rebuild the EPUB. Leila's responses
+focus on scientific uncertainty, research obligations and funding rather than
+unearned diagnoses of Pieter. Reduce the repeated pattern of correction and
+testing; preserve Saskia, Henk, the opening and the handoff into “Terms.” The
+eight-year gap needs no biographical bridge: Pieter's memoir selects what he
+considers relevant. Both comparison chapters remain preserved. See
+`planning/BOOK-I-SIGNALS-REVIEW-2026-09-08.md`.
+
+### 2026-09-08 — Integrate the restrained Burgos expansion
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Retain the first two new paragraphs of the Burgos trial, making generations of
+stonework, teaching and maintenance perceptible through Pieter's experience of
+the music. Cut the following explicit presence explanation and added Canterbury
+recollection. Return directly to the waiting cleaner; preserve Renske's reply.
+The gain is felt historical depth with less interpretation; the explicit link
+to religious experience is relinquished here. The wider analogy to science,
+states and convergent humanity remains deferred. Preserve the longer trial
+alongside the original and approved chapter. V7 and its rebuilt EPUB contain the
+approved version. See
+`planning/CATHEDRALS-AND-EARLIER-EMERGENCE-REVISION-NOTE-2026-09-08.md`.
+
+### 2026-09-08 — Approve the Renske departure revision
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the provisional “This is not meaningful — 2012” verbatim and rebuild
+the EPUB. Renske's uncertainty and Pieter's reasonable need for clarity replace
+the central diagnosis of his demand for categories. The new work description is
+simpler; the packing, van joke, telephone call and timetable ending remain.
+This refines the earlier chapter architecture's emphasis on categorical refusal
+without resolving the separation. Preserve the original and revised comparison
+chapters. See `planning/BOOK-I-RENSKE-DEPARTURE-REVIEW-2026-09-08.md`.
+
+### 2026-09-08 — Retain Neer; correct only the hat continuity slip
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author declined the proposed prose tightening of Neer, including cutting
+the explanation of the deception joke: the explanation contributes to its comic
+effect. Preserve the chapter as it stands except for the inconsistent “hatless
+trader” after he has put his hat on. That reference becomes “the trader in the
+hat.” The manuscript and EPUB contain this sole prose change; the earlier
+comparison chapter remains untouched. The individual Neer review is complete.
+
+### 2026-09-08 — Approve the light revision of “Any channel. Now.”
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the provisional 9/11 chapter verbatim and rebuild the EPUB. Preserve
+the present tense, pauses, telephone connection, expectation of retaliation and
+repeated-footage ending. Trim several interpretive formulations and remove the
+premature broadcast of first-impact footage. The original and approved revision
+remain standalone comparison files. See
+`planning/BOOK-I-ANY-CHANNEL-REVIEW-2026-09-08.md` for the review and factual source.
+Neer is next in the sequential review; Koen's deferred HIP review remains open.
+
+### 2026-09-08 — Resume the interleaved chapter reviews; lightly revise Saturday
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Retained interludes still require individual review. The author approved removing
+the explanatory label from “The Saturday blast,” briefly extending the attempt to
+reach Jeroen's mother, and replacing the abstract television sentence with a plain
+observation. Preserve the IRC exchanges, family humour and open ending. The active
+manuscript and EPUB receive this revision; before/revised chapter copies preserve
+comparison. Business-pass comparison files remain records of the earlier pass.
+Continue through the intervening chapters in order before proceeding to Burgos.
+
+### 2026-09-08 — Restore only the brief owner-loan resistance
+
+**Status:** AUTHOR-APPROVED REFINEMENT / IMPLEMENTED IN BOOK I V7
+
+After critic feedback, restore one brief unresolved exchange with Bram after the
+twenty-thousand-guilder owner loan. Pieter defends keeping the remaining proceeds
+although Bram has not asked for them. Preserve Pieter's later initiative in
+proposing the smaller funded first phase. The author declined the proposed
+platform-extension remnant: A border crossing staffed by us and its material stay
+cut. The institute decision is unchanged. This refines the business revision;
+it does not restore the earlier financial discussions wholesale.
+
+See `planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md` for comparison provenance.
+
+### 2026-09-08 — Rebuild the Book I business sequence against V1
+
+**Status:** CURRENT AUTHOR DECISION / IMPLEMENTED IN BOOK I V7
+
+**Decision:** Implement the business-section structural assessment, checking the
+first complete Book I draft for useful material lost in previous compression.
+Merge the Netvorm/product-plan and invoice essentials into the company founding;
+merge the investment premise into the finance chapter; cut the separate API
+chapter; retain Formerly as the end of the Framewerk/Vitrine chapter. Rebuild the
+departure into Framewerk and the later Sidetone incident to make Pieter's choices
+and changed behaviour visible. Preserve shared work and enjoyment, Renske's
+independent life and intimacy, and the historical/social interludes.
+
+**Supersession:** Older architecture and chapter-rank protections do not require
+the removed chapter containers or a series of money/authority lessons. This is a
+structural revision, not only another compression pass. The invaded Framewerk
+dinner and repeated payroll/authority debates need not remain as specific scenes.
+The earlier arguments are preserved as provenance.
+
+**Gain and loss:** More progression through work, decisions and relationships;
+less explicit interpretation of financial asymmetry, organisational limits and
+Pieter's recurring mistakes. V1 supplies concrete demonstrations and testing,
+while new connective drafting makes his desire for the new platform and his
+eventual limited role more legible. New connective scenes are not represented as
+verified autobiography. The revised stretch is about 6,100 words shorter.
+
+**Implementation and provenance:** See
+`planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md` for the chapter map, V1 salvage,
+comparison copies and verification. The institute remains removed. The Amsterdam
+credential repair, cathedral thread and Koen/HIP/9/11 review remain deferred.
+
 ### 2026-09-08 — Remove the institute from Book I and Pieter’s biography
 
 **Status:** CURRENT AUTHOR DECISION / IMPLEMENTED IN BOOK I V7

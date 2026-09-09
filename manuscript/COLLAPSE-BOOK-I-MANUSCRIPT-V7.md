@@ -3,6 +3,16 @@
 ## Book I — Emergence
 
 <!--
+Version 7 active working manuscript. On 8 September 2026 the author approved
+integration of the business-section structural revision after comparison with V1.
+The preceding business chapters and this revision are preserved side by side in
+book-1-provisional-chapters/COLLAPSE-BUSINESS-REVISION-{BEFORE,AFTER}-2026-09-08.md.
+See planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md for the change record.
+The institute remains removed; its comparison chapters are preserved separately.
+
+Historical preparation note follows; its description of retained material records
+the earlier V6 pass, not a requirement to retain each passage in V7.
+
 Version 6 active working manuscript, prepared on 5 September 2026 from the author's
 COLLAPSE-BOOK-I-MANUSCRIPT-V5(2).md. The revised Samira entrance is preserved.
 
@@ -2608,42 +2618,15 @@ She answered with “Nothing happened,” before I could speak.
 
 We talked for an hour.
 
-# Our death in the product plan
+# At first there was no we
 
 The image disappeared when the editor changed the title because the title was also the filename.
 
-Nobody had intended this. The first customer had wanted readable addresses, the second had wanted titles to update automatically, and somebody had connected the two requests by using the title to name the stored image. By the time I returned from HIP, three layers of the platform depended on the mistake.
+The bug report lay on my keyboard when I returned from HIP. Bram had put a note on top: **WELCOME BACK, HACKER**, with a drawing of a bucket.
 
-The bug report lay on my keyboard beneath a note in thick blue marker.
+Netvorm occupied two rooms above a shop. Bram worked in the front room, among customer folders and a table intended for meetings. I worked in the back, building Raster, the software beneath the websites we sold. Customers could change their own text and photographs, provided we had not accidentally made one depend on the other.
 
-**WELCOME BACK, HACKER.**
-
-Bram had added a drawing of a bucket.
-
-I took off my coat, hung it over the chair and started tracing the image through the system. The office occupied two rooms above a shop. The front room contained sales, administration and a table intended for meetings. The back room contained development, two desks, three computers and a cupboard that no longer closed because it held manuals for software we had stopped using.
-
-The field at HIP had taken three days to build and one morning to remove. Here the system remained exactly where I had left it, including the part that was wrong.
-
-
-Bram arrived at half past nine carrying coffee and a folder from a customer demonstration.
-
-“How was the criminal conspiracy?” he asked.
-
-“Wet.”
-
-“I saw the article. There were tents.”
-
-“There were also toilets, but they did not photograph those.”
-
-“Probably an editorial decision.” He put one coffee beside my keyboard. “Did you meet anyone useful?”
-
-I looked at him.
-
-“For work,” he added. “I’m not asking whether you made friends.”
-
-“PGP was released.”
-
-“Can we sell it?”
+Bram brought coffee and asked about the camp. I told him about the printed PGP source. He asked whether we could sell it.
 
 “No.”
 
@@ -2651,237 +2634,31 @@ I looked at him.
 
 “He already asked.”
 
-Bram opened the customer folder and began explaining a meeting scheduled for Thursday. The customer wanted to add local news, municipal announcements and photographs without asking its technical department for every change. They had described this as a request for more page layouts.
+At lunch I found an email from Renske. She had discovered mud in a pocket and spent Monday answering questions from people who thought HIP had been either a trade fair or a paramilitary exercise. Was I free on Friday?
 
-“You should come,” Bram said. “They trust you when you explain the architecture.”
-
-“They don’t understand the architecture.”
-
-“That has never prevented trust.”
-
-“I’m fixing the image bug.”
-
-“Good. Thursday is three days away.”
-
-He stayed while I showed him what had happened. I explained the naming path, the original customer request and the reason changing the title caused the old filename to become unreachable. Bram listened until I reached the part where I intended to separate display names from resource identifiers.
-
-“So the picture will remain when they change the title.”
-
-“Yes.”
-
-“And the old pages?”
-
-“They’ll keep working. I’ll add a migration when the item is saved.”
-
-“That is the sentence I need for Thursday.”
-
-“You asked how it worked.”
-
-“I asked because I needed to know which part of how it works matters to them.” He closed the folder. “You always explain the whole bridge. Most people only want to know whether they can cross it without falling into the river.”
-
-I had spent the weekend among people who wanted to know the bridge, the river, the source code of the toll gate and whether the road authority had a lawful right to exist. The office felt smaller than it had before.
-
-It did not feel false.
-
-At eleven the director called us into the front room. He had received three new enquiries after the latest grant announcement. One was from a regional broadcaster, one from a public-information project and one from a company that planned to put Internet terminals beside motorways.
-
-“People will pay at the terminal with a bank card,” he said. “They can check local information, hotels, traffic, restaurants. Perhaps email later. The important thing is that it is public, visible and new.”
-
-“What operating system?” I asked.
-
-He looked at the proposal.
-
-“It says integrated terminal platform.”
-
-“That is not an operating system.”
-
-“It is what the supplier calls it.”
-
-Bram picked up the paper before I could ask the next question.
-
-The director moved to the grant schedule. The public programme would fund continued development of the open core, but the deliverables had to be described in terms the programme recognized: reusable components, regional innovation, public access, employment. The proprietary editorial layer would remain the product customers bought. The core beneath it would remain open because I had insisted on it when I joined.
-
-The director still regarded this as one of my more expensive preferences.
-
-“We should reconsider how much we publish,” he said. “If the motorway project works, competitors could use the same foundation.”
-
-“They can already use it.”
-
-“I know. That is the concern.”
-
-“They cannot use our customer layer.”
-
-“They can build one.”
-
-“Yes.”
-
-He waited for the rest of the argument. I had made it before, but not in a form he found persuasive.
-
-“The core has value because other people can inspect and use it,” I said. “That gives us users we did not have to sell to and people who find faults we did not know existed. It also means the system survives if this company stops maintaining it.”
-
-The director smiled. “You always include our death in the product plan.”
-
-“Organizations stop. Code doesn’t have to stop with them.”
-
-Bram shifted in his chair. He could hear what I had not intended: I trusted the source code more than the company paying for it.
-
-The director heard it too, but he did not become angry. “The company is not planning to stop.”
-
-“I know.”
-
-“Good. Then make the argument without burying us first.”
-
-After the meeting, Bram returned the proposal to my desk.
-
-“He likes you,” he said.
-
-“I didn’t say anything personal.”
-
-“That is not the condition for a conversation to become personal.”
-
-I opened the image code again. The problem had become larger while I was away, but it still had edges. The title could change. The identifier could remain. Existing pages could be migrated when touched. I knew where to put the boundary.
-
-At lunch I checked my email.
-
-Renske had written the night before. She had slept fourteen hours, gone to work, discovered mud in a pocket and spent Monday answering questions from people who thought HIP had been either a trade fair or a paramilitary exercise. She asked whether my knee still belonged to me and whether I was free on Friday.
-
-I read the message twice before replying.
-
-I wrote that the swelling was smaller, the bucket was in my shower, and Friday was possible after seven unless the motorway terminal had become urgent.
-
-Then I deleted the last clause. It sounded as though I expected her to understand a project I had not explained.
-
-I wrote it again with an explanation, which became three paragraphs about terminals, public information and the difficulty of securing a browser against its own operating system.
+I wrote that Friday was possible after seven unless a customer demonstration became urgent. I deleted the last clause, then wrote it again with an explanation of the demonstration. The explanation occupied three paragraphs.
 
 I deleted those too.
 
-Finally I sent:
-
 > Friday after seven. The leg still bends badly but remains attached.
 
-Her reply arrived near the end of the afternoon.
+Her reply arrived while I was testing the image repair.
 
 > Good. Mine too.
 
-I did not know which part of my message she was answering.
+I read it again before going home.
 
-Before going home, I changed the title three times and reloaded the page. The image stayed where it was.
+The following year I registered Pieter Vos Software. Netvorm owed me a separate architecture fee, paid in stages from a government programme supporting the open core. For four months its accountant and the grant administrator had disagreed about whether I needed an employment contract or should send an invoice. Registering a company allowed me to send one. I used my own name because I had not thought of another.
 
-<div class="page-break"></div>
+The payment arrived a week later. After tax, costs and enough to carry the work through another delay, thirty-two thousand guilders remained. I moved it to a savings account. It meant I could go on working if the next payment failed to arrive.
 
-I created my first company because a form had been missing for four months.
+I expected to close the company when the project ended.
 
-Netvorm had agreed to pay me a staged architecture fee for designing and building the open core. The agreement existed. The work existed. The first payment did not.
+<p class="scene-break">&#42; &#42; &#42;</p>
 
-Every time I asked, the director discovered which part of the administration had failed to become real. Human resources needed a contract. The grant administrator needed an invoice. The accountant said employees did not send invoices. The director said I was not exactly an employee for this part of the work.
+In 1999, Netvorm stopped paying salaries on time.
 
-Nobody refused to pay me. The organization simply failed to become the organization required to do it.
-
-Renske listened to this explanation over dinner until the waiter removed our plates.
-
-“So you have been doing the work since last year,” she said, “and everybody agrees you should be paid, but they cannot decide what you are while paying you.”
-
-“They know what I do.”
-
-“Knowing what you do is the part they agree on. They still haven’t decided what you are to them.”
-
-“I could send an invoice if I had a company.”
-
-“Do you want a company?”
-
-“No.”
-
-“Would it solve the problem?”
-
-“Yes.”
-
-“Then you are going to have a company by Thursday.”
-
-The Chamber of Commerce office contained plastic chairs, numbered tickets and shelves of brochures explaining enterprise in a tone of restrained national encouragement. I filled in a form with my name, address, activities and expected turnover. The woman behind the desk asked what the company did.
-
-“Software architecture.”
-
-“What kind?”
-
-“An open-source content-management system for the Web.”
-
-She paused with her pen above a box.
-
-“Computer services?”
-
-“Yes.”
-
-“Do you have employees?”
-
-“No.”
-
-“Business premises?”
-
-“My room.”
-
-“Inventory?”
-
-“A computer.”
-
-She selected several categories and asked what trading name I wanted. I had not prepared one. Using my own name seemed less dishonest than inventing an organization on the spot, so the company became **Pieter Vos Software**.
-
-The document made it real enough to invoice. Accounts payable could process a supplier. The director signed it. The grant administrator attached it to a milestone report. A week later, money arrived.
-
-For an hour I was richer than I had ever been.
-
-Then I moved most of it into separate accounts for tax, future months and costs associated with the project. The numbers remained large but stopped feeling spendable. They were allocated before I touched them.
-
-Renske came to my room that evening. I showed her the balances on the screen.
-
-“Is that all yours?” she asked.
-
-“Legally, for the moment.”
-
-“That is an alarming answer.”
-
-I explained the tax reserve, the months of unpaid work, the staged schedule and the amount the project would need if Netvorm delayed again. She sat on the edge of the bed while I divided the total into categories.
-
-When I finished, roughly thirty-two thousand guilders remained outside the amount I believed the architecture work would consume.
-
-“What is that part?” she asked.
-
-“I don’t know yet.”
-
-“Tax?”
-
-“No.”
-
-“Company costs?”
-
-“Not currently.”
-
-“Then it is money.”
-
-The word sounded irresponsible.
-
-“It may be needed later.”
-
-“Everything may be needed later.”
-
-I created another savings account and moved the amount there. I told the director what I had done because the payment had come through the project and I did not want a later disagreement about its purpose. He said the fee was mine once paid, provided I delivered the architecture.
-
-The accountant said the same thing in more expensive language.
-
-I did not think of the new account as wealth. It was distance from the next administrative failure.
-
-The one-person company remained a tool. It sent one invoice each stage, paid one accountant and owned no ambition of its own.
-
-I expected to close it when the project ended.
-
-# At first there was no we
-
-Netvorm did not announce its death.
-
-It stopped completing sentences.
-
-A payment expected on Friday would arrive after the weekend. A customer contract was nearly signed. The grant administrator needed one clarification. Salaries were delayed because a bank transfer had been entered incorrectly. The director was in a meeting with people who could solve the immediate problem.
-
-Each explanation described a future in which the company still existed.
+A transfer entered incorrectly. A customer contract nearly signed. The director in a meeting with people who could solve the immediate problem. On Friday, he asked us to wait until Monday.
 
 The first customer called me at home on a Tuesday evening.
 
@@ -2925,9 +2702,7 @@ Bram watched it check the disk. “Before you begin, who are you doing this for?
 
 “I heard that part.” He pushed one of the envelopes away. “I’m asking who answers the next call after you fix it.”
 
-I logged in to the shared system.
-
-Netvorm ran one installation for many customers. Raster, the open core, stored and published their content. Above it sat several commercial modules: the editor, workflow, scheduling and the pieces that made the whole thing look like a product rather than a collection of useful machinery. Customers shared the server but had separate sites, users and agreements.
+I could still log in to the shared server. It held all the customer sites. Raster stored and published their content; the editor they used belonged to Netvorm, along with the commercial modules above the core.
 
 The publishing queue had stopped because a process had filled its temporary directory. I cleared it, restarted the worker and watched three days of changes begin moving through the system.
 
@@ -2945,13 +2720,9 @@ The director looked at me as though I had asked about the weather during a fire.
 
 The last two payments never arrived.
 
-For the next week, Netvorm existed in overlapping states. Customers still had contracts. Staff still had keys. The shared server still answered. The grant programme still expected reports. The bank controlled some payments. The director could authorize work but not create money. Nobody could tell me whether fixing a fault preserved the estate’s value or performed unpaid work for a company that had already ended.
+The shared server stayed online while the administrator decided what could be sold. Nobody staffed support. I kept coming back because each failure arrived with a person on the telephone, and because shutting down the server would take their sites with it.
 
-The shared system remained online because switching it off would have destroyed the customers’ sites and most of what anyone might still sell. Nobody staffed support. Nobody planned releases. I helped keep the server running because I knew it and because each failure arrived with a person on the telephone.
-
-Raster simplified one part of the problem. Its licence did not change when the company failed. The source repository existed outside the office systems because I had insisted on public access. We could install it elsewhere.
-
-The commercial modules were different. The customers had paid to use them, but payment had not made the code ours. Their licences belonged to contracts now caught inside the bankruptcy.
+Raster's source was public. I had insisted on that when I joined Netvorm, and the government programme had paid for its development on that basis. We could install it elsewhere. The commercial modules would need permission from the bankruptcy administrator, or replacements.
 
 At first there was no *we*.
 
@@ -2965,7 +2736,7 @@ I explained this to Koen at the old Thursday table. He was opening a packet of b
 
 “And the exact part?”
 
-“Money, permission, support, contracts, the bankruptcy administrator and the fact that none of us knows how long the old server remains available.”
+“We need permission to move the closed parts. Then we have to replace them. And I don’t know how long they’ll leave the old server running.”
 
 “Good. I was worried there might be a difficult bit.”
 
@@ -2975,7 +2746,7 @@ He said yes, then spent the next hour discovering questions he had skipped. What
 
 Sander took six days.
 
-He had worked on parts of the old system and could hold several architectural possibilities in his head long after everyone else had misplaced the original problem. Travel required planning, and some buildings treated his body as an afterthought. None of that explained why I wanted him in the company, though it affected what joining would cost him.
+He had worked on the old system. When I described a change, he usually found the part I had forgotten would also have to change. He asked me to come to his house; travelling to mine required two buses.
 
 I visited him at home with papers I had printed too early.
 
@@ -3023,7 +2794,15 @@ He joined on the condition that we stop referring to conversations as contracts 
 
 We used Pieter Vos Software because it already existed and changing it would have cost time we did not have. The name on the invoices was mine. The work behind it was not.
 
-Customers followed unevenly. Some stayed with the estate because their sites still worked. Some left for larger suppliers. A few technical contacts called me directly because I had trained them and knew which parts could be moved. Every decision required permission from people who had become difficult to locate.
+Customers followed unevenly. Some stayed with the estate while their sites still worked; others chose larger suppliers. Bram obtained permission to move the old modules for the first customer while we built their replacements.
+
+We put the new server in my living room before taking it to the hosting company. Koen sat on the floor with the import scripts running. The first attempt lost images. The second lost users who belonged to more than one site. Sander changed the editor to accept the old records so we could move them before fixing everything in them.
+
+“Again,” Koen said.
+
+I started the import. Nobody spoke until the last site appeared. Bram opened it, changed a word and published. Then he changed it back.
+
+At six on Monday morning, the customer's weekly bulletin appeared on schedule. Their technical manager called at nine to say nobody had noticed the move. We passed the telephone around so he could tell the others.
 
 The first invoice went out under my name and included work by all four of us.
 
@@ -3077,7 +2856,7 @@ Koen lowered them.
 
 “They agreed we worked them,” I said.
 
-Niels placed the statement on my keyboard. “They did not agree to transfer money for them. Keep the categories separate until the bank confuses them.”
+Niels placed the statement on my keyboard. “They still deducted them.”
 
 Koen looked at the deduction. “No ticket, no service.”
 
@@ -3139,25 +2918,15 @@ Bram handed her a plate. She accepted it and sat because refusing food would not
 
 After lunch, Sander opened his folder.
 
-The current editor treated a document as one thing with one current state. People changed it, previewed it and published it. Sander wanted every editor to work in a separate workspace. Unfinished changes would remain isolated until someone merged them into the public site. Two people could alter different parts at once. Conflicts would become visible instead of being settled by whoever saved last.
-
-He had built a demonstration.
-
-On the screen, he created two versions of the same site. In one, he changed the home-page title. In the other, he replaced an image. The system combined them. When he changed the title differently in both versions, it stopped and asked which should survive.
+He had built an editor in which two people could change the same site without overwriting each other's unfinished work. On the screen, he changed a title in one workspace and an image in another. The system combined them. When he changed the title differently in both, it stopped and asked which to keep.
 
 Koen leaned over his shoulder. “That would have saved the museum campaign.”
 
-“It would have saved six things,” Sander said. “And it is not only campaigns. Preview is already a private branch. Approval is a merge that we currently pretend is a button. Rollback is selecting an older state. We keep implementing pieces of this because the core insists there can be only one present.”
+“It would have saved six things,” Sander said. He brought up the next screen. “And you can show the customer next week's campaign without changing what is online now.”
 
-Bram carried plates to the kitchen. “The customer who asked for delegation thinks preview is the small window beside the editor. You are proposing to teach him source control.”
+I asked what happened to a link when its destination existed in both workspaces. He showed me. Then I asked what happened when someone changed the template underneath them. He had an answer for that too, though demonstrating it took longer.
 
-“I am proposing that the system stop hiding what his organization already does.”
-
-Niels asked how much more storage it required.
-
-Sander answered, then continued through links, history and permissions before I asked. He had thought beyond the demonstration. This was not a feature attached to Raster. It was another premise for Raster.
-
-I asked what a link pointed to when a page existed in three workspaces. What happened when a template changed beneath an old branch. Whether permissions belonged to the item or the workspace. How long history remained. Each answer made the proposal stronger and the core heavier.
+Niels went to wash his plate. I was still asking questions when he returned.
 
 “We should not put this underneath everything,” I said.
 
@@ -3165,33 +2934,27 @@ Sander turned from the screen. “That is different from saying it does not work
 
 “It works.”
 
-“Then explain the boundary you are protecting.”
+“Then why not use it?”
 
-“I want one canonical published state. Workspaces can exist above it for customers who need them.”
+“Not every site needs it. I want one published version underneath. You can build the workspaces above that.”
 
-“That means every workspace feature will have to fight the core. You are not avoiding complexity. You are choosing where I am allowed to put it.”
+“I have built them.”
 
-Koen said, “Can we call the branches alternate dimensions? It may improve the sales material.”
+“I know.”
 
-Nobody laughed.
+“You are asking me to do it again.”
 
-Sander spoke for several minutes without stopping. He moved from campaign work to translation, staging, rollback and concurrent editing, tracing the same concept through each problem. I interrupted twice. The second time he raised one hand and continued until he had reached the end.
+I could see every small change to Raster acquiring questions about which version, which link, which template. Sander reopened the first screen and began showing me how much of that he had already dealt with. I interrupted twice. The second time he raised a hand and kept talking.
 
-I could see the system he described. I could also see every small future change acquiring questions about identity, conflict and merge whether the customer needed them or not.
+“The core stays single-state,” I said when he finished. “We can keep the prototype and make an optional layer.”
 
-“The core stays single-state,” I said. “We can keep the prototype and build an optional layer.”
-
-Sander looked at the screen rather than at me.
+Sander looked at the screen.
 
 “You decided before I finished.”
 
 “No.”
 
-“You had objections before I finished.”
-
-“That is not the same.”
-
-“It is from this side of the table.”
+He began gathering the printouts.
 
 He closed the demonstration. One sheet slipped from the folder. Renske picked it up and handed it to him. He thanked her, packed more slowly than usual and left before Bram could manufacture another task for him.
 
@@ -3211,17 +2974,7 @@ She looked toward the door Sander had closed. “I did not come here to referee 
 
 “No. You forgot I had come at all.”
 
-We walked because the afternoon had not left room for the plan we had made. She was quiet for several streets.
-
-“He thought you had decided before he showed it,” she said.
-
-“I had not.”
-
-“I know.”
-
-“Then why say it?”
-
-“Because that is what happened to him in the room. I don’t know what happened in your head.” She stepped around a bicycle chained across the pavement. “Also, I am still angry about today, so perhaps ask someone else what it means.”
+We walked because it was too late for the plan we had made. At the corner Renske turned toward the shops. She needed bread and washing powder. I carried the bag back to her apartment and stayed for tea.
 
 The next morning I went to Sander’s house.
 
@@ -3229,17 +2982,15 @@ He left me in the hallway while he finished a telephone call. When he returned, 
 
 “I do not want branches in the core,” I said. “I also do not want you to stop bringing me things.”
 
-“Those are not independent decisions.”
+“You could have let me finish showing it.”
 
-“I know.”
+“I thought you had.”
 
-“Do you?”
-
-“Not in the way you mean.”
+“No.”
 
 He let me in.
 
-We spent the morning on delegation. The branch prototype remained on his machine. We extracted a small history mechanism from it, argued about names and did not settle what authority over Raster should mean inside a company we all owned.
+We spent the morning on delegation. He showed me how the history worked, then let me use the demonstration while he made coffee. By lunch we had extracted a part we could use in the current editor. The rest remained on his machine.
 
 The following evening I found Renske’s book beneath two manuals and a customer folder. I cycled it to her office.
 
@@ -3271,7 +3022,7 @@ I asked who had made the promises.
 
 She told me. I got one name wrong. She corrected me and continued.
 
-When her half hour ended, three people were waiting in the corridor. Renske returned to the meeting. Nobody asked me to join it.
+When her half hour ended, three people were waiting in the corridor. Renske went back inside with the uneaten half of her sandwich.
 
 # Heating works when the building believes in winter
 
@@ -3317,44 +3068,6 @@ Ivo invited us to lunch downstairs with the hosting company.
 
 Lunch became the place where the two businesses overlapped without merging. They discussed failed disks, unusual traffic, power and the price of connectivity. We discussed editors, browsers and customers who wanted their organizational chart reproduced as navigation. Sometimes the same client existed in both stories and sounded like two different companies.
 
-One afternoon, a delivery arrived containing twelve rack servers for a hosting customer none of us had heard of. The boxes filled the loading area. The customer’s logo showed a globe surrounded by arrows.
-
-“What do they do?” I asked.
-
-“Internet infrastructure,” Ivo said.
-
-“That is not an activity.”
-
-“It is what they put on the order.”
-
-“Do they have users?”
-
-“They have twelve servers.”
-
-He would not tell me more. Customer privacy did not disappear because we ate soup together.
-
-The machines were installed over two days. Their fans joined the sound behind the secure doors. For several weeks, almost no traffic crossed their ports.
-
-When I asked Ivo about it, he said new services sometimes took time to launch.
-
-“They are paying,” he added. “That is currently their most important protocol.”
-
-The old bank changed our status in ways the room itself did not justify. Customers heard *secure hosting in the former central-bank building* and imagined infrastructure larger than five owners in an awkward room. A prospective client visited, became lost twice, then relaxed when they saw the access control and server rooms.
-
-Bram noticed.
-
-“At the last meeting they asked three times where the sites actually run,” he said. “Not which software. Where. They looked through that window every time they asked.”
-
-“We do not own the building.”
-
-“I am not writing that we own a bank.”
-
-“The servers belong to Ivo’s company.”
-
-“Yes. Put that in as well. Independent hosting, physical systems here, application with us. It is a better answer than pretending location does not matter because we can draw the layers.”
-
-He added one paragraph. It brought us a meeting.
-
 The office also made disagreement less domestic. Sander could leave after an argument without having to pass through my kitchen. Bram could speak to me privately in the corridor. Niels could close the filing cabinet and go home while invoices remained unpaid inside it.
 
 The first customer meeting showed what the doors changed.
@@ -3363,11 +3076,11 @@ At home, visitors had sat on my sofa with laundry visible through the bedroom do
 
 The customer wanted reassurance that five owners without employees could support a national organization.
 
-They asked about escalation, continuity, key-person risk and whether requests were recorded. Bram answered with examples. Koen showed the issue tracker. Niels explained the maintenance agreements. Sander described how Raster and the customer data could be rebuilt independently of the commercial modules we were replacing.
+They asked who answered faults at night and what would happen if one of us left. Bram answered with examples. Koen showed the issue tracker. Niels explained the maintenance agreements. Sander described how they could recover their site from the backups.
 
-I began explaining why no single private component controlled the core, then noticed the customer’s director looking toward the server-room window.
+The customer’s director asked who owned the machines behind the window.
 
-“Our systems run here,” Bram said. “The hosting company is independent from us. They handle physical infrastructure and connectivity. We handle the application and its data. If either company stops, the other does not take the whole service with it.”
+“The hosting company,” Bram said. “They are independent from us. They handle physical infrastructure and connectivity. We handle the application and its data. If either company stops, the other does not take the whole service with it.”
 
 The customer signed a maintenance agreement large enough to cover the rent for a year.
 
@@ -3397,9 +3110,7 @@ Ivo had arranged three monitors in the operations room. One displayed alerts, on
 
 We had spent months preparing for Y2K.
 
-Dates had been stored with two-digit years because memory was once expensive and the twentieth century had seemed permanent. Systems might interpret 00 as 1900, sort records incorrectly, reject certificates or schedule work a hundred years early. Some risks were obvious. Others hid in devices whose manufacturers no longer existed.
-
-Raster stored four-digit years. Customers imported older dates. Servers ran operating systems we did not control. Routers, billing software, certificates and backup schedules carried time in ways we had not needed to inspect before.
+Raster stored four-digit years, but customers imported older dates and the servers ran software we had not written. We had spent evenings setting clocks forward, publishing test pages and trying to recover backups. One old machine rejected the year 2000 and accepted 1900 without complaint.
 
 Hosting customers had sent contact details. People brought food, sleeping bags and champagne. Koen printed a checklist titled **KNOWN END OF WORLD CONDITIONS**. Niels printed a second checklist without jokes and placed it underneath.
 
@@ -3429,7 +3140,7 @@ Renske kissed me before I chose whether to watch the monitoring screen or her. P
 
 For the next hour we called customers.
 
-The municipal site displayed the correct date. The broadcaster published its first 2000 story. The public terminals printed receipts. One old server believed Saturday was Monday but continued serving pages. A customer’s accounting export failed because of a field nobody had included in the test data. Bram helped them describe it without accusing the new century.
+The municipal site displayed the correct date. The broadcaster published its first 2000 story. One old server believed Saturday was Monday but continued serving pages. A customer’s accounting export failed because of a field nobody had included in the test data. Bram helped them describe it without accusing the new century.
 
 At half past one, the work slowed.
 
@@ -3459,17 +3170,9 @@ She kissed me again, then cycled toward the fireworks.
 
 At four, people slept in chairs and beneath desks. Ivo and I walked past the racks checking lights that told us little we had not already seen on the monitors.
 
-The twelve servers with the globe logo remained powered and nearly unused.
-
-“Still paying?” I asked.
-
-“For now.”
-
 An alert sounded in the operations room. We went back to see which old machine had remembered a different century.
 
 # The Saturday blast — 13 May 2000
-
-*Former bank building, Enschede — communications after the fireworks disaster.*
 
 The first explosion sounded like the university’s high-pressure laboratory had failed again.
 
@@ -3502,7 +3205,9 @@ A private message appeared from someone I knew who lived near Roombeek.
 
 He could still reach IRC through a surviving connection but could not reach his parents. He gave me their number.
 
-His mother answered after several attempts. I told her he was alive, not injured and unable to leave by the road he knew. She asked to speak to him. I explained that I was typing to him from an office across the city.
+The first calls did not connect. I checked the number against the screen and tried again. This time I heard it ring.
+
+His mother answered. I told her he was alive, not injured and unable to leave by the road he knew. She asked to speak to him. I explained that I was typing to him from an office across the city.
 
 “Tell him to come home,” she said.
 
@@ -3510,7 +3215,7 @@ His mother answered after several attempts. I told her he was alive, not injured
 
 Official radio advised nearby residents to close windows and doors. I passed that on. Other messages named streets, relatives and people nobody in our room knew. Rumours arrived faster than corrections.
 
-Television began showing the district from above. Houses burned beyond anything the channel could make smaller.
+Television began showing the burning houses from above.
 
 Near midnight, Jeroen joined IRC from his parents’ house.
 
@@ -3579,33 +3284,15 @@ Niels did not write yet. “How much remains outside?”
 
 “Sixteen thousand.”
 
-Bram rubbed one thumb along the edge of the table. “You have been clear about the reserve from the start. I want to say that before this becomes something else.”
+Bram rubbed one thumb along the edge of the table.
 
-“It is my money.”
+“And next month?” he asked.
 
-“Yes. We know.”
+“I don't know. I want something left if this fails.”
 
-“Then what is the question?”
+Koen nodded. “I would too.”
 
-He took longer than usual to answer. “I’m trying to decide whether I have one question or three. Why keep sixteen. What happens when that is gone. And whether we are all using the word *risk* for the same thing.”
-
-“I want money that does not disappear whenever a customer pays late. If this fails, I want to be able to live.”
-
-Koen nodded. “Yes. Obviously. I would keep it too.” He looked at the board. “I would also be annoyed at you for having it. Both seem available.”
-
-Sander looked at the board. “If the company stops, you have sixteen thousand and a claim on the company for sixteen more.”
-
-“If the company stops, the claim may be worthless.”
-
-“You still have the first part.”
-
-“Yes.”
-
-Niels finally wrote the loan beneath the reserve. “Then we show both. No owner loan inside the operating balance. Otherwise we will begin pretending money exists because Pieter can choose to move it.”
-
-“I am moving it.”
-
-“Today.”
+Niels wrote the loan beneath the reserve and checked that the figures still added up.
 
 We agreed on payments. Hosting and rent first. Sander’s transport. Enough for Bram’s mortgage account. Koen’s rent after he stopped objecting. Niels received less than he had earned but more than zero. I received nothing and transferred ten thousand as a documented loan.
 
@@ -3635,210 +3322,53 @@ That evening Renske came to my apartment after a day in which one of her project
 
 I told her about the board anyway.
 
-Halfway through, she held up one hand. “Are you asking me what they meant?”
+Halfway through, she held up one hand.
 
-“I’m telling you what happened.”
+“Not tonight, Pieter.”
 
-“You keep looking as if there is a correct answer behind my face.”
-
-“There might be.”
-
-“There isn’t tonight.” She took off her shoes and sat with her feet beneath her. “They can be grateful, angry, frightened and unfair at the same time. So can you.”
-
-“That does not help decide what to do.”
-
-“You already decided what to do. You transferred the money.”
+She took off her shoes and went to shower. I could hear her moving bottles around behind the curtain. I had forgotten to buy anything for dinner and went out for food before the takeaway closed.
 
 The company had enough cash for the week. On Monday, another invoice became late.
 
 Niels erased the date beside it and wrote a new one underneath.
 
-# Companies with maps in their logos
-
-The bubble first appeared to me as a room full of fans.
-
-Ivo opened the secure door and let me carry one end of a server toward an empty rack. The machine belonged to a new customer whose press release described a European platform for distributed commerce. It weighed twelve kilograms and contained nothing that explained the sentence.
-
-“Third one this week,” Ivo said.
-
-“For them?”
-
-“For companies with maps in their logos.”
-
-The hosting business had grown. New racks filled rooms that had once been storage. Customers asked for redundant power, multiple upstream providers and service guarantees written by lawyers. Some needed all of it. Others needed to tell investors they had it.
-
-Some customers filled their machines with modest, visible use and paid on time.
-Others installed racks before the users arrived, then used those racks as evidence
-that the users were coming. A third kind sold services mainly to companies doing
-the same thing. Money moved through the circle while people remained expected
-later.
-
-I asked Ivo for traffic graphs.
-
-“No.”
-
-“I do not need customer names.”
-
-“You already know some.”
-
-“Aggregated traffic.”
-
-“No.”
-
-“Why?”
-
-“Because they pay us to run machines, not to provide you with a theory.”
-
-We were eating chips in the loading area. Ivo did not sound offended. He sounded as though I had asked for a key.
-
-“I can see which racks are quiet.”
-
-“You can see boxes. Some are pre-launch. Some process data locally. Some are backups. Some encrypt traffic. A machine can matter without filling a graph.”
-
-“I know.”
-
-“Then know the rest. If you say *quiet racks* outside this room, someone will
-attach names I did not give you. Some of those machines are backups, some are
-waiting for customers, some belong to people with lawyers. I still have to
-answer the phone on Monday.”
-
-One of his partners offered me a chip.
-
-I continued watching the things ordinary work made visible. Deliveries arrived.
-Racks filled. Upstream links expanded. Customer invoices became lunch topics only
-when non-payment affected the host. I did not receive names or private figures.
-Real Internet use was growing rapidly. The market's fiction had attached itself
-to something real.
-
-The mismatch was in scale and timing. Companies bought capacity for users they did not yet have, then used the capacity as proof that those users would come. Each purchase made the next purchase easier to justify.
-
-At dinner, I explained this to Renske for too long.
-
-We were in her apartment. She had cooked. I had arrived with notes and placed them beside the plates without noticing that I had turned dinner into a meeting.
-
-“There is a loop,” I said. “Not everywhere. Some companies have real demand. But some of the growth is companies buying from one another because the purchases justify the valuations that fund the purchases.”
-
-She ate while I drew arrows between hosting, bandwidth, equipment and investment.
-
-“What happens when one stops?”
-
-“The next company cannot show the expected growth. Funding slows. It stops buying. The demand behind another forecast disappears.”
-
-“When?”
-
-“I do not know.”
-
-“Which company starts it?”
-
-“I do not know.”
-
-“How much of the market is the loop?”
-
-“I do not know.”
-
-She pushed the notes away from her plate. “You have discovered that some companies spend money they have not earned.”
-
-“It is more structured than that.”
-
-“I believe you. What are you going to do?”
-
-I had opened a brokerage account several weeks earlier.
-
-Selling shares I did not own could lose more money than I had. The bank also sold put warrants: a fixed stake that could rise sharply if a basket of telecommunications companies fell far enough before a deadline, and expire worthless if it did not.
-
-The bounded loss attracted me. So did the leverage. The trap was that I had to be right about direction, scale and time, while the bank controlled the price at which I could leave. A correct theory could still become a total loss.
-
-Renske had stopped eating.
-
-“You opened the account already?”
-
-“Yes.”
-
-“Why did you not tell me?”
-
-“I have not bought anything.”
-
-“That is not what I asked.”
-
-“I was trying to understand it first.”
-
-“We have spent three months talking about taking a holiday, perhaps finding a larger place, whether your company can keep paying you. Was the account part of any of those conversations?”
-
-“No.”
-
-“How much are you thinking of risking?”
-
-“I have not decided.”
-
-“That means you have decided it is possible.”
-
-“The reserve is mine.”
-
-“I know whose name is on it.” She stood and carried her plate to the kitchen. “You always say that as if ownership answers every question.”
-
-“It answers whether I need permission.”
-
-“I did not ask for permission over your money.” She turned at the counter. “I am asking whether you intend to build a life with me while making the large decisions somewhere else.”
-
-The sentence was not precise. Neither of us made it more precise.
-
-I said the loss would be bounded. She asked what would change if the entire reserve vanished. I said I would still work and pay my share of anything we agreed to. She asked why I called the reserve protection if losing it changed nothing.
-
-The food went cold.
-
-“I need to go home,” I said eventually.
-
-“You are home every time you are working. That is part of the problem.”
-
-I left without my notes. She brought them to the office two days later because she needed her table back.
-
-I told the other owners what I was considering.
-
-The conversation did not divide itself cleanly. Koen called it gambling, then wanted to know the product code. Niels asked for the maximum loss, expiry, issuer and whether I had accounted for the spread. Sander argued that seeing unused capacity did not mean the market had failed to price it. Bram asked whether I had considered how it would feel when a customer cancelled work and the position rose.
-
-I said the failures would happen whether I bought the warrant or not.
-
-“That is not the whole question,” Bram said, then abandoned the sentence when a customer called.
-
-Ivo refused to discuss it.
-
-“I have not given you customer data,” he said. “Do not tell anybody I did.”
-
-“You did not.”
-
-“Good. Then we do not need the conversation in which you persuade me.”
-
-Machines continued arriving. Some stayed quiet. Announcements grew larger. Payments grew later. The market fell, recovered and rose again.
-
-I began to believe I was early.
-
 # The first service provided by finance is regret
 
-I placed the order by telephone because the bank’s website did not support the warrant.
+Ivo asked me to help carry a server. Its box had a globe on it, surrounded by arrows, and the machine inside was heavier than the one we had moved the previous week.
 
-The employee asked for the product code. I read it from the prospectus. The warrant followed a basket of European telecommunications and network-equipment shares. If they did not fall far enough before the autumn of 2002, it would end with no value.
+“Same customer?” I asked.
 
-The employee asked how many.
+“No. Another one.”
 
-I looked at the amount I had written.
+The hosting company was filling rooms that had been empty when we moved in. Some customers needed every machine they bought. Their administrators called before changes and apologised after mistakes. Others ordered another rack before paying for the first.
 
-Eighteen thousand guilders would buy the position I had calculated. It was more than half the reserve and less than the company had owed its owners during the worst month. The comparison had no financial relevance and complete emotional relevance.
+I began reading the announcements. A company bought network capacity from another company, which counted the order toward its growth. The buyer raised money against the service it would eventually sell and ordered more. Several of the customers appeared in one another's announcements. I printed them and put the dates beside the sums.
 
-I ordered fewer.
+There were people at the far end of some of those purchases. Our own customers needed their websites because people visited them. But I could not make the promised users arrive quickly enough to pay for all the new equipment.
 
-The total became fifteen thousand, four hundred and sixty guilders including costs.
+I asked Ivo whether the traffic matched the announcements.
 
-The employee read the risk statement. I could lose the entire investment. The bank did not promise that I could sell whenever I wanted.
+“I don't give out customer figures.”
 
-“I understand,” I said.
+“Not even without names?”
 
-I understood each sentence and had never lived inside their consequences.
+He looked at the printouts in my hand.
 
-He placed the order.
+“You have the names.”
 
-For several minutes, nothing changed. Then the position appeared in my account as a line of numbers. Its value was immediately lower than what I had paid because the bank sold at one price and bought back at another.
+I put them away. He was right about what I was asking for. It did not stop me reading the public accounts.
 
-I had lost hundreds of guilders without the market moving.
+The bank sold a warrant that would gain value if a basket of telecommunications and network-equipment shares fell far enough. I could lose what I paid for it, but would owe nothing beyond that. It expired in autumn 2002. The companies could fail later and I would still lose the entire stake.
+
+Koen called it gambling, then asked for the product code. Sander thought the market might have noticed the unused capacity before I had. Niels wanted to read the prospectus. He returned it with the buying and selling prices circled: they were different, and the bank decided how different.
+
+Renske and I talked about it at her table. I drew the companies and their purchases on the back of an envelope while she ate. She asked when the fall would come. I did not know. She asked how much I intended to risk. I had not decided that either.
+
+The following morning, in November 2000, I telephoned the bank.
+
+The employee read back the product code and asked how many. I gave him a number smaller than the one on my envelope. With costs, it came to fifteen thousand, four hundred and sixty guilders. Almost everything left in the architecture reserve.
+
+He read the risk statement. I said I understood. The position appeared in my account, already worth less than I had paid because of the difference Niels had circled.
 
 Koen watched over my shoulder.
 
@@ -3854,8 +3384,6 @@ Koen watched over my shoulder.
 
 That evening I told Renske the amount.
 
-She was at my apartment, standing beside the table we had once been able to see only after the company moved out.
-
 “You bought it today?”
 
 “Yes.”
@@ -3866,267 +3394,149 @@ She was at my apartment, standing beside the table we had once been able to see 
 
 “With yourself.”
 
-“I told you what I was considering.”
-
-“You told me the mechanism. You did not tell me you were going to risk fifteen thousand guilders this morning.”
-
-“I did not know the final amount until I called.”
-
-“You chose it while someone waited on the telephone.”
-
-“Yes.”
-
-She sat down and pressed both hands against her eyes.
-
-I began explaining why the loss was limited. She lowered her hands.
+I began explaining why the loss was limited. She sat down and pressed both hands against her eyes.
 
 “Please stop explaining the maximum. I know what all of it means.”
 
 “What do you want me to say?”
 
-“I do not know yet. I expected to be part of the part before the decision.”
+“I don't know yet. I expected to be part of the part before the decision.”
 
 “It is not joint money.”
 
-“I know.” Her voice became quieter, not calmer. “That is why I cannot tell you not to do it. It is also why you can keep making decisions that change what we can plan and then say nothing changed because the account is yours.”
+“I know.”
 
-“The holiday did not depend on the reserve.”
+She lowered her hands. I could hear the refrigerator running in the next room. We had talked about a larger apartment, about taking a holiday, about how long the company could go on paying us irregularly. I had not put the warrant into any of those calculations.
 
-“The holiday is not the argument.”
+“The holiday didn't depend on it,” I said.
 
-“Then say the argument.”
-
-“I have been trying.”
+“Pieter.”
 
 She left before midnight. She did not take the book she had brought.
 
-For the first weeks, the basket rose, fell, and recovered enough to make every reaction look premature.
+For the first week, the basket rose. A merger was announced. An equipment supplier exceeded expectations. The warrant lost a quarter of its value.
 
-A merger, an equipment supplier's results and another forecast of limitless network demand each contained enough truth to weaken my position. I checked once a day, then several times. This produced more information and no additional control.
+I checked once a day, then several times. I could be losing money while someone asked me about a broken image. I would answer, turn back to the account and find that nothing had changed. Or it had changed in the time it took to answer.
 
-Niels asked whether the position had rules.
+Niels asked what would make me sell.
 
-“What do you mean?”
+I wrote down a rule: if the warrant doubled, I would recover the original stake. If the companies acquired enough paying users, I would admit I was wrong. This second rule required figures I could not get from Ivo and did not quite trust in the accounts.
 
-“At what loss do you sell. At what gain. What fact proves the idea wrong. You have rules for customer deployments.”
+In February, we lost two customers after their investors withdrew. Another delayed a major project. The company needed money again.
 
-“I am working them out.”
+I could have sold the position for about eleven thousand guilders. I deferred my own payment, called customers and helped Bram win a maintenance contract. I did not sell.
 
-“You placed the order.”
-
-“The timing mattered.”
-
-“It usually does after an order.”
-
-I wrote rules for what would prove the idea wrong, when I would sell, and when to recover the stake. In January, the basket fell sharply and the warrant rose above its purchase price. I sold nothing. Then the basket recovered and the warrant fell again.
-
-Renske asked what it was worth while we waited for a train. We had seen each other less since the argument and had agreed not to let every meeting become about the position. This lasted until the train was delayed.
-
-“About twelve thousand,” I said.
-
-“How much did you put in?”
-
-“Fifteen.”
-
-“So three is gone.”
-
-“On paper.”
-
-She looked at the ticket in her hand. “Paper bought these.”
-
-I began explaining intrinsic value, time value and the fact that the position could recover. She looked down the platform until I stopped.
-
-“What is losing it doing to you?” she asked.
-
-“Every new fact feels personal.”
-
-The train arrived before she answered.
-
-In February, the company needed money again. A customer delayed a major project. Two smaller clients disappeared after their investors withdrew. Niels presented the figures without mentioning the warrant.
-
-I could have sold it for eleven thousand and loaned the money to the company. The position might later become worthless. The company’s need was immediate.
-
-I did not sell.
-
-I deferred my own payment, called customers and helped Bram win a small maintenance contract. The company survived the month.
-
-Nobody accused me during the meeting. Three days later Sander came in late, put his wet coat over a chair and asked what the warrant was worth.
+Three days later Sander came in late, put his wet coat over a chair and asked what it was worth.
 
 “Eleven or twelve.”
 
-He stared at the screen behind me. “We are losing clients. You have a thing that becomes more valuable if more of them fail. I know you did not cause that. I still have to sit in the same room with it.”
+He stared at the screen behind me.
 
-“I bought it because I thought the failures were coming.”
+“Could you at least close that while we're working?”
 
-“I know why you bought it.”
-
-He opened his own computer and did not continue.
-
-By spring, the basket fell again and the warrant doubled. According to the rules I had written, I should have recovered the stake. I waited three days. On the fourth, the bank widened the spread. I could no longer sell for anything close to the displayed value. Then the basket recovered part of the fall.
-
-I sold enough to recover twelve thousand, not fifteen, and began calling the rest safer.
-
-In the office, the same decline arrived as cancelled work, reduced hosting and customers asking us to cut everything except the confidence in their announcements.
-
-One of them asked Bram to postpone our invoice until after a funding round scheduled for a date they would not name.
-
-He put the request beside my account statement and went to make coffee.
+I closed the account window. When he turned to his own machine, I wanted to open it again.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 
-We had sent the invoice twice and called until the number was disconnected. The customer's website still ran on one of Ivo's servers, announcing a partnership, expansion into Germany and employment opportunities.
+We had sent the invoice twice and called until the number was disconnected. The customer's website still announced expansion into Germany. Ivo switched off its server after three months of unpaid hosting. By afternoon the domain showed an advertisement from the registrar.
 
-After the hosting bill reached three months, Ivo powered down the server. For several hours the address returned an error. Then the domain showed an advertisement from the registrar.
+A useful service lost funding because its investor had lost money somewhere else. Two customers merged and kept the worse website because that contract was harder to end. We repaired other suppliers' work and took jobs too small for the agencies that still had receptionists. There was work. It was seldom the work in our proposals.
 
-This happened again with variations.
+The warrant doubled. I waited three days instead of selling, because the decline looked faster than before. Then the bank widened the difference between its prices and the basket recovered part of the fall. I sold enough to recover twelve thousand, not fifteen.
 
-One client reduced a complete site to a single page saying its launch had been postponed. Another offered shares instead of payment. A third stopped paying while issuing press releases. Two companies merged and kept the worse website because that contract was harder to end.
+In March, the remaining position was worth sixty-eight thousand guilders. I sold another part and loaned the company twenty thousand. We paid old balances and started a project whose first instalment had not arrived.
 
-The Web continued. Email, search, forums and small business sites did not
-disappear with valuations. Traffic in the bank building rose while machines that
-had once appeared to prove limitless demand were removed.
+Koen signed the agreement.
 
-Our company survived by becoming less impressive in proposals and more useful in practice. We maintained old sites, repaired other suppliers’ work and accepted jobs too small for agencies that still had receptionists. Bram stopped saying *strategic platform*. Sander built what customers would pay for and kept the rest in notes. Koen did more support because broken things produced invoices more reliably than visions. Niels learned which customers would pay late before their project managers admitted it.
+“Congratulations. You are now our bank.”
 
-The warrant rose.
-
-In March, the remaining position was worth sixty-eight thousand guilders.
-
-I sold another part and moved the proceeds to savings. Then I loaned the company twenty thousand.
-
-The loan allowed us to pay old balances and begin a project before its first instalment arrived. It also made the amount the company owed me larger.
-
-Koen signed the agreement and said, “Congratulations. You are now our bank.”
-
-Niels checked the interest clause. “A bank would charge more.”
+“A bank would charge more,” Niels said.
 
 “That is why he is a bad bank.”
 
-Bram did not laugh. He came to my desk later, began one sentence twice and abandoned both versions.
+Bram came to my desk after Niels took the agreement away.
 
-“What?” I asked.
-
-“Look, I tried this in the car and it sounded better.” He sat on the edge of the other desk. “Nobody is saying you should have emptied the account into the company. At least, I am not. And I do not think anyone thinks the money belongs to us.”
-
-“I know.”
-
-“Yes, but every time somebody says this is uncomfortable, you answer one of those accusations. Then we have to say we did not make it, and you win a conversation nobody was having.”
-
-“What conversation are we having?”
-
-“I do not know yet.” He stood again. “I think that is why it keeps coming back.”
-
-By summer, daily movements in the position exceeded our monthly office costs. A bad day for telecommunications could add more than five people earned through work. A recovery could remove it before lunch.
-
-I began selling in portions. Every sale reduced the exposure and made the cash harder to imagine as temporary.
-
-Renske and I had postponed a holiday twice. We had also looked at one larger apartment and disagreed about whether looking meant anything. After the first large sale, I told her we could go whenever her work allowed.
-
-“What about the company?” she asked.
-
-“They can manage for two weeks.”
-
-“You never said that before.”
-
-“It was not true before.”
-
-“And now it is true because you have money?”
-
-“Because we have improved support and I am not the only person who understands the core.”
-
-“That sounds like the answer you prepared after hearing my question.”
-
-“It is still true.”
-
-She folded the travel brochure. “Do you remember buying the warrants without me?”
+“We needed that,” he said.
 
 “Yes.”
 
-“I am trying to work out whether this is the same decision continuing to happen.”
+“I wish we hadn't needed it quite so much.”
 
-“It gives us more choices.”
+“The rest isn't money the company earned.”
 
-“It gives you more choices. Some of them include me.”
+“I know.”
 
-“That is not fair.”
+“I'm not putting all of it in.”
 
-“No.” She pushed the brochure toward me. “Neither was finding out afterward.”
+“I'm not asking for more.”
 
-We did take the holiday later that summer. I brought no computer and called the office every day. On the fourth day, Renske took the telephone from me while Bram was speaking and told him to call back only if the building was on fire.
+“Then what are you asking?”
 
-Bram said something I could not hear.
+He pulled up a chair, then remained standing beside it.
 
-She laughed, returned the telephone and went swimming without waiting for me.
+“I had something I wanted to say. That wasn't it.”
 
-The company’s changed exposure became explicit during a proposal for a national cultural organization.
+I waited. He looked toward his desk.
 
-The project was large enough to stabilize us for most of a year. It required months of work before the first substantial payment. The customer said procurement rules prevented a larger advance. Bram believed they intended to pay. Niels said intention had no date. Sander wanted the work because it would support parts of the architecture we had postponed.
+“Let me think.”
 
-I said we could take the risk.
+He went back without moving the chair. I pushed it aside to reach the printer.
 
-Niels looked at the forecast. “The company cannot finance three months.”
+I liked being able to do it. Niels made the transfers and the next morning everyone came to work without first asking whether a customer had paid. Sander booked the transport he needed. Bram went to a meeting with a proposal we could begin if it was accepted.
+
+The proposal was for a national cultural organisation. It would give Sander time to build things he had been keeping in notes and bring enough work for most of a year. The customer wanted three months before the first substantial payment.
+
+“We can't carry that,” Niels said.
 
 “I can increase the loan.”
 
-“That changes your answer. It does not change this column.”
+He turned the sheet toward me. Without my money, the balance went below zero in the second month.
 
-“We would have a contract.”
+“They say procurement won't allow an advance,” Bram said.
 
-“We had contracts with companies whose post came back.”
+“Then they can have a smaller first phase.”
 
-“This one is publicly funded.”
+Sander looked up from the proposal. “Which part?”
 
-“So was Netvorm.”
+I pointed to the migration. “Move the existing site. Leave the new editor until they've paid.”
 
-The argument became untidy. Sander wanted the project and resented the condition that made it possible. Bram wanted a break and kept talking through it. Koen suggested accepting only if the customer paid enough in advance to prove its procurement rules could bend.
+“They want the editor for the launch.”
 
-I repeated that I could cover the gap.
+“Then they'll have to pay for it.”
 
-Sander closed his notebook. “That is the problem with every number now. You can put money beside it until it stops frightening you. The rest of us still have to decide whether the company could survive the same choice without you.”
+Bram took the sheet back. He crossed out the dates and asked Sander how much could be finished independently. We spent the rest of the afternoon separating the work. I would have preferred to start all of it.
 
-“I am part of the company.”
+The customer spent two weeks saying an advance was impossible and then accepted. Niels added a forecast without owner loans beside the one we had been using. I helped him check the formulas.
 
-“Yes. You are also the emergency exit.”
+By summer, daily movements in the remaining warrants exceeded our monthly office costs. I sold in portions. Once the bank stopped quoting a price for forty minutes. Recorded music played while the number on the screen changed by more than the price of a car. The delay happened to help me. I did not enjoy it.
 
-Koen stood by the window. “Back then you had more to lose. Fine. But if it all went wrong, you could still run out like the rest of us.” He scratched at an old sticker on the glass. “Now you can lose a lot and not be in the same place afterward. I do not know what to call that.”
+Renske and I finally took the holiday we had postponed twice. I brought no computer and called the office every day. On the fourth day, she took the telephone while Bram was speaking and told him to call back only if the building was on fire.
 
-“That is not my fault.”
+Bram said something I could not hear. She laughed, returned the telephone and went swimming without waiting for me.
 
-“I did not say it was.” He looked back at the table. “I said it is in the room.”
+“What did you say?” I asked him.
 
-We rejected the proposed payment schedule. Bram negotiated a smaller first phase with a real advance. The customer spent two weeks saying this was impossible and then accepted.
+“Go away.”
 
-Afterward, Niels added a column to the forecasts showing company exposure without owner loans.
+I hung up and went down to the water. Renske was farther out than I had expected. She waited when she saw me, floating on her back until I reached her.
 
-“What is that?” I asked.
+“He said there aren't enough of them left to carry you out,” she said.
 
-“What the company can do before you decide to rescue it.”
+“He didn't say that to me.”
 
-“I am not outside the company.”
+“You were meant to be rescuing the others.”
 
-“No. That is why the old sheet remains too.”
+I tried to float beside her. Water went into my ear. She held my wrist until I stopped trying so hard to stay up.
 
-I helped him check the formulas.
+In August I sold the last warrants. The basket might fall further; it did. I kept calculating what the position would have been worth for several weeks after there was no position left.
 
-In August, after another fall, I sold the last warrants. The position had not reached the highest value it would ever show in retrospect.
-
-I closed it because the original claim had become true enough. The infrastructure market was breaking. Customers were gone. Racks were empty. Remaining in the position no longer tested the pattern; it tested how long I could resist wanting the maximum.
-
-After costs, losses and the money already recovered, the total was a little over three hundred thousand guilders.
-
-Not enough to remove every limit. Enough to live for years without salary. Enough that a late invoice no longer reached my rent.
+After costs, losses and the money already recovered, the total was a little over three hundred thousand guilders. Enough to live for years without salary. A late invoice could no longer reach my rent.
 
 I told the company after the ordinary accounts meeting.
 
-Niels finished customer receipts, debts, owner balances and loans before closing the folder.
-
-“How much?” he asked.
-
-I gave them the figure.
-
-Koen whistled, then looked embarrassed by the sound. Sander asked when I had sold the last part. Bram asked what I intended to do with the money. I said I would keep most of it safe, leave the loans in place and continue working.
+Koen whistled, then looked embarrassed by the sound. Sander asked when I had sold. Bram asked what I intended to do. I said I would keep most of it safe, leave the loans in place and continue working.
 
 “For now?” Koen asked.
 
@@ -4136,7 +3546,7 @@ Bram opened a bottle of wine left by a customer. We drank from office mugs becau
 
 Koen raised his mug. “To the first bastard who became rich by predicting that our customers would stop paying.”
 
-Niels said, “Not rich.”
+“Not rich,” Niels said.
 
 “Thank you, Niels.”
 
@@ -4176,11 +3586,7 @@ The same tower from another angle.
 
 A presenter says *small aircraft*. Another says *passenger plane*. A witness has heard an explosion. Someone in a studio is explaining the difficulties of flying near Manhattan.
 
-I change channel again.
-
-The first channel is now showing the impact recorded from a street. The aircraft is visible for less than a second before the picture shakes and people begin running.
-
-On the computer, IRC has already made several events from it.
+I look at IRC.
 
 ```text
 <strobe> accident?
@@ -4197,7 +3603,7 @@ The telephone remains against my ear.
 
 “Yes.”
 
-The television returns to the long shot. Both towers fit inside the frame. Smoke moves east. The presenter is speaking to a man who claims to understand aviation security.
+The television returns to the long shot. Both towers fit inside the frame. Smoke moves east. The presenter is speaking to a man about aviation security.
 
 Something enters from the right.
 
@@ -4229,11 +3635,9 @@ IRC updates faster than I can read it.
 
 “I don’t know.”
 
-The question reaches the room before any answer does.
-
 I change channel. The second aircraft enters the frame again.
 
-On another channel it enters from farther away. On a third, the picture stops before impact and begins again. Presenters repeat what is known, then repeat what was known two minutes earlier because that version has words around it.
+On another channel it enters from farther away. On a third, the picture stops before impact and begins again. Presenters repeat what they said before the second plane.
 
 The company channel fills with customers asking whether websites should go black, whether the Internet will fail, whether American traffic should be blocked, whether we know anything not shown on television.
 
@@ -4483,7 +3887,7 @@ The leader looked at the clerk. “What costs can a conquered trader possibly cl
 
 “With borrowed timber,” said the woman with the cup.
 
-“On rented earth,” the hatless trader added, “beneath banners the gathering may remove.”
+“On rented earth,” the trader in the hat added, “beneath banners the gathering may remove.”
 
 The Rom leader turned to the clerk. “That is ownership.”
 
@@ -4767,111 +4171,41 @@ The article remained on the office door. Above Koen’s handwriting, the photogr
 
 The conference placed me between a bank economist and a man who had founded three Internet companies, two of them after the first had failed.
 
-The programme called the session **SEEING THE NEXT CRASH**.
+The programme called the session **SEEING THE NEXT CRASH**. I had objected to the title. The organiser said it was already on four hundred folders, though the website could be changed if I supplied wording before lunch.
 
-I had objected to the title. The organizer said it had already been printed on four hundred folders and could be changed on the website if I supplied replacement wording before lunch.
+I did. The website kept the original title.
 
-I did.
+“How did you see it?” the moderator asked.
 
-The website kept the original title because the person with access was at lunch.
+I began with the failed payments, the equipment orders and the money I had lost before making any. He waited. People in the front row were writing, but he had turned toward the other panellists.
 
-The room was full enough that people stood against the back wall. They had not come to hear that the market was difficult to predict. They wanted a map, a date or a way to recognize themselves as people who would leave before everyone else.
+“The useful question,” I said, “is who has to pay whom before the future arrives.”
 
-The bank economist began with interest rates.
+He turned back.
 
-The serial founder said the crash had removed weak companies and left the underlying transformation intact. He used the phrase *creative destruction* twice and *blood in the streets* once, though none of his companies had occupied a street.
+“So where should we be looking now?”
 
-The moderator turned to me.
+I named three kinds of business and described what I would want to know about each. I had examined none of them as closely as the companies in the warrant. When someone asked which was most exposed, I said I would not single one out.
 
-“How did you see it?”
+That pleased the room more than saying I did not know. I let the next question arrive.
 
-I began correcting the question.
+Afterward, a regional bank director invited me to lunch. He wanted principles for lending to technology companies. At the same table, a woman from a cultural foundation said her agency charged for every change to the website.
 
-I had not seen the crash. I had seen racks ordered before earlier racks had customers, invoices passing between companies financed by the same expectation, and physical infrastructure whose announced use exceeded the traffic visible to the people hosting it. I had been early, lost money first and closed the position before later events made the story cleaner.
+“What sort of change?” I asked.
 
-The moderator waited for a shorter answer.
+“Dates. A name spelled wrong. We pay for those. Then we pay again when they correct the wrong name.”
 
-People in the front row were writing.
+“You should be able to do that yourselves.”
 
-The conference badge rested against my jacket. It contained my name, the title **FINANCIAL WIZARD**, and the name of the company where everyone else would answer the phone on Monday.
+“We can edit the descriptions. The dates are somewhere else.”
 
-I could continue arguing with the role.
+She drew the events page on the paper tablecloth and put a cross where she wanted to type. I began drawing the editor beside it, then stopped. We had been adding fields to our editor for years. She had already shown me where she expected to find this one.
 
-Or I could use it.
+I wanted to try making the page itself editable. An agency could design it, mark the places a customer could change, and leave the customer looking at the thing they were changing. I knew some of what would go wrong. I was working out the rest while she moved her plate to give me more room.
 
-“The useful question,” I said, “is not whether a company is part of the future. It is who has to pay whom before the future arrives.”
+By coffee, we had arranged a meeting.
 
-Pens moved.
-
-The serial founder leaned toward his microphone. “That is still a financial question.”
-
-“No. It is a dependency question.”
-
-“All businesses have dependencies.”
-
-“Yes. Some call them customers.”
-
-The audience laughed.
-
-I had not intended a joke. I let it remain one.
-
-The conversation became easier after that.
-
-The bank economist wanted measurable risk. The founder wanted the Web separated from the companies that had failed while selling it. The moderator wanted conflict that would fit the session title. The audience wanted rules they could carry away.
-
-I gave each enough to continue.
-
-When the economist described capital markets as information systems, I asked what information a price contained when everyone had borrowed against the same expectation. When the founder said scale proved demand, I asked whether he meant users, contracts or infrastructure ordered for projected users. When the moderator asked for the next bubble, I named three categories and refused to call any of them bubbles.
-
-The room became attentive in the particular way rooms do when they believe someone is withholding a conclusion.
-
-I withheld it.
-
-Afterward, a regional bank director invited me to lunch.
-
-He wanted to know whether his institution should finance technology companies again.
-
-“I do not know your loan book,” I said.
-
-“We are looking for principles.”
-
-“Require customers.”
-
-He smiled as though I had made another joke.
-
-At the same table, a director from a cultural foundation said her organization needed a new website but had been warned not to begin a large technical project during uncertain markets.
-
-“What needs to change on the site?” I asked.
-
-“Everything. Slowly.”
-
-She described exhibition pages, publications, events, multiple editors and an agency that charged for every correction because only the agency could safely make one.
-
-I drew a rectangle on the paper tablecloth and divided it into content, presentation and permission.
-
-The bank director asked whether this was another investment model.
-
-“No.”
-
-The foundation director moved her plate so I could extend the drawing.
-
-By coffee, she had agreed to meet the people who would become Framewerk.
-
-The organizer found me near the cloakroom.
-
-“That was exactly what we hoped for.”
-
-“I contradicted the title.”
-
-“Yes.”
-
-“You wanted a prediction.”
-
-“We wanted people to feel they had heard one.”
-
-He said this without embarrassment.
-
-Outside, Renske waited beside a bicycle whose rear light had been stolen during the session. She had attended the first half, left for a meeting and returned because we were meant to have dinner.
+Outside, Renske waited beside a bicycle whose rear light had been stolen. She had attended the first half of the panel, left for a meeting and returned because we were meant to have dinner.
 
 “You enjoyed that,” she said.
 
@@ -4895,135 +4229,85 @@ She checked the empty bracket where the light had been.
 
 “My name was sufficient.”
 
-At the restaurant, the reservation was under **Vos Software**.
+At the restaurant, the reservation was under **Vos Software**. Renske laughed hard enough that the waiter looked concerned. I did not explain why it was funny.
 
-Renske laughed hard enough that the waiter looked concerned.
+<p class="scene-break">&#42; &#42; &#42;</p>
 
-I did not explain why it was funny.
+Lotte came to the foundation meeting the following week. She worked for the agency managing the new site and had brought a list of things the foundation's staff had tried to change themselves.
 
-The others found it less funny on Monday.
+We stayed after everyone else had left. She crossed items off the list as I showed her a small demonstration I had built over the weekend. Then she tried to move an image and put it inside the date.
 
-Lotte, the foundation’s project lead, arrived first because the foundation meeting
-was meant to start at ten. By then Bram had put the magazine article, three new
-meeting requests and the conference programme on the table. Koen had added the
-restaurant receipt. He had circled the reservation name twice.
+“Can you get it out?” she asked.
 
-“You have become a sales channel,” Niels said.
+I could, though not through the screen I had given her.
 
-“That sounds useful.”
+She added something to the list.
 
-“It is,” Bram said. “That is the problem.”
+For the next month I worked on the demonstration whenever there was time. Sander helped me separate the editable regions from the page layout. Koen put it on a server where Lotte could try it from her office. She telephoned with failures I wanted to fix immediately. Sometimes I was still working when the cleaners arrived.
 
-Sander opened the magazine to the photograph outside Ivo’s server room.
+At our next planning meeting, Bram asked which of the new enquiries belonged to the company.
 
-“They keep asking for you before they know what they need. Then we spend the
-meeting returning them to the work.”
+“All of them can,” I said.
 
-“We won two projects because of it.”
+“That wasn't the question.”
 
-“Yes,” Bram said. “And one of them asked whether the wizard would personally
-review every invoice.”
+He had three meeting requests from people who had seen the panel and a maintenance renewal from a customer we had served since Netvorm. The renewal would pay. None of the meetings had yet produced a price.
 
-Koen leaned back in his chair. “I said yes, but only by moonlight.”
+“I want to build the editor,” I said.
 
-Nobody laughed enough to make it a joke.
+Sander had a pen open over the planning sheet.
 
-The company had never solved the embarrassment of its name. Pieter Vos Software
-had begun as a trading name because a tax form needed one. Then Netvorm failed,
-customers needed invoices, Bram needed a bank account that could receive money,
-Sander needed somewhere to put maintenance agreements, Niels needed numbers that
-belonged to an entity, and Koen needed a door on which to tape things that should
-not be taken seriously. The name had become inaccurate by use.
+“Then which work stops?”
 
-Now it was becoming accurate again in the wrong direction.
+“I could pay for someone to cover it.”
 
-“You want me to stop going to meetings,” I said.
+“My work or yours?”
 
-“No,” Bram said. “I want to know which meetings are ours.”
+I looked at the sheet. His name ran down most of the development column. Mine appeared beside the tasks nobody else could finish without waiting for me.
 
-The sentence entered the room and found more space than any of us had intended.
+“Mine.”
 
-Sander closed the magazine.
+“Who?”
 
-“Raster is work,” he said. “Customers, maintenance, contracts, the ugly pieces
-that keep things alive. What you drew at the conference is something else.”
+I had not asked anyone. I had expected the others to want the new work once I could show it to them.
 
-“It could become ours.”
+Bram picked up the renewal. “They want another three years. I'd like to be able to say yes.”
 
-“Could,” Niels said.
+“You can.”
 
-He had brought the current accounts. He turned them so I could read the cash
-balance, receivables, unpaid owner hours and the loan I had made after the last
-customer disappeared.
+“With you?”
 
-“We can keep surviving your next idea,” he said. “We are good at that. It does
-not mean survival is the purpose.”
+I wanted to say yes to that too. The editor was open on my machine in the next room. I had left an image halfway through a test when Bram called us to the table.
 
-Koen looked at him.
+“Not full-time.”
 
-“That was almost moving.”
+Niels took out a blank sheet. “Then let's work out what that means.”
 
-“I have corrected the invoice version.”
+The arrangement took three meetings, two lawyer letters and an evening in which Koen and I tried to divide a shelf of manuals by whose handwriting appeared in the margins. Pieter Vos Software kept the customers, the maintenance contracts and the Raster work. I retained shares, my loans and a smaller set of obligations we could put dates beside. Sander took over the architecture. I spent several afternoons showing him things he had already worked out, and one showing him a fault I had never properly fixed.
 
-Bram tapped the table twice, the way he did before moving from discussion to
-decision.
+Lotte and I continued meeting about the new platform. She wanted to leave the agency. I could fund development long enough for us to try selling it. Farid, a developer she had worked with, came to the second meeting and stayed after she left to argue about the editor.
 
-“If you want to build the conference thing, build it. But not inside a company
-whose customers think they bought you with their maintenance contract.”
-
-“And not with money that arrives after we are already cornered,” Lotte said.
-
-She did not work there yet. She had come to discuss the new platform and had
-heard enough to become less external than anyone intended.
-
-Bram looked at her.
-
-“That is also true.”
-
-I should have disliked her for entering the sentence so cleanly.
-
-Instead I thought: yes.
-
-The arrangement took three meetings, two lawyer letters and one evening in which
-Koen and I tried to divide a shelf of manuals by whose handwriting appeared in
-the margins. Pieter Vos Software kept the customers, the maintenance contracts,
-the Raster obligations and, for longer than anyone liked, the name. I kept the
-right to build the new platform elsewhere, a list of prospects that had come to me
-rather than to the company, and enough shares in the old company to make clean
-departure impossible.
-
-Niels called that structurally honest.
-
-Koen called it custody.
-
-On my last ordinary Thursday, Bram ordered lunch and forgot to tell anyone why.
-We ate sandwiches at the same table where we had once decided whose rent mattered
-first.
+On my last ordinary Thursday, Bram ordered lunch and forgot to tell anyone why. We ate sandwiches at the same table where we had once decided whose rent mattered first.
 
 “So,” Koen said. “Not Thursday?”
 
 “Not every Thursday.”
 
-“That is a coward’s calendar.”
+“That is a coward's calendar.”
 
 “Yes.”
 
-He nodded as if I had finally produced the correct answer.
-
-After lunch, a customer called about an old permissions fault. Sander answered,
-then handed me the receiver without thinking.
+After lunch, a customer called about an old permissions fault. Sander answered, then handed me the receiver without thinking.
 
 Bram took it from me before I spoke.
 
 “Not his anymore,” he said.
 
-The customer said something I could not hear.
-
-Bram listened.
+The customer said something I could not hear. Bram listened.
 
 “No,” he said. “That is not worse.”
 
-# The shape changed — 2004–2010
+# The shape changed — 2004–2011
 
 Pieter Vos Software still existed.
 
@@ -5051,90 +4335,41 @@ Lotte kept this calculation.
 
 She had managed web projects for an agency that sold every customer a unique process and delivered the same spreadsheet in a different colour. She joined Framewerk because the platform might make the spreadsheet unnecessary. By the end of her first month she had created three better spreadsheets.
 
-Farid built the publishing engine with me. He distrusted interfaces that made
-difficult operations appear easy because users then expected the operations to be
-easy as well. The first theatre secretary who changed her own performance date
-called Lotte afterward to ask whether she had damaged the system.
+Farid built the publishing engine with me. Agencies could mark the parts of a page their customers were allowed to change. Text became editable where it appeared. An image could be replaced without opening a file-transfer program.
 
-Lotte stayed on the telephone while she changed it back and then changed it again.
+The first theatre secretary to use it telephoned Lotte.
 
-Afterward she said, “We have removed the agency and replaced it with reassurance.”
-
-“Reassurance is cheaper.”
-
-“Not at our hourly rate.”
-
-Service work paid the hourly rate. The platform paid irregularly and in smaller amounts.
-
-My money lived in the difference between what the company earned and what it attempted.
-
-When Lotte asked whether we could hire another developer before a museum signed
-its contract, everyone looked at me.
-
-“We can,” I said.
-
-Lotte rubbed the edge of the unsigned contract. “You answered the part with
-money.”
-
-Farid thought we should wait. The work existed. The customer existed. The
-signature did not.
-
-Lotte looked at me. “Will you cover it if they delay?”
+“I changed Saturday.”
 
 “Yes.”
 
-We hired Marije. The museum signed two months late. By then Marije had repaired
-the image system and found the place near the window where the floor did not
-slope. The hire had been correct.
+“Did it work?”
 
-The company depended on my money before anyone had voted to depend on me.
+Lotte opened the page. “It worked.”
+
+“Can you check?”
+
+“I am checking.”
+
+“I mean can you check whether I did it correctly.”
+
+The date was correct. A longer performance title had moved onto a second line. The secretary thought she had damaged the page. Lotte stayed on the telephone while she changed it back and then changed it again.
+
+I heard her say, “Yes, you can do the others.”
+
+The theatre paid for the platform. A museum wanted it for exhibitions. We needed another developer before the museum had signed, and Farid wanted to wait.
+
+Lotte showed me the salary figures. I agreed to cover the delay and we hired Marije. The museum signed two months later. By then she had repaired the image system and found the place near the window where the floor did not slope. Farid brought the next difficult bug to her desk.
 
 Renske and I had moved into an apartment near the railway before Framewerk began. We chose it because she could reach her office without changing trains and I could reach almost anywhere by bicycle. It had two bedrooms, one narrow enough to make the estate agent call it a study, and a balcony overlooking the backs of other buildings.
 
 Our furniture came from four households and matched none of them. Renske kept a wooden table her mother had owned. I brought the shelves from the residence. The sofa belonged to both of us because neither could remember who had paid the larger part.
 
-Renske came home late one evening and found three Framewerk employees eating at her mother’s table. I had said they could use the apartment because the office heating had failed.
+The balcony door rattled in the wind. I had promised to fix the latch the previous winter. It opened if you lifted the handle while turning it. We both did this without thinking by then.
 
-She put her bag down.
+What we called Vitrine began as a Framewerk project for screens in shops. A small metal player would sit behind a counter, collect its instructions when the connection allowed, and keep showing the right thing when the connection disappeared.
 
-“Hello.”
-
-Everyone replied at once.
-
-Lotte looked at the folders spread beside the plates. “We can move.”
-
-“You are already eating.”
-
-“We can eat somewhere else.”
-
-“No.” Renske removed her coat. “I need twenty minutes before I become the person hosting this.”
-
-Farid began stacking the folders.
-
-“Leave them,” she said. “That was not a request to disappear.”
-
-Nobody knew whether to continue eating.
-
-Renske went into the narrow room and closed the door.
-
-Marije whispered, “Did we know she was coming home?”
-
-“Yes,” I said.
-
-Lotte looked at me.
-
-“What?”
-
-“Nothing.”
-
-The landlord brought a portable heater the next morning. It tripped the circuit when Farid boiled the kettle.
-
-What we called Vitrine began as a Framewerk project for screens in shops: not streaming, not television, not quite a website. A small metal player would sit behind a counter, collect its instructions when the connection allowed, and keep showing the right thing when the connection disappeared.
-
-The first Vitrine screen showed a hotel advertisement in which a woman opened
-curtains onto a sea filmed in another country. The second showed the same woman
-seven seconds later. The third was black until Farid climbed onto a chair and
-pressed the input button.
+The first shop had three screens above a row of travel cases. Two showed a woman opening hotel curtains onto a sea filmed in another country. The third was black until Farid climbed onto a chair and pressed the input button.
 
 The hotel appeared.
 
@@ -5172,9 +4407,19 @@ The connection returned. The new film reached the player after the shop closed.
 At two in the morning, the system switched the local copy into the next day’s
 playlist without interrupting playback.
 
-No one was present to see the part that worked.
+The manager rang the following morning. All three screens were showing the new film. He wanted to send another one, but the upload said it would take several hours.
 
-Daan Verhoef saw it the following week.
+“Can I leave?” he asked.
+
+“Yes.”
+
+“And it continues?”
+
+“Yes.”
+
+He stayed on the telephone until it reached two percent.
+
+Daan Verhoef visited the following week.
 
 He had spent fifteen years selling systems to retail chains and three years
 explaining that he had left retail because the chains moved too slowly. He
@@ -5198,61 +4443,13 @@ The proposal created a separate venture called Vitrine. Daan’s group would sel
 source and deploy. Framewerk would build and receive shares. I would invest
 personally as well.
 
-Renske read the summary at our kitchen table.
+Before investing, I brought the proposal home. Twenty thousand euros would come from me and twenty through Framewerk. I showed Renske the shops Daan already supplied. He could get our player into places I would never have reached by telephoning from the office.
 
-“How much?”
+“I want to do it,” I said.
 
-“Forty thousand.”
+“I can hear that.”
 
-“From you or Framewerk?”
-
-“Twenty from me. Twenty through Framewerk.”
-
-She turned the page.
-
-“And if it fails?”
-
-“We still own the platform.”
-
-Renske waited.
-
-“The maximum personal loss is twenty thousand.”
-
-“And the company?”
-
-“The development work is paid in stages.”
-
-“If they pay.”
-
-“That is what the contract is for.”
-
-The balcony door rattled in the wind. I had promised to fix the latch the previous winter. It opened if you lifted the handle while turning it, which had become easier than replacing the mechanism.
-
-“You want to do it,” she said.
-
-“Yes.”
-
-“Then say that before you show me the maximum loss.”
-
-“I want to do it.”
-
-“All right.”
-
-She returned to the contract.
-
-“That does not mean I understand why.”
-
-I began with the shops, the intermittent connections and the fact that a working system could reach more places through Daan’s customers than Framewerk could reach alone.
-
-Renske read while I spoke.
-
-When I finished, she pointed to the balcony door.
-
-“Can the box fix that?”
-
-“No.”
-
-“Then the apartment retains one independent system.”
+She read the figures. Then she turned back to the first page and asked what I would actually be doing. We talked about the work until she had to leave for an evening meeting. I still had the proposal open when she returned.
 
 The next morning I invested.
 
@@ -5316,18 +4513,17 @@ Daan called it a national pilot because the shops occupied four provinces. Lotte
 called it twelve installations because the same technician visited all of them in
 three days.
 
-One shop played the weekday playlist on Sunday because the manager had entered the
-closing time in the wrong field. The machine had done exactly what we told it.
-Lotte covered the telephone and said, “Do not say that to them.”
+One shop played the weekday playlist on Sunday because its manager had put the wrong closing time into the schedule. Marije changed the form and Lotte stayed on the telephone while he tried it again.
 
-The following week, all twelve shops switched correctly. One was offline. Its
-player switched anyway because the schedule had arrived three days earlier.
+The following week all twelve shops switched correctly. One was offline. Its player switched anyway because the schedule had arrived three days earlier.
 
-Daan printed a report that said **twelve shops, no site visits for content
-changes**. Lotte circled **site visits**. Farid said we needed a ledger for which
-visits counted as visits.
+The customer stopped couriering video discs to shops. Staff no longer had to select a track or remember to restart the loop. The largest upload took fourteen hours. At nine hours the customer telephoned to ask whether cancelling and starting again would be faster.
 
-Daan was already calculating three hundred shops.
+It would not.
+
+Farid and I watched it resume the next evening at a shop that had lost its connection partway through. It began at the last completed block. We had tested that at the office, but I stayed until the new film was confirmed on the player.
+
+Daan was calculating three hundred shops.
 
 The first player came back with one corner pushed inward and a footprint on the
 lid. The return form said **INTERMITTENT DISPLAY FAILURE**. In the margin,
@@ -5342,11 +4538,9 @@ Farid read the note twice.
 Farid connected power. The machine started, checked its local files and resumed a
 cosmetics advertisement at the point after its last recorded restart.
 
-The display failure did not occur. Neither did the next two reported failures.
-The machines came back bent, misdescribed and blamed for noises made by other
-equipment. All three worked.
+The display failure did not occur. We left the machine running beside the bench for two days. The woman in the advertisement kept applying lipstick.
 
-Daan visited while the bent units were stacked beside the bench. He placed a hand on the worst case.
+Daan visited and placed a hand on the bent case.
 
 “This is what we are paying for?”
 
@@ -5379,60 +4573,23 @@ Farid opened it and found a small fan above the processor.
 
 “Then test it.”
 
-We did. None of the test machines failed in a way that justified rejecting them.
+We ran the new machines for three weeks. One rattled until Farid pressed the lid. None failed. Daan showed us the cost of keeping replacement stock in each region. With the cheaper player, he could pay an installer to exchange a failed unit and still make money. With ours, a spare consumed most of the margin.
 
-Vitrine ordered fifty.
+I wanted those installations. I wrote that we could proceed provided the production units remained equivalent to the tested configuration. Daan placed the order for fifty.
 
-The commercial model improved immediately. The cases looked identical. Inside,
-they were not. Disks changed between shipments. A power supply changed. The fan
-connector moved. The product number remained the same.
+They arrived in three shipments. The cases looked identical. Inside, the disks and power supplies differed between batches. Farid asked whether we had tested all of these. The supplier confirmed that they met the specification and carried the same product number.
 
-Daan called this normal procurement.
+We installed them.
 
-Farid called it three products.
+For the first week, most worked. Then a player froze with a smiling family above the words **MOVE WITH CONFIDENCE**. Another stopped answering the network but kept playing for eleven days. The shop reported it only when the campaign should have changed.
 
-The rollout began anyway.
+The software had errors. We fixed an interrupted update that could leave the player unable to start, and a fault that used a little more memory each time a film repeated. The fixes helped. Daan forwarded the release note to the customer as the explanation for the failures.
 
-For the first week, most machines worked. Then failures arrived in incompatible
-forms: freezes, nightly restarts, players that stopped answering the network while
-continuing to show yesterday’s correct thing.
+A machine returned from a cabinet beneath a counter still failed. In our office it ran for four days. Farid put it in a cardboard box with a desk lamp warming one side. Nine hours later it stopped. The processor was within its stated temperature range; the power supply was not.
 
-The software had errors. We fixed two. Daan forwarded the release note to the
-customer.
+I took the replacement out of its carton and looked at the label before handing it to him. It was another version.
 
-> ROOT CAUSE IDENTIFIED IN PLAYER SOFTWARE. UPDATE DEPLOYED.
-
-Farid read the sentence aloud.
-
-“That is one root.”
-
-“It caused the crashes,” Daan said.
-
-“It caused some crashes.”
-
-“Which ones did it not cause?”
-
-“The ones that still happen.”
-
-Another shop had mounted the player inside a cabinet built for a video recorder.
-The vents opened against a wooden panel. We added installation requirements. Daan
-objected to **requirements** because the shops were already built.
-
-Every improvement made the system better and made the original argument harder to
-state. The replacement hardware met every named requirement. It failed in
-combinations the specification had not named.
-
-The customer counted affected shops. Lotte separated dead machines from machines
-still playing but no longer manageable. Farid separated software from driver
-failures. None of the lists matched.
-
-Afterward Marije remained at the table, turning a pen between her fingers.
-
-“What do we call them?” she asked. “If three are playing and four are dead. Is that seven failures or four?”
-
-Lotte closed the incident sheet. “It depends who is asking.”
-
-Nobody improved the answer.
+We could send the shops new software. Getting different machines into their cabinets required Daan's installers, more stock and money nobody had included in the price. The customer's project manager called every week with the number of shops still waiting. After a while I stopped bringing the lists of improvements to those calls. She needed dates for visits.
 
 The first milestone payment arrived late.
 
@@ -5440,51 +4597,15 @@ The second was reduced by the cost of field visits.
 
 The third did not arrive.
 
-The contract defined an accepted player as a machine capable of receiving content, storing it locally, following schedules and recovering from ordinary interruption without on-site support.
+The customer refused acceptance. Daan refused to pay Framewerk's final development invoices until acceptance. Framewerk refused to continue unpaid work.
 
-The phrase **ordinary interruption** appeared eleven times in the dispute.
+For two days, nothing moved. Then a shop telephoned because its Easter campaign would not start, and Lotte helped them. Farid asked whether we were back on the project. She put the receiver down and said she didn't know; the manager had been waiting since Thursday.
 
-The customer refused acceptance. Daan refused to pay Framewerk’s final development invoices until acceptance. Framewerk refused to continue unpaid work.
+I covered the next payroll. Lotte moved the team back to website work. I went on trying to get the last installations working and the invoices paid.
 
-For two days, nothing moved.
+Our lawyer put my email on the table. I remembered writing it, including the qualification I thought would protect us.
 
-Then a shop telephoned because its Easter campaign would not start, and Lotte helped them.
-
-The software team returned to the incident list. Farid said this did not constitute agreement. Marije wrote that sentence into the project log.
-
-I transferred money into Framewerk to cover salaries.
-
-Lotte came into the back room with the bank statement.
-
-“Is this a loan?”
-
-“Yes.”
-
-“From you?”
-
-“Yes.”
-
-“Can we decide not to take it?”
-
-“The salaries are due Friday.”
-
-“That is not an answer.”
-
-“We can decide not to take it and then decide which salaries to delay.”
-
-“You make every alternative arrive with your preferred consequence already attached.”
-
-“That consequence exists.”
-
-“I know.”
-
-She signed the loan entry because payroll existed too.
-
-The lawyers asked us to reconstruct when the hardware change became a decision. Daan had written that we would proceed with the lower-cost unit if the test succeeded. I had agreed, provided production units remained **equivalent** to the tested configuration.
-
-Our lawyer tapped the word.
-
-“What did you mean?”
+“Equivalent,” he read. “What did you mean?”
 
 “Same operational behaviour.”
 
@@ -5492,13 +4613,9 @@ Our lawyer tapped the word.
 
 “That is not equivalent.”
 
-“It may be in procurement.”
+He asked me to show him where we had agreed what it meant. I opened the next email, and the one after that. There was a question about delivery dates. Farid had asked for a parts list. Daan had confirmed availability.
 
-“It is not in operation.”
-
-“Then you have found the disagreement.”
-
-No one had defined the word because everyone believed it protected the thing they cared about.
+The lawyer waited while I kept looking.
 
 The case lasted long enough for the product to become old.
 
@@ -5538,11 +4655,7 @@ I thought through the hearing dates, the flexible ticket and whether remote atte
 
 Renske watched me do it.
 
-“I did not ask you to solve both calendars,” she said.
-
-“What did you ask?”
-
-“I told you I am going.”
+“I am still going,” she said.
 
 “With whom?”
 
@@ -5550,15 +4663,11 @@ Renske watched me do it.
 
 The answer did not fit the problem as I had understood it.
 
-“Are you angry about the hearing?”
-
-“I am tired of events becoming provisional when they touch yours.”
-
 “The court chose the date.”
 
-“Yes.”
+“I know.”
 
-She resumed eating before I found the rest of the argument.
+She resumed eating. I had not asked when she needed me to decide about my ticket.
 
 The hearing moved again.
 
@@ -5578,87 +4687,9 @@ The machine had missed thirty-seven schedule updates.
 
 It played the last one it knew.
 
-# A border crossing staffed by us — 2011
+<p class="scene-break">&#42; &#42; &#42;</p>
 
-Framewerk’s website platform survived because customers continued using it and because custom work paid for the parts nobody could justify as product development.
-
-Agencies could create templates, define editable regions and let customers manage sites through the browser. A new employee could learn the ordinary system in a week. Some customers had used it for seven years without knowing where the server was.
-
-The difficulties arrived when an agency wanted to become different.
-
-One needed a catalogue in which products belonged to several incompatible hierarchies. Another wanted editors to assemble pages from reusable sections but only within rules that varied by customer. A third wanted an approval system that treated legal text, campaign copy and emergency notices as different kinds of publication.
-
-Each request made sense.
-
-Each could be built.
-
-The question was where it would live afterward.
-
-Farid drew the extension points on a whiteboard.
-
-“There,” he said, marking the centre of the platform, “or outside.”
-
-“Outside duplicates the content model,” I said.
-
-“Inside makes every installation know about legal review.”
-
-“Make it generic.”
-
-“It is generic until the second customer means something else by approval.”
-
-Lotte sat with the agency’s proposal open on her laptop.
-
-“They do not want a generic workflow. They want this workflow.”
-
-“If we build it only for them, they remain dependent on us.”
-
-“They are already dependent on us.”
-
-“That is the problem.”
-
-“They think the problem is that we have not sent a price.”
-
-We sent one.
-
-The agency accepted. We built the workflow outside the core and connected it through an interface designed for simpler things. It worked, but every upgrade required someone at Framewerk to remember why one customer had a second publication state whose name could not be changed.
-
-Another agency asked for access to build its own extensions.
-
-Farid prepared documentation.
-
-The documentation began with three internal concepts, two conventions that existed only in code and a warning not to call one interface during rendering. After nine pages, he stopped.
-
-“This is not an API,” he said.
-
-“It is an API.”
-
-“It is a border crossing staffed by us.”
-
-“Can we make it cleaner?”
-
-“Yes.”
-
-“How long?”
-
-He named a number of months.
-
-The agency wanted to begin Monday.
-
-We gave them source access and a support contract.
-
-They changed the platform directly.
-
-Six months later, their version could no longer upgrade.
-
-The platform allowed thousands of people to alter pages without asking a programmer. The agencies who wanted to alter what a page could be still returned to us.
-
-Some did not mind.
-
-Some left.
-
-# Formerly — 2011
-
-Framewerk remained profitable enough to continue and small enough that continuation required explanation every year.
+In 2011, Framewerk remained profitable enough to continue and small enough that continuation required explanation every year.
 
 I stopped attending the weekly planning meeting first.
 
@@ -5672,7 +4703,6 @@ I sent the badge to Koen.
 
 He returned it with **FORMERLY** written above both companies.
 
-
 # This is not meaningful — 2012
 
 Renske accepted a job in Delft before she told me she had applied for it.
@@ -5683,7 +4713,7 @@ According to Renske, she had mentioned the vacancy in January, discussed the int
 
 Both accounts contained the same conversations.
 
-The job involved a public-network cooperative with municipalities, housing associations and local providers. It was meant to keep physical infrastructure under public or member control while allowing commercial services to compete above it. Renske had spent years explaining why ownership of cable, access to cable and use of cable were not the same question.
+The cooperative would run a network that residents could use without being tied to one provider. Renske had spent years getting municipalities and housing associations to agree on who would own the cables and who could use them. Now she would help make it work.
 
 “They want me to start in May,” she said.
 
@@ -5787,41 +4817,21 @@ The kitchen table had become one of the things she was leaving. Its surface carr
 
 She looked toward the balcony door. The latch had finally been replaced. The new handle closed without needing to be lifted.
 
-“I do not know what word you need,” she said.
+“I don't know whether I want to live here anymore,” she said.
 
-“I need to know what is happening.”
+“You could have told me that.”
 
-“I have told you what is happening.”
+“I didn't know how to say it.”
 
-“You rented an apartment.”
+“So you moved.”
 
-“Yes.”
+“Some things. Yes.”
 
-“You took your things.”
+I looked at the glass she had been drinking from.
 
-“Some of them.”
+“I thought you liked it here.”
 
-“You are leaving.”
-
-“I am starting a job.”
-
-“Renske.”
-
-She closed her eyes for a moment, then opened them.
-
-“I do not want another conversation where the thing I say becomes the input for the structure you think I should want.”
-
-“I am asking.”
-
-“You are asking for a category.”
-
-“Because categories have consequences.”
-
-“So does living like every shared plan is a provisional feature.”
-
-The sentence was sharper than the room around it. She looked away first.
-
-I understood the reference: Spain, dinners, the office in our apartment, weekends adjusted around releases.
+“I did. I do, sometimes.”
 
 “The court case is over.”
 
@@ -5831,19 +4841,43 @@ I understood the reference: Spain, dinners, the office in our apartment, weekend
 
 “I know.”
 
-“So what is the current emergency?”
+“We could have dinner. Go somewhere.”
 
-“I did not say there was one.”
+“We have dinner.”
 
-“Then why now?”
+“Without the telephone.”
+
+“Yours?”
+
+“Mine.”
+
+She sat back. For a moment I thought we had found somewhere to begin.
+
+“I don't want to promise that,” she said.
+
+“Dinner?”
+
+“That if we do, I'll want to stay.”
+
+“I wasn't asking you to promise.”
+
+“All right.”
+
+Neither of us spoke. I could hear the refrigerator running behind me.
+
+“Have you been happier there?” I asked.
+
+“I've barely been there.”
+
+“But you want to go.”
+
+“Yes.”
+
+“I don't want you to.”
 
 Renske stood and opened the cupboard above the sink. She took out two glasses, looked at them and returned one.
 
 “I have an early train,” she said.
-
-“That is not an answer.”
-
-“No.”
 
 She poured water.
 
@@ -5943,381 +4977,95 @@ The next train left in thirty-eight minutes.
 
 # Mostly money at the moment — 2015
 
-Arjen Brouwer had spent thirty years making telephone systems behave as though the companies behind them trusted one another.
+Arjen Brouwer wanted to work three days a week and sail on the fourth. He had spent thirty years building a telephone company and did not want to sell it to a larger provider that would close the helpdesk.
 
-They did not.
+Sidetone occupied a low building beside the railway in Nieuwegein. Its fourteen employees sold business calling and connected smaller providers to networks they could not afford to negotiate with separately. I had met Arjen during Framewerk's incorporation. By 2015 he was sending me photographs of a boat whose engine seemed to occupy most of the places he wanted to sail.
 
-A call from Utrecht to Rotterdam might cross a network in Germany because the contract for Dutch minutes had been negotiated by someone whose cheapest route passed through Frankfurt. A mobile number belonged to the customer, the originating provider, the porting database, the recipient provider and whichever billing system had most recently failed to update.
-
-Arjen called this ordinary telephony.
-
-His company, Sidetone, occupied a low building beside the railway in Nieuwegein. It sold business calling, virtual exchanges and routes to small providers that were too large to buy retail and too small to negotiate directly with every carrier they needed.
-
-I first met Arjen during Framewerk’s incorporation. He had explained limited liability by drawing two boxes and then describing six ways people found to ignore them.
-
-By 2015 he wanted to work three days a week and sail on the fourth.
-
-He did not want to sell Sidetone to a larger provider whose first efficiency would be removing the people customers telephoned during outages.
-
-I bought a controlling share.
-
-Arjen kept enough ownership to object, enough office hours to remain indispensable and a boat that required more maintenance than the company.
-
-Sidetone had fourteen employees.
-
-They had worked together long enough that my arrival altered conversations I was not present for.
-
-This was difficult to measure.
-
-Maaike ran operations. She had begun in customer support, learned routing because the engineers answered too slowly, and acquired authority through the number of failures she remembered. Yusuf maintained the switching platform and could identify several carriers by the shape of their malformed signalling. Ellen handled billing, number portability and the errors that appeared when reality passed through three databases maintained by organizations that invoiced one another.
+I bought a controlling share. He kept enough ownership to object and enough office hours to keep asking why I was doing things he had already tried.
 
 Arjen introduced me as an investor.
 
-Someone asked whether that meant owner.
+“Does that mean owner?” someone asked.
 
-“It means he owns things,” Arjen said.
+“It means he owns things.”
 
 “Here?”
 
 “Mostly money at the moment.”
 
-I took a desk near the technical team.
+I took a desk near the technical team. Maaike ran operations, Yusuf maintained the switching platform and Ellen dealt with billing and number transfers. People took questions past me to Arjen. I read the carrier agreements and listened to the answers.
 
-For several months, people continued sending questions through Arjen even when I sat closer. I answered only when asked. I joined incident reviews, read contracts and learned why a technically valid route could not be used because a carrier’s fraud department regarded an entire country code as suspicious after eight in the evening.
+I liked the work. A call from Utrecht to Rotterdam could pass through Germany because that route cost less. Somewhere in the contracts was a reason for each turn, though it might take an afternoon to find it. At the end of it, somebody's telephone rang.
 
-The work was satisfying in ways the platform had stopped being.
+That autumn, I was in the room when calls to several mobile networks began failing.
 
-A call either reached someone or did not. The reason might be hidden, contractual or temporary, but a person at one end expected another at the other. Architecture remained physical enough to fail loudly.
+Yusuf looked up from the trace on his screen.
 
-I began staying late.
+“Maaike?”
 
-Maaike objected.
+“Yes. I'll take it. Get support in here.”
 
-“You are making everyone stay.”
+I moved my chair out of the way. Two people brought telephones from the next room and began taking calls beside us. One wrote a customer's number on paper and passed it to Yusuf. The other was explaining that restarting the customer's exchange would disconnect the calls that still worked.
 
-“I have not asked anyone to stay.”
+Three months earlier, during another outage, I had proposed blocking prepaid international calls to free capacity. Yusuf had done it. I thought I had offered a possible route; he had heard the owner telling him what to do. At the review Maaike asked who had authorised it. Eventually I wrote my name beside the time.
 
-“You are here.”
+After that we agreed that the person on call would run an incident, including when Arjen or I was present. Maaike had put the rota beside the door. I had passed it on my way in.
 
-“So are you.”
+Yusuf tried a backup route. His mobile rang. The support worker gave him a second number; that call failed.
 
-“I am on call.”
+“Same network?” Maaike asked.
 
-“I am reading the carrier agreements.”
+“Moved from it,” Ellen said. “I'll get another.”
+
+I opened the carrier agreement. There was an emergency route we could use without committing to a monthly volume. It would be expensive. I began calculating how expensive while Yusuf tested another number.
+
+“Pieter, can you call their account manager?” Maaike asked.
+
+“There's another route.”
+
+“Yusuf is checking it. I need someone over there to answer.”
+
+I had the number because the account manager had taken me to lunch after the acquisition. He answered on the first attempt.
+
+“How's Arjen?”
+
+“We have an outage.”
+
+“I know. There's a ticket.”
+
+I asked for someone who could tell Maaike what the carrier was doing. He began describing the escalation process. Through the glass, I could see Yusuf turn his monitor toward Ellen. She pointed at something and he moved the keyboard to let her type. I wanted to hear them.
+
+“Can you get that person on this call?” I asked.
+
+The account manager put me on hold. I stood in the corridor looking into the technical room. Maaike passed the telephone from one support worker to the other, then came to the door.
+
+“Anyone?”
+
+“He's getting someone.”
+
+She waited beside me. When the music stopped, I handed her the receiver.
+
+The carrier's engineer wanted numbers and times. She read them from the sheet in her hand. I went back to my desk. The expensive route was already carrying calls; Yusuf had limited it to the destinations still failing. His calculation was smaller than mine because Ellen had found which transferred numbers were being sent the wrong way.
+
+“Can I try one?” I asked.
+
+He gave me the next number on the list. A woman answered. I told her it was Sidetone testing the line.
+
+“It rang,” she said.
 
 “Yes.”
 
-She waited.
+“Was there something else?”
 
-“What?” I asked.
+There wasn't. I thanked her and marked the number.
 
-“Nothing.”
+Maaike came back with the carrier's engineer still on the telephone. They kept testing while he changed something at the other end. I fetched the phones support had left on their desks. One began ringing in my hand before I reached the room.
 
-The next evening I left at six.
+When calls were working again, Ellen asked Yusuf for the time the expensive route had started. He gave it from the configuration history. She wrote down the cost and went to find lunch. It was nearly four.
 
-Three people left before six-ten.
+I still had my calculation open. I closed it and sent Maaike the account manager's direct number.
 
-The major outage began on a Thursday at 16:43.
-
-Calls to several mobile networks failed with a temporary rejection. International traffic remained normal. Internal company calls worked. A dashboard showed enough capacity on every route and successful test calls through paths no customer appeared to use.
-
-Yusuf opened the signalling trace.
-
-“Upstream is rejecting our source range.”
-
-“Which upstream?” Maaike asked.
-
-“Northlink for two mobiles. Helix for the third.”
-
-“Both?”
-
-“Apparently.”
-
-Ellen came from billing with her laptop open. “Fraud alert.”
-
-“Whose?”
-
-“Ours now.”
-
-A customer account had generated thousands of short calls to premium destinations during the previous night. Sidetone’s fraud system had blocked the account. One upstream carrier had classified the pattern as evidence that Sidetone’s entire traffic stream was compromised. Another had received the warning through an industry feed and reduced acceptance without blocking it completely.
-
-The backup routes should have taken over.
-
-They did.
-
-Then they filled.
-
-Maaike moved the support desk into the technical room. Two people answered customers while listening to the same discussion. Arjen telephoned a carrier contact who had retired six months earlier and still knew which number reached the operations centre rather than the contract desk.
-
-Yusuf changed one route preference.
-
-“Do not commit,” Maaike said.
-
-“I am testing.”
-
-“Test with whose calls?”
-
-“Mine.”
-
-“Your mobile is on the route that still works.”
-
-He borrowed Ellen’s phone.
-
-The test succeeded once and failed twice.
-
-I traced the capacity figures back to the contracts. The dashboard showed purchased capacity. The carrier enforced a lower limit during fraud mitigation. The value existed in a PDF attached to an email from eighteen months earlier.
-
-“Helix is capping us at forty percent,” I said.
-
-Yusuf did not look away from the trace. “Then the dashboard is lying.”
-
-“It is showing the contract.”
-
-“The contract is lying.”
-
-“The contract has an exception.”
-
-“Then the exception is the contract.”
-
-Maaike pointed at the whiteboard. “Can we have the philosophy after calls work?”
-
-We wrote routes, limits and customer groups on the board.
-
-Emergency-service customers had separate trunks and remained reachable. Medical practices were losing outgoing mobile calls. Several call centres generated enough retries to make congestion worse. International premium traffic continued consuming capacity because the alternate carrier had not applied the same block.
-
-Ellen said, “Kill premium.”
-
-“Some customers use it legitimately,” Yusuf said.
-
-“Not tonight.”
-
-“We cannot classify all international premium as fraud.”
-
-“We can classify it as less important than doctors calling mobiles.”
-
-“That is not in the routing policy.”
-
-“Neither is today.”
-
-Maaike looked at Arjen.
-
-Arjen held the telephone away from his ear. “My contact says Northlink will remove the block if we send a signed declaration that the source is contained.”
-
-“Is it contained?”
-
-Ellen answered. “The account is. We do not know whether the credentials spread.”
-
-“Then we cannot sign.”
-
-“We can sign that the identified source is contained.”
-
-“Will they read that distinction?”
-
-“No,” I said.
-
-Arjen resumed the call.
-
-For the next hour, decisions occurred faster than documentation.
-
-Yusuf created a temporary route around Helix. Ellen blocked classes of traffic and then restored several after customers demonstrated legitimate use. Maaike sent status updates that said less than we knew and more than the carriers had confirmed. Support staff moved between apologizing, gathering examples and asking customers to stop redialling.
-
-I found a clause allowing us to use an expensive wholesale route without the normal volume commitment during service emergencies.
-
-“It will cost a fortune,” Ellen said.
-
-“For how long?”
-
-“Depends how quickly customers discover calls work again.”
-
-“Use it for medical and priority accounts.”
-
-Yusuf had already opened the configuration.
-
-Maaike said, “Wait.”
-
-He stopped.
-
-She looked at me.
-
-I thought she wanted the calculation.
-
-“We can drop prepaid international and move that capacity to mobile termination,” I said. “Then use the emergency route only for the overflow.”
-
-No one spoke.
-
-Yusuf changed the configuration.
-
-Ellen closed the billing window she had been using.
-
-Arjen told his contact we had a containment plan.
-
-Maaike wrote **DROP PREPAID INTERNATIONAL** on the incident sheet and underlined it.
-
-The room resumed moving.
-
-Within twelve minutes, mobile completion improved. Medical accounts recovered first. Call-centre retries continued causing bursts. Northlink removed one block. Helix requested another declaration in a format no one could find on its portal.
-
-At 19:30 someone brought chips.
-
-At 21:10 the last major route returned.
-
-Support calls declined. The technical room began separating into individuals again. Yusuf leaned back and discovered that his neck hurt. Ellen removed her shoes beneath the table. Arjen opened the chips he had forgotten beside his telephone.
-
-Maaike read the incident sheet from the beginning.
-
-“Who decided to drop prepaid international?”
-
-No one answered immediately.
-
-“I suggested it,” I said.
-
-“You said to do it.”
-
-“I said we could.”
-
-Yusuf looked at the configuration history. “I heard do it.”
-
-“So did I,” Ellen said.
-
-Arjen ate a chip.
-
-Maaike turned the sheet around. “There was another option.”
-
-“What?” I asked.
-
-“Rate-limit all low-priority traffic instead of blocking one product group.”
-
-“Would it have worked?”
-
-“Probably more slowly.”
-
-“Then this was better.”
-
-“Maybe.”
-
-“Why did no one propose it?”
-
-Maaike capped the marker and set it beside the board.
-
-Yusuf began closing trace windows.
-
-“I thought you had decided,” he said.
-
-“I had not.”
-
-He shrugged without looking at me. “You own the company.”
-
-Arjen folded the empty chip bag into a narrow strip.
-
-The incident review was scheduled for Monday.
-
-It began with a timeline and became an argument about grammar.
-
-Maaike had written every action in the passive voice.
-
-**16:58 — alternate route enabled.**
-
-**17:06 — prepaid international blocked.**
-
-**17:18 — emergency capacity activated.**
-
-Yusuf objected.
-
-“Routes do not enable themselves.”
-
-“The system records the action separately.”
-
-“The review is for people.”
-
-Maaike added names.
-
-At 17:06 she stopped.
-
-“Who authorized the block?”
-
-No one answered differently than on Thursday.
-
-Ellen said, “Pieter proposed it.”
-
-Yusuf said, “I implemented it.”
-
-Arjen said, “I was on the telephone.”
-
-Maaike said, “I told everyone to wait ten seconds earlier.”
-
-I said, “No one objected.”
-
-Ellen looked at the billing report. “Silence is not authorization.”
-
-“It was an incident.”
-
-“Yes.”
-
-“We needed a decision.”
-
-“Yes.”
-
-“Then someone had to make it.”
-
-Maaike uncapped the marker.
-
-“Fine. Write your name.”
-
-I did.
-
-The blocked customers had lost service for forty-seven minutes. Most never noticed. One ran an international calling-card business whose customers noticed immediately and posted that Sidetone had stolen their balance. Sales wanted to call the block necessary. Legal wanted to call it a temporary restriction under emergency traffic management. The customer wanted money.
-
-Ellen calculated the credit.
-
-It was small.
-
-The argument was not.
-
-Arjen proposed that future incidents use an explicit commander. Yusuf said technical incidents changed too quickly for one person to understand every subsystem. Maaike said command did not require understanding everything; it required knowing who was allowed to decide when understandings conflicted.
-
-“Who appoints them?” someone from support asked.
-
-“The on-call schedule,” Maaike said.
-
-“What if Pieter is here?”
-
-The room became quieter than the question required.
-
-“I am not automatically incident commander,” I said.
-
-The support employee nodded.
-
-Nothing on the whiteboard changed.
-
-Maaike wrote the rule into the procedure:
-
-> Ownership confers no operational role during an incident unless explicitly assigned.
-
-Arjen read it.
-
-“Do we need the word ownership?”
-
-“Yes,” Maaike said.
-
-He looked at me.
-
-“It is accurate,” I said.
-
-The procedure was approved.
-
-Three months later, a routing problem began while I was in the room. Yusuf named Maaike incident commander before touching the configuration.
-
-Maaike accepted and assigned me to call a carrier whose account manager knew my name.
-
-The carrier answered on the first attempt.
-
-When I returned, the technical decision had been made without me.
-
-The calls worked.
-
-At the end of the review, Maaike thanked everyone and asked me to close the door on my way out because the support team had another meeting.
-
-Behind me, they began arguing about whether the compensation script should say forty-seven minutes or *under an hour*.
+At the end of the review, she asked me to close the door on my way out. The support team had another meeting. Arjen was in the kitchen with a piece of his boat spread on newspaper. He wanted to know whether I could drive him to the garage before it closed.
 
 # Half a second later — Burgos, 2017
 
@@ -6348,6 +5096,10 @@ No one asked her to leave.
 The organ entered beneath the voices.
 
 The sound did not come from one direction. It reached the floor, stone and ribs of the building, returned changed and made individual singers difficult to locate. The words remained intelligible only in fragments. A response began near the altar and arrived around me from people I had not heard breathing.
+
+I felt the lower notes through the seat. Above the singers, the ribs of the roof met in places I could barely see. Someone had worked close enough to cut those edges. The people who had put the stone there had never heard these voices. Yet their work was changing what I heard.
+
+The singers had learned the responses from other people. I could follow that back a little way in my head: someone beside them in a church, a parent, a teacher who had waited while they tried again. Beyond that I lost the people, though something they had done was still arriving. The building had needed people in between too, keeping rain out, replacing what would no longer hold. Sitting beneath the sound, I found the time harder to keep at a distance.
 
 The cleaner waited with both hands on the machine because crossing the aisle would be rude.
 
@@ -6477,14 +5229,6 @@ Leila said no.
 
 “That protects the company. The protocol protects the participants.”
 
-“I want aggregate traces.”
-
-“You want the thing you think is inside them.”
-
-“I do not know what is inside them.”
-
-“Good.”
-
 She handed me the public trial summary.
 
 At lunch, Leila asked why I was interested.
@@ -6493,7 +5237,7 @@ We sat in the building cafeteria beside a vending machine whose payment terminal
 
 “I am interested in signals that become useful only through relation.”
 
-“That describes most measurement.”
+“Which signals?”
 
 “I miss openings,” I said. “I notice after someone has stopped expecting a response. Sometimes I understand every word and not what changed while it was being said.”
 
@@ -6501,7 +5245,7 @@ Leila waited.
 
 “Until this morning,” I said, “I assumed the interval before the response contained nothing we could use.”
 
-“And now you want a classifier.”
+“Before someone speaks?” she asked.
 
 “I want to know what is measurable before interpretation.”
 
@@ -6519,7 +5263,9 @@ Leila opened the trial summary and drew a line beside one table.
 
 “What else can the loop include?”
 
-“That is the sentence that ruins companies.”
+“What would you give back to the user?” she asked.
+
+“I don't know yet.”
 
 She returned the paper.
 
@@ -6527,33 +5273,11 @@ The neural company had enough money for eleven months.
 
 Its largest investor wanted to sell the patents. Leila wanted to continue the assistive trials. The board wanted a product category large enough to justify the previous valuation.
 
-I could provide capital.
+I asked Leila whether she would consider an investment. She wanted to know whether I would fund the current trials. I said yes, and asked for the budget.
 
-I could also provide Framewerk’s history, Vitrine’s contracts and Sidetone’s outage policy.
+“I can send it,” she said. “Staff time is most of it. We're still adding up what happens between visits.”
 
-None appeared on the term sheet.
-
-I asked Leila whether she would consider an investment.
-
-“From you or one of your companies?”
-
-“From me initially.”
-
-“Control?”
-
-“Not initially.”
-
-“That word has done work for you before.”
-
-I did not ask how much she knew.
-
-Leila gathered the reports from the table.
-
-“Read the protocol,” she said. “All of it. Then sit through a calibration day where nothing works.”
-
-“And after that?”
-
-“After that you may ask the people using it what they think you should buy.”
+She made a note on the back of the summary. Before we left, she offered to ask whether I could sit in on the next day's calibration. The participant agreed.
 
 The next calibration began at eight in the morning.
 
@@ -6670,31 +5394,15 @@ several proposed buyers. They made the company more valuable to me.
 
 I sent Leila a list of questions.
 
-She answered five, rejected three as assumptions and forwarded the rest to the clinical team.
+She answered what she could and forwarded the rest to the clinical team.
 
 My final question was whether the company would consider a partnership in which assistive research remained primary while a separate team explored personal feedback systems using signals supplied deliberately by the user.
 
-Leila replied two days later.
+Leila replied two days later. She wanted to discuss the proposal before Thursday's first calibration and had attached the staffing costs she had promised.
 
-> You have moved from “what else can the loop include?” to drawing the second loop.
->
-> Come back Thursday. Bring no presentation.
+I brought the trial protocol and a notebook. The budget put a price beside the time I had spent watching Henk wait. I had written questions about that, then filled the next page with the feedback system.
 
-On Thursday, I brought the trial protocol and a notebook.
-
-Leila checked my bag before letting me into the laboratory.
-
-“Where is the presentation?”
-
-“I did not bring one.”
-
-“What did you put in the notebook?”
-
-“Questions.”
-
-“Show me.”
-
-She read the first page in the corridor, circled the opening paragraph and put a bracket around the next.
+Leila met me in the corridor. She asked for the notebook and turned back from the second page to the first.
 
 “Which part are you offering to fund first?”
 
@@ -6732,7 +5440,7 @@ margin before she took off her coat:
 “The investor’s people edited it. I checked the numbers and the clauses about
 control.”
 
-“Then start with Tuesday,” she said. “Which version of Tuesday survives this?”
+“Henk is due on Tuesday,” she said. “Noor is trying to find transport.”
 
 The meeting room stood across the corridor from the laboratory. Paper covered the glass wall after a participant complained that people waiting for coffee could watch calibrations without knowing what they were seeing. It stopped short of the floor because nobody had moved the cabinet when they put it up.
 
@@ -6770,7 +5478,7 @@ The departing fund owned thirty-eight percent. I would buy most of its shares an
 
 No one had changed the same assumptions.
 
-Leila opened the notebook I had left on Thursday’s table.
+Leila opened the notebook I had brought back from Thursday’s meeting.
 
 Under **ASSISTIVE** I had written:
 
@@ -6787,18 +5495,13 @@ Under **FEEDBACK**:
 - return uncertainty to user;
 - timing before interpretation.
 
-Leila tapped the three names in the margin.
+Leila tapped the three items in the margin.
 
 “Noor is redesigning Henk’s calibration because his home unit failed. Saskia’s
 review is due. The hospital wants a new grant report because its agent has
 merged three outcomes that are not the same.”
 
-“We keep the current work running and start the second programme.”
-
-“With whom? You can’t write *hire* in the margin and pretend the new people
-arrive already knowing what the old ones know.”
-
-“We hire around the existing team.”
+“We keep the current work running and start the second programme. We hire around the existing team.”
 
 “Who trains them?”
 
@@ -6820,41 +5523,19 @@ He explained that operational restrictions in a term sheet could make ordinary m
 
 “Then define the protected work before you define who can be borrowed from it.”
 
-The data clause mattered more.
+The data clause allowed de-identified trial records to be used for research “reasonably related to neural-interface development.”
 
-It allowed de-identified trial data to be used for research “reasonably related to neural-interface development.”
+I read it again, then put the notebook beside it. Under **ASSISTIVE** I had written *no new purpose for existing data*.
 
-Leila opened the consent schedule. “This gives Pieter’s programme everything.”
+“Would this include the feedback work?” I asked my lawyer.
 
-“It could,” I said.
+“Yes. That is why we kept it broad.”
 
-“It was written so it could.”
+I found the same wording in the copy I had sent Leila. It had been there when I checked the numbers and the control clauses.
 
-“Not by me.”
+Leila opened the consent schedule and pushed it across the table. She had marked the permitted uses beside each study.
 
-“You hired people who think the buyer has failed if anything remains outside the purchase.”
-
-“That is one reason they are useful.”
-
-The line sounded better than the answer deserved. I had learned to let a room enjoy a sentence while I looked for what I had missed.
-
-Leila did not.
-
-“These people agreed to attempted movement, device control, fatigue and attention under particular protocols,” she said. “They did not agree to become source material for whatever you think your social timing is.”
-
-“It is not my social life.”
-
-She looked at me. Not sharply. She was tired enough to leave room for the possibility that I might answer honestly.
-
-“What is it, then?”
-
-I looked at Thursday’s list. *Timing before interpretation* had been written after three hours with gel drying against my scalp while a trace changed every time Saskia’s partner entered the room.
-
-“A research question.”
-
-“All right. Then collect research data for it.”
-
-The assistive records contained failed selections, medication changes, corrections, fatigue, technician notes and years of people learning how to become measurable. Removing names would not remove the conditions under which the patterns had been made.
+I still wanted the traces. Starting without them meant recruiting people and collecting records of our own before we could find out whether there was anything to build.
 
 “Take it out,” I told the lawyers. “Existing data stays inside the existing protocols. The feedback programme gets its own consent, collection and models.”
 
@@ -6866,17 +5547,11 @@ A comment appeared from the departing investor’s negotiation system.
 
 > Buyer rationale inconsistent with removal of cross-programme data rights.
 
-Leila read it.
+My lawyer asked whether I wanted the offer recalculated.
 
-“What is your rationale?”
+“Keep the new money in,” I said. “Show me the rest separately.”
 
-“I am buying the company.”
-
-“That answer keeps growing.”
-
-“The team. Equipment. Patents. Contracts. The ability to continue the work.”
-
-She opened an appendix omitted from my summary.
+While he worked, I opened the equipment appendix. My summary had omitted it.
 
 Seventeen devices were on extended loan. Some were in participants’ homes. Two legally belonged to a university that no longer used them but had never completed the transfer. One had been assembled under three different grants. Four depended on boards the manufacturer no longer supported.
 
@@ -6884,13 +5559,7 @@ Beside each device was a person’s name.
 
 Henk was number eleven.
 
-“The investor calls these non-core assets,” Leila said.
-
-“What do you call them?”
-
-She considered me for a moment.
-
-“Tuesday.”
+The departing investor had marked the loan fleet **NON-CORE**.
 
 Henk’s device had failed that morning. Noor had found a replacement board, but its calibration record referred to a technician who had left four years earlier. The board worked in the laboratory. The insurer would not approve it for home use without a current attestation.
 
@@ -6929,28 +5598,6 @@ Ten minutes later the same person returned with bread, cheese and a bowl of toma
 By two, my lawyer was explaining that the revised funding clause left me unable to protect my first investment.
 
 “That is true,” I said.
-
-He waited for the sentence that would turn the concession into a principle. I had one available.
-
-I did not use it.
-
-Leila wrote two lines in the notebook.
-
-Under **ASSISTIVE**:
-
-> Not preserved as a condition of the second programme.
-
-Under **FEEDBACK**:
-
-> Not entitled to inherit the first programme’s legitimacy.
-
-“Can your lawyers write those?” she asked.
-
-“They will use more words.”
-
-“I know. Will the words still mean this?”
-
-“We keep sending them back until they do.”
 
 Leila signed first.
 
@@ -6997,7 +5644,7 @@ The driver left. Henk watched the door.
 
 “Thursday,” he said.
 
-Noor turned his chair toward the laboratory. “Excellent decision.”
+Noor turned his chair toward the laboratory. “We can try the old settings while you’re here. The new calibration waits until Thursday.”
 
 I had arrived at eight with the acquisition plan open. By nine I knew the calibration room needed twenty minutes to cool after every second session, the air system could not draw full power while the shared battery supplied the imaging unit upstairs, and the participant refrigerator contained a packet of screws.
 
@@ -7015,7 +5662,7 @@ The missing people existed in the assumptions tab.
 
 Leila gave me the former investor observer’s desk in a room with two grant cabinets, a disassembled sensor frame and a window that opened six centimetres. The drawer held six identical cables for a device nobody recognized.
 
-At ten, I found Noor with Henk.
+Later that morning, I found Noor with Henk.
 
 Gel held four sensors against his scalp. A band ran behind one ear. On the screen, a shape moved toward a row of letters and stopped short.
 
@@ -7059,15 +5706,7 @@ None of those decisions appeared in the software.
 
 After twenty minutes, Henk selected W, then I, then N. The next attempt became WATER again.
 
-“Close enough,” I said.
-
-Noor turned.
-
-Henk laughed before I could repair it. “That is why he has money. He knows when failure can be described as a nearby success.”
-
-“I know when an interface has revealed its next problem.”
-
-“More expensive sentence. Same water.”
+Henk asked Noor to turn the voice off. We waited while he tried again.
 
 In the kitchen, someone had printed the data-separation clause and taped it above the coffee machine.
 
@@ -7089,7 +5728,7 @@ Leila came in while I was reading.
 
 “I wanted Noor after the session.”
 
-“She has a hospital call, then she has to write down everything the software failed to notice while she still remembers it. After that she may want lunch. You can ask, but do not convert her saying yes into evidence she was available.”
+“Ask her after lunch. She has a hospital call, and she needs to finish the session notes while she can still remember what happened.”
 
 The coffee machine stopped halfway through Leila’s cup. The building had reached its agreed capacity window.
 
@@ -7104,8 +5743,6 @@ She stared at the notice, then filled the cup from the kettle.
 “That was going to be my question.”
 
 “Not the protected one.”
-
-“Good. We have discovered one thing the term sheet means.”
 
 The day ignored the acquisition plan.
 
@@ -7133,15 +5770,13 @@ Henk asked how supervised.
 
 He looked at Noor. “Will you come?”
 
-“I can come sometimes. If I come every time, the work here stops, and then Pieter starts asking why his programme has no protocol.”
+“I can come sometimes. If I come every time, the work here stops. I won't have time to set up the feedback study as well.”
 
 “I can wait,” I said.
 
 Noor looked at me. “For how long?”
 
 “I don’t know.”
-
-“That may be the first scientifically useful answer today.”
 
 Leila joined us with a folder from the university, which had located the contracts for two devices but not the room in which they had supposedly been assembled.
 
@@ -7165,21 +5800,7 @@ Henk said, “I do not pretend.”
 
 They built the schedule around me.
 
-Beside the vehicle, Henk asked what I had bought.
-
-The answer from the meeting returned: team, equipment, patents, contracts, obligations. It had become no more useful overnight.
-
-“Time,” I said.
-
-He looked toward the laboratory. “For whom?”
-
-The driver secured the last strap.
-
-I had no answer that did not become a slogan.
-
-“Tuesday, apparently.”
-
-“Then do not schedule me Wednesday.”
+The driver secured the last strap and closed the vehicle.
 
 That afternoon I closed the acquisition plan and followed Noor through the device inventory.
 

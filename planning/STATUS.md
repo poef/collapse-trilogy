@@ -26,8 +26,76 @@ co-authored algorithm belongs to Recall’s development. This author decision
 supersedes older institute protections in the authority files below. See the
 8 September entry in `DECISIONS.md`.
 
-The business section remains under structural review. Evaluate its contribution
-to this novel rather than preserve preparation for abandoned later-book plans.
+The author-approved business structural revision is integrated into Book I V7
+and its EPUB after comparison with V1. Product-plan/invoice material now opens
+the company founding, the investment premise is merged into the finance chapter,
+the API chapter is removed, and Formerly closes The shape changed (2004–2011).
+The move into Framewerk and the later Sidetone incident are rebuilt around
+Pieter's choices and changed behaviour. See
+`planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md` for the current chapter map,
+V1 restorations and exact before/after comparison copies. Older business chapter
+protections below are superseded where they conflict. New prose remains open to
+the author's literary judgment. A subsequent author-approved follow-up restores
+only a brief unfinished exchange with Bram around the owner loan; Pieter's later
+smaller-phase proposal remains. The author declined restoring a platform-extension
+remnant. See the business revision note for the preserved prior finance chapter.
+
+## Sequential chapter review — 8 September 2026
+
+Retaining an interlude in the business structural pass did not complete its prose
+review. Resume those chapters in manuscript order rather than jump to Burgos.
+“The Saturday blast” has now received its author-approved light revision: remove
+the explanatory location/event label, give the attempted telephone call a brief
+wait, and simplify the television sentence. Its IRC exchanges and ending remain.
+Before/revised copies are in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-SATURDAY-BLAST-{BEFORE,REVISED}-2026-09-08.md`.
+“Any channel. Now.” (9/11) has received its author-approved light prose revision,
+integrated verbatim into V7 and its rebuilt EPUB. The original remains preserved
+for comparison. See `planning/BOOK-I-ANY-CHANNEL-REVIEW-2026-09-08.md` and
+`manuscript/book-1-provisional-chapters/COLLAPSE-ANY-CHANNEL-REVISED-2026-09-08.md`.
+Neer's individual prose review is complete. The author retained the chapter's
+style and explanatory jokes, approving only the hat continuity repair: after
+putting his hat on, the trader is described as “the trader in the hat.” This is
+integrated into V7 and its EPUB. The author retained “Financial wizard,”
+“The wizard at the table” and “The shape changed” after individual review.
+“This is not meaningful” has its author-approved revision integrated verbatim
+into V7 and its rebuilt EPUB. The revision changes the
+central conversation and simplifies the description of Renske's new work.
+See `manuscript/book-1-provisional-chapters/COLLAPSE-THIS-IS-NOT-MEANINGFUL-REVISED-2026-09-08.md`
+and `planning/BOOK-I-RENSKE-DEPARTURE-REVIEW-2026-09-08.md`.
+“Mostly money at the moment” was reviewed with a recommendation to retain it;
+the author moved on to Burgos. Burgos now has its approved expansion integrated
+into V7 and its rebuilt EPUB. Keep the first two new paragraphs about stonework,
+teaching and maintenance; omit the trial's explicit presence explanation and
+added Canterbury recollection, returning directly to the waiting cleaner.
+The original, longer trial and approved version remain separate comparison files.
+See `manuscript/book-1-provisional-chapters/COLLAPSE-BURGOS-APPROVED-2026-09-08.md`.
+“Signals nobody can use” has its author-approved revision integrated verbatim
+into V7 and its rebuilt EPUB. It removes Leila's unearned personal diagnoses and
+reduces the repeated correction/testing pattern while preserving the participants
+and the opening. The eight-year gap remains; the memoir need not cover Pieter's
+whole life. See
+`manuscript/book-1-provisional-chapters/COLLAPSE-SIGNALS-NOBODY-CAN-USE-REVISED-2026-09-08.md`
+and `planning/BOOK-I-SIGNALS-REVIEW-2026-09-08.md`.
+“Terms” has its author-approved revision integrated verbatim into V7 and its
+rebuilt EPUB. Pieter identifies the data clause's conflict with his own intended
+restriction; Leila's negotiation stays closer to the work and participants.
+The revision retains the deal, staffing conflict, Henk's unresolved home-device
+problem and transport approval while cutting repeated interpretation. See
+`manuscript/book-1-provisional-chapters/COLLAPSE-TERMS-REVISED-2026-09-08.md`
+and `planning/BOOK-I-TERMS-REVIEW-2026-09-08.md`.
+“Tuesday” has its author-approved revision integrated verbatim into V7 and its
+rebuilt EPUB. The revision distinguishes the postponed calibration from a short use
+of existing settings, repairs the morning chronology and removes repeated
+judgments of Pieter while retaining the home-session arrangement and laboratory
+life. See `manuscript/book-1-provisional-chapters/COLLAPSE-TUESDAY-REVISED-2026-09-08.md`
+and `planning/BOOK-I-TUESDAY-REVIEW-2026-09-08.md`.
+The author paused after approving this chapter. Resume with **“The room above
+the exchange — 2025”**, a Renske viewpoint chapter. Review before proposing prose;
+keep any new revision provisional until approved. No chapter trial in this
+sequential pass remains awaiting integration.
+The business AFTER comparison remains the record of that pass and its financial
+follow-up; later interlude revisions have their own comparison copies.
 
 ## Deferred revision threads — 8 September 2026
 
