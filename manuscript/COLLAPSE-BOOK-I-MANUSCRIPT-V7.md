@@ -5815,163 +5815,151 @@ I held the door.
 
 # The room above the exchange — 2025
 
-Renske had helped save Middennet three times.
+Renske found the glasses behind a carton of patch cables in the cabinet marked **FIBRE TOOLS — CLEAN**. She carried them to the table and moved a stack of papers to make room for the wine.
 
-The first time, the municipality planned to merge the cooperative into a regional infrastructure company whose board treated public access as a branding category. The second time, an energy collective offered enough money to make refusal look irresponsible, then discovered the members expected voting rights after the merger. The third involved a chairman who described unpaid technical work as community ownership until the people doing it began sending invoices.
+Pieter had written that he was on his way.
 
-The dinner marked his departure. The invitation described it as a transition evening, language Renske had left uncorrected because correcting it would have required another meeting.
+She had rewritten his invitation twice before settling on the time, the place and a line about the food. *Come if you feel like it.* She had deleted that before sending. He had accepted almost immediately.
 
-The room above the old exchange contained two long tables, folding chairs from four institutions and a speaker system installed when the building still carried telephone traffic. Somebody brought food from the Surinamese place downstairs. Somebody else brought wine and forgot glasses.
+The room above the old exchange was warm already, though the windows were open. Downstairs, the Surinamese restaurant was filling up; up here, two members were trying to connect a phone to the old speakers. Renske had spent enough evenings at these tables with somebody asking for a decision before they could go home. Tonight people were bringing partners she had only heard about.
 
-Renske found glasses in a cabinet labelled **FIBRE TOOLS — CLEAN**.
+The chairman was leaving. He had called the dinner a transition evening, and she had let that pass. They were still paying off the technicians’ invoices. He had assured the board that the work was voluntary. Renske had been the one to telephone them afterwards. Both had asked whether he had considered asking them.
 
-The chairman arrived twenty minutes late with a speech open on his agent. A cue appeared at the edge of his glasses whenever he lost his place. He lost it most often when someone interrupted.
+Still, he had found this room for Middennet when they were meeting in borrowed kitchens, and he had stayed through the two years when there was never enough money. She had put wine beside his place.
 
-Pieter came because Renske invited him.
+When Pieter arrived, she was holding the bottom of a food container while Sanna pulled at its lid. He raised a hand from the doorway. Renske raised her elbow in reply, which made Sanna laugh and the sauce shift dangerously towards the tablecloth.
 
-She had considered not doing so. That made the invitation feel more deliberate than she wanted.
+“Put it down,” Sanna said.
 
-He stood near the speaker while three board members explained the cooperative to him as though money had made him unfamiliar with networks. He let them. Years earlier he would have corrected the history by its second sentence. Now he asked questions whose answers he knew and watched the speakers become more confident inside them.
+“You said hold it.”
 
-Renske had seen him do that on panels.
+“I was wrong.”
 
-The public person was not false. False would have been easier. It was Pieter with selected edges lit and the rest kept behind a curtain.
+By the time they had opened it, three board members had collected Pieter near the speakers. One was explaining how the cooperative owned its network. Pieter listened with his coat still over his arm. He had probably explained the same thing to that man's colleagues twenty years earlier.
 
-Sanna joined Renske at the food table. “Did you invite him socially, or is he about to own something?”
+Renske knew the expression from his panels: patient, interested, a little amused. She caught his eye and pointed to the food. He nodded, but the man was still talking.
 
-“He can attend a dinner without buying it.”
+“Social visit?” Sanna asked.
 
-“That was not my question.”
+“Yes.”
 
-“No. He is not buying Middennet.”
+“Good. I've already had someone ask whether we should show him the platform proposal.”
 
-“Has he been told?”
+“They can send it to him tomorrow.”
 
-Renske handed her a plate. “Several times.”
+“I said that.”
 
-Music ran from somebody’s phone while the built-in system refused to connect. An old soul track reached the room through one working speaker and another that produced only the lower frequencies.
+“Good.” Renske handed her the serving spoon.
 
-Pieter moved between groups with unusual ease.
+Music came abruptly from both speakers, much louder on one side. Someone lowered the volume and an old soul track settled beneath the conversation, the bass thick enough to feel through the floor. Sanna tried a line of the chorus and gave up halfway through.
 
-He did not become socially ordinary. Renske would have noticed that less than anyone. He still held his shoulders carefully while listening and watched the available conversations as if each required a protocol he had not received.
+Pieter reached the table carrying two empty plates.
 
-But the music supplied a shape.
+“Have you eaten?”
 
-He finished a sentence before the brass section turned. When Sanna drew breath beside him, he left enough space for her to enter. When the chairman began explaining why the cooperative’s next stage required professional leadership, Pieter shifted his attention to the volunteer treasurer before the man mistook silence for agreement.
+“Not yet.”
 
-The timing was not elegant.
+“What would you like?”
 
-It was visible.
+She pointed and let him serve her. The lid had left sauce on her wrist; she wiped it with a napkin while he tried to get a piece of chicken off the spoon.
 
-A member asked Pieter to invest in a new neighbourhood-service platform.
+They sat near the window. Someone asked about the roof aerial. Renske told them about the morning she and Sanna had finally been allowed up there. The caretaker had lent them a key, then followed them upstairs to show off his tomatoes. They had come down with a tray each.
 
-“The organisation is good,” Pieter said. “The investment would make it worse.”
+“On the roof?” Pieter asked.
 
-“That sounds like an investor explaining why he does not understand cooperatives.”
+“In the stairwell. There must have been thirty plants.”
 
-“No, I understand this one. You would spend two years learning to satisfy me, and I would call that support.”
+“Twenty-four,” Sanna said from across the table. “I carried six.”
 
-The member laughed, not entirely.
+“We both carried six.”
 
-Pieter let the financial-wizard role take a little more space: amused, constrained, regretful about the amount of capital wandering around without supervision.
+“You had the small ones.”
 
-“And,” he added, “you might not survive becoming interesting to people like me.”
+Renske began to object, but Pieter was laughing. She remembered him behind her on the stairs years ago, complaining that she had taken the lighter end of a table. She had. He had not mentioned it until they were nearly at the top.
 
-That line did not receive the same laugh.
+She told Sanna about that. Pieter waited until she finished, then explained why the weight had been uneven. Somehow that made the story funnier.
 
-Pieter noticed. The music turned, and he asked about the maintenance reserve instead of explaining what he had meant.
+The chairman arrived during the argument over whether a table could have a lighter end. He had a speech on his agent and apologised for being late without saying what had delayed him. Renske moved the wine towards him and stayed in her chair.
 
-Later, the phone supplying the music overheated and stopped.
+There was enough noise that she could lean towards Pieter to speak. He bent his head to hear her, then stayed close while the man opposite asked about investment in the platform.
 
-Nobody noticed immediately. The room still contained plates, chair legs, conversation and the electrical hum of equipment that had not carried a call in twenty years.
+“I don't want another company,” Pieter said.
 
-Pieter answered Sanna’s joke about the chairman’s transition speech with an explanation of voting thresholds.
+“You wouldn't have to run it.”
 
-She waited for the joke to return.
+“That's usually the arrangement.”
 
-It did not.
+The man laughed, then tried again. Pieter asked two questions about the platform and suggested somebody else he could speak to. Renske passed her plate across for more.
 
-Five minutes later he interrupted the treasurer to correct a date that did not matter. Then he stood beside a conversation after its opening had closed, holding his glass and listening with the concentration of someone who knew there had been a door.
+Later, during the chairman's speech, she noticed that the music had stopped. A phone lay dark beside the serving dishes. She had missed the moment it went quiet; people had been changing places, and Sanna had come round to ask her about an expense claim.
 
-Renske found him near the stairs.
+The speech was taking longer than the dinner. Small cues appeared in the chairman's glasses whenever he hesitated. When the connection failed, he had to ask somebody where he had got to. That improved matters. He told a story about sleeping in the exchange during a power failure. Two people interrupted to say he had arrived in the morning with coffee. Renske remembered the coffee too. It had been very welcome.
 
-“The music stopped,” she said.
+Pieter corrected the date. The chairman accepted the correction and began explaining why the other year had been in his notes.
 
-“I noticed.”
+Oh, Pieter. They had nearly been finished.
 
-“Eventually. You changed before that.”
+When the applause ended, she turned to him, but he was already asking the treasurer something. She went to find Sanna instead.
 
-“I was tired.”
+The expenses were three months of lunches charged under professional leadership. There was no lunch budget. Renske checked the entries and asked Sanna to bring the chairman over. She found Pieter near the stairs with his coat over his arm again.
 
-“You were tired while it was playing.”
+“Are you going?”
 
-“The room got louder.”
+“I was looking at the trams.”
 
-“No. Less organized, maybe. You started trying to solve every sentence again.”
+“Stay a bit.”
 
-Pieter looked into the room. The chairman was speaking without cues now. His agent had lost the building network and he had become warmer, less accurate and easier to interrupt.
+Pieter looked back into the room. “I seem to have stopped knowing when to talk.”
 
-Renske had not intended to solve Pieter. She was trying to describe what she had seen before he turned it into an account of himself.
+She leaned against the wall beside him. The stairwell was cooler. Through the open window came a burst of laughter from downstairs.
 
-“You were waiting differently,” she said. “Not well, exactly. But you left places for people.”
+“You were waiting for me,” she said. “When I was telling Sanna about the table. I thought you were going to explain before I got to the stairs.”
 
-“The track had a strong beat.”
+“You left out the turn.”
 
-“It was not the quality of the music.”
+“I know. It wasn't the interesting part.”
 
-“The broken speaker may have mattered. The delay between—”
+“It was at the time.”
 
-“Pieter.”
+She smiled. He moved his coat to his other arm.
 
-He stopped.
+“It was easier talking to you while the music was on,” she said.
 
-The public persona offered stillness, eye contact, an attentive half-smile. He selected it too consciously.
+“I was less tired.”
 
-Renske noticed that as well.
+“So was I.”
 
-“You and Leila are trying to give the signals back to you somehow,” she said. “Not just measure them.”
+He looked back at the speakers, one of which was now making a faint intermittent crackle.
 
-“Eventually. We can detect change. We do not know which changes matter.”
+“I could hear when a phrase was going to end,” he said. “I wasn't counting. There was something to follow while I waited.”
 
-“And you keep talking about categories because categories are what you know how to build.”
+She asked him which phrase. He described the brass coming in, the gaps before it returned, then sang a little of it. She recognised it despite his singing.
 
-“They are useful.”
+“Could you use something like that?” she asked. “For what you and Leila are doing?”
 
-“So are tables. You do not sit on every problem.”
+“Possibly. We would have to decide what the sound meant.”
 
-“What would you use instead?”
+“Would you?”
 
-“I don’t know. Something that happens while the conversation happens. Not a dashboard you check after you have already missed it.”
+He looked at her.
 
-“A warning.”
+“You didn't tonight.”
 
-“That would make you wait for failure.”
+“It wasn't telling me anything about myself.”
 
-“Rhythm?”
+“No.”
 
-She looked into the room.
+He went on thinking, his mouth moving slightly. Renske waited, but he was looking at the speakers again.
 
-The phone had cooled enough to restart. The track returned from the beginning without anyone choosing it. A few people turned toward the speaker.
+Sanna called her name. The chairman was disputing the lunches.
 
-Pieter’s gaze moved with the bass line and settled on Sanna just before she raised a hand to summon them back to the table.
+“Come back in,” Renske said.
 
-Renske saw him see it.
+Pieter hung his coat over a chair and followed her.
 
-“Maybe,” she said. “Something like that.”
+The music returned while they were looking through the claims. Someone turned it down because the chairman could not hear. There was no more sitting with Pieter by the window. He stayed until about nine, mostly listening, and carried two folding chairs downstairs when Sanna asked the nearest person.
 
-Sanna called her name.
-
-The treasurer had found a discrepancy in the departing chairman’s expenses: three months of professional-leadership lunches charged to a cooperative with no lunch budget.
-
-Renske returned to the table.
-
-The discussion lasted until nearly midnight. Pieter stayed but did not become part of the room in the same way again. When he left, he carried two folding chairs downstairs because Sanna asked the nearest person.
-
-Renske found the chairman’s agent still connected to the wall display. It had generated a summary in which his departure was approved unanimously and no discrepancy had been found.
-
-She sent the recording to the board archive.
-
-> Human minutes to follow.
+Renske found the chairman's agent still connected to the wall display. It had generated a summary in which his departure was approved unanimously and no discrepancy had been found. She sent the recording to the board archive with **Human minutes to follow**, then closed it before she could begin writing them.
 
 On the tram home, Pieter wrote:
 
@@ -5987,13 +5975,13 @@ Renske answered:
 
 His reply appeared, vanished and returned.
 
-> No. You didn’t.
+> No. You didn't.
 
 Her mother called before the tram crossed the river and asked whether Thursday dinner was still happening.
 
 “It happened tonight.”
 
-A pause. The television in the background.
+There was a pause, the television audible behind it.
 
 “I know,” her mother said. “I wanted to see if you did.”
 
@@ -6009,11 +5997,9 @@ A pause. The television in the background.
 
 “What did you eat?”
 
-Renske told her.
+Renske told her. Her mother remembered the restaurant downstairs, the exchange opening in 1987 and the mayor arriving in a blue car. She did not remember that Renske had explained the dinner that morning.
 
-Her mother remembered the restaurant downstairs, the exchange opening in 1987 and the mayor arriving in a blue car. She did not remember that Renske had explained the dinner that morning.
-
-By the time Renske reached home, Pieter’s message had acquired another line.
+By the time Renske reached home, Pieter's message had acquired another line.
 
 > I think you found the interface.
 

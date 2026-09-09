@@ -1,6 +1,33 @@
 # Status
 
-Last updated: 2026-09-08
+Last updated: 2026-09-09
+
+## Approved Renske viewpoint revision — 9 September 2026
+
+The sequential review has reached “The room above the exchange — 2025.” After
+reviewing Renske across Books I and III and the character notes, the author
+requested a provisional trial of narration shaped by her viewpoint. The original
+and first trial remain in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-ROOM-ABOVE-THE-EXCHANGE-{BEFORE,REVISED}-2026-09-09.md`.
+The author found the first trial too tentative and expansive compared with HIP's
+Renske and requested a second version. That trial is
+`COLLAPSE-ROOM-ABOVE-THE-EXCHANGE-REVISED-V2-2026-09-09.md` in the same folder:
+1,552 words, restoring practical confidence and reducing narrated self-correction.
+The author preferred V2 and requested light tidying of cumbersome sentences.
+The tidied trial is `COLLAPSE-ROOM-ABOVE-THE-EXCHANGE-REVISED-V3-2026-09-09.md`:
+1,525 words, with eight sentence-level edits. V2 remains preserved for comparison.
+The author approved restoring the compact invitation-drafting paragraph and
+integrating that version. **Book I V7 and its rebuilt EPUB now contain the approved
+1,533-word chapter verbatim.** The standalone is
+`COLLAPSE-ROOM-ABOVE-THE-EXCHANGE-APPROVED-2026-09-09.md` in the same folder.
+All comparison trials remain unchanged.
+The subsequent timing repair moves Pieter's departure from nearly midnight to
+about nine, so the mother's call on Renske's way home occurs during the evening.
+The approved standalone, V7 and its EPUB include this repair. See
+`planning/BOOK-I-ROOM-ABOVE-THE-EXCHANGE-REVIEW-2026-09-09.md` for the review,
+voice experiment, new fictional material and comparison trade-offs. Resume with
+**“The wrong product — 2026.”** This supersedes the completed-through-Tuesday
+resume position recorded below; no trial remains awaiting integration.
 
 ## Current phase
 

@@ -2,6 +2,24 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-09-09 — Approve the Renske viewpoint revision
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Integrate the tidied third trial of “The room above the exchange — 2025,” with
+the compact invitation paragraph restoring Renske's drafting and deletion. Keep
+her practical confidence and shared enjoyment; let uncertainty concern Pieter
+without becoming continuous self-monitoring. The narration follows her viewpoint
+without using cumbersome sentences as its distinguishing feature. The music
+observation remains promising and partial; the mother's call and unanswered final
+message remain. This refines the existing viewpoint principle without settling
+her relationship or importing the older prototype's biography.
+
+The approved standalone is preserved alongside the original and all three trials.
+Book I V7 and its verified rebuilt EPUB contain it verbatim. Resume sequential
+review at “The wrong product — 2026.” See
+`planning/BOOK-I-ROOM-ABOVE-THE-EXCHANGE-REVIEW-2026-09-09.md`.
+
 ### 2026-09-08 — Approve “Tuesday”; pause sequential review
 
 **Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7

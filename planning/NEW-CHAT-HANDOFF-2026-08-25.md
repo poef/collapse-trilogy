@@ -10,12 +10,17 @@ The collaborator should act as a critical literary collaborator, not a reflexive
 helpful assistant. Challenge ideas when they weaken the novels, preserve residue,
 and do not turn every scene into optimized thematic machinery.
 
-## Resume point — 8 September 2026
+## Resume point — 9 September 2026
 
-The author paused the sequential Book I prose review after approving “Tuesday —
+The sequential Book I prose review has completed “The room above the exchange —
 2025.” All approved revisions through that chapter are integrated into V7 and
 its verified EPUB; comparison drafts remain in `manuscript/book-1-provisional-chapters/`.
-Resume with **“The room above the exchange — 2025”**, a Renske viewpoint chapter.
+The approved Renske revision retains practical confidence, shared enjoyment and
+the invitation-drafting vulnerability. Preserve viewpoint-specific attention
+without making her generally tentative or the sentences cumbersome. See
+`planning/BOOK-I-ROOM-ABOVE-THE-EXCHANGE-REVIEW-2026-09-09.md` for the experiment's
+history and approved standalone. No trial remains awaiting integration.
+Resume with **“The wrong product — 2026.”**
 Review first, draft provisionally when requested, and integrate only after approval.
 Do not fill the eight-year gap before the neural-company chapters: the author
 explicitly values Pieter's selection of relevant experiences over complete biography.
