@@ -240,3 +240,16 @@ Current diagnostic question:
 Does the book now read as a thriller in which Samira's wound opens a concrete
 investigation, Moth and Pieter identify the larger mechanism, and Anouk's childhood
 turns the mechanism into faces before the old name is publicly revealed?
+
+
+## Pending continuity work after Book I approval — 10 September 2026
+
+The author approved recording the concerns in
+[Amsterdam investigation continuity revision notes](BOOK-II-AMSTERDAM-INVESTIGATION-CONTINUITY-REVISION-NOTES-2026-09-10.md).
+Keep the approved Book I ending. Connect the consultancy generations and two
+decision points, give the eleven seconds and second receiver an investigative
+outcome, and distinguish the later preservation request from the earlier approval
+copy. The causal mechanism remains open; these are revision debts, not prose
+changes or a supersession of the thriller direction above. Preserve the uncertain
+rescue counterfactual and the emotional work in “No Blessing,” “What We Saw” and
+“Allowed To End.”

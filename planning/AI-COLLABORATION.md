@@ -288,3 +288,13 @@ process and responsibility, and avoid claiming greatness for the result.
 > have written alone in this form. It is a record of collaboration under
 > acceleration, and of the human judgment required to keep acceleration from
 > mistaking itself for meaning.
+
+
+## Book I disclosure and author name — 10 September 2026
+
+The author chose **Auke van Slooten** for publication and requested an explicit
+Book I afterword naming ChatGPT's extensive roles as writer, editor and critic.
+The name is implemented in Book I's title matter and EPUB metadata. The afterword
+is provisional; see `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+Earlier anonymity/pseudonym explorations remain history. The possible Book III
+afterword above is not silently rewritten or treated as the approved Book I text.

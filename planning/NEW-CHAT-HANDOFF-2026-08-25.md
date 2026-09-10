@@ -10,6 +10,285 @@ The collaborator should act as a critical literary collaborator, not a reflexive
 helpful assistant. Challenge ideas when they weaken the novels, preserve residue,
 and do not turn every scene into optimized thematic machinery.
 
+## Candidate dialogue diagnostic for Books II and III — 10 September 2026
+
+At the author's request, `planning/BOOK-II-III-DIALOGUE-DIAGNOSTIC-CANDIDATE-2026-09-10.md`
+records the Recall-aware voice discussion for possible later review. It separates
+shared-context ellipsis from rhetorical sameness and adds a reader-consequence
+check to the critic's three questions. It retains cautions about successful Recall,
+ordinary human understanding, cultural variation and voices reduced to functions.
+This is a candidate method, not an adopted craft rule or an audit finding.
+The older August semantic-layer note is linked; its categorical off-Recall fluency
+contrast is flagged for testing, not silently superseded. No manuscripts changed.
+
+## Front-matter title simplified — 10 September 2026
+
+At the author's request, the front-matter page now reads **Emergence**, followed
+by Auke van Slooten and the existing fiction notice. The Collapse heading and
+Book I subtitle are removed from active V7 Markdown and the EPUB in
+`books/Collapse - Emergence.epub`; its contents entry now reads Emergence.
+This extends the preceding cover-only change to the interior title presentation.
+All narrative, afterword, cover and CSS documents are unchanged; links verified.
+EPUB filename and bibliographic metadata remain unchanged.
+
+## Cleaner cover and new EPUB location — 10 September 2026
+
+The author requested a cleaner cover using the corrected red-mug artwork
+`cover-art/ChatGPT Image Sep 10, 2026, 08_10_58 PM.png`. The new derivative is
+`cover-art/EMERGENCE-COVER-V2.png`, showing only **Emergence** and **Auke van Slooten**.
+This supersedes the earlier cover source and its Collapse / Book I typography.
+Earlier artwork and finished cover are preserved. Prompt and provenance:
+`cover-art/EMERGENCE-COVER-V2-PROMPT.md`.
+
+The author moved and renamed the active Book I EPUB to
+`books/Collapse - Emergence.epub`. Update that file for future builds; do not
+recreate the old manuscript-directory EPUB. Markdown authority remains
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`. Use the V2 cover with the existing
+build flags below, including `--epub-title-page=false`. Interior titles and
+metadata are unchanged: this request changes the cover presentation only.
+The EPUB's embedded cover was replaced and every other archive entry verified
+byte-identical. Verification: `/tmp/collapse-clean-cover-2026-09-10/verification.json`.
+
+## EPUB title page removed — 10 September 2026
+
+At the author's request, the generated title-only page after the cover is removed.
+The cover now leads directly to the manuscript front matter and fiction notice.
+Use `--epub-title-page=false` for all future Book I builds, in addition to the
+cover, metadata and movement settings below. Manuscript text, cover, afterword,
+CSS and all chapter documents are unchanged; EPUB internal links were verified.
+This supersedes the earlier generated-title-page presentation.
+
+## Cover, afterword and fiction notice — integrated, 10 September 2026
+
+The author approved adding the red-mug cover, the personally revised afterword
+and the existing fiction notice. Book I V7 and its rebuilt, verified EPUB now
+include all three. The afterword retains the author's exact wording and
+*Author-Director* signature, name and Enschede/date on separate lines; the earlier
+explanatory role paragraph was removed by the author. It is separate back matter,
+outside Movement V, with its own contents entry. The notice is in front matter.
+
+This supersedes the provisional/unintegrated status and word counts below.
+The standalone drafts remain comparison sources; no publication prose is pending.
+All 46 narrative chapters and five movements are unchanged. Books II and III
+and the original artwork are unchanged.
+
+**Build authority:** retain `--toc-depth=2 --split-level=2`,
+`--metadata=author:"Auke van Slooten"`, title `Collapse: Emergence`,
+language `en`, existing CSS, and
+`--epub-cover-image=cover-art/COLLAPSE-BOOK-I-EMERGENCE-COVER.png`.
+Cover source and typography prompt are recorded in
+`cover-art/COLLAPSE-BOOK-I-EMERGENCE-COVER-PROMPT.md`.
+See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+
+## Afterword adds author-director role — provisional, 10 September 2026
+
+At the author's request, the current afterword uses “author-director” and explains
+it as shaping the project, directing revisions and selecting the final text rather
+than writing all the prose oneself. It is 123 words. The preceding 99-word trial
+is preserved as `COLLAPSE-AFTERWORD-BEFORE-AUTHOR-DIRECTOR-2026-09-10.md`.
+Afterword and fiction notice remain unintegrated; manuscript and EPUB are unchanged.
+See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+
+## Afterword simplified — still provisional, 10 September 2026
+
+The author requested less thematic framing to avoid anticipating Book III's
+reveal. The current `COLLAPSE-AFTERWORD-PROVISIONAL-2026-09-10.md` is 99 words,
+limited to explicit ChatGPT writing/editing/criticism credit and the drafting
+process. The 268-word first trial is preserved as
+`COLLAPSE-AFTERWORD-BEFORE-SIMPLIFICATION-2026-09-10.md` in the same directory.
+The afterword and unchanged fiction notice still await approval. No manuscript
+or EPUB changed. See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+
+## Author credit added; publication text provisional — 10 September 2026
+
+Auke van Slooten is now credited in Book I V7's title matter and the rebuilt,
+verified EPUB's title page and author metadata. The author requested an afterword
+disclosing extensive ChatGPT use as writer, editor and critic. That afterword and
+a proposed fiction notice are separate, unintegrated drafts in
+`manuscript/book-1-provisional-chapters/COLLAPSE-{AFTERWORD,FICTION-NOTICE}-PROVISIONAL-2026-09-10.md`.
+See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+
+The proposed notice acknowledges autobiographical sources instead of asserting
+all resemblance is unintentional. Its wording and the afterword await author
+judgment. Narrative prose and five-movement structure are unchanged; the chapter
+review remains complete. Future Book I EPUB builds must include
+`--metadata=author:"Auke van Slooten"` and retain `--toc-depth=2 --split-level=2`.
+Earlier statements that no prose draft is pending exclude these new publication
+texts and are superseded to that extent.
+
+## Five Book I movements restored — integrated, 10 September 2026
+
+The author requested the five movements from the first version. Book I V7 and
+its rebuilt, verified EPUB now restore the boundaries preserved by the five
+original component drafts. See `planning/BOOK-I-FIVE-MOVEMENTS-RESTORED-2026-09-10.md`.
+The movements begin with “There was no back,” “At first there was no we,”
+“The Neer Camp,” “Terms,” and “No confirmation, no memory.” They contain
+11 / 7 / 8 / 11 / 9 chapters. All 46 chapter texts and their order are unchanged.
+The first divider precedes the confession, which still leads directly into Berlin.
+
+**Current formatting/build authority:** movement headings are level 1, narrative
+chapter headings level 2, and internal headings level 3. Build Book I EPUB with
+`--toc-depth=2 --split-level=2`; do not reuse the earlier depth-1 settings or
+level-1 chapter extraction assumptions. The EPUB contents nests chapters beneath
+movements and retains separate chapter documents. The preceding manuscript is
+preserved as `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-MOVEMENTS-2026-09-10.md`.
+No prose trial is pending. Book II revision concerns below remain recorded work.
+
+## Book II continuity concerns recorded — 10 September 2026
+
+The author agreed to keep Book I's approved ending and record a focused set of
+Book II revision concerns. See `planning/BOOK-II-AMSTERDAM-INVESTIGATION-CONTINUITY-REVISION-NOTES-2026-09-10.md`.
+The later pass should connect the 2011 consultancy to Veld & Co. (2037), clarify
+the relationship between the early 14:07 message handling and the later closure
+decision, account explicitly for the eleven seconds and second receiver, and
+distinguish the approval copy from preservation of the pre-review incident state.
+
+The causal relationship between the two decision points remains unresolved;
+no mechanism is selected by this note. Preserve uncertainty about survival and
+Pieter's responsibility. These are recorded revision debts, not drafted repairs
+or authorization to begin a prose pass. Book I's chapter review remains complete;
+all manuscripts and EPUBs are unchanged by this planning update.
+
+## Approved “The record” — Book I chapter pass complete, 10 September 2026
+
+The author approved the 1,623-word revised ending after the critic's review.
+Book I V7 and its rebuilt, verified EPUB contain the REVISED standalone verbatim.
+The 1,770-word original remains preserved alongside it in
+`manuscript/book-1-provisional-chapters/COLLAPSE-RECORD-{BEFORE,REVISED}-2026-09-10.md`.
+See `planning/BOOK-I-RECORD-REVIEW-2026-09-10.md` for provenance and trade-offs.
+
+The ending reveals what Samira could not see during the catastrophe, preserves
+uncertainty about rescue, and makes Pieter's continuing ability to defend his work
+part of the loss. The current approval relies on assurance attributed to the
+2011 dissolved consultancy; the renewed-credential mechanism is superseded.
+The deferred Book I credential repair is now integrated. The distinct 2037
+Veld & Co. entity and the explanation of the lineage remain for Book II.
+Samira's refusal and the retrospective connection to the opening remain.
+
+This completes the sequential Book I chapter-review pass. No provisional chapter
+awaits approval. This is not a full fresh read-through or comprehensive trilogy
+continuity audit. Books II and III are unchanged by this integration. Do not begin
+new review or revision automatically. Earlier pending and resume statements below
+are superseded.
+
+## Provisional “The record” — awaiting approval, 10 September 2026
+
+The author requested a revision under explicit ending guardrails: Book I must
+hurt, partly earn the opening confession, and open Book II's mystery without
+outside interference absolving Pieter. The 1,623-word REVISED standalone and exact
+1,770-word BEFORE are in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-RECORD-{BEFORE,REVISED}-2026-09-10.md`. See
+`planning/BOOK-I-RECORD-REVIEW-2026-09-10.md` for changes and trade-offs.
+
+The pause is discovered here. Pieter recognizes work he can still defend; the
+settlement/door distinction and transponder are clearer. A current approval relies
+on assurance attributed to the 2011 dissolved consultancy, without a new signing
+credential or an explanation of how the influence persists. Samira's question
+prevents the discovery from offering absolution. The reconstruction refusal and
+retrospective numbering remain. “Buffer” and the empty-square printer hook are
+removed. Book I V7 and its EPUB remain unchanged pending author judgment.
+The credential repair is proposed in this trial, not yet integrated. Book II is
+unchanged. Approval would complete the sequential chapter pass, not a full new
+read-through or comprehensive trilogy audit. Earlier resume statements are
+superseded.
+
+## Approved “Amsterdam Centraal” — integrated, 10 September 2026
+
+The author approved the 1,915-word version withholding the pause and explicit
+incorporation disclosure. It is integrated verbatim into Book I V7 and its
+rebuilt, verified EPUB. The exact original and preceding trial remain in
+`manuscript/book-1-provisional-chapters/`; the approved text is
+`COLLAPSE-AMSTERDAM-CENTRAAL-REVISED-2026-09-10.md`. See
+`planning/BOOK-I-AMSTERDAM-CENTRAAL-REVIEW-2026-09-10.md` for provenance.
+
+Preserve the distinction between Samira's immediate uncertainty and the later
+investigation's account of what her claim changed. The western stairs, telephone
+correction, natural reassurance and unchanged ending remain. No trial is pending.
+Resume the chapter review at **“The record — Amsterdam, October 2048,”** including
+the deferred consultancy-credential repair. Earlier pending and resume statements
+below are superseded.
+
+## Provisional “Amsterdam Centraal”: withheld incorporation — 10 September 2026
+
+The author chose to reserve the visible pause and confirmation of the claim's
+incorporation for “The record.” The new 1,915-word REVISED standalone preserves
+Samira's uncertainty about what acknowledgment accomplishes. Its final display
+says the claim is retained for audit and rescue planning, without asserting that
+it was excluded from the decision. The assistant offers practical reassurance
+about rescue. The western stairs, telephone correction, crowd cuts, “Keep the
+door open,” countdown and ending remain.
+
+Files are in `manuscript/book-1-provisional-chapters/`:
+`COLLAPSE-AMSTERDAM-CENTRAAL-REVISED-2026-09-10.md` is the current trial;
+`COLLAPSE-AMSTERDAM-CENTRAAL-BEFORE-WITHHELD-INCORPORATION-2026-09-10.md`
+preserves the preceding 1,935-word trial. The exact 1,989-word original remains
+BEFORE. See `planning/BOOK-I-AMSTERDAM-CENTRAAL-REVIEW-2026-09-10.md`.
+Book I V7 and its EPUB remain unchanged. Await author judgment before integration.
+This explicitly supersedes the prior trial's early disclosure of incorporation.
+After approval, review “The record,” including the deferred credential repair.
+
+## Provisional “Amsterdam Centraal” — awaiting approval, 10 September 2026
+
+The author requested a restrained trial following review. The 1,935-word revision
+and exact 1,989-word original are in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-AMSTERDAM-CENTRAAL-{BEFORE,REVISED}-2026-09-10.md`. See
+`planning/BOOK-I-AMSTERDAM-CENTRAAL-REVIEW-2026-09-10.md` for scope and trade-offs.
+
+The trial clarifies why the western hall still needs protection after the eastern
+zone empties, makes the claim's brief effect on the countdown visible, and replaces
+the final “not composable” display with its inclusion in the isolation review.
+Samira asks to keep the door open. Some repeated crowd and institutional detail
+is trimmed; the countdown, family exchanges and ending remain. Book I V7 and its
+EPUB are unchanged. Await the author's judgment before integration.
+After approval, review “The record,” including the deferred credential repair.
+Earlier no-pending-trial and resume statements below are superseded.
+
+## Approved separation/civic revisions — integrated, 10 September 2026
+
+The author approved all three revisions after reading them, including the final
+48-word coordination addition in Nijmegen. Book I V7 and its rebuilt, verified
+EPUB contain “The shared account” (1,134 words), “The city remembers” (1,142 words)
+and “The right to opacity” (1,297 words) verbatim from the REVISED standalones.
+The 3,573-word combined reading copy, originals and earlier trial remain in
+`manuscript/book-1-provisional-chapters/`. See
+`planning/BOOK-I-CIVIC-RECALL-SEQUENCE-REVIEW-2026-09-10.md` for provenance.
+
+Preserve Jasper's release from continuing mutual rules, the city's useful
+coordination and Pieter's partial view, and the distinction between consenting
+to experience a reconstruction and committing it to an archive. The restaurant
+ending is unchanged. Both Henk episodes remain in the earlier manuscript; the
+approved callback selects the cursor reversal and lunch. The author also accepted
+Recall's name first appearing without a naming scene in “The red mug.”
+
+No trial remains pending. “The cheese is not neutral” was reviewed and retained
+unchanged. Resume with **“Amsterdam Centraal — October 2048,”** then “The record.”
+The known consultancy-credential continuity issue remains for that ending review.
+Earlier pending and resume statements below are superseded.
+
+## Provisional separation/civic revisions — awaiting approval, 10 September 2026
+
+The author accepted the review of the next four chapters. “The cheese is not
+neutral” is retained unchanged; its review is complete. The other three chapters
+have new provisional standalones and a combined reading copy in
+`manuscript/book-1-provisional-chapters/`:
+`COLLAPSE-CIVIC-RECALL-SEQUENCE-{BEFORE,REVISED}-2026-09-10.md`.
+Original: 3,856 words. Trial: 3,573 words. See
+`planning/BOOK-I-CIVIC-RECALL-SEQUENCE-REVIEW-2026-09-10.md` for files and trade-offs.
+
+“The shared account” has one clarifying Jasper line. “The city remembers” retains
+successful evacuation while repairing Henk's callback and reducing explanations.
+“The right to opacity” clarifies permitted reconstruction without storage,
+locates the refuge in Amsterdam, and gives the station's alternative a credible
+case. The emergency exception, refuge extension and restaurant ending remain.
+Following critic feedback, the author requested a 48-word addition to Nijmegen:
+Pieter sees coordinated journeys before he can trace how they came together.
+The chapter is now 1,142 words; the preceding trial and bundle are preserved as
+BEFORE-EMERGENCE-ADDITION comparisons. The other two trials are unchanged.
+Book I V7 and its EPUB are unchanged. Await author approval of these trials.
+After integration, resume “Amsterdam Centraal,” then “The record”; the known
+credential repair remains separate. Earlier pending and resume statements below
+are superseded.
+
 ## Approved early Recall sequence — integrated, 10 September 2026
 
 The author approved all three revisions, including the restored household

@@ -1,0 +1,17 @@
+{
+  "cover": "visually checked; exact image embedded, cover-image metadata and first spine item verified",
+  "author": "Auke van Slooten",
+  "afterword_and_fiction_notice": "approved standalone wording integrated verbatim",
+  "signature_line_breaks": 2,
+  "narrative_chapters": 46,
+  "movement_chapter_counts": [
+    11,
+    7,
+    8,
+    11,
+    9
+  ],
+  "existing_narrative_and_movement_epub_documents": "byte-identical",
+  "contents_xml_links_css_fulltext": "verified",
+  "other_manuscripts_and_original_artwork": "unchanged"
+}

@@ -1,5 +1,20 @@
 # Amsterdam credential continuity — revision note
 
+## Current status — approved and integrated, 10 September 2026
+
+The author approved the revised “The record”; Book I V7 and its EPUB now contain
+it. The 2046 renewed-credential passage is superseded by a valid current service
+approval relying on assurance attributed to the dissolved 2011 consultancy, with
+no new review attached. Dissolution is correctly recorded. No active credential
+is claimed for the dead company. The 2037 Veld & Co. entity and its lineage remain
+for Book II. The anomaly is discovered without its full explanation or proof of
+malice, and it does not absolve Pieter or establish a guaranteed lost rescue.
+
+The deferred Book I repair is complete. Books II and III are unchanged. Original
+prose and earlier planning below remain provenance; their deferred/provisional
+statuses are superseded. See `planning/BOOK-I-RECORD-REVIEW-2026-09-10.md`.
+
+
 **Status: DEFERRED REPAIR. Author-approved direction — 8 September 2026.**
 Align Book I’s ending with Book II’s account of authority persisting through
 surrounding systems. Preserve the current prose as revision history; this note
@@ -65,3 +80,19 @@ Check the two chapters side by side after the repair. The remaining decision is
 how to make Pieter’s limited discovery clear and unsettling while leaving Moth
 new investigative work. No replacement prose or new credential mechanism is
 approved by this note.
+
+
+## Provisional implementation — 10 September 2026
+
+The author prioritized Book I's emotional ending and a restrained Book II hook.
+The new `COLLAPSE-RECORD-REVISED-2026-09-10.md` trial removes the dead company's
+renewed credential. A valid current service approval counts assurance attributed
+to the 2011 consultancy as independent review; the dissolution is correctly
+recorded, and no new review is attached. Pieter discovers the anomaly without
+explaining how the authority persisted. The 2037 Veld & Co. entity and its history
+remain for Book II. Outside influence does not explain away the unchanged rule.
+
+This is proposed prose, not integration. The active manuscript still contains the
+original credential passage. See `planning/BOOK-I-RECORD-REVIEW-2026-09-10.md` for
+new fiction and trade-offs; await the author's judgment before marking this repair
+implemented.

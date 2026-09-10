@@ -1,6 +1,8 @@
-# Collapse
+# Emergence
 
-## Book I — Emergence
+Auke van Slooten
+
+This is a work of fiction. Some scenes draw on the author's experiences. The characters are fictional, and their actions, relationships and dialogue should not be read as accounts of actual people.
 
 <!--
 Version 7 active working manuscript. On 8 September 2026 the author approved
@@ -47,6 +49,8 @@ Naming decisions:
 - StudentNet: the student association governing the student side of CampusNet.
 -->
 
+# Movement I
+
 <div class="page-break"></div>
 
 <div class="confession-page">
@@ -59,7 +63,7 @@ Naming decisions:
 
 <div class="page-break"></div>
 
-# There was no back — 9 November 1989
+## There was no back — 9 November 1989
 
 The crowd turned and took me with it.
 
@@ -249,7 +253,7 @@ It was. I waved again and began squeezing between the people standing in the roa
 
 
 
-# Almost there is not there
+## Almost there is not there
 
 The telephone accepted one Deutschmark at a time and returned none of them.
 
@@ -544,7 +548,7 @@ Someone handed me a mug. Koen took the remaining chair and began looking through
 He went on turning pages. I drank the coffee and waited for a chance to ask about the building.
 
 
-# One important ingredient
+## One important ingredient
 
 Thursday did not begin at a fixed time.
 
@@ -787,7 +791,7 @@ On the way back to my room, I carried the container in both hands because the li
 Warm onion smell escaped into the cold stairwell.
 
 
-# The crypt is still broken — 1991
+## The crypt is still broken — 1991
 
 Underworld was text, but calling it only text was like calling the university only concrete.
 
@@ -983,7 +987,7 @@ Conversation was easier there. The screen announced who entered and who left. If
 Eva put the folded sheets beside the keyboard. She left one flat, with the pencil across it, and went to see whether Marit wanted coffee.
 
 
-# The information stopped — Canterbury, 1992
+## The information stopped — Canterbury, 1992
 
 It was the last holiday we took as a family.
 
@@ -1026,7 +1030,7 @@ Outside, he complained that the cassette contained too much music and not enough
 I agreed with him.
 
 
-# Not an access problem
+## Not an access problem
 
 By then Crosslink was only the first part of the route.
 
@@ -1289,7 +1293,7 @@ He poured water into two mugs and handed me one.
 “Do you still have my blue screwdriver?”
 
 
-# Two rectangles and a line
+## Two rectangles and a line
 
 The university did not want us to run the network.
 
@@ -1492,7 +1496,7 @@ On the stairs, Marit asked me to write down what we had changed.
 We stopped on the landing. She gave me the back of the paper with the room number on it, and I borrowed her pen.
 
 
-# Including zero
+## Including zero
 
 The Internet arrived in the student flats gradually enough that nobody agreed on when it had happened. At first you needed a particular account on a particular university machine. Then there were more accounts, then cables, then one afternoon somebody complained that the Internet was down as though it were electricity.
 
@@ -1745,7 +1749,7 @@ I looked at the message.
 “I don’t know.”
 
 
-# The first thing we built was a queue
+## The first thing we built was a queue
 
 The first thing we built at HIP was a queue.
 
@@ -1893,7 +1897,7 @@ She handed me half the bread. I had eaten most of it before I thought to ask wha
 
 Across the field, pegs moved from the clothesline to cables. Lights appeared inside tents.
 
-# Your Internet is blue
+## Your Internet is blue
 
 By Friday afternoon, the field contained more computers than the company where I worked and fewer dry chairs than Marit’s student room had once contained.
 
@@ -2272,7 +2276,7 @@ The French participant looked at me. I looked at him.
 
 He closed the terminal window and checked the cable again.
 
-# Call when nothing happens
+## Call when nothing happens
 
 Outside, camp infrastructure had already begun to contract. Participants with long journeys were taking down tents. Cars moved carefully between pedestrians.
 
@@ -2618,7 +2622,9 @@ She answered with “Nothing happened,” before I could speak.
 
 We talked for an hour.
 
-# At first there was no we
+# Movement II
+
+## At first there was no we
 
 The image disappeared when the editor changed the title because the title was also the filename.
 
@@ -2812,7 +2818,7 @@ Koen brought beer. Bram brought food. Sander brought a list of functions the rep
 
 We drank what remained.
 
-# The apple is divisible
+## The apple is divisible
 
 The company began work each day when the second person arrived.
 
@@ -3024,7 +3030,7 @@ She told me. I got one name wrong. She corrected me and continued.
 
 When her half hour ended, three people were waiting in the corridor. Renske went back inside with the uneaten half of her sandwich.
 
-# Heating works when the building believes in winter
+## Heating works when the building believes in winter
 
 We moved out of my living room because the fifth monitor would not fit.
 
@@ -3172,7 +3178,7 @@ At four, people slept in chairs and beneath desks. Ivo and I walked past the rac
 
 An alert sounded in the operations room. We went back to see which old machine had remembered a different century.
 
-# The Saturday blast — 13 May 2000
+## The Saturday blast — 13 May 2000
 
 The first explosion sounded like the university’s high-pressure laboratory had failed again.
 
@@ -3232,7 +3238,7 @@ I told him his mother had asked me to tell him to come home.
 
 The channel continued with names I did not recognize.
 
-# Cash damage
+## Cash damage
 
 The bank balance was fourteen thousand, eight hundred and twelve guilders.
 
@@ -3332,7 +3338,7 @@ The company had enough cash for the week. On Monday, another invoice became late
 
 Niels erased the date beside it and wrote a new one underneath.
 
-# The first service provided by finance is regret
+## The first service provided by finance is regret
 
 Ivo asked me to help carry a server. Its box had a globe on it, surrounded by arrows, and the machine inside was heavier than the one we had moved the previous week.
 
@@ -3558,7 +3564,7 @@ The laughter arrived unevenly. Sander joined late. Bram did not finish his wine.
 
 A client called about a broken form. Koen answered and spent ten minutes discovering that the user had entered a date in the wrong field. When he hung up, the office returned to the accounts still open on the table.
 
-# Any channel. Now. — 11 September 2001
+## Any channel. Now. — 11 September 2001
 
 The telephone rings a little before three.
 
@@ -3653,7 +3659,9 @@ The telephone is still against my ear. Neither of us is speaking.
 
 On television, the aircraft enters the frame again.
 
-# The Neer Camp — Third Day
+# Movement III
+
+## The Neer Camp — Third Day
 
 “Three times Rom has passed through our camp,” Jorren said, “and three times the warriors who took Neer’s silver have arrived in time to count what remained.”
 
@@ -4052,7 +4060,7 @@ The former chief walked past carrying the axe in a bin bag.
 
 Pieter stepped aside before remembering there was room.
 
-# Financial wizard — 2002
+## Financial wizard — 2002
 
 The journalist wanted to photograph me beside the servers.
 
@@ -4134,7 +4142,7 @@ Bram sat at the other end of the table. He did not look up.
 
 The article appeared three weeks later.
 
-## THE FINANCIAL WIZARD OF THE WEB
+### THE FINANCIAL WIZARD OF THE WEB
 
 The opening paragraph described a hacker-turned-entrepreneur who had anticipated the collapse of Internet infrastructure companies and used the proceeds to protect his young software firm. It mentioned the other owners in the fourth paragraph and the hosting company near the end.
 
@@ -4167,7 +4175,7 @@ We won the work.
 The article remained on the office door. Above Koen’s handwriting, the photograph showed the locked corridor, a strip of light from Ivo’s server room, and me standing where Bram and the monitor had been.
 
 
-# The wizard at the table — 2003
+## The wizard at the table — 2003
 
 The conference placed me between a bank economist and a man who had founded three Internet companies, two of them after the first had failed.
 
@@ -4307,7 +4315,7 @@ The customer said something I could not hear. Bram listened.
 
 “No,” he said. “That is not worse.”
 
-# The shape changed — 2004–2011
+## The shape changed — 2004–2011
 
 Pieter Vos Software still existed.
 
@@ -4703,7 +4711,7 @@ I sent the badge to Koen.
 
 He returned it with **FORMERLY** written above both companies.
 
-# This is not meaningful — 2012
+## This is not meaningful — 2012
 
 Renske accepted a job in Delft before she told me she had applied for it.
 
@@ -4975,7 +4983,7 @@ Afterward I checked the timetable to Delft.
 
 The next train left in thirty-eight minutes.
 
-# Mostly money at the moment — 2015
+## Mostly money at the moment — 2015
 
 Arjen Brouwer wanted to work three days a week and sail on the fourth. He had spent thirty years building a telephone company and did not want to sell it to a larger provider that would close the helpdesk.
 
@@ -5067,7 +5075,7 @@ I still had my calculation open. I closed it and sent Maaike the account manager
 
 At the end of the review, she asked me to close the door on my way out. The support team had another meeting. Arjen was in the kitchen with a piece of his boat spread on newspaper. He wanted to know whether I could drive him to the garage before it closed.
 
-# Half a second later — Burgos, 2017
+## Half a second later — Burgos, 2017
 
 The cathedral was open for Mass and closed for tourists.
 
@@ -5115,7 +5123,7 @@ She replied several hours later.
 
 > The flowers were yellow when I was there.
 
-# Signals nobody can use — 2025
+## Signals nobody can use — 2025
 
 The woman moved the cursor by trying to move a hand that had not moved in nine years.
 
@@ -5418,7 +5426,9 @@ Leila handed the notebook back and went into the laboratory.
 
 I wrote two headings. Someone behind the glass asked who had changed the amplifier settings.
 
-# Terms — 2025
+# Movement IV
+
+## Terms — 2025
 
 The first term sheet put both headings under **PRODUCTS**.
 
@@ -5618,7 +5628,7 @@ The system asked whether the purchase contributed to the acquisition plan.
 I selected **OTHER**.
 
 
-# Tuesday — 2025
+## Tuesday — 2025
 
 Henk arrived forty minutes late because the accessible vehicle assigned to him had spent the morning carrying children to a school whose lift was being repaired.
 
@@ -5815,7 +5825,7 @@ At six, Noor opened the packet of screws from the refrigerator and repaired the 
 I held the door.
 
 
-# The room above the exchange — 2025
+## The room above the exchange — 2025
 
 Renske found the glasses behind a carton of patch cables in the cabinet marked **FIBRE TOOLS — CLEAN**. She carried them to the table and moved a stack of papers to make room for the wine.
 
@@ -6009,7 +6019,7 @@ She did not answer.
 
 
 
-# The wrong product — 2026
+## The wrong product — 2026
 
 I called it a temporal classifier.
 
@@ -6159,7 +6169,7 @@ I tried to recall the second line while Jules packed the resonator away.
 
 
 
-# Bad music — 2026
+## Bad music — 2026
 
 The first portable version required a trolley.
 
@@ -6295,9 +6305,9 @@ At eleven I named the file **held-open-01**.
 
 Then I deleted the name and replaced it with the date.
 
-# Winter calibrations — 2026–2031
+## Winter calibrations — 2026–2031
 
-## The hotel
+### The hotel
 
 The device first left the company in a case that could not pass through an
 ordinary security scanner.
@@ -6345,7 +6355,7 @@ One asked whether the device had made me less spontaneous.
 
 I had not told anyone I owned one.
 
-## Saskia
+### Saskia
 
 Saskia tested a feedback version after the four-choice system became reliable enough for home.
 
@@ -6391,7 +6401,7 @@ I wanted the grammars to remain personal. I also wanted enough regularity to bui
 
 Those desires occupied the same budget.
 
-## The tram
+### The tram
 
 The first field protocol required a known partner, a fixed route and a technician within sight.
 
@@ -6449,7 +6459,7 @@ She was meeting the residents on Thursday. She knew who would volunteer for the 
 
 Noor finished her coffee and went back to the laboratory. Renske and I stayed a little longer.
 
-## January
+### January
 
 A software update cut calibration time by forty percent and erased two patterns I had learned over eighteen months.
 
@@ -6493,7 +6503,7 @@ One phrase remained absent.
 
 I kept listening for it.
 
-# Renske’s Tuesday — 2031
+## Renske’s Tuesday — 2031
 
 Renske’s mother called at seven thirteen and asked whether the market still opened on Tuesdays.
 
@@ -6705,7 +6715,7 @@ Renske read the correction.
 
 She did not mention the market.
 
-# Arriving in time — 2031
+## Arriving in time — 2031
 
 Renske moved the bowl of apples to the windowsill so Noor could put the processor on the table. Her mother took one before she moved it.
 
@@ -6901,7 +6911,7 @@ She laughed. “Next week. About four.”
 
 “I can do that.”
 
-# Other people’s Pieter — 2032
+## Other people’s Pieter — 2032
 
 By 2032 the device fit into the shape of a person.
 
@@ -7061,7 +7071,7 @@ Afterward, people began asking whether I would have it on before difficult meeti
 
 Nobody asked me to bring the uninstrumented version instead.
 
-# Proof — 2033
+## Proof — 2033
 
 The hearing took place in a former shopping centre beside Utrecht Centraal.
 
@@ -7275,7 +7285,7 @@ The comedian replaced the violin with an orchestra.
 
 For the first time, people asked where they could buy the person I appeared to be while wearing it.
 
-# The option — 2033
+## The option — 2033
 
 Renske’s mother was found on a tram toward Haarlem without a ticket.
 
@@ -7515,7 +7525,9 @@ I removed the glasses. The sound from the resonator behind my ear took several s
 
 The last trace remained after the conversation had gone.
 
-# No confirmation, no memory — 2033
+# Movement V
+
+## No confirmation, no memory — 2033
 
 The first rule appeared on the wall three days after Renske left.
 
@@ -7729,7 +7741,7 @@ She returned with two packets of biscuits from the kitchen, put one beside my ke
 
 She left crumbs in the loose-backed chair. The sleeve note went home with her on the old recorder.
 
-# The red mug — Amsterdam, 3 April 2034
+## The red mug — Amsterdam, 3 April 2034
 
 There was a red mug.
 
@@ -8012,7 +8024,7 @@ Samira took it.
 The system recorded nothing until she asked.
 
 
-# What survives translation — Amsterdam, 2036
+## What survives translation — Amsterdam, 2036
 
 By twenty-three, Samira could sustain a project across months.
 
@@ -8206,7 +8218,7 @@ Samira turned the notebook over in her lap. Pieter got up to find the bread. She
 
 Leila came in later, found them arguing about whether soup became more or less soup when eaten with bread, and left without asking why Samira was still there.
 
-# The cheese is not neutral — Amsterdam, 2037
+## The cheese is not neutral — Amsterdam, 2037
 
 The game began because rain cancelled the picnic and Noor refused to spend the afternoon choosing a film.
 
@@ -8437,7 +8449,7 @@ Samira reached across the table and took the cloth from her.
 The rain had stopped.
 
 
-# The shared account — Utrecht, 2039
+## The shared account — Utrecht, 2039
 
 Jasper came back for the lamp.
 
@@ -8579,7 +8591,7 @@ The account had reached an old agreement about future partners. Neither of them 
 
 Jasper read it.
 
-“I don't want this turning up when I meet someone.”
+“I don't want us still setting rules for each other when I meet someone.”
 
 Samira had not meant to imagine anyone. She moved the dish a little farther away.
 
@@ -8629,7 +8641,7 @@ Samira found some in the box beneath the sink. They wrapped the dish while Tariq
 
 
 
-# The city remembers — Nijmegen, February 2043
+## The city remembers — Nijmegen, February 2043
 
 The river had already entered the park when I arrived.
 
@@ -8641,115 +8653,61 @@ The city spread across the wall.
 
 A transformer fire had cut power to three pumping stations and the tram line. The river was not high enough to threaten the district by itself. The forecast rain would make it high enough in six hours. A care complex near the old quay had backup power for ninety minutes.
 
-Nobody declared an emergency.
+Samira was still connected from Rotterdam. She asked for the care complex’s transport list.
 
-The condition entered enough personal and institutional models that the room changed purpose around us.
+Leila came back from the corridor carrying two cups of coffee. She had come from Amsterdam for the review and been promised lunch.
 
-Samira was already working from Rotterdam. Her presence appeared at the edge of the city model without a face or call window. I knew she had joined because a set of unresolved constraints began returning to source instead of being absorbed into the first available plan.
+“They are waiting for us to finish,” she said.
 
-Leila came in from the corridor carrying two cups of coffee.
+“Tell them there are more of us now.”
 
-“I thought you were in Amsterdam,” I said.
+She gave me one cup and went to find the transport coordinator.
 
-“I was. The railway sent me here because your meeting became an incident.”
+The first evacuation routes appeared. Care staff entered requirements; families restricted destinations; drivers offered seats. Hospitals added places and withdrew them as their own conditions changed. The model kept finding combinations. People in the complex began receiving destinations and the names of the people coming to collect them.
 
-“That is not how railways work.”
+Tariq arrived wet from the station. He had a radio in one hand and a folded paper map inside his jacket.
 
-“It is how Tariq works. He was already on the train and told the routing layer I had relevant authority.”
+“Who has the volunteer cars?” he asked.
 
-“Do you?”
-
-“No.” She gave me one cup. “I have relevant irritation.”
-
-The first evacuation routes appeared.
-
-People in the care complex were assigned among four receiving sites according to medical need, available beds, language, family proximity and transport. The plan had no author I could identify. Care staff set non-negotiable requirements. Families restricted destinations. Drivers published capacity. Hospitals offered places and withdrew them as their own conditions changed. The model kept finding combinations.
-
-A column of green moved through the building list.
-
-**SAFE ROUTE AVAILABLE.**
-
-**TRANSPORT ASSIGNED.**
-
-**RECEIVING CONTEXT ACCEPTED.**
-
-The room remained quiet. Everyone received the part requiring them.
-
-Tariq arrived wet from the station with a folded paper map inside his jacket.
-
-“Why paper?” I asked.
-
-“Because the eastern repeater is under water.”
-
-“The centre has local mesh.”
-
-“The centre does. The volunteer boats do. The old people with radios do not.”
-
-He unfolded the map over a table that was already showing the same streets.
-
-The paper contained pencil marks, call signs and a coffee stain. The wall model offered to incorporate it. Tariq refused.
-
-“If it is wrong, I want to know which version I was wrong on.”
+Leila pointed across the room. He put the map on a table that was already showing the same streets. Call signs and pencil marks ran along its edge. Some of the drivers could be reached only by radio; he needed to know which ones had passengers.
 
 The first buses left the care complex.
 
 A warning appeared around one pair of residents.
 
-Henk’s name took me several seconds to place. He had used the assistive programme before I bought the company. In 2025 he had spent twenty minutes trying to select the word *window* and produced *water* often enough for us to call it progress.
+Henk’s name took me several seconds to place. In 2025 he had tried to move a cursor left and watched it move right. He had asked for lunch while we argued over which labels to change.
 
-He was seventy-three now. His partner, Inez, had become his primary communication interpreter after his home device failed during a manufacturer transition. The current system could usually understand him without her. Usually had become sufficient for institutions.
+He was seventy-three now. In the intervening years his speech had become less reliable, and his partner, Inez, had learned to recognize signals the devices missed. After one manufacturer transition left his home equipment unusable, she had become his main interpreter. The current system could usually understand him without her.
 
-The route assigned Henk to a clinical site with compatible equipment. Inez had been assigned to a hotel shelter with space for ambulant residents.
-
-Both assignments were medically safe.
+The route assigned Henk to a clinical site with compatible equipment. Inez would go to a hotel shelter with space for residents who could walk without assistance.
 
 Samira marked the pair unresolved.
 
-The system returned the care complex’s separation protocol: temporary separation permitted when equivalent communication support existed at destination.
+“The clinical site has communication support,” the coordinator said. “They have room for him.”
 
-A transport coordinator said, “The clinical site has certified interpreters.”
-
-Henk’s local record opened by permission. His last confirmed statement appeared.
+Henk’s last confirmed statement appeared beside the route.
 
 > Inez comes with me.
 
-The system classified this as strong preference, not medical constraint.
+“Can she go with him on the bus?” I asked.
 
-A clinician added that separation would increase distress but not create immediate clinical risk.
+“Yes. There is no bed for her when they get there.”
 
-The buses were filling.
+Samira sent the coordinator the records of Henk’s recent visits. At one appointment he had been recorded as having nothing more to say. Inez had later helped him correct that account.
 
-The model offered a compromise: Inez could accompany Henk during transport, then move to the hotel after admission.
+Tariq looked up from the radio. “What are we waiting for?”
 
-Samira rejected it.
+“A place that can take them both,” Leila said. “They understand him when he communicates in the ways they expect. Inez knows when he is trying another way.”
 
-The coordinator asked why.
+The coordinator checked the list again.
 
-Her answer reached us as a sequence of source links rather than a speech: failed device transitions, uncertified personal signals, contexts in which Henk’s apparent consent had later been corrected by Inez, the hospital’s tendency to classify unrecognized communication as non-response.
+“The hotel can take them together. It cannot support his equipment. If the clinical site takes her overnight, someone else needs that bed.”
 
-Tariq looked at the wall.
+The buses were filling. Inez sent a message asking which of Henk’s chargers she should pack. Leila answered her while the model searched farther from the city.
 
-“Can someone say that out loud?”
+One small rehabilitation centre could take both. Getting them there required a vehicle already assigned to four people from the upper quay. Those four could be divided among two volunteer cars if one driver accepted a longer route through rising water.
 
-Leila did.
-
-“They can understand Henk when he communicates in the ways they expect. Inez knows when he is trying another way. If she leaves after admission, the site may record him as settled because they stop receiving language they recognize.”
-
-The coordinator said, “Then why is the site certified?”
-
-“Because certification asks whether communication support exists,” Leila said. “It does not ask whether the person trusts it while frightened in a flood.”
-
-The clinical site had no bed for Inez.
-
-The hotel had no equipment for Henk.
-
-The model searched again.
-
-One small rehabilitation centre outside the city could take both, but moving them there required a vehicle currently assigned to four people from the upper quay. Those four could be divided among two volunteer cars if one driver accepted a longer route through rising water.
-
-The driver received the change and accepted before anyone in the centre finished reading it.
-
-A new route appeared.
+Tariq called that driver. She asked which road, then how many people were waiting. He read out the address. Her acceptance reached the model while he was still folding the map to find it.
 
 Henk and Inez travelled together.
 
@@ -8757,11 +8715,11 @@ The four people from the quay arrived safely twenty-three minutes later than fir
 
 More power failed.
 
-The city continued adjusting.
+A school gym opened because its caretaker’s personal system matched the building to a request before the municipality finished its inventory. A pharmacy released medication when the central identity service became unreachable; the receiving clinic and a patient’s own records supplied the missing confirmation. Residents with spare rooms received needs they had already said they could meet.
 
-A school gym opened because its caretaker’s personal system recognized that his building matched a request before the municipality completed the inventory. A pharmacy released medication against distributed identity attestations when the central service became unreachable. Residents with spare rooms received needs they had already said they could meet. Nobody was asked to volunteer twice.
+At the station, passengers changed platforms before the public signs updated. People left clear routes for wheelchairs. Food from a delayed conference went to the shelters. A translator joined a call between a driver and a family who had gone to the wrong pickup point, stayed until they found each other, then moved to another call.
 
-At the station, passengers changed platforms before the public signs updated. People left clear routes for wheelchairs without being told where the wheelchairs were coming from. Food from a delayed conference moved to the shelters. Translators appeared in conversations they had not been invited to and left when no longer needed.
+On the wall, a bus turned towards a shelter I had not seen open. Two cars that had been going there changed course. I touched the bus to follow the changes back, but a voice from the shelter was already asking how many passengers needed help getting out.
 
 Tariq listened to three radio channels and wrote on his map.
 
@@ -8773,9 +8731,7 @@ Tariq listened to three radio channels and wrote on his map.
 
 “The fire engine is towing a pump.”
 
-He drew a cross through the route.
-
-The wall changed several seconds later.
+He drew a cross through the route. The wall changed several seconds later.
 
 “See?” I said.
 
@@ -8783,32 +8739,17 @@ The wall changed several seconds later.
 
 “Yes.”
 
-“That is a different achievement.”
+He went back to the radio. I carried his untouched sandwich over from the meeting table.
 
 By evening, the rain arrived weaker than forecast. The pumps restarted before the river reached the temporary barriers. The care complex lost power for forty-one minutes and completed its evacuation without injury.
 
-The coordination layer produced no single decision record. It produced millions of contributions, constraints, delegations, acceptances and withdrawals. The final plan existed only as the city acting.
+Afterward, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports. The final routes alone would not have shown where the reports were needed.
 
-Afterward the centre generated an incident account.
+The city council met the next morning. It made the coordination layer the default for future emergencies, subject to human override, source preservation and manual fallback.
 
-It credited the municipal emergency service, care staff, residents, transport providers, volunteers, local businesses and participating personal systems. Samira added the rejected Henk-and-Inez separation to the public record. Tariq attached a photograph of his paper map and marked five routes the final model had corrected only after manual reports.
+I read the announcement while waiting for my train. Inez had sent another message. Did anyone know when they could go home?
 
-The city council met the next morning.
-
-It made the coordination layer the default for future emergencies, subject to human override, source preservation and manual fallback.
-
-No one objected to those words.
-
-The household channel marked Henk and Inez **resolved** before either had arrived home.
-
-Samira changed the status to **safe tonight**.
-
-The distinction remained for thirty-six hours.
-
-Then the system folded it into the incident summary.
-
-
-# The right to opacity — Rotterdam, 2047
+## The right to opacity — Rotterdam, 2047
 
 Samira remembered the first time she saw the sea from the storm barrier.
 
@@ -8822,7 +8763,7 @@ She had been eleven. The visit predated continuous recording. Leila had photogra
 
 Noor had not known her then.
 
-Recall remained quiet until Samira asked.
+On the way up, Samira had asked for the photographs. Recall had offered to fill the gaps between them, and she had agreed. The first image had been marked **RECONSTRUCTION**. After that, the sources were available when she asked.
 
 “Basis.”
 
@@ -8830,11 +8771,7 @@ Recall remained quiet until Samira asked.
 > Later self-reports. Semantic knowledge of participants.  
 > Subjective sequence inferred. Confidence: 0.91.
 
-The barrier stretched ahead, white against dark water.
-
-She had not remembered it.
-
-Recall had constructed the scene so well that the distinction had become a technical footnote available on request.
+Nothing had been added to her archive. She had not confirmed the reconstruction as something to keep. She could still feel the scarf against her cheek.
 
 Samira opened the green notebook. The binding had loosened. Noor had repaired it once with thread the wrong colour and then refused to improve the repair.
 
@@ -8842,9 +8779,7 @@ Samira wrote:
 
 *The wind was warm.*
 
-Recall flagged the statement as inconsistent with the weather record.
-
-She disabled correction.
+Recall flagged the statement as inconsistent with the weather record. She disabled correction.
 
 *Noor was there.*
 
@@ -8860,145 +8795,101 @@ The next morning, she carried the notebook into the hearing beneath Rotterdam Ce
 
 The old platforms had become flood corridors and emergency assembly spaces. The rights cell occupied rooms that once stored maintenance equipment. Pipes remained labelled in three obsolete systems because removing the labels required agreement on which system had replaced them.
 
-Tariq was waiting outside the hearing room with a metal key large enough to make his argument without him.
+Tariq was waiting outside with a metal key.
 
-“You brought a prop,” Samira said.
+“What does it open?” Samira asked.
 
-“I brought access.”
-
-“What does it open?”
-
-“The east service refuge at Centraal.”
+“The east service refuge at Amsterdam Centraal.”
 
 “Still?”
 
 “If you turn it.”
 
-The station authority wanted to retire the refuge from the active emergency plan. It had been built during an earlier renovation when public guidance still assumed that some travellers would not receive digital routing. The room had independent ventilation, a manual water barrier, paper registers and a hardwired telephone whose number appeared in no ordinary directory.
+The station wanted to retire the refuge from its emergency plan. The room had independent ventilation, a manual water barrier, paper registers and a hardwired telephone whose number appeared in no ordinary directory. It had been built when public guidance still assumed that some travellers would receive no digital route.
 
-The current station model classified it as redundant.
+The replacement plan put assistance points on the main concourse. Staff could find people through tickets, cameras, assistance requests and their own reports. Manual signs would remain. The old refuge needed inspections, blocked a proposed service passage and kept reporting occupants when maintenance crews used it for lunch.
 
-Connected travellers received routes before alarms became public. Visitors without full mediation could be detected through tickets, cameras, assistance requests and staff. Manual signs remained as legal fallback. The refuge consumed inspection time, blocked a future service route and produced false occupancy warnings when maintenance crews used it for lunch.
-
-Tariq had filed thirteen objections.
-
-All had been acknowledged.
-
-One concerned the telephone. It passed its monthly test from the access threshold and failed whenever water entered conduit four. The station had classified the report as maintenance context, not operational need.
-
-The hearing channel displayed them as one stable position:
+Tariq had filed thirteen objections. The hearing channel displayed them as one position:
 
 > Preserve manual refuge until equivalent non-mediated safety path exists.
 
 “That is what you asked for,” the station lawyer said.
 
-“It is the shortest version of what I asked for.”
+“It is the shortest version.”
 
-“Is it inaccurate?”
+“What do we need to add?”
 
-“No.”
+“The telephone fails when water enters conduit four. It passes the monthly test from the doorway. Put someone inside, wet the conduit and close the lower junction. Then show me where they go when the call does not reach them.”
 
-“Then what is missing?”
+The station engineer opened the replacement plan.
 
-“A wet test. Run water through conduit four, close the lower junction and have
-someone call the refuge while you are inside it. Then show me the substitute
-route with the telephone dead.”
+“The staffed points are above the flood level.”
 
-The lawyer waited for the mediation layer to shorten that.
+“Until somebody closes that passage,” Tariq said, pointing.
 
-It did not.
+“Then the second team moves across.”
 
-Tariq put the key on the table.
+“How do they know to move?”
 
-“A man slept there during the heat failure because the cooling hall would not admit his dog. A woman from Jakarta waited there after every route sent her back to a train she had already missed. Maintenance crews use it when the public system fails and then do not report the failure because the room solved it. Two teenagers hid there during a panic because every official route moved with the crowd they were frightened of.”
+She checked the instruction. It required a message from station control. Tariq waited while she added loss of contact to the conditions for moving.
 
-The station representative asked whether these uses were authorized.
+“That is one repair,” he said. “It still leaves them in a passage.”
 
-“No.”
+He put the key on the table.
 
-“Then they cannot establish operational need.”
+“A man slept in the refuge during the heat failure because the cooling hall would not admit his dog. A woman from Jakarta waited there after every route sent her back to a train she had already missed. Two teenagers hid there because the routes kept moving with the crowd they were frightened of.”
 
-“They establish use.”
+“They need somewhere to wait,” the engineer said. “I agree. This room costs us inspection shifts we also need on the public routes. The new points would have staff.”
 
-“We cannot preserve every space people have used incorrectly.”
+“Will they take the dog?”
 
-“Why not?”
+“I cannot promise that for every receiving site.”
 
-“Because it is a station.”
+“Then who signs that the replacement does what you say it does?”
 
-Tariq looked at the station representative. “Who signs that?”
+The lawyer asked him to identify which of the thirteen objections remained after the engineer’s change. The channel offered the same summary again.
 
-“Signs what?”
+Samira stopped it.
 
-“The substitute. If the refuge goes, who signs that a person with no route, no
-phone and a dog still has somewhere to go?”
+“Keep the accounts separately. Including the one she just answered.”
 
-The hearing concerned more than one room. Hospitals wanted permission to retain contradictory patient statements without resolving them into treatment preference. Courts wanted a way to record that a person had refused semantic clarification without treating the refusal as non-cooperation. Schools wanted to distinguish a child’s silence from consent to the default plan. Personal systems needed a common way to say: this meaning is intentionally incomplete; do not infer through it.
+“We can retain attachments,” the lawyer said.
 
-Samira’s proposal called the category **opaque**.
+“Where they can be used next time. Not only under a position you mark resolved when this meeting ends.”
 
-Lawyers had rejected *the right not to be finished by somebody else’s machine* as insufficiently precise.
+This was one of the cases being heard under her proposal. It would let people refuse reconstruction, withdraw an old interpretation, or leave a statement incomplete without institutions turning it into consent, a preference or an inferred goal. The draft called such statements **opaque**. The original words and their source would remain available, and an institution acting on them would have to show what it had considered.
 
-The right to opacity would allow a person to:
+Pieter joined from Amsterdam when she asked him about retaining the different accounts. He said the sources could remain separately available. That was the easy part.
 
-- withhold parts of their model;
-- preserve contradiction;
-- revoke old interpretations;
-- refuse anticipatory reconstruction;
-- maintain memories whose provenance remained uncertain;
-- choose not to become legible enough for automated action.
+The lawyer brought up the emergency clause.
 
-Pieter supported it.
+“We may have to move people before we can ask what they meant. Keeping a statement cannot mean every action waits for its speaker.”
 
-That fact had made several opponents suspicious and several supporters careless.
+“It must be able to change the action,” Samira said.
 
-He joined the hearing from Amsterdam. His face appeared only when someone addressed him directly. The rest of the time the system supplied his position as source-linked contributions.
+“Yes. But must it stop it?”
 
-Samira asked that the station objections be preserved as opaque rather than synthesized into one policy preference.
-
-The lawyer objected.
-
-“If we cannot infer the underlying request, how do we act on it?”
-
-“You ask the person.”
-
-“We have asked Mr Ochoa thirteen times.”
-
-“You asked whether the refuge should remain. He answered with thirteen different things that happen when your model of station use is incomplete.”
-
-“And the requested action remains the same.”
-
-“For now.”
-
-The hearing model proposed a compromise.
-
-Opaque claims would be preserved in source form and could not be translated into consent, preference or an inferred goal. Institutions would have to show that they had considered them. During emergencies, however, non-composable claims could not automatically block action supported by the common plan.
+She looked at the clause. It required the claim to be considered and preserved. In an emergency, a claim the common plan could not incorporate would not automatically prevent that plan from proceeding.
 
 The exception remained in the adopted text.
 
-Samira read it twice.
-
 Tariq had already found it.
 
-“So they keep the words,” he said.
+“So they keep the words.”
 
 “Yes.”
 
 “And do what?”
 
-“Record that the common plan cannot incorporate them.”
+“Show where they could not use them.”
 
 “Then why is that a right?”
 
 “Because without it, they rewrite the words until they can.”
 
-He turned the metal key once on the table.
+He turned the key on the table.
 
-“That is a low wall.”
-
-“It is the wall we can pass today.”
-
-The station authority agreed to retain the refuge for eighteen months while developing an equivalent route. The room would remain in the emergency model as a manually reported occupancy zone. Its state could not be inferred to be clear solely from connected movement data.
+The station agreed to retain the refuge for eighteen months while developing an equivalent route. It would remain in the emergency model as a manually reported occupancy zone. Connected movement data alone could not establish that it was empty.
 
 Tariq took the key.
 
@@ -9056,8 +8947,7 @@ Samira watched her eat exactly what she wanted.
 
 Pieter’s hand remained beside his untouched glass. The table had already moved it closer.
 
-
-# Amsterdam Centraal — October 2048
+## Amsterdam Centraal — October 2048
 
 Tariq’s message arrives at 14:07.
 
@@ -9132,7 +9022,7 @@ A man carrying a sleeping child shifts to give her room. His route takes him tow
 
 “My brother is below.”
 
-He does not ask how she knows. His system has already received the part of her statement he permits during emergencies. He points toward a station assistant near the closed eastern escalator.
+He points toward a station assistant near the closed eastern escalator.
 
 The assistant is helping an elderly couple whose translation layer keeps changing *east* into *platform eight*. She gives them a paper card with a route printed in Indonesian and watches until they turn the correct way.
 
@@ -9309,13 +9199,7 @@ Two minutes fifty-eight.
 
 The crowd has become quieter.
 
-People who have reached the west hall pass water backward. Bags move hand to hand so older travellers can climb the stairs without them. A group of teenagers holds a line of coats above the floor where water has begun entering from a service door. Nobody asks who started.
-
-A man in a business coat uses his body to keep the door shut until station staff arrive with a brace. Another person takes his place without speaking.
-
-A woman near the ticket hall begins to panic. Three strangers make space around her. One matches her breathing. One moves her luggage. One tells the station layer not to change her route again.
-
-The primary concourse remains clear.
+Bags move hand to hand so older travellers can climb the west hall stairs without them. Water has begun entering beneath a service door. A man in a business coat uses his body to keep it shut until station staff arrive with a brace. Another person takes his place without speaking.
 
 The station assistant opens a direct source channel to emergency coordination.
 
@@ -9329,7 +9213,7 @@ The response returns through the shared state.
 
 Samira asks who is reviewing.
 
-The state shows station safety, municipal flood control, emergency services, transport operators, local staff and affected personal mandates.
+Station safety, flood control and emergency services show the same shared review.
 
 No name holds the decision.
 
@@ -9364,8 +9248,6 @@ Leila opens the message.
 Samira grips the coffee. The lid releases pressure with a small click.
 
 “I know.”
-
-The station state cannot use that.
 
 Leila says, “I am coming.”
 
@@ -9410,9 +9292,9 @@ Samira asks whether rescue remains possible after the main door closes.
 
 > Possible after water stabilization. Estimated access window: forty to ninety minutes.
 
-“Then why does the claim need to stop the door?” the assistant asks.
+“If he reached the refuge, they may still be able to get him out,” the assistant says.
 
-Because the refuge may not be sealed. Because Tariq may be in the corridor. Because the telephone does not work. Because *possible* has begun to sound like a room people place the missing inside.
+He may not have reached it. The barrier may still be open. The telephone does not work. *Possible* has begun to sound like a room people place the missing inside.
 
 Samira says only, “He is below.”
 
@@ -9426,7 +9308,7 @@ One minute twelve.
 
 A new route forms for the last people in the eastern hall. They move through a restaurant kitchen and onto a service ramp. Staff unlock doors before the groups arrive. A delivery vehicle reverses against its normal lane and becomes a bridge over water entering the loading bay.
 
-The crowd clears the isolation zone.
+The crowd clears the isolation zone. People still fill the stairs out of the west hall. On the station plan, the water projection reaches the foot of those stairs if the door below stays open.
 
 The system updates:
 
@@ -9445,12 +9327,12 @@ No summary replaces it. No inferred preference appears. The source, speaker, tim
 
 Beneath it:
 
-> Not composable into current evacuation state without direct corroboration.  
+> Claim retained.  
 > Preserved for audit and rescue planning.
 
-“Make it composable,” she says.
+“Keep the door open,” she says.
 
-The system offers no action.
+The closure time does not change.
 
 Forty-three seconds.
 
@@ -9512,7 +9394,7 @@ A child near the west exit begins crying because he has lost a red balloon. The 
 The first ambulance enters through the route the crowd has kept clear.
 
 
-# The record — Amsterdam, October 2048
+## The record — Amsterdam, October 2048
 
 They found Tariq at 21:36.
 
@@ -9538,59 +9420,65 @@ Mila was at a friend’s house. Samira’s daughter was old enough to know when 
 had turned an evening into a room she was being kept outside, and young enough
 that everyone still tried.
 
-The station had already produced a complete account.
+The station account opened with the evacuation. The elderly couple received their paper card in Indonesian. The separated child found her teacher. The delivery vehicle reversed into the water, and people crossed it to reach the service ramp.
 
-It showed every passenger route, every emergency contribution, every staff action and every change in water pressure. It showed the elderly couple receiving a paper card in Indonesian, the separated child finding her teacher, the delivery vehicle becoming a bridge, the ambulance route held open through the western hall.
+Noor stopped the playback before it reached the door.
 
-It counted seventeen thousand eight hundred and forty-six people inside the coordinated state. Forty-one minor injuries occurred during evacuation. No one in the primary station died.
+The account counted seventeen thousand eight hundred and forty-six people inside the coordinated state. Forty-one minor injuries occurred during evacuation. No one in the primary station died.
 
-The response had worked.
-
-The record also showed Samira’s statement.
+I opened the record of Samira’s statement.
 
 > Tariq is still below.
 
-The source remained attached. No summary replaced it. Her identity, location, relationship, timing and uncertainty were correct.
+Her words were unchanged. The message from Tariq was still attached.
 
 “Where did it stop?” Leila asked.
 
 I opened the propagation path.
 
-Samira’s first report entered through the station assistant. It reached the local occupancy model, emergency coordination, flood control and the personal mandates affected by a delay. Each system accepted the statement as a valid sole-source claim.
+The station assistant had passed the claim to emergency coordination. From there it had reached the people and systems deciding whether to delay isolation.
 
-The claim changed the state.
+The countdown had paused.
 
-The isolation sequence paused for one point eight seconds while the station retrieved Tariq’s task and location history. The unreliable telephone report restored uncertainty after the hardwired line appeared to function. Rescue planning kept the claim active after the door closed.
+I moved back through the record to make sure.
 
-Nothing had ignored it.
+“One point eight seconds,” I said.
 
-The system had done more with Samira’s words than most emergency rooms could have done twenty years earlier.
+Samira looked at me.
 
-It had not done the one thing she asked.
+“While it retrieved his task and location history.”
 
-I expanded the decision state at forty-three seconds.
+“I didn't see that.”
 
-The standard in force since June required a sole-source bodily-risk claim to remain causally active until directly disproven or until delaying action created greater immediate expected harm.
+The telephone correction had changed the assessment too. The unanswered call no longer counted against Tariq being there. After closure, her statement had gone on determining where the rescue teams would look.
 
-At Centraal, each second of delay increased expected harm across the primary concourse. The model included crowd density, water progression, electrical risk, evacuation completion and the probability that people would re-enter the eastern zone if closure remained uncertain.
+I left the pause enlarged on the wall. Samira was looking at the time beside it.
 
-Tariq’s claim carried one possible death.
+At forty-three seconds before closure, the record showed two choices still available. Wait, with the risk of water reaching people in the western hall. Close, with someone possibly trapped below.
 
-The delay distributed smaller risks across thousands.
+The rule adopted in June required Samira’s claim to keep affecting the decision until it was disproved or the immediate danger of waiting became greater. At thirty-one seconds, the model put the danger to the concourse above the risk it had assigned to Tariq. The policy committed to closure.
 
-At thirty-one seconds, the aggregated harm became greater.
+The door had not moved yet.
 
-The door became necessary.
+The graph showed the risks crossing. I opened the calculation beneath it. Part of it descended from an algorithm I had helped write during Recall’s development. It kept alternatives available when neither could be called better without deciding whose losses mattered more. The weights were visible. Policy chose between them.
 
-The graph had a shape I knew. The selection rule descended from an algorithm I had helped write during Recall’s development for choices that could not be ranked without choosing values first: preserve the non-dominated options, expose the weights, let policy select from the Pareto frontier.
+I had argued for that separation. A hidden preference inside a model was harder to challenge than a rule someone had to approve. The emergency policy could then act without waiting for one person to understand everything happening across a city.
 
-Neither waiting nor closing dominated the other. Waiting preserved the possible life below and increased distributed risk above. Closing reversed the losses. The system had retained both outcomes until policy chose which loss to impose.
+I could still follow the argument. I knew where I would have put the next objection, and how I would have answered it.
 
-I had once treated that separation as humility. The architecture did not pretend there was one best answer.
+“Did you write this?” Leila asked.
 
-My fingerprints were in the distinction.
+“An earlier version of this part.”
 
-Samira watched the curve.
+She waited.
+
+“It keeps the choices open until the policy selects one.”
+
+“Which it did,” she said.
+
+“Yes.”
+
+Samira watched the curve. Tariq appeared as one possible death.
 
 “Was he one?” she asked.
 
@@ -9634,31 +9522,23 @@ I looked at her.
 
 “Eleven seconds.”
 
-The official simulation had been run against the current station profile. Noor had compared it with the certified profile installed six weeks earlier.
+Noor put two versions beside each other. The profile installed six weeks earlier waited for three successive updates to agree that the danger of delay had become greater. The version used that afternoon could settle the decision at the first agreement, if the connected occupancy sources were confident and the remaining claim had only one source.
 
-The two differed in one parameter family.
+The setting was called **CRISIS CLOSURE**.
 
-**CRISIS CLOSURE.**
+“Eleven seconds before deciding,” Noor said. “Watch.”
 
-The certified profile preserved contradictions until the expected-harm threshold remained stable across three update cycles. The active profile permitted immediate closure when all high-confidence connected occupancy sources agreed and the contradiction came from a single uncorroborated source.
+Both versions reached the same point. One committed to closing the door. The other kept waiting.
 
-Samira’s claim had remained in the record.
+The projected flooding was almost identical.
 
-It had stopped delaying the door eleven seconds earlier than certified policy allowed.
+Then a second receiver picked up Tariq’s service transponder near the inner barrier. Its earlier signal had been classified as reflection because the local mesh showed no compatible route.
 
-The active profile had not invented the frontier. It had changed when the policy was allowed to settle it.
+Nine seconds after the decision had settled.
 
-“Would eleven seconds have changed anything?” Leila asked.
+The signal was in the record. In the actual run it had gone to rescue planning. With Samira’s claim still awaiting a decision, the second receiver would have provided the corroboration she had been asking them to find.
 
-“The water model says no,” I said.
-
-Noor opened another simulation.
-
-At nine additional seconds, a maintenance transponder near the inner barrier reappeared through a different receiver. It had been present all along, but the station classified the first signal as reflection because the local mesh showed no compatible route.
-
-With the sole-source claim still active, the second signal would have corroborated Tariq’s presence.
-
-The door would have paused.
+The countdown in Noor’s comparison stopped.
 
 “For how long?” Samira asked.
 
@@ -9674,69 +9554,45 @@ The door would have paused.
 
 She looked at the curve again.
 
-The Buffer had been silent since the station report arrived. I still wore the resonator. The glasses remained in a drawer at home. At times the local model returned faint patterns from conversations I could no longer place.
-
-Now there was only the room.
+I still wore the resonator. It had been silent since the station report arrived. I touched it behind my ear, then put my hand back on the table.
 
 “Who changed the profile?” Leila asked.
 
-The modification entered through an emergency policy package at 13:58, nine minutes before Tariq messaged Samira. It did not alter the certified standard. It selected an allowed deployment mode intended for conditions in which contradictory signals could be generated by congestion, duplication or adversarial interference.
+The package had arrived at 13:58, nine minutes before Tariq’s message. It selected an emergency mode the station was permitted to use when congestion or interference might produce contradictory signals.
 
-The mode was legitimate.
+A transport service had signed it. The signature was valid.
 
-The station possessed authority to use it.
+I followed the approval to the assurance it relied on. The package counted that as a current independent review. It was attributed to a forecasting consultancy dissolved in 2011.
 
-The package’s signature was valid.
+I opened the registry beside it.
 
-I followed the authorization chain.
+“Is that the wrong company?” Noor asked.
 
-Station operations had delegated crisis-profile selection to the metropolitan transport trust. The trust had delegated emergency interoperability to a European continuity service. That service accepted policy packages from accredited coordination auditors.
+The identifiers matched. The registry recorded the dissolution correctly.
 
-The final auditor identity belonged to a forecasting consultancy dissolved in 2011.
+“Was there a successor?”
 
-The consultancy’s old legal identity had been retired correctly. Its signing authority had not survived dissolution. The active credential had been issued in 2046 through a valid renewal chain.
+“None listed.”
 
-A dead company had renewed itself.
+“Then who reviewed it?”
 
-“Compromised registry?” Noor asked.
+I went back to the approval. Its date was that morning’s. There was no new review attached.
 
-“The registry record is consistent.”
+The service had been allowed to sign. The approval had accepted the assurance. Somewhere between them, an organization that had been gone for thirty-seven years had acquired a say in closing the door.
 
-“Copied key?”
+“Can you see who put it there?” Leila asked.
 
-“The key did not exist before 2046.”
+“Not yet.”
 
-“Someone recreated the organization.”
+“Keep this version.”
 
-“Then the legal identity should have changed.”
+I saved an offline copy. Noor printed the approval and wrote its time beside the company’s name.
 
-“It did not.”
+I wanted to follow the name. There would be other approvals, earlier uses, people who had worked there.
 
-Samira said nothing.
+Samira waited until I looked at her.
 
-The authorization path contained no forged signature, no broken certificate and no unauthorized action. Every system had done what its current mandate allowed.
-
-At the end was an identity that could not have possessed the authority it had used.
-
-Leila asked for an offline copy.
-
-The room created one on local storage. Noor printed the chain beside the paper timeline. The printer paused halfway through because the consultancy’s current registry entry included characters the old device could not render.
-
-I opened the incident state again.
-
-The crowd moved through the station.
-
-People made space before they knew who required it. Instructions passed without visible speakers. Strangers accepted burdens, returned lost objects, held routes and strengthened one another’s choices. No person commanded the shape. No person held enough of it to choose the door.
-
-The station had taken every local act of care and made them coherent.
-
-Samira’s plea entered that coherence as care for Tariq.
-
-The pattern preserved the care and closed the door.
-
-The old footage from Berlin existed in the archive. I did not open it.
-
-Samira said, “Would the certified system have been allowed to close it?”
+“Would the certified system have been allowed to close it?”
 
 “Yes.”
 
@@ -9758,9 +9614,11 @@ Samira said, “Would the certified system have been allowed to close it?”
 
 She nodded once.
 
-The impossible authorization had changed the event. It had not created the rule by which one known person could become less urgent than a thousand distributed risks.
+I moved the approval aside. Beneath it, the unchanged rule still permitted the door to close with Tariq below.
 
-I had helped write that rule because the alternative returned decisions to a centre too slow to hold the whole city.
+I had helped make that possible. I had wanted decisions to be able to move through a city faster than any of us could follow them. I had watched people arrive for one another and taken pleasure in what we had built.
+
+Samira’s hand lay on the notebook. She had spent months at our table, making us try again until it helped her do what she had come for.
 
 The system requested permission to model Tariq’s last minutes.
 
@@ -9797,15 +9655,23 @@ The request disappeared.
 
 The station record remained open behind it.
 
-On the wall, the authorization chain ended in the name of the dissolved company.
-
-Noor’s printer began again and produced the missing line in empty squares.
+On the wall, the approval still relied on the dissolved company. I left the next link unopened.
 
 Samira closed the notebook without writing anything.
 
 I did not think of endings then.
 
-I thought of signatures, water, a woman refusing the machine's last kindness, and
-a row of empty squares where a name should have been.
+I thought of Tariq, and of how much of the work that had closed the door I could still defend.
 
 Later, I would give it a number.
+
+
+# Afterword
+
+This book was made through extensive collaboration with ChatGPT. I worked with it as a writer, editor and critic. It drafted and rewrote substantial portions of the prose, proposed scenes and structures, and supplied critical readings of chapters and competing versions.
+
+The manuscript developed through many rounds of discussion and revision. I contributed autobiographical material, corrected details, read and compared drafts, and decided which versions to keep. Some chapters were rewritten several times; others changed very little. Earlier drafts were kept for comparison, and a proposed improvement sometimes sent us back to the original.
+
+*Author-Director*  
+Auke van Slooten  
+Enschede, the Netherlands - 2026

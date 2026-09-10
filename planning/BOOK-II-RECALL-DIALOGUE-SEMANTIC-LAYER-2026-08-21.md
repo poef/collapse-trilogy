@@ -2,6 +2,11 @@
 
 **Status: PROVISIONAL CRAFT RULE - NOT CANON**
 
+**Later candidate for review (10 September 2026):** see
+`BOOK-II-III-DIALOGUE-DIAGNOSTIC-CANDIDATE-2026-09-10.md`. It extends the questions
+to Book III and reader comprehension, and flags the categorical fluency contrast
+below for testing. It does not supersede this note or authorize prose revision.
+
 This note preserves the discussion about compressed Book II dialogue after outside
 feedback identified a risk that many characters speak in the same aphoristic,
 highly compressed register.

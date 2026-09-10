@@ -2,6 +2,180 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-09-10 — Cleaner Emergence cover and relocated EPUB
+
+**Status:** AUTHOR-REQUESTED / IMPLEMENTED
+
+The cover now shows only Emergence and Auke van Slooten, using the author's
+corrected red-mug image (08_10_58 PM). This supersedes the previous cover's
+Collapse and Book I typography; it is not a change to the trilogy title or
+interior text. New cover: `cover-art/EMERGENCE-COVER-V2.png`.
+The author moved the active EPUB to `books/Collapse - Emergence.epub`.
+Only its embedded cover changed; all other EPUB entries are byte-identical.
+
+### 2026-09-10 — Approve Book I publication texts and red-mug cover
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7 AND EPUB
+
+Use the author's red-mug artwork as Book I's cover with Collapse, Emergence,
+Book I and Auke van Slooten. The finished cover is a separate derivative;
+the supplied source remains unchanged.
+
+Integrate the author's personally revised afterword verbatim, including the
+Author-Director signature and Enschede/date. The author removed the earlier
+explanatory role paragraph; do not restore it. Integrate the existing notice
+acknowledging autobiographical sources and fictional characters. This supersedes
+the provisional status below. The afterword is outside Movement V, and the notice
+is in front matter. All story chapters and the confession-to-Berlin transition
+remain unchanged. See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md`.
+
+### 2026-09-10 — Publication name and explicit AI disclosure
+
+**Status:** AUTHOR NAME IMPLEMENTED; AFTERWORD AND NOTICE PROVISIONAL
+
+The author chose the publication name **Auke van Slooten**, now added to Book I
+V7 and its EPUB creator metadata/title page. Earlier anonymity or pseudonym
+possibilities do not constrain this choice. The author requested an afterword
+explicitly disclosing extensive ChatGPT use as writer, editor and critic. The
+new standalone draft describes substantial prose generation, editing and critical
+readings alongside the author's decisions and responsibility; it is not yet
+approved for integration.
+
+The author also tentatively proposed a fictional-characters/resemblance notice.
+The collaborator proposed acknowledging autobiographical sources rather than
+claiming all resemblance is unintentional. That alternative remains unapproved.
+See `planning/BOOK-I-AUTHOR-AFTERWORD-FICTION-NOTICE-2026-09-10.md` for drafts and
+placement. The novel's ending and other books are unchanged.
+
+### 2026-09-10 — Restore Book I's five movements
+
+**Status:** AUTHOR-REQUESTED / IMPLEMENTED IN BOOK I V7
+
+Restore the five numbered movements preserved by the first version's component
+drafts. Current openings: “There was no back,” “At first there was no we,”
+“The Neer Camp,” “Terms,” and “No confirmation, no memory.” The chapters retain
+all approved prose and their existing order; removed material is not restored.
+The first divider precedes the confession so the two lines still lead into Berlin.
+This supersedes the undivided V7 presentation, not its revised story architecture.
+
+The manuscript hierarchy is movements at level 1, chapters at level 2, internal
+headings at level 3. The EPUB is rebuilt with nested contents and separate chapter
+files using `--toc-depth=2 --split-level=2`. A named pre-restoration manuscript is
+preserved. All 46 chapter texts and protected comparison/other-book files are
+verified unchanged. See `planning/BOOK-I-FIVE-MOVEMENTS-RESTORED-2026-09-10.md`.
+
+### 2026-09-10 — Approve “The record” and complete the Book I chapter pass
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,623-word REVISED ending after critic feedback. It is
+integrated verbatim and the EPUB rebuilt and verified. The original is preserved.
+This completes the sequential chapter-review pass, not a full fresh reading or
+comprehensive cross-trilogy audit. No chapter trial remains pending.
+
+Preserve the revelation that Samira's claim affected the decision, the distinction
+between deciding and closing the door, the uncertain rescue counterfactual, and
+Pieter's inability to escape responsibility through either technical innocence or
+complete repudiation. The final thought about how much of the work he can still
+defend and the return to numbering are approved. Samira's refusal remains the
+ending's independent human action; the mystery does not resolve her grief.
+
+This explicitly supersedes the active ending's 2046 renewed credential for the
+2011 dissolved consultancy. A valid current approval counts assurance attributed
+to that consultancy as independent review, without a new review attached. The
+registry correctly records dissolution. No active credential is assigned to the
+dead company. Pieter discovers the discrepancy but does not explain its lineage
+or establish who caused the intervention. Book II's Veld & Co. (2037) remains a
+distinct later entity. The deferred credential repair is implemented in Book I;
+Books II and III are unchanged.
+
+The clarified service transponder belonging to Tariq, routing of its later signal
+to rescue planning, approval presentation and new dialogue are approved connective
+fiction. They do not prove that another decision would have saved him. The
+unintroduced “Buffer” name and empty-square printer image are removed. See
+`planning/BOOK-I-RECORD-REVIEW-2026-09-10.md` for detail and losses.
+
+### 2026-09-10 — Book I ending guardrails for “The record” trial
+
+**Status:** AUTHOR DIRECTION / PROVISIONAL PROSE; NOT INTEGRATED
+
+The author directs that “The record” earn its place as Book I's ending: it must
+hurt, give part of the rationale for the opening two lines, and leave an intriguing
+reveal for Book II. An outside intervention cannot become “evil people did this”
+and remove Pieter's responsibility. Continuity accuracy should bound the reveal,
+not force exhaustive explanation or spoil the next book. This refines the earlier
+credential-repair direction while explicitly subordinating its exposition to the
+ending's dramatic function.
+
+The new 1,623-word trial retains the pause/incorporation revelation, uncertain
+rescue counterfactual, Pieter's involvement, Samira's refusal and retrospective
+numbering. Its consultancy approval replaces the renewed-credential mechanism
+without explaining the lineage. The authored prose and connective details remain
+provisional until judged. See `planning/BOOK-I-RECORD-REVIEW-2026-09-10.md`.
+
+### 2026-09-10 — Approve “Amsterdam Centraal” with incorporation withheld
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,915-word REVISED standalone. It is integrated verbatim;
+Book I's EPUB is rebuilt and verified. Preserve the catastrophe's restricted
+knowledge: acknowledgment and the continuing countdown do not disclose the brief
+pause or actual incorporation established by “The record.” This implements the
+preceding author direction and supersedes its pending-prose status.
+
+The assistant offers conditional reassurance about reaching Tariq in the refuge.
+The western stairs make the danger above tangible. The telephone correction,
+“Keep the door open,” restraint and ending remain. Original and earlier-trial
+comparisons are preserved. No other chapter or Book II/III file is changed.
+See `planning/BOOK-I-AMSTERDAM-CENTRAAL-REVIEW-2026-09-10.md`.
+Resume with “The record,” including the deferred credential continuity repair.
+
+### 2026-09-10 — Reserve Amsterdam's incorporation disclosure for “The record”
+
+**Status:** AUTHOR DIRECTION / PROVISIONAL PROSE; NOT INTEGRATED
+
+The author chose to let “Amsterdam Centraal” convey Samira's uncertainty about
+whether acknowledgment accomplishes anything, reserving the pause and the claim's
+actual causal incorporation for the subsequent investigation. This explicitly
+supersedes the assistant's first provisional revision, which made the pause and
+incorporation visible during the catastrophe. The incident itself is unchanged;
+withholding the explanation must not become an assertion that the claim was
+excluded. The loss of immediate procedural clarity is intentional, in service of
+horror in the scene and later refinement of what happened.
+
+A 1,915-word second trial removes those disclosures and changes the assistant's
+philosophical question into conditional reassurance about rescue. It retains the
+western stairs, telephone correction, “Keep the door open,” and the ending.
+The previous trial and exact original remain preserved. Book I V7 and its EPUB
+are unchanged pending approval. See
+`planning/BOOK-I-AMSTERDAM-CENTRAAL-REVIEW-2026-09-10.md`.
+
+### 2026-09-10 — Approve the separation and civic Recall sequence
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved “The shared account,” “The city remembers” and “The right to
+opacity,” including the final 48-word addition in which Pieter sees coordinated
+journeys before he can trace their causes. The 3,573-word sequence is integrated
+verbatim from the REVISED standalones; Book I's EPUB is rebuilt and verified.
+Originals and the earlier trial are preserved. Books II and III are unchanged.
+
+The shared-account change is one line clarifying freedom from continuing mutual
+rules. It does not add courtship or change the established Jasper relationship.
+The Nijmegen revision retains the successful evacuation and costs of keeping Henk
+and Inez together. Its recalled cursor reversal/lunch and “Tuesday”'s WINDOW/WATER
+are both existing episodes; the former is selected, not a correction erasing the
+latter. The opacity revision permits a labelled reconstruction without archive
+commitment, gives the engineer a credible alternative and preserves the emergency
+exception, refuge extension and restaurant ending. New practical details are
+approved fiction, not recovered biography. See
+`planning/BOOK-I-CIVIC-RECALL-SEQUENCE-REVIEW-2026-09-10.md`.
+
+The author also accepted Recall's name arriving as an established name in
+“The red mug,” without an earlier naming scene. No additional prose was needed.
+Resume the chapter review at “Amsterdam Centraal,” followed by “The record”; the
+consultancy-credential continuity repair remains outstanding.
+
 ### 2026-09-10 — Approve the early Recall sequence and automation distinction
 
 **Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7

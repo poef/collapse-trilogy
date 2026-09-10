@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-09-09
+Last updated: 2026-09-10
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -47,6 +47,8 @@ See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
 Story still outranks architecture. See `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`.
 
+- **AUTHOR DECISION — 2026-09-10 / IMPLEMENTED:** Book I uses five numbered movements at the first version's boundaries, mapped to the revised chapters: I begins with Berlin (“There was no back”), II with “At first there was no we,” III with “The Neer Camp,” IV with “Terms,” and V with “No confirmation, no memory.” The first divider precedes the confession, preserving its immediate transition to Berlin. Movement structure does not restore removed prose or number the world's endings. See `planning/BOOK-I-FIVE-MOVEMENTS-RESTORED-2026-09-10.md`.
+
 ## Current framing — provisional, not protected canon
 
 The strongest current structural hypothesis is `planning/TRILOGY-WORKING-ARCHITECTURE-2026-08-18.md`, with Book I implemented at chapter-map level in `planning/BOOK-I-CHAPTER-ARCHITECTURE.md`.
@@ -90,6 +92,9 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** The system should work well enough that many people survive because it works. Tariq's death must not prove “automation bad,” “manual fallback good,” or that Pieter's philosophy is correct.
 - **PROVISIONAL CURRENT:** Tariq's death creates the major relational fracture because Pieter, Samira, Noor, Eva, Leila, Koen and Renske require different things from the loss and from any causal explanation.
 - **PROVISIONAL CURRENT:** A causal branch from the event back to the Smoking Man's opening intervention is a strong current route, especially if that intervention also credibly prevented larger expected harm.
+
+- **AUTHOR DECISION — 2026-09-10 / IMPLEMENTED:** Book I's ending gives Samira's immediate uncertainty and the later investigation different disclosures. “The record” reveals the pause and causal incorporation; these do not establish that another decision would have saved Tariq. Pieter's responsibility survives the discovery of outside influence because he can still defend much of the work that made closure possible. Preserve Samira's reconstruction refusal and the retrospective link to the opening confession.
+- **AUTHOR-APPROVED REPAIR — 2026-09-10 / IMPLEMENTED:** The 2011 dissolved consultancy does not hold a renewed active credential in Book I. A valid current approval relies on assurance attributed to it as independent review, although no new review is attached. Pieter discovers the discrepancy without explaining its lineage or proving malice. Veld & Co., dissolved in 2037, remains a distinct later entity for Book II. This supersedes the former 2046 renewal mechanism; see `planning/AMSTERDAM-CREDENTIAL-CONTINUITY-REVISION-NOTE-2026-09-08.md`.
 
 ## Late story
 
