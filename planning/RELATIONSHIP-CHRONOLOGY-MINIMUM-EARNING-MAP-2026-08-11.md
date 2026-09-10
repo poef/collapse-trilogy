@@ -224,6 +224,19 @@ If every Tariq appearance concerns edge cases, manual systems or future death, h
 
 ## Samira ↔ Noor
 
+**Superseded relationship direction — 9 September 2026:** The romantic history
+below is preserved as provenance, not current instruction. The author now chooses
+Noor as close friend, continuing chosen family and Mila's honorary aunt, with no
+romantic or sibling relation to Samira. The separating partner is a different
+person: Iris was initially selected, then reopened in favour of an unnamed
+partner. The author subsequently authorized that alternative; it is integrated
+as **Jasper** in Book I V7, with local Book II repairs and both EPUBs rebuilt.
+No courtship chapters or comprehensive relationship
+biography are required. Keep Mila's Book I mention brief and her introduction in
+Book II. See `SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the current
+scene plan, implementation record and trade-offs. Book III's compatible family
+scenes remain unchanged.
+
 ### Current status
 
 **STRONGLY FAVOURED ROMANTIC RELATIONSHIP — retention not yet mandatory.**

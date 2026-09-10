@@ -1,8 +1,82 @@
 # Samira, Noor and the separation — 9 September 2026
 
-**Status: AUTHOR DECISIONS RECORDED; UNNAMED-PARTNER ALTERNATIVE PROVISIONAL.**
-Planning only. No manuscript or EPUB has received these changes. New prose must
-remain a comparison draft until the author approves integration.
+**Status: AUTHOR-AUTHORIZED REVISION IMPLEMENTED IN BOOK I V7 AND BOOK II V4.**
+
+## Follow-up — male partner and earlier parentage, 9 September 2026
+
+**Author decision / implemented:** The author chose a male separating partner
+and accepted Mila as the child of an earlier relationship that remains off page.
+The partner is now named **Jasper**. This explicitly supersedes the female Janne
+implementation recorded below, and the previously open possibility of making
+that partner Mila's other parent. The earlier relationship's partner, dates and
+history remain unspecified. No additional Book I scenes or mentions of Mila.
+
+The chapter changes name and pronouns only, with two necessary clarifications
+of references to Jasper and Tariq. His dialogue, remaining care, impatience and
+the two-year relationship remain. This removes the explicitly depicted same-sex
+romance without assigning Samira a broader orientation label or changing Noor's
+friendship. Books II and III need no further changes.
+
+The Janne standalone below remains unchanged as a comparison. The integrated
+male version is
+`manuscript/book-1-provisional-chapters/COLLAPSE-SHARED-ACCOUNT-REVISED-MALE-PARTNER-2026-09-09.md`.
+Book I V7 and its rebuilt EPUB contain the male version; the original separation
+and first repair remain preserved. The rebuilt EPUB's full text matches V7;
+XML and internal links validate, navigation and CSS are unchanged, and only the
+separation's chapter XHTML differs from the prior reading copy. Books II and III
+and their EPUBs are unchanged by this follow-up. Resume at “The wrong product —
+2026.”
+
+## Previous implementation — subsequently refined above, 9 September 2026
+
+The author accepted the unnamed-partner alternative as the smallest repair and
+explicitly asked for changes in all affected books before resuming sequential
+review. That instruction supersedes the trial-only / await-integration steps
+below. The original plan is preserved as the record of the proposal and its open
+choices at that point.
+
+**Implemented character choice:** The separate partner is named **Janne** for
+readable prose; the name is an assistant implementation choice within the
+authorized revision, not an earlier author-supplied biography. She is a woman;
+the repair does not change Samira's depicted same-sex relationship. Their two-year
+relationship ended six weeks before the scene. Janne's age, occupation, precise
+living arrangements, parentage and relationship to Mila remain unspecified.
+Iris has no new romantic role. No earlier partner scenes were added.
+
+**Book I:** “The shared account” is now a 1,131-word limited return visit for a
+lamp, books and the shared account (previously 1,458 words). It retains the memory
+conflict and Tariq's practical presence and railway work; the new encounter does
+not transfer Noor's medical history or notebook ritual. The game chapter removes
+lingering romantic contact and changes “Romantic” to “Practical,” retaining
+friendship and enjoyment. “The red mug” changes only the acquisition year, 2028
+to 2032, consistent with Samira being about nineteen at the failed driving test.
+Her sole daughter mention in “The record” and every Iris passage are unchanged.
+
+**Book II:** Mila uses “Aunt Noor” once in “The House Rests.” “Allowed To End”
+omits the sentence classifying Noor as former lover / guard / witness; the direct
+exchange remains. The rest of Noor's affection, grief and family presence stays.
+
+**Book III:** All three Noor chapters checked; no relationship changes needed.
+The manuscript and EPUB are byte-for-byte unchanged.
+
+**Comparison files:** Under `manuscript/book-1-provisional-chapters/`, preserve
+`COLLAPSE-{RED-MUG,CHEESE-IS-NOT-NEUTRAL,SHARED-ACCOUNT}-{BEFORE,REVISED}-RELATIONSHIP-REPAIR-2026-09-09.md`.
+Under `manuscript/book-2-provisional-chapters/`, preserve
+`COLLAPSE-{HOUSE-RESTS,ALLOWED-TO-END}-{BEFORE,REVISED}-RELATIONSHIP-REPAIR-2026-09-09.md`.
+The REVISED versions are integrated comparison copies, not pending trials.
+
+**Verification:** Exactly three Book I chapters and two Book II chapters changed;
+chapter order is unchanged. Rebuilt Book I V7 and Book II V4 EPUBs match the full
+rendered manuscript text. XML and internal links validate; navigation and CSS
+match baseline builds. Baseline/revised builds differ in exactly those five
+chapter XHTML files. Book I has 47 chapter files; Book II has 36. Originals and
+verification results are also staged in `/tmp/collapse-noor-integration-2026-09-09/`.
+
+**Resume:** “The wrong product — 2026.” Its session-timing repair and wider prose
+review remain pending, as does the separate Amsterdam consultancy-credential
+repair. No later sequential chapter review is marked complete by this integration.
+
+## Original planning record — superseded where implementation above differs
 
 ## Decisions and their provenance
 

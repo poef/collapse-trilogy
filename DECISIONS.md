@@ -2,6 +2,274 @@
 
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
+### 2026-09-10 — Approve the early Recall sequence and automation distinction
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the joint revision of “No confirmation, no memory,”
+“The red mug” and “What survives translation,” including the restored sentence
+“None of this required the memory prototype.” The approved sequence is 4,132
+words and is integrated verbatim from the three REVISED standalones. Book I's
+EPUB is rebuilt and verified; original and earlier-trial comparisons are preserved.
+
+Important development must appear on page; other steps can be apparent through
+routine and shared history. The new confirmation-batching session makes Samira's
+influence on the design and her continuing work with Pieter concrete. Preserve
+uneven progress, staged home use, her action for Noor and public competence. The
+municipal and notebook scenes carry less conceptual explanation. These are
+approved fictional revisions, not recovered biography or a restored institute
+apprenticeship. Samira's entrance remains in 2033 and the later chapters remain
+unchanged.
+
+The author retained accelerated background AI adoption while distinguishing it
+from Recall. The 2034 home automation was already in the original manuscript;
+this pass restores its explicit independence from the memory prototype. Existing
+assistants, recorders and household systems do not originate with Pieter's
+invention. Their later integration can become less visible to users without
+erasing differences in sources and authority.
+
+See `planning/BOOK-I-EARLY-RECALL-SEQUENCE-REVIEW-2026-09-10.md` for losses,
+new fiction and validation. Resume “The cheese is not neutral — Amsterdam, 2037.”
+
+### 2026-09-10 — Approve “The option”
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,354-word revision following the critic's preference
+for it. Preserve the broken promise, the change from assessment to family
+information consultation, “another is not ready,” and Renske's final “Those are
+my maybes” speech. The earlier kitchen encounter is recalled as her choosing to
+speak after Pieter waits, not his overcoming a refusal. Repeated diagnoses are
+reduced while older Pieter's admission about supplying meanings remains.
+
+The approved fictional booking concerns existing recorders and reminders through
+the assistive programme, not access to the experimental deliberate-memory device.
+This clarifies the existing scene without making Renske the sole authority over
+her mother's care or her brother's independent inquiry. The missed tram and
+appointment details are accepted connective fiction, not recovered autobiography.
+
+The standalone is integrated verbatim and Book I's EPUB rebuilt and verified.
+Original and approved comparison files remain preserved. See
+`planning/BOOK-I-OPTION-REVIEW-2026-09-10.md` for trade-offs and verification.
+Resume sequential review at “No confirmation, no memory — 2033.”
+
+### 2026-09-10 — Approve “Proof” with the sensory restoration
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,446-word hearing revision, including the restored
+sentence describing separate sound lines approaching without merging. Preserve
+the useful funding proposal, Iris's public exposure, Leila's constrained response
+and the successful funding/publicity outcome. The competing-personas explanation
+remains cut. Pieter could have asked for a break; he must inform the board and
+undertake the staffing work his offer creates.
+
+The chapter distinguishes short equipment setup from months spent learning
+personal feedback. The public-interest pilot replaces the delayed commercial
+launch, rather than adding another postponement. Separate assistive funding,
+shared oversight, publication of protocol and translation layer, private grammars
+and exclusion of employer-run deployment remain in the proposal.
+
+The approved standalone is integrated verbatim and Book I's EPUB rebuilt and
+verified. Original and earlier-trial comparisons are preserved. See
+`planning/BOOK-I-PROOF-REVIEW-2026-09-10.md` for trade-offs and new fiction.
+Resume sequential review at “The option — 2033.”
+
+### 2026-09-10 — Approve “Other people’s Pieter”
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,025-word revision centred on Iris's workload and her
+salary-review request. Retain the useful progress for twelve users, the four
+needing further work, the agent's abbreviated message and the funding constraint.
+Pieter's offer does not settle the staffing or budget. Iris can defend her plan
+and object to the public question about her hours. Leila interrupts his premature
+announcement; he yields without a complete explanation of his own authority.
+The wearing and subsequent requests carry the consequence without a concluding
+debate about required equipment and fairness.
+
+The approved standalone is integrated verbatim and Book I's EPUB rebuilt and
+verified. Original and revised comparisons remain preserved. See
+`planning/BOOK-I-OTHER-PEOPLES-PIETER-REVIEW-2026-09-10.md` for trade-offs and new
+fiction. Resume sequential review with “Proof — 2033.”
+
+### 2026-09-10 — Approve “Arriving in time” in Renske's viewpoint
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 1,177-word rewrite and its location repair. Keep the
+chapter in Renske's viewpoint throughout. Pieter's pause makes room for her to
+disclose the market incident; he no longer infers information she has withheld.
+His later spoken account supplies the limited explanation of the sound. Retain
+the doorway, family pressure, humour, tea and invitation to return without an
+explanatory assessment of his character development. The flat faces a street;
+the market is encountered on the walk towards the tram, preserving the previous
+chapter's distance. Her mother is present without joining the study.
+
+The approved standalone is integrated verbatim and Book I's EPUB rebuilt and
+verified. Original and prior-trial comparisons remain preserved. See
+`planning/BOOK-I-ARRIVING-IN-TIME-REVIEW-2026-09-10.md` for substantive trade-offs
+and new fiction. Resume sequential review at “Other people’s Pieter — 2032.”
+
+### 2026-09-10 — Approve “Renske’s Tuesday” and the laundry introduction
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 994-word revision after clarifying the laundry's first
+appearance: the contract agent grants the communal laundry a cooperative vote
+and restores it after Renske removes it. Retain all later callbacks. The chapter
+follows Renske's attention more closely, preserves her competing obligations and
+domestic humour, and gives her a personal wish for Pieter's company. Sanna borrows
+Renske's bicycle explicitly. The invitation excludes her mother from joining the
+study, replacing the broader “Nothing involving my mother.” This permits her
+mother's separately agreed presence in the following chapter without authorizing
+her recruitment as a participant.
+
+The approved standalone is integrated verbatim and Book I's EPUB rebuilt and
+verified. Original and prior-trial copies remain preserved. See
+`planning/BOOK-I-RENSKES-TUESDAY-REVIEW-2026-09-10.md`. Resume with
+“Arriving in time — 2031”; that chapter has not yet received its revision pass.
+
+### 2026-09-09 — Approve the laboratory-visit bridge
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+Add the brief Sidetone investment introduction after Saskia's opening demonstration
+in “Signals nobody can use.” Clarify the offer as “his fund’s stake in the
+neural-interface company.” The 64-word paragraph gives Pieter an ordinary reason
+to attend before his personal feedback interest develops. It is approved fictional
+connective material, not recovered autobiography. The full 1,793-word approved
+standalone is integrated and Book I's EPUB rebuilt and verified; both prior
+comparison versions remain preserved.
+
+This refines the 8 September decision to retain the eight-year gap. It supplies
+one visit's cause, not an account of the intervening years. Burgos is unchanged,
+and the institute remains removed. See
+`planning/BOOK-I-LABORATORY-VISIT-BRIDGE-2026-09-09.md` for provenance and the
+remaining distinction between repairing this seam and judging the whole later
+sequence. Resume sequential review with “Renske’s Tuesday — 2031.”
+
+### 2026-09-09 — Approve the selective “Winter calibrations” revision
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 977-word trial, retaining all four episodes. It is now
+integrated verbatim and Book I's EPUB rebuilt and verified. Preserve Saskia's
+humour, the upgrade's competing needs and Jules's lost Fridays. The tram ends
+with continued conversation rather than Pieter's completed lesson. Held-open
+remains his working name, not a certified interpretation. Original and revised
+standalones remain preserved. This supersedes the trial's pending status.
+See `planning/BOOK-I-WINTER-CALIBRATIONS-REVIEW-2026-09-09.md`.
+Resume sequential review with “Renske’s Tuesday — 2031.”
+
+### 2026-09-09 — Approve the focused “Bad music” revision
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 746-word provisional chapter. It is integrated verbatim
+and Book I's EPUB rebuilt and verified. Preserve the trust exchange, the delivery
+interruption and the abandoned filename; reduce the colleagues' repeated diagnoses
+and methodological explanations. Apparent recurrence remains uncertain evidence
+of utility. The 1,069-word original remains a standalone comparison. This approval
+supersedes the trial's pending status without changing the wider canon.
+See `planning/BOOK-I-BAD-MUSIC-REVIEW-2026-09-09.md`. Resume with
+“Winter calibrations — 2026–2031.”
+
+### 2026-09-09 — Approve the focused “The wrong product” revision
+
+**Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7
+
+The author approved the 890-word provisional revision after reading the critic's
+feedback. Integrate verbatim and rebuild Book I's EPUB. Pieter's desire to hear
+the sound again drives his choice to abandon the classifier; his changed
+attention and breathing leave the instrument's usefulness uncertain. Retain
+Saskia's humour and the affordability concern, and separate the first experiment
+from the meeting by a week. Cut repeated interpretation and the closing protocol
+negotiation. The 1,488-word original remains preserved for comparison.
+
+The verified EPUB and manuscript contain the approved standalone. Resume with
+“Bad music — 2026.” Carry the signal-versus-sound question into that review without
+automatically restoring explanatory dialogue: attachment is not proof of useful
+feedback. See `planning/BOOK-I-WRONG-PRODUCT-REVIEW-2026-09-09.md`.
+
+### 2026-09-09 — Male separating partner; Mila from an earlier relationship
+
+**Status:** AUTHOR DECISION / IMPLEMENTED IN BOOK I V7
+
+After exploring the trilogy consequences, the author chose a male separating
+partner and accepted Mila as the child of an earlier relationship that remains
+off page. This supersedes the female Janne implementation and the previously
+open question of whether this partner belonged to Mila's parentage. The earlier
+partner's identity and Mila's exact birth date remain unspecified. No additional
+family-history or courtship scenes are required.
+
+The separating partner is now named **Jasper** (implementation name choice).
+“The shared account” changes name and pronouns, with two clarifications where
+Jasper and Tariq would otherwise share an ambiguous “he.” Dialogue, behaviour and
+the two-year relationship are retained. The prior Janne chapter remains a frozen
+comparison; the male version has a new standalone. Book I's EPUB is rebuilt.
+Books II and III need no further manuscript or EPUB changes.
+
+This relinquishes Samira's explicitly depicted relationship with a woman without
+assigning her a comprehensive sexual-orientation biography. It does not change
+Noor's honorary-aunt role or Iris's work. See
+`planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for provenance and files.
+
+### 2026-09-09 — Implement Noor's friendship and the separate partner
+
+**Status:** AUTHOR-AUTHORIZED / IMPLEMENTED IN BOOK I V7 AND BOOK II V4
+
+The author accepted the unnamed-partner alternative as the smallest repair and
+requested integration across the affected books, superseding the provisional
+trial-only instruction below. The partner is named **Janne** as an implementation
+choice. She appears only in the rewritten separation: a two-year relationship,
+ended six weeks earlier, and a visit for a few remaining belongings and the shared
+account. Her other biography and relationship to Mila are not assigned. Iris's
+existing role remains unchanged; no courtship or Mila scenes are added.
+
+Book I also removes romantic cues from the game chapter's closing Noor exchange
+and moves the mug's driving-test date from 2028 to 2032. Book II adds “Aunt Noor”
+once in “The House Rests” and removes the former-lover classification from
+“Allowed To End.” Book III's family scenes fit the new relationship and remain
+unchanged. The cost is the old continuous romance-to-chosen-family arc; friendship
+and Samira's separate romantic life remain.
+
+Before/revised chapter copies preserve provenance. Book I V7 and Book II V4 EPUBs
+have been rebuilt and verified against their full manuscripts. See
+`planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the exact map and
+implementation record. Resume sequential review at “The wrong product — 2026.”
+
+### 2026-09-09 — Noor as honorary aunt; reopen the separating partner's identity
+
+**Status:** AUTHOR DECISION / PROSE IMPLEMENTATION PENDING; UNNAMED PARTNER IS A PROVISIONAL ALTERNATIVE
+
+**Decision:** Noor is Samira's close friend and continuing chosen family, and
+Mila's honorary aunt. She is neither Samira's sister nor her romantic/former
+partner. Retain her technical work, reciprocal care, notebook connection and
+later family presence. Keep Mila's sole passing mention in Book I's “The record”;
+do not add a developed introduction or daughter scenes. Mila's introduction
+belongs to Book II.
+
+**Choice history:** The author initially chose Iris to replace Noor in the
+separation. The author then reopened that choice because Iris may already carry
+too much, requesting an as yet unnamed partner as an alternative. The current
+planning experiment uses that unnamed partner, not Iris; final identity remains
+open. Do not add courtship chapters as a requirement: Samira is not Book I's
+principal character, and an existing relationship can be established selectively.
+
+**Supersession and trade-off:** This reverses the romantic Noor history recorded
+in CANON, CAST and the 11 August relationship map. It relinquishes the specific
+former-lovers-to-chosen-family arc while preserving enduring friendship and
+Samira's separate romantic life. The partner requires a particular present
+encounter, not a transplanted Noor biography. No decision assigns that person
+parentage of Mila or changes anyone's age.
+
+**Implementation:** Planning only. See
+`planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the manuscript-history
+audit, scene list across all three books, provisional limited separation trial,
+preservation checks and open chronology. No manuscript or EPUB changed for this
+decision. New prose remains provisional until approved.
+
 ### 2026-09-09 — Approve the Renske viewpoint revision
 
 **Status:** AUTHOR-APPROVED / IMPLEMENTED IN BOOK I V7

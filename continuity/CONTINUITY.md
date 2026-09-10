@@ -1,5 +1,13 @@
 # Continuity ledger
 
+**Relationship supersession — 9 September 2026:** The Noor/Samira romance and
+2039 separation entries below are historical. Noor is now a close friend and
+Mila's honorary aunt. A different partner, **Jasper**, carries the integrated
+separation; Iris was considered and then reopened. See
+`planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the current plan,
+Mila chronology debt and Book I V7 / Book II V4 implementation. Book III's
+manuscript and EPUB remain unchanged.
+
 **STATUS NOTE — STALE / HISTORICAL LEDGER AS OF 22 AUGUST 2026.**
 
 This file still contains active-looking entries from older magic, Babel,

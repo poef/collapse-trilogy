@@ -5145,6 +5145,8 @@ The next attempt failed.
 
 The third entered the wrong square. Leila marked it before anyone could reinterpret the direction as close enough.
 
+One of Sidetone’s other shareholders had asked whether I might take over his fund’s stake in the neural-interface company. He sent me a valuation and a short film in which a cursor crossed a screen. I asked how often it did that. He put me in touch with Leila, who offered to show me a session. I had agreed to spend the morning there.
+
 The company occupied two laboratories and an office in a medical-technology building outside Amsterdam. Its investors had funded research into neural control, attention and intended movement, then become impatient when the results remained specific to individual users and required long calibration.
 
 Their demonstrations looked miraculous for several minutes and difficult for the rest of the day.
@@ -6015,140 +6017,81 @@ Leila called it a category error.
 
 Noor called it Thursday afternoon because the meeting occupied the calibration room and prevented her using it.
 
-Jules, the sound designer we had hired from a hearing-technology company, said nothing for the first twenty minutes. He read the proposal with his headphones around his neck and one thumb moving over a crack in the table.
+I had tried to turn the evening with Renske into something we could build. An opening in a conversation would have one sound, concealed conflict another. Rising overload would become harder to ignore. I had drawn the interface before deciding which signals could support it.
 
-The proposal contained six states:
+Jules, the sound designer we had hired from a hearing-technology company, read the proposal with his headphones around his neck.
 
-- available opening;
-- unreturned bid;
-- conversational divergence;
-- concealed conflict;
-- rising overload;
-- uncertain transition.
+“What do you expect me to make louder?” he asked.
 
-Each state had a proposed sound.
+“That depends on what we can distinguish.”
 
-I had removed *emotional* from every page.
+“Then can we start there?”
 
-Leila found it anyway.
+I showed him the combined trace: neural activity, pulse, breathing, small muscle changes around the jaw. Each source was unreliable alone. Their timing relative to one another was more interesting.
 
-“You cannot detect concealed conflict.”
+Leila pointed to *concealed conflict*.
 
-“We can detect a pattern that recurs in conversations where people later report the visible subject was not the actual source of disagreement.”
+“Where is that?”
 
-She looked at the sentence on the screen. “That is a very long way of saying concealed conflict.”
+“We would need to compare conversations where people later report—”
 
-“It says correlation.”
+“You would be measuring the report.”
 
-“It gives the correlation a name before you have earned one. After that everybody will train the system toward the name, including you.”
+“Among other things.”
 
-Jules looked up. “What is the input?”
+Jules was still looking at the trace when Noor opened the door. Saskia and her partner waited behind her.
 
-I showed him the combined trace: neural activity, pulse, breathing, skin response, small muscle changes around the jaw and eyes. Each source was unreliable alone. Their timing relative to one another was more interesting.
+“This was booked until three.”
 
-“And the output?” he asked.
+It was three twelve. My agent had moved the next appointment and suppressed the warning because I had marked our discussion high priority.
 
-“Useful timing.”
+“Sorry. We'll move.”
 
-“No. I mean what do you expect me to make louder?”
+Jules began gathering his papers. Saskia's partner came in with a bag of food, cables and a small speaker.
 
-“That is part of the research.”
+“Does the network still block personal audio?”
 
-“Then why are there six sounds?”
-
-“To create separation.”
-
-He turned the proposal around. “These are labels. You have hidden them inside instruments, but they are still labels.”
-
-Noor opened the door. Saskia and her partner waited behind her.
-
-“You have ten minutes,” she said. “The room was booked until three.”
-
-“It is three twelve,” Leila said.
-
-My agent had moved the next appointment and suppressed the warning because I marked our discussion high priority.
-
-I had not marked Saskia low priority. The system had inferred it.
-
-“We’ll move.”
-
-We carried the display into my office. Saskia entered while Jules collected the papers. Her partner brought a bag of food, cables and a small speaker.
-
-He put the speaker on the windowsill. “Does the network still block personal audio?”
-
-“It blocks unidentified transmitters,” Noor said.
+“Unidentified transmitters,” Noor said.
 
 “It is called *Jazz Emergency*.”
 
 “That has been noted.”
 
-Saskia saw a proposal page Jules had left behind.
+He picked up a loose proposal page. “Concealed conflict. Can I get one for home?”
 
-“What is uncertain transition?” she asked.
-
-Noor glanced at it. “At the moment, a sound Pieter would like to hear when he is uncertain during a transition.”
-
-“That is unfair,” I said.
-
-“Good. You can discuss it in your office.”
-
-Saskia’s partner picked up the page. “Concealed conflict. Can I get one for home?”
-
-She moved her cursor toward a prepared phrase. The first attempt selected the wrong line. Noor reset it.
-
-The second said:
+Saskia moved her cursor toward a prepared phrase. The first attempt selected the wrong line. Noor reset it. The second said:
 
 > YOU WOULD IGNORE IT.
 
-He laughed.
+He laughed. I took the page and helped Jules carry the display to my office.
 
-The laughter changed the trace on Noor’s screen. She marked it without explaining what she had marked.
+Leila followed us. Jules drew a line across the trace.
 
-We continued in my office with three chairs and a display leaning against a cabinet.
+“I can make this audible. Let it gather, thin out, move. You would have to learn it.”
 
-Jules drew a horizontal line.
+“How long?”
 
-“If the user has to learn it, the sound should not arrive as a verdict,” he said. “It should behave more like material. It gathers, thins, moves, gets rough. Something with duration.”
+“I don't know. I've never heard it.”
 
-“That makes comparison difficult.”
+“If everyone needs months, we can't make it affordable.”
 
-“Between people?”
+Leila sat on the edge of my desk. “We may be able to share the setup. Where we start looking.”
 
-“Yes.”
+“That is most of the cost.”
 
-“Why do you need them to hear the same thing?”
+“Some of it,” she said. “Keep that part of the proposal. Let him try the sound.”
 
-“So we know the device is doing the same thing.”
+I sent Jules the trace without the state names.
 
-Leila leaned back. “The device is not doing the same thing. That is what the existing work keeps telling us.”
-
-“It has to do enough of the same thing to become affordable.”
-
-“That is a later problem.”
-
-“It becomes a later impossibility if we ignore it now.”
-
-She was quiet for a moment. When she answered, she did not produce a counter-sentence. “All right. There may be a shared way to begin. A calibration sequence, a common range, something that helps the system find where to look. But if you make the common model the destination, you will optimize away the person who does not fit it. We already have those people. They are the reason the company exists.”
-
-Jules took off his headphones.
-
-“I need to hear what you already have.”
-
-“We have no output,” I said.
-
-“You have signals.”
-
-“They are noise.”
-
-“Then noise is honest.”
-
-The first session used a simple mapping. Changes across several signals altered density, pitch and apparent position. No state names. No warning tones. No success chime.
+A week later Noor fitted the sensors to my scalp and tightened a band beneath my jaw. Jules ran the output through a small resonator against the bone behind my left ear.
 
 It sounded like wind trapped in a ventilation shaft while someone tuned a radio in the next room.
 
-Gel held the same sensors from the earlier demonstrations against my scalp. A band at my jaw recorded muscle changes. Another sensor rested behind my ear. Cables ran to an amplifier, a local model, Jules’s sound engine and a small resonator against the bone behind my left ear.
+“Too much?” he asked.
 
-Noor sat opposite with ordinary questions.
+“Not yet.”
+
+Noor sat opposite me.
 
 “What did you have for breakfast?”
 
@@ -6158,146 +6101,62 @@ Noor sat opposite with ordinary questions.
 
 “It occupied the time.”
 
-The sound thinned as I spoke, then returned in two uneven bands.
+The sound thinned as I spoke, then returned in two uneven bands. I waited to hear them again and missed her next question.
 
-“Did you hear that?”
+She asked about the acquisition and whether I expected the company to become profitable. When I answered with figures, the field narrowed. A second line appeared to the left as I began explaining the market. I tried to continue in the same voice, but the line went.
 
-“I hear all of it.”
+“Can you ask that again?”
 
-“Anything change?”
+“Which part?”
 
-“When you decided my answer was inadequate.”
+I could no longer remember her exact question. Noor repeated what she thought she had said. This time I heard something rough and broad, with none of the separation I had wanted.
 
-“I decided that before you answered.”
+“It changed,” I said.
 
-“Then the output is delayed.”
+“So did you,” Jules said. He was adjusting a level on the screen. “Try not to hold your breath.”
 
-“Or unrelated. Or you are now producing the thing you expect to hear.”
+I let it out. The sound moved again.
 
-She asked about the journey, the acquisition and whether I expected the company to become profitable.
+For the rest of the session I kept listening for the second line. Twice I thought I had it. Once I interrupted Noor to say so.
 
-When I answered with figures, the field narrowed. When I used the investor voice, a second line appeared to the left. When Noor asked what I wanted the device for, everything became louder and less distinct.
-
-Leila asked what happened.
-
-“I don’t know.”
-
-“What did you notice?”
-
-“That is not the same question.”
-
-“No. Take whichever one you can answer.”
-
-The sound pulled upward while I looked at her. I wanted to call it disagreement. The word was ready before the recurrence existed.
-
-Jules stopped the session.
-
-“Why?”
-
-“You were listening for your list.”
-
-“I was listening for patterns.”
-
-“You changed when you thought you found one. That may be useful, but it means the loop is already part of the signal.”
-
-Nothing about the session was neutral. The acquisition changed what people said around me. The sensors changed my breathing. The sound changed my attention. My attention changed the signals producing the sound.
-
-That did not make the loop useless.
-
-It made the loop the thing we were building.
-
-I stood too quickly. A cable pulled loose and the sound stopped with a click.
+When she ended the session, I stood too quickly. A cable pulled loose and the sound stopped with a click.
 
 The absence was immediate and larger than the noise.
 
-Jules noticed my hand move toward the resonator. “You missed it.”
+My hand went to the resonator.
 
-“It was irritating.”
+“Leave it,” Jules said. “I'll get the cable.”
 
-“I need the same trace rendered two other ways.”
+“Could we try another ten minutes?”
 
-“Why?”
+Noor was peeling a contact from my forehead. “Not today.”
 
-“Because I do not know whether you missed the signal, the sound, or the habit of
-having something to listen for.”
+I sat down again so she could reach the other one.
 
-He unplugged the resonator from the amplifier before I could answer.
+Leila had brought the proposal. She opened it beside the amplifier while Jules wound the loose lead around his hand.
 
-“Also because this mix is awful.”
+“What do you want to do with this?”
 
-“We don’t map states,” I said.
+The three states were still there. I could describe how we would test them, what a successful demonstration would look like, which questions an investor would ask. I had no comparable account of the sound I wanted back.
 
-Leila was cleaning gel from a lead. “Not from this.”
+“Keep the common setup,” I said. “Take out the classifier.”
 
-“We map change. Continuous. Personal. No shared dictionary.”
+She waited with her hand on the page.
 
-“Perhaps.”
+“We still won't know what it means,” Jules said.
 
-Jules put the headphones back around his neck. “No pleasantness target. If I make
-it comfortable now, you will start trusting comfort.”
+“I know. Can you give me the same thing next time?”
 
-“We still need outcomes.”
+“I was going to improve the mix.”
 
-Noor stood in the doorway. Saskia’s session had ended while we were still arguing
-in my office. Her partner carried the food bag past the glass and did not look in.
+“After.”
 
-“Saskia lost twelve minutes before we cleared the room,” Noor said.
+He looked at Leila, then saved the configuration.
 
-“I apologized.”
+Noor gave me a tissue for the gel. I had some on my collar as well. She pointed to it and went to wash her hands.
 
-“And twenty-five while I rebuilt the setup without the display stand. Her
-hospital slot ends at four.”
+I tried to recall the second line while Jules packed the resonator away.
 
-Leila turned. “Is she all right?”
-
-“Tired. Annoyed. She finished the jaw sequence and skipped the partner run.”
-
-Noor looked at me. “If you want timing, use it with people whose time you have
-not already taken.”
-
-“Under protocol.”
-
-“That was for Leila. For you, I am saying not in my room unless the calendar
-survives contact with you.”
-
-The reasonable owner persona offered a smile and reassurance. Noor had seen it
-too often for it to work.
-
-“I can wait for the protocol,” I said.
-
-Leila watched me long enough for the line to lose polish. “How long?”
-
-“I don’t know.”
-
-“Good,” she said. “Then we will not put a date in the investor update.”
-
-She took the proposal and wrote across the state list:
-
-> NO MEANING ASSIGNED BY SYSTEM.
-
-Then she wrote beneath it, smaller:
-
-> NEXT TEST: TWO PARTICIPANTS. JULES PRESENT. NO STATE NAMES. NO ROOM DISPLACEMENT.
-
-“Review after five sessions,” Noor said.
-
-“Three,” I said.
-
-“Five,” Leila said.
-
-Jules looked at the state list. “And I get the trace from today.”
-
-“The signal trace,” Leila said. “Not the conversation.”
-
-“I need both to know what I am hearing.”
-
-“No.”
-
-He accepted that with visible dissatisfaction.
-
-I understood.
-
-I also wanted the second line.
 
 
 # Bad music — 2026
@@ -6314,25 +6173,17 @@ Jules objected to *portable*. The amplifier had wheels, the processor had handle
 
 “By investors.”
 
-Noor tightened the sensor band at my jaw. “Please continue. Irritation is one of the cleaner signals.”
+Noor tightened the sensor band at my jaw. “Hold still.”
 
 We used the larger laboratory because the smaller one had become too warm. Smoke from fires south of Paris had turned the afternoon light the colour of old paper. The building had closed its air intake and moved the same warm air from room to room.
 
 Gel cooled briefly against my scalp and began to itch.
 
-The resonator sat behind my left ear. Jules added a second contact near the right temple, not to produce stereo sound but to alter where the sound seemed to occupy my head. He had explained the distinction twice. I understood while he spoke and lost it when he stopped.
+Jules added a second contact near my right temple. He explained how it would change where I heard the sound. I understood while he spoke and lost it when he stopped.
 
-Leila checked the protocol.
+We had thirty minutes. Noor would ask the questions; Jules would keep the mapping unchanged while I listened for anything I recognized.
 
-“No interpretation task. No naming during the session. Noor asks the questions. You answer as naturally as this arrangement permits.”
-
-“That instruction changes the answer.”
-
-“Yes. Everything does. We are not going to rediscover that every ten minutes.”
-
-The exercise was thirty minutes of conversation. Jules’s model returned continuous sound from changing relations among the measured signals. We were testing whether forms recurred strongly enough for me to notice over time.
-
-The sound began as a low roughness without pitch. When I moved my jaw it brightened. When I held my breath, the right side narrowed until the field seemed to fit behind one eye.
+The sound began as a low roughness. It brightened when I moved my jaw.
 
 “Comfortable?” Noor asked.
 
@@ -6342,19 +6193,9 @@ The sound began as a low roughness without pitch. When I moved my jaw it brighte
 
 “No.”
 
-“Useful distinction.”
+She moved her chair away from the trolley so I could see her without turning my head.
 
-“I am here to help.”
-
-“You say that differently now.”
-
-“How?”
-
-“I don’t know. Less like an offer.”
-
-A thin upper line appeared and disappeared.
-
-Noor asked about my morning. I described a supervisory-board call, a sensor delay and the building’s energy allocation. The sound grew dense around the board and dispersed when I reached the shipment.
+Noor asked about my morning. I described a supervisory-board call and the delayed sensor shipment. The sound grew dense around the board and dispersed when I reached the shipment.
 
 “Why did the call go badly?”
 
@@ -6368,166 +6209,91 @@ Noor asked about my morning. I described a supervisory-board call, a sensor dela
 
 “That is still a call in some organisations.”
 
-The upper line returned. I reached for a meaning and it dissolved.
+A thin upper line appeared. I tried to follow it while Noor considered her next question.
 
-Noor waited.
+“What?” I asked.
 
-“What?”
+“Wait.”
 
-“I was deciding whether to ask something else.”
+She looked toward Leila, then back at me. A short pulse sounded under the rough field. More interval than tone: the moment before a train wheel reached a joint.
 
-“About the board?”
-
-“No. See, now I don’t want to, because you have turned my hesitation into a test.”
-
-A short pulse sounded under the rough field. More interval than tone: the moment before a train wheel reached a joint.
-
-“What was that?”
-
-Jules answered from behind the screen. “We do not know.”
-
-“It was new.”
-
-“It was audible. Not the same thing.”
-
-Noor asked whether I trusted Leila.
+“Do you trust her?”
 
 “Yes.”
 
-The sound shifted left.
+The sound shifted left. Leila was beside Jules, looking at the trace.
 
-“Again.”
+I had an answer about the quality of her work. I watched her for a moment before continuing.
 
-“I asked the question.”
+“She doesn't need me to be right to keep working with me.”
 
-“Something changed when I answered.”
+Leila looked up. I turned back to Noor before she could answer.
 
-“Then answer something else.”
-
-“That contaminates it.”
-
-Noor looked at Leila. “He has become protective of the purity of the conversation he is controlling.”
-
-Leila studied the trace. “Ask why.”
-
-“Because she corrects the result before deciding whether the correction is convenient.”
-
-The roughness tightened into two bands.
-
-“And?”
-
-“I don’t know.”
-
-“You may not want to say.”
-
-“That is different.”
-
-“It may be. I am not applying for a label.”
-
-The upper band wavered. The lower held.
-
-“Because she does not need me to be right in order to keep working with me,” I said.
-
-The bands crossed.
-
-Jules made a sound behind the screen.
-
-“What?”
-
-“A sound designer failing to remain neutral.”
-
-“Mark it.”
-
-Noor smiled. “We mark everything. That is the business model.”
+The roughness tightened into two bands. I noticed them as they crossed.
 
 At twenty minutes I could no longer separate conversation from the effort of listening. Every silence filled with the possibility of a signal.
 
-Noor asked whether I wanted to stop.
+“Enough?” Noor asked.
 
 “No.”
 
-The sound rose sharply.
+Jules lowered the output anyway. Relief changed the sound so sharply that I flinched.
 
-“That one is easy.”
+Noor laughed, then put a hand over her mouth.
 
-Leila came around the screen. “What is it?”
+“Sorry.”
 
-“Resistance.”
+“What?”
 
-“Or pain. Effort. The word *stop*. The fact that you knew we would look after you said no. You have heard it twice under this configuration.”
+“You looked offended.”
 
-“Three times.”
+I was. Something had changed. I would have to ask Jules what he had done before I could decide which part belonged to me.
 
-“Twice.”
+The door opened. A delivery technician stood in the corridor with two cases.
 
-Jules lowered the output.
+“Who can sign for these?”
 
-Relief changed several signals at once and produced the loudest sound of the session.
-
-Everyone laughed except me.
-
-“Useful,” Noor said. “The device can detect that the device is unpleasant.”
-
-The door opened.
-
-A delivery technician stood in the corridor with two cases and an authorization request.
-
-“I need a person allowed to receive controlled sensors.”
-
-“We have people,” Noor said. “Permissions are less evenly distributed.”
-
-Leila went to the door. The cases had been due Monday. They had reached the distribution centre on Monday and stayed there because the route system classified the building as clinical while the technician’s vehicle was industrial. He had solved it by selecting *research equipment*.
+Leila went to him. The sensors had been due Monday. They had spent three days at the distribution centre because his vehicle was not cleared for a clinical building. He had finally booked the delivery as research equipment.
 
 Noor asked for the temperature logs.
 
-The record said *controlled ambient*.
+He showed her *controlled ambient*.
 
-“What temperature?” she asked.
+“What temperature?”
 
-“Controlled.”
+“That's all they gave me.”
 
-“That is not a temperature.”
+“Could you call them?”
 
-“It is the contract.”
+“I've been calling them since Monday.”
 
-The protocol had stopped without anyone ending it. Leila argued about the missing range. The technician needed a signature that moved the cases out of his vehicle. Noor wanted the sensors and did not want responsibility for damage she could not inspect.
-
-The sound behind my ear changed.
-
-A low sequence gathered, paused and gathered again. It had appeared under Noor’s unfinished question. Now it was clearer.
-
-Three conversations occupied one set of words.
+The sound gathered behind my ear, paused and gathered again. I stopped rubbing the gel at my hairline. It continued.
 
 “I know this one,” I said.
 
-Leila turned. “You recognize it.”
+Nobody turned. Noor was asking him to open a case. He needed a signature first. Leila asked whether she would be signing for its contents or only its arrival.
 
-“The visible question is not governing the interaction.”
+I leaned forward to hear him. The lead tightened against my collar and I sat back.
 
-The phrase arrived fully formed. I heard myself perform it.
-
-The technician looked at me. “The visible question is whether someone signs.”
-
-Noor opened a case in the corridor without signing. The temperature indicator had changed colour.
+He opened the case. The temperature indicator had changed colour.
 
 The sensors had overheated.
 
-The technician photographed it. Leila refused the delivery. His relief appeared before he arranged his face around disappointment.
+He photographed the indicator. Leila refused the delivery. His relief appeared before he arranged his face around disappointment.
+
+Noor helped him fasten the case. He asked where the lift was.
 
 The low sequence was gone.
 
-I could still imagine it.
-
 That evening Jules sent the recording without annotations. I listened until the building switched to night allocation and the ventilation stopped.
 
-The sequence occurred four times: Noor deciding whether to ask something, my answer about trusting Leila, the delivery dispute and the moment everyone laughed at the device detecting its own discomfort.
+I found the sequence around Noor's pause, my answer about Leila, the laugh and the delivery dispute. On the third replay I began hearing it before it arrived.
 
 No sentence described all four without becoming useless.
 
 At eleven I named the file **held-open-01**.
 
 Then I deleted the name and replaced it with the date.
-
 
 # Winter calibrations — 2026–2031
 
@@ -6543,8 +6309,8 @@ Luxembourg and the coffee machines rejected two national wallets.
 Leila approved the trip because the device would remain off during the panel.
 
 I turned it on in the hotel room after sleeping four hours. The first familiar
-pattern arrived while I brushed my teeth. It had previously accompanied
-unfinished social openings. In the hotel it appeared whenever the electric
+pattern arrived while I brushed my teeth. I had heard it while Noor hesitated
+over a question. In the hotel it appeared whenever the electric
 toothbrush changed speed.
 
 Noor answered on the fifth ring.
@@ -6567,7 +6333,7 @@ arm and shoulder into my jaw.
 
 "Can we filter it before nine?"
 
-"No. And before you ask: a different wording does not change the answer."
+"No. I am going back to bed."
 
 I performed without the device.
 
@@ -6609,7 +6375,7 @@ Saskia selected:
 
 > I WAS ALREADY PHILOSOPHICAL. YOU NEEDED A DEVICE.
 
-My system, running in parallel, produced the held-open sequence.
+My system, running in parallel, produced the sequence I still thought of as held-open.
 
 Saskia turned toward me and composed another line.
 
@@ -6637,7 +6403,7 @@ Noor sat four seats behind me on the tram from Zuid. Renske sat opposite because
 
 “The trolley was honest.”
 
-We discussed Middennet’s attempt to share local power between three sites whose legal identities did not match their physical connection. The school produced it. The exchange stored it. The apartment block between them could join only by becoming a cooperative member, and its statutes assumed every member owned a roof.
+Renske was trying to get power from the school’s roof to the flats between it and the exchange. The exchange could store it, but the residents had to join the cooperative first. Its rules assumed every member owned a roof.
 
 “It is fixable,” I said.
 
@@ -6655,25 +6421,33 @@ Renske waited, then asked, “Device or revelation?”
 
 The pulses returned whenever the tram accelerated and disappeared at stops.
 
-Noor came forward. “Motion.”
+Noor came forward and held the back of my seat as the tram braked.
 
-“We tested motion.”
+“We didn’t get this in the car,” I said.
 
-“In a car. This is steel, overhead power, sixty other devices and a driver whose braking style deserves research of its own.”
+“No.” She leaned down to look at the trace.
 
-“Movement is movement,” I said.
+“The contacts haven’t moved.”
 
-Renske looked at me.
+“Leave them for now.”
 
-“No,” I added. “That was careless.”
+She watched through the next stop, then asked me to switch it off.
 
 We ended the protocol at Leidseplein and had coffee without it.
 
-Renske explained the cooperative problem again. This time I heard the point: the residents were being asked to become an organization before receiving electricity already crossing their building.
+Renske asked who I had been going to introduce her to. When I told her, she shook her head.
 
-I did not need music.
+“He suggested the cooperative.”
 
-I needed to stop presenting introductions as answers.
+“Ah.”
+
+She was meeting the residents on Thursday. She knew who would volunteer for the board. She was more worried about the people who never spoke at meetings.
+
+“How many are coming?” I asked.
+
+“If it rains, twenty. If it doesn’t, six.”
+
+Noor finished her coffee and went back to the laboratory. Renske and I stayed a little longer.
 
 ## January
 
@@ -6693,7 +6467,7 @@ Jules restored the previous version. It worked until a new driver translated one
 
 “I already did.”
 
-Noor adjusted the jaw band. “Now you know why every patient hates the sentence *you’ll adapt*.”
+Noor loosened the jaw band.
 
 Leila wanted the new model because it reduced setup time for assistive users. I wanted a compatibility layer for personal grammars.
 
@@ -6709,7 +6483,7 @@ Jules wrote the translation layer at night and refused the shares I offered.
 
 “How much time do you need?”
 
-“That is the kind of question that turns time into another deliverable. I am taking Friday. The layer will be ready when it is ready.”
+“I’ll tell you when it’s ready.”
 
 He stopped working Fridays.
 
@@ -6718,8 +6492,6 @@ The layer recovered most of my grammar by March.
 One phrase remained absent.
 
 I kept listening for it.
-
-
 
 # Renske’s Tuesday — 2031
 
@@ -6737,13 +6509,7 @@ Renske’s mother called at seven thirteen and asked whether the market still op
 
 “No, the other one.”
 
-Renske did not know which other one.
-
-She had been awake since five, reading a draft agreement between Middennet and an energy community that wanted to route power between the exchange, a school and two housing blocks. The agreement treated every participating address as a controllable unit. One housing block contained sixty-three apartments, a care room and a laundry owned by a separate foundation.
-
-The contract agent had assigned the laundry voting rights.
-
-Renske had corrected it twice.
+Renske did not know which other one. On the table lay the energy agreement she had been reading since five. The contract agent had given the housing block’s communal laundry a vote in the cooperative. Renske had removed it twice. Each new version put it back.
 
 Her mother said she was going back to bed.
 
@@ -6753,7 +6519,7 @@ Her mother said she was going back to bed.
 
 “Like what?”
 
-“As if I have completed an instruction.”
+“I’m allowed to get up.”
 
 Renske closed the agreement. “Do you want me to come over?”
 
@@ -6777,7 +6543,7 @@ Her mother had stopped paid work nine years earlier and still performed parts of
 
 The line went dead.
 
-At nine, Sanna arrived at Middennet carrying two paper folders. The regional energy agent had rejected the cooperative’s authorization for the third time; paper was now the fastest way to prove that three digital records referred to the same board decision.
+At nine, Sanna arrived at Middennet with two paper folders. The energy agent had rejected their authorization again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
 
 “The laundry still votes,” Sanna said.
 
@@ -6785,7 +6551,7 @@ At nine, Sanna arrived at Middennet carrying two paper folders. The regional ene
 
 “It may hold the balance.”
 
-They spent the morning matching addresses, meters, ownership structures and people who had all agreed to share energy under conditions none of the systems represented in the same way.
+Renske read out meter numbers while Sanna followed them on the printed agreement. They reached the end of one page and found that the next belonged to an earlier version. Sanna went to print it again. Renske kept her finger on the last number they had checked.
 
 At twelve, Renske’s mother sent a photograph of a kettle inside the refrigerator.
 
@@ -6807,7 +6573,7 @@ Her mother answered from outside.
 
 “I know.”
 
-Renske looked at the time. Tuesday had become afternoon while she worked.
+Renske looked at the time. She had said she would call later. She had meant before this.
 
 “Can you see the flower stall?”
 
@@ -6821,28 +6587,27 @@ Renske stood too quickly and struck her knee against the table.
 
 Sanna held out a hand. “Give me the phone.”
 
-Her mother knew Sanna and accepted questions from her that sounded like conversation rather than assessment.
+She switched it to speaker.
 
-They rebuilt the route through landmarks: pharmacy, bench without shade, the building where an old advertisement had been replaced by a public heat display. Her mother was three streets from home and moving in the correct direction.
+“Did you get the fish?” Sanna asked.
 
-Renske wanted to leave.
+Renske could hear her mother telling Sanna which stall she had used. Sanna asked about the pharmacy, then the bench without shade. Her mother was three streets from home, going the right way. Renske kept her hand against the knee she had struck. Her mother had sounded quite pleased to hear Sanna.
 
-In twenty minutes she had a call with the only municipal official who understood why an apartment block was not one battery.
+Her bicycle was downstairs. On her screen, the municipal call was twenty minutes away. It had taken months to get this official to attend; he had understood the problem on their last call, before the application went back into the system.
 
 Sanna said, “I’ll go.”
 
 “You wrote the technical annex.”
 
-“You know why it says what it says. I know where your mother is.”
+“It’s all on the last page.” Sanna closed the folder and put it beside Renske’s keyboard.
 
-“That isn’t a fair division.”
+“You shouldn’t have to.”
 
-“No. It is the division we have. Make the call while he still remembers why you
-asked for it. If she shouts at me, I’ll text in capitals.”
+“If she shouts at me, I’ll text in capitals.”
 
-Renske did not thank her.
+Sanna held out her hand for the bicycle key. Renske took it from her pocket and gave it to her. She did not thank her.
 
-Sanna took her bicycle.
+Sanna left on Renske’s bicycle.
 
 The municipal official joined seven minutes late. His agent summarized the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
 
@@ -6890,7 +6655,7 @@ The first showed a new sensor frame with no explanation.
 
 The second asked whether she would join a controlled conversation protocol. He had written *conversation*, then added *(not trial)*.
 
-She had not answered.
+She had not answered. She would have liked him at the table earlier. He would have asked whether the oven was on.
 
 Her mother carried the pan into the kitchen. “Is he still making the music thing?”
 
@@ -6920,7 +6685,7 @@ Her mother set the pan by the sink and left.
 
 Renske wrote to Pieter.
 
-> One conversation. No recording I cannot inspect. Nothing involving my mother.
+> Come for tea. One conversation. No recording I cannot inspect. My mother isn’t joining the study.
 
 His reply came four minutes later.
 
@@ -6940,36 +6705,31 @@ Renske read the correction.
 
 She did not mention the market.
 
-
 # Arriving in time — 2031
 
-Renske chose her mother’s flat because she wanted the device to encounter somewhere Pieter did not control.
+Renske moved the bowl of apples to the windowsill so Noor could put the processor on the table. Her mother took one before she moved it.
 
-The protocol called for a quiet familiar environment. The flat satisfied one of those conditions.
+“How much room does he need?”
 
-The windows faced the market. Delivery vehicles reversed below. The refrigerator knocked every eleven minutes. A neighbour’s cooling unit vibrated through the wall whenever the outside temperature reached thirty degrees, which it had done before noon.
+“This should be enough.”
 
-Noor installed the processor on the dining table. Renske inspected the recording settings, deletion control and separation between raw data and Jules’s sound layer.
+Pieter was waiting near the door with his coat over his arm. Renske pulled out the chair beside her and he hung the coat over its back.
 
-Pieter sat nearest the door while Noor applied two small gel contacts above his hairline.
+The windows faced the street. A delivery vehicle reversed below, its warning sounding through the open window. Renske left it open. The flat had been hot since morning, and her mother had already objected to the cooling unit next door.
+
+Noor showed her the recording settings and how to stop the session. Renske asked her to go through the deletion control again. Then Pieter sat still while Noor applied two small gel contacts above his hairline.
 
 “You said it didn’t need gel anymore,” Renske said.
 
 “It doesn’t always.”
 
-“That answer has survived several versions of you.”
+Noor smoothed the edge of a contact. “These work better when he’s tired.”
 
-“The dry contacts are adequate in controlled conditions,” Noor said. “This room has electrical noise and he slept badly.”
+“I slept,” he said.
 
-Renske looked at Pieter. “How can you tell?”
+“You told me four hours.”
 
-“He complains more precisely.”
-
-“I slept,” Pieter said.
-
-Noor adjusted the jaw band. “He also becomes literal.”
-
-Renske’s mother entered with three cups and one glass.
+Her mother returned with three cups and one glass.
 
 “No tea for the astronaut.”
 
@@ -6979,9 +6739,9 @@ Renske’s mother entered with three cups and one glass.
 
 “They don’t connect to the cup.”
 
-“Then someone showed restraint.”
+She put the glass down in front of him anyway.
 
-She agreed to be present but not participate. Noor explained again that the system measured Pieter, not anyone else.
+Noor explained that her mother could sit with them without doing any tests. The equipment measured Pieter.
 
 “Can it hear my thoughts?”
 
@@ -6989,23 +6749,13 @@ She agreed to be present but not participate. Noor explained again that the syst
 
 “Can he?”
 
-Pieter said, “Also no.”
+“Also no,” Pieter said.
 
-“You listen.”
+Her mother smiled and went to fetch the tea. Renske moved the cups so nobody would reach across the processor.
 
-“Yes.”
+They began with Middennet. When Renske described the laundry vote, her mother said it should vote because everybody used it. Pieter asked whether the temporary agreement had gone through. She told him it had, and began explaining the next difficulty.
 
-“Sometimes.”
-
-Renske moved the cups so nobody reached across the processor.
-
-They began with Middennet. Renske described the laundry vote. Her mother said the laundry should vote because everybody used it. Noor sat near the window, watching the trace without pretending she could not hear the conversation.
-
-The music remained low.
-
-Pieter heard the rough field of ordinary attention, changed by the refrigerator, heat, jaw movement and the effort not to mistake every change for knowledge.
-
-Renske explained the next problem. The energy community wanted authority to delay vehicle charging during peak demand. One resident used an adapted vehicle whose battery also powered equipment at home.
+The cooperative wanted to delay vehicle charging when demand was high. One resident used his adapted vehicle’s battery to power equipment at home.
 
 “They can exempt it,” Pieter said.
 
@@ -7013,107 +6763,39 @@ Renske explained the next problem. The energy community wanted authority to dela
 
 “Medical attestation.”
 
-“He does not want the cooperative to have it.”
+“He doesn’t want them to have it.”
 
-“They only need proof of entitlement, not diagnosis.”
+“They only need proof of entitlement, not the diagnosis.”
 
-“The system accepts that. The board wants to know whether the entitlement is real.”
+“The system accepts that. The board still wants to know.”
 
-“Then the problem is governance.”
+Pieter drew breath. Renske knew several things he might suggest; she had tried two of them already. He stopped before saying anything, his hand rising towards the contact at his temple. Noor looked up from the trace.
 
-Renske looked at him.
+“Go on,” he said.
 
-A thin line moved behind his left ear.
+“That’s where we are.”
 
-He had classified the problem correctly and missed something.
+He lowered his hand. Renske drank some tea. She had expected him to come back with the answer once she put down the cup, but he was still waiting.
 
-Pieter leaned back.
+“Sanna took my mother home from the market on Tuesday,” she said.
 
-“What happened at the market?”
+Pieter glanced towards her mother.
 
-Renske stopped with her hand around the cup.
+“We had lunch,” her mother said. “She ate most of the fish.”
 
-She had not told him.
+“I couldn’t work out where she was,” Renske said. “I kept asking about the flower stall. She could see a pharmacy.”
 
-Her mother said, “Nothing happened.”
+“The old one.”
 
-Renske turned. “Did you call him?”
+“Yes. Sanna knew which one.”
 
-“No.”
+Her mother took a piece of apple from beside her cup. Renske waited for Pieter to ask how far she had gone. She would have told him three streets, in the right direction. Instead he looked back at her.
 
-“Then how does he know?”
+“I stayed at work,” she said. “The municipal call was about to start. It had taken four months to get him there.”
 
-“I don’t.”
-
-Pieter heard the held-open sequence and almost entered it with an explanation. He could say Tuesday, family exclusion, choice of example, tone. All true. None helpful.
-
-“I don’t know what happened,” he said. “I guessed there was something else.”
-
-Renske looked at Noor.
-
-“The device did not tell him,” Noor said.
-
-“What did it tell him?”
-
-“Nothing in words. It changed while he was listening.”
-
-“That is not nothing.”
-
-“No. It is also not information about you.”
-
-The sequence gathered.
-
-Earlier versions of Pieter would have asked for facts: how long, how far, what safeguards, which agent, which neighbour. All the questions stood ready.
-
-The music did not select one.
-
-“Were you there?” he asked.
-
-“At the market?”
-
-“When she got home.”
-
-“No. Sanna went.”
-
-The sequence held.
-
-“You were working.”
+“The energy agreement?” her mother asked.
 
 “Yes.”
-
-“Could you leave?”
-
-“I could have.”
-
-“But you didn’t.”
-
-“I had the municipal call. It took four months to get everyone together, and if I cancelled—” Renske stopped. “Sanna went. My mother was three streets from home.”
-
-Her mother said, “I was not lost.”
-
-“No,” Renske said.
-
-“You both keep saying *found*.”
-
-“I didn’t.”
-
-“He did.”
-
-Pieter nodded. “I did.”
-
-The pattern altered without resolving.
-
-Renske picked up the cup, found it empty and put it down.
-
-“I stayed on the call,” she said. “Sanna took my bicycle. It was fine.”
-
-The prepared response arrived: *You made the rational choice.* True, neat and useless.
-
-Pieter did not say it.
-
-“What was the call about?” her mother asked.
-
-“The energy agreement.”
 
 “Did you win?”
 
@@ -7121,41 +6803,23 @@ Pieter did not say it.
 
 “Then why did you stay?”
 
-Renske stood and carried the cups to the kitchen.
+Renske picked up the empty cups and carried them to the kitchen. She put them beside the sink and turned on the tap, though she had meant to make more tea.
 
-The held sequence became louder.
-
-Pieter looked at Noor. She gave no sign that the sound meant anything beyond his own changing state.
-
-He removed the resonator.
-
-The music stopped.
-
-Renske ran water in the kitchen. Her mother sorted spoons by size.
-
-Pieter went as far as the doorway.
+Pieter appeared in the doorway with the resonator in his hand.
 
 “I can go.”
 
 “Why?”
 
-“The protocol.”
+“I don’t know whether staying helps.”
 
-“That isn’t why.”
-
-“No.” He rubbed behind his ear. “I don’t know whether staying helps.”
-
-Renske turned off the tap.
-
-For a moment neither used the role available to them.
+Renske turned off the tap. He stood where he would have to move if she wanted to get past him.
 
 “No,” she said. “You don’t.”
 
-The sentence did not close the door.
+He moved to one side, but she stayed by the sink.
 
-Pieter stayed where he was.
-
-Renske dried a cup that was already dry. “My brother thinks she should move. He lives in Groningen and sends lists. There is a list for the flat, one for medication, one for when I am allowed to say this is no longer manageable.”
+“My brother thinks she should move. He lives in Groningen and sends lists. There’s one for the flat, one for medication, one for when I’m allowed to say this is no longer manageable.”
 
 “I can avoid sending one.”
 
@@ -7165,79 +6829,63 @@ Renske dried a cup that was already dry. “My brother thinks she should move. H
 
 “I know.”
 
-He waited.
+She dried a cup. Through the doorway she could see her mother talking to Noor. Her mother was pointing at something on the table; Noor shook her head and laughed.
 
-“What do you think?” he asked.
+“What do you think?” Pieter asked.
 
-“I think she is mostly herself. I think *mostly* is becoming expensive. Every incident becomes evidence for a decision I am not ready to make, and everybody who does not live here is much clearer about it.”
+“I think she’s mostly herself.” Renske put the cup down. “She remembered the shoes in the oven. Then she asked me three times whether the agreement had gone through. I shouted the answer at her.”
 
-Her mother called from the other room. “I can hear both of you.”
+Pieter waited.
+
+“My brother doesn’t see that. When he comes, she knows he’s coming. She makes lunch. I get the phone calls, and then he asks me whether it’s time.”
+
+Her mother called from the other room. “I can hear you.”
 
 Renske closed her eyes.
 
-Pieter did not lower his voice. “Do you want us to stop?”
+“Do you want us to stop?” Pieter asked.
 
-“No. I want you to include the person you are deciding about.”
+“Come back in here. I can’t hear what she’s saying.”
 
-He returned to the table.
+They returned to the table. Her mother pushed the plate of apple towards Noor and asked where the tea had got to.
 
-“You’re right.”
+Pieter went to make it. The kettle was back on the counter. Renske had seen it there when she arrived and had not asked when her mother had taken it out of the refrigerator.
 
-“I know.”
-
-“What do you want today?”
-
-“Tea made in a kettle.”
-
-The kettle was still in the refrigerator.
-
-Renske moved, but Pieter was closer. He took it out, filled it and placed it on the base.
-
-Nothing happened.
-
-Her mother reached past and switched on the wall outlet.
+He filled it, placed it on the base and waited. Nothing happened. Her mother got up, reached past him and switched on the wall outlet.
 
 “You people build very complicated things,” she said.
 
-They drank another cup of tea.
+Noor packed the processor while they drank. The contacts stayed on Pieter’s forehead. Renske’s mother told him about the exchange building in 1987 and the mayor arriving in a blue car. She corrected the mayor’s name halfway through. Renske gave her the other name.
 
-Noor packed the processor but left the sensors on Pieter until the conversation ended; removing them would have made the end belong to the device.
+“You weren’t there,” her mother said.
 
-Renske’s mother told a story about the exchange building in 1987. Halfway through she changed the mayor’s name. Renske corrected her. Her mother corrected the correction. Neither version could be verified without leaving the table.
+“I’ve seen the photograph.”
 
-When Pieter stood, Renske walked him downstairs.
+“Then you’ve seen a photograph.”
 
-The market was closing. A fish seller poured meltwater into the gutter. The air smelled of salt, hot pavement and rain that had been forecast but had not arrived.
+Pieter asked about the car. Her mother began describing it, pleased that somebody had remembered the car. Renske left her phone in her bag.
 
-“Did it help?” she asked.
+When he stood to leave, she walked with him towards the tram stop. At the market, a fish seller was pouring meltwater into the gutter. The air smelled of salt and hot pavement. Rain had been forecast, but the few drops she had felt at lunchtime had stopped before she reached the flat.
 
-“The device?”
+“Was that the music, earlier?” she asked.
 
-“You.”
+“When?”
 
-Pieter looked back at the building. “I almost gave you a care plan.”
+“You were going to tell me what to do about the charging.”
 
-“I know.”
+“It changed. I stopped to listen.”
 
-“I still have one.”
+“I thought you’d forgotten what you were going to say.”
 
-“I know that too.”
+“I hadn’t.”
 
-He waited without music.
+She looked at him. “Are you going to tell me now?”
 
-Renske touched the frame near his temple, not quite touching his skin.
+“No.”
 
-“It gave you time.”
+She touched the frame near his temple, not quite touching his skin. He had a little gel left beside it.
 
-“Yes.”
-
-“What did you do with it?”
-
-“I did not use most of it.”
-
-She nodded.
-
-At the tram stop she said, “You can come Tuesday.”
+“You can come Tuesday.”
 
 “To the market?”
 
@@ -7247,16 +6895,11 @@ At the tram stop she said, “You can come Tuesday.”
 
 Renske looked at him.
 
-The old Pieter needed the date. The performed Pieter could make uncertainty charming.
+“The one you mean,” he said.
 
-He tried something between them.
+She laughed. “Next week. About four.”
 
-“The one you mean.”
-
-It was almost smooth.
-
-Renske laughed anyway.
-
+“I can do that.”
 
 # Other people’s Pieter — 2032
 
@@ -7276,125 +6919,97 @@ The product meeting began at nine with no table large enough for everyone. The c
 
 We were preparing the first unsupervised field group.
 
-Twelve users had completed initial calibration. Seven used the device for fatigue or attention. Three worked on conversational timing. One wanted to hear the onset of a tremor before it became visible. One had not decided what the device was for and refused every attempt to make indecision an outcome category.
+Twelve users had completed initial calibration. Seven used the device for fatigue or attention. Three worked on conversational timing. One wanted to hear the onset of a tremor before it became visible. One had not decided what the device was for and wanted another month.
 
-Iris presented the results. She had joined eighteen months earlier from an audio-model company and spoke quickly when the material was weak, slowly when it was strong.
+Iris presented the results. She had joined eighteen months earlier from an audio-model company. Beside the slides she had opened the field schedule, with her name and Noor’s repeated down the last column.
 
-That morning every slide arrived at the same speed.
+“Median setup is forty-six minutes,” she said. “For the twelve, the patterns have stayed distinct across three sessions. We can support them with one person on call instead of two in the room.”
 
-“Median setup is forty-six minutes,” she said. “For users who complete the base sequence, we get stable separation across three validation sessions. That is below the funding threshold, and the field support can run with one person on call rather than two in the room.”
-
-Leila asked how many users had not completed.
+“How many didn’t finish?” Leila asked.
 
 “Four.”
 
 “Out of sixteen?”
 
-“They were excluded before validation. Two had too much motion artefact, one had inconsistent contact and one did not separate under the base sequence.”
+“Yes. Two had too much motion artefact, one had inconsistent contact and one didn’t produce signals the model could separate.”
 
 Henk joined remotely. His caption system rendered *artefact* as *art effect*.
 
-“Were they in the old model?” he asked.
+“Were they using the old model?” he asked.
 
-Iris looked at Noor. “Three.”
+“Three of them.”
 
-“Then the new model is faster because it has fewer people.”
+“Then it’s faster because they’re not in it.”
 
-“It is faster for the intended population.”
+Iris brought up the previous times beside the new ones. “It’s faster for these twelve too.”
 
-“Who intended them?”
+“And the others?”
 
-The synthetic voice delivered the question with a delay that made the room wait.
+“They need manual calibration.” She returned to the schedule. “We can do that after the field launch.”
 
-Iris moved to the field schedule.
+A high line formed behind my left ear. I looked up from the dates. Iris was rubbing her thumb along the edge of the tablet.
 
-A high line formed behind my left ear. It often appeared when a meeting’s spoken progression continued after one participant had stopped moving with it.
+“Who does it?” I asked.
 
-I looked at Noor.
-
-She watched Iris’s hands, not the slide.
-
-“We can still meet the milestone,” I said.
-
-“If the twelve start next month,” Iris said. “The four can go through manual calibration after the field launch. Noor and I can do it.”
+“Noor and me.”
 
 “How many hours did you work last week?”
 
-Iris gave me a look that was not quite anger. “That isn’t in the report.”
+Iris stopped rubbing the tablet. “That isn’t in the report.”
 
 “No.”
 
-“Fifty-two. Maybe. There was a Sunday I did not count because I was home.”
+“Fifty-two. Maybe. I didn’t count Sunday. I was home.”
 
-Noor said, “Sixty-one.”
+“We were working on the same trace until ten,” Noor said.
 
-“I was home.”
+Iris looked at her, then at the people in the doorway. I took off the glasses. The high line had been growing harder to leave alone, and I wanted to work out where the extra hours could go.
 
-“You were working. Your kitchen does not change the arithmetic.”
+“We’re not starting the field group next month,” I said.
 
-Iris’s face tightened.
+“Pieter,” Leila said. “Iris hasn’t finished.”
 
-I heard the meeting reorganize around my question.
+I put the glasses on the table.
 
-I took off the glasses.
+“Sorry. Go on.”
 
-The music stopped.
-
-“We are not starting the field group next month,” I said.
-
-Leila began, “Pieter—”
-
-“Not as a decision.” I put the glasses on the table. “I don’t think we can, but the deadline is mine and I have already turned a question into a result. Continue.”
-
-The room did not know what to do with that.
-
-Henk’s caption displayed:
+Iris looked between the schedule and her slides. Henk’s caption displayed:
 
 > SILENCE DETECTED.
 
 Jules laughed from the floor.
 
-Leila asked Iris to return to the exclusions.
+“Go back to the four,” Leila said.
 
-Without the schedule pressing against it, the data became less successful and more useful. The automatic model worked for users whose signals fit the base sequence. For others it sometimes classified failure to fit as low engagement, recommended shorter sessions, collected less data and made the original classification harder to escape.
+Two of the excluded users had been told to shorten their sessions. The model treated their inconsistent signals as low engagement. Shorter sessions gave it less to work with. Iris had been trying to find out how much useful signal remained in the recordings.
 
-Iris had seen the loop.
+“Why didn’t I see this?” I asked.
 
-She put it in the project channel, not the main presentation, because the milestone measured setup time among validated users.
+“You did. Your agent summarized it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
 
-“Why didn’t I see it?” I asked.
+I opened the message. Seven paragraphs sat behind the sentence I remembered. I read them while everyone waited. There was a link to the trace Iris and Noor had worked on that Sunday.
 
-“You did,” she said. “Your agent summarized it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
+“Can we change the milestone?”
 
-I found her message.
+The operations lead shook his head. “The fund won’t move it again. We lose the second payment.”
 
-Seven paragraphs reduced to one accurate sentence.
+“I could cover the gap.”
 
-A closed door was also an accurate description of a room.
+“For how long? We’ve hired people on the strength of that payment. I need a budget I can put in front of the board.”
 
-“We change the milestone.”
+I began calculating what it would cost. Leila asked Iris which users could start under the supervised protocol we already had.
 
-The operations lead shook his head. “The fund will not move it again. We lose the second payment, and before you say it: this is not only your money anymore.”
+“Six.”
 
-“I know.”
+“What does that leave you for calibration?”
 
-“Do you? Because sometimes you say *we miss it* in a way that means *I can afford it*.”
+Iris moved two visits and asked Noor about a third. Henk waited for them to finish, then asked who would tell the people whose sessions had disappeared from the calendar.
 
-The owner persona wanted to reassure the room.
+“I will,” Iris said. “They haven’t disappeared. They’re here.”
 
-I let the silence remain.
+She pointed to the other column, then closed it and wrote down the calls she needed to make.
 
-Leila proposed splitting the start. Six users could begin under the supervised protocol. The automatic group waited.
-
-“And the four?” Noor asked.
-
-“They become the development group,” Iris said. “If they agree. Not exceptions.”
-
-Henk said, “Ask them before you improve the name.”
-
-We rebuilt the schedule.
-
-The funding agent rejected *development group* as a lower level of service. *Co-design calibration* sounded better than the work. The third version described the work and let the fund choose its own category.
+The six would start under supervision. The automatic group would wait while the four were offered further development sessions. The operations lead stayed to work through the revised costs. I left him my calculation. He said he needed the staffing figures first.
 
 At lunch, Iris found me in the corridor.
 
@@ -7402,55 +7017,43 @@ At lunch, Iris found me in the corridor.
 
 “I know.”
 
-“I thought we could fix the four after the milestone. That is not the same as thinking they do not matter.”
+“I thought we could get the twelve started and fix the four afterwards. I still think we could, with enough people.”
 
-“No.”
+I began to tell her what I had calculated.
 
-“It is close enough that I should have put them on the slide.”
+“And if you want to ask about my hours, ask me separately.”
 
-“Yes.”
+“I was trying to find out whether the schedule could work.”
 
-She looked at the glasses in my hand. “Would you have stopped the launch with those on?”
+“You could have asked me that.”
 
-“Eventually.”
+Someone came through the doorway carrying two chairs. We moved aside. Iris waited until he had passed.
 
-“That is not what I asked.”
-
-I put them on.
-
-The high line returned faintly.
-
-“What does it say?” she asked.
-
-“Nothing.”
-
-“It did something.”
+“I read the summary,” I said. “I should have read your message.”
 
 “Yes.”
 
-“About me?”
+She looked at the glasses in my hand. “Why did you take those off?”
 
-“About me while I am talking to you.”
+“I wanted to think about the schedule.”
 
-“That answer sounds written by the lawyers from the acquisition.”
+“Then you cancelled it.”
 
-“It is still the answer.”
+“I tried to.”
 
-She leaned against the covered glass. “Could you wear it for salary reviews?”
+“I was still explaining.”
 
-The request began as a joke and did not end as one.
+I put them on. The high line returned faintly. Iris leaned against the covered glass.
 
-“I don’t want it to become required equipment for being fair.”
+“Could you wear them for my salary review?”
 
-“I did not say required. I said wear it.”
+“Would you rather I did?”
 
-“You hear the problem.”
+“I’ve just asked.”
 
-“Yes. You hear people sooner with it.”
+“Yes.”
 
-“Sometimes I hear myself sooner.”
-
-“That is also sooner.”
+She nodded and went to get her lunch.
 
 At the salary review, I wore it.
 
@@ -7458,151 +7061,67 @@ Afterward, people began asking whether I would have it on before difficult meeti
 
 Nobody asked me to bring the uninstrumented version instead.
 
-
-
 # Proof — 2033
 
 The hearing took place in a former shopping centre beside Utrecht Centraal.
 
-The shops had become offices, training rooms and temporary project spaces after commercial discovery moved elsewhere. Old advertising screens remained above the walkways. Most showed directions, heat warnings or public notices. One displayed a perfume bottle every morning between 07:42 and 07:44 because nobody had found the contract responsible for removing it.
+The shops had become offices, training rooms and temporary project spaces. Old advertising screens remained above the walkways. Most showed directions, heat warnings or public notices. One still displayed a perfume bottle for two minutes at a time because nobody had found the contract responsible for removing it.
 
 The European Continuity Fund occupied what had once been a department store.
 
-We were asking for enough money to reduce calibration from months to weeks without replacing private grammar with standard states. The proposal joined healthcare, assistive technology and technical sovereignty in proportions adjusted for each reviewer.
+We could now fit the equipment and establish stable readings in less than an hour for some users. Learning what to do with the feedback could still take months of visits and adjustments. We wanted to reduce that to weeks without teaching everyone the same set of signals.
 
-Leila disliked *continuity*.
-
-“It means whatever the room is afraid of losing,” she said while we waited behind a movable wall. “Experience, staff, electricity, national competence, somebody’s mother. The fund can approve all of them without admitting they are different.”
-
-“That is why it has money.”
-
-“That is why it has fourteen definitions.”
-
-My agent displayed likely objections based on reviewers’ decisions, current mandates and submitted questions.
-
-Leila switched it off.
-
-“You can use the device or you can use that.”
-
-“They measure different things.”
-
-“They both make you feel the room is legible. I would like you to notice when one confirms the other and you call it independent evidence.”
-
-“Do you want the device off?”
-
-“No. If I wanted that, I would have said it. I want you to remember there are people in the room who have not been converted into signals for your convenience.”
-
-A staff member appeared and said the panel was fifteen minutes behind. Could we shorten the presentation by twelve?
+A staff member found us behind a movable wall. The panel was fifteen minutes behind. Could we shorten the presentation by twelve?
 
 “Yes,” I said.
 
 “No,” Leila said.
 
-The staff member looked between us.
+“We can remove the company history.”
 
-“We can remove the company history,” I said.
+“That includes Saskia.” Leila opened the file and deleted the market projections. “Start with her. Keep the staffing costs on screen if we run out of time.”
 
-“The participant evidence is in the history. We did not wake up one morning with your glasses.”
+I reopened the projections on my tablet in case someone asked for them.
 
-“We keep the evidence and remove chronology.”
-
-“Then it looks as though the earlier work was a ladder we discard after climbing.”
-
-The staff member checked her schedule. “I may recover nine minutes if the previous hearing releases the room quickly.”
-
-“Take out my introduction,” Leila said.
-
-“No.”
-
-“Pieter, they know who I am.”
-
-“They know your name.”
-
-“That may be enough for a funding panel.”
-
-“It is not enough for the story they will tell about the device.”
-
-Leila folded her notes. “You cannot repair every status problem in the first slide. Name Noor. Name Saskia. Name Henk. Do not use me as proof that the company has a woman in it.”
-
-The hearing room contained seven panel members, two officials, four remote specialists and a participant representative named Bilal Haddad. Bilal had used the fatigue-feedback version for ten months. He wrote his own testimony and refused the communications team’s offer to make it more personal.
+The room contained seven panel members, two officials, four remote specialists and a participant representative named Bilal Haddad. Bilal had used the fatigue-feedback version for ten months. He had written his own testimony and refused the communications team’s offer to make it more personal.
 
 The chair apologized for the delay. Her agent projected a revised time allocation onto the table.
 
-We skipped the company history.
+Leila began with the assistive work. She showed how long Saskia and Henk had spent learning to make reliable choices, and the staff hours behind each home session. By the time she reached my glasses, the chair had stopped asking her to move on.
 
-Leila explained the assistive origin anyway.
+I demonstrated the device without playing the sound aloud. The chair asked how we measured benefit if we could not say what a particular sound meant.
 
-Not as history. As work.
+“We agree on something the user wants to do,” I said. “Notice fatigue before losing function. Enter a conversation before the opening closes. Then we check whether it helps them do that.”
 
-She described signals visible only because users and technicians spent months learning one another’s variability. The personal instrument emerged when that variability was returned to the user instead of forced into a shared label.
+“And the cost?” the infrastructure reviewer asked.
 
-I demonstrated the device without playing the sound aloud. Public audio would have turned my grammar into spectacle and encouraged the panel to search for its meaning.
+“Most of it is still the time people spend learning to use it. That’s the work we’re asking you to fund.”
 
-The chair asked how we measured benefit if neither system nor evaluator knew what a signal meant.
-
-“Users define practical goals,” I said. “Did they notice fatigue before losing function? Enter a conversation before the opening closed? Stop sooner, continue longer, ask for help in time? Meaning stays situated. Outcome does not have to.”
-
-Prepared answer. Clean delivery.
-
-A low pulse appeared.
-
-The member responsible for health infrastructure was reading something outside the hearing.
-
-“How does it become affordable?”
-
-“We reduce setup time, improve sensor fit and automate the parts of calibration that do not require interpretation.”
-
-“Which parts require interpretation?”
-
-“The ones involving a person.”
-
-A few people smiled.
-
-The line worked. I continued before it became a slogan.
-
-“We do not yet know the minimum. That is the work we are asking you to fund.”
-
-He asked whether a shared base model could identify common patterns before personal calibration.
+“Could a shared model do more of that?”
 
 “Yes.”
 
-Leila shifted beside me.
+Leila shifted beside me. The sound narrowed behind my left ear.
 
-The music narrowed.
-
-My agent had predicted the question and recommended emphasizing cost reduction and European model ownership.
-
-I heard both systems agree.
+My agent had predicted the question and prepared an answer about European model ownership. I had rehearsed it on the train.
 
 “A shared model helps find stable features,” I said. “It also decides which differences count as noise before the user learns whether they matter. We use it to begin calibration, not finish it.”
 
-The infrastructure member frowned.
+The reviewer asked whether someone could keep what they had learned if they changed providers. I began explaining the translation layer. Bilal raised his hand.
 
-Questions accumulated.
+“Can I ask about using it at work?”
 
-Could the system support multiple languages? Could users transfer a grammar between providers? Was the sound engine medical functionality or interface? What happened after model updates? Could families receive an alert before overload? Could an employer require the device in a safety-critical role?
+The chair asked him to go ahead.
 
-The last came from Bilal.
+“It lets me work a longer afternoon,” he said. “I’m glad of that. But what happens on a day I don’t want to wear it?”
 
-He did not look at me.
+“Our terms make it voluntary.”
 
-The room became quiet in another way.
+“I know. I’m asking about going to work without it.”
 
-The music produced the high line from the product meeting: spoken progression continuing after someone had stopped moving with it.
+A high line formed beneath the sound. I stopped looking for the clause on my tablet.
 
-I had legal answers. Our terms prohibited coercive deployment. Employment law constrained health monitoring. Users controlled the output.
-
-Bilal was not asking what the contract permitted.
-
-He was asking what happened when the useful version of a person became expected.
-
-I removed the prepared answer.
-
-“I don’t know.”
-
-The chair glanced at the clock.
-
-Bilal looked up. “You wear it in meetings?”
+“You wear it in meetings?” Bilal asked.
 
 “Yes.”
 
@@ -7614,19 +7133,11 @@ Bilal looked up. “You wear it in meetings?”
 
 “Some have said they do.”
 
-“Then the employer has already required it.”
+“You can still take it off. You own the company. What happens if I want to take mine off?”
 
-“No one requires me.”
+“I don’t know.”
 
-“You own the company.”
-
-He rubbed his thumb along the edge of his testimony and continued before the sentence could harden into a verdict.
-
-“I mean, you can take it off and decide to be difficult. They still have to stay in the room. That is not the same choice.”
-
-The music widened. The opening was not for me.
-
-I turned to Iris behind us. She had not expected to speak.
+I turned to Iris behind us. She closed the schedule on her tablet.
 
 “Would you answer?”
 
@@ -7636,178 +7147,121 @@ The chair said responses should come from the applicant group.
 
 Iris approached the side microphone.
 
-“In May I asked him to wear it during my salary review,” she said. “I had three
-points I wanted heard before the meeting became polite. Field support hours.
-Manual calibration. My pay, obviously.”
+“In May I asked him to wear it during my salary review,” she said. “I had three points I wanted heard before the meeting became polite. Field support hours. Manual calibration. My pay, obviously.”
 
-A panel member looked up at *obviously*.
+A panel member looked up. Iris glanced at me, then back at her tablet.
 
-Iris noticed and lost half a second.
+“He heard the first two earlier than he usually would have. Maybe the third. I don’t know. The review went better.”
 
-“He heard the first two earlier than he usually would have,” she said. “Maybe the
-third. I don’t know. The review went better. That is not the whole answer.”
+“So it improved managerial responsiveness,” the infrastructure reviewer said.
 
-The infrastructure reviewer interrupted. “So the device improved managerial
-responsiveness.”
+“It improved that meeting.”
 
-Iris looked at me.
+He began to mark something.
 
-I had done that to her. Not the question. The need to answer it without making
-the company safer than it was.
+“But afterwards people asked whether he would wear it before other difficult meetings. We asked him.”
 
-“It improved that meeting,” she said.
+“How should we count that benefit?”
 
-The reviewer began to mark something.
-
-“But afterward,” Iris said, “people asked whether he would wear it before other
-difficult meetings. We asked. Not he asked. That matters, I think.”
-
-“Is this an argument against deployment?”
-
-“No.” She gripped the side of the microphone stand. “Or not only. It is an
-argument against counting only the person wearing it. The rest of us learn the
-instrument too. We start arranging ourselves around the version of him that hears
-sooner.”
+“I don’t know.” She gripped the microphone stand. “If you only ask him, you miss what happens to the rest of us. I wanted him to wear it. I still do.”
 
 The reviewer began another question.
 
 “Let her finish,” I said.
 
-Too quickly.
+He stopped. So did Iris. The chair asked how much of the presentation remained.
 
-The chair looked at the clock again.
+I could get the assistive work through on its own. We had people using it at home, costs we could explain and a need the panel recognized. I looked at the table of staff hours Leila had left on screen. Nearly everyone on it also worked on the personal instrument.
 
-Iris stopped.
-
-The hearing had reached the point where an ordinary proposal began moving toward refusal. We had no simple path to scale. The applicant had introduced labour rights into a healthcare programme. The panel was behind schedule.
-
-The music changed.
-
-Several lines that had occupied separate positions came closer without becoming one.
-
-The financial-wizard persona could rescue the application by narrowing the claim: assistive use only, measurable clinical goals, no workplace deployment, no general social instrument. Less money, clean story.
-
-The owner wanted the full programme.
-
-The trader would ask what the panel needed to purchase before saying what we could sell.
-
-The music selected none of them.
-
-It made the remaining moment harder to miss.
+Several lines that had occupied separate positions came closer without becoming one. I reached for the microphone before the chair could close the questions.
 
 “We should split the proposal.”
 
-Leila turned.
+Leila turned towards me.
 
 The chair said the submission window was closed.
 
-“I am not submitting new material. Fund the assistive calibration programme under this call. Put the personal instrument into a separate public-interest pilot with user, labour and provider governance. No employer deployment. Publish the calibration protocol and translation layer. Other European providers can build compatible devices without receiving the private grammar.”
+“The assistive calibration programme fits this call. Fund that separately. Put the personal instrument into a public-interest pilot, overseen by users, labour representatives and providers. Employers wouldn’t run it.”
 
-The infrastructure reviewer said that removed the commercial return supporting our cost projections.
+“The same company supplies both?” the reviewer asked.
 
-“Yes.”
+“It wouldn’t have to be ours. We would publish the calibration protocol and translation layer. Other providers could build compatible devices without receiving anyone’s private grammar.”
 
-Too easy.
+“Your cost projections depend on keeping those customers.”
 
-“Or changes where the return is,” I added. “Hardware, support, specialist models. Not control of the learned interface.”
+“We would still sell hardware and support.”
+
+“At those margins?”
+
+I looked at the projections I had kept open. I would have to change them.
 
 “Have your shareholders approved that?”
 
-I looked at Leila.
+Leila had put down her pen.
 
-They had not.
+“Not yet,” I said.
 
-Her face contained several conversations, none fit for the hearing.
-
-“We have protected decisions. This would be one.”
-
-“That is not an answer.”
-
-“No. It is the answer available before the board meets.”
+“Then what are you offering us?”
 
 Leila reached for the microphone.
 
-I expected correction.
+“We can bring you a proposal in two weeks, subject to board approval. The assistive work must not depend on approval of the pilot. Those visits are already happening.”
 
-“We can provide a governance proposal in two weeks,” she said. “Not a completed commercial model. If you require that today, reject us. But do not approve the assistive work on the condition that we make the personal instrument easier to extract from the person using it.”
-
-The room shifted.
-
-The chair asked Bilal whether participants would join such a pilot.
+The chair asked Bilal whether participants would join.
 
 “We would discuss it.”
 
 “Is that likely?”
 
-Bilal looked tired. “You keep asking people to predict consent because the timetable wants a result. It may be likely. It is still a discussion.”
+“I’d need to see what we were joining.”
 
 The hearing ended twenty-three minutes late.
 
-Outside, Leila walked past the movable wall and continued until we reached the former cosmetics floor. A mirror column remained, multiplying us into a small supervisory board.
+Outside, Leila walked past the movable wall and continued until we reached the former cosmetics floor. She put her bag on an empty display platform.
 
 “You offered the translation layer.”
 
 “Yes.”
 
-“The protocol.”
+“The protocol. A pilot we haven’t agreed to run.”
 
-“Yes.”
-
-“A governance structure that does not exist.”
-
-“I offered to build one.”
-
-“With whose board?”
-
-“Ours.”
+“We still have to take it to the board.”
 
 “You did it in the room so I had to disagree in public or help you.”
 
-The music divided into a low split.
+The sound divided into two low bands. I wanted her to look at the figures with me. There was still a way to make the costs work if the fund paid for the development.
 
-“I heard the proposal becoming impossible.”
+“I thought we were losing the application.”
 
-“And made that my emergency.”
+“You could have asked for a break.”
 
-“I gave you the microphone.”
+I had not thought of a break.
 
-“After you changed the company.”
+She took out her phone. “Who tells the board?”
 
-The line landed, then became work.
+“I do.”
 
-“Who writes the governance proposal?” she asked.
+“Before they see the recording.”
 
-“We do.”
+I opened a message to the chair of our supervisory board.
 
-“No. You and I do not write the first version and ask participants to improve our
-generosity. Bilal gets the first call. Iris gets to decide whether her testimony
-is in it. Noor reviews the calibration commitments before anybody promises her
-hours to Europe.”
+“Call Bilal before you start writing,” she said. “Ask Iris whether we can use her testimony. And go through those staffing figures with Noor.”
 
-“All right.”
+“I’ll arrange it.”
 
-“Which work stops?”
+“Which work stops while we do this?”
 
-I had an answer ready and disliked it.
+The commercial launch was still waiting for its new date. I had kept it in the schedule while we tried to find the staff.
 
-“We postpone the unsupervised field expansion.”
+“We take the unsupervised launch out of the commercial plan,” I said. “The pilot replaces it. If it isn’t approved, we don’t launch.”
 
-“Say it without making it temporary.”
+Leila sat on the edge of the platform. I sent the message and sat beside her.
 
-“We stop the unsupervised field expansion.”
-
-“Good.”
-
-People passed carrying hearing folders and coffee. Above them, the perfume bottle appeared for its two contracted minutes.
-
-I removed the glasses.
+People passed carrying hearing folders and coffee. Above them, the perfume bottle filled the screen.
 
 “I’m sorry.”
 
-Leila sat on the edge of an empty display platform. “Put that in the board
-minutes before you apologize to me.”
-
-I sat beside her.
+She was reading the staffing table on her phone. After a while she turned it towards me and pointed to the first week.
 
 The fund approved the split programme six weeks later.
 
@@ -7821,22 +7275,13 @@ The comedian replaced the violin with an orchestra.
 
 For the first time, people asked where they could buy the person I appeared to be while wearing it.
 
-
 # The option — 2033
 
 Renske’s mother was found on a tram toward Haarlem without a ticket.
 
-Her shopping bag contained three library books, a jar of mustard and the remote control from her television.
+Her shopping bag contained three library books, a jar of mustard and the remote control from her television. She knew her name and Renske’s number, which she gave to the transit officer. She did not know why she had left home.
 
-She knew her name and Renske’s number.
-
-She did not know why she had left home.
-
-The transit officer called Renske because her mother’s public wallet had expired and the identity system would not reveal an emergency contact until somebody proved incapacity. The officer had no authority to prove it. Renske answered before the argument completed itself.
-
-I heard about the tram two days later.
-
-Renske told me during tea at her mother’s flat. The kettle stood on the counter now. Above it, a handwritten note said **WATER FIRST**. Someone had drawn a fish underneath.
+I heard about the tram two days later, during tea at her mother’s flat. The kettle stood on the counter. Above it, a handwritten note said **WATER FIRST**. Someone had drawn a fish underneath.
 
 Her mother slept in the next room after spending the morning insisting she had gone to Haarlem to return the library books. The books belonged to the branch around the corner.
 
@@ -7852,11 +7297,9 @@ The device was on. I wore it more often than I admitted, partly because calibrat
 
 A low unresolved line formed.
 
-Renske continued before I could organize it.
-
 “He found your pilot page. Not the current device. The other work, the part about deliberate memory support. He called the company. Somebody sent him an information pack and now he thinks there is a route we are failing to take because I am being emotional.”
 
-“That work is not running.”
+“That is still research. We’re testing it in the lab.”
 
 “I know. He does not. He read the words *early access* and stopped reading.”
 
@@ -7874,11 +7317,7 @@ The line held.
 
 “No.”
 
-The pattern resembled the first evening the device helped, when *not tonight* had left a request to remain nearby. It resembled the kitchen doorway, when leaving and staying had both remained possible. It had appeared during refusals that contained fear, hesitation or a wish not to decide alone.
-
-Those meanings came from me.
-
-The sound supplied recurrence and timing. I supplied fear. I supplied hesitation. I supplied the hidden request.
+I remembered the afternoon I had stopped to listen and she had told me about the market. Even in the kitchen doorway, when I was unsure whether to leave, she had kept talking. The sound had been like this.
 
 “All right,” I said.
 
@@ -7889,8 +7328,6 @@ Renske watched me. “That sounded easy.”
 “I have been clear before.”
 
 “Yes.”
-
-The line did not end.
 
 Her mother called from the bedroom. “Who is there?”
 
@@ -7910,13 +7347,7 @@ I went to the doorway. She sat upright under a summer blanket despite the heat.
 
 “No.”
 
-“Then why is it useful?”
-
-“It helps me notice when I may have missed something.”
-
-“Have you?”
-
-“Probably.”
+She looked at the glasses for a moment.
 
 “Close the door most of the way.”
 
@@ -7930,13 +7361,9 @@ In the kitchen, Renske had put both cups in the sink.
 
 “I know what you said.”
 
-The music narrowed around the contradiction: her insistence, my agreement, the possibility still active in the room.
-
 “I won’t contact anyone.”
 
-Renske nodded once.
-
-The pattern remained.
+Renske nodded once. The pattern remained.
 
 We spoke about other things. Middennet had finally removed the laundry’s voting rights and removed its energy allocation with them. The fund wanted the published protocol translated into machine-verifiable compliance rules before the protocol stabilized. The market fish seller had retired and his daughter replaced the stall with prepared meals.
 
@@ -7944,62 +7371,45 @@ When I left, Renske did not walk downstairs.
 
 At the tram stop, my agent displayed a message from Ilse.
 
-> Clinical information request from family member of R. de Vries. No participant record created. General information sent. Do you know the family?
+> Memory-support inquiry from Renske de Vries’s brother. No participant record created. General information sent. Do you know the family?
 
-I should have answered no.
+I could have told her I had been asked not to get involved.
 
-I knew Renske. I did not know whether her mother’s surname was De Vries. I knew her brother had contacted the company. I knew Renske had told me not to keep an option open.
+Instead I asked:
 
-The unresolved line returned.
-
-I answered:
-
-> I know the family. Do not initiate contact. Is there a waiting list for an information-only assessment if the family later requests one?
+> I know them. Do not initiate contact. Could we offer an assessment for the existing memory aids, if the family later requests one?
 
 Ilse replied:
 
-> Nine months. Longer without referral. We can hold next month’s cancellation slot for 48 hours, but need a named contact.
+> Nine months. There is a cancellation next month. I can hold it for 48 hours, but need a named contact.
 
-Rain began in drops too large and far apart to cool the pavement.
+The appointment would be with a clinician from our assistive programme, to discuss whether a recorder and reminders might help. It offered no access to the experimental device.
 
-The device had taught me that openings closed.
+Rain began in drops too large and far apart to cool the pavement. I thought of Renske calling in a month, or three, and having to tell her when the next appointment was. The tram passed me while I read Ilse’s message again.
 
-The company had taught me that waiting lists were architectures disguised as time.
+I entered her brother’s name from the inquiry.
 
-I entered Renske’s brother’s name from the inquiry.
-
-> Reserve only. No patient data. Family has not agreed.
+> Reserve only. No patient details. Family has not agreed.
 
 Ilse wrote:
 
-> Then clinical protocol does not permit a reservation.
+> An assessment needs the patient’s agreement. I cannot reserve it on that basis.
 
-I changed *assessment* to *family information consultation*.
-
-That could be reserved without a patient record.
+I changed *assessment* to *family information consultation*. The same clinician could answer general questions without seeing a patient.
 
 Ilse asked whether the family requested it.
 
 > One family member contacted us. Another is not ready. I am trying to prevent pressure.
 
-Ilse booked the slot.
+Ilse booked the slot and sent her brother the confirmation.
 
-No data had been shared. No clinician had reviewed a case. Nobody would call
-Renske. Her brother could use or release the appointment.
+No clinician had reviewed her mother’s case. Nobody would call Renske. Her brother could use or release the appointment.
 
-The option was supposed to remain available for forty-eight hours.
-
-Renske discovered it in seven.
+The option was supposed to remain available for forty-eight hours. Renske discovered it in seven.
 
 Her brother thanked her for “getting Pieter to help” in the family channel.
 
-She arrived at the company before Ilse could cancel.
-
-I was in the calibration room with Jules when reception identified her as a known visitor and asked whether to admit her automatically.
-
-I selected yes.
-
-Then changed it to manual and went into the corridor.
+She arrived at the company before Ilse could cancel. I was in the calibration room with Jules when reception identified her as a known visitor. I went into the corridor to meet her.
 
 Renske had taken the stairs rather than wait for the lift. Her face was flushed. She had no coat despite the rain.
 
@@ -8015,7 +7425,7 @@ Leila came out behind me.
 
 “After I told you not to.”
 
-The music was already active. The unresolved line filled the left side. A lower pulse appeared beneath it, close to a form I associated with overload.
+The unresolved line filled the left side. A lower pulse appeared beneath it, close to a form I associated with overload.
 
 “I did not create a record for your mother.”
 
@@ -8023,45 +7433,35 @@ Renske looked at Leila. “Did you know?”
 
 “No.”
 
-“I reserved information. Your brother asked independently.”
+“Your brother asked independently,” I said.
 
-“You used his request.”
+“Then you could have left him to it.”
 
-“Yes.”
-
-“To do the thing I said not to do.”
-
-“Not the clinical—”
+“It is not a clinical—”
 
 Renske shook her head before I finished. “I am not standing here while you divide it until one piece looks permitted.”
 
-The line strengthened.
-
-I heard fear in it. Grief. Anger. Unfinished meaning.
-
-The music had supplied none of those words.
+The line strengthened. I heard fear in it, grief, something she had not yet said. The music had supplied none of those words.
 
 “You’re frightened,” I said. “I know that does not mean yes, but it also—”
 
 Renske made a sound that stopped me.
 
-“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked toward reception, where Ilse was trying not to become part of the scene. “You keep identifying the fear as if you found a clause hidden underneath my answer.”
+“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked toward reception, where Ilse was trying not to become part of the scene. “I told you not to do this. You said you wouldn’t.”
 
-“I am saying the refusal may not contain everything you want.”
+“I thought you might want it later.”
 
-“No refusal contains everything.”
+“And I told you about that too.”
 
 The music shifted into the familiar opening.
 
-I stepped into it.
+“That afternoon in the kitchen, I thought I should go. If I had left then—”
 
-“You wanted me to stay the last time. You said no, and what helped was that I did not treat it as the end.”
+“You waited. I talked to you.”
 
-“That was tea.”
+“Yes.”
 
-“I know.”
-
-“No. You do not, apparently. I let you stay. You did not arrange another kitchen behind my back.”
+“This time I asked you to leave it alone.”
 
 Leila said, “Cancel it.”
 
@@ -8073,29 +7473,19 @@ Ilse stood. “I can do it.”
 
 Renske turned to her. “Did he tell you I agreed?”
 
-“No. He said one family member asked and another was not ready. I understood that as disagreement inside the family. I did not know somebody had explicitly told him not to act.”
+“He said one family member asked and another was not ready. I didn’t know you had told him not to act.”
 
-Ilse looked at me.
-
-She cancelled the slot.
-
-Another family took it within seconds.
+Ilse looked at me, then cancelled the slot.
 
 “It is gone,” she said.
 
 “Thank you.”
 
-Renske moved toward the stairs.
-
-I followed her to the landing.
-
-The device continued producing the held-open line.
+Renske moved toward the stairs. I followed her to the landing. The device continued producing the held-open line.
 
 “Renske.”
 
 She stopped without turning.
-
-I supplied the possible meanings again: grief, fear, anger, an unfinished wish for somebody else to decide. The sound changed while I believed them.
 
 “I was trying to make sure you still had a choice.”
 
@@ -8115,23 +7505,13 @@ The music widened.
 
 She waited.
 
-Renske went downstairs.
-
-The exterior door opened to rain and pavement voices, then closed.
+Renske went downstairs. The exterior door opened to rain and pavement voices, then closed.
 
 The music continued.
 
-Leila remained behind me.
+Leila remained behind me. After a while she said, “Take it off.”
 
-She did not tell me what it meant.
-
-After a while she said, “Take it off.”
-
-I removed the glasses.
-
-The resonator stayed behind my ear. I had worn it long enough that removing the frame no longer ended the sound immediately. The local model completed its buffer, fading the unresolved line through several seconds of recorded time.
-
-A software update had added the decay because abrupt endings startled users.
+I removed the glasses. The sound from the resonator behind my ear took several seconds to fade. A recent update had softened the stop because users disliked the abrupt silence.
 
 The last trace remained after the conversation had gone.
 
@@ -8141,193 +7521,31 @@ The first rule appeared on the wall three days after Renske left.
 
 **UNCONFIRMED IS NOT STORED.**
 
-Leila had printed it in black on yellow paper and taped it above the calibration sink, where water from washed sensor contacts had already curled the lower edge.
+Leila had printed it on yellow paper and taped it above the calibration sink. Noor was fitting two contacts beneath a volunteer’s jaw. The volunteer leaned aside to read it.
 
-“It is not a rule yet,” I said.
+“Stay there a moment,” Noor said. “Nearly done.”
 
-“It is if people can read it.”
+The separate memory programme occupied the room we had once used for broken boards and equipment whose grant conditions nobody could reconstruct. The music work had moved upstairs. Here we were measuring the small movements made when someone deliberately formed words without saying them aloud.
 
-Noor was fitting two adhesive contacts beneath a volunteer’s jaw. “That is how most law works here.”
-
-The volunteer raised one finger.
-
-Noor stopped touching her.
-
-“Sorry,” she said.
-
-“You were talking about me as furniture.”
-
-“We were talking about the sign.”
-
-“You were leaning across my face.”
-
-“Yes.” Noor moved back. “Do you want to continue?”
-
-The volunteer looked at the contacts in the mirror, then at the sentence above the sink.
-
-“For another ten minutes.”
-
-Noor started the timer herself. The research system had offered to infer the duration from the previous four sessions. She had disabled that function.
-
-The separate memory programme occupied the room we had once used for broken boards and equipment whose grant conditions nobody could reconstruct. The music work had moved upstairs. It required central neural and physiological patterns, months of individual calibration and me as its most patient source of failure. The new system watched a smaller and more deliberate act: the motor preparation of speech without sound.
-
-It could not hear thought.
-
-It could detect that a trained person was forming words with muscles that had not yet moved enough for anyone else to see.
-
-That distinction became less reassuring each time the reconstruction improved.
-
-Noor placed a translucent strip along the volunteer’s throat. The strip had no active sensors. It told the camera where not to mistake swallowing for articulation.
-
-“What are you going to say?” I asked.
-
-The volunteer looked at me.
-
-“That seems like it would damage the experiment.”
-
-“I meant the category.”
-
-“No category,” Leila said. “She says something. The system tells us what it thinks she said.”
-
-“Without a constrained task, we cannot measure—”
-
-“We have a constrained task. She is attempting speech.”
-
-The volunteer closed her mouth.
-
-A grey line appeared on the wall display.
-
-> possible articulation detected
-
-Then:
-
-> I need to leave before
-
-The line held.
-
-A second version assembled beneath it.
+The volunteer tried a sentence. On the display, words assembled beneath her name.
 
 > I need to leave before this becomes worse
 
-The volunteer shook her head.
+“No,” she said. “Before six.”
 
-The display marked the movement as possible rejection. A third version appeared.
+I opened the trace. The model had recovered *I need to leave before*, then drawn on her intake conversation and repeated glances at the door to finish it.
 
-> I need to leave before I change my mind
+“The last part felt true,” she said, rubbing beneath a contact. “I didn’t say it.”
 
-“No,” she said aloud.
+Noor removed the contacts. I marked the completion for deletion from the proposed record and kept the signal for the hour of analysis the volunteer agreed to. She put on her coat, checked that she would be paid for the full session and left.
 
-The timer stopped.
+Without the intake conversation, the model recovered fewer complete sentences in our test set. I left the gaps in the transcript. We could work on recognition; filling them from what we knew about the person made it difficult to tell how much recognition we had.
 
-Noor removed the contacts.
-
-“What did you attempt?” Leila asked.
-
-“I need to leave before six.”
-
-The system had recovered four words and supplied a life around them.
-
-I opened the candidate trace. The first three words were stable. *Before* had weaker support. After that, the model had drawn from the volunteer’s intake conversation, her repeated glances at the door, elevated pulse and the ordinary probability that someone leaving a neural-interface trial early had become uncomfortable.
-
-“It should not use the intake context for lexical completion,” I said.
-
-“It will use whatever predicts the answer,” Noor said.
-
-“Then we limit what it can see.”
-
-“Until somebody sells a version that can see everything.”
-
-The volunteer rubbed the place beneath her jaw. “The second one felt true.”
-
-Leila turned from the trace. “Was it?”
-
-“I did not want it to become worse.”
-
-“That is not what you tried to say.”
-
-“No.”
-
-“Do you want the reconstruction saved?”
-
-The volunteer looked back at the screen.
-
-The system had already grouped the three versions under a proposed memory object. It had attached time, place, participants, physiological state and a confidence-weighted summary:
-
-> Participant wished to leave session and expressed concern about continued participation.
-
-“That is more official than I felt,” she said.
-
-Noor deleted the object.
-
-The raw signal remained in the research buffer because the consent protocol allowed temporary analysis. A countdown showed eleven hours and fifty-two minutes before automatic destruction.
-
-I reduced it to one hour.
-
-Leila watched me do it.
-
-“Why one?”
-
-“Long enough to find a technical fault. Short enough that nobody builds a biography from it.”
-
-“Today.”
-
-“Yes.”
-
-She wrote *today* beneath the yellow sign.
-
-The volunteer put on her coat. “Do I get paid for the full hour?”
-
-“Yes,” Leila said.
-
-“I stayed twenty-eight minutes.”
-
-“You agreed to an hour and we ended the session.”
-
-“I ended it.”
-
-“Then you should be paid for being useful sooner.”
-
-The volunteer accepted this and left.
-
-Noor opened the next protocol version. I moved the intake conversation out of the reconstruction context. The model’s accuracy fell by nearly a third.
-
-“That makes it worse,” I said.
-
-“It makes the uncertainty visible,” Leila said.
-
-“It was uncertain before.”
-
-“To us.”
-
-I changed the display so every candidate remained separate until the participant selected one. Noor changed it back because selection itself could turn an offered sentence into the closest available truth.
-
-We argued over verbs.
-
-*Select* implied one answer existed.
-
-*Accept* implied an offer.
-
-*Confirm* implied prior knowledge.
-
-*Store* described the machine rather than the person.
-
-By lunch we had removed every button except **KEEP**, **CHANGE** and **NOT THIS**. The labels sounded childish and survived because nobody misunderstood them.
-
-Samira arrived while we were testing whether an unfinished articulation should
-remain visible after attention moved elsewhere.
-
-She was twenty. She wore a narrow recorder behind her right ear and carried a
-paper notebook with different coloured tabs extending from the top. The recorder
-belonged to the old assistive programme. It captured conversations, locations and
-deliberate spoken notes. Later, software organized them into context she could
-search.
-
-Leila had mentioned a daughter who remembered facts without reliably possessing
-the episodes that connected them. She had not given me a name.
+Samira arrived that afternoon with a paper notebook and a recorder behind her right ear. She was twenty. Leila had told me about her daughter’s memory: facts often remained available when the episodes connecting them did not.
 
 “This is Pieter,” Leila said.
 
-“The complicated one?” Samira asked.
+“The complicated one?”
 
 “That is Renske’s classification.”
 
@@ -8335,127 +7553,181 @@ the episodes that connected them. She had not given me a name.
 
 “I was,” I said.
 
-Samira did not smile until Noor did. Then she looked at the three buttons on the
-test screen.
+Samira did not smile until Noor did. Then she put the notebook down between us.
 
-“Which one keeps a thing I probably meant to keep but did not finish keeping?”
+“Can you look at something?”
 
-Leila’s expression changed by one careful degree.
-
-“What thing?”
-
-Samira opened the notebook to an orange tab and held it at an angle that let her
-read the page and nobody else. She had written one line across the top, hard
-enough that the pressure showed through the paper.
-
-“My recorder has a private note from yesterday,” she said. “It kept the first
-part as a label. Then it asked before storing the rest, because I had told it to.
-I did not answer.”
-
-“Good,” Leila said.
-
-“Unclear.”
-
-Noor moved the second chair closer with her foot. “Do you want us to leave?”
-
-“Not yet.”
-
-Samira put the recorder on the table. The old programme displayed the fragment
-only to her until she turned the face outward.
+The recorder belonged to the old assistive programme. It kept conversations and spoken notes, then helped her find them again. She opened a private entry and turned the display towards me.
 
 > orange tab not today
 
-“I know what the orange tab is,” she said. “I do not know why not today.”
+“It kept that as the label. I’d asked it to check before keeping the rest. It asked. I didn’t answer.”
 
-Leila said, “Then we do not use it.”
+She opened the notebook at an orange tab, holding it where only she could read the page.
+
+“I know what this is. I don’t know why not today.”
+
+“Then we leave it,” Leila said.
 
 “That is easy for you. You still get to be the person who chose.”
 
-Leila stopped.
+Leila stopped. I liked it more than I should have.
 
-I liked it more than I should have.
+I could offer no lost recording. I told Samira we could ask the model to suggest a reason from the context she chose to give it.
 
-“The system can attempt completion from available context,” I said.
+“A guess,” she said.
 
-“Pieter,” Leila said.
+“Yes.”
 
-“Only if she asks.”
+She looked at the page again. “Try.”
 
-Samira looked at the yellow sign above the sink.
+She allowed two earlier notes and a calendar entry. The model used them to produce:
 
-“What happens if I ask and then hate what it gives me?”
-
-“You reject it,” I said.
-
-“Does it remember being rejected?”
-
-“For error analysis.”
-
-“For how long?”
-
-“Today, one hour.”
-
-“Why does the failed thing get an hour when the private thing did not get a
-night?”
-
-Noor did not laugh this time.
-
-We ran the fragment through the experimental completion model because Samira told
-us to.
-
-The version arrived after the model drew on a calendar entry, two previous notes
-and the intake phrase *private review*.
-
-> orange tab not today because if I read it today I will call Tariq before I know
-> whether I want help
+> orange tab not today because if I read it today I will call Tariq before I know whether I want help
 
 Samira reached for the notebook, then stopped herself.
 
-“That could be true,” she said.
+“That could be true.”
 
 “That is not enough,” Leila said.
 
-Samira looked at her. “I know.”
+“I know.”
 
-She sounded angry about knowing it.
+She sounded angry about knowing it. She asked me to remove the suggestion. I did, and she watched until it disappeared.
 
-No one moved to save the line.
+“What does the new one do differently?”
 
-“I do not want a **KEEP** button for that,” she said.
+I showed her how someone could deliberately form a note without speaking, check the words while they were still there to check, and keep them. Nothing entered the archive until they acted.
 
-“What do you want?” Noor asked.
+“It still needs me at the right moment,” she said.
 
-Samira turned the yellow sign over. On the blank side she wrote:
+“Yes.”
 
-**NO CONFIRMATION, NO MEMORY.**
+She tried it with Noor before leaving. Her first attempt produced nothing. The second caught the words but made *tab* into *cab*. She corrected it aloud and used the button to keep the note.
 
-Leila read it twice.
+On her way out she stopped beside the yellow sign.
 
-“Memory for whom?” she asked.
+“It means no confirmation, no memory.”
 
-Samira capped the marker. “That is the next argument.”
+“For this system,” I said.
 
-She closed the notebook with the orange tab folded inside the cover.
+“I know which system.”
 
-We put the sign back above the sink.
+Noor offered her another appointment. Samira asked for the afternoon.
 
-For the first personal prototype, every deliberate capture ended in the same sequence.
+By November, she knew which chair had the loose back and how long Noor meant by a minute. There were weeks when a contact would not stay in place and one session we abandoned because swallowing appeared as an attempted word. Her old recorder still did most of the work at home.
 
-The likely words appeared.
+But she could now leave a note in the middle of a conversation without stopping everyone to dictate it. When we removed the experimental device at the end of a visit, she sometimes formed another note before remembering she was back to speaking them.
 
-The user could change them.
+She also complained about the interruptions. A note might need a corrected word, another attempt, then confirmation. By the time she returned to the conversation, it had moved on.
 
-The model showed what it had added.
+I wrote a version that held the questions until a pause. It kept unfinished notes together and asked about them in one short review. In our tests, people returned to their task faster.
 
-Nothing crossed into the archive until the person acted.
+I explained the change at her next visit. Samira said it sounded worth trying.
 
-For several months the last line on every screen was:
+Noor sat with her while she used it. They talked about a jacket Samira had bought despite Noor’s opinion of the sleeves. Samira wanted to shorten them. Noor said taking material off was not the difficult part.
 
-> UNCONFIRMED — NOT STORED
+I watched three notes accumulate without interrupting them.
 
-I believed the architecture could not reach past the point where a person had
-stopped.
+At the pause, the review appeared.
 
+Samira read the first line twice.
+
+“Did I say that?”
+
+“You attempted a note,” I said. “That is what it recovered.”
+
+“I can see that.”
+
+The line read:
+
+> ask Noor to shorten the sleeves
+
+Noor leaned forward. “I said I’d show you how.”
+
+“I know.” Samira closed the line before it could be kept. “I don’t know what I told this.”
+
+I brought up the trace. There were two possible readings of the middle words. In the previous version she would have seen them when she formed the note. This version had waited nearly three minutes.
+
+“You can reject it,” I said.
+
+“Then I lose it.”
+
+“You can put in what you mean now.”
+
+“Pieter. I came here because I keep having to do that.”
+
+Noor moved her hand towards the session control. Samira shook her head.
+
+“Show me the next one.”
+
+It concerned a sewing machine. She read it, looked at Noor and rejected that one too.
+
+“There were fewer interruptions,” I said.
+
+“Yes. You moved all the questions to when I can’t answer them.”
+
+“You asked for fewer.”
+
+“I asked to be able to talk to someone.”
+
+I started to explain that the recognition itself had not changed. She pulled the contacts loose at one edge.
+
+“Do you want to finish?” Noor asked.
+
+“I want the old one.”
+
+“The old one was stopping you every few sentences,” I said.
+
+“At least I knew why.”
+
+I had the measurements open. The improvement was there: fewer prompts, less time spent dealing with them. I closed the comparison and restored her previous version.
+
+Noor checked the contacts again. Samira sat with her arms folded while it restarted.
+
+“Can I try something else?” I asked.
+
+“You just did.”
+
+“On my screen. You can watch it first.”
+
+She unfolded one arm and turned the screen towards her.
+
+I put the correction into the line itself, instead of opening another box. The first words stayed visible as they arrived, with a gap where the uncertain ones would be. She could correct the gap immediately or abandon the note. Confirmation stayed beside the words.
+
+“That will be slower,” I said.
+
+“Than what you just did?”
+
+“Than the good attempts.”
+
+“Let me see.”
+
+We tried the sleeve note again. She rejected the first result, corrected the second, and kept:
+
+> Noor will show me how to shorten the sleeves. Bring the jacket.
+
+“I haven’t said when,” Noor said.
+
+Samira looked at her. “I haven’t asked.”
+
+They went back to arguing about the jacket. The new display remained awkward. Once it covered something Samira was trying to read; she made me move it, then made me move it back when the other position was worse.
+
+At the end, she asked me to keep that version for the following week.
+
+“You’re coming Tuesday?” I asked.
+
+“Thursday. It’s in the calendar.”
+
+I checked. She was right.
+
+Noor went to find a fresh box for the contacts. I began describing how we could reduce the delay without collecting the notes. Samira interrupted to ask where the other toilets were. The ones she usually used were locked.
+
+She returned with two packets of biscuits from the kitchen, put one beside my keyboard and opened the other.
+
+“Show me,” she said.
+
+She left crumbs in the loose-backed chair. The sleeve note went home with her on the old recorder.
 
 # The red mug — Amsterdam, 3 April 2034
 
@@ -8547,17 +7819,19 @@ Leila looked at the note and did not pick it up.
 
 “That is the theory.”
 
-Leila sat across from her. On the table lay a small black crescent with two adhesive contacts.
+Leila sat across from her and put a small black crescent on the table. It was the prototype they had brought on their last three visits. At first they had used it for half an hour, sitting here with the recorder beside it. Today Leila had brought enough battery for the morning.
 
 Samira looked at it.
 
-“What does it do?”
+“What are we trying today?”
 
-“Only what we discussed.”
+“Using it when you go out.”
 
-“We discussed many things.”
+“Not the list again?”
 
-“It watches for deliberate silent articulation. When you attend to a person, place or object, it can offer context you previously recorded. It will not call a reconstruction a memory. It will show source and confidence.”
+“No list.”
+
+Samira had spent too many visits looking at objects someone else had arranged on a table. Now she could ask for the notes she had kept about the things around her, and decide what else to record.
 
 “Will it tell me what I promised Noor?”
 
@@ -8567,7 +7841,7 @@ Samira looked at it.
 
 “I do not know.”
 
-That was almost certainly a lie. Leila had designed the consent interface.
+Leila had helped design the settings. Samira watched her for a moment.
 
 Samira picked up the crescent. “And if I do not want it?”
 
@@ -8583,7 +7857,7 @@ Nothing happened.
 
 “Very impressive.”
 
-“Think the activation phrase.”
+“Form the activation phrase.”
 
 “I have forgotten it.”
 
@@ -8604,7 +7878,7 @@ A line appeared in her attention with the wrong texture—not a voice, not text 
 
 She looked at the red mug.
 
-> Red puffin mug. Acquired 2028. Gift from Noor after failed driving test.  
+> Red puffin mug. Acquired 2032. Gift from Noor after failed driving test.  
 > Source: your recorded note. Confidence: high.
 
 The kitchen shifted.
@@ -8623,7 +7897,7 @@ Samira attended to Noor’s name in the channel.
 
 > Noor: close friend. Current unresolved commitment.  
 > You instructed Recall not to disclose content before 10:00.  
-> Reason recorded but restricted.
+> Your instruction about waiting is available.
 
 Samira looked at the clock. 09:43.
 
@@ -8637,21 +7911,13 @@ Samira looked at the clock. 09:43.
 
 The question required more than the visible morning.
 
-Samira opened yesterday’s record. Recall did not give her a summary. It showed the available sources first:
-
-- her spoken note after the call;
-- Noor’s confirmation;
-- the appointment entry;
-- the household thread;
-- a restricted reason attached by Samira herself.
-
-She selected the spoken note.
+Samira opened yesterday’s record. The account of the call remained closed until ten. Her instruction about waiting could be played now. She selected it.
 
 Her own voice came from the table, tired and irritated.
 
 > Do not tell morning me before ten. Last time I spent three hours preparing to fail and then failed because I had spent three hours preparing. Give me enough time to go. Not enough time to become a person who cannot.
 
-The recording ended with the sound of the red mug being put down too hard.
+The recording ended with the sound of the red mug being put down too hard. It came from the old recorder; she had made the instruction aloud after Leila took the prototype away.
 
 Samira did not remember making it.
 
@@ -8721,10 +7987,6 @@ Samira nodded.
 
 “Good.”
 
-She did not know why it mattered that one thing had happened without becoming evidence.
-
-It mattered anyway.
-
 Noor was waiting outside the clinic with both hands inside the sleeves of her coat.
 
 “You came,” she said.
@@ -8758,63 +8020,27 @@ This remained sufficiently miraculous that other people wanted to film it. She d
 
 Samira sent him an invoice for consulting.
 
-Recall remained distinct from her thought.
-
-Mostly.
-
 She entered the municipal design office and recognised the woman at reception.
 
 > Iris de Bruin. Met four times.  
 > Last interaction: disagreement regarding tactile signage.  
 > She apologised later by message. You did not answer.
 
-Samira smiled. “Hello, Iris.”
+“Hello, Iris.”
 
-Iris looked relieved.
-
-That relief belonged to the present. Recall did not need to supply it.
+Iris looked relieved. Samira had meant to answer the message. She still had not decided what to say.
 
 The meeting concerned three blocks of housing beside a canal the city intended to widen for summer heat storage. The proposal kept the buildings and removed the ground-floor shops, garages and courtyard. Residents would receive temporary access elsewhere. Nobody agreed on what *temporary* meant.
 
-The city called the meeting multilingual. Every participant heard it in the language they had selected, which was not the same as everyone being understood.
+Everyone heard the meeting in the language they had selected. On the wall, the planning agent assembled the demands made during two weeks of discussion. Continuous residence, accessible routes, guaranteed return and limits on night work appeared as requirements the plan could meet.
 
-The channel had opened two weeks earlier.
-
-> **#west-bank-transition**
->
-> **Iris — municipal design**  
-> Revised access plan attached. The proposal preserves continuous residence during construction.
->
-> **Yara — resident delegate**  
-> We can live with the noise. We cannot live somewhere else.
->
-> *Rendered summary: residents accept construction disturbance and reject relocation.*
->
-> **Hassan — shopkeeper**  
-> You say the shops can return. Return to whom? A shop is the people who know to come.
->
-> *Rendered summary: commercial tenants request guaranteed right of return.*
->
-> **Mevrouw Smit — resident**  
-> I am not moving again.
->
-> *Rendered summary: strong preference to remain in current unit.*
-
-The summaries were accurate enough to become wrong only when used.
-
-At the meeting, the city’s planning agent presented a compatibility map. Most demands clustered around continuous residence, accessible routes, guaranteed return and limits on night work. The map displayed one unresolved cluster in amber.
+One heading remained amber.
 
 **GROUND-FLOOR FUNCTIONS.**
 
-Iris expanded it.
+“We can keep everybody in their homes,” Iris said. “The commercial units move for the duration of the work.”
 
-“The current model finds a workable package if temporary commercial relocation remains available,” she said. “All residential constraints can be met.”
-
-Hassan spoke in Dutch. The room heard him in seven languages.
-
-“You have translated my shop into a commercial function again.”
-
-“The model preserves the lease, location class and customer-access requirement.”
+Hassan, who ran one of the shops, put down his copy of the proposal.
 
 “My brother sits there every afternoon.”
 
@@ -8826,112 +8052,61 @@ Hassan spoke in Dutch. The room heard him in seven languages.
 
 “He drinks coffee.”
 
-The compatibility map did not change.
+The resident delegate laughed first. Others joined as the translations caught up. Iris waited.
 
-Yara laughed first. Others joined after their translations reached the same point.
+Hassan pointed to the commercial centre on the map. “He is not going there. Neither are the children who wait in my shop. You put us there for three years and then give us the old rooms back. Who comes back with us?”
 
-Iris waited.
+The model added *informal community service*. It offered a community room in one of the housing blocks.
 
-Hassan continued. “People who do not want to go home come there. Children wait there when their parents work. Mevrouw Smit tells everyone the post has arrived even when she has opened it first. The key cutter receives packages for half the street. You move the shops for three years, you do not return the shops. You return rooms with the same contracts.”
+“That is not what he asked for,” Samira said.
 
-The translation system preserved every sentence. The model still classified most of them as examples of *informal community service*.
+“Then what do I change?” Iris asked.
 
-Samira opened the underlying semantic neighbourhood. *Shop* connected strongly to lease, retail, income, customer access, opening hours and delivery. *Place people go without buying anything* connected to public space, community centre, shelter and nuisance management.
-
-Hassan was describing something between categories.
-
-The city had offered each category separately.
-
-“Do not summarize yet,” Samira said.
-
-The planning agent paused synthesis.
-
-Iris looked at her. “We have forty minutes left.”
-
-“Then we have forty minutes in which the wrong answer cannot become efficient.”
-
-She asked Hassan to name things that had happened in the shops during the previous week.
-
-He disliked the exercise.
+Samira stopped the summary and asked Hassan what had happened in the shops that week.
 
 “So now I prove community with anecdotes?”
 
-“No. The model has only nouns. I need verbs.”
+“I need to see what the new place would have to do.”
 
-He considered this, then spoke.
+He sat back. Another resident began instead. The tailor had helped her with a municipal letter. The key cutter had taken in a parcel for someone who worked nights. Hassan interrupted to say the key cutter had also taken one of his deliveries and denied it until the driver came back.
 
-A child had waited behind the counter during a parent’s hospital shift. A woman whose Dutch had deteriorated after a stroke had brought a municipal letter to the tailor because he knew her daughter. Two delivery drivers had exchanged routes during the heat warning. Mevrouw Smit had accused someone of stealing her parcel and found it beneath her own chair. Noor, who had come because Samira asked her to observe the translation layer, laughed before the system decided the sentence was funny.
+Mevrouw Smit said her parcel had been stolen. Someone reminded her that she had found it beneath her chair.
 
-Other residents added events.
+“A different parcel.”
 
-The machine-native map changed as the examples accumulated. Relationships appeared between retail spaces, care, informal translation, identity verification, cooling, package custody and social presence.
+Noor, there to observe the translation layer, looked down at her notes.
 
-The unresolved amber cluster divided into three smaller ones.
+Samira kept the locations attached to the accounts. The map began to show routes between shops, homes and the school. A community room could replace some of what happened there. It would not be on most of those routes.
 
-One could be satisfied by preserving leases.
+Iris moved the temporary units from the commercial centre to the canal. The change blocked one of the construction entrances. The planning agent moved a delivery period, then returned a warning about the cost of keeping pedestrian access open.
 
-One required physical continuity within the street.
+“More than we have,” Iris said.
 
-The third had no accepted municipal class.
+They worked through it. The units became smaller. Two shops would have to share storage. The western pavement could stay open if deliveries stopped during the school run; a driver on the remote channel said that would cost another journey and declined the rate they offered.
 
-> recurrent uncontracted mutual presence
+For several minutes Samira watched changes arrive from people she had not heard speak. One solved the delivery problem and created a longer walk to the tram. Another brought the walk back within the distance the residents had agreed. The heat-storage deadline held.
 
-“Terrible name,” Noor said.
+Hassan stopped gripping his pen. He asked to see the inside of the temporary unit.
 
-“It is not a name,” Samira replied. “It is where the model gave up.”
+They had something worth taking back to the residents. Iris still needed approval for the extra cost, and the shared storage had produced an argument nobody wanted to begin again that afternoon.
 
-The city could preserve the shops in temporary units along the canal rather than relocating them to a commercial centre. It cost more and reduced construction access. The planning agent found a revised sequence that remained within the heat-storage deadline.
+The system marked Mevrouw Smit’s objection satisfied. Her apartment would remain accessible throughout construction.
 
-For several minutes the room became unusually quiet. Participants received implications before asking: rent changes, deliveries, noise, access, lost parking, the number of months the eastern pavement would narrow. Objections entered the shared map and returned as adjustments.
+Samira reopened it.
 
-The plan became possible without anyone proposing it in full.
+“You said you weren’t moving again. Does this answer that?”
 
-Iris looked at the result.
+“I am not moving again,” Mevrouw Smit said. “Not furniture. Not the shop. Not the bench. I have moved enough things.”
 
-“This is why we bought the semantic service,” she said.
+“Do you want the plan stopped?”
 
-Samira disliked *bought* and disliked that the statement was true. She also
-liked the plan. The shops remained in the street. The heat-storage deadline
-survived. Residents would keep routes they understood. Across the table, Hassan
-had stopped holding his pen like a weapon.
+“No. I want you not to tell me afterward that I agreed.”
 
-The meeting wanted to end.
+Samira left her statement beside the plan. It took Iris a moment to find a meeting status that did not count Mevrouw Smit among the people approving it.
 
-Mevrouw Smit had not spoken since the beginning. Her declaration remained in the record:
+The city began work six months later. Hassan sent Samira a photograph of his brother sitting outside the temporary shop. He had brought his own chair.
 
-> I am not moving again.
-
-The system treated the new plan as satisfying it because her apartment would remain accessible throughout construction.
-
-Samira let the status stand for three seconds.
-
-Samira asked for the source recording.
-
-Mevrouw Smit’s Dutch was clear. The difficulty was not language.
-
-“I am not moving again,” she repeated. “Not furniture. Not the shop. Not the bench. I have moved enough things.”
-
-“What do you mean by enough?” Iris asked.
-
-Mevrouw Smit stared at her.
-
-The translation layer offered several interpretations to Samira alone: prior displacement, age-related fatigue, bereavement, attachment to place, refusal of administrative burden.
-
-Samira dismissed them.
-
-“Do you want this plan stopped?” she asked.
-
-“No.”
-
-“Do you want something changed?”
-
-“I want you not to tell me afterward that I agreed.”
-
-Samira preserved the statement separately from the common plan.
-
-The meeting ended with conditional approval. Residents received the complete source trail in their own languages. The city began work six months later.
-
-Outside, Noor handed Samira a paper notebook. The cover was green and badly bound.
+Outside after the meeting, Noor handed Samira a paper notebook. The cover was green and badly bound.
 
 “What is this?”
 
@@ -8939,7 +8114,7 @@ Outside, Noor handed Samira a paper notebook. The cover was green and badly boun
 
 “It has no search.”
 
-“That is the point.”
+“No.”
 
 Samira opened it. Several pages had been cut out.
 
@@ -8949,91 +8124,43 @@ Samira opened it. Several pages had been cut out.
 
 “No. I left the damage.”
 
-Samira ran a finger along the torn paper.
-
-Recall offered no context.
-
-She felt something like envy.
+Samira ran a finger along the torn paper. She wanted to ask what Noor had written. Noor was looking for her bicycle key.
 
 That evening, Samira took the notebook to Pieter.
 
-The review meeting had ended forty minutes earlier. Jules had gone home angry
-about a microphone array. Leila was still inside with the municipal lawyers.
-Pieter sat alone in the kitchen, eating soup from a cup because the bowls had
-been borrowed by another floor and not returned.
+The review meeting had ended forty minutes earlier. Jules had gone home angry about a microphone array. Leila was still inside with the municipal lawyers. Pieter sat in the kitchen, eating soup from a cup because the bowls had been borrowed by another floor and not returned.
 
 Samira put the notebook beside his cup.
 
-She looked at him. “What is it?”
+“Noor gave me this.”
 
-“A notebook.”
+“May I?”
 
-“Try harder.”
+She pushed it towards him. He opened it and stopped at the cut pages.
 
-Pieter wiped his spoon on the edge of the cup and opened the cover without
-touching the torn pages.
+“She took them out,” Samira said.
 
-“A record that includes the fact of its own loss.”
+“Before she gave it to you?”
 
-“That is your impressive answer?”
+“Yes.”
 
-“It was the first one.”
+He turned one of the remaining pages. It was blank. He closed the cover and pushed it back.
 
-“Would you archive it?”
-
-“If Noor asked me to.”
-
-“As what?”
-
-He looked again. The cut edges were uneven. Whoever had removed the pages had
-done it with impatience, or care, or a knife that was not sharp enough. The
-notebook did not say.
-
-“As itself,” Pieter said.
-
-Samira sat across from him. “That is not a class.”
-
-“No.”
-
-“Your systems dislike that.”
-
-“My systems dislike many things. They are young.”
-
-She almost smiled. “You are not.”
-
-“I have other faults.”
-
-The kitchen light changed because the building had mistaken stillness for
-fatigue. Pieter looked up and told it no. The light returned to its previous
-temperature. For a moment the room felt embarrassed by its own concern.
-
-Samira turned the notebook so the torn pages faced him.
-
-“I want to know what was there.”
+“I want to know what was there,” she said.
 
 Pieter waited.
 
-“Not enough to ask her,” she said.
+“Not enough to ask her.”
 
-“Then that is the answer for tonight.”
+“I would want to know too.”
 
-“You make that sound clean.”
+“That doesn’t help.”
 
-“I do not mean to.”
+“No.”
 
-He closed the notebook and pushed it back with two fingers. He did not ask what
-Noor had removed. He did not ask whether Samira wanted him to make a tool for
-this. That was almost more irritating than being offered one.
+She sat across from him. For a while he ate his soup. She could hear Leila through the door, explaining something to a lawyer for at least the second time.
 
-“You were easier when you were wrong,” she said.
-
-“I was very easy.”
-
-His soup had gone cold.
-
-Samira stood and picked up the notebook.
-
-Then she noticed the cup. “Are you eating dinner from that?”
+“Are you eating dinner from that?”
 
 “I am eating soup from it.”
 
@@ -9051,28 +8178,23 @@ Samira picked up the cup and smelled it. “This has ambitions too.”
 
 “That explains the microphone array.”
 
-Pieter took the cup back from her. “He says my palate lacks resolution.”
+Pieter took the cup back. “He says my palate lacks resolution.”
 
 “Does it?”
 
-“Probably. I once failed to notice that Jules had replaced half my coffee with
-the emergency blend for three weeks.”
+“Probably. I once failed to notice that Jules had replaced half my coffee with the emergency blend for three weeks.”
 
 “Why?”
 
 “He wanted to prove I could not distinguish coffee from office supplies.”
 
-Samira sat down again with the notebook in her lap.
-
 “And?”
 
 “I asked him where he bought it. I thought we should order more.”
 
-She laughed. Pieter smiled into the cup as though he had been given something he
-did not want to frighten away.
+She laughed. Pieter smiled into the cup.
 
-“Noor says I interrogate people when I am trying not to ask the real question,”
-Samira said.
+“Noor says I interrogate people when I am trying not to ask the real question.”
 
 “She sounds observant.”
 
@@ -9080,19 +8202,9 @@ Samira said.
 
 “Those are not opposites.”
 
-The cut pages rested against her palm.
+Samira turned the notebook over in her lap. Pieter got up to find the bread. She told him which cupboard; it was still where it had been when she used to come on Thursdays.
 
-Pieter said, “If you bring me another thing that does not know what it is, I may
-try not to name it too quickly.”
-
-“Probably too slowly.”
-
-“I have other faults.”
-
-She stayed until Leila came in, found them arguing about whether soup became
-more or less soup when eaten with bread, and left without asking why Samira was
-still there.
-
+Leila came in later, found them arguing about whether soup became more or less soup when eaten with bread, and left without asking why Samira was still there.
 
 # The cheese is not neutral — Amsterdam, 2037
 
@@ -9283,8 +8395,7 @@ Noor inspected it. “You hid it.”
 There was a smear along the seam, narrow and yellow, exactly where Samira’s thumb
 would cover it during play.
 
-Noor leaned forward and wiped it away. Her hair fell against Samira’s wrist. The
-contact lasted no longer than the task required, then slightly longer.
+Noor wiped along the seam, turning the controller to catch the light.
 
 “You are very annoying,” Noor said.
 
@@ -9294,7 +8405,7 @@ contact lasted no longer than the task required, then slightly longer.
 
 “I was not.”
 
-Noor smiled before she decided whether to.
+Noor laughed and handed it back.
 
 The household channel offered to reschedule the picnic for the next dry interval.
 Noor dismissed it without looking.
@@ -9313,7 +8424,7 @@ as though the rug has wronged you.”
 Noor considered this with visible seriousness. “Thursday we buy coriander and
 throw it away in front of the shop.”
 
-“Romantic.”
+“Practical.”
 
 “I adapt to local conditions.”
 
@@ -9328,302 +8439,194 @@ The rain had stopped.
 
 # The shared account — Utrecht, 2039
 
-Noor labelled the boxes with verbs.
+Jasper came back for the lamp.
 
-She had tried rooms first. **KITCHEN** filled before they reached the pans. **BEDROOM** became an argument about books. She peeled the labels off and began again.
+Samira had put it beside the door with a box of books and the long dish that neither of them liked enough to keep. Most of Jasper's things had gone six weeks earlier. They had been together for two years, and Samira still sometimes reached across the bed before remembering why she could stretch out.
 
-**COOK.**
+“That is yours,” Jasper said, pointing at the dish.
 
-**SLEEP.**
+“You bought it.”
 
-**FIX LATER.**
+“For you.”
 
-**THINGS SAMIRA WILL CLAIM ARE MINE.**
+“You said we needed something for fish.”
 
-Samira changed the last label to **DISPUTED OBJECTS**. The new label looked official and made the box no easier to divide. She changed it back before Noor returned from the lift.
+“We did.”
 
-They had lived in the apartment for two years. The lease was in both names. The table belonged to Noor’s aunt, the mattress to Samira, the kitchen knives to whichever of them had bought them after the old knives disappeared during the move from Amsterdam. Recall could probably establish the purchase. Neither asked.
+Neither of them had cooked a whole fish. Samira took the dish out of the box and put it on the table.
 
-The basil plant on the windowsill belonged to no one. It had survived neglect, automated watering and a fungus Noor kept treating with advice from strangers. The leaves smelled stronger where one stem had broken against the glass.
+Jasper was unwinding the lamp cable. He had cut his hair. Samira had noticed immediately and then spent too long deciding whether to mention it.
 
-“Take it,” Samira said.
+“Does Tariq know about the lamp?” Jasper asked.
 
-“You hate basil.”
+“He has the large car.”
 
-“I hate this basil. That makes us family.”
+“That isn't what I asked.”
 
-Noor put it in **FIX LATER**, took it out again and left it beside the door.
+“I sent him a picture.”
 
-Their separation channel remained open on the wall.
+Jasper wound the cable again, more tightly this time.
 
-> **#household-transition**
->
-> **Deposit** — split equally after repair assessment  
-> **Utilities** — transfer complete  
-> **Shared health access** — unresolved  
-> **Mutual emergency authority** — Noor revokes; Samira requests limited continuity  
-> **Relationship archive** — eleven conflicting instructions
+The visit had opened their shared account. It was offering to put the lamp back in the room where it had stood, and to arrange another visit for the following week.
 
-The channel had appeared after both of them began making moving lists. It noticed that the lists referred to one household and asked whether they wanted coordination. Noor accepted while carrying plates. Samira accepted later, after the system found three tasks they had each assigned to the other.
+Jasper dismissed both suggestions.
 
-Utilities had already disappeared from the active list. The deposit remained amber. Every few minutes another object acquired a likely owner and moved to the edge of the wall.
+“Can we finish this before he gets here?”
 
-Noor lifted the box of books and put it down again.
+Samira moved the dish to make room beside her. Jasper sat at the other end of the table.
 
-“Your brother is late.”
+They had already stopped sharing their locations. The calendars had separated without difficulty. The account still used their joint history to prepare them for each other: when to call, what to leave until morning, which unfinished conversation might explain a silence.
 
-“He is always late when there is lifting.”
+It had reminded Samira of something kind before Jasper arrived. She had been grateful. Now Jasper was looking at the same account with his coat still on.
 
-“Recall says he is nine minutes away.”
+“I want it to stop,” Jasper said.
 
-“Recall has never carried a box with Tariq.”
+“The suggestions?”
 
-The front door opened.
+“Yes. Those. And the messages when you add something.”
 
-“I heard that,” Tariq said.
+“I thought you turned those off.”
 
-“You were in the stairwell,” Noor said.
+“I turned the sound off. They still arrive.”
 
-“The household channel read it to me.”
+Samira opened the settings. She could stop sending updates without removing what either of them had kept.
 
-“You told it to?”
+“I can do that.”
 
-“No. It decided the message concerned my arrival.”
+“Please.”
 
-He was thirty-one, broad through the shoulders from work that involved more
-crawling beneath platforms than railway engineering brochures admitted. He wore a
-bright maintenance jacket despite being off duty. The cuffs had black grease in
-seams no washing system had removed.
+She did it.
 
-"Centraal again?" Noor asked.
+Jasper took off his coat and folded it across his knees. Samira looked away from the movement before she could make too much of it.
 
-"Call points," Tariq said. "The things that only fail when someone needs to tell
-you they failed."
+The account asked whether they wanted to stop using shared history to anticipate contact. Jasper confirmed. Samira opened the examples first.
 
-He looked around the half-empty room.
+The first was an argument from the previous June. Jasper had gone out after discovering that Samira had told Leila something he had asked her to keep private. The record gave the departure time, the return time and the messages between them.
 
-“Which boxes?”
+“Not that one,” Jasper said.
 
-“Sleep and cook,” Noor said.
+“I'm checking what it removes.”
 
-“What about disputed objects?”
-
-“Those remain under international observation.”
-
-Tariq took **SLEEP** and the basil plant.
-
-“That is not sleep,” Samira said.
-
-“It looked vulnerable.”
-
-The lift closed on him before either of them could explain the labels.
-
-Noor sat on the floor where the sofa had been. The room’s environmental system still avoided the sofa’s old outline. A bright rectangle remained around her knees.
-
-“Disable the shared model,” she said.
-
-Samira thought she meant until the van came.
-
-The separation channel opened a consent sequence.
-
-> Disable shared household model?  
-> This will remove anticipatory coordination based on jointly confirmed history.  
-> Individual source records remain subject to their owners’ settings.
-
-Samira did not confirm.
-
-Noor pulled a strip of tape from the roll. It split along one edge and stuck to her thumb.
-
-“You need it,” Samira said.
-
-“I use it.”
-
-“You need the medication history. The allergy corrections. The thing with your blood pressure after anaesthetic.”
-
-“My doctor has those.”
-
-“Your doctor had the dose wrong twice.”
-
-“And you corrected it. The correction is in my record.”
-
-“The reason we knew it was wrong is in ours.”
-
-Noor folded the damaged tape onto itself. “This is exactly why I want it off.”
-
-“Because it works?”
-
-“Because every reason to leave becomes another reason we cannot.”
-
-
-Noor opened the eleven instructions.
-
-They had both confirmed some version of each:
-
-- preserve enough context to prevent repeated harm;
-- allow old conflict to decay;
-- keep shared promises available;
-- do not use intimate records in future relationships;
-- retain emergency access;
-- revoke emergency access;
-- do not erase a history Samira might later need;
-- do not make Noor responsible for maintaining Samira’s continuity;
-- preserve corrections to jointly experienced events;
-- permit either person to withdraw a correction;
-- do not rewrite the other person by withdrawing it.
-
-The model proposed a partition.
-
-Shared facts would remain available to both. Private interpretations would detach. Jointly confirmed memories would become read-only. Future systems could retrieve them but not use them for anticipatory action without renewed consent.
-
-Noor opened the first example.
-
-> 17 June 2038: Noor left the apartment after argument concerning Samira’s disclosure of private context to Leila.  
-> Shared facts: departure at 22:14; return at 01:03; messages exchanged; door access used.  
-> Samira interpretation: Noor abandoned conversation.  
-> Noor interpretation: Samira continued conversation through the model after Noor withdrew.
-
-The refrigerator started. The sound was louder without the sofa.
-
-“Which part do you want to decay?” Samira asked.
-
-“The part where this appears every time either of us feels frightened.”
-
-“It appears because we both marked it relevant.”
-
-“Then we were wrong.”
-
-“Together?”
-
-“Yes.”
-
-“Do we have to be together to correct it?”
-
-Noor looked at her. The tape remained around her thumb.
-
-The system offered no answer.
-
-Samira remembered the argument as a chain of confirmed points. Noor had withdrawn from the room. Samira had continued adding context because she knew the sequence would not remain available to her long enough to resume it. Noor experienced the additions as pursuit. Samira experienced the deletion request as the removal of the only route back.
-
-The record contained messages, door use and two interpretations.
-
-It did not contain the refrigerator humming after Noor left, Samira standing in the hall with one outdoor shoe and one slipper, or the certainty that something had ended while its location remained unavailable.
-
-“Keep the source,” Samira said. “Remove it from anticipation.”
-
-“That is what the system proposed.”
+“It isn't removing it.”
 
 “I know.”
 
-“You objected when it said it.”
+Samira enlarged the explanation. The source would remain. It would no longer be brought forward unless she asked for it.
 
-“I object to machines being right before I am.”
+“If I have to know what to ask for—”
 
-Noor laughed. The tape came free from her thumb and caught in the carpet.
+“You don't have to explain that again.”
 
-They worked through the instructions.
+Samira stopped.
 
-Emergency authority reduced to explicit requests. Medical corrections remained. Personal interpretations detached from the other person’s health record. Shared events stopped arriving unless one of them deliberately retrieved them.
+Jasper rubbed the place where the cable had left a red line across his palm.
 
-Each confirmation made a small sound. Halfway through, Noor turned the sound off.
+“Sorry,” he said. “I know why you need it. I can't keep answering.”
 
-When they reached future partners, Noor said, “Delete the restriction.”
+“I wasn't asking you to answer.”
 
-“You wanted neither of us to use intimate records in future relationships.”
+“You added three things after I went to bed.”
 
-“I do not want our rules living in relationships we have not had.”
+“So I could sleep.”
 
-“That seems wise.”
+The refrigerator started. Jasper looked toward it as though someone else had come into the room.
 
-“It seemed wise before.”
+Samira could remember the argument in the order she had recorded it. Jasper had left. Samira had continued adding context because she knew she would lose the sequence before they could resume it. Later, when Jasper asked her to stop, she had explained why she could not yet stop. That explanation was there too.
 
-They removed it.
+She closed the example.
 
-The room did not look different.
+“I don't want to wake up and find I only know that you were angry.”
 
-A message from Tariq arrived and waited without leaning toward either of them.
+Jasper's hand stopped moving against his coat.
 
-> Lift occupied. Taking stairs. Basil may not survive.
+“I wasn't always.”
 
-They both opened the reply.
+“I know.”
 
-For a moment, the channel held both of them.
+Samira wanted to show him the thing the account had brought back before he arrived. She could still call it up. Instead she confirmed the change.
 
-Then Noor let it go.
+The account offered to apply the same setting to all their shared records. Jasper reached for it, then waited.
 
-Samira answered:
+They went through the remaining choices. Samira kept her copies. Jasper left some of his available and restricted others. Twice they had to reopen a setting because neither understood whether it changed the record or only how it could be used.
 
-> It has endured worse care.
+Halfway through, the door opened.
 
+Tariq had the box against his hip before he noticed them sitting at the table. He was thirty-one, broad through the shoulders from work that involved more crawling beneath platforms than railway engineering brochures admitted. His maintenance jacket had black grease in seams no washing system had removed.
 
-Tariq returned for **COOK**. He looked between them.
+“Centraal again?” Samira asked.
 
-“Are we done?”
+“Call points. The things that only fail when someone needs to tell you they failed.”
 
-“No,” Noor said.
+He looked at Jasper.
 
-“Yes,” Samira said.
+“This and the lamp?”
 
-He put the box down.
+“Yes.”
 
-“With the moving.”
+“Right.” He lifted the box. The bottom bowed.
 
-“Also no,” Noor said.
+“From underneath,” Samira said.
 
-“Then I will take this and remain outside the constitutional crisis.”
+“I was going to.”
 
-He lifted the box again.
+“You weren't.”
 
-The shared account displayed one final question.
+He put it down and tried again. Jasper reached for the lamp, but Tariq said he would come back for it. Jasper sat down with the cable still in his hand.
 
-> Preserve household channel history?
+The account had reached an old agreement about future partners. Neither of them was to use their intimate records to prepare another relationship.
 
-Noor selected **yes**.
+“Leave that,” Samira said.
 
-Samira did not.
+Jasper read it.
 
-The system required both confirmations because they had created the channel together.
+“I don't want this turning up when I meet someone.”
+
+Samira had not meant to imagine anyone. She moved the dish a little farther away.
+
+They removed the instruction. Their private records were still private. The account no longer had anything to say about whom they might share them with.
+
+Jasper pulled at the cable. It had caught around the chair leg.
+
+Samira bent to free it and struck her shoulder against the table. The dish rattled. She stayed bent for a moment, swearing quietly.
+
+“Are you all right?”
+
+“Yes.”
+
+“Come out first.”
+
+She came out with the plug in her hand. Jasper was holding the table steady, although there was no reason to.
+
+The final question asked whether to preserve the shared channel itself.
+
+Samira waited for Jasper to delete it.
+
+Jasper selected yes.
 
 “What do you want it for?” Samira asked.
 
-“I do not know.”
+“I don't know yet.”
 
-“That is usually my answer.”
+Samira confirmed too.
 
-“I learned from an expert.”
+Tariq came back and stood in the doorway. Jasper put on his coat. The account closed before he reached the lamp.
 
-Noor went to the green notebook on the kitchen counter. She opened it to a page Samira had never seen and tore it out.
+“It comes apart,” Samira told Tariq.
 
-Samira watched the uneven strip remain at the binding.
+He looked at the joint, then at the lift door.
 
-“What was on it?”
+“It fits.”
 
-“Something I wanted to keep when I wrote it.”
+Jasper picked up the dish.
 
-“And now?”
+“I'll take it.”
 
-“Now I want to remember that I removed it.”
+“You don't have to.”
 
-She put the torn page in her coat pocket.
+“I know. Where is the paper?”
 
-Samira confirmed preservation of the household channel.
+Samira found some in the box beneath the sink. They wrapped the dish while Tariq waited in the lift, holding the lamp at an angle neither of them thought would work.
 
-The model closed.
-
-The following morning, Noor sent a message.
-
-> I left the blue folder.
-
-Two blue folders stood beside **SLEEP**. A third lay open in the kitchen.
-
-Samira waited for the rest of the sentence.
-
-Nothing arrived.
-
-> Which one?
-
-Noor called instead.
-
-Samira answered.
 
 
 # The city remembers — Nijmegen, February 2043

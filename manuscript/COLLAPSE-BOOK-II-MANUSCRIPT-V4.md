@@ -8300,8 +8300,8 @@ Mila said, "I don't want to be careful all the time."
 
 "I know."
 
-Mila looked at Noor. "Can you say something that sounds less like it belongs on a
-wall?"
+Mila looked at Noor. "Aunt Noor, can you say something that sounds less like it
+belongs on a wall?"
 
 Noor considered.
 
@@ -17625,8 +17625,6 @@ The civic custodian near the door looked at Samira, then at the table, then at
 the floor.
 
 Noor said, not loudly, "Is that all?"
-
-Samira did not know if she was asking as former lover, guard, or witness.
 
 "No," Samira said.
 

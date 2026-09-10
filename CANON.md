@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-09-08
+Last updated: 2026-09-09
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -76,7 +76,10 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** Recall is the major humane technological achievement of Pieter's middle life and must be shown being developed, negotiated and lived before its systemic implications dominate the story.
 - **PROVISIONAL CURRENT:** The music/context device is an earlier personal seed, not a predestined Recall prototype.
 - **PROVISIONAL CURRENT:** Renske, Leila, Samira, Noor and Tariq are high-value existing characters through whom Recall can acquire specific human meaning and limits.
-- **PROVISIONAL CURRENT:** Samira and Noor are romantic partners / former partners / chosen family, not sisters. Samira is Tariq's sister. Noor may be household-adjacent family by care, history and permission, but not by sibling relation unless a later draft explicitly changes this canon.
+- **AUTHOR DECISION — 2026-09-09 / IMPLEMENTED:** Noor is Samira's close friend and continuing chosen family, and Mila's honorary aunt; she is neither Samira's sister nor her romantic/former partner. Samira is Tariq's sister. This explicitly supersedes the former romantic Noor canon; see `DECISIONS.md` for provenance and trade-offs.
+- **AUTHOR-AUTHORIZED REVISION — 2026-09-09 / IMPLEMENTED:** A separate male partner, named **Jasper** in the revised prose, takes Noor's place in “The shared account.” This implements the unnamed-partner alternative after the author reconsidered Iris; Iris remains outside the romance. Jasper and Samira were together for two years and separated six weeks before the 2039 encounter. No courtship chapters were added. The subsequent author decision makes him male; the prior Janne version remains a comparison. Jasper's age and occupation remain open.
+- **AUTHOR DECISION — 2026-09-09:** Keep Mila's passing mention in Book I's “The record,” with no developed introduction or added Mila scenes in Book I. Her introduction belongs to Book II. Do not invent parentage or alter ages to fill off-page history. See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the cross-book work plan.
+- **AUTHOR DECISION — 2026-09-09:** Mila is the child of an earlier relationship of Samira's, preceding the relationship with Jasper. That relationship stays off page; no additional Book I family-history scene is required. The earlier partner's identity and Mila's exact birth date remain unspecified.
 - **PROVISIONAL CURRENT:** Recall must save or materially improve named people's lives. Its benefits cannot remain abstract.
 - **PROVISIONAL CURRENT:** Later JANUS counterfactuals in which Recall never exists remain strong because they force Pieter to confront the loss of those concrete goods without eliminating convergence.
 

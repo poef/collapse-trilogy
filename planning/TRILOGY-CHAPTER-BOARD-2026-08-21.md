@@ -2,6 +2,14 @@
 
 **Status: CURRENT PROVISIONAL CROSS-BOOK TEST - NOT CANON**
 
+**Relationship supersession — 9 September 2026:** Noor is Samira's close friend
+and Mila's honorary aunt, not a romantic/former partner or sister. The separation
+now belongs to **Jasper**, implementing the separate-partner alternative after the
+author reconsidered Iris. No courtship chapters or added Mila scenes in Book I
+are required. Older relationship claims below remain provenance. See
+`SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the implemented scene plan
+and verified Book I V7 / Book II V4 EPUBs. Book III needed no prose changes.
+
 **Business revision supersession — 8 September 2026:** The author-approved V7
 business revision supersedes the individual business chapter containers and
 repeated case-study functions below where they conflict. See

@@ -10,6 +10,190 @@ The collaborator should act as a critical literary collaborator, not a reflexive
 helpful assistant. Challenge ideas when they weaken the novels, preserve residue,
 and do not turn every scene into optimized thematic machinery.
 
+## Approved early Recall sequence — integrated, 10 September 2026
+
+The author approved all three revisions, including the restored household
+automation distinction. Book I V7 and its rebuilt, verified EPUB contain
+“No confirmation, no memory” (1,474 words), “The red mug” (1,370 words) and
+“What survives translation” (1,288 words) verbatim from the REVISED standalones.
+The 4,132-word approved sequence, original and earlier trial remain in
+`manuscript/book-1-provisional-chapters/`. See
+`planning/BOOK-I-EARLY-RECALL-SEQUENCE-REVIEW-2026-09-10.md` for provenance.
+
+Preserve selective development: one difficult session, signs of recurring visits,
+staged home use, the promise to Noor, public work and friendship. Household
+automation precedes Recall; the restored sentence makes this explicit without
+changing the dates. No trial remains pending. Resume sequential review with
+**“The cheese is not neutral — Amsterdam, 2037.”** The wider structural reading
+did not complete the later chapters' prose reviews. Earlier pending and resume
+statements below are superseded.
+
+## Provisional early Recall sequence — awaiting approval, 10 September 2026
+
+The author requested a joint rewrite of “No confirmation, no memory” (2033),
+“The red mug” (2034) and “What survives translation” (2036), with important
+development shown and other visits apparent without a complete process chronicle.
+The 4,132-word trial and 4,693-word original are available together as
+`manuscript/book-1-provisional-chapters/COLLAPSE-EARLY-RECALL-SEQUENCE-{BEFORE,REVISED}-2026-09-10.md`.
+Individual chapter comparisons are in the same directory. See
+`planning/BOOK-I-EARLY-RECALL-SEQUENCE-REVIEW-2026-09-10.md` for scope and trade-offs.
+
+The trial adds one difficult session in which Pieter's batching of confirmations
+makes Samira's experience worse, establishes continued work and staged home use,
+and reduces the municipal chapter's explanatory and philosophical exchanges.
+The promise to Noor, municipal benefit, notebook and friendship remain.
+The author subsequently approved restoring “None of this required the memory
+prototype” in “The red mug” to distinguish existing household automation from
+Recall. The chapter is now 1,370 words; prior trials are preserved as
+BEFORE-AUTOMATION-CLARIFICATION comparisons. No technology dates changed.
+Book I V7 and its EPUB are unchanged. Await the author's judgment on the sequence;
+do not integrate individual trials automatically. Later chapters were read for
+structure and dependencies, not revised. Earlier no-pending-trial and resume
+statements below are superseded.
+
+## Approved “The option” — integrated, 10 September 2026
+
+The author approved the 1,354-word revision following the critic's review.
+Book I V7 and its rebuilt, verified EPUB contain the REVISED standalone verbatim.
+The original and approved revision remain in `manuscript/book-1-provisional-chapters/`
+as `COLLAPSE-OPTION-{BEFORE,REVISED}-2026-09-10.md`. See
+`planning/BOOK-I-OPTION-REVIEW-2026-09-10.md` for provenance and trade-offs.
+The appointment concerns existing memory aids; the new memory device remains
+experimental. Preserve the accurate kitchen callback, Pieter's broken promise
+and Renske's final speech. No trial remains pending. Resume sequential review at
+**“No confirmation, no memory — 2033.”** Earlier pending and resume statements
+below are superseded.
+
+## Provisional “The option” — awaiting approval, 10 September 2026
+
+The author requested a trial after review. The 1,354-word revision and exact
+1,559-word original are standalone files in `manuscript/book-1-provisional-chapters/`
+as `COLLAPSE-OPTION-{BEFORE,REVISED}-2026-09-10.md`. Book I V7 and its EPUB
+remain unchanged. See `planning/BOOK-I-OPTION-REVIEW-2026-09-10.md` for scope,
+trade-offs and the provisional booking arrangement.
+The trial repairs the callback to Renske's chosen disclosure, distinguishes an
+existing memory-aid assessment from experimental memory work, and reduces repeated
+interpretation while retaining Pieter's promise, workaround and Renske's final
+speech. Await the author's judgment before integration. The next chapter after
+approval is “No confirmation, no memory — 2033.” Earlier no-pending-trial and
+resume statements below are superseded.
+
+## Approved “Proof” — integrated, 10 September 2026
+
+The author approved the 1,446-word revision with the restored sensory sentence
+at the proposal's decisive moment. Book I V7 and its rebuilt, verified EPUB
+contain the REVISED standalone verbatim. The original, earlier trial and approved
+version remain in `manuscript/book-1-provisional-chapters/`; see
+`planning/BOOK-I-PROOF-REVIEW-2026-09-10.md` for files and trade-offs.
+The chapter distinguishes setup time from learning personal feedback and replaces
+the delayed commercial launch with the proposed public-interest pilot.
+No trial remains pending. Resume sequential review at **“The option — 2033.”**
+Check its callbacks against the revised Renske encounters and its proposed
+memory-support work. Earlier pending-trial and resume statements are superseded.
+
+## Approved “Other people’s Pieter” — integrated, 10 September 2026
+
+The author approved the 1,025-word revision. Book I V7 and its rebuilt, verified
+EPUB contain the REVISED standalone verbatim. The original and approved version
+remain in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-OTHER-PEOPLES-PIETER-{BEFORE,REVISED}-2026-09-10.md`.
+See `planning/BOOK-I-OTHER-PEOPLES-PIETER-REVIEW-2026-09-10.md` for provenance,
+trade-offs and the link into the hearing. No trial remains pending.
+Resume sequential review with **“Proof — 2033.”** Earlier pending-trial and
+resume statements below are superseded.
+
+## Approved “Arriving in time” — integrated, 10 September 2026
+
+The author approved the 1,177-word revision, including the location repair.
+Book I V7 and its rebuilt, verified EPUB contain the REVISED standalone verbatim.
+The chapter stays in Renske's viewpoint; she chooses to disclose the market
+incident, and the flat faces a street rather than the market. They pass the market
+on their walk towards the tram stop. Original, pre-location-repair trial and
+approved REVISED standalones remain in `manuscript/book-1-provisional-chapters/`.
+See `planning/BOOK-I-ARRIVING-IN-TIME-REVIEW-2026-09-10.md` for provenance.
+No trial remains pending. Resume sequential review at
+**“Other people’s Pieter — 2032.”** Earlier pending-trial and resume statements
+below are superseded.
+
+## Approved “Renske’s Tuesday” — integrated, 10 September 2026
+
+The author approved the 994-word revision, including the clarified first
+introduction of the laundry vote. Book I V7 and its rebuilt, verified EPUB now
+contain the REVISED standalone verbatim. Original and approved versions remain
+in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-RENSKES-TUESDAY-{BEFORE,REVISED}-2026-09-10.md`; the trial before the
+laundry clarification is also preserved. See
+`planning/BOOK-I-RENSKES-TUESDAY-REVIEW-2026-09-10.md` for provenance.
+No trial remains pending. Resume sequential review at **“Arriving in time — 2031.”**
+Check its viewpoint handling and market inference; the mother's study exclusion
+is now explicit in the invitation. Earlier pending-trial and resume statements
+below are superseded.
+
+## Approved laboratory-visit bridge — integrated, 9 September 2026
+
+The author approved the added paragraph with “the neural-interface company”
+clarifying which stake is offered. The 1,793-word chapter is integrated verbatim
+into Book I V7 and its rebuilt, verified EPUB. The addition is 64 words.
+BEFORE, REVISED trial and APPROVED standalones are preserved in
+`manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-SIGNALS-NOBODY-CAN-USE-{BEFORE,REVISED,APPROVED}-VISIT-BRIDGE-2026-09-09.md`.
+See `planning/BOOK-I-LABORATORY-VISIT-BRIDGE-2026-09-09.md` for provenance.
+Burgos, the eight-year gap and the institute removal remain intact.
+No trial remains pending. Resume sequential review at **“Renske’s Tuesday — 2031.”**
+Earlier pending-trial and resume statements below are superseded.
+
+## Approved “Winter calibrations” — integrated, 9 September 2026
+
+The author approved the 977-word revision. Book I V7 and its rebuilt, verified
+EPUB now contain it verbatim. The original (965 words) and approved REVISED
+standalones remain in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-WINTER-CALIBRATIONS-{BEFORE,REVISED}-2026-09-09.md`.
+See `planning/BOOK-I-WINTER-CALIBRATIONS-REVIEW-2026-09-09.md` for the review
+and trade-offs. Resume sequential review with **“Renske’s Tuesday — 2031.”**
+No trial remains pending. Earlier resume positions below are superseded.
+
+## Approved “Bad music” — integrated, 9 September 2026
+
+The author approved the 746-word revision. Book I V7 and its rebuilt, verified
+EPUB now contain it verbatim. The BEFORE (1,069 words) and approved REVISED
+standalones remain in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-BAD-MUSIC-{BEFORE,REVISED}-2026-09-09.md`.
+See `planning/BOOK-I-BAD-MUSIC-REVIEW-2026-09-09.md` for scope and trade-offs.
+Resume sequential review with **“Winter calibrations — 2026–2031.”** No trial
+remains pending. Earlier resume positions below are superseded.
+
+## Current resume point — 9 September 2026
+
+“The wrong product — 2026” has its author-approved 890-word revision integrated
+verbatim into Book I V7 and its rebuilt, verified EPUB. The original and approved
+REVISED standalone remain in `manuscript/book-1-provisional-chapters/` as
+`COLLAPSE-WRONG-PRODUCT-{BEFORE,REVISED}-2026-09-09.md`.
+See `planning/BOOK-I-WRONG-PRODUCT-REVIEW-2026-09-09.md` for the review and critic's
+signal-versus-sound question. Resume with **“Bad music — 2026.”** Its experiments
+should leave room to distinguish live feedback's usefulness from familiarity or
+having something to listen for. This is a review question, not an instruction to
+insert an explanation. No trial remains pending. Earlier resume positions below
+are preserved history and superseded by this one.
+
+## Relationship repair completed — 9 September 2026
+
+The author authorized integrating Noor as Samira's close friend and Mila's
+honorary aunt, with a separate partner for the separation. That partner is named
+**Jasper**; Iris was considered and then retained in her existing role. No added
+courtship chapters or Mila scenes. The passing daughter mention in “The record”
+remains. The author subsequently chose a male partner and established Mila as the child
+of an earlier, off-page relationship. Jasper's wider biography remains unspecified;
+the prior Janne version is preserved for comparison.
+
+Book I V7 now contains the revised separation, friendly game ending and 2032
+mug-date repair. Book II V4 contains one “Aunt Noor” address and removes the
+former-lover classification from the witnessing. Both EPUBs were rebuilt and
+verified against their full manuscripts. Book III needed no changes.
+See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for provenance,
+comparison chapters, remaining private chronology questions and verification.
+No relationship trial remains pending. Resume **“The wrong product — 2026”**;
+its session-timing issue belongs to the continuing individual chapter review.
+
 ## Resume point — 9 September 2026
 
 The sequential Book I prose review has completed “The room above the exchange —
@@ -37,8 +221,8 @@ Current EPUB reading copies:
 
 - `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.epub` is the current Book I reading
   copy, rebuilt alongside approved V7 changes.
-- `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V3.epub` is the older Book II reading
-  copy; regenerate from V4 before relying on it.
+- `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V4.epub` is the current Book II reading
+  copy, rebuilt and verified against V4 after the 9 September relationship repair.
 
 Book I V7 continues the no-Elias canon route. It removes the hidden-side /
 Elias-world chapters from active Book I:

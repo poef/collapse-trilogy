@@ -121,7 +121,7 @@ Strong inherited candidates that must still re-earn inclusion:
 
 - later right-to-opacity work and resistance to synthetic authoritative autobiography;
 - a career identifying people excluded by universal civic systems;
-- Noor as romantic partner, former partner and continuing chosen family;
+- Noor as close friend and continuing chosen family (9 September author decision, superseding the earlier romantic history);
 - the green notebook and related opacity material.
 
 **Not current requirements:** Leila being Samira's mother, a 2013 birth year, the exact old medical specification, or the old clean “trusted person aligns with Janus” function.
@@ -135,13 +135,42 @@ Samira must want, protect, repair, enjoy and refuse things that are not arranged
 Current diagnostic biography:
 
 - works in Leila's assistive programme before Pieter's acquisition and notices the embodied conditions the software misses;
-- later becomes Samira's close friend and partner, then former partner and continuing chosen family;
+- becomes Samira's close friend and continuing chosen family, and Mila's honorary aunt;
 - is not Samira's sister; sister-language around this household should refer to Samira and Tariq unless a later draft deliberately changes the relationship canon;
 - gives Samira the green paper notebook with removed pages;
-- wants some shared history to decay without making herself responsible for maintaining Samira's continuity;
+- has her own private history and boundaries; the old romantic separation and its shared-model conflict no longer belong to her;
 - remains technically and emotionally involved without becoming the designated conscience of the system.
 
-Her age, family, work trajectory, and exact relationship chronology require review against Movement IV.
+**9 September supersession / implemented:** Noor is neither Samira's sister nor
+her romantic/former partner. This reverses the earlier romantic biography; the
+friendship, reciprocal medical-appointment care, notebook and later family
+presence remain. Her age, family and work chronology remain open where prose
+has not established them. Do not transfer her biography wholesale to another
+partner. See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md`.
+
+## Samira's separating partner — **Jasper** [IMPLEMENTED IN BOOK I V7]
+
+The author accepted a separate partner after reconsidering Iris, then authorized
+integration. Jasper is the name chosen for that role in the revised prose. He is
+a man; he and Samira were together for two years and have been apart for six
+weeks at the 2039 encounter. His first and only substantial appearance is the
+separation, a return for a lamp, books and the shared account. His practical
+impatience and remaining attachment do not turn him into another researcher or
+Noor under a different name.
+
+No courtship chapters or wider recurring role were added. His age, occupation
+and precise living arrangements remain unspecified. The
+author subsequently chose a male partner and established Mila as the child of an
+earlier, off-page relationship. That supersedes the earlier open parentage question;
+the identity of the earlier partner remains unspecified. The female Janne version
+is preserved for comparison. Iris retains her work and game appearances without
+a romantic role. See
+`planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the implementation
+and preserved provisional choices.
+
+**Mila boundary — author decision:** Her passing mention in Book I's “The record”
+stays. Her developed introduction belongs to Book II; do not add daughter scenes
+to Book I to explain the partner. Exact birth date remains unresolved.
 
 ## Samira's older brother — **Tariq Ochoa** [PROVISIONAL]
 
