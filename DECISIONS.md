@@ -1,5 +1,302 @@
 # Decisions
 
+### 2026-09-11 — Approve and integrate Enkhuizen into Book I V7
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author authorizes adding the quiet chapter
+and delegates final placement. Retain the previously chosen 2038 slot after “The
+cheese is not neutral,” before “The shared account,” in Movement V. The current
+1,681-word TRIAL is integrated verbatim except for its level-two chapter heading,
+including the school-outing cue and Samira's brief enjoyment of quiet. No museum
+extension is required. This supersedes the chapter's standalone-only status.
+
+Book I V7 and `books/Collapse - Emergence.epub` now contain 47 narrative chapters.
+The full preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-ENKHUIZEN-2026-09-11.md`.
+All earlier chapter prose, the approved ending, cover and stylesheet remain;
+EPUB text/navigation/XML/links and metadata checked. Other books are unchanged.
+No commit requested or made. The chapter plan retains prior trials and their
+provenance; broader rollout proposals do not become canon through this integration.
+
+### 2026-09-11 — Keep Enkhuizen as a complete quiet chapter; no museum extension
+
+**AUTHOR DECISION / LIMITED STANDALONE REVISION.** The author judges the chapter
+to work and explicitly declines extension. This supersedes the plan's partial-scene
+status and the proposed obligation to draft the museum task or school preparation.
+Keep the quiet station/ferry form and 2038 placement. Readers may assign meanings;
+residue has no obligation to acquire meaning or serve later events.
+
+The author supports Samira enjoying a little quiet and allows a brief educational
+outing cue. TRIAL now names the school visit and supervision in the invitation
+paragraph and adds her stretching into the sun with eyes briefly closed, smiling.
+The preceding version is preserved as
+`manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-BEFORE-QUIET-2026-09-11.md`.
+The authorised shape is a complete short chapter; the small new wording remains
+available for literary judgment. Other critic suggestions are not automatic revision
+requirements. No active-book integration, EPUB change or commit made.
+
+### 2026-09-11 — Use smart glasses in the Enkhuizen scene trial
+
+**AUTHOR CLARIFICATION / AUTHORIZED PROVISIONAL REVISION.** The author stops an
+ambiguous visual-interface proposal: direct mental visual stimulation is not
+established for 2038. They choose to try smart glasses rather than a shared screen.
+TRIAL now shows deliberate sharing and a model viewed and manipulated through the
+adults' glasses. Spatial alignment and gestures are provisional implementations;
+this introduces neither neural vision nor a publicly visible physical hologram.
+
+The original phone-based scene is preserved verbatim as
+`manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-FRIENDSHIP-BEFORE-GLASSES-2026-09-11.md`.
+The matching TRIAL remains the current standalone reading target. The proposed
+broader decline of separate phones is not a universal rollout decision, and portable
+screens remain available. No active manuscript integration, EPUB change or commit.
+
+### 2026-09-11 — Try friendship through shared unfinished ideas; delegate pupil cast
+
+**AUTHOR-AUTHORIZED PROSE EXPERIMENT / ASSISTANT CAST INVENTION.** The author offers
+personal source material: work as a preferred social circle, appreciation of useful
+contribution, attraction to independent people with purposes, and friendship as
+permission to discuss ideas before they are formed. Discussion helps those ideas
+gain precision; a demand for premature defence can stop the conversation. This
+refines the assistant's assumption that friendship must be established apart from
+work. It does not reverse Pieter's earlier company/friendship failure or erase
+status differences.
+
+The author asks to try that direction and delegates the group's size and identities.
+A standalone station/ferry scene uses four children: Fien (13), Younes (12), Tess
+(12), Bram (13). The cast, courtyard-canopy project, invitation and Tuesday routine
+are trial inventions. Samira contributes and retains her own purpose. Nothing in
+the scene is approved canon merely because the author delegated invention.
+
+Trial: `manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-FRIENDSHIP-TRIAL-2026-09-11.md`.
+Provenance and limits: final section of
+`planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md`.
+The trial covers only part of the planned chapter. Existing manuscripts and EPUBs
+remain unchanged; no integration or commit is authorized by this experiment.
+
+### 2026-09-11 — Use the author's AI tutor pilot as classroom background
+
+**AUTHOR-AUTHORIZED SOURCE USE.** The author provided their Dutch SLO-linked,
+Solid-based primary-arithmetic pilot proposal and invited its use for the Recall
+outing. Preserve its teacher-directed learning goals, configurable assistance,
+private practice, pupil-visible limited reports and human escalation as source
+principles. Their fictional application, especially the boundary between help and
+doing the journey-planning task for the pupils, remains to be developed.
+
+The original is preserved verbatim in
+`planning/source-material/AI-TUTOR-PILOT-PROPOSAL-AUKE-RECEIVED-2026-09-11.md`;
+that date is receipt only. The author reports no government response. Do not infer
+rejection, completed pupil testing, proven learning outcomes or new Pieter/Muze
+biography. Its group 4–5 arithmetic scope does not change the outing's proposed
+age band. Teacher authority over a tutoring task does not imply control over all
+of a child's personal Recall. See the source/application section of
+`planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md`. No prose integration.
+
+### 2026-09-11 — Plan the 2038 Recall outing to Enkhuizen
+
+**AUTHOR-SELECTED WORKING PLACEMENT / REQUESTED PLAN; NO PROSE INTEGRATION.**
+Try the earlier option: 2038, between “The cheese is not neutral” and “The shared
+account.” The author explicitly defers continuity repairs. This supersedes the
+assistant's preferred 2041 placement. The older provisional rollout guide's emphasis
+on specialist interfaces through 2043 must not block this trial; the author points
+out the need for adoption history before common use in 2048. Exact revised rollout
+bands remain unapproved. An advanced pilot sponsored by Pieter and Leila's company
+is the author's possible explanation, explicitly not a required fact.
+
+**AUTHOR'S OUTING DIRECTION:** children plan their journey together, initially
+without adult help; each group has an adult supervisor trying to be “as unhelpful
+as possible.” The Zuiderzeemuseum in Enkhuizen is the agreed working destination.
+Avoid flood and evacuation emphasis. The ferry is enjoyable, and ordinary Dutch
+water geography need not foreshadow Amsterdam. This corrects the assistant's
+overstatement of the thematic risk posed by water's mere presence.
+
+**AUTHOR'S DEVELOPMENTAL DIRECTION:** external AI devices for younger children,
+then fitted Recall and instruction in inward use. Growth, fit and changing brains
+are proposed practical reasons, not established medical rules. The assistant's
+twelve-to-thirteen age group leaves a fitting/calibration debt; no universal age
+threshold is chosen. Pieter's viewpoint, sharing Samira's group, her professional
+teaching role and a timber-frame activity remain proposals.
+
+See `planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md`. It preserves the
+attachment and lived-Recall aims, the approved ending's boundaries, Mila's Book II
+introduction, museum sources and remaining invention. No manuscript or EPUB changes.
+
+### 2026-09-11 — Preserve the firsthand work transition and optimistic direction
+
+**AUTHOR CLARIFICATION / BACKGROUND.** The author describes Spiral Developer as an
+already operating AI-first methodology: they direct priorities/process and check
+quality while AI develops, tests and maintains causal provenance for features and
+code. Colleagues already work on otherwise unfamiliar systems. Their roughly
+tenfold personal productivity gain is explicitly an estimate; direct client use
+with light supervision is an anticipated next step. This corrects the assistant's
+treatment of the whole transition as conjecture. It does not create Pieter
+biography or a universal labour-market forecast.
+
+The author chooses a future with real improvements, adaptation and more opportunity
+to help in social settings, while retaining unevenness and suffering. The classroom
+can be a genuine achievement without a sinister reversal. Details and provenance
+are appended to `planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md`; earlier
+discussion and unresolved economic arrangements remain visible.
+
+### 2026-09-11 — Dutch classroom background and optimistic work transition
+
+**AUTHOR DIRECTION / BACKGROUND; IMPLEMENTATION OPEN.** Individual AI tutoring
+and reduced administration can give teachers more time for social development.
+The author explicitly defines this as cooperation, understanding and valuing
+others, and readiness to act without adult supervision—not merely emotion.
+Use Dutch practices of gradually trusted childhood independence as the local
+background of the proposed classroom chapter. National well-being rankings do
+not prove a single causal explanation. Specific teaching activities and roles
+remain open.
+
+The author extends the optimistic world direction: as AI changes work and reduces
+work pressure, more people can have time and willingness to contribute to care,
+education and other settings needing human presence. Their expectation that their
+own software-development job will disappear is personal context, not a verified
+universal forecast or new Pieter biography. Not everyone can pivot. The policies
+that make freed time affordable, training/paid roles and voluntary participation
+remain unselected; do not infer universal altruism or compulsory usefulness.
+
+The classroom/world notebook records these directions, research qualifications and
+assistant implementation possibilities in its appended “Classroom background:
+Dutch independence, tutoring and time for people” section:
+`planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md`.
+No manuscript revision, new draft version or commit is made.
+
+### 2026-09-11 — Recall as artificial cognition; ordinary life and teaching candidate
+
+**AUTHOR CLARIFICATION / REQUESTED RECORD; BOOK I REOPENING UNDER DISCUSSION.**
+Recall's ultimate direction is an artificial layer of mind through which people
+integrate AI abilities into their own thinking. A distinct voice heard inwardly
+is already part of the established portrayal; the author asks to retain that
+direction, not redesign the interface. This supersedes the assistant's narrower
+capture/retrieval framing and its treatment of the ultimate direction as undecided.
+Early deliberate capture and stage-specific prose remain binding.
+
+The author chooses comparison with life before internet/mobile phones as a way
+to imagine the ordinary day. Where facts are already shared, “Tell me what happened”
+asks how the other person felt, not for redundant chronology. Personal AI making
+multiple channels/groups intelligible is a proposed desirable world capability;
+Recall supplies inward access to such help. The hypothesis that abundant inward
+information may aggravate attention difficulties, including ADHD, and make focus
+an early educational skill remains a hypothesis, not a clinical conclusion.
+
+The author proposes a chapter where children learn AI/Recall and Samira may teach.
+This could reveal her independent life and the social consequences of Pieter's
+achievement. Teaching career, workshop form, activity, date, viewpoint and Pieter's
+attendance remain open. The assistant's performance exercise and occasional-workshop
+suggestion are candidates only. Preserve other contributors to Recall, Mila's
+Book II introduction, and children with interests beyond illustrating the technology.
+
+The recent exploration is appended to
+`planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md`, with sources and explicit
+corrections. The next request is to assess whether Book I should reopen. No new
+manuscript version, prose trial or change to the approved ending is authorized
+by this recording step.
+
+### 2026-09-11 — Explore lived AI and Recall before Book I expansion
+
+**AUTHOR-REQUESTED RECORD; WORLD-BUILDING DIRECTION, NOT PROSE AUTHORIZATION.**
+Human feedback on Book I V5 reports weak attachment to late-arriving Samira/Tariq
+and insufficient closure around Pieter. The author accepts exploring expansion
+to strengthen Pieter–Samira, inhabit Recall's benefits and earn closure for both
+while leaving Book II's mystery open. The proposed scenes and ending changes remain
+provisional. The author puts imagination of the lived world before drafting them.
+
+**Author correction:** ubiquitous AI, personal assistants, companionship,
+relationship analysis and agent negotiation belong to the surrounding society;
+they are not automatically Recall. What Recall uniquely adds to experience remains
+to be established. This refines the rollout guide and preserves the approved
+distinction between household automation and Recall in “The red mug.”
+
+**Author direction:** AI companionship and personal analysis are expected to
+persist; education and stronger protections for minors are plausible future
+conditions, with exact rules open. AI bureaucracy's inability to escalate unusual
+cases is a problem the fictional society addresses: meaningful human escalation
+is normal and often effective, across private as well as public institutions.
+Personal AI helping people challenge institutional AI is an agreed possibility.
+The assistant's earlier interpretation of escalation as inevitably inadequate is
+explicitly corrected. This gains ordinary institutional competence and gives up
+automatic bureaucratic menace; it does not eliminate errors or Book II's misuse.
+
+Book II's 09:00 “Name One” scene is the existing anchor for a challenge that changes
+what may proceed. Its broader remedy need not replicate its particular abuse in
+every setting. The widespread availability mechanism in Book II V5 remains intact;
+Samira is not a Meridian placement and the refusal remains a genuine victory.
+
+See `planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md` for distinctions,
+speculative examples, present-day sources, prior decisions and the proposed next
+exercise: the same afternoon with excellent ordinary AI, then with Recall.
+No manuscript or EPUB changes; the approved Book I ending is not superseded.
+
+### 2026-09-10 — Defer reworked Vacant But Covered for later consideration
+
+**AUTHOR REQUEST: RECORD ONLY; REVISIT LATER.** The author adds the intended
+empty-chair cover art as a reason to explore restoring the omitted V4 chapter.
+It needs reworking and connective tissue within V5, not insertion unchanged.
+This reopens consideration of the scene without reversing its omission from the
+current manuscript. Length, placement and connecting events remain unresolved;
+no prose or cover changes are authorized now. See the deferred-candidate section
+of `planning/BOOK-II-V5-REVISION-2026-09-10.md` for the rationale and craft risks.
+
+### 2026-09-10 — Authorize Book II V5 around the cleanup and living-sponsor thread
+
+**Status:** AUTHOR-AUTHORIZED NEW MANUSCRIPT VERSION; COMPLETE PROVISIONAL DRAFT.
+The direction is authorized. Its invented details and prose remain for the
+author's judgment, not automatic canon or structural approval.
+
+After a full Book II V4 diagnosis against the editorial notes and Book I V7, the
+author requested one integrated new version, retaining what works in V4. The
+author specifically keeps **The Wrong Engine** for Tariq and Samira's shared life
+and history; shortening or relocation may be tested, removal may not. V5 retains
+it verbatim and places it after Moth's opening investigation. V4 is preserved.
+
+The author clarified the conspiracy's motive: Meridian is a small, factional,
+intergenerational elite preserving the capacity to steer through an uncertain
+convergence identified by JANUS. Its analogy is inherited class influence and
+obligation, not a single criminal project awaiting completion. Some factions use
+dead organisations to hide influence. Amsterdam exposes one such route to more
+scrutiny than expected. The immediate operation is cleanup while the protagonists
+follow the trail: connections and cooperation can disappear even when preserved
+copies remain intact.
+
+The author reaffirmed the function of the 09:00 confrontation. It reveals the
+next layer: actual people already eligible for roles that can become powerful
+when a few decisions matter. The mechanism is broader than Meridian; Samira is
+counted through its ordinary operation, not a secretly prepared member. Meridian
+has cultivated some of the people eligible within it. Their refusal genuinely
+defers the annex; its failure was not arranged by the opposition.
+
+The author accepted a trial connection through Marc: a living adviser behind
+retained dead-company assurance also helped a Lille observer remain eligible.
+Investigating that relationship exposes active attempts to separate the histories
+and reaches the existing Korenmaat/Arnhem material. The author then authorized
+drafting a full V5 in that direction. Marc's exact employment, Hélène Caron's
+biography, the surviving documentary details and Keuning's specific actions are
+draft inventions, not earlier author decisions retroactively claimed as settled.
+
+During drafting the author added that people need not all be morally clean:
+some are bad or stupid. Preserve culpability and ordinary incompetence without
+giving every harmful act a noble explanation. Serious factional motives do not
+absolve particular people or make them uniformly capable.
+
+**Explicit refinement / supersession:** V5 foregrounds the active cleanup rather
+than requiring a separate planned future abuse to supply the thriller objective.
+This refines the earlier continued-influence and containment directions. It
+supersedes V4's successive archive-route structure and the provisional 29 August
+source-order-only exposure outcome. The ending now suspends reliance on a bounded
+assurance chain and removes remaining material from the reviewed body's sole
+custody. Gain: an investigation with an opponent and a practical result. Risk:
+too much concentration in one strand and compression of the slower institutional
+texture. It does not defeat the whole network or certify Pieter's preferred
+architecture.
+
+Samira's witnessing stays last, after JANUS. The new direction does not reopen
+Book I's cut scenes, restore the institute to Pieter's biography, restore a
+mandatory master placement list or make Dries supply a second clue. Book I V7
+and Book II V4 are unchanged. No commit was requested or made.
+
+See `planning/BOOK-II-V5-REVISION-2026-09-10.md` for the completed draft's
+inventions, comparison map, checks and remaining reading risks.
+
 **Status: CHRONOLOGICAL PROVENANCE LOG.** Later decisions supersede earlier entries even when older entries retain their original CANON/CURRENT labels. For current authority use `planning/STATUS.md`, `CANON.md`, the continuous-story reset and the character-pressure outline.
 
 ### 2026-09-10 — Cleaner Emergence cover and relocated EPUB

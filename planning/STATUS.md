@@ -1,6 +1,202 @@
 # Status
 
-Last updated: 2026-09-10
+Last updated: 2026-09-11
+
+## Enkhuizen integrated into Book I V7 — 11 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author authorized adding the chapter to the
+book. “Enkhuizen — 2038” now follows “The cheese is not neutral” and precedes “The
+shared account” in Movement V of `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`.
+The 1,681-word standalone is integrated verbatim apart from its heading level.
+The preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-ENKHUIZEN-2026-09-11.md`.
+
+The rebuilt `books/Collapse - Emergence.epub` has the new chapter and contents entry.
+Book I now has 47 narrative chapters across the same five movements (11/7/8/11/10).
+All pre-existing EPUB content bodies, cover, CSS and bibliographic metadata are
+preserved; XML, internal links, movement nesting and full reading text verified.
+Verification: `/tmp/collapse-enkhuizen-integration-2026-09-11/verification.json`.
+The approved ending, other books and comparison versions are unchanged. No commit.
+Earlier standalone-only/partial-scene statuses below are superseded. No further
+Enkhuizen extension or revision is pending under this request.
+
+## Enkhuizen retained as a complete short chapter — 11 September 2026
+
+The author finds the chapter works and explicitly chooses no extension into the
+museum. The current standalone TRIAL adds a brief school-visit/supervision cue and
+a moment of Samira enjoying the quiet. The preceding version is preserved as
+`manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-BEFORE-QUIET-2026-09-11.md`.
+Reading target remains the matching `COLLAPSE-ENKHUIZEN-FRIENDSHIP-TRIAL-2026-09-11.md`.
+
+This supersedes earlier partial-scene status and debts to draft classroom or museum
+material. The author protects residue and leaves interpretation to readers; no
+obligation to make the outing foreshadow Amsterdam or explain its significance.
+See the latest section of the chapter plan for review provenance and the light
+revision. This is a standalone complete chapter, not integrated into Book I V7.
+Other manuscripts and EPUBs remain unchanged; no commit made.
+
+## Enkhuizen trial revised to smart glasses — 11 September 2026
+
+The author chooses smart glasses for the shared-model revision and explicitly
+distinguishes this from direct mental visual stimulation, which is not established
+for 2038. The current reading target remains
+`manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-FRIENDSHIP-TRIAL-2026-09-11.md`.
+The first scene is preserved verbatim as
+`COLLAPSE-ENKHUIZEN-FRIENDSHIP-BEFORE-GLASSES-2026-09-11.md` in the same directory.
+The plan records deliberate sharing, glasses-based positioning and the unadopted
+broader phone timetable. This changes the provisional scene only. Book I V7, Book II
+V5 and EPUBs remain unchanged; no commit made. Next: author reads the revised trial.
+
+## Enkhuizen friendship prose trial — 11 September 2026
+
+The author asked to try the friendship direction and delegated the children's
+number and identities. A standalone partial scene is now in
+`manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-FRIENDSHIP-TRIAL-2026-09-11.md`.
+It follows four children, Samira and Pieter from Enkhuizen station onto the ferry.
+It tests friendship through an unfinished practical idea and a little lived Recall;
+school preparation and the museum activity are not yet drafted.
+
+Read the final source/trial section of
+`planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md` for the author's personal
+friendship account, invented cast and canopy project, provenance and reading risks.
+The new trial is for author judgment, not approved prose or an integrated chapter.
+Next is reading this scene. Book I V7, its approved ending, Book II V5 and existing
+EPUBs remain unchanged. No commit made.
+
+## Author's AI tutor proposal available for the outing — 11 September 2026
+
+The author supplied their Dutch SLO/Solid primary-arithmetic pilot proposal and
+authorized its use as background. The original is preserved verbatim in
+`planning/source-material/AI-TUTOR-PILOT-PROPOSAL-AUKE-RECEIVED-2026-09-11.md`.
+The date denotes receipt, not submission. The chapter plan now distinguishes its
+teacher-directed tasks, private practice, pupil-visible limited reports and human
+escalation from the assistant's proposed application to journey planning.
+
+No further background is required to begin developing the scene. Remaining work
+is invention: pupils and their wants, the museum task, the learning/help boundary,
+and Samira and Pieter's particular interaction. The real primary-school scope is
+not transferred to the proposed twelve-to-thirteen group. No manuscript changes.
+
+## Book I Recall outing plan recorded — 11 September 2026
+
+**Current restart point:** `planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md`.
+The author chooses the earlier 2038 placement, between “The cheese is not neutral”
+and “The shared account,” and agrees the Zuiderzeemuseum in Enkhuizen as the working
+destination. Children plan the journey together with deliberately limited adult
+help. The ferry is enjoyable ordinary life, without flood/evacuation emphasis.
+
+The proposed age band is twelve to thirteen. Company sponsorship of an advanced
+pilot, Pieter's viewpoint, adult allocation and a timber-frame activity remain
+possibilities, not locked decisions. The author explicitly defers rollout and
+growth/fitting continuity repairs. This advances the earlier classroom candidate
+to a recorded chapter plan, not a drafted or integrated chapter.
+
+The lived-world notebook's final continuation also preserves the author's
+firsthand Spiral Developer correction, optimism without utopia, and the progression
+from external AI in childhood to inward fitted Recall. Earlier notes remain intact.
+Next: develop the children's activity and individual wants, and Samira's reason to
+invite Pieter. Book I V7, its approved ending, Book II V5 and all EPUBs are unchanged.
+No manuscript revision or commit was requested or made.
+
+## Classroom background and changing work — 11 September 2026
+
+The lived-world notebook now includes the author's Dutch classroom background:
+individual AI tutoring, teacher time for cooperation and social independence,
+and children gradually trusted to act without adult supervision. The author also
+proposes an optimistic work transition in which reduced pressure allows more
+people to participate in care, education and other social settings. Exact economic
+arrangements, careers and chapter events remain open; displacement does not
+automatically create secure free time.
+
+Continue from the final section of
+`planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md`.
+Book I reopening remains under discussion; the classroom is still a candidate.
+V7, Book II V5 and all EPUBs remain unchanged. No commit requested or made.
+
+## Recall's lived experience and Samira teaching — continuation, 11 September 2026
+
+The author-requested continuation is appended to
+`planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md` under “Artificial
+cognition, ordinary days and Samira teaching.” Recall's artificial cognitive layer
+and distinct inward voice are an established direction to retain, not an interface
+to reinvent. This updates the earlier checkpoint's open-definition framing.
+
+The notebook now records the before-internet/today/future ordinary-day comparison,
+the changed meaning of “Tell me what happened,” managing many communication channels,
+attention/focus hypotheses, and the author's promising option of Samira teaching
+children to use AI and Recall. Specific scenes, career and placement remain open.
+
+**Next:** discuss whether a focused reopening of Book I is warranted. This advances
+the prior worldbuilding-first checkpoint to assessment, not prose revision. V7's
+approved ending and Book II V5 are unchanged. No V8 or chapter trial is created;
+no commit was requested or made.
+
+## Lived AI and Recall worldbuilding — checkpoint, 11 September 2026
+
+At the author's request, `planning/LIVED-RECALL-AND-AI-WORLD-NOTEBOOK-2026-09-11.md`
+records the current exploration and is the restart point for this thread. Read it
+before planning the proposed Book I expansion. Human feedback concerns Book I V5;
+V7 remains the active manuscript, with its approved ending unchanged.
+
+The author supports expansion to strengthen Pieter–Samira, make Recall lived and
+desirable, and earn closure for both while leaving Book II open, but explicitly
+puts worldbuilding first. General AI society must be distinguished from Recall's
+specific contribution. Meaningful human escalation is normal and often effective
+across institutions; Book II's 09:00 scene supplies an existing example. Personal
+AI can help challenge institutional AI. Exact capabilities, procedures and scenes
+remain open; the notebook separates decisions from assistant proposals.
+
+Continue the exploration, with a proposed comparison of one ordinary afternoon
+with excellent personal AI and then with Recall. This is not authorization to
+draft the expansion or revise either ending. Book II V5 remains the working reading
+draft. Manuscripts and EPUBs are unchanged; no commit was requested or made.
+
+## Deferred Book II candidate — Vacant But Covered
+
+The author asks to revisit a reworked **Vacant But Covered** later, including its
+resonance with the intended empty-chair cover art. It needs connective tissue
+within V5; reinsertion as written is not approved. See the deferred-candidate
+section of `planning/BOOK-II-V5-REVISION-2026-09-10.md`. This is a note for later,
+not an instruction to start another prose pass. V5 remains the working draft.
+
+## Book II V5 complete provisional rewrite — 10 September 2026
+
+**Current Book II working manuscript:**
+`manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V5.md`, with its matching V5 EPUB.
+The author authorized a new full version following the tested living-sponsor
+thread. V4 remains an unchanged comparison. V5 is a complete reading draft,
+not author-approved prose or structural signoff.
+
+Read `planning/BOOK-II-V5-REVISION-2026-09-10.md` before further Book II work.
+It records the author decisions, draft inventions, changed chapter sequence,
+continuity checks and remaining reading risks. This entry supersedes older V4
+working-target and remainder-scaffold instructions below where they conflict.
+The earlier notes remain design history and comparison material.
+
+V5 connects the Amsterdam assurance through Marc Dufour to Hélène Caron's
+retained human eligibility, then to Korenmaat/Arnhem and active concealment.
+Meridian's larger project is intergenerational influence through convergence;
+the immediate thriller conflict is the attempt to sever the trail under scrutiny.
+The broadly useful preauthorization mechanism includes Samira without making her
+a Meridian placement. The 09:00 refusal remains a genuine victory and reveals the
+human layer. The final exposure has a bounded practical effect on continuing
+assurance and custody, before the JANUS handoff and Samira's witnessing.
+
+The author specifically protected **The Wrong Engine**. Its prose is retained
+verbatim, now after Moth's opening chapter. **Name One**, **The House Rests** and
+**Ask Badly** also retain their V4 prose; other retained scenes receive local
+continuity, compression or transition changes. The author also required room for
+culpable, selfish, cruel, careless and stupid people without supplying everyone a
+defensible motive. Draft choices give that pressure to Marc, Keuning, Hélène,
+Elias and an ordinary negligent reviewer in different ways.
+
+The complete draft has 37 chapters and approximately 51,400 words, compared with
+V4's approximately 68,600. This is a substantial compression, not a new length
+target. Judge the new middle's pace and breathing room against the preserved
+family material before treating the contraction as a settled advantage.
+
+Book I V7 remains unchanged and awaiting human-reader response. No changes were
+committed. Next work is the author's reading of V5, not an automatic further pass.
 
 ## Candidate dialogue diagnostic for Books II and III — 10 September 2026
 
@@ -506,8 +702,8 @@ resume position recorded below; no trial remains awaiting integration.
 
 ## Current phase
 
-**Book I no-Elias canon route plus Book II V4 commercial/literary thriller-core
-refactor.**
+**Book I V7 held for human readers; Book II V5 complete provisional rewrite
+ready for the author's reading.**
 
 The 10 August continuous-story reset remains essential design history and fallback, but new test feedback plus character/plot work have re-earned a serious trilogy experiment.
 
