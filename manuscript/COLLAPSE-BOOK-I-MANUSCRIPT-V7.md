@@ -515,9 +515,9 @@ Koen arrived first and put a plastic bag of onions on the floor.
 
 “Dinner,” he said.
 
-“That is one ingredient,” Marit said.
+“Well, that’s one ingredient. What are we putting with it?” Marit said.
 
-“It is the important ingredient.”
+“You decide, I’ve brought the important bit.”
 
 Eva came later with bread, a mathematics exercise she had promised to mark, and a woman named Inge who was studying something involving municipal policy and disliked all computers on sight. Inge and Marit spent twenty minutes discussing a rent protest in another building. They did not pause to give the rest of us context.
 
@@ -647,7 +647,7 @@ The student whose kitchen we had invaded appeared in the doorway wearing a dress
 
 Koen held up the cable.
 
-“You do structurally.”
+“You’ve got this bit. Someone’s been keeping it warm for us.”
 
 The student looked from the cable to Koen.
 
@@ -1081,7 +1081,7 @@ He took off his coat but did not sit down.
 
 “You were.”
 
-“They did not find the distinction compelling.”
+“I know. I explained it to them. Then I explained it again, which apparently didn’t help.”
 
 He looked tired rather than frightened. That worried me more. Koen usually converted fear into jokes before anyone else could see it.
 
@@ -1946,7 +1946,7 @@ I stood too quickly and my knee refused. A stranger caught my arm.
 
 “I am fine.”
 
-“Everyone who says that at a hacker camp is carrying either an injury or a root shell.”
+“Uh-huh, sure.”
 
 He helped me out of the tent.
 
@@ -2327,7 +2327,7 @@ Marit stood in the network tent with a clipboard, reading numbers from equipment
 
 “Whose?”
 
-“That is what the label is meant to tell us.”
+“There should be a name on the label. Can you see one?”
 
 “The label says *do not steal*.”
 
@@ -2727,11 +2727,11 @@ I visited him at home with papers I had printed too early.
 
 “A company with some customers, an open core, no office and uncertain rights to everything people currently think of as the product.”
 
-He read the first page, then set it down. “You have made uncertainty very concrete.”
+He read the first page, then set it down. “You’ve written down quite a lot of things you can’t promise me.”
 
 “I thought that was better.”
 
-“It is better than hiding it. It is not the same as making it attractive.”
+“I’d rather know, yes. I’m just not finding much here to say yes to.”
 
 Six days later he called and asked whether ownership included the right to disagree with the architecture.
 
@@ -2789,7 +2789,7 @@ Niels had first come for an evening because Koen had asked him to explain why ou
 
 “You also have our filing cabinet,” Koen said.
 
-“It is a cardboard box.”
+“It’s a cardboard box, Koen. I spent Saturday trying to make sense of it.”
 
 “Then you see why we need you.”
 
@@ -2851,9 +2851,9 @@ At one, Bram began cooking onions because the rolls were gone and nobody had pla
 
 “Then the number will be wrong.”
 
-“All estimates are wrong. Some still fit in proposals.”
+“Give me a rough figure. I’ll make sure they know it’s an estimate.”
 
-Niels looked up. “This explains more than you intended.”
+Niels looked up. “Well, that explains a few of the proposals I’ve been trying to invoice.”
 
 Renske arrived while Bram was dividing pasta among six plates. We had planned to spend the afternoon together. I had remembered the plan and failed to reserve any space in which it could happen.
 
@@ -3007,7 +3007,7 @@ Ivo showed us the room with the pride of someone offering a useful imperfection.
 
 “It faces a roof nobody can reach.”
 
-“Then it is very secure.”
+“So it’s very secure.”
 
 The hosting company belonged to Ivo and three others. They had come from the same broad hacker culture but built a different institution from ours. Physical access mattered to them. Power paths, cooling, fire doors, keys, tapes, upstream connections and which customer was allowed into which room mattered. Their systems had weight and temperature.
 
@@ -3221,7 +3221,7 @@ Niels looked at him.
 
 “I am collecting bad options. Sometimes they travel in groups.”
 
-“Do not put prison in the group.”
+“I’m not going to prison for you lot. Find something else.”
 
 The office table had become an accounting surface. Monitors remained along one side, but invoices, statements and handwritten lists occupied the centre.
 
@@ -3273,7 +3273,7 @@ By Friday, two partial payments arrived.
 
 Sander received money first. He looked at the transfer confirmation and closed the browser.
 
-“I dislike being the reason everyone knows what I need.”
+“I don’t like getting more than the rest of you. I just don’t see how I can manage with less.”
 
 Bram started to answer, stopped and said, “Yes.”
 
@@ -3511,7 +3511,7 @@ Koen raised his mug. “To the first bastard who became rich by predicting that 
 
 “Thank you, Niels.”
 
-“Financially independent within reasonable assumptions.”
+“Financially independent. Within reason.”
 
 “That is much better.”
 
@@ -4176,7 +4176,7 @@ Outside, Renske waited beside a bicycle whose rear light had been stolen. She ha
 
 “The panel?”
 
-“The person you were on the panel.”
+“Being the great financial wizard.”
 
 “They invited him.”
 
@@ -4258,7 +4258,7 @@ On my last ordinary Thursday, Bram ordered lunch and forgot to tell anyone why. 
 
 “Not every Thursday.”
 
-“That is a coward's calendar.”
+“Coward. Keeping a few Thursdays just in case?”
 
 “Yes.”
 
@@ -4511,7 +4511,7 @@ Daan visited and placed a hand on the bent case.
 
 “This is what still works,” Farid said.
 
-“It is deformed.”
+“Have you looked at the state of it?”
 
 “Yes.”
 
@@ -5160,7 +5160,7 @@ It was also hers.
 
 “Four is the interface.”
 
-“Four is the sales demonstration.”
+“That’s what we show the investors. It doesn’t work reliably yet.”
 
 “What is the research target?”
 
@@ -5276,7 +5276,7 @@ Henk looked at Leila.
 
 “No,” she said.
 
-“Then I charge separately for philosophy.”
+“Then he can pay me extra for the philosophy questions.”
 
 At eleven, the cursor moved right when Henk attempted left.
 
@@ -5605,7 +5605,7 @@ Noor came from the laboratory wearing one glove and carrying a cable in her teet
 
 “Then I will settle faster.”
 
-Noor sighed. “That approach has had mixed results in neurology.”
+Noor sighed. “Yes, because that went so well last time.”
 
 The driver left. Henk watched the door.
 
@@ -5641,13 +5641,13 @@ A synthetic voice said, “WATER.”
 
 “I meant window,” Henk said.
 
-“The system disagrees.”
+“Let me move this a bit.”
 
 “The system is illiterate.”
 
-“It has a difficult home life.”
-
 Noor adjusted the band.
+
+“Well, it’s had us bringing it up. I wouldn’t expect too much.”
 
 Henk noticed me behind the line marking the area outside the session. “Are you the new owner?”
 
@@ -5691,7 +5691,7 @@ Leila came in while I was reading.
 
 “It contains cables.”
 
-“That is cleared here.”
+“You should have seen it before I started.”
 
 “I wanted Noor after the session.”
 
@@ -5794,9 +5794,9 @@ The chairman was leaving. He had called the dinner a transition evening, and she
 
 Still, he had found this room for Middennet when they were meeting in borrowed kitchens, and he had stayed through the two years when there was never enough money. She had put wine beside his place.
 
-When Pieter arrived, she was holding the bottom of a food container while Sanna pulled at its lid. He raised a hand from the doorway. Renske raised her elbow in reply, which made Sanna laugh and the sauce shift dangerously towards the tablecloth.
+When Pieter arrived, she was holding the bottom of a food container while Monique pulled at its lid. He raised a hand from the doorway. Renske raised her elbow in reply, which made Monique laugh and the sauce shift dangerously towards the tablecloth.
 
-“Put it down,” Sanna said.
+“Put it down,” Monique said.
 
 “You said hold it.”
 
@@ -5806,7 +5806,7 @@ By the time they had opened it, three board members had collected Pieter near th
 
 Renske knew the expression from his panels: patient, interested, a little amused. She caught his eye and pointed to the food. He nodded, but the man was still talking.
 
-“Social visit?” Sanna asked.
+“Social visit?” Monique asked.
 
 “Yes.”
 
@@ -5818,7 +5818,7 @@ Renske knew the expression from his panels: patient, interested, a little amused
 
 “Good.” Renske handed her the serving spoon.
 
-Music came abruptly from both speakers, much louder on one side. Someone lowered the volume and an old soul track settled beneath the conversation, the bass thick enough to feel through the floor. Sanna tried a line of the chorus and gave up halfway through.
+Music came abruptly from both speakers, much louder on one side. Someone lowered the volume and an old soul track settled beneath the conversation, the bass thick enough to feel through the floor. Monique tried a line of the chorus and gave up halfway through.
 
 Pieter reached the table carrying two empty plates.
 
@@ -5830,13 +5830,13 @@ Pieter reached the table carrying two empty plates.
 
 She pointed and let him serve her. The lid had left sauce on her wrist; she wiped it with a napkin while he tried to get a piece of chicken off the spoon.
 
-They sat near the window. Someone asked about the roof aerial. Renske told them about the morning she and Sanna had finally been allowed up there. The caretaker had lent them a key, then followed them upstairs to show off his tomatoes. They had come down with a tray each.
+They sat near the window. Someone asked about the roof aerial. Renske told them about the morning she and Monique had finally been allowed up there. The caretaker had lent them a key, then followed them upstairs to show off his tomatoes. They had come down with a tray each.
 
 “On the roof?” Pieter asked.
 
 “In the stairwell. There must have been thirty plants.”
 
-“Twenty-four,” Sanna said from across the table. “I carried six.”
+“Twenty-four,” Monique said from across the table. “I carried six.”
 
 “We both carried six.”
 
@@ -5844,7 +5844,7 @@ They sat near the window. Someone asked about the roof aerial. Renske told them 
 
 Renske began to object, but Pieter was laughing. She remembered him behind her on the stairs years ago, complaining that she had taken the lighter end of a table. She had. He had not mentioned it until they were nearly at the top.
 
-She told Sanna about that. Pieter waited until she finished, then explained why the weight had been uneven. Somehow that made the story funnier.
+She told Monique about that. Pieter waited until she finished, then explained why the weight had been uneven. Somehow that made the story funnier.
 
 The chairman arrived during the argument over whether a table could have a lighter end. He had a speech on his agent and apologised for being late without saying what had delayed him. Renske moved the wine towards him and stayed in her chair.
 
@@ -5858,7 +5858,7 @@ There was enough noise that she could lean towards Pieter to speak. He bent his 
 
 The man laughed, then tried again. Pieter asked two questions about the platform and suggested somebody else he could speak to. Renske passed her plate across for more.
 
-Later, during the chairman's speech, she noticed that the music had stopped. A phone lay dark beside the serving dishes. She had missed the moment it went quiet; people had been changing places, and Sanna had come round to ask her about an expense claim.
+Later, during the chairman's speech, she noticed that the music had stopped. A phone lay dark beside the serving dishes. She had missed the moment it went quiet; people had been changing places, and Monique had come round to ask her about an expense claim.
 
 The speech was taking longer than the dinner. Small cues appeared in the chairman's glasses whenever he hesitated. When the connection failed, he had to ask somebody where he had got to. That improved matters. He told a story about sleeping in the exchange during a power failure. Two people interrupted to say he had arrived in the morning with coffee. Renske remembered the coffee too. It had been very welcome.
 
@@ -5866,9 +5866,9 @@ Pieter corrected the date. The chairman accepted the correction and began explai
 
 Oh, Pieter. They had nearly been finished.
 
-When the applause ended, she turned to him, but he was already asking the treasurer something. She went to find Sanna instead.
+When the applause ended, she turned to him, but he was already asking the treasurer something. She went to find Monique instead.
 
-The expenses were three months of lunches charged under professional leadership. There was no lunch budget. Renske checked the entries and asked Sanna to bring the chairman over. She found Pieter near the stairs with his coat over his arm again.
+The expenses were three months of lunches charged under professional leadership. There was no lunch budget. Renske checked the entries and asked Monique to bring the chairman over. She found Pieter near the stairs with his coat over his arm again.
 
 “Are you going?”
 
@@ -5880,7 +5880,7 @@ Pieter looked back into the room. “I seem to have stopped knowing when to talk
 
 She leaned against the wall beside him. The stairwell was cooler. Through the open window came a burst of laughter from downstairs.
 
-“You were waiting for me,” she said. “When I was telling Sanna about the table. I thought you were going to explain before I got to the stairs.”
+“You were waiting for me,” she said. “When I was telling Monique about the table. I thought you were going to explain before I got to the stairs.”
 
 “You left out the turn.”
 
@@ -5918,13 +5918,13 @@ He looked at her.
 
 He went on thinking, his mouth moving slightly. Renske waited, but he was looking at the speakers again.
 
-Sanna called her name. The chairman was disputing the lunches.
+Monique called her name. The chairman was disputing the lunches.
 
 “Come back in,” Renske said.
 
 Pieter hung his coat over a chair and followed her.
 
-The music returned while they were looking through the claims. Someone turned it down because the chairman could not hear. There was no more sitting with Pieter by the window. He stayed until about nine, mostly listening, and carried two folding chairs downstairs when Sanna asked the nearest person.
+The music returned while they were looking through the claims. Someone turned it down because the chairman could not hear. There was no more sitting with Pieter by the window. He stayed until about nine, mostly listening, and carried two folding chairs downstairs when Monique asked the nearest person.
 
 Renske found the chairman's agent still connected to the wall display. It had generated a summary in which his departure was approved unanimously and no discrepancy had been found. She sent the recording to the board archive with **Human minutes to follow**, then closed it before she could begin writing them.
 
@@ -6124,7 +6124,7 @@ Jules objected to *portable*. The amplifier had wheels, the processor had handle
 
 “Pianos are portable.”
 
-“By investors.”
+“You can take the heavy end, then.”
 
 Noor tightened the sensor band at my jaw. “Hold still.”
 
@@ -6158,9 +6158,7 @@ Noor asked about my morning. I described a supervisory-board call and the delaye
 
 “She had another call.”
 
-“With nobody.”
-
-“That is still a call in some organisations.”
+“Oh. I thought she wanted to be left alone.”
 
 A thin upper line appeared. I tried to follow it while Noor considered her next question.
 
@@ -6268,16 +6266,15 @@ toothbrush changed speed.
 
 Noor answered on the fifth ring.
 
-"It has learned dental anxiety," she said.
+"What’s happened?" she asked.
 
-"It is periodic interference."
+"I’m getting periodic interference from the toothbrush."
 
 "You called at six twenty."
 
 "The panel is at nine."
 
-"The device is not approved for the panel, your mouth is full of toothpaste, and
-I am going to need you to decide which emergency this is."
+"You’re not wearing it on the panel, Pieter. And could you spit that out? I can barely understand you."
 
 She made me remove the jaw band. The pattern disappeared.
 
@@ -6432,7 +6429,7 @@ We kept the new model.
 
 Jules wrote the translation layer at night and refused the shares I offered.
 
-“I have shares,” he said. “What I no longer have is Friday.”
+“I’ve got shares, Pieter. I’d like a Friday. A whole one, where I don’t have to come in and finish this.”
 
 “How much time do you need?”
 
@@ -6496,15 +6493,15 @@ Her mother had stopped paid work nine years earlier and still performed parts of
 
 The line went dead.
 
-At nine, Sanna arrived at Middennet with two paper folders. The energy agent had rejected their authorization again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
+At nine, Monique arrived at Middennet with two paper folders. The energy agent had rejected their authorization again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
 
-“The laundry still votes,” Sanna said.
+“The laundry still votes,” Monique said.
 
 “Only on spin cycles.”
 
-“It may hold the balance.”
+“Let’s hope it’s on our side. It may hold the balance.”
 
-Renske read out meter numbers while Sanna followed them on the printed agreement. They reached the end of one page and found that the next belonged to an earlier version. Sanna went to print it again. Renske kept her finger on the last number they had checked.
+Renske read out meter numbers while Monique followed them on the printed agreement. They reached the end of one page and found that the next belonged to an earlier version. Monique went to print it again. Renske kept her finger on the last number they had checked.
 
 At twelve, Renske’s mother sent a photograph of a kettle inside the refrigerator.
 
@@ -6538,33 +6535,33 @@ Renske looked at the time. She had said she would call later. She had meant befo
 
 Renske stood too quickly and struck her knee against the table.
 
-Sanna held out a hand. “Give me the phone.”
+Monique held out a hand. “Give me the phone.”
 
 She switched it to speaker.
 
-“Did you get the fish?” Sanna asked.
+“Did you get the fish?” Monique asked.
 
-Renske could hear her mother telling Sanna which stall she had used. Sanna asked about the pharmacy, then the bench without shade. Her mother was three streets from home, going the right way. Renske kept her hand against the knee she had struck. Her mother had sounded quite pleased to hear Sanna.
+Renske could hear her mother telling Monique which stall she had used. Monique asked about the pharmacy, then the bench without shade. Her mother was three streets from home, going the right way. Renske kept her hand against the knee she had struck. Her mother had sounded quite pleased to hear Monique.
 
 Her bicycle was downstairs. On her screen, the municipal call was twenty minutes away. It had taken months to get this official to attend; he had understood the problem on their last call, before the application went back into the system.
 
-Sanna said, “I’ll go.”
+Monique said, “I’ll go.”
 
 “You wrote the technical annex.”
 
-“It’s all on the last page.” Sanna closed the folder and put it beside Renske’s keyboard.
+“It’s all on the last page.” Monique closed the folder and put it beside Renske’s keyboard.
 
 “You shouldn’t have to.”
 
-“If she shouts at me, I’ll text in capitals.”
+“It’s all right. You do the call. If she starts shouting at me, I’ll text you in capitals.”
 
-Sanna held out her hand for the bicycle key. Renske took it from her pocket and gave it to her. She did not thank her.
+Monique held out her hand for the bicycle key. Renske took it from her pocket and gave it to her. She did not thank her.
 
-Sanna left on Renske’s bicycle.
+Monique left on Renske’s bicycle.
 
 The municipal official joined seven minutes late. His agent summarized the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
 
-While she spoke, Sanna sent:
+While she spoke, Monique sent:
 
 > Home. annoyed. fed.
 
@@ -6728,7 +6725,7 @@ Pieter drew breath. Renske knew several things he might suggest; she had tried t
 
 He lowered his hand. Renske drank some tea. She had expected him to come back with the answer once she put down the cup, but he was still waiting.
 
-“Sanna took my mother home from the market on Tuesday,” she said.
+“Monique took my mother home from the market on Tuesday,” she said.
 
 Pieter glanced towards her mother.
 
@@ -6738,7 +6735,7 @@ Pieter glanced towards her mother.
 
 “The old one.”
 
-“Yes. Sanna knew which one.”
+“Yes. Monique knew which one.”
 
 Her mother took a piece of apple from beside her cup. Renske waited for Pieter to ask how far she had gone. She would have told him three streets, in the right direction. Instead he looked back at her.
 
@@ -7394,7 +7391,7 @@ Renske looked at Leila. “Did you know?”
 
 “It is not a clinical—”
 
-Renske shook her head before I finished. “I am not standing here while you divide it until one piece looks permitted.”
+Renske shook her head before I finished. “Don’t explain the difference to me. I asked you not to arrange anything.”
 
 The line strengthened. I heard fear in it, grief, something she had not yet said. The music had supplied none of those words.
 
@@ -7524,7 +7521,7 @@ She opened the notebook at an orange tab, holding it where only she could read t
 
 “Then we leave it,” Leila said.
 
-“That is easy for you. You still get to be the person who chose.”
+“That’s easy for you. I don’t even remember deciding.”
 
 Leila stopped. I liked it more than I should have.
 
@@ -8149,7 +8146,7 @@ Pieter took the cup back. “He says my palate lacks resolution.”
 
 She laughed. Pieter smiled into the cup.
 
-“Noor says I interrogate people when I am trying not to ask the real question.”
+“Noor says I ask too many questions.”
 
 “She sounds observant.”
 
@@ -9808,6 +9805,12 @@ We met in the protected room above the old exchange. The windows still looked on
 
 Samira sat at the table with the green notebook closed beneath one hand.
 
+Leila sat beside her. When I began opening the station account, she shook her head.
+
+“Not yet.”
+
+Samira took her hand. I waited.
+
 Mila was at a friend’s house. Samira’s daughter was old enough to know when adults
 had turned an evening into a room she was being kept outside, and young enough
 that everyone still tried.
@@ -10016,9 +10019,9 @@ The system requested permission to model Tariq’s last minutes.
 
 It had water sensors, the intermittent transponder, the key position, pressure changes, his maintenance history and his known procedures. It could generate several candidate sequences and preserve their uncertainty.
 
-Noor dismissed the request.
+Noor dismissed her copy of the request.
 
-It returned because Samira remained the nearest family authority in the room.
+Samira’s remained open.
 
 > Reconstruction available.  
 > No candidate will be stored without confirmation.

@@ -1,5 +1,198 @@
 # Decisions
 
+### 2026-09-12 — Replace Bram's estimates maxim; finish Niels–Bram comparison
+
+**AUTHOR-APPROVED / IMPLEMENTED.** Replace “All estimates are wrong. Some still
+fit in proposals.” with “Give me a rough figure. I’ll make sure they know it’s
+an estimate.” in “The apple is divisible.” Preserve Niels's already approved
+invoicing reply and all surrounding prose. Active Book I V7 and its EPUB are
+updated; the preceding manuscript is preserved. The bounded comparison ends
+with this change and no further Niels revision recommended. See
+`planning/BOOK-I-NIELS-BRAM-CONVERSATION-TEST-2026-09-12.md`. No commit.
+
+### 2026-09-12 — Use Noor's ordinary opening to the early hotel call
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author prefers NJ02 and finds “dental
+anxiety” unnatural for Noor in this situation. Replace the opening joke and
+Pieter's correction with “What’s happened?” she asked. / “I’m getting periodic
+interference from the toothbrush.” Preserve the fifth-ring introduction, prior
+VR25 reply and the rest of the scene. Active Book I V7 and its EPUB are updated;
+the preceding manuscript is preserved. The bounded Noor–Jules comparison ends
+with NJ01 and NJ02 integrated and no further recommendation for Jules. See
+`planning/BOOK-I-NOOR-JULES-CONVERSATION-TEST-2026-09-12.md`. No commit.
+
+### 2026-09-12 — Accept losing Pieter's joke in Noor's calibration exchange
+
+**AUTHOR-APPROVED / IMPLEMENTED.** In the bounded Noor–Jules conversation test,
+the author accepts the exchange's gain despite losing Pieter's joke. Replace
+“With nobody.” / “That is still a call in some organisations.” with Noor's
+“Oh. I thought she wanted to be left alone.” This is integrated in Book I V7
+and its EPUB; all surrounding prose remains unchanged. See
+`planning/BOOK-I-NOOR-JULES-CONVERSATION-TEST-2026-09-12.md` for exact provenance,
+verification and next proposal. The prior whole-cast voice pass remains complete;
+this targeted extension does not reopen its protections. No commit.
+
+### 2026-09-12 — Integrate the Leila callback; complete the continuity repair
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author selects the proposed “No Blessing”
+paragraph referring to Leila's last visit. Integrate it verbatim in Book II V5
+and its EPUB; preserve the preceding manuscript. The original indefinite memory
+is now a recent visit, with no added scene or further commitment. The agreed
+Leila repair is complete across Books I and II. Book III remains unchanged by
+explicit author choice. No wider review or further Leila appearance is owed.
+See `planning/BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md`. No commit.
+
+### 2026-09-12 — Integrate the Aftercare call; limit Leila follow-through
+
+**AUTHOR-APPROVED / IMPLEMENTED CALL; BOUNDED NEXT PROPOSAL.** The author accepts
+the Leila–Samira call in “Aftercare,” cautions against a large Book II rewrite,
+and explicitly leaves Book III alone. The exact 45-word call is integrated in
+Book II V5 and its EPUB. One later Book II callback remains to be judged.
+No birth-scene reference, additional visit scene or investigative role is required.
+See `planning/BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md` for verification
+and the proposed local “No Blessing” replacement. Book I and III unchanged.
+No commit.
+
+### 2026-09-12 — Remove the implied ranking of family authority
+
+**AUTHOR-APPROVED / IMPLEMENTED.** Replace the two sentences about Noor dismissing
+the reconstruction request and its return to the “nearest family authority” with
+“Noor dismissed her copy of the request. / Samira’s remained open.” Active Book I
+V7 and its EPUB now contain the exact approved wording. Samira's refusal and
+Leila's own unspecified wishes remain intact. See
+`planning/BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md` for provenance and
+verification. Continue to the separate Book II contact proposal. No commit.
+
+### 2026-09-12 — Integrate Leila's pause before the station playback
+
+**AUTHOR-APPROVED / IMPLEMENTED.** “Lets use this” selects the standalone
+“The record” trial: Leila asks “Not yet”; Samira takes her hand; Pieter waits.
+The 23-word addition is integrated verbatim into Book I V7 and its EPUB.
+Preserve the original chapter and full preceding manuscript. No explanatory
+sentence or other prose change is added. The family-authority wording and
+Book II follow-through remain separate pending work. See
+`planning/BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md` for verification.
+No commit.
+
+### 2026-09-12 — Test Leila's continuing family presence
+
+**AUTHOR DIRECTION / FIRST TRIAL REQUESTED.** Retain Leila as Samira's mother
+while investigating how to show her involvement after Tariq's death. The author
+considers Leila's death too consequential as a convenient repair and does not
+want cognitive decline used to explain her absence. Book II will need follow-through.
+The author requests a trial of the brief interruption in “The record”: Leila asks
+to wait before playback; Samira takes her hand. Save as a standalone chapter trial
+with its original, pending judgment and integration. This is not approval of
+new Book II prose or a family-authority repair. See
+`planning/BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md`.
+
+### 2026-09-12 — Integrate the four chapter-interpretation replacements
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** Following the one-at-a-time review, the
+author asks to update the book with these changes. D01a, D02, D03 and the preferred
+D05a middle version are integrated in Book I V7 and its EPUB. D05a now reads
+“That’s easy for you. I don’t even remember deciding.” The combined integration
+request resolves its provisional status; preserve the author's earlier hesitation,
+the original and both trials as provenance.
+
+Retain D04, D05b and D05c, Renske's final “Those are my maybes” paragraph and all
+other explicitly protected prose. Current V7 is 66,686 words with 47 chapters.
+The exact preceding manuscript is preserved; full text and EPUB verification pass.
+No trial or approved change remains pending in this pass. See
+`planning/BOOK-I-CHAPTER-INTERPRETATION-INTEGRATION-2026-09-12.md`. No commit.
+
+### 2026-09-12 — Approve less explicit diagnosis of Samira's questions
+
+**AUTHOR-APPROVED / QUEUED.** In “What survives translation,” replace “Noor says
+I interrogate people when I am trying not to ask the real question.” with “Noor
+says I ask too many questions.” Keep the next three replies unchanged. The author
+finds the dialogue better and values making Samira's failing less clear. That
+ambiguity is an intended gain; do not compensate with explanation elsewhere.
+This is D03 in `planning/BOOK-I-CHARACTERS-EXPLAINING-CHAPTERS-2026-09-12.md`.
+The notebook exchange and other protected prose remain unchanged. D01a, D02 and
+D03 await combined integration; no manuscript or EPUB changes. No commit.
+
+### 2026-09-12 — Preserve Renske's recognition; approve her direct correction
+
+**AUTHOR CLARIFICATION / APPROVED WORDING, QUEUED.** Renske knows Pieter well
+and can recognize his flaws. This pass should change author-like formulation,
+not diminish her understanding. The author approves D01a's replacement:
+“Don’t explain the difference to me. I asked you not to arrange anything.”
+Retain “Renske shook her head before I finished.” This supersedes the assistant's
+deletion-only proposal. The final “Those are my maybes” passage remains protected.
+See `planning/BOOK-I-CHARACTERS-EXPLAINING-CHAPTERS-2026-09-12.md` for exact
+original and approved replacement. Queue for combined integration; no manuscript
+or EPUB change yet. No commit.
+
+### 2026-09-12 — Protect Renske's final “Those are my maybes” passage
+
+**AUTHOR DECISION / REPAIR DIRECTION.** In the chapter-interpretation review,
+the author protects the final paragraph beginning “I said no. That was the choice
+I had made” in “The option” and directs the repair toward earlier instances of
+characters articulating the chapter's meaning. This supersedes the assistant's
+suggestion to test that final interpretive completion; it does not approve any
+particular earlier deletion. Preserve its concrete fears and claim to future
+choices. Review proposed earlier reductions one passage at a time, retaining
+Pieter's explicit knowledge that Renske had refused intervention. See
+`planning/BOOK-I-CHARACTERS-EXPLAINING-CHAPTERS-2026-09-12.md` for provenance and
+the first pending proposal. No manuscript or EPUB change; no commit.
+
+### 2026-09-12 — Complete Book I voice review and integrate its final two changes
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** The author retains Noor's notebook exchange
+(VR27), then asks to update the book. VR25, Noor's hotel reply, and VR26, Sanna's
+laundry reply, are integrated in active Book I V7 and the EPUB. All 24 approved
+changes across both batches are now applied; VR08, VR10 and VR27 stay unchanged.
+No candidate or approved voice edit remains pending.
+
+The sequential review reaches chapter 47 under the agreed character protections
+and lighter touch for the game. This completes the voice pass without declaring
+all Book I editorial work finished. Preserve exact originals, rejected trials and
+the pre-batch comparison. See `planning/BOOK-I-VOICE-SECOND-INTEGRATION-2026-09-12.md`
+for scope and verification. No commit requested or made.
+
+### 2026-09-12 — Rename The Next Attempt to Where We Begin; integrate its closing echo
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author selects “Where We Begin” and approves
+the mathematics-ending trial. The learner repeats Khadija's “Leave this one here,”
+keeps that attempt available and returns to the step before adding ten; her teacher
+begins there with her. The change makes the opening/ending echo more perceptible
+through action without adding an explanation of the chapter's meaning.
+
+This supersedes “The Next Attempt” as the active chapter title and resolves the
+“Becoming” suggestion without adopting it. Active Book III V1 and its EPUB are
+updated and verified. Preserve the prior manuscript, chapter and trial as
+comparisons. No additional symmetry, sewing metaphor or emergence explanation
+is implied. See `planning/BOOK-III-NEXT-ATTEMPT-ECHO-TRIAL-2026-09-12.md`.
+Book I's voice review remains paused. No commit requested or made.
+
+### 2026-09-12 — Integrate the approved voice queue and pause the review
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** After approving Jules's piano reply (VR24),
+the author asks to apply all queued changes now and continue later. The 22
+approved changes, VR01–VR07, VR09 and VR11–VR24, are integrated in Book I V7 and
+the active EPUB. Retained VR08 and VR10 stay unchanged. Original prose is
+preserved in a named pre-pass comparison; rejected trials and decision history
+remain in the voice ledger. Earlier pending-integration statuses are superseded.
+
+Resume immediately after the piano exchange in “Bad music,” chapter 31. No new
+candidate awaits judgment; the sequential review remains unfinished. The
+previously approved Jules Friday and Sanna capitals changes are included despite
+being farther ahead in reading order. The EPUB also synchronizes the author's
+existing “Proof” and “The option” changes. See
+`planning/BOOK-I-VOICE-INTEGRATION-2026-09-12.md`. No commit requested or made.
+
+### 2026-09-12 — Clarify Sander's discomfort about unequal payments
+
+**AUTHOR-CLARIFIED MOTIVATION / APPROVED WORDING, PENDING INTEGRATION.** In “Cash
+damage,” Sander dislikes receiving the greatest share because he has the greatest
+needs: he feels the distribution is unfair, but cannot argue away his need. This
+supersedes the assistant's reading and first voice trial centred on unwanted
+disclosure. The author approves: “I don’t like getting more than the rest of you.
+I just don’t see how I can manage with less.” Preserve Bram's unfinished reply.
+See VR16 in the Book I voice review ledger for original, rejected and approved
+versions. Queue with the other voice changes; manuscript and EPUB unchanged.
+
 ### 2026-09-12 — Approve Marit and Koen's onion exchange
 
 **AUTHOR-APPROVED / PENDING COMBINED INTEGRATION.** Keep Marit's trial reply,

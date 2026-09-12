@@ -2,7 +2,233 @@
 
 Last updated: 2026-09-12
 
+## Niels–Bram conversation test complete — 12 September 2026
+
+**AUTHOR-APPROVED NB01 INTEGRATED / BOUNDED REVIEW COMPLETE.** Bram's estimate
+reply now asks for a rough figure and promises to identify it as an estimate.
+Niels's previously approved response remains unchanged. Active V7 and EPUB are
+updated: **66,706 words, 47 chapters**, four words added. Comparison preserved;
+only EPUB `ch016.xhtml` changed. Full text, XML, links and EPUBCheck pass.
+Books II and III remain unchanged.
+
+The comparison finds no further Niels revision warranted. Preserve Bram's
+unfinished loan conversation and the departure dialogue. No proposed or approved
+change remains pending. See
+[the comparison and integration record](BOOK-I-NIELS-BRAM-CONVERSATION-TEST-2026-09-12.md).
+No commit.
+
+## Noor–Jules conversation test complete — 12 September 2026
+
+**AUTHOR-APPROVED NJ02 INTEGRATED / BOUNDED REVIEW COMPLETE.** Noor's hotel call
+now begins “What’s happened?” and Pieter's report of toothbrush interference.
+The author finds the former joke unnatural for Noor here. Book I V7 and its
+EPUB are updated; **66,702 words, 47 chapters**, unchanged word count for NJ02.
+The previous VR25 reply and all surrounding prose remain unchanged. Comparison
+saved; only EPUB `ch037.xhtml` changed. Full text, XML, links and EPUBCheck pass.
+Books II and III remain unchanged.
+
+Both selected changes, NJ01 and NJ02, are integrated. No further Jules change
+or stronger unprotected Noor candidate is recommended in this bounded test.
+No approved or proposed change remains pending. This completes this comparison,
+not a claim that the book has no shared comic register. See
+[the ledger and closing assessment](BOOK-I-NOOR-JULES-CONVERSATION-TEST-2026-09-12.md).
+No commit.
+
+## Noor–Jules conversation test — first change integrated, 12 September 2026
+
+**AUTHOR-REQUESTED REVIEW / APPROVED NJ01 INTEGRATED.** Noor's reply in “Bad
+music” is now “Oh. I thought she wanted to be left alone,” replacing her
+correction and Pieter's joke. Active V7 and EPUB updated: **66,702 words,
+47 chapters**. Preceding manuscript preserved; only EPUB `ch036.xhtml` changed.
+Full text, XML, links and EPUBCheck pass. Books II and III remain unchanged.
+
+The bounded comparison currently recommends no further Jules changes. NJ02,
+the beginning of Noor's hotel call, is the next assistant proposal; the prior
+approved VR25 sentence remains protected. See
+[the comparison and ledger](BOOK-I-NOOR-JULES-CONVERSATION-TEST-2026-09-12.md).
+This does not reopen the whole-cast pass or the completed Leila repair. No commit.
+
+## Leila continuity repair complete — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The final “No Blessing” callback is integrated
+in Book II V5 and its EPUB: Samira recalls Leila's reaction on her last visit.
+Current V5: **51,472 words, 37 chapters**. The preceding manuscript is preserved;
+only EPUB `ch026.xhtml` changed. Full reading text, XML, links and EPUBCheck pass.
+All other prose remains unchanged, including Book I and Book III.
+
+This completes the agreed repair: Book I's pause and family-authority wording,
+Book II's “Aftercare” call and this callback. Book III is explicitly left alone.
+No Leila trial or further scene remains pending. Earlier pending statuses below
+are superseded. See [the integration record](BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md).
+No commit.
+
+## Book II Leila call integrated; one callback proposed — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The approved 45-word call is in Book II V5's
+“Aftercare” and its EPUB. V5: **51,471 words, 37 chapters**. The preceding
+manuscript is preserved. Only EPUB `ch002.xhtml` changed; full reading text,
+XML, links and EPUBCheck pass. Book I and Book III remain unchanged.
+The author explicitly leaves Book III alone and limits remaining Leila work to
+one Book II callback. A local “No Blessing” replacement is proposed, not applied;
+see [the integration record and proposal](BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md).
+No new scene or investigative role is owed. No commit.
+
+## Family-authority wording integrated — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** “The record” now reads “Noor dismissed her
+copy of the request. / Samira’s remained open.” Active V7 and its EPUB are
+updated; current V7 is **66,703 words, 47 chapters**. Exact preceding manuscript
+preserved; only EPUB `ch053.xhtml` changed. Full text, XML, links and EPUBCheck
+pass. Leila's approved pause remains intact. See
+[the record and next proposal](BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md).
+Next: review one proposed call in Book II's “Aftercare.” Book II remains unchanged;
+later ongoing contact remains pending. No commit.
+
+## Leila's pause integrated — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author selects the first Leila trial.
+The 23-word pause before playback in “The record” is integrated verbatim into
+Book I V7 and its EPUB. Current V7: **66,709 words, 47 chapters**. The preceding
+manuscript is preserved; only EPUB chapter `ch053.xhtml` changed. Full reading
+text, XML, links and EPUBCheck pass. Other prose remains unchanged.
+See [the trial and integration record](BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md).
+Next: review the separate family-authority wording, then Book II contact.
+Those changes remain unapproved. No commit.
+
+## Leila's family presence — first trial, 12 September 2026
+
+**AUTHOR-REQUESTED EXPERIMENT.** A standalone “The record” trial inserts Leila's
+brief request to wait and Samira taking her hand before the station playback.
+The original chapter is preserved; active V7 and EPUBs remain unchanged.
+This tests retaining the mother–daughter relationship and making Leila's grief
+visible. Book II contact and the “nearest family authority” wording remain
+separate pending trials, not approved changes. See
+[the trial and continuing work](BOOK-I-LEILA-FAMILY-PRESENCE-TRIAL-2026-09-12.md).
+Next: judge this passage in context. No commit.
+
+## Chapter-interpretation pass integrated — 12 September 2026
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** D01a, D02, D03 and D05a's preferred middle
+version are integrated in active Book I V7 and `books/Collapse - Emergence.epub`.
+The author's request to update the book settles the combined text, including
+“That’s easy for you. I don’t even remember deciding.” D05a's earlier hesitation
+and comparison versions remain in the ledger as provenance.
+
+Current V7: **66,686 words, 47 chapters**, a reduction of 16 words. The exact
+preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-CHAPTER-INTERPRETATION-2026-09-12.md`.
+Only four EPUB chapter documents changed. Exact replacements, full reading text,
+XML, links and EPUBCheck pass; all other manuscript prose and archive entries
+remain unchanged. See [the integration record](BOOK-I-CHAPTER-INTERPRETATION-INTEGRATION-2026-09-12.md).
+
+D04, D05b and D05c remain unchanged. Renske's final “Those are my maybes” passage,
+the explicit initial refusal and Pieter's conscious rationalization stay protected,
+along with previous retentions. The pass preserves personal recognition while
+reducing author-like formulation. The review and integration are complete; no
+trial or approved change remains pending. Prior queued/provisional statuses below
+are superseded. No commit.
+
+## Book I characters explaining the chapter — reviewed, 12 September 2026
+
+**AUTHOR-REQUESTED DIAGNOSTIC / ASSISTANT FINDINGS, NO PROSE CHANGES.** After
+completion of the voice pass, the author requests a different review: whether
+characters consistently articulate precisely what their chapters are about.
+Dialogue and endings across all 47 chapters were surveyed, with contextual
+rereading of candidate sequences. See
+[the full findings](BOOK-I-CHARACTERS-EXPLAINING-CHAPTERS-2026-09-12.md).
+
+Renske carries the clearest recurring interpretive role; Samira sometimes
+inherits it later. The strongest candidate is the accumulation of Renske's
+explanations in “The option” (D01). The report records five discussion findings,
+cast-level counterevidence and explicit retentions. Leila's and Iris's practical
+objections largely earn their precision; Noor has a local reported-diagnosis
+candidate, not a sustained character-level pattern.
+
+Review complete; no revision is approved or queued. If the author chooses to
+work through the findings, begin with D01 and continue one passage at a time.
+Earlier protections remain in force, particularly F18's restaurant exchange and
+VR27's notebook reply. The prior voice and repetition passes remain complete.
+Current V7 and EPUB are unchanged; no commit.
+
+## Book I voice pass and integration complete — 12 September 2026
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** The final two approved changes, VR25 (Noor's
+hotel call) and VR26 (Sanna's laundry reply), are now in active Book I V7 and
+`books/Collapse - Emergence.epub`. VR27, the notebook exchange, stays unchanged.
+The sequential review is complete through chapter 47; all 24 approved changes
+across both batches are integrated. No candidate or approved voice edit is pending.
+
+Current V7: **66,702 words, 47 chapters**, a two-word reduction in this batch.
+The exact preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-VOICE-SECOND-BATCH-2026-09-12.md`.
+Only two EPUB chapter documents changed. Exact approved text, full EPUB reading
+text, XML, links and EPUBCheck pass; all other manuscript prose and EPUB entries
+are preserved. See [the final integration record](BOOK-I-VOICE-SECOND-INTEGRATION-2026-09-12.md)
+and [the voice ledger](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md).
+
+This completes the voice pass, not all Book I editorial work. Earlier paused and
+queued statuses below remain history. Book III's title and closing echo stay
+complete. No commit.
+
+## Book III “Where We Begin” integrated — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author chooses “Where We Begin” over
+“Becoming” and approves the closing echo trial. Active Book III V1 and its EPUB
+now use that title and the revised mathematics ending: the learner repeats
+Khadija's “Leave this one here,” then takes an attempt back to the earlier step
+with her teacher. Only the heading and closing passage change, adding 14 words.
+Book III V1 now contains 73,781 whitespace-delimited words.
+
+The EPUB chapter and both contents entries are updated; full reading text,
+XML, internal links and EPUBCheck pass. All other archive entries are preserved.
+The preceding full manuscript and chapter, plus the original trial, remain
+comparison versions. An approved standalone chapter is also saved.
+See [the integration record and trial provenance](BOOK-III-NEXT-ATTEMPT-ECHO-TRIAL-2026-09-12.md).
+No Book III trial remains pending under this request. Book I's voice review
+remains paused as recorded below. No commit.
+
+## First Book I voice batch integrated; review paused — 12 September 2026
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** All 22 approved changes through VR24 are
+applied to `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md` and
+`books/Collapse - Emergence.epub`. VR08 and VR10 remain unchanged. The author
+asked to apply the queue now and continue the sequential review later.
+
+Current V7: **66,704 words, 47 chapters**, a net addition of 99 words. The exact
+preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-VOICE-PASS-2026-09-12.md`.
+The EPUB also now contains the author's previously unsynchronized additions in
+“Proof” and “The option”; no further changes to those manuscript passages were
+made. Exact approved prose, full EPUB reading text, XML and links verified;
+cover, styles, navigation, metadata and unrelated EPUB entries preserved.
+
+**Resume in chapter 31, “Bad music,” immediately after the piano exchange**, at
+`Noor tightened the sensor band at my jaw. “Hold still.”` No next candidate is
+pending and no approved edit remains queued. Jules's Friday line (VR03) and
+Sanna's capitals line (VR04) are already integrated farther ahead. The rest of
+chapter 31 and material through early chapter 33 were read before the pause but
+not yet adjudicated in the sequential pass. Continue one passage at a time.
+
+See [the integration record](BOOK-I-VOICE-INTEGRATION-2026-09-12.md) and
+[current review state](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md#current-integration-state--12-september-2026).
+This supersedes the historical queued/unintegrated statuses below. No commit.
+
+## Voice-pass baseline refreshed after author edits — 12 September 2026
+
+**AUTHOR MANUSCRIPT CHANGES PRESENT / CONTEXT CHECKED.** The author clarifies
+Pieter's learning in “Proof” and his conscious rationalization in “The option.”
+Both changes are checked against the preceding review baseline and in current
+context. Continue the voice pass against updated V7: 66,605 words, 47 chapters.
+Preserve those author changes and their deliberate explicitness. All eight queued
+voice changes still have unchanged source passages. The refresh did not resolve
+pending voice decisions; see the sequential record below for current progress.
+See [the refresh record](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md#author-manuscript-refresh-during-the-voice-pass).
+No manuscript or EPUB changes made by this check.
+
 ## Sequential Book I voice pass underway — 12 September 2026
+
+**HISTORICAL PROGRESS RECORD:** The batch is now integrated and the review paused;
+the section above supplies the current restart point and implementation state.
 
 **AUTHOR-REQUESTED / ONE PASSAGE AT A TIME.** Work through the whole manuscript
 with the agreed attention to rhythm, circumstances and preserved humour. Present
@@ -15,9 +241,40 @@ the important bit.” Koen's answer to the sleepy student is also approved (VR06
 Koen's disciplinary-meeting reply is approved as VR07; the author identifies its
 original phrasing as more like Pieter. The other dialogue through chapter 9 needs
 no proposed changes. The author retains the first-aid volunteer's original reply
-in chapter 10 (VR08). The next pending candidate is the stranger helping Pieter
-after the power failure in that chapter (VR09). VR01–VR07 are approved and
-unintegrated; VR08 requires no edit. Active manuscript and EPUB unchanged. No commit.
+in chapter 10 (VR08). The stranger's reply is approved as “Uh-huh, sure.” (VR09),
+superseding the overly explanatory trial. The author retains Joris's original
+protocol reply as correct for the situation (VR10). The rest of chapter 10 needs
+no further proposed changes. Marit's equipment-label question during chapter 11's
+teardown is approved (VR11), preserving the van joke; the rest of that chapter
+requires no proposed changes. Sander's response to the written offer in chapter 12
+is approved (VR12); the rest of that chapter needs no further proposed changes.
+Niels's filing-cabinet reply in chapter 13 is approved (VR13); the author accepts
+the repeated Saturday information as natural speech. The rest of that chapter
+needs no further proposed changes beyond the already approved VR01. Ivo's
+window/security reply in chapter 14 is approved as “So it’s very secure.” (VR14),
+superseding the assistant's expanded trial. The rest of chapter 14 and chapter 15
+need no further proposed changes. Niels's prison reply in “Cash damage,” chapter
+16 is approved (VR15). Sander's revised payment reply is approved (VR16): the
+author clarifies that he dislikes receiving more than others because his needs
+are greater, not the disclosure of those needs. The first trial is superseded.
+Niels's qualification of the toast in chapter 17 is approved as “Financially
+independent. Within reason.” (VR17); the author protects the familiar term.
+Chapters 18–20 need no proposed changes for this pass, including the protected
+Neer chapter. Koen's farewell-lunch reply in chapter 21 is approved as “Coward.
+Keeping a few Thursdays just in case?” (VR18), with the author's deletion of
+“You.” Daan's bent-player question in chapter 22 is approved (VR19). The remaining
+dialogue through chapter 25 needs no further proposed changes. Leila's
+sales-demonstration reply in chapter 26 is approved (VR20), as is Henk's philosophy
+reply (VR21). The rest of chapter 26 and “Terms” need no further proposed changes.
+Noor's reply early in “Tuesday,” chapter 28 is approved as “Yes, because that went
+so well last time.” (VR22), with the author accepting its implied shared history.
+The later VR02 fitting exchange remains already approved. Leila's cleared-office
+reply is approved (VR23). The remaining dialogue through chapter 30 needs no
+further proposed changes. The next pending candidate is Jules's piano reply
+early in “Bad music,” chapter 31 (VR24).
+VR01–VR07, VR09 and VR11–VR23 are approved and unintegrated; VR08 and VR10
+require no edit.
+The voice pass has not changed the manuscript or EPUB. No commit.
 
 ## Four Book I voice trials approved — 12 September 2026
 

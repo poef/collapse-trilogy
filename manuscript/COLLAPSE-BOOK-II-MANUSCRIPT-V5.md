@@ -22,6 +22,20 @@ The water steamed into the mug she had not chosen.
 
 She looked at it until the surface stopped moving.
 
+Leila called.
+
+“Can I come over for a bit?”
+
+“I'm not going to be much company.”
+
+“I don't mind. I don't want to be here by myself.”
+
+“All right. Are you coming now?”
+
+“In a little while. I need to get dressed.”
+
+“I'll be here.”
+
 Noor came in wearing one of Tariq's shirts because nobody had decided yet what to
 do with them. It was too large for her and too familiar to be generous.
 
@@ -7281,9 +7295,7 @@ Mila looked down as if surprised to find feet.
 
 "Fine."
 
-She took off her shoes by stepping on the heel of each with the other foot, which
-made Samira's mother somewhere in the past click her tongue. Samira heard it and
-hated that memory could still be so ordinary.
+She took off her shoes by stepping on the heel of each with the other foot. Leila had clicked her tongue at that on her last visit. Samira heard it again and hated that memory could still be so ordinary.
 
 Mila picked up Amara's bottle.
 

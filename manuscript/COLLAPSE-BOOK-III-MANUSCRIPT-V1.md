@@ -9915,7 +9915,7 @@ He moved the plant clear of the doorway.
 
 When Dina came out, she was arguing with Yara about dinner again. She handed him one of the cups without pausing. There was still tea in it. He carried it upright while they walked to the stop.
 
-# The Next Attempt
+# Where We Begin
 
 Idris had sewn the waistcoat shut.
 
@@ -10319,7 +10319,9 @@ They try other amounts, leaving both orders joined to the question.
 
 Elsewhere, someone asks how to undo a change. Both orders are there before her teacher has thought to compare them. She adds ten instead of a tenth and watches the answers separate.
 
-Her teacher begins where she has stopped him, between the two results.
+“Leave this one here,” she says.
+
+She takes the other attempt back to the step before she added the ten. Her teacher begins there with her.
 
 # Soul
 
@@ -11685,7 +11687,7 @@ He saw her standing there, a saucepan in one hand, waiting for him to finish wha
 
 She moved to another mark.
 
-They worked for nearly an hour. A journey had taken place in the spring. He had given a sentence to her that she thought belonged to Sanna, although she could no longer remember whether she had heard it directly or been told about it. There was a meal he had placed after an argument. Renske remembered it before.
+They worked for nearly an hour. A journey had taken place in the spring. He had given a sentence to her that she thought belonged to Monique, although she could no longer remember whether she had heard it directly or been told about it. There was a meal he had placed after an argument. Renske remembered it before.
 
 “I'll look,” he said.
 
