@@ -2,6 +2,585 @@
 
 Last updated: 2026-09-12
 
+## Book III — Crossing Window omission accepted and integrated
+
+**AUTHOR-APPROVED / COMPLETE.** V2 and its EPUB now match the separately tested
+omission edition: **72,176 words**, down **1,998**. The 2051 public thread and all
+other prose are preserved. The previous V2 manuscript/EPUB pair is saved under
+`V2-BEFORE-CROSSING-WINDOW-CUT-2026-09-12`; the test edition remains unchanged.
+No V3 is created. This supersedes the experiment-only status below.
+
+See [the acceptance, trade-offs and supplied critique](BOOK-III-CROSSING-WINDOW-CUT-ACCEPTANCE-2026-09-12.md).
+The stronger opening sequence is accepted with the loss of Lieke's particular
+human unfairness and early European contrast. No compensating additions or new
+cuts are queued. The broad voice pass stays closed. Exact integration and
+preservation checks pass; EPUBCheck reports no errors or warnings. No commit.
+
+## Book III — separate Crossing Window omission test ready
+
+**AUTHOR-AUTHORIZED EXPERIMENT / REREAD PENDING.** A separate full manuscript
+and EPUB omit only “The Crossing Window,” preserving the following 2051 public
+thread and all other prose. This is **not V3** and does not promote the cut.
+Active V2 remains unchanged at **74,174 words**; the test is **72,176 words**.
+See [the reading copies, trade-offs and checks](BOOK-III-CROSSING-WINDOW-OMISSION-TEST-2026-09-12.md).
+
+The test asks whether earlier variation outweighs losing Lieke's demonstration
+of useful model capabilities and the unfairness of human discretion. No
+compensating explanation is added. Full text, preservation and EPUB checks pass.
+Next: compare the reading experience. No permanent cut or commit.
+
+## Book III — three Body conversation revisions ready for rereading
+
+**AUTHOR-AUTHORIZED / IMPLEMENTED IN V2.** B3P01–03 are revised together under
+the author's instruction to read the whole book afterward. Liu Qian's second
+call turns to the diversion's duration; the clerk directly reports Ms. June's
+consent; Rocha keeps his tide concern as Lia checks the ice work. All other prose
+is unchanged. Active manuscript and matching EPUB: **74,174 words**, down 16.
+
+See [the integration, protections and exact comparison](BOOK-III-BODY-CONVERSATION-INTEGRATION-2026-09-12.md).
+A complete pre-change V2 manuscript/EPUB pair is preserved. Full reading-text
+and preservation checks pass; EPUBCheck reports no errors or warnings. This
+supersedes the one-at-a-time proposal queue below. The broad voice pass stays
+closed; the two weaker echoes and The White Run remain unchanged. Next: the
+author's whole-book reread. No further revision is queued; no commit.
+
+## Book III — focused Body conversation review complete
+
+**AUTHOR-REQUESTED REVIEW / THREE CANDIDATES, PROSE UNCHANGED.** All ten Body
+chapters were reviewed for conspicuous repetition of argumentative patterns,
+using the approved Ayo change as the comparison. Three passages merit a test:
+Arvind's second call to Liu Qian; Ayo's grading of the Ms. June consent report;
+and Lia's early fish-ice/tide exchange with Rocha. Two weaker echoes are retained,
+not queued. See [the findings, exact evidence and full coverage](BOOK-III-BODY-CONVERSATION-PATTERN-REVIEW-2026-09-12.md).
+
+This new author instruction expands the local diagnosis into a scoped Body
+review while leaving the general voice-differentiation pass closed. No wholesale
+removal of corrections, wit or explicit explanation. Accepted revisions remain;
+“The White Run” has no shortening queued. V2 manuscript and EPUB remain **74,190
+words**. Next: B3P01, one passage for judgment. No prose edit, rebuild or commit.
+
+## Book III — approved Ayo exchange integrated
+
+**AUTHOR-APPROVED / COMPLETE.** The exact “Clean Contract” trial passage is now
+in V2 and its matching EPUB: **74,190 words**, down 78. The chapter matches the
+approved trial and every other passage is unchanged. A full pre-change V2
+manuscript/EPUB pair is preserved. See [the diagnosis, exact text and integration](TRILOGY-CONVERSATION-PATTERN-AND-AYO-TRIAL-2026-09-12.md).
+
+Full text and source-preservation checks pass; EPUBCheck reports no errors or
+warnings. This supersedes the pending local trial status below. The broad voice
+pass remains closed; no further passage is queued by this approval. No commit.
+
+## Book III — local Ayo conversation test ready; broad voice pass stays closed
+
+**AUTHOR-REQUESTED RECORD / TRIAL DRAFTED, NOT INTEGRATED.** A supplied critic
+confirms current versions and narrows its voice criticism to predictable
+question-and-correction patterns in institutional scenes, especially Book III.
+The author asks to preserve this diagnosis and test the Ayo exchange. See
+[the diagnosis, qualifications and exact comparison](TRILOGY-CONVERSATION-PATTERN-AND-AYO-TRIAL-2026-09-12.md)
+and [the complete trial chapter](../manuscript/COLLAPSE-BOOK-III-CLEAN-CONTRACT-TRIAL-2026-09-12.md).
+
+One 210-word passage becomes 132 words. The insurer and clerk state their limits;
+Alma's question stays; Ayo's own demonstration-only registration arrives sooner.
+His recognition of the clerk's predicament becomes a brief recollection and wait.
+All other chapter prose is unchanged. Active V2 and its EPUB stay **74,268 words**.
+Next: judge the local trial. The accepted Body revisions and closure of the broad
+voice pass remain in force. No new general sweep, White Run cut, EPUB rebuild
+or commit. The two stages of the supplied critic's response are preserved together.
+
+## Book III — revisions accepted; broad voice pass closed
+
+**AUTHOR-ACCEPTED / COMPLETE.** Retain the rewritten “The Borrowed Shift” and
+revised “The Second Gate” in active V2. Following the supplied positive review,
+the author agrees to close the broad character-voice/authorial-dialogue pass.
+See [the acceptance and preserved review](BOOK-III-VOICE-PASS-ACCEPTANCE-2026-09-12.md).
+This supersedes the pending reading-judgment statuses below; the earlier trial
+records remain provenance.
+
+V2 manuscript and matching EPUB remain **74,268 words**, with all comparison
+versions preserved. No new prose edits or rebuild. Preserve competence and
+contextual variation; the critic's distinctions are not fixed character formulas.
+No further general voice sweep or shortening of “The White Run” is queued.
+Future specific reading evidence may warrant local work. No commit.
+
+## Book III — Borrowed Shift next-shift experiment ready to read
+
+**AUTHOR-AUTHORIZED DRAFT / IN V2, LITERARY JUDGMENT PENDING.** “The Borrowed
+Shift” now takes place on the next shift after Iago's injury. Joana's attempt to
+keep his wages coming leads to his own claim, her specific admission of a failed
+supervision promise, and her handing over assignment duties. Rui's and Lucia's
+help remains real; the claim, the hand's recovery and the relationships are
+unsettled. The new chapter is **2,717 words**, up 438; active V2 and its matching
+EPUB are **74,268 words**.
+
+This supersedes the unresolved choice of rewrite/replacement recorded below for
+this experiment only. The author has authorized a trial, not approved its result.
+See [the experiment, provenance and reading questions](BOOK-III-BORROWED-SHIFT-EXPERIMENT-2026-09-12.md)
+and [the chapter alone](../manuscript/COLLAPSE-BOOK-III-BORROWED-SHIFT-TRIAL-2026-09-12.md).
+A complete pre-change V2 manuscript/EPUB pair is preserved. All other prose,
+including “The White Run,” the revised “The Second Gate” and the final six
+chapters, is unchanged. Full text and source-preservation checks pass; EPUBCheck
+reports no errors or warnings. Next: the author's reading judgment. No commit.
+
+## Book III — Second Gate revised; culpability chapter remains open
+
+**AUTHOR-AUTHORIZED / IMPLEMENTED IN V2.** “The Second Gate” retains the
+travelling freight question and explicit consent/expiry conditions. Its later
+exchange now arranges Berto's promised field walk and the return of boards,
+rather than generating another portable question-list. The final paper list
+remains verbatim. Active V2 manuscript and EPUB: **73,830 words**, down 89.
+A complete pre-change V2 comparison pair is preserved. Full text, source-preservation
+and EPUB checks pass; EPUBCheck reports no errors or warnings. See
+[the revision and Body directions](BOOK-III-SECOND-GATE-AND-BODY-DIRECTIONS-2026-09-12.md).
+
+**NEXT / OPEN:** Preserve culpability as the reason to substantially rewrite
+“The Borrowed Shift” or create a replacement chapter without repeating the same
+dramatic pattern. Neither alternative is selected; current prose remains.
+“The White Run” deliberately lingers in the new world. No shortening is queued;
+a demonstrated reading problem would require careful examination against that
+purpose. All other chapters and V1 remain unchanged. No commit.
+
+## Book III — V2 voice experiment ready for comparison
+
+**AUTHOR-AUTHORIZED AUTONOMOUS REVISION / COMPLETE, READING JUDGMENT PENDING.**
+Book III's working draft is now `manuscript/COLLAPSE-BOOK-III-MANUSCRIPT-V2.md`,
+with a matching V2 EPUB. V1 and its EPUB are preserved unchanged as comparisons.
+The author's reference to “book 1” was explicitly interpreted in context as
+Book III; no Book I revision was made.
+
+Fourteen passage changes across ten chapters preserve conscious competence while
+varying speech and reducing finished authorial formulations. V2 is **73,919
+words**, 82 fewer than V1. The final six chapters are byte-identical. All eight
+firmer review findings and all seven conditional findings have dispositions;
+not all conditional lines are changed. See
+[the integration and comparison record](BOOK-III-V2-VOICE-INTEGRATION-2026-09-12.md).
+
+This author instruction supersedes the earlier one-passage-at-a-time approval
+queue for this experiment. The pass is implemented on assistant judgment; the
+wording remains for the author to assess. Full reading-text, structure, source
+preservation and EPUB checks pass; EPUBCheck reports no errors or warnings.
+Next: the author's comparison of V1 and V2. No commit.
+
+## Book III — editorial voice and competence review
+
+**AUTHOR-REQUESTED / SECOND REVIEW COMPLETE, PASSAGE DECISIONS PENDING.** Preserve
+conscious competence while differentiating attention, values, speech and the
+limits of knowledge at the time of action. Do not repair shared authorial voice
+by making the cast less capable. See [the active review](BOOK-III-V1-VOICE-AND-COMPETENCE-REVIEW-2026-09-12.md)
+and its linked author-supplied critique with the later competence correction.
+
+All eighteen chapters of active Book III V1 have been reviewed. Eight firmer
+candidates and seven conditional findings are recorded with chapter/cast coverage,
+repair directions, costs and retention recommendations. The manuscript and EPUB
+remain unchanged at 74,001 words. Findings require passage judgment before
+integration; this is not a structural expansion or a new Moth scene. Next: trial
+B3V01, Joana’s admission in “The Borrowed Shift,” then continue one passage at a
+time. No wording changes are approved by completion of the review.
+
+## Book II — whole-book ordinary-life pass complete in V6
+
+**AUTHOR-AUTHORIZED EXPERIMENT / INTEGRATED FOR COLD READING.** The author asks
+to continue through the entire book and compare the versions afterward, replacing
+the one-passage-at-a-time workflow for this pass. All 37 narrative chapters were
+reviewed; eight receive expansions, adding **1,885 words**. V6 manuscript and EPUB
+now contain **53,846 words**, with the same chapters plus Before Agency.
+
+See [the integration and review record](BOOK-II-V6-ORDINARY-LIFE-INTEGRATION-2026-09-12.md).
+The changes run from Moth's early coffee visit through the hearing aftermath.
+Case evidence and outcomes, JANUS and the memorial remain intact. The completed
+voice pass and Meridian experiment are retained. The active pair is validated;
+EPUBCheck reports no errors or warnings.
+
+V5 remains unchanged. A complete V6 comparison pair from before this pass is
+preserved as `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V6-BEFORE-ORDINARY-LIFE-2026-09-12.md`
+and its matching EPUB. That pair isolates this pass for comparison if desired.
+Next: the author's cold-reader comparison. No passage approval blocks completion;
+the experiment's literary effect remains to be judged. No commit or external
+critic contact. Earlier trial statuses below are provenance, superseded here.
+
+## Book II — ordinary-life pass, first early trial
+
+**AUTHOR DIRECTION / FIRST PASSAGE DRAFTED, NOT INTEGRATED.** Address physical
+immediacy throughout the book by letting ordinary life continue alongside the
+investigation's rising unease. The author rejects leaving the main repair until
+the hearing aftermath. Start early; review one passage at a time.
+See [the pass record](BOOK-II-ORDINARY-LIFE-PASS-2026-09-12.md).
+Trial 01 expands Moth's café encounter in “Under Review” by 171 words. The complete
+chapter is in `manuscript/COLLAPSE-BOOK-II-ORDINARY-LIFE-TRIAL-01-2026-09-12.md`.
+V6 and its EPUB remain unchanged at 51,961 words. Next: judge the café passage.
+The four Meridian changes remain provisional within V6; this is separate work.
+
+## Book II — V6 working draft: Elias in the Meridian photograph
+
+**AUTHOR-AUTHORIZED NEW VERSION / DRAFTED FOR REVIEW.** Book II's working
+manuscript is now `manuscript/COLLAPSE-BOOK-II-MANUSCRIPT-V6.md`, with a matching
+V6 EPUB. V5 and its EPUB are preserved unchanged as comparisons. V6 tests the
+author's correction that Meridian must enter the investigation: Hélène identifies
+Elias as her seminar inviter; Moth brings the connection to Anouk; Anouk questions
+her father; their later exchange reflects the earlier family disclosure.
+
+See [the V6 revision record](BOOK-II-V6-MERIDIAN-DISCOVERY-2026-09-12.md).
+**51,961 words**, up 273, across four changed chapters; 37 narrative chapters
+plus Before Agency. All other prose is unchanged. Matching EPUB validated with
+no errors or warnings. New wording remains provisional for author review.
+This supersedes the earlier name-only trial direction below. The hearing
+callback remains rejected; JANUS and the memorial retain their existing form.
+The voice pass stays complete. Next: review the four passages one at a time.
+No commit.
+
+## Book II — Meridian trial revised to leave recognition to the reader
+
+**AUTHOR DECISION / TRIAL UPDATED, NOT INTEGRATED.** Remove Moth's explicit
+recollection at the hearing. The trial now adds only the 84-word Lille photograph
+passage; its hearing chapter matches active V5 exactly. See
+[the trial record](BOOK-II-MERIDIAN-PHOTOGRAPH-TRIAL-2026-09-12.md).
+The original paired experiment remains documented as provenance. Active V5 and
+EPUB are unchanged at **51,688 words**; Lille integration is not yet requested.
+
+## Book II — early Meridian recognition trial
+
+**AUTHOR-REQUESTED EXPERIMENT / NOT INTEGRATED.** A photograph in Hélène's
+apartment supplies “Meridian Spring Seminar, 2031”; one sentence at the hearing
+recalls it. The trial adds 95 words across two complete chapter excerpts.
+See [the trial record](BOOK-II-MERIDIAN-PHOTOGRAPH-TRIAL-2026-09-12.md).
+The author protects JANUS as a late shock and Book III setup; no expansion of
+its implications is proposed. The earlier hotel scene is provenance, not an
+approved restoration. Active V5 and EPUB remain at **51,688 words**.
+Next: judge the paired passages. The completed voice pass remains closed.
+
+## Book II voice and authorial-dialogue pass complete
+
+**AUTHOR-REVIEWED / COMPLETE.** B2C08 retains Samira's “I know it as information.”
+All twelve stronger findings and eight conditional passages have final
+dispositions. Seventeen passage edits are integrated; six passages were
+explicitly retained by the author. The additional Lena convenience follow-up
+was reviewed and retained. No proposal or approved edit remains pending in this
+pass. Rejected experiments and prior statuses remain as provenance in
+[the completed review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+
+Active V5 and EPUB: **51,688 words, 37 narrative chapters plus Before Agency**.
+Completion audit confirms all approved and retained wording. Both active files
+remain byte-identical to the latest fully validated pair; no rebuild required.
+This closes the voice pass only; it does not complete unrelated Book II work,
+including the deferred “Vacant But Covered” restoration. No commit.
+
+## Book II — Dries's reachability reply retained; Aftercare last
+
+**AUTHOR DECISION / KEEP.** B2C07 retains “Everyone can be reached. That is the
+problem.” No manuscript or EPUB change; V5 remains **51,688 words**.
+B2C08 recommends keeping Samira's “I know it as information” in Aftercare.
+The separately noted Lena convenience line has also been reviewed and retained
+on assistant judgment. See
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2C08 is the final passage awaiting author judgment; no approved edit is pending.
+
+## Book II — Dries's grammar passage retained; reachability reply next
+
+**AUTHOR DECISION / KEEP.** B2C06 retains “The grammar did it” and its context.
+No manuscript or EPUB change; V5 remains **51,688 words**. B2C07 recommends
+keeping his later “Everyone can be reached” reply; see
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Aftercare is the remaining conditional passage after this one.
+
+## Book II — Maud's parenting exchange retained; Dries next
+
+**AUTHOR DECISION / KEEP.** B2C05 retains the complete parenting exchange,
+including “That is a role?” / “It is most of parenting.” The proposed cut is
+rejected; no manuscript or EPUB change. V5 remains **51,688 words**.
+B2C06 recommends keeping Dries's “The grammar did it” passage; see
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+His reachability reply and Aftercare remain to be reported.
+
+## Book II — Maud's gesture retained; parenting exchange next
+
+**AUTHOR DECISION / KEEP.** B2C04 retains “Because some gestures are for the
+person making them.” No manuscript or EPUB change; V5 remains **51,688 words**.
+B2C05 recommends keeping Maud's “Be available and underqualified” but cutting
+the subsequent role/parenting exchange. Proposal only; see
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Dries and Aftercare remain to be reported.
+
+## Book II — Samira's reply integrated; Maud's gesture reviewed
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2C03 gives Samira “I don't know what else
+to say.” Active V5 and EPUB: **51,688 words**, two added. Comparison preserved;
+only EPUB `ch017.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. B2C04 recommends keeping Maud's gesture explanation; no change
+is proposed. See [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Maud's parenting exchange, Dries and Aftercare remain to be reported.
+
+## Book II — Noor's reassurance integrated; Samira's repeated answers next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2C02 gives Noor “If you change your mind
+in there, just tell me.” Active V5 and EPUB: **51,686 words**, five added.
+Comparison preserved; only EPUB `ch038.xhtml` changed. Exact-delta, full reading
+text, XML, links and EPUBCheck pass. B2C03, one reply within Samira's repeated
+“yes” answers, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Maud, Dries and Aftercare conditional dispositions remain to be reported.
+
+## Book II — Jorien retained; Noor's door reassurance next
+
+**AUTHOR DECISION / KEEP.** B2C01 retains Jorien's “Badly”: the author points
+to the established shorthand of “ask badly.” The proposed replacement is
+rejected; no manuscript or EPUB change. Active V5 remains **51,681 words**.
+B2C02, Noor's “Knowing is allowed to change” at the gathering, is proposed only
+in [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Other conditional findings still need disposition.
+
+## Book II — Moth integrated; conditional findings under review
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V01 uses the refined Havenlicht answer.
+Active V5 and EPUB: **51,681 words**, five added. Comparison preserved; only
+EPUB `ch012.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. All twelve stronger findings now have approved dispositions.
+The conditional reread is underway; B2C01, Jorien's “Badly” reply, is proposed
+only in [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+No approved edit remains unapplied. Conditional review is not yet complete.
+
+## Book II — Ruben's Marc sentence integrated; return to B2V01
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V12d gives Ruben “Now they're trying to
+make it all Marc's fault.” Active V5 and EPUB: **51,676 words**, one removed.
+Comparison preserved; only EPUB `ch024.xhtml` changed. Exact-delta, full reading
+text, XML, links and EPUBCheck pass. The local Ruben review is complete.
+Return to B2V01, Moth's “Reality was persuaded” answer: a refined proposal is
+recorded in [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+It remains unapproved. Conditional findings still need disposition afterward.
+
+## Book II — Ruben's reputation reply integrated; Marc explanation next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V12c gives Ruben a direct account of
+people being told about his failure before he speaks. Active V5 and EPUB:
+**51,677 words**, five removed. Comparison preserved; only EPUB `ch024.xhtml`
+changed. Exact-delta, full reading text, XML, links and EPUBCheck pass.
+B2V12d, “make Marc mean a room,” is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Conditional findings still need review; B2V01 remains unapproved.
+
+## Book II — Ruben's firewall explanation retained with revised opening
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V12b uses “No. They didn't need to erase it”
+and preserves the original firewall, full list of obstacles and conclusion.
+The author rejected the broader simplification because it lost menace and
+antagonist agency. Active V5 and EPUB: **51,682 words**, four added. Comparison
+preserved; only EPUB `ch024.xhtml` changed. Exact-delta, full reading text, XML,
+links and EPUBCheck pass. B2V12c, Ruben's carried-forward reputation, is proposed
+only in [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Remaining Ruben passages and conditional findings still need review;
+B2V01 remains unapproved.
+
+## Book II — Ruben's affection reply integrated; warning context next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V12a gives Ruben “Yes. I still like him.”
+Active V5 and EPUB: **51,678 words**, three removed. Comparison preserved;
+only EPUB `ch024.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. B2V12b, the obstacles surrounding his warning, is proposed only
+in [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Remaining Ruben passages and conditional findings still need review;
+B2V01 remains unapproved.
+
+## Book II — Samira's shirt reply integrated; Ruben next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V11 gives Samira “I don't know either”
+when Mila explains where she put Tariq's shirt. Active V5 and EPUB: **51,681
+words**, four removed. Comparison preserved; only EPUB `ch017.xhtml` changed.
+Exact-delta, full reading text, XML, links and EPUBCheck pass. B2V12a, Ruben's
+affection for Marc, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Further B2V12 passages still require individual judgment. B2V01 remains unapproved.
+
+## Book II — Noor integrated; Samira's shirt reply next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V10 gives Noor an ordinary snack offer
+in place of the citizenship/analysis exchange. Active V5 and EPUB: **51,685
+words**, five added. Comparison preserved; only EPUB `ch017.xhtml` changed.
+Exact-delta, full reading text, XML, links and EPUBCheck pass. B2V11, Samira's
+reply about where Tariq's shirt belongs, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Marije–Harun integrated; Noor next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V09 lets Harun maintain his objection
+without matching Marije's cousins metaphor. Active V5 and EPUB: **51,680
+words**, two added. Comparison preserved; only EPUB `ch021.xhtml` changed.
+Exact-delta, full reading text, XML, links and EPUBCheck pass. B2V10, Noor's
+snack offer, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Harun integrated; Marije–Harun exchange next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V08 replaces Harun's injury explanation
+with his offer to read Anouk's notes. Active V5 and EPUB: **51,678 words**, seven
+added. Comparison preserved; only EPUB `ch023.xhtml` changed. Exact-delta,
+full reading text, XML, links and EPUBCheck pass. B2V09 is proposed only:
+retain Marije's accusation and let Harun resist without a matching punchline.
+See [the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Lio's refusal integrated; Harun next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V07 replaces Lio's diagnosis of Mila's
+motive with “I'm not opening it just because you keep telling me to.” Active
+V5 and EPUB updated: **51,671 words**, six removed. Comparison preserved;
+only EPUB `ch032.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. B2V08, Harun's offer to help, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Lio's objects remark integrated; refusal next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V06 replaces Lio's objects maxim with
+a glance at Tijn's wrist and “I'm just glad it wasn't my hand.” Active V5 and
+EPUB updated: **51,677 words**, two added. Comparison manuscript preserved;
+only EPUB `ch010.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. B2V07, Lio's refusal on the roof, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Anouk integrated; Lio next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V05 replaces Anouk's meeting-place maxim
+and the dependent report banter with a practical contact attempt and Moth's
+“Try it.” Active V5 and EPUB updated: **51,675 words**, eighteen removed.
+Comparison manuscript preserved; only EPUB `ch023.xhtml` changed. Exact-delta,
+full reading text, XML, links and EPUBCheck pass. B2V06, Lio's objects remark,
+is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Maud integrated; Anouk next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V04 replaces Maud's furniture metaphor
+with “You can go separately if you want. I'm staying with Samira.” Active V5
+and EPUB updated: **51,693 words**, two added. Comparison manuscript preserved;
+only EPUB `ch013.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. B2V05, Anouk's meeting-place exchange, is proposed only in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V01 remains unapproved.
+
+## Book II — Lena integrated; Maud next
+
+**AUTHOR-APPROVED / IMPLEMENTED.** B2V03 replaces Lena's moral warning with
+“Don't tell him how much easier it would make your work, either.” Active V5
+and EPUB updated: **51,691 words**, two added. Comparison manuscript preserved;
+only EPUB `ch012.xhtml` changed. Exact-delta, full reading text, XML, links and
+EPUBCheck pass. See the integration and B2V04 proposal in
+[the review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+B2V04, Maud's travel decision, is proposed only. B2V01 remains unapproved.
+
+## Book II voice review — Lena's warning proposed
+
+**PROPOSAL ONLY.** The author resumes the review after both recaps. B2V03 tests
+replacing “You will want to” / “Yes” / “Do not make wanting noble” with Lena's
+practical warning against telling Dries how much memory access would help Moth's
+work. See [the proposed passage](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+No manuscript or EPUB changes. B2V01 remains unapproved; B2V02 is integrated.
+
+## Before Chrysalis integrated — 12 September 2026
+
+**AUTHOR-SUPPLIED / IMPLEMENTED.** The seven-paragraph recap is inserted verbatim
+after Book III's title and before Body / “The Shaded Line.” The active V1 EPUB
+includes it as separate front matter with entries in both contents formats.
+Current manuscript: **74,001 words**, 220 added including the heading. Prior
+manuscript preserved; all existing chapter XHTML remains byte-identical.
+Full text, XML, links, navigation and EPUBCheck pass. See
+[the integration record](BOOK-III-BEFORE-CHRYSALIS-INTEGRATION-2026-09-12.md).
+Book II's next unpresented voice finding remains B2V03; B2V01 remains unapproved.
+
+## Book II recap and Ruben integrated; casualty error corrected — 12 September 2026
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** The supplied “Before Agency” recap appears
+once before the first movement and “Aftercare,” with its own EPUB contents entry.
+B2V02, Ruben's handshake reply, is integrated. The author clarifies that Tariq
+is Amsterdam's only fatality: preserve the recap's “One person died” and repair
+the contradictory plural-death wording in “Cleared” to “people had needed help.”
+
+Current V5 and EPUB: **51,689 words, 37 narrative chapters plus the recap**.
+Pre-pass manuscript preserved. Full text, XML, links, both contents orders and
+EPUBCheck pass. See [the integration record](BOOK-II-BEFORE-AGENCY-AND-RUBEN-INTEGRATION-2026-09-12.md).
+B2V01 remains unapproved. B2V03 is the next unpresented voice finding.
+
+## Book II voice review resumed — B2V02 proposed
+
+The author asks to continue after the opening Recall integration. Next passage
+for judgment: Ruben's handshake refusal in “Bad With Context,” B2V02 in
+[the voice review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+A conversational refusal replaces the proposed literary maxim in the trial
+only. B2V01 remains unapproved; continuing the findings did not approve it.
+No additional manuscript or EPUB changes.
+
+## Book II opening Recall exchange integrated — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** “Aftercare” now presents Samira deliberately
+addressing Recall in thought, receiving its distinct inward voice and continuing
+the spoken conversation from shared household information. This is the revised
+trial, without the earlier wording suggesting subvocalization. Active V5 and
+EPUB updated: **51,509 words, 37 chapters**, 37 words added. Comparison preserved;
+only EPUB `ch002.xhtml` changed. Full text, XML, links and EPUBCheck pass.
+See [the integration record](BOOK-II-AFTERCARE-RECALL-TRIAL-2026-09-12.md).
+Resume the voice review with B2V01; no other candidate has been approved.
+
+## Book II opening Recall trial — 12 September 2026
+
+**AUTHOR-REQUESTED EXPERIMENT / NOT INTEGRATED.** A local “Aftercare” trial lets
+Samira ask Recall inwardly and receive an answer from household messages shared
+with Noor. Her spoken reply continues from that unspoken information. A full
+standalone chapter preserves all other prose. See
+[the trial record](BOOK-II-AFTERCARE-RECALL-TRIAL-2026-09-12.md).
+Next: judge this passage. Active V5 and EPUB remain unchanged. B2V01 in the
+voice review remains proposed and unapproved; the review resumes afterward.
+
+## Book II voice and authorial-dialogue read complete — 12 September 2026
+
+**AUTHOR-REQUESTED REVIEW / PROPOSALS ONLY.** All 37 chapters of active Book II
+V5 were read for shared character voices and dialogue explaining the chapter's
+meaning. Twelve stronger passage candidates, conditional findings, character
+comparisons and protections are recorded in
+[the full review](BOOK-II-V5-VOICE-AND-AUTHORIAL-DIALOGUE-REVIEW-2026-09-12.md).
+Continue one passage at a time, beginning with B2V01: Moth's “Reality was
+persuaded” answer in “The Protected Man.” The plain-language trial is not yet
+approved. Manuscripts and EPUBs remain unchanged; V5 is 51,472 words.
+The deferred “Vacant But Covered” restoration remains a separate task.
+
+## New Book I cover integrated — 12 September 2026
+
+**AUTHOR-REQUESTED / IMPLEMENTED.** The supplied yellow *Emergence* cover with
+the red puffin mug is now embedded in `books/Collapse - Emergence.epub`.
+Current cover: `cover-art/EMERGENCE-COVER-V3.png`; use this path for future EPUB
+builds. This supersedes V2, including its omission of the series label.
+Only the embedded image changed; all other EPUB entries are byte-identical.
+The manuscript remains at **66,712 words, 47 chapters**. Earlier covers remain
+preserved. See [source and build reference](../cover-art/EMERGENCE-COVER-V3-PROVENANCE.md).
+
+## Monique rename and voice review complete — 12 September 2026
+
+**AUTHOR-APPROVED M01 INTEGRATED.** Monique's tomato-plant reply now begins
+“Far too many” and recalls carrying six plants. Active Book I V7 and EPUB
+updated: **66,712 words, 47 chapters**, six words added. The prior manuscript
+is preserved; only EPUB `ch034.xhtml` changed. Full text, XML, links and
+EPUBCheck pass. All surrounding prose and Books II and III remain unchanged.
+
+The rename and bounded voice review are complete. Monique replaces Sanna in
+Books I and III; Sanne remains unchanged. Capitals, laundry and market dialogue
+remain protected. No trial or approved edit is pending. See
+[the integration record](BOOK-I-MONIQUE-RENAME-AND-VOICE-2026-09-12.md).
+No commit.
+
+## Sanna renamed Monique; one voice trial proposed — 12 September 2026
+
+**AUTHOR-REQUESTED RENAME IMPLEMENTED / ASSISTANT-SELECTED NAME.** Monique
+replaces Sanna to distinguish her from Sanne Kooijman. All 30 Book I references
+and one Book III reference are updated, together with both EPUBs; comparisons
+are preserved. Only the name changes. Full text, XML, links and EPUBCheck pass.
+Book II remains unchanged. Historical drafts and quoted decisions retain Sanna.
+
+The bounded dialogue review recommends one small dinner trial (M01), not yet
+integrated. The prior capitals and laundry approvals remain intact. See
+[the rename record and proposal](BOOK-I-MONIQUE-RENAME-AND-VOICE-2026-09-12.md).
+Next: judge the tomato-plant reply. No commit.
+
 ## Niels–Bram conversation test complete — 12 September 2026
 
 **AUTHOR-APPROVED NB01 INTEGRATED / BOUNDED REVIEW COMPLETE.** Bram's estimate

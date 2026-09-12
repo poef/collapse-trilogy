@@ -89,6 +89,21 @@ Current story contact:
 
 She must not exist only to make Pieter legible to the public. Her own career, ethics, aesthetic commitments, relationships, failures, and changing appetite for the project need independent weight.
 
+## Middennet colleague and friend — **Monique** (formerly Sanna)
+
+**12 September 2026 author-requested rename, implemented:** Monique is the
+assistant-selected replacement for Sanna, avoiding confusion with Sanne Kooijman
+in Book II. Earlier drafts and review quotations retain Sanna as provenance.
+
+She works with Renske at Middennet, shares her ordinary social life, and knows
+Renske's mother well enough to help her home from the market. Preserve her
+independent attention at the dinner, willingness to admit a mistake and direct
+practical help. The rename changes no biography or relationship. The capitals
+and laundry replies retain their earlier author approvals. The approved dinner
+reply now recalls carrying the plants rather than correcting their total count.
+The rename and bounded review are complete; see
+`planning/BOOK-I-MONIQUE-RENAME-AND-VOICE-2026-09-12.md`.
+
 ## Neural-company founder and connected advocate — **Leila** [PROVISIONAL test name]
 
 Founder or scientific leader of the neural-interface company Pieter acquires.

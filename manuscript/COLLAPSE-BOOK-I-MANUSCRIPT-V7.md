@@ -5836,7 +5836,7 @@ They sat near the window. Someone asked about the roof aerial. Renske told them 
 
 “In the stairwell. There must have been thirty plants.”
 
-“Twenty-four,” Monique said from across the table. “I carried six.”
+“Far too many,” Monique said from across the table. “I had six of them to carry.”
 
 “We both carried six.”
 

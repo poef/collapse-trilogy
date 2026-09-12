@@ -5,6 +5,21 @@
 ---
 
 
+# Before Agency
+
+Recall began as an aid to memory and communication. Users could deliberately record information, confirm its contents and retrieve it with its sources. The system could also generate reconstructions, though these could feel like memories despite being inferred.
+
+As personal systems became connected, they developed into infrastructure for coordinating transport, care and emergency responses. A right to opacity allowed people to refuse reconstruction and preserve statements without having their meaning replaced by an institutional interpretation. In emergencies, those statements did not automatically prevent action.
+
+In October 2048, flooding at Amsterdam Centraal led to an evacuation. The isolation doors closed despite an unresolved warning that someone remained below. One person died.
+
+The subsequent examination found that an emergency setting had allowed the closure decision to settle eleven seconds earlier than ordinary policy. Corroborating evidence arrived within that interval. It would otherwise have required direct review, though whether that would have prevented the death remained unknown.
+
+The setting’s approval relied on supposedly current independent assurance attributed to a consultancy dissolved in 2011. A copy was preserved for investigation.
+
+---
+
+
 ## I. Aftercare
 
 
@@ -44,20 +59,23 @@ Tuesday and put it back both times, each time less carefully.
 
 "The liaison is waiting," Noor said.
 
-"Which one?"
+Samira directed the thought to Recall. *Which one?*
 
-"The civic one."
+Recall's familiar voice answered inside her head.
+
+> The civic liaison. Noor asked it to wait.
+
+The answer came from the household messages she and Noor shared. She could
+listen to the exchange if she wanted.
 
 There were four liaisons now. Family. Civic. Incident. Memory. They had different
 voices and the same patience.
 
-Samira said, "Tell it to wait."
+"Tell it again," Samira said.
 
-"I did."
+Noor waited a moment.
 
-"What did it say?"
-
-"That there is no time pressure."
+"It says there is no time pressure."
 
 Noor's mouth changed, almost a smile and then not.
 
@@ -2001,7 +2019,7 @@ campaign. Mila preferred crying. Campaigns lasted longer.
 
 "Only because everyone keeps being stupid with objects."
 
-Lio said, "Objects are how people practice being stupid safely."
+Lio looked at Tijn's wrist. "I'm just glad it wasn't my hand."
 
 Tijn pointed at them. "That is why you are our moral philosopher."
 
@@ -2457,11 +2475,7 @@ meeting."
 
 "I will not ask," Moth said.
 
-"You will want to."
-
-"Yes."
-
-"Do not make wanting noble."
+"Don't tell him how much easier it would make your work, either."
 
 Moth looked briefly at Maud.
 
@@ -2676,8 +2690,7 @@ Moth looked at Samira.
 
 Samira said, "Say it."
 
-Moth said, "Reality was persuaded to treat your support structure as continuous
-even after the institution ended."
+Moth said, "Havenlicht was gone, but the people who took over your support could still act on the permission you'd given it."
 
 Dries sat back.
 
@@ -3237,7 +3250,7 @@ Maud laughed.
 
 "Because separate routes preserve witness independence."
 
-"Or because separating frightened people is how furniture wins."
+"You can go separately if you want. I'm staying with Samira."
 
 Lena helped Dries into a taxi with no visible argument and the accumulated force of
 many invisible ones. He would not go to The Hague. He had spent the part of himself
@@ -5274,17 +5287,17 @@ Samira looked at her hands.
 "Some. At the school more. At the fact that a person can quote you and be right
 and still make my day worse."
 
-Noor said, "That is advanced citizenship."
+Noor said, "I'm going to get something to eat. Do you want anything?"
 
 Mila looked at her.
 
-"Is that comfort?"
+"Is that supposed to help?"
 
-"No. It is analysis with snacks available."
+"A bit, maybe. I'm hungry anyway."
 
-"What snacks?"
+"What have we got?"
 
-"I hoped you would be distracted by the category."
+"I'll have a look."
 
 Mila sat then, because irritation had given her something ordinary to do with her
 body. Noor stood and opened the cupboard where snacks lived in theory. In practice
@@ -5416,7 +5429,7 @@ Mila's face tightened.
 
 "You always say yes now."
 
-"Only when it is true."
+"I don't know what else to say."
 
 "You used to fix things."
 
@@ -5586,11 +5599,7 @@ Samira looked at her.
 
 "I didn't know where it should go."
 
-"No."
-
-"No what?"
-
-"It doesn't have a should."
+"I don't know either."
 
 Mila hated that. Samira could see it. She hated it too.
 
@@ -5702,7 +5711,7 @@ She called him. A tram passed outside his window, loud enough to interrupt his f
 
 "I know. I was mostly talking to myself."
 
-He wanted named emergency contacts too. At Amsterdam, people had died while jurisdictions worked out who could answer for a particular stretch of infrastructure. That had not all been caused by the changed profile. Moth let him finish. She would need him to defend that position in front of someone who could disagree with him without being treated as bereaved.
+He wanted named emergency contacts too. At Amsterdam, people had needed help while jurisdictions worked out who could answer for a particular stretch of infrastructure. That had not all been caused by the changed profile. Moth let him finish. She would need him to defend that position in front of someone who could disagree with him without being treated as bereaved.
 
 At 16:11 the first candidates appeared. A retired liaison in Groningen. A school reviewer near Almere. A former standards observer attached to a care federation in Lille.
 
@@ -6122,9 +6131,7 @@ Harun said, carefully, "It may be privacy minimization."
 
 "Those are cousins."
 
-"They are not always cousins."
-
-"Today they look related."
+"We don't know why it changed, Marije. That's all I'm saying."
 
 The room offered a conflict-management pause.
 
@@ -6470,7 +6477,7 @@ Harun said, "I can hold the case."
 
 "You already have it."
 
-"I mean without making it an injury."
+"I know. I'll read your notes. You don't have to explain it all now."
 
 That was why she liked him, when she remembered to. Harun did not often rescue
 people. He moved weight a little closer to himself and pretended it had always
@@ -6587,19 +6594,9 @@ no one important."
 
 "That sounds like a place that will remember us."
 
-"Every place remembers. Choose ugly places. They remember less elegantly."
+"Probably. But I might be able to get a message to him there."
 
-Moth's mouth moved.
-
-"Do not put that in a report," Anouk said.
-
-"I was deciding not to."
-
-"Slowly."
-
-"Yes."
-
-That yes was allowed.
+"Try it."
 
 Anouk checked the time. Seven minutes gone. Two left to become employable again.
 
@@ -6733,8 +6730,7 @@ He considered this and seemed to approve reluctantly.
 
 "Because of the fingers?" Moth asked.
 
-"Because people make injury into character before they know what else to do with
-it."
+"I'd rather not spend the morning talking about my hand. Can we sit down?"
 
 He sat at a table near the closed storage door and put the box on the chair beside
 him.
@@ -6769,7 +6765,7 @@ Anouk waited.
 
 "That sounds like affection."
 
-"It is. That is allowed to survive accuracy."
+"Yes. I still like him."
 
 "Is he the answer?"
 
@@ -6890,7 +6886,7 @@ with a woman inside it."
 
 Ruben shook his head.
 
-"Erasure is vulgar. They built a firewall around it. Fire aftermath. Insurance
+"No. They didn't need to erase it. They built a firewall around it. Fire aftermath. Insurance
 dispute. Staff-impact context. Operational learning. Privacy-limited custody. My
 own reliability file. Every layer had a reason. Together they made the obvious
 question expensive enough that decent people stopped asking it by accident."
@@ -6902,8 +6898,7 @@ open without making the review more true.
 
 Ruben laughed once.
 
-"That was the phrase. Very clean. Very portable. After that, no room met me
-without bringing the room where I had failed."
+"That was the phrase. After that, anyone I spoke to had already been told how I'd failed."
 
 "Did you fail?"
 
@@ -6967,7 +6962,7 @@ about me."
 
 "And now?"
 
-"Now someone is trying to make Marc mean a room. I liked him enough to dislike
+"Now they're trying to make it all Marc's fault. I liked him enough to dislike
 that."
 
 Affection again. Accuracy again. Anouk was beginning to hate how often they could
@@ -8415,8 +8410,7 @@ message.
 
 Lio looked at her.
 
-"You are allowed to want to hurt yourself and still not be in charge of my
-hands."
+"I'm not opening it just because you keep telling me to."
 
 Tijn made a low sound.
 
@@ -9664,7 +9658,7 @@ Noor had touched her wrist.
 
 "I know."
 
-"Knowing is allowed to change."
+"If you change your mind in there, just tell me."
 
 Mila had nodded, and kept walking.
 

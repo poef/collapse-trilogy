@@ -1,6 +1,6 @@
 # Canon
 
-Last updated: 2026-09-10
+Last updated: 2026-09-12
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
@@ -87,6 +87,13 @@ These choices remain removable if prose produces a stronger form. Do not formall
 
 ## Tariq and the rupture
 
+- **AUTHOR CLARIFICATION — 2026-09-12:** Tariq is the only fatality at Amsterdam
+  Centraal in October 2048. Do not infer additional deaths from affected families
+  or institutional delays. Book II V5's former “people had died” wording was a
+  continuity error and is corrected to “people had needed help.” The Book I
+  outcome and uncertainty about whether direct review could have saved Tariq
+  remain unchanged. See `planning/BOOK-II-BEFORE-AGENCY-AND-RUBEN-INTEGRATION-2026-09-12.md`.
+
 - **PROVISIONAL CURRENT:** Tariq dies in a major mature-infrastructure event after enough independent life has been established that his death takes a person rather than a plot mechanism.
 - **PROVISIONAL CURRENT:** Amsterdam Centraal is re-promoted as Book I's catastrophe/climax. **OPEN:** exact Tariq death mechanics and exact JASON intervention mechanics; existing scene prose remains quarry until re-earned.
 - **PROVISIONAL CURRENT:** The system should work well enough that many people survive because it works. Tariq's death must not prove “automation bad,” “manual fallback good,” or that Pieter's philosophy is correct.
@@ -109,6 +116,13 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **QUARRY / NOT CURRENT:** book-as-spell as a known or proven mechanism.
 
 ## Character rule
+
+- **AUTHOR-REQUESTED RENAME — 2026-09-12 / IMPLEMENTED:** Renske's Middennet
+  colleague and friend is **Monique**, formerly Sanna, to distinguish her from
+  Book II's Sanne Kooijman. Monique is the assistant-selected replacement under
+  the author's rename request. All active Book I and Book III references are
+  updated; historical drafts and quoted decisions retain the old name. No
+  relationship or biography changes. See `planning/BOOK-I-MONIQUE-RENAME-AND-VOICE-2026-09-12.md`.
 
 For a plot-important scene, ask whether it could happen to a different character without changing much. If yes, it may still be architecture wearing a person's face.
 
