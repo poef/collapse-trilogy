@@ -1,5 +1,180 @@
 # Decisions
 
+### 2026-09-12 — Approve Marit and Koen's onion exchange
+
+**AUTHOR-APPROVED / PENDING COMBINED INTEGRATION.** Keep Marit's trial reply,
+“Well, that’s one ingredient. What are we putting with it?” and replace Koen's
+reply with the author's “You decide, I’ve brought the important bit.” Preserve
+that exact wording and comma. This supersedes the first trial retaining Koen's
+original reply and the assistant's subsequent “I thought you might have something”
+alternative. See VR05 in the Book I character wit and voice review. Five local
+changes are now approved for the combined pass; manuscript and EPUB unchanged.
+
+### 2026-09-12 — Refine the voice pass and approve four local trials
+
+**AUTHOR-DECIDED APPROACH / FOUR WORDINGS APPROVED, NOT YET INTEGRATED.** The
+author identifies condensed delivery and uniform availability for repartee as
+better targets than removing suitable jokes. Speech should vary with tiredness,
+sadness, distraction and circumstances while motivations and character remain
+recognizable. Avoid fixed verbal signatures or making everyone more verbose.
+
+The game earns more joking and a shared rhythm; give it a lighter touch than the
+initial review proposed. Protect Tariq, including his uselessness, and protect
+Samira and Renske for this pass. Saskia and her partner's jokes belong to a long
+shared life negotiating communication difficulties through dark humour; vary
+delivery where useful while preserving that relationship. Other characters are
+available for review, not automatically in need of changes.
+
+The author approves the four presented trials for Niels, Noor, Jules and Sanna,
+with Sanna's final phrase corrected to “I’ll text you in capitals.” Preserve the
+exact approved text in [the review's VR01–VR04 ledger](planning/BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md#author-response-and-approved-trials).
+The accepted trade-off is less polished snap where it lets the speaker sound more
+particular and occupied by the scene. This supersedes the assistant's original
+priority order, not earlier author protections of Neer or other retained passages.
+
+Record for the combined revision pass. Active manuscript and EPUB remain unchanged;
+no other review findings are approved as edits. No commit requested or made.
+
+### 2026-09-12 — Approve and integrate the extended Enkhuizen chapter
+
+**AUTHOR-APPROVED / IMPLEMENTED.** Following the revised trial centred on Samira
+teaching Younes and the supplied critic's positive assessment, the author approves
+using the extension with its current ending and requests integration. The combined
+trial is now in Book I V7 verbatim except for its chapter heading level, with the
+matching active EPUB updated. The ferry prose remains unchanged.
+
+This explicitly supersedes the 11 September decision to end the chapter at the
+ferry arrival. Gain: more time with the children acting together, Samira helping
+Younes manage inward Recall while retaining his curiosity, and practical museum
+life. Cost accepted: a longer quiet chapter and the loss of the cracker passage's
+position as the final beat. Retain the coffee/house exchange as the ending; no extra
+physical observation is required to recreate the earlier stillness.
+
+The critic's interpretations of Pieter's development and possible Amsterdam
+resonances remain reader interpretations, not obligations to complete an arc or
+make every ordinary detail useful. The original chapter and first continuation
+versions remain comparisons. The earlier trial-only statuses are superseded.
+
+See [the outing plan's integration record](planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md).
+Manuscript and EPUB verified; all other book prose, EPUB assets and other books
+remain unchanged. No commit requested or made.
+
+### 2026-09-12 — Centre the Enkhuizen extension on Samira teaching Recall
+
+**AUTHOR-AUTHORIZED TRIAL REVISION.** The author identifies that the first museum
+continuation teaches readers more about Recall through Pieter's use than through
+Samira helping the children. They approve trying a revision around Younes learning
+to manage the inward explanation without abandoning his curiosity. This refines
+the extension experiment; it does not approve the extension for integration.
+
+The revised trial preserves Pieter's viewpoint but removes his museum instruction
+queries. Samira helps Younes hold his place, arrange a prompt at a useful moment,
+and resume during familiar work. He later requests shorter portions himself.
+Her words and his observable responses convey the experience without access to
+his private voice. The exact exchanges and successful attempt are draft inventions.
+
+Both first-extension files remain named `BEFORE-TEACHING` comparisons. The ferry
+prose, active manuscript and EPUB are unchanged. See the latest section of
+[the outing plan](planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md).
+
+### 2026-09-12 — Reopen Enkhuizen extension for a separate prose experiment
+
+**AUTHOR-AUTHORIZED TRIAL, NOT REPLACEMENT APPROVAL.** The author asks whether
+Enkhuizen would benefit from extension and agrees to try a modest museum scene
+after reassessment. This reopens the 11 September no-extension decision for
+comparison only; the approved short chapter remains the active version.
+
+The assistant's trial adds 815 words of shared timber-frame assembly, inward
+assistance and Samira attending to the children. The existing ferry passage is
+retained verbatim in a combined comparison file. Gain sought: more experienced
+Recall and time with Samira teaching. Cost to judge: replacing the ferry arrival's
+ending and lengthening the quiet interval before “The shared account.” The trial
+does not restore every earlier classroom/museum plan or reopen technology checks.
+
+Files and draft choices: final section of
+[the outing plan](planning/BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md).
+No active manuscript or EPUB changes; no integration or commit approved here.
+
+### 2026-09-11 — Resolve the post-9/11 follow-up with a small hint
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author narrows the intended historical
+turn to a hint that another world has closed and been replaced. They approve
+adding the two proposed sentences about a customer asking Koen whether the word
+“hacker” means a watch-list risk, having been asked to check suppliers. These
+appear in “Financial wizard — 2002” immediately before Koen tapes up the article.
+The manuscript and EPUB now contain the exact approved wording.
+
+The author's HAL2001 recollection corrects any implication that hostility began
+with 9/11: police pressure and the reclaimed “staatsgevaarlijke anarchisten” shirts
+precede September. The addition suggests growing suspicion becoming routine.
+The customer call is new fiction; it does not assert a particular legal mandate.
+No HAL scene, historical explanation or new Koen biography is required.
+
+This closes the deferred HIP-to-9/11 thread at the author's explicitly limited
+scope. Koen's HIP exchange stays unchanged, resolving F02 as retention. Preserve
+personal maturation as distinct from political closure and the community's real
+hope and humour. Earlier broader aftermath possibilities remain history.
+
+See [the completed review and comparison record](planning/KOEN-HIP-AND-911-REVISION-NOTE-2026-09-08.md).
+The EPUB also synchronizes the manuscript's intervening removal of a hidden
+revision comment. Reading text, links and XML verified; other books unchanged.
+No commit requested or made.
+
+### 2026-09-11 — Close Recall and wider future technology consistency review
+
+**AUTHOR CONFIRMATION / COMPLETE.** The author reports having already requested a
+consistency/believability check of Recall and the wider future world's technology,
+which passed “with flying colors,” and explicitly instructs that it be considered
+done. The assistant's proposed remaining rollout check is withdrawn. This closes
+the earlier deferred technology-consistency work around the 2038 outing; it does
+not turn all provisional mechanisms or dates in historical planning into canon.
+Preserve those earlier notes as provenance, not outstanding audit instructions.
+No new review, manuscript change or EPUB update is required by this decision.
+
+### 2026-09-11 — Complete and integrate the author-reviewed repetition pass
+
+**AUTHOR-APPROVED / IMPLEMENTED.** Following one-at-a-time discussion of all
+eighteen findings, the author explicitly requests updating Book I's manuscript and
+EPUB. Apply only the nine accepted local changes: F03, F04, F06, F08, F12, F13,
+F14, F16 and F17. Retain F01, F05, F07, F09, F10, F11, F15 and F18 in full.
+F02 remains retained under the earlier deferred HIP-to-9/11 review; that work is
+still pending and is not completed by this pass.
+
+The author's decisions preserve explanation where it makes intentions or human
+significance legible, repeated sightings that establish a structural pattern,
+and familiar dialogue that contributes to friendship. These are passage-specific
+judgments, not a blanket rule against implicit writing or local cuts.
+
+The nine edits are integrated into active V7 and `books/Collapse - Emergence.epub`.
+The manuscript loses 219 words and retains all 47 narrative chapters. A named full
+comparison preserves the preceding text. Verification confirms exact approved
+changes, matching EPUB reading text, preserved cover/CSS/navigation/metadata and
+unchanged other books. No commit requested or made.
+
+See [the integration record](planning/BOOK-I-REPETITION-INTEGRATION-2026-09-11.md)
+and [the complete decision ledger](planning/BOOK-I-V7-REPETITION-READ-FINDINGS-2026-09-11.md).
+This completes the scheduled pass below; original review recommendations and
+earlier approval states remain provenance rather than unperformed instructions.
+
+### 2026-09-11 — Schedule a narrow Book I repetition and diagnosis pass
+
+**AUTHOR-AGREED NEXT PASS / RECORDING ONLY.** Review local repetition and overly
+explicit diagnosis in current V7, especially the JANUS middle, Movement IV's
+development explanations and recurring corrective dialogue. Preserve the problem's
+recurrence where it accumulates character or consequence. No cut quota; retention
+is a valid finding. The author asks to preserve the review evidence for why the
+pass may be needed.
+
+See [the pass brief](planning/BOOK-I-REPETITION-EDITORIAL-PASS-2026-09-11.md) for
+the three verbatim review sources, candidate locations, limits and proposed method.
+The latest critic's narrower judgment replaces their earlier broad prescriptions
+as the basis of this response; it does not establish verified defects or three
+independent reader reports. Earlier opening/compression proposals and the proposed
+Pieter-knowledge audit are not adopted. Preserve the approved ending, viewpoint
+differences, Movement V's accumulation, Enkhuizen's quiet completeness and residue.
+No automatic Tariq expansion; the original V5 attachment concern remains evidence,
+not disproved by this later reading. No manuscript revision, EPUB build or commit.
+
 ### 2026-09-11 — Approve and integrate Enkhuizen into Book I V7
 
 **AUTHOR-APPROVED / IMPLEMENTED.** The author authorizes adding the quiet chapter

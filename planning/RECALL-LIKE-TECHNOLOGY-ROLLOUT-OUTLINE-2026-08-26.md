@@ -1,5 +1,14 @@
 # Recall-Like Technology Rollout Outline - 26 August 2026
 
+## Later review status — 11 September 2026
+
+The author confirms that Recall and the wider future world's technology have
+already passed a consistency/believability check and instructs that this work be
+considered complete. This historical provisional guide must not be used to
+reopen the closed Book I technology review, including the formerly deferred
+rollout check around the 2038 outing. Completion does not adopt every proposed
+date or mechanism below as canon. See the 11 September entry in `../DECISIONS.md`.
+
 ## Status
 
 **General outline / provisional worldbuilding guide. Not canon.**
@@ -566,4 +575,3 @@ Write the older thing first:
 - a promise.
 
 Then show which hidden layer answers through the same surface.
-

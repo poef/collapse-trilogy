@@ -4,51 +4,6 @@ Auke van Slooten
 
 This is a work of fiction. Some scenes draw on the author's experiences. The characters are fictional, and their actions, relationships and dialogue should not be read as accounts of actual people.
 
-<!--
-Version 7 active working manuscript. On 8 September 2026 the author approved
-integration of the business-section structural revision after comparison with V1.
-The preceding business chapters and this revision are preserved side by side in
-book-1-provisional-chapters/COLLAPSE-BUSINESS-REVISION-{BEFORE,AFTER}-2026-09-08.md.
-See planning/BOOK-I-BUSINESS-REVISION-2026-09-08.md for the change record.
-The institute remains removed; its comparison chapters are preserved separately.
-
-Historical preparation note follows; its description of retained material records
-the earlier V6 pass, not a requirement to retain each passage in V7.
-
-Version 6 active working manuscript, prepared on 5 September 2026 from the author's
-COLLAPSE-BOOK-I-MANUSCRIPT-V5(2).md. The revised Samira entrance is preserved.
-
-This pass adds selected human and domestic material within existing scenes:
-- interaction during Eva's maze visit;
-- a brief shared hacking moment before Koen's withdrawal;
-- context for the PGP books still mentioned during HIP teardown;
-- the shared apartment and a short practical rationale for cheaper hardware;
-- ordinary company after the Neer game ends.
-
-The short Enschede scene, The Saturday blast, is restored from the first complete
-draft. The removed technical case-study chapters remain out. V5 and the first
-complete draft remain comparison sources.
-
-The V5 no-Elias structure is retained. Hidden-side / Elias-world chapters remain
-preserved as quarry in V4 / git history.
-
-Removed chapters:
-- Yesterday they were younger
-- There is now — 1997
-- Leave the objection in
-- Who shaped this? — 2047
-
-Current Book I opening: the two-line confession, then Pieter in Berlin.
-
-The existing manuscript in COLLAPSE-BOOK-I-MANUSCRIPT.md is preserved as the old
-continuous draft.
-
-Naming decisions:
-- Crosslink: the early student-built serial network.
-- CampusNet: the university IP network.
-- StudentNet: the student association governing the student side of CampusNet.
--->
-
 # Movement I
 
 <div class="page-break"></div>
@@ -2534,7 +2489,7 @@ I put it back.
 
 Outside, the polder passed in long horizontal layers: water, road, fields, sky. The campsite vanished behind trees before the train reached speed.
 
-A man across from me read a newspaper. HIP appeared in a small article near the bottom of one page. The headline referred to hackers gathering in the woods. The photograph showed a row of tents and three men looking at a screen. The article mentioned computer security, encryption, pirate radio and concern from authorities. It did not mention toilets, food, the child’s boot, the storm roof, the Danish participant, the people who had spent three days explaining the same network settings, or the woman who had brought me soup when my knee swelled.
+A man across from me read a newspaper. HIP appeared in a small article near the bottom of one page. The headline referred to hackers gathering in the woods. The photograph showed a row of tents and three men looking at a screen. The article mentioned computer security, encryption, pirate radio and concern from authorities. It did not mention the toilets, the child’s boot, or the woman who had brought me soup when my knee swelled.
 
 The man noticed me reading over the paper.
 
@@ -4146,6 +4101,8 @@ The article appeared three weeks later.
 
 The opening paragraph described a hacker-turned-entrepreneur who had anticipated the collapse of Internet infrastructure companies and used the proceeds to protect his young software firm. It mentioned the other owners in the fourth paragraph and the hosting company near the end.
 
+A customer had already telephoned Koen to ask whether the word hacker meant we might be on a watch list. They had been asked to check their suppliers.
+
 Koen taped it to the office door and wrote **Pieter the Wizard** beneath the headline.
 
 For one morning, everyone used the title.
@@ -4913,8 +4870,6 @@ It contained rubber bands, dead batteries, two bottle openers, spare keys whose 
 
 She put the booklet in the bin.
 
-I wanted to say something that would reopen the future without deciding it for her.
-
 “Do you want me to come to Delft this weekend?”
 
 “No.”
@@ -5597,7 +5552,7 @@ I made it protected for three years.
 
 She looked at the number rather than at me. “That may be what we have.”
 
-The result was simpler than the argument that produced it. I would hold forty-six percent and appoint one member of a three-person supervisory board. I would have no automatic route to control. The assistive programme received a protected budget. The feedback programme received no existing trial data, no passive collection and no emotional-state classification. Changes required a protocol committee that included a participant representative.
+I would have no automatic route to control.
 
 The lawyers found more words for all of it.
 
@@ -5976,18 +5931,6 @@ Renske found the chairman's agent still connected to the wall display. It had ge
 On the tram home, Pieter wrote:
 
 > The brain may learn continuous feedback without needing a dictionary first.
-
-Then:
-
-> This is not the same as saying music makes me better at people.
-
-Renske answered:
-
-> I did not say better.
-
-His reply appeared, vanished and returned.
-
-> No. You didn't.
 
 Her mother called before the tram crossed the river and asked whether Thursday dinner was still happening.
 
@@ -6677,8 +6620,6 @@ Her mother carried the pan into the kitchen. “Is he still making the music thi
 
 “That wasn’t what I asked.”
 
-The sentence had once belonged to both of them. Now her mother used it without noticing.
-
 “Sometimes,” Renske said.
 
 “Does he still come for tea?”
@@ -7079,8 +7020,6 @@ The shops had become offices, training rooms and temporary project spaces. Old a
 
 The European Continuity Fund occupied what had once been a department store.
 
-We could now fit the equipment and establish stable readings in less than an hour for some users. Learning what to do with the feedback could still take months of visits and adjustments. We wanted to reduce that to weeks without teaching everyone the same set of signals.
-
 A staff member found us behind a movable wall. The panel was fifteen minutes behind. Could we shorten the presentation by twelve?
 
 “Yes,” I said.
@@ -7182,6 +7121,8 @@ The reviewer began another question.
 He stopped. So did Iris. The chair asked how much of the presentation remained.
 
 I could get the assistive work through on its own. We had people using it at home, costs we could explain and a need the panel recognized. I looked at the table of staff hours Leila had left on screen. Nearly everyone on it also worked on the personal instrument.
+
+Leila had made me write the protection into the budget before she would sign. I had needed her to insist on it then. A separate award could protect those hours here.
 
 Several lines that had occupied separate positions came closer without becoming one. I reached for the microphone before the chair could close the questions.
 
@@ -7395,7 +7336,11 @@ Ilse replied:
 
 The appointment would be with a clinician from our assistive programme, to discuss whether a recorder and reminders might help. It offered no access to the experimental device.
 
-Rain began in drops too large and far apart to cool the pavement. I thought of Renske calling in a month, or three, and having to tell her when the next appointment was. The tram passed me while I read Ilse’s message again.
+Rain began in drops too large and far apart to cool the pavement. The tram passed me while I read Ilse’s message again.
+
+*No quiet appointment.*
+
+I could tell Ilse to leave it alone. Renske might call in a month, or three, and I would have to tell her about the waiting list. I would know there had been a place.
 
 I entered her brother’s name from the inquiry.
 
@@ -7502,8 +7447,6 @@ She stopped without turning.
 Renske turned.
 
 “I had one.”
-
-She was too tired for the line to finish cleanly.
 
 “I said no. That was the choice I had made. Maybe tomorrow I change it. Maybe my brother wears me down. Maybe she gets worse and I call you and hate that I need to. Those are my maybes. You do not get to move into all of them before I do.”
 
@@ -8729,6 +8672,178 @@ She checked where they were going after they got off. This time she sent it to t
 
 Samira's coat had fallen open across my knee. I passed it back to her and picked up the packet of crackers. There were two left. She took one, and I folded the packet around the other for later.
 
+<p class="scene-break">&#42; &#42; &#42;</p>
+
+Beyond the landing, the children followed a narrow street between houses with curtains drawn halfway across the windows. Younes stopped at a bakery door. Fien pulled him away by his bag.
+
+“After.”
+
+“You don't know what I was going to say.”
+
+“I could smell it too.”
+
+The frame lay in pieces beneath an open-sided shelter. A woman in a blue apron was emptying a bucket that had stood beneath a gap in the roof.
+
+“Six?” she asked.
+
+Bram answered first.
+
+She showed us a small frame standing beside the wall. The loose pieces would make another like it, about shoulder height on Fien. There were no nails. The ends of the wood had been cut to fit together, with holes for wooden pegs. Two low trestles kept the work off the ground.
+
+“Build the flat parts here. Call me before you stand anything up.”
+
+She gave us the illustrated instructions and went to help a group whose teacher was already holding something above his head.
+
+Tess and Bram took one of the long pieces. Fien chose a mallet. Younes wanted to know whether the finished thing would have a roof.
+
+“Not today,” Samira said.
+
+He looked up at the wet corner.
+
+“They should do that next.”
+
+I helped Tess lift the timber onto the trestles. It was heavier at my end, or I was lifting it badly. She checked the picture and asked me to turn it over.
+
+“Turn towards me a little,” I said.
+
+Tess did, and we lowered it. Bram brought the shorter piece. Before I had worked out which way he should hold it, Tess took the other end and began turning.
+
+“Wait,” he said.
+
+“It goes this way.”
+
+“I know. Wait.”
+
+She stopped. He moved his hand out from underneath.
+
+“Now.”
+
+The end entered the slot and stuck. Tess pushed harder. Bram lifted his end a little and it slid in. I was still holding it when Fien appeared beside me with a peg.
+
+“Move your thumb.”
+
+I moved it. She put the peg through and tapped it twice. The sound was much louder than I expected.
+
+“Again?”
+
+I looked at the picture. The peg projected on both sides, as ours did.
+
+“That's enough.”
+
+Fien gave it one small additional tap.
+
+Samira was crouching beside Younes, who had collected all the remaining pegs into his lap. His mouth moved without sound.
+
+“Can I have two?” she asked.
+
+He handed her one.
+
+She waited, then held out her hand again. He looked surprised to find it there.
+
+“Sorry. It's telling me about the wood.”
+
+“Shall I come back?”
+
+“No.”
+
+He gave her another peg, then said something too quietly for me to hear.
+
+“You can ask it to wait,” she said.
+
+“I want to know.”
+
+“What did you ask?”
+
+“Why we don't use nails. Then it said something about the grain.” He looked down at the peg in his hand. “I asked about that.”
+
+Samira sat on the end of the bench beside him.
+
+“Is it still talking?”
+
+He nodded.
+
+“Tell it to hold your place.”
+
+His lips moved. He waited a moment, then looked at her.
+
+“You haven't lost the question,” she said.
+
+“I save things. Then I never ask again.”
+
+“Ask it to offer you the rest when we've finished this side.” She touched the timber beside his knee. “This bit. Not the whole house.”
+
+He looked towards the other group, whose teacher was still holding something up. Then he spoke quietly, with his head bent.
+
+“Does yours keep talking when you want to do something?”
+
+“Sometimes. Usually because I keep asking.”
+
+“I used to put the tablet down.”
+
+“I know.” She held out the two pegs. “Leave it waiting for a few minutes. Help me with this.”
+
+Fien called for the mallet, which she had put behind herself. I pointed. Tess was trying the next piece against three different openings, refusing Bram's offer to show her the picture.
+
+“Let me try.”
+
+I held the timber while she tried. Samira brought Younes round to the other end. He fitted one peg and took the mallet from Fien. His first stroke missed. The second caught the edge.
+
+Samira steadied his wrist, then let go. He bent until his nose was almost level with the peg and tried again.
+
+“You've got it,” Fien said. “Stop.”
+
+He tapped once more, as she had.
+
+We moved the finished side to the wall. Younes stood with his hands empty for a moment, then turned to Samira.
+
+“It's asking now.”
+
+“Do you want it?”
+
+“Yes.”
+
+“We're doing another one like that. You can listen while we carry it over.”
+
+He took the end of the next timber with me. Halfway to the trestles he began smiling.
+
+“What?” I asked.
+
+“Nothing. It said to imagine a bundle of straws.”
+
+We set it down. He ran a finger along the lines in the wood.
+
+“These?” he said softly.
+
+Fien called him to help turn it. He put both hands underneath, then stopped.
+
+“Short bits,” he said. “I still want to hear them.”
+
+“What?” Fien asked.
+
+“Not you. Ready?”
+
+They turned it together.
+
+Bram told me about a shelf he and his father had put up. It had fallen during the night. His mother thought the cat had done it.
+
+“Was the cat on it?”
+
+“Under it.”
+
+Samira heard that and asked whether the cat was all right. Bram said it had moved into his room and wouldn't come out.
+
+The woman returned before we had finished and made us take one piece out. It belonged across the top. She helped us raise the two sides, then stood inside while we passed her the connecting timbers.
+
+Younes wanted to go inside too. She made room for him. Fien joined them, still holding the mallet, and began deciding where the door should be.
+
+Samira leaned against the shelter's wall and rubbed a reddish mark on her palm.
+
+“Coffee,” she said to me.
+
+“Now?”
+
+“When we get them back out of the house.”
+
 
 ## The shared account — Utrecht, 2039
 
@@ -8751,10 +8866,6 @@ Neither of them had cooked a whole fish. Samira took the dish out of the box and
 Jasper was unwinding the lamp cable. He had cut his hair. Samira had noticed immediately and then spent too long deciding whether to mention it.
 
 “Does Tariq know about the lamp?” Jasper asked.
-
-“He has the large car.”
-
-“That isn't what I asked.”
 
 “I sent him a picture.”
 
@@ -9024,7 +9135,7 @@ He went back to the radio. I carried his untouched sandwich over from the meetin
 
 By evening, the rain arrived weaker than forecast. The pumps restarted before the river reached the temporary barriers. The care complex lost power for forty-one minutes and completed its evacuation without injury.
 
-Afterward, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports. The final routes alone would not have shown where the reports were needed.
+Afterward, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports.
 
 The city council met the next morning. It made the coordination layer the default for future emergencies, subject to human override, source preservation and manual fallback.
 

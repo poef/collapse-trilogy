@@ -1,5 +1,49 @@
 # Koen at HIP and the world before 9/11 — revision note
 
+## Completed as a limited hint — 11 September 2026
+
+**AUTHOR-APPROVED / INTEGRATED IN BOOK I V7 AND ACTIVE EPUB.** The author clarified
+that the intended historical turn needs only a hint: another world has closed
+and a new one replaced it. This narrows the earlier open review; a developed
+aftermath sequence or new chapter is not owed. The author approved the following
+addition in “Financial wizard — 2002,” immediately before Koen tapes up the article:
+
+> A customer had already telephoned Koen to ask whether the word hacker meant we might be on a watch list. They had been asked to check their suppliers.
+
+The 28-word addition is integrated verbatim. The familiar office jokes follow
+unchanged. Koen's HIP exchange remains in full; F02 is resolved as retention.
+The approval completes this limited follow-up and supersedes the deferred status
+below. No further historical sequence is pending under this thread.
+
+The author supplied HAL2001 as a corrective to a sudden-before/after account:
+police pressure on the University of Twente and the volunteer shirts bearing
+“staatsgevaarlijke anarchisten” show hostility already growing before September.
+The intended fictional hint is an intensification and normalization of suspicion,
+not its invention on 9/11. Koen's personal maturation remains distinct from that
+political development, and the earlier community's openness remains a real good.
+
+The [WHYcast retrospective](https://wiki.why2025.org/WHYcast_history_episode_9)
+records the police attempt to have permission withdrawn and the reclaimed phrase;
+it qualifies the attribution of the exact wording to a police representative.
+[Contemporary reporting](https://www.the-independent.com/news/business/analysis-and-features/now-it-s-driveby-hacking-9266167.html)
+also describes the shirts. These support the background, not the invented customer
+call or any specific supplier-checking legal requirement. No HAL scene is added.
+
+The trade-off remains deliberate: the hint may not register for every reader.
+The author preferred its period plausibility and restraint over a stronger signal.
+The caller's ordinary supplier task carries the change without turning Koen into
+a political spokesman or making the chapter explain its significance.
+
+Comparison: `../manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-911-HINT-2026-09-11.md`.
+Active files: Book I V7 and `../books/Collapse - Emergence.epub`.
+Verification: `/tmp/collapse-911-hint-2026-09-11/verification.json`.
+Only the approved paragraph is added to the manuscript. The EPUB updates that
+chapter and synchronizes the manuscript's pre-existing removal of a hidden revision
+comment in front matter. All other archive entries are byte-identical; XML,
+internal links and full reading text verified. Other books unchanged. No commit.
+
+## Earlier deferred review — provenance, superseded by completion above
+
 **Status: DEFERRED REVIEW. Author decision: keep Koen’s exchange for now.**
 Revisit it in the context of the longer movement toward 9/11, rather than cutting
 it on the grounds of local repetition alone. This note authorizes no further prose

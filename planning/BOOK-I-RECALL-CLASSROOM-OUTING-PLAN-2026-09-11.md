@@ -2,6 +2,29 @@
 
 Date: 11 September 2026
 
+**CURRENT AUTHORITY — extended chapter approved and integrated, 12 September
+2026.** Active V7 and its EPUB now contain the revised ferry-plus-museum version
+with Samira teaching Younes and the current coffee/house ending. This supersedes
+the no-extension and trial-only statuses below. The original short chapter and
+earlier extension versions remain comparison material. See the final integration
+record for exact scope and verification.
+
+**Latest work — 12 September 2026:** the author has reopened extension for a
+separate museum-continuation trial. See the final section below. The approved
+short chapter remains active; earlier no-extension approval is reopened for
+comparison, not silently replaced. The technology review remains complete.
+
+**Subsequent trial revision:** following the author's critique, the extension now
+centres Samira helping Younes manage inward assistance. Both initial extension
+versions are preserved as `BEFORE-TEACHING`; see the final subsection below.
+
+**Technology review complete — author confirmation, 11 September 2026.** The
+author reports that Recall and the wider future world's technology have already
+passed a consistency/believability check and directs that this work be considered
+done. This supersedes the deferred rollout-check debt below. Its earlier questions
+remain planning history, not an outstanding prerequisite or reason for another
+audit. No change to the integrated chapter is requested.
+
 **Current status: AUTHOR-APPROVED / INTEGRATED IN BOOK I V7 AND ACTIVE EPUB.** The
 author authorized adding the chapter to the book. The 1,681-word current standalone
 is now in Movement V, after “The cheese is not neutral” and before “The shared
@@ -444,3 +467,143 @@ than outstanding mandatory repairs.
 The previous smart-glasses version, including “Can you show it?”, is preserved as
 BEFORE-QUIET. TRIAL remains the revised standalone reading target. V7 and EPUBs are
 unchanged. No commit made.
+
+## Museum continuation experiment — 12 September 2026
+
+**AUTHOR-AUTHORIZED DRAFT / NOT INTEGRATED.** The author asked to reconsider
+whether the originally larger plan contained material worth developing, then
+agreed to try a modest extension. The assistant's reread found the existing
+friendship and ferry ending complete, but less duration for inward Recall and
+Samira's engagement with the children than the original aims envisaged.
+
+This explicitly reopens the 11 September decision against extension as an
+experiment. It does not establish that the short chapter was incomplete or
+authorize replacing it. The ordinary details and unfinished canopy retain no
+obligation to acquire meaning or a later payoff.
+
+### Reading files
+
+- [Combined extended trial](../manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-EXTENDED-TRIAL-2026-09-12.md): existing ferry chapter verbatim, a scene break, then the continuation; 2,500 whitespace-delimited words including the separator markup.
+- [Continuation only](../manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-MUSEUM-CONTINUATION-TRIAL-2026-09-12.md): 815 words.
+- [Approved short comparison](../manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-FRIENDSHIP-TRIAL-2026-09-11.md): 1,681 words, unchanged and still matching the active chapter.
+
+### New draft choices
+
+The children reach the museum and assemble a small wooden frame from prepared
+pieces, with a museum attendant overseeing the final raising. The specific kit,
+shelter, attendant, instructions, joint arrangement and conversations are fictional
+extrapolations from the previously researched timber-frame activity, not claims
+about a particular existing museum programme. No further technology audit is made.
+
+Pieter receives inward instructions while carrying and holding wood, with an
+illustration in his glasses. His interrupted query can resume. The children's
+private assistance remains private: Younes tells Samira what he is listening to,
+then later reports some of what interested him. She allows him time rather than
+insisting that every diversion stop. Pieter also loses an instruction while
+listening to Bram's family story. The practical help succeeds without making
+simultaneous attention effortless.
+
+The scene ends with children occupying the frame and Samira wanting coffee.
+The canopy project remains unresolved and is not repaired through the activity.
+No museum-history lecture, classroom dashboard, flood warning or tribute to Pieter
+is added. Samira's formal employment and programme sponsorship remain unspecified.
+
+### Judgment still owed
+
+The trial supplies more successful assistance during physical activity and more
+time with Samira and the children. It also replaces the cracker/ferry ending with
+a longer outing. Judge whether this makes the chapter more enjoyable and Samira
+more particular, or merely demonstrates another planned benefit. Her patience
+with Younes risks reading as generically good teaching; the practical sequence
+must earn its space through the people rather than the novelty of the joint.
+The two construction activities may also feel too closely related despite the
+absence of a canopy payoff. These are reading risks, not instructions to invent
+a medical callback or explanatory conclusion.
+
+The original ferry text was verified unchanged in the combined trial. Active V7
+and EPUB hashes still match the verified post-9/11 integration; other manuscript
+files are unchanged. No commit. Next: the author's comparative reading.
+
+### Author correction and teaching revision — 12 September 2026
+
+The author found the first continuation charming but noted that its clearest
+Recall experience belonged to Pieter rather than Samira teaching the children.
+They approved trying the assistant's proposed shift to Younes, retaining Pieter's
+viewpoint. This supersedes the first trial's choice to carry the demonstration
+through Pieter's instructional queries, not the original ferry's inward exchange.
+
+The revised continuation has Younes wanting both the wood explanation and a part
+in the activity. Samira asks what he was listening to, helps him pause without
+discarding the question, and suggests requesting the rest after completing one
+side of the frame. He worries about saved questions he never returns to and
+remembers being able to put down a tablet. She admits to following questions too.
+After the requested prompt, he resumes while carrying wood, relates an analogy,
+and asks for short portions so he can also hear the others. His questions remain
+his own; Samira neither hears his inward assistant nor takes control of it.
+
+The revised trial removes Pieter's museum queries and retains ordinary assembly,
+the other pupils' competing interests, the family story and the coffee ending.
+Samira's teaching is more explicit. Its remaining risk is that one successful
+exercise still makes her competence too easy; judge the lived encounter before
+inventing difficulty to counterbalance it. The revision does not give her a new
+formal role or reopen technology plausibility.
+
+The reading files retain their `TRIAL` names. Exact preceding versions:
+
+- `../manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-MUSEUM-CONTINUATION-BEFORE-TEACHING-2026-09-12.md`
+- `../manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-EXTENDED-BEFORE-TEACHING-2026-09-12.md`
+
+The ferry text is verified unchanged in the combined trial, and the active
+manuscript, EPUB and original ferry standalone retain their pre-revision hashes.
+No integration or commit. Next: author's reading of this revised version.
+
+## Extended chapter approved and integrated — 12 September 2026
+
+**AUTHOR DECISION / IMPLEMENTED.** The author preferred the teaching revision,
+provided a positive critic's assessment, agreed to use the extension with its
+current ending, and explicitly requested integration. The combined `EXTENDED-TRIAL`
+is integrated verbatim in Book I V7, apart from changing its heading to level two.
+The file retains its historical trial name as the approved integration source.
+
+This explicitly supersedes the 11 September decision against extension. The earlier
+chapter was complete in its short form; the new choice accepts a longer quiet
+interval to spend more time with Samira teaching, the children working and Recall
+helping. The cracker passage survives in full but is no longer the ending. The
+author accepts the coffee/house exchange as the new ending, with no additional
+closing observation to imitate the earlier stillness.
+
+The supplied critic valued Younes preserving his question while rejoining the
+group, the children's more individual activity and the coexistence of inward
+assistance with physical work. They preferred the old final beat's stillness and
+suggested another tiny observation. The assistant recommended retaining the new
+ending as written, and the author agreed. Interpretations of the scene completing
+Pieter's arc or anticipating Amsterdam are available readings, not instructions
+to make its people and objects serve those interpretations.
+
+### Files and verification
+
+- Active: `../manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md` and `../books/Collapse - Emergence.epub`.
+- Exact preceding manuscript: `../manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-ENKHUIZEN-EXTENSION-2026-09-12.md`.
+- The original short standalone and both `BEFORE-TEACHING` files remain unchanged.
+- Enkhuizen now contains 2,682 whitespace-delimited words including heading and
+  separator markup. The continuation contributes 997 prose words; its separator
+  adds four whitespace-delimited markup tokens. Full V7: 66,556 words, 47 narrative
+  chapters, unchanged headings and order.
+- Removing the exact addition restores the baseline manuscript byte-for-byte.
+  The integrated chapter matches the approved combined trial apart from heading
+  level and existing inter-chapter whitespace.
+- Only `EPUB/text/ch048.xhtml` changed. Every other EPUB entry is byte-identical,
+  including cover, CSS, navigation, metadata and all other chapter documents.
+  Archive integrity, XML, internal file/fragment links and full reading text against
+  the revised Markdown passed. All pre-existing other manuscript/EPUB files remain
+  unchanged.
+- Build, comparison and verification files: `/tmp/collapse-enkhuizen-extension-2026-09-12/`.
+
+Manuscript SHA-256:
+`abf8b71968abefcd82a05fb2f579ad5c6e5dc549be667df12d27227974430f47`.
+
+EPUB SHA-256:
+`1915b5cbf71c411591aebfed93068917607120347ef5691cf23f20e8e1259c16`.
+
+No further Enkhuizen extension or integration is pending under this request.
+Technology review remains complete. No commit made.

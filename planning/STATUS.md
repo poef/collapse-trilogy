@@ -1,6 +1,202 @@
 # Status
 
-Last updated: 2026-09-11
+Last updated: 2026-09-12
+
+## Sequential Book I voice pass underway — 12 September 2026
+
+**AUTHOR-REQUESTED / ONE PASSAGE AT A TIME.** Work through the whole manuscript
+with the agreed attention to rhythm, circumstances and preserved humour. Present
+one comparison per response; keep approved changes queued for combined integration.
+Reading position and the current pending candidate are maintained in
+[the sequential-pass record](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md#sequential-manuscript-pass--one-passage-at-a-time).
+Chapters 1–2 require no proposed changes. Marit and Koen's onion exchange in
+chapter 3 is now approved (VR05), including the author's “You decide, I’ve brought
+the important bit.” Koen's answer to the sleepy student is also approved (VR06).
+Koen's disciplinary-meeting reply is approved as VR07; the author identifies its
+original phrasing as more like Pieter. The other dialogue through chapter 9 needs
+no proposed changes. The author retains the first-aid volunteer's original reply
+in chapter 10 (VR08). The next pending candidate is the stranger helping Pieter
+after the power failure in that chapter (VR09). VR01–VR07 are approved and
+unintegrated; VR08 requires no edit. Active manuscript and EPUB unchanged. No commit.
+
+## Four Book I voice trials approved — 12 September 2026
+
+**AUTHOR-APPROVED WORDING / PENDING COMBINED INTEGRATION.** Niels's invoice joke,
+Noor's fitting exchange, Jules's Friday request and Sanna's reassurance are agreed.
+Sanna's final wording is “I’ll text you in capitals.” Exact originals and approved
+replacements: [VR01–VR04 in the voice review ledger](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md#author-response-and-approved-trials).
+
+The author refines the pass: preserve suitable humour; vary delivery with attention,
+mood and circumstances. Give the game a lighter touch. Protect Tariq, Samira and
+Renske; preserve Saskia and her partner's longstanding dark humour while allowing
+variation in delivery. These decisions supersede the original review's priority
+order below. Manuscript and EPUB unchanged; four approved changes await the combined
+pass. No commit.
+
+## Book I character wit and voice review — 12 September 2026
+
+**AUTHOR-REQUESTED REVIEW / FINDINGS FOR JUDGMENT.** All 47 chapters of current
+V7 were surveyed for dialogue and written exchanges, with contextual rereading.
+See [the full cast assessment](BOOK-I-CHARACTER-WIT-AND-VOICE-REVIEW-2026-09-12.md).
+The principal overlap is the shared correction-and-rejoinder style, most concentrated
+in the friends' game. Noor has the strongest gap between embodied characterization
+and individual comic voice; Iris's workplace voice is stronger than her social
+banter. Sanna, Niels and Saskia's partner receive more limited or local flags.
+
+The report includes counterevidence, minor parts, the four children, role-play and
+online speakers, quoted anchors, and a complete chapter coverage ledger. These are
+assistant judgments, not author-approved revisions. Earlier retention decisions
+remain in force, including Neer's style. No prose or EPUB changes; no commit.
+
+## Extended Enkhuizen chapter integrated — 12 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** The author approved the revised museum
+continuation after reading it and the supplied critic's assessment. Active Book I
+V7 and `books/Collapse - Emergence.epub` now contain the extended chapter verbatim,
+including the current coffee/house ending. The original ferry passage is retained.
+
+This supersedes the short-chapter-only decision and the provisional statuses below.
+The 997-word continuation adds 1,001 whitespace-delimited words including separator
+markup; V7 now contains 66,556 words and the same 47 narrative chapters. The exact
+preceding manuscript is preserved as
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-ENKHUIZEN-EXTENSION-2026-09-12.md`.
+The shorter standalone and both first-extension comparison files remain unchanged.
+
+Only Enkhuizen's EPUB document changed. All other prose and EPUB entries,
+including cover, styles, navigation and metadata, are byte-identical. Full reading
+text, XML, internal links and chapter headings verified. Other books unchanged.
+See [the integration record in the outing plan](BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md).
+No Enkhuizen trial remains pending integration. No commit made.
+
+## Enkhuizen trial revised around Samira teaching — 12 September 2026
+
+**AUTHOR-AUTHORIZED REVISION / STILL NOT INTEGRATED.** The author found the first
+museum continuation charming but questioned its emphasis: readers learned Recall
+mostly through Pieter, while Samira did little teaching. The revised continuation
+centres Younes trying her advice: hold an explanation, request a later prompt,
+return to his curiosity during familiar work, and ask for shorter spoken portions.
+Pieter remains the observing viewpoint; his museum instructional queries are removed.
+
+Reading target remains `manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-EXTENDED-TRIAL-2026-09-12.md`.
+Both preceding museum-only and combined versions are preserved as dated
+`BEFORE-TEACHING` files beside the trials. The original ferry passage remains
+verbatim. Active Book I V7 and EPUB remain unchanged; author review of the revised
+trial is next. See the latest continuation of the outing plan. No commit.
+
+## Enkhuizen museum continuation trial — 12 September 2026
+
+**AUTHOR-AUTHORIZED EXPERIMENT / NOT INTEGRATED.** The author reopened the question
+of extending Enkhuizen, requested reassessment and approved trying a modest museum
+continuation. Read `manuscript/book-1-provisional-chapters/COLLAPSE-ENKHUIZEN-EXTENDED-TRIAL-2026-09-12.md`:
+the existing 1,681-word ferry chapter remains verbatim, followed by a scene break
+and an 815-word continuation. The addition is also available separately as
+`COLLAPSE-ENKHUIZEN-MUSEUM-CONTINUATION-TRIAL-2026-09-12.md` in the same directory.
+
+The trial gives Recall more duration during shared work and Samira more time with
+the children. The small timber frame, museum attendant and particular interactions
+are draft inventions. Compare the fuller outing with the approved quiet ferry
+ending; approval to try does not replace the existing chapter. See the latest
+section of [the outing plan](BOOK-I-RECALL-CLASSROOM-OUTING-PLAN-2026-09-11.md).
+Book I V7, active EPUB and earlier standalone remain unchanged. Technology review
+stays complete. Next: author's reading of the trial. No commit made.
+
+## Limited post-9/11 hint integrated — 11 September 2026
+
+**AUTHOR-APPROVED / COMPLETE.** “Financial wizard — 2002” now includes the agreed
+two sentences about a customer asking Koen whether “hacker” means a watch-list
+risk while checking suppliers. The author explicitly wants only a hint of the
+changed world. HAL2001 supplies background for hostility already developing before
+September; the change suggests its intensification, not a sudden origin.
+
+The HIP-to-9/11 review is complete at this narrowed scope. Koen's HIP exchange
+remains intact; F02 is resolved as retention. Earlier deferred statuses below
+are superseded, not instructions for an additional aftermath sequence.
+See [the completed review note](KOEN-HIP-AND-911-REVISION-NOTE-2026-09-08.md).
+
+Book I V7 and the active EPUB are updated and verified. The pre-change manuscript
+is preserved as `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-911-HINT-2026-09-11.md`.
+The new paragraph adds 28 words; the manuscript now has 65,555 whitespace-delimited
+words and 47 narrative chapters. The lower count relative to the repetition-pass
+record also reflects the intervening removal of a 276-word hidden revision comment
+from the manuscript; this existing change is synchronized into the EPUB.
+All other prose and EPUB entries remain unchanged. No commit made.
+
+## Recall and wider future technology check complete — 11 September 2026
+
+**AUTHOR-REPORTED REVIEW / CLOSED.** The author confirms that a consistency and
+believability check of Recall technology and the wider future world's technology
+has already been performed and passed “with flying colors.” Consider this work
+done. This supersedes the older deferred rollout-check status, including its
+reappearance in the assistant's remaining-work list after the repetition pass.
+Do not schedule another technology audit from those historical notes.
+
+This records the author's report and completion decision, not a new assistant
+audit or adoption of every provisional timetable in the older rollout guide.
+The HIP-to-9/11 review remains open. No manuscript or EPUB changes.
+
+## Book I repetition pass integrated — 11 September 2026
+
+**AUTHOR-APPROVED / IMPLEMENTED.** All eighteen flags have been reviewed with the
+author. Nine local edits are applied in one pass to active
+`manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md` and `books/Collapse - Emergence.epub`.
+Eight flagged passages remain in full; F02 remains retained pending the separate
+historical review below. The repetition pass itself is complete.
+
+The manuscript now contains 65,803 whitespace-delimited words, 219 fewer, across
+the same 47 narrative chapters and five movements. The full preceding manuscript
+is preserved as `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7-BEFORE-REPETITION-PASS-2026-09-11.md`.
+Only approved passages changed; all other manuscript text and EPUB entries outside
+the nine affected chapter documents are preserved. EPUB reading text, XML and
+internal links verified; other books unchanged. No commit made.
+
+See [the integration record](BOOK-I-REPETITION-INTEGRATION-2026-09-11.md) and
+[the author decision ledger](BOOK-I-V7-REPETITION-READ-FINDINGS-2026-09-11.md).
+This supersedes the planned/unperformed repetition statuses retained below.
+
+## Pending Book I review: HIP through 9/11 and its aftermath
+
+**STILL OPEN — reaffirmed during the repetition review.** Resume from
+[Koen at HIP and the world before 9/11](KOEN-HIP-AND-911-REVISION-NOTE-2026-09-08.md).
+Assess the movement from the earlier world's lived openness, through Koen's
+changing relationship to it, to 9/11 and the subsequent narrowing of possibilities.
+Keep personal maturation distinct from political closure; earlier hope must not
+be dismissed as naïveté. The aftermath's lived consequences remain a question
+for this review, not an approved new scene or prescribed repair.
+
+The HIP integration, light 9/11 chapter revision and full repetition read did not
+complete this work. Koen's exchange, including “That turns out not to answer
+everything,” remains retained pending this broader assessment. F02 is excluded
+from the completed combined repetition edits. This remains a separate pending
+review; completion of the repetition pass does not close it.
+
+## Book I V7 repetition read completed — 11 September 2026
+
+**AUTHOR-REQUESTED REVIEW / FINDINGS FOR JUDGMENT.** All 47 narrative chapters
+of current V7 were read in order against the agreed repetition/diagnosis questions.
+See [the full-read findings](BOOK-I-V7-REPETITION-READ-FINDINGS-2026-09-11.md):
+ten stronger flags, eight conditional flags, quoted anchors and baseline line
+numbers, reasons to retain apparent repetitions, and a complete coverage ledger.
+
+The main excess is often explanation after an event rather than the event itself.
+No whole-chapter removal is recommended. The development sequence, Iris/Bilal
+testimony, Enkhuizen and ending earn their distinct work. Next possible work is
+comparison of selected local changes; none is approved by this report's existence.
+The planned reading below is now completed, while prose revision remains unperformed.
+All manuscripts and EPUBs are unchanged. No commit made.
+
+## Next Book I editorial pass: repetition and explicit diagnosis — 11 September 2026
+
+**AUTHOR-AGREED / PLANNED, NOT PERFORMED.** Read
+[the next-pass brief](BOOK-I-REPETITION-EDITORIAL-PASS-2026-09-11.md).
+Target current V7 after Enkhuizen. Inspect the JANUS middle, explanation within
+the Movement IV development sequence, and repeated corrective dialogue. Preserve
+behavioural recurrence, human work and residue; no numerical cut target.
+
+Three supplied commercial reviews are preserved verbatim and linked in the brief.
+The latest narrows earlier advice and supports retaining the ending and viewpoint
+structure. Its examples require verification against V7; they are not established
+cut instructions. No new framing, automatic Tariq expansion or Enkhuizen extension.
+Manuscripts and EPUBs are unchanged by this recording; no commit made.
 
 ## Enkhuizen integrated into Book I V7 — 11 September 2026
 
