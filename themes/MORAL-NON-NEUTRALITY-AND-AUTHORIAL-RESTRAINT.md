@@ -115,7 +115,7 @@ The completed work must permit serious readers to conclude, among other possibil
 
 No narrator, afterword, AI-generated commentary or author statement should invalidate those readings by supplying a hidden correct verdict.
 
-The same restraint applies to the real-world act of publishing *Collapse*. Creating an intervention does not prove its justification.
+The same restraint applies to the real-world act of publishing *Emergence*. Creating an intervention does not prove its justification.
 
 ## Responsibility without sovereignty
 

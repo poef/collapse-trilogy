@@ -1,12 +1,15 @@
 # Canon
 
-Last updated: 2026-09-12
+Last updated: 2026-10-04
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
 ## Current authority
 
-- **CANON:** The working title is **Collapse**.
+- **CANON / AUTHOR DECISION — 2026-10-04:** The trilogy title is
+  **Emergence**. Book I is **Collapse**, Book II remains **Agency**, and Book III
+  remains **Chrysalis**. This supersedes *Collapse* as the trilogy title and
+  *Emergence* as the Book I title; the earlier title history remains provenance.
 - **CANON:** Pieter Vos remains the principal long-life continuity figure, but the story must not make him causally central merely to satisfy old architecture.
 - **CANON:** The project spans Pieter's life from the late Cold War into a mature AI-mediated future. Exact book boundaries and the final end year remain open.
 - **CANON:** The fall of the Berlin Wall remains important biographical/historical material.
@@ -38,10 +41,12 @@ See `themes/THEMES.md` and `planning/THEME-AND-SCALE-AUDIT-2026-08-11.md`.
 
 ## Form — trilogy re-promoted provisionally
 
-- **PROVISIONAL CURRENT:** Test *Collapse* as a trilogy again because the continuous-story rebuild now yields three distinct reader contracts and one continuous Pieter arc.
+- **PROVISIONAL CURRENT:** Test *Emergence* as a trilogy again because the continuous-story rebuild now yields three distinct reader contracts and one continuous Pieter arc.
 - **PROVISIONAL CURRENT:** Book I is a no-Elias long-life character novel ending at Amsterdam; Book II is a Moth-led mystery/thriller beginning before Amsterdam; Book III is an existential/political crisis over moral action under uncertainty.
 - **AUTHOR DECISION — 2026-09-08:** The Institute for Contingent Systems and its archival-meeting chapters are removed from Book I and Pieter’s biography. Book I does not owe the later books a training sequence in preserving originals, failed attempts or uncertainty. The consultancy may first emerge at Amsterdam; Pieter’s technical contribution to the selection rule comes from Recall’s development. See `DECISIONS.md` for the explicit supersession of the older institute plan.
-- **OPEN:** Exact titles and exact boundaries inside the overlapping chronology.
+- **AUTHOR DECISION — 2026-10-04:** The current volume titles are *Collapse*,
+  *Agency* and *Chrysalis*. Exact boundaries inside the overlapping chronology
+  remain open.
 - **OPEN:** Whether Book III can earn a concrete novel-sized external plot; if not, return to the continuous-story form.
 - **QUARRY:** the old fixed nine-act symmetry and cosmic-horror destination.
 
@@ -78,6 +83,7 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** Recall is the major humane technological achievement of Pieter's middle life and must be shown being developed, negotiated and lived before its systemic implications dominate the story.
 - **PROVISIONAL CURRENT:** The music/context device is an earlier personal seed, not a predestined Recall prototype.
 - **PROVISIONAL CURRENT:** Renske, Leila, Samira, Noor and Tariq are high-value existing characters through whom Recall can acquire specific human meaning and limits.
+- **AUTHOR REAFFIRMATION — 2026-10-04 / FINAL BOOK I REPAIRED:** Samira and Noor share a home as friends and chosen family, with separate bedrooms. Housing affordability and proximity to work and friends contribute to the move; cohabitation does not imply romance. The restructured move-in scene's romantic cues were an error, not a new relationship decision. See `DECISIONS.md` for the narrow repair scope.
 - **AUTHOR DECISION — 2026-09-09 / IMPLEMENTED:** Noor is Samira's close friend and continuing chosen family, and Mila's honorary aunt; she is neither Samira's sister nor her romantic/former partner. Samira is Tariq's sister. This explicitly supersedes the former romantic Noor canon; see `DECISIONS.md` for provenance and trade-offs.
 - **AUTHOR-AUTHORIZED REVISION — 2026-09-09 / IMPLEMENTED:** A separate male partner, named **Jasper** in the revised prose, takes Noor's place in “The shared account.” This implements the unnamed-partner alternative after the author reconsidered Iris; Iris remains outside the romance. Jasper and Samira were together for two years and separated six weeks before the 2039 encounter. No courtship chapters were added. The subsequent author decision makes him male; the prior Janne version remains a comparison. Jasper's age and occupation remain open.
 - **AUTHOR DECISION — 2026-09-09:** Keep Mila's passing mention in Book I's “The record,” with no developed introduction or added Mila scenes in Book I. Her introduction belongs to Book II. Do not invent parentage or alter ages to fill off-page history. See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the cross-book work plan.
@@ -109,6 +115,10 @@ These choices remain removable if prose produces a stronger form. Do not formall
 - **PROVISIONAL CURRENT:** Pieter's chronological life begins in Berlin on 9 November 1989 after the opening confession. Berlin must remain a lived historical rupture without being formally labeled the first world ending.
 - **PROVISIONAL CURRENT:** “A modeled black swan is not a black swan” is a strong late methodological problem.
 - **PROVISIONAL CURRENT:** Pieter publishing a book is the strongest current final intervention. It should enact his chosen use of leverage by distributing interpretation/agency outward rather than choosing the future for others. Its contents and composition should remain undisclosed; no theory proves that art works as a mechanism.
+- **AUTHOR DECISION — 2026-10-04 / IMPLEMENTED:** The novels do not disclose
+  Pieter's book title and do not state that the physical book is untitled. Do not
+  rename it *Emergence*. At the trilogy's close, the repeated opening lines alone
+  establish the recognition.
 - **PROVISIONAL CURRENT:** Pieter's final book is a handcrafted physical object built from accounts and consented private Recall memories/viewpoints, including refusals and partial permissions. Its physical origin matters because it begins outside live Recall query and author-model correction; it is not immune to later scanning, copying, misuse or interpretation.
 - **PROVISIONAL CURRENT:** Publication becomes irreversible and interpretation escapes Pieter's control. Do not show a cultural-impact montage or graph proving success.
 - **PROVISIONAL CURRENT:** Publication must cost Pieter something real; otherwise the final intervention risks becoming merely an elegant thesis.

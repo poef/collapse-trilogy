@@ -1,6 +1,66 @@
 # Status
 
-Last updated: 2026-09-12
+Last updated: 2026-10-04
+
+## Final Book I — Samira and Noor's nonromantic household repaired
+
+**AUTHOR-APPROVED APPROACH / LOCAL PROSE IMPLEMENTED.** The existing chosen-family
+decision stands: living together does not make Samira and Noor romantic partners.
+In `final/book-i-collapse/042-room-for-the-bowl.md`, Noor has her own bedroom and
+bed; a short housing-search detail explains the practical pressure; friendly
+contact replaces the kiss and romantic sofa exchange. Their affection and the
+rest of the chapter remain. This is a continuity repair, not a reversal of canon.
+
+Only this chapter's narrative changes. The source EPUB preserves the before
+version and awaits the later rebuild. Other findings from the structural review
+remain suggestions, not an authorized revision queue. Further author adjustments
+are pending; no commit.
+
+## Current editing authority — chapters extracted for final adjustments
+
+**AUTHOR-REQUESTED / COMPLETE.** Use the numbered Markdown files in
+`final/book-i-collapse/`, `final/book-ii-agency/` and `final/book-iii-chrysalis/`
+for the upcoming adjustment pass. These supersede the older versioned manuscript
+paths as editing authority for this work. The source is the author's restructured
+EPUB editions, including the subsequent title changes and Book III ending edit.
+
+See [the editing index](../final/README.md) and each book's README and
+`manifest.json` for the complete reading order and source mapping. There are
+41, 40 and 17 narrative chapters respectively, with front matter, recaps and
+movement material also preserved. Full text and structure comparisons pass.
+The source EPUBs remain unchanged as comparison copies; they will need rebuilding
+after edits. Cover work and final EPUB production are deferred. No prose revision
+or commit in this extraction pass.
+
+## Pieter's final book left unnamed
+
+**AUTHOR DECISION / COMPLETE.** The novels do not disclose the title of Pieter's
+book and do not label it as untitled. The repeated Book I opening lines do the
+recognition work at Book III's close. This resolves the open question created by
+the trilogy / Book I title swap and supersedes older current directions naming
+the in-world book *Collapse*; historical records remain provenance.
+
+`final/EMERGENCE-BOOK-III.epub` removes the closing chapter's two conspicuous
+title cues while preserving Pieter's embossed name, the handcrafted object, the
+numbered edition, Amsterdam 2058 and the repeated lines. Only `ch022.xhtml` and
+its package modification timestamp change. All other narrative and EPUB entries
+are unchanged. EPUBCheck reports no errors or warnings. No commit.
+
+## Trilogy / Book I title swap integrated in final editions
+
+**AUTHOR DECISION / COMPLETE.** The trilogy is now **Emergence** and Book I is
+**Collapse**; Books II and III remain **Agency** and **Chrysalis**. This reverses
+the earlier *Collapse* trilogy / *Emergence* Book I scheme. The new editions are
+`final/EMERGENCE-BOOK-I.epub`, `final/EMERGENCE-BOOK-II.epub` and
+`final/EMERGENCE-BOOK-III.epub`. Visible titles, package metadata, navigation and
+series metadata are synchronized; narrative prose is unchanged. Historical and
+comparison editions retain their original names and titles as provenance.
+
+The gain is a trilogy title aligned with the long-range emergence problem and a
+Book I title aligned with Amsterdam and Pieter's responsibility. The loss is the
+Book I becoming motif and the developmental *Emergence / Agency / Chrysalis*
+sequence. The subsequent decision above resolves the in-world publication
+question by leaving Pieter's book unnamed. No commit.
 
 ## Book III — Crossing Window omission accepted and integrated
 

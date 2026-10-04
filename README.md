@@ -1,6 +1,7 @@
-# Collapse
+# Emergence
 
-A working repository for **Collapse**, a long-form speculative novel project being developed through intensive human–AI collaboration.
+A working repository for **Emergence**, a speculative trilogy being developed
+through intensive human–AI collaboration.
 
 ## Current structural pass — 22 August 2026
 

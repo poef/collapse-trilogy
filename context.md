@@ -1,4 +1,4 @@
-# Collapse project context
+# Emergence project context
 
 ## Current checkpoint — 22 August 2026
 
@@ -86,7 +86,11 @@ self-government becomes less intelligible?** Pieter's strongest current answer i
 to use leverage in ways that preserve/enlarge other people's agency rather than
 choosing the future for them.
 
-Pieter's final intervention remains publication of *Collapse* as an ordinary, irreversible act whose interpretation escapes him. Publication must cost him something real. The Smoking Man's inverse arc ends in relinquishing privileged control rather than receiving absolution.
+Pieter's final intervention remains publication of a book as an ordinary,
+irreversible act whose interpretation escapes him. The novels do not disclose
+its title or call it untitled; the repeated opening lines carry the recognition.
+Publication must cost Pieter something real. The Smoking Man's inverse arc ends
+in relinquishing privileged control rather than receiving absolution.
 
 A strong candidate rereading is that the three “world endings” are ego deaths in Pieter's conception of himself; Berlin, 9/11 and Amsterdam remain plausible literal candidates and must not be formally numbered.
 

@@ -1,5 +1,87 @@
 # Decisions
 
+### 2026-10-04 — Keep Samira and Noor's shared home nonromantic
+
+**AUTHOR REAFFIRMATION / LOCAL REPAIR IMPLEMENTED.** Noor and Samira live
+together as close friends and chosen family, not romantic partners. The kiss in
+the restructured Book I was a continuity error, not an intentional supersession
+of the 9 September relationship decision. The author approves repairing the
+move-in scene, making Noor's separate bedroom clear and allowing limited housing
+choice to contribute to the move without replacing their desire to share a home.
+
+In `final/book-i-collapse/042-room-for-the-bowl.md`, replace the romantic contact
+and its sofa callback with friendly physical ease; establish Noor's own room and
+bed; add a brief, local account of affordable flats being far from her work and
+friends. The housing detail is fictional scene-level implementation, not a new
+national housing-policy history. Preserve the rest of the chapter, including
+Tariq's station scene. No other review recommendations or family-history changes
+are authorized by this repair. The source EPUB remains the comparison copy;
+rebuilding is deferred. No commit.
+
+### 2026-10-04 — Extract the final editions into chapter editing folders
+
+**AUTHOR REQUEST / IMPLEMENTED.** Before final adjustments and covered EPUB
+production, extract the chapters from the three current `final/` EPUBs into
+separate book folders under `final/`. Use readable Markdown for editing, retaining
+the complete reading order, prose, formatting structure and front matter. The
+numbered files in `final/book-i-collapse/`, `final/book-ii-agency/` and
+`final/book-iii-chrysalis/` become the editing sources for this pass, superseding
+older versioned manuscript paths. Preserve the current EPUBs as comparison copies.
+This changes the editing workflow; it introduces no literary revision.
+
+Each book's README and manifest record the order and provenance. Final cover,
+layout and EPUB assembly work follows the author's adjustments. See `final/README.md`.
+
+### 2026-10-04 — Leave Pieter's book unnamed in the novels
+
+**AUTHOR DECISION / IMPLEMENTED IN FINAL BOOK III.** The novels do not disclose
+the title of the book Pieter writes. Do not replace the former *Collapse* title
+with *Emergence*, and do not announce that the object is literally untitled. The
+title is simply information the narration withholds. The repeated opening lines
+alone make the recognition and close the trilogy.
+
+This supersedes older current directions that called Pieter's book *Collapse*
+and resolves the open naming consequence recorded during the trilogy / Book I
+title swap. Historical impossible-book and publication-title records remain
+provenance rather than being rewritten.
+
+In `final/EMERGENCE-BOOK-III.epub`, remove the two conspicuous title cues from
+the closing chapter: Pieter's name is pressed into the cloth without reference
+to a title above it, and Elias turns the first leaf rather than the narration
+naming a title page. Preserve the cloth, numbered edition, place and year of
+printing, paper, Pieter's authorship and the two opening lines. No other narrative
+prose changes.
+
+The gain is reader-owned recognition with less puzzle signalling and less risk
+of the metafiction congratulating itself. The loss is a small amount of explicit
+bibliographic texture and certainty, which the physical edition details still
+substantially provide.
+
+### 2026-10-04 — Swap the trilogy and Book I titles
+
+**AUTHOR DECISION / IMPLEMENTED IN FINAL EDITIONS.** The trilogy is now titled
+**Emergence**. Book I is now **Collapse**; Book II remains **Agency** and Book III
+remains **Chrysalis**. This is a reversal, not a refinement: it supersedes the
+31 July decision to use *Collapse* as the project title, the 4 August provisional
+*Emergence / Agency / Chrysalis* progression, and the 10 September approval of
+*Emergence* as Book I's cover and interior title. Those entries and their files
+remain unchanged as provenance.
+
+The change strengthens the trilogy's long movement toward emergent coordination
+and gives Book I a sharper relation to Amsterdam and Pieter's responsibility. It
+loses Book I's quieter becoming motif, breaks the clean developmental sequence
+*Emergence / Agency / Chrysalis*, and replaces the more forceful trilogy brand
+with a more generic one.
+
+Apply the decision to the three new reading editions in `final/`: use *Collapse*
+as Book I's visible and bibliographic title, identify *Emergence* as the EPUB
+series for all three volumes, replace Book II's remaining *Collapse Trilogy*
+labels, and rename the packages with the `EMERGENCE-BOOK-` prefix. Do not rewrite
+historical manuscripts, comparison EPUBs, cover art or earlier decision records.
+No narrative prose changes. The separate question of whether Pieter's final
+in-world book should inherit the new trilogy title remains unresolved; current
+final prose does not name it.
+
 ### 2026-09-12 — Adopt The Crossing Window omission in V2
 
 **AUTHOR-APPROVED / IMPLEMENTED.** The author's “I agree” accepts the

@@ -1,8 +1,8 @@
-# Collapse — project vision
+# Emergence — project vision
 
 ## Current first principle
 
-*Collapse* is being rebuilt around one central concern:
+*Emergence* is being rebuilt around one central concern:
 
 > **Useful interpretation can close possibility.**
 
@@ -60,7 +60,10 @@ Magic, noosphere, emergent gods, Babel and book-as-spell mechanisms remain avail
 
 The current provisional opening restores the two-line confession first, followed immediately by the Smoking Man at home authorizing a costly intervention because it preserves “leverage afterward,” interrupted by a child, then Pieter in Berlin. Do not date or locate the Smoking Man scene.
 
-The final publication remains Pieter's strongest candidate intervention. The Smoking Man later reading the published book can recontextualize the opening lines, but the book should never formally number which events count as the three “world endings.”
+The final publication remains Pieter's strongest candidate intervention. The
+Smoking Man later reading the published book can recontextualize the opening
+lines, but the novels do not disclose the book's title and should never formally
+number which events count as the three “world endings.”
 
 ## Immediate objective
 

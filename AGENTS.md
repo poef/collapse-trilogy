@@ -1,8 +1,8 @@
-# Collapse repository instructions
+# Emergence repository instructions
 
 ## Repository purpose
 
-This is a literary repository for the *Collapse* science-fiction trilogy. Treat the
+This is a literary repository for the *Emergence* science-fiction trilogy. Treat the
 manuscripts as authored literary work, not as text to optimize, normalize or complete
 as efficiently as possible. Planning documents preserve a long creative argument;
 their contradictions and superseded possibilities are often useful provenance.

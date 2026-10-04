@@ -1,8 +1,23 @@
 # Titles
 
-## Current working title: Collapse
+## Current title scheme — 4 October 2026
 
-**Status: CANON WORKING TITLE**
+**Status: AUTHOR DECISION / IMPLEMENTED IN FINAL EDITIONS**
+
+- **Trilogy — Emergence**
+- **Book I — Collapse**
+- **Book II — Agency**
+- **Book III — Chrysalis**
+- **Pieter's in-world book — title not disclosed by the novels**
+
+The novels do not call Pieter's physical book untitled. They simply withhold its
+title and let the repeated opening lines establish the recognition. This scheme
+supersedes the two older title sections below, which remain as decision
+provenance and records of the meanings gained and lost.
+
+## Superseded working trilogy title: Collapse
+
+**Status: SUPERSEDED 4 OCTOBER 2026; RETAINED AS PROVENANCE**
 
 ### Meanings
 
@@ -42,9 +57,9 @@ The final meanings create the useful contradiction:
 - The Future Behind Us
 
 
-## Provisional trilogy book titles — 4 August 2026
+## Superseded provisional trilogy book titles — 4 August 2026
 
-**Status: PROVISIONAL, CURRENTLY PREFERRED**
+**Status: SUPERSEDED 4 OCTOBER 2026; RETAINED AS PROVENANCE**
 
 - **Book I — Emergence**
 - **Book II — Agency**
