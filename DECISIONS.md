@@ -1,5 +1,85 @@
 # Decisions
 
+### 2026-10-05 — Adopt the complete 43-chapter Book I neighbourhood version
+
+**AUTHOR-APPROVED / INTEGRATED.** The author reports that both critics agree the
+latest version improves Book I and asks to make it official. Adopt the complete
+omission edition, including Sidetone and all neighbourhood/context changes,
+without “The Thursday room.” Update the numbered `final/book-i-collapse/`
+editing sources and `final/EMERGENCE-BOOK-I.epub`; preserve the previous sources
+and every comparison edition. No additional narrative revision is authorized.
+
+This explicitly supersedes the October 4 trial-only statuses and accepts the
+partial reopening of September 8's Sidetone compression. The existing final
+edition's future opening, historical braid and movement order remain; the older
+September 10 movement map and Berlin-first instructions are superseded as
+current ordering directions. Historical records remain intact.
+
+Accept the more distributed neighbourhood story and quicker ending with the
+loss of the later ordinary-life accommodation visit and explicit late policy
+authorship. Do not transplant omitted material or restore the pre-Amsterdam
+standards meeting. The August 24 decision remains in force. Earlier Recall
+responsibility is an open editorial question, not an approved new scene.
+
+Official Book I: 43 chapters, five movements, 86,902 words including headings.
+Books II and III are unchanged. Covers and final typography remain deferred;
+no commit. See `planning/BOOK-I-ACCEPTANCE-2026-10-05.md` for scope, preserved
+versions and verification. The critics' agreement is the author's report, not
+a claim to have independently obtained two new reviews.
+
+### 2026-10-04 — Test omitting The Thursday room; investigate earlier Recall responsibility
+
+**AUTHOR-AUTHORIZED EXPERIMENT / NOT ACCEPTED.** Following the critic's review,
+test the combined Book I without “The Thursday room,” with no replacement.
+Preserve the full prior comparison and the standalone chapter. Do not silently
+redistribute its material. This varies the preceding trial, not the editing
+authority or the accepted manuscript.
+
+The potential gain is less delay before the final sequence. The cost is losing
+the accommodation's ordinary life after the winter crisis and Renske's competing
+personal wishes. The cut is not justified merely because that life is not plot.
+The new full-book edition has 43 chapters; its other chapter prose is unchanged.
+
+Also investigate an earlier Recall choice instead of restoring Pieter's late
+emergency-policy involvement. “A product people could choose” is the assistant's
+candidate, not an approved rewrite. The concrete scene is still owed. “The option”
+already supplies personal wrongdoing and should not be overlooked in the search
+for more guilt. No earlier Recall prose or Book II/III changes are made. The
+August 24 standards-chapter removal remains in force.
+
+See `final/book-i-neighbourhood-trial-2026-10-04/THURSDAY-ROOM-OMISSION-NOTES.md`.
+Acceptance awaits rereading; no commit.
+
+### 2026-10-04 — Test Sidetone within the neighbourhood rewrite and build a comparison EPUB
+
+**AUTHOR-AUTHORIZED EXPERIMENT / DRAFTED, NOT ACCEPTED.** The author requests
+trying the proposed small rewrite of “Mostly money at the moment” (2015) and
+creating a combined EPUB. Combine the whole current Book I with the separate
+neighbourhood trial, including its context adjustments, and insert Sidetone
+after “The white margin,” before “The winter hours.” This is a reading edition,
+not permission to replace the current manuscript or rebuild the source EPUB.
+
+The trial restores the earlier service-block incident and the forty-seven-minute
+loss to calling-card customers. Retain the later incident in which Pieter works
+under Maaike's direction; do not restore the full procedural review. The new
+compensation exchange and compressed staging remain provisional prose. The
+intended pressure is his confidence in the value of his choice, not an invented
+origin for the station policy. No direct Sidetone-to-Amsterdam causal link is
+established.
+
+**Partial experimental supersession:** the September 8 business revision
+compressed the earlier outage to foreground changed behaviour. This comparison
+restores some of that pressure without reversing the broader business revision
+or declaring its earlier choice mistaken. The gain is a visible consequential
+choice; the cost is another outage and a risk of making the future/historical
+contrast too instructive. The August 24 prohibition on a pre-Amsterdam standards
+meeting remains in force. The institute remains removed.
+
+See `final/book-i-neighbourhood-trial-2026-10-04/README.md` for the two historical
+sources, standalone trial, combined Markdown/EPUB and checks. Canon and the
+current editing sources are unchanged. Acceptance and integration await reading.
+No commit.
+
 ### 2026-10-04 — Keep Samira and Noor's shared home nonromantic
 
 **AUTHOR REAFFIRMATION / LOCAL REPAIR IMPLEMENTED.** Noor and Samira live

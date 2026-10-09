@@ -1,0 +1,266 @@
+{
+  "accepted": "2026-10-05",
+  "chapters": 43,
+  "words_including_headings": 86902,
+  "accepted_epub_sha256": "f5ea3fb4306791bea52be3f343a5ad9d642d1ea227200f446b0fb82fb19c2789",
+  "official_epub_sha256": "a9f933be7fc9982149c89d7fc2b1308bd803d67ac445856efeae4e72dcec470b",
+  "archived_epub_sha256": "a6412f89090da622bb24a9020659091987d234f363f1a40560c8e3579206039d",
+  "archive": "final/archive/book-i-before-acceptance-2026-10-05",
+  "trial_artifacts_preserved": 20,
+  "other_book_files_preserved": 72,
+  "exact_accepted_markdown_match": true,
+  "text_and_structure_verified": true,
+  "epubcheck": "zero errors and warnings",
+  "documents": [
+    {
+      "file": "000-title.md",
+      "accepted_source": "final/book-i-collapse/000-title.md",
+      "sha256": "c73ae8758a12c6cfaa12435825530246d9d613a1ad9413e7d7a5301cf026fb3b"
+    },
+    {
+      "file": "001-opening.md",
+      "accepted_source": "final/book-i-collapse/001-opening.md",
+      "sha256": "127248f6788848884fcb262df575e867a57e230fc7d7673e3aed16b1c500143b"
+    },
+    {
+      "file": "002-movement-i.md",
+      "accepted_source": "final/book-i-collapse/002-movement-i.md",
+      "sha256": "cf9198adf600901fe5c12949faa37e11aa4c31a7f8ec5535b7e765ab2ca61bb2"
+    },
+    {
+      "file": "003-the-concert.md",
+      "accepted_source": "final/book-i-collapse/003-the-concert.md",
+      "sha256": "7e227d64ddc4063b7fce02ce0deb340991f7b234ee8971ba033da377ea2ecc17"
+    },
+    {
+      "file": "004-call-when-nothing-happens.md",
+      "accepted_source": "final/book-i-collapse/004-call-when-nothing-happens.md",
+      "sha256": "81f41cc2e413a44bd9a45e50348f4d55372ff03232160da26573927a150991af"
+    },
+    {
+      "file": "005-thursday.md",
+      "accepted_source": "final/book-i-collapse/005-thursday.md",
+      "sha256": "505c21426b9f304ad9e39e49f97d14a2107d9d350d3af85071ad421b5eaf2fe5"
+    },
+    {
+      "file": "006-at-ten.md",
+      "accepted_source": "final/book-i-collapse/006-at-ten.md",
+      "sha256": "7e447adbfde8000724682bbb130db7221d22a73e5d0a2e9180f00ebf4adf3a16"
+    },
+    {
+      "file": "007-the-upper-deck.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/007-the-upper-deck.md",
+      "sha256": "86771b814c207e9396fec9d38d7db9ce7aa968012165834e1e68608b6da54cdd"
+    },
+    {
+      "file": "008-the-last-piece.md",
+      "accepted_source": "final/book-i-collapse/008-the-last-piece.md",
+      "sha256": "9584202653885418b422bdf2c7742200a42fd10272b3fca706cc1157470dbca4"
+    },
+    {
+      "file": "009-there-was-no-back.md",
+      "accepted_source": "final/book-i-collapse/009-there-was-no-back.md",
+      "sha256": "ee34f5927a1b7ac59783cbef9b270df7e54b213ca4f8397ad2271a652178a3f6"
+    },
+    {
+      "file": "010-before-the-roof-comes-off.md",
+      "accepted_source": "final/book-i-collapse/010-before-the-roof-comes-off.md",
+      "sha256": "c2b4f1cfcc5985958fa5d9d663961af2baec4c881a55163da9d408a23ba146e3"
+    },
+    {
+      "file": "011-movement-ii.md",
+      "accepted_source": "final/book-i-collapse/011-movement-ii.md",
+      "sha256": "9f4415223961b8c5c9623be121e4fcb45b15099bbe3643bf443cc85707fe955b"
+    },
+    {
+      "file": "012-the-place-in-use.md",
+      "accepted_source": "final/book-i-collapse/012-the-place-in-use.md",
+      "sha256": "913e119dfe4130bd005e81c18da50fc8577d36874e2ca5024513bf5e3ffac889"
+    },
+    {
+      "file": "013-the-enterprise-i-joined.md",
+      "accepted_source": "final/book-i-collapse/013-the-enterprise-i-joined.md",
+      "sha256": "4e1ef9a37d7dfcab42ef655e73dfae749361683082eaca44a5d77d038f5e6ef1"
+    },
+    {
+      "file": "014-this-is-not-meaningful.md",
+      "accepted_source": "final/book-i-collapse/014-this-is-not-meaningful.md",
+      "sha256": "5050a128314702ea13273d604f3688ab71eb6f85c4d8ae099029399574a24512"
+    },
+    {
+      "file": "015-the-room-above-the-exchange.md",
+      "accepted_source": "final/book-i-collapse/015-the-room-above-the-exchange.md",
+      "sha256": "5572cb3093593ab0697ba94079f18a7e95ffd287f064a677fdcb2338df083a38"
+    },
+    {
+      "file": "016-something-worth-learning.md",
+      "accepted_source": "final/book-i-collapse/016-something-worth-learning.md",
+      "sha256": "0ea3f0369175e88f98e75eb83ef843da362ca74220b26e2c538018c431e4774c"
+    },
+    {
+      "file": "017-the-room-by-the-water.md",
+      "accepted_source": "final/book-i-collapse/017-the-room-by-the-water.md",
+      "sha256": "94028f0c3e8911fde7e8a52a60a39f58120ba6399249469b860d5dfa5f019a64"
+    },
+    {
+      "file": "018-a-product-people-could-choose.md",
+      "accepted_source": "final/book-i-collapse/018-a-product-people-could-choose.md",
+      "sha256": "505f58a070ca32ae246b1cc54c8d176f65b73ee08f6fb1b450413bf4dd3bae23"
+    },
+    {
+      "file": "019-working-together.md",
+      "accepted_source": "final/book-i-collapse/019-working-together.md",
+      "sha256": "d1a42d38ec6e357f2671523903931671ed4213d2c317e4a3a0df15fb33cb0efe"
+    },
+    {
+      "file": "020-the-next-landing.md",
+      "accepted_source": "final/book-i-collapse/020-the-next-landing.md",
+      "sha256": "b96c35dcc14e2e20d775f8304bce4ecf134ee96713596a8db331fb3c440931bd"
+    },
+    {
+      "file": "021-movement-iii.md",
+      "accepted_source": "final/book-i-collapse/021-movement-iii.md",
+      "sha256": "a637501be8c30013da57269eb219d8a57c40e5146a660b297371ffdf4f3eff4b"
+    },
+    {
+      "file": "022-at-first-there-was-no-we.md",
+      "accepted_source": "final/book-i-collapse/022-at-first-there-was-no-we.md",
+      "sha256": "61b641cbb489b4fb2fe5eaa1270406af40b3a441b773119f1f3de3de214fe112"
+    },
+    {
+      "file": "023-the-first-service-provided-by-finance-is-regret.md",
+      "accepted_source": "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md",
+      "sha256": "c7b198063394e0a005b70c60d63cea566f96306ae5a004fbfe9e384f22ec85f4"
+    },
+    {
+      "file": "024-any-channel-now.md",
+      "accepted_source": "final/book-i-collapse/024-any-channel-now.md",
+      "sha256": "6e1c99e9ebc9ece84219570d90c566f98d6ad4a1fdcf0fb902c98e45b57961e2"
+    },
+    {
+      "file": "025-six-months.md",
+      "accepted_source": "final/book-i-collapse/025-six-months.md",
+      "sha256": "38db2d8d84a7cbab99052ca6b4baee87f6aa681dbb0bd1a1692bc37f38b8c94d"
+    },
+    {
+      "file": "026-the-shared-account.md",
+      "accepted_source": "final/book-i-collapse/026-the-shared-account.md",
+      "sha256": "8ef8731faba2f0c072f45c5a12b2e60c76da35190307596161c63c5e7822ced2"
+    },
+    {
+      "file": "027-the-neer-camp.md",
+      "accepted_source": "final/book-i-collapse/027-the-neer-camp.md",
+      "sha256": "2219e5009aa0f0873439ec784d083a65e284b39452acaa417ba227741932fdbe"
+    },
+    {
+      "file": "028-financial-wizard.md",
+      "accepted_source": "final/book-i-collapse/028-financial-wizard.md",
+      "sha256": "f1729a64601440c55eb1c4341cf5700396ab58d246c0a0b7792ac663c3bb2753"
+    },
+    {
+      "file": "029-the-people-who-came.md",
+      "accepted_source": "final/book-i-collapse/029-the-people-who-came.md",
+      "sha256": "fb82dd76b62539499c18bc19ab9e07cdac377cd197c330368166d2e24d440b6d"
+    },
+    {
+      "file": "030-the-shape-changed.md",
+      "accepted_source": "final/book-i-collapse/030-the-shape-changed.md",
+      "sha256": "b5589f8b164c587afe9d936cdc6dc23a49a845122afc30a15f24823751951b21"
+    },
+    {
+      "file": "031-the-option.md",
+      "accepted_source": "final/book-i-collapse/031-the-option.md",
+      "sha256": "cba58f0d242a8999dc953ee9555d0e0b777c0a0d65bddebe91e52e159105d585"
+    },
+    {
+      "file": "032-the-wall.md",
+      "accepted_source": "final/book-i-collapse/032-the-wall.md",
+      "sha256": "fcdddd5296a94dfaf6722869996a7965bab7f00d40c8d8ef860ad77404ac6054"
+    },
+    {
+      "file": "033-when-it-comes-back.md",
+      "accepted_source": "final/book-i-collapse/033-when-it-comes-back.md",
+      "sha256": "8875b143d76f92f8496661df35266d26b3c070cfad19d8e263c244d29f194b71"
+    },
+    {
+      "file": "034-movement-iv.md",
+      "accepted_source": "final/book-i-collapse/034-movement-iv.md",
+      "sha256": "a7bdd0760df58a0c3a89312b6f12d7e093b68b93b9d442b834ab50b8cc440c36"
+    },
+    {
+      "file": "035-the-other-key.md",
+      "accepted_source": "final/book-i-collapse/035-the-other-key.md",
+      "sha256": "14a013ab448adf90129c5bfec72a863a3da6c15f75581fc56196909483dca14b"
+    },
+    {
+      "file": "036-the-building-across-the-lane.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/01-the-building-across-the-lane.md",
+      "sha256": "7c1c08a073c4552f5b6c7722c4be6163e09aca13a6c9ad3f9aa5797df25877cb"
+    },
+    {
+      "file": "037-the-white-margin.md",
+      "accepted_source": "final/book-i-collapse/037-the-white-margin.md",
+      "sha256": "ffca35f44329ce4a18037b788d540d397d082f222a3421d204c5f391cdb863a6"
+    },
+    {
+      "file": "038-mostly-money-at-the-moment.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/05-mostly-money-at-the-moment.md",
+      "sha256": "a345c6f07e3a8fa31d8aab8f51d0b8680ad61a2510d4a06a42581c4632535249"
+    },
+    {
+      "file": "039-the-winter-hours.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/02-the-winter-hours.md",
+      "sha256": "a1f3e68ccd5382ea48b0134a6204dc4617d23dddd30ecbaa3f483ff0917af21f"
+    },
+    {
+      "file": "040-at-the-school.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/03-at-the-school.md",
+      "sha256": "cbd434b445d967a23dd2f9c3ad1133f8d813ffde9698e0252b4018c18228174d"
+    },
+    {
+      "file": "041-the-days-they-chose.md",
+      "accepted_source": "final/book-i-collapse/038-the-days-they-chose.md",
+      "sha256": "e3abdf1d31b985267327c38e8a4b86824d77f933b3d13d4dbedd793dd948143b"
+    },
+    {
+      "file": "042-the-part-i-wrote.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/039-the-part-i-wrote.md",
+      "sha256": "ce00de7176f199edd98a5aad35534d14d3b614d600f107f793843e78478f0339"
+    },
+    {
+      "file": "043-the-yellow-soles.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/040-the-yellow-soles.md",
+      "sha256": "ea3df459c7445c2c09b9b76e0ed04a7773032389f7dd8e6b39de4304ad06e450"
+    },
+    {
+      "file": "044-movement-v.md",
+      "accepted_source": "final/book-i-collapse/041-movement-v.md",
+      "sha256": "d52cc7f350699d157105699e42c58d1c1032ac736017a55fad4e9f8b474de011"
+    },
+    {
+      "file": "045-room-for-the-bowl.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/042-room-for-the-bowl.md",
+      "sha256": "7cb596c90af763466a4e0496ca90b2ad66c0841c88c1886f5583f5806b96c39e"
+    },
+    {
+      "file": "046-the-long-way-back.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/044-the-long-way-back.md",
+      "sha256": "0bc32a7d982a538c15856ee0b668eb3f5e02519b7160e9c20185743737b98b1d"
+    },
+    {
+      "file": "047-ten-minutes.md",
+      "accepted_source": "final/book-i-collapse/045-ten-minutes.md",
+      "sha256": "6daaf51239ea2d0445702c544ae51a88a1039c8eaf34b3972ea9ed7876c6659c"
+    },
+    {
+      "file": "048-at-home.md",
+      "accepted_source": "final/book-i-collapse/046-at-home.md",
+      "sha256": "1091115a188d5c68030e700d9fb7b0a5caac16744bd5c559cb2b34ed16d72533"
+    },
+    {
+      "file": "049-the-record.md",
+      "accepted_source": "final/book-i-neighbourhood-trial-2026-10-04/context/047-the-record.md",
+      "sha256": "5ef8ce1168343e438c268844fbce71dd4d90939be434a238c13ce011a3220d45"
+    }
+  ]
+}

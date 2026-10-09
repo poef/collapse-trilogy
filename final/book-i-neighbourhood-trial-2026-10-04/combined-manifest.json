@@ -1,0 +1,371 @@
+{
+  "status": "provisional full Book I comparison",
+  "chapters": 44,
+  "movements": 5,
+  "words_including_headings": 88145,
+  "source_epub_sha256": "a6412f89090da622bb24a9020659091987d234f363f1a40560c8e3579206039d",
+  "epub_sha256": "293fe9c30c946af4668120c520602d4dbb14170b5519a220eca5622173cc6001",
+  "protected_files_unchanged": 123,
+  "text_and_structure_verified": true,
+  "internal_links_verified": true,
+  "stylesheet_preserved": true,
+  "documents": [
+    {
+      "source": "final/book-i-collapse/000-title.md",
+      "sha256": "c73ae8758a12c6cfaa12435825530246d9d613a1ad9413e7d7a5301cf026fb3b",
+      "kind": "front matter",
+      "title": "Title",
+      "href": "title.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/001-opening.md",
+      "sha256": "127248f6788848884fcb262df575e867a57e230fc7d7673e3aed16b1c500143b",
+      "kind": "opening",
+      "title": "Opening",
+      "href": "opening.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/002-movement-i.md",
+      "sha256": "cf9198adf600901fe5c12949faa37e11aa4c31a7f8ec5535b7e765ab2ca61bb2",
+      "kind": "movement",
+      "title": "Movement I",
+      "href": "movement-i.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/003-the-concert.md",
+      "sha256": "7e227d64ddc4063b7fce02ce0deb340991f7b234ee8971ba033da377ea2ecc17",
+      "kind": "chapter",
+      "title": "1. The concert",
+      "href": "chapter-01.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/004-call-when-nothing-happens.md",
+      "sha256": "81f41cc2e413a44bd9a45e50348f4d55372ff03232160da26573927a150991af",
+      "kind": "chapter",
+      "title": "2. Call when nothing happens",
+      "href": "chapter-02.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/005-thursday.md",
+      "sha256": "505c21426b9f304ad9e39e49f97d14a2107d9d350d3af85071ad421b5eaf2fe5",
+      "kind": "chapter",
+      "title": "3. Thursday",
+      "href": "chapter-03.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/006-at-ten.md",
+      "sha256": "7e447adbfde8000724682bbb130db7221d22a73e5d0a2e9180f00ebf4adf3a16",
+      "kind": "chapter",
+      "title": "4. At ten",
+      "href": "chapter-04.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/007-the-upper-deck.md",
+      "sha256": "86771b814c207e9396fec9d38d7db9ce7aa968012165834e1e68608b6da54cdd",
+      "kind": "chapter",
+      "title": "5. The upper deck",
+      "href": "chapter-05.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/008-the-last-piece.md",
+      "sha256": "9584202653885418b422bdf2c7742200a42fd10272b3fca706cc1157470dbca4",
+      "kind": "chapter",
+      "title": "6. The last piece",
+      "href": "chapter-06.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/009-there-was-no-back.md",
+      "sha256": "ee34f5927a1b7ac59783cbef9b270df7e54b213ca4f8397ad2271a652178a3f6",
+      "kind": "chapter",
+      "title": "7. There was no back",
+      "href": "chapter-07.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/010-before-the-roof-comes-off.md",
+      "sha256": "c2b4f1cfcc5985958fa5d9d663961af2baec4c881a55163da9d408a23ba146e3",
+      "kind": "chapter",
+      "title": "8. Before the roof comes off",
+      "href": "chapter-08.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/011-movement-ii.md",
+      "sha256": "9f4415223961b8c5c9623be121e4fcb45b15099bbe3643bf443cc85707fe955b",
+      "kind": "movement",
+      "title": "Movement II",
+      "href": "movement-ii.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/012-the-place-in-use.md",
+      "sha256": "913e119dfe4130bd005e81c18da50fc8577d36874e2ca5024513bf5e3ffac889",
+      "kind": "chapter",
+      "title": "9. The place in use",
+      "href": "chapter-09.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/013-the-enterprise-i-joined.md",
+      "sha256": "4e1ef9a37d7dfcab42ef655e73dfae749361683082eaca44a5d77d038f5e6ef1",
+      "kind": "chapter",
+      "title": "10. The enterprise I joined",
+      "href": "chapter-10.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/014-this-is-not-meaningful.md",
+      "sha256": "5050a128314702ea13273d604f3688ab71eb6f85c4d8ae099029399574a24512",
+      "kind": "chapter",
+      "title": "11. This is not meaningful",
+      "href": "chapter-11.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/015-the-room-above-the-exchange.md",
+      "sha256": "5572cb3093593ab0697ba94079f18a7e95ffd287f064a677fdcb2338df083a38",
+      "kind": "chapter",
+      "title": "12. The room above the exchange",
+      "href": "chapter-12.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/016-something-worth-learning.md",
+      "sha256": "0ea3f0369175e88f98e75eb83ef843da362ca74220b26e2c538018c431e4774c",
+      "kind": "chapter",
+      "title": "13. Something worth learning",
+      "href": "chapter-13.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/017-the-room-by-the-water.md",
+      "sha256": "94028f0c3e8911fde7e8a52a60a39f58120ba6399249469b860d5dfa5f019a64",
+      "kind": "chapter",
+      "title": "14. The room by the water",
+      "href": "chapter-14.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/018-a-product-people-could-choose.md",
+      "sha256": "505f58a070ca32ae246b1cc54c8d176f65b73ee08f6fb1b450413bf4dd3bae23",
+      "kind": "chapter",
+      "title": "15. A product people could choose",
+      "href": "chapter-15.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/019-working-together.md",
+      "sha256": "d1a42d38ec6e357f2671523903931671ed4213d2c317e4a3a0df15fb33cb0efe",
+      "kind": "chapter",
+      "title": "16. Working together",
+      "href": "chapter-16.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/020-the-next-landing.md",
+      "sha256": "b96c35dcc14e2e20d775f8304bce4ecf134ee96713596a8db331fb3c440931bd",
+      "kind": "chapter",
+      "title": "17. The next landing",
+      "href": "chapter-17.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/021-movement-iii.md",
+      "sha256": "a637501be8c30013da57269eb219d8a57c40e5146a660b297371ffdf4f3eff4b",
+      "kind": "movement",
+      "title": "Movement III",
+      "href": "movement-iii.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/022-at-first-there-was-no-we.md",
+      "sha256": "61b641cbb489b4fb2fe5eaa1270406af40b3a441b773119f1f3de3de214fe112",
+      "kind": "chapter",
+      "title": "18. At first there was no we",
+      "href": "chapter-18.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md",
+      "sha256": "c7b198063394e0a005b70c60d63cea566f96306ae5a004fbfe9e384f22ec85f4",
+      "kind": "chapter",
+      "title": "19. The first service provided by finance is regret",
+      "href": "chapter-19.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/024-any-channel-now.md",
+      "sha256": "6e1c99e9ebc9ece84219570d90c566f98d6ad4a1fdcf0fb902c98e45b57961e2",
+      "kind": "chapter",
+      "title": "20. Any channel. Now.",
+      "href": "chapter-20.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/025-six-months.md",
+      "sha256": "38db2d8d84a7cbab99052ca6b4baee87f6aa681dbb0bd1a1692bc37f38b8c94d",
+      "kind": "chapter",
+      "title": "21. Six months",
+      "href": "chapter-21.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/026-the-shared-account.md",
+      "sha256": "8ef8731faba2f0c072f45c5a12b2e60c76da35190307596161c63c5e7822ced2",
+      "kind": "chapter",
+      "title": "22. The shared account",
+      "href": "chapter-22.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/027-the-neer-camp.md",
+      "sha256": "2219e5009aa0f0873439ec784d083a65e284b39452acaa417ba227741932fdbe",
+      "kind": "chapter",
+      "title": "23. The Neer camp",
+      "href": "chapter-23.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/028-financial-wizard.md",
+      "sha256": "f1729a64601440c55eb1c4341cf5700396ab58d246c0a0b7792ac663c3bb2753",
+      "kind": "chapter",
+      "title": "24. Financial wizard",
+      "href": "chapter-24.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/029-the-people-who-came.md",
+      "sha256": "fb82dd76b62539499c18bc19ab9e07cdac377cd197c330368166d2e24d440b6d",
+      "kind": "chapter",
+      "title": "25. The people who came",
+      "href": "chapter-25.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/030-the-shape-changed.md",
+      "sha256": "b5589f8b164c587afe9d936cdc6dc23a49a845122afc30a15f24823751951b21",
+      "kind": "chapter",
+      "title": "26. The shape changed",
+      "href": "chapter-26.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/031-the-option.md",
+      "sha256": "cba58f0d242a8999dc953ee9555d0e0b777c0a0d65bddebe91e52e159105d585",
+      "kind": "chapter",
+      "title": "27. The option",
+      "href": "chapter-27.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/032-the-wall.md",
+      "sha256": "fcdddd5296a94dfaf6722869996a7965bab7f00d40c8d8ef860ad77404ac6054",
+      "kind": "chapter",
+      "title": "28. The wall",
+      "href": "chapter-28.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/033-when-it-comes-back.md",
+      "sha256": "8875b143d76f92f8496661df35266d26b3c070cfad19d8e263c244d29f194b71",
+      "kind": "chapter",
+      "title": "29. When it comes back",
+      "href": "chapter-29.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/034-movement-iv.md",
+      "sha256": "a7bdd0760df58a0c3a89312b6f12d7e093b68b93b9d442b834ab50b8cc440c36",
+      "kind": "movement",
+      "title": "Movement IV",
+      "href": "movement-iv.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/035-the-other-key.md",
+      "sha256": "14a013ab448adf90129c5bfec72a863a3da6c15f75581fc56196909483dca14b",
+      "kind": "chapter",
+      "title": "30. The other key",
+      "href": "chapter-30.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/01-the-building-across-the-lane.md",
+      "sha256": "86db53cb7fdf1d50b9db9af085017a28ad98905f3ef81ada17f17daecf278cba",
+      "kind": "chapter",
+      "title": "31. The building across the lane",
+      "href": "chapter-31.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/037-the-white-margin.md",
+      "sha256": "ffca35f44329ce4a18037b788d540d397d082f222a3421d204c5f391cdb863a6",
+      "kind": "chapter",
+      "title": "32. The white margin",
+      "href": "chapter-32.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/05-mostly-money-at-the-moment.md",
+      "sha256": "05047dc7f6a4fd42f84d6e2c2d783bacbb1100fd45fd886b378959806679d440",
+      "kind": "chapter",
+      "title": "33. Mostly money at the moment",
+      "href": "chapter-33.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/02-the-winter-hours.md",
+      "sha256": "d1823f20866cbc85e3fd2c4e4bbb2df3676d4568eec03986e6011563a7f4fbcf",
+      "kind": "chapter",
+      "title": "34. The winter hours",
+      "href": "chapter-34.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/03-at-the-school.md",
+      "sha256": "039251d6af66e47e629f6a13f657de166bd16f2f793cdf5233ebb4ef0bc727c9",
+      "kind": "chapter",
+      "title": "35. At the school",
+      "href": "chapter-35.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/038-the-days-they-chose.md",
+      "sha256": "62b164df8b3008707e178085037a306ae142d1e10dd8867decfcd34a3ba0c532",
+      "kind": "chapter",
+      "title": "36. The days they chose",
+      "href": "chapter-36.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/039-the-part-i-wrote.md",
+      "sha256": "9fd39b1ebc5b2393958a49215ced8f2b5db93b9c4f26d173604ee59413f2b2d6",
+      "kind": "chapter",
+      "title": "37. The part I wrote",
+      "href": "chapter-37.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/040-the-yellow-soles.md",
+      "sha256": "d596b8694f9a32239365cb27a55ee61bacd1ee636b888698c93d40604d3e1c36",
+      "kind": "chapter",
+      "title": "38. The yellow soles",
+      "href": "chapter-38.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/041-movement-v.md",
+      "sha256": "d52cc7f350699d157105699e42c58d1c1032ac736017a55fad4e9f8b474de011",
+      "kind": "movement",
+      "title": "Movement V",
+      "href": "movement-v.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/042-room-for-the-bowl.md",
+      "sha256": "5d4254ac065354ebcb6969f976c4e0dc6e61cea80873fe1a1348649d6fe569ee",
+      "kind": "chapter",
+      "title": "39. Room for the bowl",
+      "href": "chapter-39.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/04-the-thursday-room.md",
+      "sha256": "7aa06bc419a09c79708a308f8e9ea8e357c5e0b04655db61b87852fc3cd5ec65",
+      "kind": "chapter",
+      "title": "40. The Thursday room",
+      "href": "chapter-40.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/044-the-long-way-back.md",
+      "sha256": "deb65d4c08084215cfef7ea548e28c1ed02ec254c7f4e1f28bfc76acb839cfab",
+      "kind": "chapter",
+      "title": "41. The long way back",
+      "href": "chapter-41.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/045-ten-minutes.md",
+      "sha256": "15763f9bb46bec6e76b095f62f28424d1ca54d23322b2aeea8b59efa5ba5d347",
+      "kind": "chapter",
+      "title": "42. Ten minutes",
+      "href": "chapter-42.xhtml"
+    },
+    {
+      "source": "final/book-i-collapse/046-at-home.md",
+      "sha256": "cf4e4d54d46f3641666e3e856f01932870b65fd8cdd458096ee746d82c77b45e",
+      "kind": "chapter",
+      "title": "43. At home",
+      "href": "chapter-43.xhtml"
+    },
+    {
+      "source": "final/book-i-neighbourhood-trial-2026-10-04/context/047-the-record.md",
+      "sha256": "b8a95c62a759135c69761a2274ee4c3f1eedd8d24aa614156a3d8b9530910fb3",
+      "kind": "chapter",
+      "title": "44. The record",
+      "href": "chapter-44.xhtml"
+    }
+  ]
+}

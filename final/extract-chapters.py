@@ -131,7 +131,8 @@ def extract(roman, title, check):
             })
     manifest = {"book": roman, "title": title, "series": "Emergence",
                 "source_epub": "../" + source.name, "source_sha256": digest,
-                "extracted": "2026-10-04", "markdown_format": MARKDOWN,
+                "extracted": (json.loads((folder / "manifest.json").read_text())["extracted"]
+                              if check else "2026-10-04"), "markdown_format": MARKDOWN,
                 "documents": documents, "excluded": skipped}
     count = sum(d["kind"] == "chapter" for d in documents)
     if check:

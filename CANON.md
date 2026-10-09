@@ -1,11 +1,21 @@
 # Canon
 
-Last updated: 2026-10-04
+Last updated: 2026-10-05
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
 ## Current authority
 
+- **AUTHOR DECISION — 2026-10-05 / INTEGRATED:** The accepted Book I is the
+  43-chapter neighbourhood/Sidetone version without “The Thursday room,” in
+  `final/book-i-collapse/` and `final/EMERGENCE-BOOK-I.epub`. Its future opening,
+  historical braid and five-movement order supersede older Berlin-first and
+  September 10 movement-map directions below. The old records remain provenance.
+  Pieter's responsibility belongs to earlier Recall development, not late
+  authorship of emergency rules; Samira is not the author of the station's
+  amendment. The August 24 decision against overdesigning the tragedy stands.
+  Strengthening an earlier Recall scene remains a proposal, not accepted prose.
+  See `planning/BOOK-I-ACCEPTANCE-2026-10-05.md`.
 - **CANON / AUTHOR DECISION — 2026-10-04:** The trilogy title is
   **Emergence**. Book I is **Collapse**, Book II remains **Agency**, and Book III
   remains **Chrysalis**. This supersedes *Collapse* as the trilogy title and

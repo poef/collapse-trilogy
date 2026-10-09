@@ -1,19 +1,22 @@
 # Book I — Collapse
 
-Editing source extracted from `../EMERGENCE-BOOK-I.epub` on 4 October 2026.
+Author-approved version integrated on 5 October 2026.
 
-41 narrative chapters, plus front matter and movement material.
-Edit the numbered Markdown files here. Numeric prefixes preserve EPUB
-reading order; they are file-order numbers, not new chapter numbering.
+43 narrative chapters in five movements, 86,902 words including headings.
+Edit the numbered Markdown files here; `manifest.json` gives the reading order.
+Filename prefixes count all documents, not only narrative chapters.
 
-`manifest.json` records the ordered files and their original EPUB entries.
-It is the assembly order for a later build; exclude this README from the book.
-If adding, removing or moving files, update the manifest and this index.
+The matching [official EPUB](../EMERGENCE-BOOK-I.epub) contains the accepted
+neighbourhood and Sidetone rewrite without “The Thursday room.” No additional
+prose changes were made during integration. Later edits require a new build.
 
-Text, paragraph structure, emphasis, heading levels and scene breaks were
-checked against the original XHTML. Typography and layout controlled by CSS
-remain in the source EPUB for the later production pass. Generated EPUB
-navigation is excluded; all other reading-order documents are included.
+The prior chapter folder and EPUB are preserved in
+`../archive/book-i-before-acceptance-2026-10-05/`. Trial editions remain in
+`../book-i-neighbourhood-trial-2026-10-04/`. See the
+[acceptance record](../../planning/BOOK-I-ACCEPTANCE-2026-10-05.md).
+
+Text and structure are verified against the accepted edition. Covers and
+final typography remain deferred. No earlier Recall scene has been added.
 
 ## Reading order
 
@@ -53,15 +56,17 @@ navigation is excluded; all other reading-order documents are included.
 - [033-when-it-comes-back.md](033-when-it-comes-back.md) — chapter
 - [034-movement-iv.md](034-movement-iv.md) — movement
 - [035-the-other-key.md](035-the-other-key.md) — chapter
-- [036-after-six.md](036-after-six.md) — chapter
+- [036-the-building-across-the-lane.md](036-the-building-across-the-lane.md) — chapter
 - [037-the-white-margin.md](037-the-white-margin.md) — chapter
-- [038-the-days-they-chose.md](038-the-days-they-chose.md) — chapter
-- [039-the-part-i-wrote.md](039-the-part-i-wrote.md) — chapter
-- [040-the-yellow-soles.md](040-the-yellow-soles.md) — chapter
-- [041-movement-v.md](041-movement-v.md) — movement
-- [042-room-for-the-bowl.md](042-room-for-the-bowl.md) — chapter
-- [043-before-the-next-decision.md](043-before-the-next-decision.md) — chapter
-- [044-the-long-way-back.md](044-the-long-way-back.md) — chapter
-- [045-ten-minutes.md](045-ten-minutes.md) — chapter
-- [046-at-home.md](046-at-home.md) — chapter
-- [047-the-record.md](047-the-record.md) — chapter
+- [038-mostly-money-at-the-moment.md](038-mostly-money-at-the-moment.md) — chapter
+- [039-the-winter-hours.md](039-the-winter-hours.md) — chapter
+- [040-at-the-school.md](040-at-the-school.md) — chapter
+- [041-the-days-they-chose.md](041-the-days-they-chose.md) — chapter
+- [042-the-part-i-wrote.md](042-the-part-i-wrote.md) — chapter
+- [043-the-yellow-soles.md](043-the-yellow-soles.md) — chapter
+- [044-movement-v.md](044-movement-v.md) — movement
+- [045-room-for-the-bowl.md](045-room-for-the-bowl.md) — chapter
+- [046-the-long-way-back.md](046-the-long-way-back.md) — chapter
+- [047-ten-minutes.md](047-ten-minutes.md) — chapter
+- [048-at-home.md](048-at-home.md) — chapter
+- [049-the-record.md](049-the-record.md) — chapter

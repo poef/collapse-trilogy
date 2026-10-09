@@ -1,0 +1,517 @@
+{
+  "source_commit": "4317e81",
+  "status": "provisional trial, not integrated",
+  "protected_files": [
+    {
+      "path": "final/book-i-collapse/000-title.md",
+      "sha256": "c73ae8758a12c6cfaa12435825530246d9d613a1ad9413e7d7a5301cf026fb3b"
+    },
+    {
+      "path": "final/book-i-collapse/001-opening.md",
+      "sha256": "127248f6788848884fcb262df575e867a57e230fc7d7673e3aed16b1c500143b"
+    },
+    {
+      "path": "final/book-i-collapse/002-movement-i.md",
+      "sha256": "cf9198adf600901fe5c12949faa37e11aa4c31a7f8ec5535b7e765ab2ca61bb2"
+    },
+    {
+      "path": "final/book-i-collapse/003-the-concert.md",
+      "sha256": "7e227d64ddc4063b7fce02ce0deb340991f7b234ee8971ba033da377ea2ecc17"
+    },
+    {
+      "path": "final/book-i-collapse/004-call-when-nothing-happens.md",
+      "sha256": "81f41cc2e413a44bd9a45e50348f4d55372ff03232160da26573927a150991af"
+    },
+    {
+      "path": "final/book-i-collapse/005-thursday.md",
+      "sha256": "505c21426b9f304ad9e39e49f97d14a2107d9d350d3af85071ad421b5eaf2fe5"
+    },
+    {
+      "path": "final/book-i-collapse/006-at-ten.md",
+      "sha256": "7e447adbfde8000724682bbb130db7221d22a73e5d0a2e9180f00ebf4adf3a16"
+    },
+    {
+      "path": "final/book-i-collapse/007-the-upper-deck.md",
+      "sha256": "1cb9fb11bda527ad58b22c46656cbfe7353342c639ffa49d6ced3dd34869b54b"
+    },
+    {
+      "path": "final/book-i-collapse/008-the-last-piece.md",
+      "sha256": "9584202653885418b422bdf2c7742200a42fd10272b3fca706cc1157470dbca4"
+    },
+    {
+      "path": "final/book-i-collapse/009-there-was-no-back.md",
+      "sha256": "ee34f5927a1b7ac59783cbef9b270df7e54b213ca4f8397ad2271a652178a3f6"
+    },
+    {
+      "path": "final/book-i-collapse/010-before-the-roof-comes-off.md",
+      "sha256": "c2b4f1cfcc5985958fa5d9d663961af2baec4c881a55163da9d408a23ba146e3"
+    },
+    {
+      "path": "final/book-i-collapse/011-movement-ii.md",
+      "sha256": "9f4415223961b8c5c9623be121e4fcb45b15099bbe3643bf443cc85707fe955b"
+    },
+    {
+      "path": "final/book-i-collapse/012-the-place-in-use.md",
+      "sha256": "913e119dfe4130bd005e81c18da50fc8577d36874e2ca5024513bf5e3ffac889"
+    },
+    {
+      "path": "final/book-i-collapse/013-the-enterprise-i-joined.md",
+      "sha256": "4e1ef9a37d7dfcab42ef655e73dfae749361683082eaca44a5d77d038f5e6ef1"
+    },
+    {
+      "path": "final/book-i-collapse/014-this-is-not-meaningful.md",
+      "sha256": "5050a128314702ea13273d604f3688ab71eb6f85c4d8ae099029399574a24512"
+    },
+    {
+      "path": "final/book-i-collapse/015-the-room-above-the-exchange.md",
+      "sha256": "5572cb3093593ab0697ba94079f18a7e95ffd287f064a677fdcb2338df083a38"
+    },
+    {
+      "path": "final/book-i-collapse/016-something-worth-learning.md",
+      "sha256": "0ea3f0369175e88f98e75eb83ef843da362ca74220b26e2c538018c431e4774c"
+    },
+    {
+      "path": "final/book-i-collapse/017-the-room-by-the-water.md",
+      "sha256": "94028f0c3e8911fde7e8a52a60a39f58120ba6399249469b860d5dfa5f019a64"
+    },
+    {
+      "path": "final/book-i-collapse/018-a-product-people-could-choose.md",
+      "sha256": "505f58a070ca32ae246b1cc54c8d176f65b73ee08f6fb1b450413bf4dd3bae23"
+    },
+    {
+      "path": "final/book-i-collapse/019-working-together.md",
+      "sha256": "d1a42d38ec6e357f2671523903931671ed4213d2c317e4a3a0df15fb33cb0efe"
+    },
+    {
+      "path": "final/book-i-collapse/020-the-next-landing.md",
+      "sha256": "b96c35dcc14e2e20d775f8304bce4ecf134ee96713596a8db331fb3c440931bd"
+    },
+    {
+      "path": "final/book-i-collapse/021-movement-iii.md",
+      "sha256": "a637501be8c30013da57269eb219d8a57c40e5146a660b297371ffdf4f3eff4b"
+    },
+    {
+      "path": "final/book-i-collapse/022-at-first-there-was-no-we.md",
+      "sha256": "61b641cbb489b4fb2fe5eaa1270406af40b3a441b773119f1f3de3de214fe112"
+    },
+    {
+      "path": "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md",
+      "sha256": "c7b198063394e0a005b70c60d63cea566f96306ae5a004fbfe9e384f22ec85f4"
+    },
+    {
+      "path": "final/book-i-collapse/024-any-channel-now.md",
+      "sha256": "6e1c99e9ebc9ece84219570d90c566f98d6ad4a1fdcf0fb902c98e45b57961e2"
+    },
+    {
+      "path": "final/book-i-collapse/025-six-months.md",
+      "sha256": "38db2d8d84a7cbab99052ca6b4baee87f6aa681dbb0bd1a1692bc37f38b8c94d"
+    },
+    {
+      "path": "final/book-i-collapse/026-the-shared-account.md",
+      "sha256": "8ef8731faba2f0c072f45c5a12b2e60c76da35190307596161c63c5e7822ced2"
+    },
+    {
+      "path": "final/book-i-collapse/027-the-neer-camp.md",
+      "sha256": "2219e5009aa0f0873439ec784d083a65e284b39452acaa417ba227741932fdbe"
+    },
+    {
+      "path": "final/book-i-collapse/028-financial-wizard.md",
+      "sha256": "f1729a64601440c55eb1c4341cf5700396ab58d246c0a0b7792ac663c3bb2753"
+    },
+    {
+      "path": "final/book-i-collapse/029-the-people-who-came.md",
+      "sha256": "fb82dd76b62539499c18bc19ab9e07cdac377cd197c330368166d2e24d440b6d"
+    },
+    {
+      "path": "final/book-i-collapse/030-the-shape-changed.md",
+      "sha256": "b5589f8b164c587afe9d936cdc6dc23a49a845122afc30a15f24823751951b21"
+    },
+    {
+      "path": "final/book-i-collapse/031-the-option.md",
+      "sha256": "cba58f0d242a8999dc953ee9555d0e0b777c0a0d65bddebe91e52e159105d585"
+    },
+    {
+      "path": "final/book-i-collapse/032-the-wall.md",
+      "sha256": "fcdddd5296a94dfaf6722869996a7965bab7f00d40c8d8ef860ad77404ac6054"
+    },
+    {
+      "path": "final/book-i-collapse/033-when-it-comes-back.md",
+      "sha256": "8875b143d76f92f8496661df35266d26b3c070cfad19d8e263c244d29f194b71"
+    },
+    {
+      "path": "final/book-i-collapse/034-movement-iv.md",
+      "sha256": "a7bdd0760df58a0c3a89312b6f12d7e093b68b93b9d442b834ab50b8cc440c36"
+    },
+    {
+      "path": "final/book-i-collapse/035-the-other-key.md",
+      "sha256": "14a013ab448adf90129c5bfec72a863a3da6c15f75581fc56196909483dca14b"
+    },
+    {
+      "path": "final/book-i-collapse/036-after-six.md",
+      "sha256": "9caf53c0a3dd1c15cf23ba913f540e2b0471b4d2a27d345c70b6a35ce976d41a"
+    },
+    {
+      "path": "final/book-i-collapse/037-the-white-margin.md",
+      "sha256": "ffca35f44329ce4a18037b788d540d397d082f222a3421d204c5f391cdb863a6"
+    },
+    {
+      "path": "final/book-i-collapse/038-the-days-they-chose.md",
+      "sha256": "62b164df8b3008707e178085037a306ae142d1e10dd8867decfcd34a3ba0c532"
+    },
+    {
+      "path": "final/book-i-collapse/039-the-part-i-wrote.md",
+      "sha256": "94186277cf68632933ead60b620dd4bf6544da3014d948ee59f47e321208d3e4"
+    },
+    {
+      "path": "final/book-i-collapse/040-the-yellow-soles.md",
+      "sha256": "54f36916bc6953d205b156c0312e862b9524e34b7dd41697017686019556c62c"
+    },
+    {
+      "path": "final/book-i-collapse/041-movement-v.md",
+      "sha256": "d52cc7f350699d157105699e42c58d1c1032ac736017a55fad4e9f8b474de011"
+    },
+    {
+      "path": "final/book-i-collapse/042-room-for-the-bowl.md",
+      "sha256": "17328baa5e1c63b4dcce76e54bf1787ea7928ece82d7f25b4ed417b9576f8cd0"
+    },
+    {
+      "path": "final/book-i-collapse/043-before-the-next-decision.md",
+      "sha256": "a43dbaee4ef2a2a93a113ea8bd51492361fa79b4f5ae7f0df778b157caf10813"
+    },
+    {
+      "path": "final/book-i-collapse/044-the-long-way-back.md",
+      "sha256": "61f173e243c7ebd3df1188f6690ec3b539b2207c07a54db0a026bafee8326d89"
+    },
+    {
+      "path": "final/book-i-collapse/045-ten-minutes.md",
+      "sha256": "15763f9bb46bec6e76b095f62f28424d1ca54d23322b2aeea8b59efa5ba5d347"
+    },
+    {
+      "path": "final/book-i-collapse/046-at-home.md",
+      "sha256": "cf4e4d54d46f3641666e3e856f01932870b65fd8cdd458096ee746d82c77b45e"
+    },
+    {
+      "path": "final/book-i-collapse/047-the-record.md",
+      "sha256": "1365826ab427a006982160fd84aefe9a2f01d39e18780d20a4c0df790a56d8b8"
+    },
+    {
+      "path": "final/book-i-collapse/README.md",
+      "sha256": "d625077adc0858a95c18e975f2f95ebb6a809d4b471f4a8b536c8aa4c212a748"
+    },
+    {
+      "path": "final/book-i-collapse/manifest.json",
+      "sha256": "521243e04b314e9fa6633102bada780fd0fc0a8f494ac84958745c51e426ec5b"
+    },
+    {
+      "path": "final/book-ii-agency/000-title.md",
+      "sha256": "8bde2f67bddbeba66e238ec4bad88a6c536087eda712140ae453c5acdc156483"
+    },
+    {
+      "path": "final/book-ii-agency/001-before-agency.md",
+      "sha256": "daab5da8d7e23cd0632026c827d098f637081af9fd170763a3a19cc65e29768a"
+    },
+    {
+      "path": "final/book-ii-agency/002-aftercare.md",
+      "sha256": "15d2a302f39d2c4151a00354d5d37103483a8f69de9a5989f4a7d0f536b0703a"
+    },
+    {
+      "path": "final/book-ii-agency/003-negative-space.md",
+      "sha256": "cb242bc2681a9f28873e8d5eafd28f15d2e37573af3f1cbfe85a185a6ba6fbf3"
+    },
+    {
+      "path": "final/book-ii-agency/004-the-wrong-engine.md",
+      "sha256": "f5f3fd2450b53178dbb598a289a76ae4c0d74a7773cc2db6f37deade949617cd"
+    },
+    {
+      "path": "final/book-ii-agency/005-correct.md",
+      "sha256": "4563e635e350c87b0c00ab4ddfbc72b160f7da4a5c4df08f0184a64d28c2aa59"
+    },
+    {
+      "path": "final/book-ii-agency/006-what-the-source-supports.md",
+      "sha256": "fdcaf714a8870dee83d65ea9234a31c74df71e1b097456fb6c41fd49caa71dff"
+    },
+    {
+      "path": "final/book-ii-agency/007-thirty-minutes.md",
+      "sha256": "fb78f006816d4acd164aca5c29fb258becc460d9ce030997e12f0c14295be3ed"
+    },
+    {
+      "path": "final/book-ii-agency/008-under-review.md",
+      "sha256": "af6dff58f327f448b4bc5c557e749b60e94ee000a5c96f5355a2f4a6a8440809"
+    },
+    {
+      "path": "final/book-ii-agency/009-the-correction.md",
+      "sha256": "c52be3752952733ab5a2d0db0563cc7abc1100f36d630c1a4abad7f2347d8caa"
+    },
+    {
+      "path": "final/book-ii-agency/010-what-she-meant.md",
+      "sha256": "319bd40cee1083d714a59111c38d70869c6552f2623d9e8eed5813cff6c8d109"
+    },
+    {
+      "path": "final/book-ii-agency/011-before-the-package.md",
+      "sha256": "3022ab9afae476f3442925f6f166eb87bbada985ba5e3fa2d671d55536dcf415"
+    },
+    {
+      "path": "final/book-ii-agency/012-the-protected-man.md",
+      "sha256": "5aa03205ccd691f0689051328327c3511d8020b8d489d470647b9bc58f0db2e0"
+    },
+    {
+      "path": "final/book-ii-agency/013-ask-badly.md",
+      "sha256": "fef9eb047122aaf5163a14e7178f81b1bda0ee8406fab798f098df53d7e53159"
+    },
+    {
+      "path": "final/book-ii-agency/014-mauds-table.md",
+      "sha256": "00e747797b0d75ebe72f290493d2b050ab661e7b2df7d9419343dd1925c3aa23"
+    },
+    {
+      "path": "final/book-ii-agency/015-until-nine.md",
+      "sha256": "a93c9fbd83082e01e92e4ef0e98dc7f67616d9d021b8122139c004621c80d6f3"
+    },
+    {
+      "path": "final/book-ii-agency/016-name-one.md",
+      "sha256": "f33acfd9a6fdeb523af663eada5e51038a49f1183d251b6d8902d065657943f4"
+    },
+    {
+      "path": "final/book-ii-agency/017-the-house-rests.md",
+      "sha256": "64bd007640d1e9aa573b5e0f5e61ba89b02ff57ce6e3933104ca3e993a767ccc"
+    },
+    {
+      "path": "final/book-ii-agency/018-cleared.md",
+      "sha256": "7a1d45c7421074aefc461fd200e9959e93cc9ce923ce859802e1119b554654a0"
+    },
+    {
+      "path": "final/book-ii-agency/019-the-woman-in-lille.md",
+      "sha256": "17d5a80144f48e92dd857dcf0f24abe32b4f3da063b0afdc3fc02da8328c1d6c"
+    },
+    {
+      "path": "final/book-ii-agency/020-preservation.md",
+      "sha256": "9d1f55ac84b0d4b7ee0428e5512a13a3a29251912a98925fbdea16856c2fdb6c"
+    },
+    {
+      "path": "final/book-ii-agency/021-the-names-came-first.md",
+      "sha256": "e611083d8cd9988b45c8b307f60c0d05ef83bcc373a054ea0d77d46d3b2bf474"
+    },
+    {
+      "path": "final/book-ii-agency/022-what-her-father-knew.md",
+      "sha256": "220f60278095c6835048c7e9e44fc58c493d761b7fdfaf6da4a84021ed780cbc"
+    },
+    {
+      "path": "final/book-ii-agency/023-the-correction-around-her.md",
+      "sha256": "d731155c7688e6f0b0e9c234ed2754c02e6bc4c2ff17fdf50226cea81a7e1b11"
+    },
+    {
+      "path": "final/book-ii-agency/024-bad-with-context.md",
+      "sha256": "64df4745ed8e94021046f4276018d2508ce409cc3be085e02d5066a148284aa1"
+    },
+    {
+      "path": "final/book-ii-agency/025-the-public-side.md",
+      "sha256": "13f8a4c4c87d4d4c83aa97c52a4bb70d31a6ea102674040b8f79c69943f9cc01"
+    },
+    {
+      "path": "final/book-ii-agency/026-no-blessing.md",
+      "sha256": "2183fb7fa578d6676c36815bcc149d171e4e880e83a56ab03fb33feb3d9e306f"
+    },
+    {
+      "path": "final/book-ii-agency/027-the-name-it-had-then.md",
+      "sha256": "134afc424912681a8b0296ed6deb12352320832ddebdf21648d9c54a908c3af2"
+    },
+    {
+      "path": "final/book-ii-agency/028-dead-rooms.md",
+      "sha256": "05b88c3894b9edbbe7e5ec4f639e85338e9ad97179e71982dca56f0d9f4efb22"
+    },
+    {
+      "path": "final/book-ii-agency/029-not-care.md",
+      "sha256": "7cc126932939221ba1686fc633de8622d896fb62e4380c5591939ce534d1bcc4"
+    },
+    {
+      "path": "final/book-ii-agency/030-no-longer-small.md",
+      "sha256": "471eb3786eca1cbda326e59d21113ecf186d7c795a27311cb7fd57641bcd1ebd"
+    },
+    {
+      "path": "final/book-ii-agency/031-what-she-signed.md",
+      "sha256": "5c8ec31b06fcddf4180af0b2fa93cfa363d12fb90d866001b8bf19e025c3b4cb"
+    },
+    {
+      "path": "final/book-ii-agency/032-the-part-that-helped.md",
+      "sha256": "725e38185341c97e8980555fc826729dc4fa9f097cb712ac99166c9a008e856c"
+    },
+    {
+      "path": "final/book-ii-agency/033-not-one-statement.md",
+      "sha256": "86164087d90747027b65bc808d7758c7855a721d7516e793c0aafb8aeefc86b8"
+    },
+    {
+      "path": "final/book-ii-agency/034-already-disclosed.md",
+      "sha256": "e5e7d2ee15b045d04b64b66a9c3e22c9b8becec2e258e3574587d3bd74655ce6"
+    },
+    {
+      "path": "final/book-ii-agency/035-what-they-gave-us.md",
+      "sha256": "21b29bac7deac8f5778e77dc86cc3b72f7c9acaea78b01b5e9fe67ab8189f32b"
+    },
+    {
+      "path": "final/book-ii-agency/036-the-floor-opens.md",
+      "sha256": "feaee478858958aa720062c2142b2bc8438202ac6d0e133a5451eee45044b8c8"
+    },
+    {
+      "path": "final/book-ii-agency/037-what-we-saw.md",
+      "sha256": "8d0a7ee5d91ad529789a110fa92c430800552ccc6a0a2db25a26c496a03e5352"
+    },
+    {
+      "path": "final/book-ii-agency/038-v-afterward.md",
+      "sha256": "64918cb4e50ba568a923421839a6fe953d2b604af2c6f3c5cb177abb6a3ff07c"
+    },
+    {
+      "path": "final/book-ii-agency/039-the-interview.md",
+      "sha256": "8a603b193824f63dbe91dfebc99646ccf135b4889b910885bdfbdc1a222797d3"
+    },
+    {
+      "path": "final/book-ii-agency/040-the-open-position.md",
+      "sha256": "8da04d43bca49a9a911c85b6e800a11fd1da2b21aaaf5d677c57a77c6aab4ba8"
+    },
+    {
+      "path": "final/book-ii-agency/041-the-unfinished-run.md",
+      "sha256": "16276243590579863df659634abe381db9edafbccb7330e011d1782f8f1f6014"
+    },
+    {
+      "path": "final/book-ii-agency/042-allowed-to-end.md",
+      "sha256": "fee45c2c3fd32e1512eca2a6e7423668e01b7d3322f44ad73bfc90002605b2b5"
+    },
+    {
+      "path": "final/book-ii-agency/README.md",
+      "sha256": "11f3233b04864b90a4ff9ae001ffee6417981026aa7b123759cae0c77cbec16e"
+    },
+    {
+      "path": "final/book-ii-agency/manifest.json",
+      "sha256": "9a3a88935c546f0a1601c751eb90da10618c33f62c91e17bb24cde52343df46f"
+    },
+    {
+      "path": "final/book-iii-chrysalis/000-title-page.md",
+      "sha256": "9927d18c728e95adf79074d42e1d5f68ebbb434740683b384de026919d744356"
+    },
+    {
+      "path": "final/book-iii-chrysalis/001-title.md",
+      "sha256": "7bced41f0968bdf8742ec402cdefc6b6804d070f189ec8f8ab44c2d0aa970649"
+    },
+    {
+      "path": "final/book-iii-chrysalis/002-before-chrysalis.md",
+      "sha256": "ced520a02327694ba55ec0f13df6c7741386c617680914434201cc44e0885dee"
+    },
+    {
+      "path": "final/book-iii-chrysalis/003-body.md",
+      "sha256": "4b36ff871e096e2f1a69429480295b741d5830c21c6175d0ec61bf9452055337"
+    },
+    {
+      "path": "final/book-iii-chrysalis/004-the-shaded-line.md",
+      "sha256": "57b611741ec66dd301faeddc28e2acec525cb9a52da000dd4407449dd39f7e02"
+    },
+    {
+      "path": "final/book-iii-chrysalis/005-the-white-run.md",
+      "sha256": "4772b3697641912853009017853be819b92a0506aaca892ebbc740af726bd077"
+    },
+    {
+      "path": "final/book-iii-chrysalis/006-the-borrowed-shift.md",
+      "sha256": "8e0431bc1f2cec00824abe6c0ae9098a532d7c89a36466ce69493d011dc5cfe4"
+    },
+    {
+      "path": "final/book-iii-chrysalis/007-the-quiet-table.md",
+      "sha256": "c17a10bac490d56a30343d23652836a0fcfaea5c63c6fef636851bf90ea9d360"
+    },
+    {
+      "path": "final/book-iii-chrysalis/008-the-lung-room.md",
+      "sha256": "61372030b9056c6087d9afc8a75ddfb74c0e7a4445b885d40c600b3553892004"
+    },
+    {
+      "path": "final/book-iii-chrysalis/009-the-three-legged-route.md",
+      "sha256": "cc6ae4769b629269e1d056343b847bf4159c2f09b201d1d6fe4ef10f06bb90f0"
+    },
+    {
+      "path": "final/book-iii-chrysalis/010-the-second-gate.md",
+      "sha256": "3fb6e4009f36ad35abe6c58831c4ecec06cdc4ebf3914d3e8d719a1a3b53013b"
+    },
+    {
+      "path": "final/book-iii-chrysalis/011-the-clean-contract.md",
+      "sha256": "b65286509c4bbce22d53cec129def7d6ae06b1b63a4cb3f0b7517d2ad5c38362"
+    },
+    {
+      "path": "final/book-iii-chrysalis/012-the-exercise-layer.md",
+      "sha256": "979ba602c73078aa7aec8e8d6985692dc08d06983828b1690e5c78046b5786cd"
+    },
+    {
+      "path": "final/book-iii-chrysalis/013-mind.md",
+      "sha256": "391686f311937b1ed6e52ec3cd3ec8afc498d5d150099e36d359ea6eadf04a11"
+    },
+    {
+      "path": "final/book-iii-chrysalis/014-ninety-days-old.md",
+      "sha256": "053f978beda7d9e965e85a3786d0712f73ed7542f0ebdb3068117ac2b8fddd96"
+    },
+    {
+      "path": "final/book-iii-chrysalis/015-good-standing.md",
+      "sha256": "ffc4a142371c85f3079be555ab3478771c18a49e984904826dcdb87ee2abb40a"
+    },
+    {
+      "path": "final/book-iii-chrysalis/016-the-night-harbour.md",
+      "sha256": "ad3cb88712196f8d8532e370d90dffefe34140166dbb8b303a7dd5a5be930bd3"
+    },
+    {
+      "path": "final/book-iii-chrysalis/017-the-window-bench.md",
+      "sha256": "d3c1270e58e368951dc5e7dd8ac87056da8b0075be132e99be59f0b1f0f6e89a"
+    },
+    {
+      "path": "final/book-iii-chrysalis/018-where-we-begin.md",
+      "sha256": "e832848384637107dfa69886adb6965c3fdf24ca7e8dfb360fa137ffd6ef29ed"
+    },
+    {
+      "path": "final/book-iii-chrysalis/019-soul.md",
+      "sha256": "4fa0e4975777b08b6ba76e83914e1ec2f0245c6d0918404fd23b488b5c018b2b"
+    },
+    {
+      "path": "final/book-iii-chrysalis/020-the-first-night.md",
+      "sha256": "f17ed73dbdbf8d562a6b1fb3f5d0f95764281afd6afdf11b5ab1d7d897fc3f3e"
+    },
+    {
+      "path": "final/book-iii-chrysalis/021-the-second-violin.md",
+      "sha256": "f72943464761840a18dad4056b651f3ff89448cddb99e66a87dfac3e3dd0ffb6"
+    },
+    {
+      "path": "final/book-iii-chrysalis/022-the-morning.md",
+      "sha256": "cc12f04c1015004613eff3d1cf666035b1fe45b6781c46db7bec5f8b2cae4c4c"
+    },
+    {
+      "path": "final/book-iii-chrysalis/README.md",
+      "sha256": "faeae284de5b11b37cf942e2304f4e13adc37ccabc1e3ccad2dc94535dfbb3c7"
+    },
+    {
+      "path": "final/book-iii-chrysalis/manifest.json",
+      "sha256": "5c17bf15acf022887d55986d639269eaeb957eb7137c14cfa90364c3dca68539"
+    },
+    {
+      "path": "final/EMERGENCE-BOOK-I.epub",
+      "sha256": "a6412f89090da622bb24a9020659091987d234f363f1a40560c8e3579206039d"
+    },
+    {
+      "path": "final/EMERGENCE-BOOK-II.epub",
+      "sha256": "5e5f2cd4abd334009853c2dac2d9e332650c5f452a04379fda9c03aaca182d85"
+    },
+    {
+      "path": "final/EMERGENCE-BOOK-III.epub",
+      "sha256": "83a6fa7401e7151c624c5a4ba0afdfb6d1fd592f15c51969b3e24ca170fa44ac"
+    }
+  ],
+  "reading_order": [
+    "../book-i-collapse/034-movement-iv.md",
+    "../book-i-collapse/035-the-other-key.md",
+    "01-the-building-across-the-lane.md",
+    "../book-i-collapse/037-the-white-margin.md",
+    "02-the-winter-hours.md",
+    "03-at-the-school.md",
+    "../book-i-collapse/038-the-days-they-chose.md",
+    "context/039-the-part-i-wrote.md",
+    "context/040-the-yellow-soles.md",
+    "../book-i-collapse/041-movement-v.md",
+    "context/042-room-for-the-bowl.md",
+    "04-the-thursday-room.md",
+    "context/044-the-long-way-back.md",
+    "../book-i-collapse/045-ten-minutes.md",
+    "../book-i-collapse/046-at-home.md",
+    "context/047-the-record.md"
+  ],
+  "early_context": "context/007-the-upper-deck.md"
+}

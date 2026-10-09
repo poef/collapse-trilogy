@@ -1,6 +1,58 @@
 # Status
 
-Last updated: 2026-10-04
+Last updated: 2026-10-05
+
+## Book I — 43-chapter neighbourhood version accepted and integrated
+
+**AUTHOR-APPROVED / COMPLETE.** Following the author's report of agreement from
+both critics, the latest version is official: neighbourhood rewrite, restored
+Sidetone chapter and all context changes, without “The Thursday room.” The
+[chapter editing folder](../final/book-i-collapse/README.md) and
+[official EPUB](../final/EMERGENCE-BOOK-I.epub) now match the accepted prose:
+43 chapters, five movements, 86,902 words including headings. Trial labels are
+removed from the official package; no additional prose changes are made.
+
+This supersedes the experiment-only statuses below. The prior chapter folder
+and EPUB are preserved in `final/archive/book-i-before-acceptance-2026-10-05/`;
+all comparison editions remain. See [the acceptance and trade-offs](BOOK-I-ACCEPTANCE-2026-10-05.md).
+The August 24 decision stands. The earlier Recall-scene suggestion remains open,
+not approved or queued. Books II/III and frozen manuscripts are unchanged.
+Exact text/structure checks pass; EPUBCheck reports zero errors and warnings.
+Cover work remains deferred. No commit.
+
+## Book I — separate Thursday room omission test ready
+
+**AUTHOR-AUTHORIZED EXPERIMENT / REREAD PENDING.** The latest
+[full Book I comparison](../final/book-i-neighbourhood-trial-2026-10-04/COLLAPSE-WITHOUT-THURSDAY-ROOM.epub)
+omits “The Thursday room” without replacement or transplanted prose. It retains
+Sidetone and all other trial changes: 43 chapters, five movements, 86,902 words.
+All surviving chapters are unchanged apart from numbering. The earlier combined
+edition below remains byte-for-byte intact; current editing authority is unchanged.
+
+The [comparison notes](../final/book-i-neighbourhood-trial-2026-10-04/THURSDAY-ROOM-OMISSION-NOTES.md)
+record the potential loss of ordinary neighbourhood life and identify “A product
+people could choose” as an assistant-proposed location for earlier Recall
+responsibility. No such prose has been drafted; its concrete situation remains
+unresolved. The August 24 decision stands. Books II and III are untouched.
+
+## Book I neighbourhood and Sidetone comparison edition ready
+
+**AUTHOR-AUTHORIZED EXPERIMENT / REREAD PENDING.** A separate full-book EPUB
+combines the neighbourhood trial with a revised “Mostly money at the moment”
+(2015), placed after “The white margin.” The Sidetone chapter restores the
+earlier disputed service block and its customer cost while retaining Pieter's
+later bounded contribution. It does not restore the extended procedural review
+or invent a causal link to Amsterdam. This experimentally reopens part of the
+September 8 business compression, not the August 24 standards-chapter removal.
+
+Read [the complete comparison EPUB](../final/book-i-neighbourhood-trial-2026-10-04/COLLAPSE-COMBINED-TRIAL.epub)
+or [the draft notes and standalone chapters](../final/book-i-neighbourhood-trial-2026-10-04/README.md).
+The edition has 44 chapters in five movements, 88,145 words including headings.
+Text/structure checks pass; EPUBCheck reports no errors or warnings. All 123
+protected chapter, metadata and EPUB sources remain unchanged. The numbered
+`final/book-i-collapse/` files remain editing authority; the trial is not
+integrated or accepted. The earlier late-movement comparison is preserved.
+Books II and III are untouched. No cover work or commit. Next: author reread.
 
 ## Final Book I — Samira and Noor's nonromantic household repaired
 

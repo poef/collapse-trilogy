@@ -26,7 +26,7 @@ I had carried it from the ferry in a bag whose handles were becoming painful. Sh
 
 She looked into the bag, then at me, apparently satisfied.
 
-We were beneath the lower deck of a car park. The ramp curled away behind a row of bicycle trailers. Someone had painted out most of an arrow on the concrete floor and left its point. From farther inside came a drill, then a radio which became audible when the drill stopped.
+We were in the open-sided level of a car park, beneath its upper deck. The ramp curled away behind a row of bicycle trailers. One branch climbed towards daylight; the other descended below the street, behind a temporary fence. A pump was drawing water out of the lowest level. Someone had painted out most of an arrow on the concrete floor and left its point. From farther inside came a drill, then a radio which became audible when the drill stopped.
 
 Two boys were drawing on a pillar. One had drawn considerably higher than the other and was refusing to explain how.
 
@@ -71,6 +71,8 @@ I could have looked up the site before coming. Instead I had reread the message 
 “It is,” Dorien said. “We spent a whole evening on that.”
 
 The lower spaces were in temporary use. The old parking company still owned the structure, though the surrounding buildings had belonged to other organisations for years. Its owners wanted to dispose of it. A residents' association had negotiated time to bring forward a proposal. Three groups had begun making one, then discovered that each assumed it would get the same corner.
+
+The city had already marked the underground levels for water storage. In wet weather they would take runoff which otherwise reached the streets; in dry weather the stored water would go to the planting. The work had its own contractor. Across the lane, two mostly empty office buildings stood inside the next phase of the city's plan. Renske turned their labels off before showing us what people had proposed for this deck.
 
 “Who wants what?” I asked.
 

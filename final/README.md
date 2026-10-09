@@ -1,9 +1,11 @@
 # Emergence — final adjustments
 
-The chapter files below are the editing sources for the final adjustment pass,
-extracted on 4 October 2026 from the three EPUBs in this folder.
+The chapter files below are the editing sources for the final adjustment pass.
+Book I was updated to the author-approved version on 5 October 2026; Books II
+and III retain their 4 October extractions.
 
-- [Book I — Collapse](book-i-collapse/README.md): 41 chapters.
+- [Book I — Collapse](book-i-collapse/README.md): 43 chapters; synchronized with
+  [the official EPUB](EMERGENCE-BOOK-I.epub).
 - [Book II — Agency](book-ii-agency/README.md): 40 chapters.
 - [Book III — Chrysalis](book-iii-chrysalis/README.md): 17 chapters.
 
@@ -14,10 +16,12 @@ are retained. Each book's README links the full sequence; `manifest.json` record
 the source EPUB entry for every file and the order for a future build.
 
 Edit these Markdown files for the upcoming pass. These sources supersede the
-older versioned manuscripts for this work. The existing EPUBs remain unchanged
-comparison copies of the extraction baseline; edits here do not update them
-automatically. Covers, final typography and EPUB assembly are deferred until
-after the adjustments. The source EPUBs retain the original CSS and metadata.
+older versioned manuscripts for this work. Book I's prior chapter folder and
+EPUB are preserved in `archive/book-i-before-acceptance-2026-10-05/`; its trial
+editions remain in `book-i-neighbourhood-trial-2026-10-04/`. Books II and III's
+EPUBs are unchanged extraction baselines. Later Markdown edits do not update
+EPUBs automatically. Covers and final typography remain deferred. See
+[Book I's acceptance record](../planning/BOOK-I-ACCEPTANCE-2026-10-05.md).
 
 The extraction preserves prose, punctuation, paragraphs, emphasis, heading levels,
 scene breaks and embedded movement dividers. Generated navigation is excluded.
