@@ -12,7 +12,7 @@ Her sister sent the name of a café.
 
 Moth put her coat over the back of the chair.
 
-The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release. An emergency package had reached the station at 13:58; the current approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. Nobody had made the dead company legally alive.
+The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release. The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. Nobody had made the dead company legally alive.
 
 She followed the report forward.
 

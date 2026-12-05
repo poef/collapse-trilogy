@@ -2,9 +2,9 @@
   "book": "II",
   "title": "Agency",
   "series": "Emergence",
-  "source_epub": "../EMERGENCE-BOOK-II.epub",
-  "source_sha256": "5e5f2cd4abd334009853c2dac2d9e332650c5f452a04379fda9c03aaca182d85",
-  "extracted": "2026-10-04",
+  "source_epub": "../archive/before-series-cover-and-layout-2026-12-04/EMERGENCE-BOOK-II.epub",
+  "source_sha256": "2aa49169b76a0ac6bc2e181d165eadfb02a84567ec0d64c87d47633e3fe76e28",
+  "extracted": "2026-12-04",
   "markdown_format": "markdown-smart",
   "documents": [
     {
@@ -30,7 +30,7 @@
       "source": "EPUB/text/before-agency.xhtml",
       "spine_position": 3,
       "linear": "yes",
-      "source_sha256": "6e2d9fa8450af146d256baa099c74a7835667868a0a4aa7d2e92405f915b5566"
+      "source_sha256": "c75c811b34760caf12756e8ace4f0ef2802add408aa43995c3556f5ef4681949"
     },
     {
       "file": "002-aftercare.md",
@@ -55,7 +55,7 @@
       "source": "EPUB/text/ch003.xhtml",
       "spine_position": 5,
       "linear": "yes",
-      "source_sha256": "4823c3ba2e95e4c353c0df08428636fc1fd6f408abb6d382f165dd7e9e3bdf0f"
+      "source_sha256": "a61acdd7129d1cb8444c3d9d9bbc990224de9c2ea4d5eea3f9ee086d77a2185c"
     },
     {
       "file": "004-the-wrong-engine.md",
@@ -128,7 +128,7 @@
       "source": "EPUB/text/ch009.xhtml",
       "spine_position": 11,
       "linear": "yes",
-      "source_sha256": "c0b3718cc8919884e01f790332fe6eca774bacac619534e0f3a845ee88aaad80"
+      "source_sha256": "c108e392a00ebdbc3d6b8313307e754a7f5ff9e1c483acf63df0ba19a4f6e27e"
     },
     {
       "file": "010-what-she-meant.md",
@@ -369,7 +369,7 @@
       "source": "EPUB/text/ch029.xhtml",
       "spine_position": 31,
       "linear": "yes",
-      "source_sha256": "15caf58d40403a763402ce50bd102b19dc5c9e4d15b09cfc4475f8d6aeb625ca"
+      "source_sha256": "6384fb5f73cd36dd9a50ac1164eeed7cc1491a33204a8fe29024363ad17ae8ea"
     },
     {
       "file": "030-no-longer-small.md",
@@ -430,7 +430,7 @@
       "source": "EPUB/text/ch034.xhtml",
       "spine_position": 36,
       "linear": "yes",
-      "source_sha256": "6623675c5e46234af78402600df43b944463b9b1654c0a8996aeb59b3284d499"
+      "source_sha256": "ed46e86846d072140c75151d31086f237eff3da0886e7be1ea97514af970f6a1"
     },
     {
       "file": "035-what-they-gave-us.md",
@@ -454,7 +454,7 @@
       "source": "EPUB/text/ch036.xhtml",
       "spine_position": 38,
       "linear": "yes",
-      "source_sha256": "4719b2571d93f73698110284b6887d3c0bb43d906a85b35b717c7addf0262fa7"
+      "source_sha256": "b60e50f159ef30278bb69c5727bfbe38b0cccdb9b1e3ce111713a8beab653568"
     },
     {
       "file": "037-what-we-saw.md",
@@ -478,7 +478,7 @@
       "source": "EPUB/text/aftermath.xhtml",
       "spine_position": 40,
       "linear": "yes",
-      "source_sha256": "21b8909ad40976702b63976564b7904b5bb1936b659643bff873c6ea73b08af6"
+      "source_sha256": "d327adca2fc91f420370e2ebef37883abdff7710c97443b3d97c3a08532200ce"
     },
     {
       "file": "039-the-interview.md",
@@ -490,7 +490,7 @@
       "source": "EPUB/text/the-interview.xhtml",
       "spine_position": 41,
       "linear": "yes",
-      "source_sha256": "d5119fc5eb3ee34ae80e23c5e532f2f40ad59ecd86c3feb03806e2720da28df9"
+      "source_sha256": "3de02e6eeac65c451c3f0b84db045af98efee982243ca6ccc4ee8f5d92b26a5b"
     },
     {
       "file": "040-the-open-position.md",
@@ -502,7 +502,7 @@
       "source": "EPUB/text/the-open-position.xhtml",
       "spine_position": 42,
       "linear": "yes",
-      "source_sha256": "00e4bfdff163887ea351513a9c250480d0ff3c17fb0861a53b908e20926e9504"
+      "source_sha256": "89233cf6ecc1429e2fc978fb4d6f675eae805f211862af089b3b14854e69ece7"
     },
     {
       "file": "041-the-unfinished-run.md",
@@ -517,14 +517,26 @@
       "source_sha256": "dec8a2343ddfce85f5612d60695a6b189da5f6fe2fb9ee7b04d968e6ffc3f6aa"
     },
     {
-      "file": "042-allowed-to-end.md",
+      "file": "042-coda.md",
+      "kind": "movement",
+      "title": "Coda",
+      "headings": [
+        "Coda"
+      ],
+      "source": "EPUB/text/coda.xhtml",
+      "spine_position": 44,
+      "linear": "yes",
+      "source_sha256": "04f2b825508f7769b7a5b3df7d925d3949490a17fbe8a9361724941385dc886d"
+    },
+    {
+      "file": "043-allowed-to-end.md",
       "kind": "chapter",
       "title": "Allowed To End",
       "headings": [
         "Allowed To End"
       ],
       "source": "EPUB/text/ch038.xhtml",
-      "spine_position": 44,
+      "spine_position": 45,
       "linear": "yes",
       "source_sha256": "9b9b67696fe6de7e46f1b3e7d0f9e0d342c64593d3e62065ecc432dbffa2ea6b"
     }

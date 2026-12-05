@@ -1,0 +1,500 @@
+{
+  "status": "drafting hypothesis, not integrated",
+  "chapters": 45,
+  "movements": 5,
+  "interstitials": 1,
+  "accepted_words_including_headings": 86902,
+  "trial_words_including_headings_and_label": 91686,
+  "net_narrative_change_including_headings": 4773,
+  "protected_files_unchanged": 371,
+  "text_structure_and_links_verified": true,
+  "exact_two_omissions_verified": true,
+  "omitted_sources": [
+    "05-service-notice.md",
+    "07-family-messages.md"
+  ],
+  "previous_trial_narrative_words": 91958,
+  "baseline_late_words": 22303,
+  "trial_late_words": 27076,
+  "source_epub_sha256": "a9f933be7fc9982149c89d7fc2b1308bd803d67ac445856efeae4e72dcec470b",
+  "trial_epub_sha256": "4fca023d11f1f30c3f0f1431f902e70d2b4490f61754d67ea9680c6fbdb45137",
+  "documents": [
+    {
+      "source": "final/book-i-collapse/000-title.md",
+      "source_sha256": "c73ae8758a12c6cfaa12435825530246d9d613a1ad9413e7d7a5301cf026fb3b",
+      "accepted_source": "000-title.md",
+      "kind": "front matter",
+      "title": "Title",
+      "href": "doc-000.xhtml",
+      "words": 18
+    },
+    {
+      "source": "final/book-i-collapse/001-opening.md",
+      "source_sha256": "127248f6788848884fcb262df575e867a57e230fc7d7673e3aed16b1c500143b",
+      "accepted_source": "001-opening.md",
+      "kind": "opening",
+      "title": "Opening",
+      "href": "doc-001.xhtml",
+      "words": 17
+    },
+    {
+      "source": "final/book-i-collapse/002-movement-i.md",
+      "source_sha256": "cf9198adf600901fe5c12949faa37e11aa4c31a7f8ec5535b7e765ab2ca61bb2",
+      "accepted_source": "002-movement-i.md",
+      "kind": "movement",
+      "title": "Movement I",
+      "href": "doc-002.xhtml",
+      "words": 3
+    },
+    {
+      "source": "final/book-i-collapse/003-the-concert.md",
+      "source_sha256": "7e227d64ddc4063b7fce02ce0deb340991f7b234ee8971ba033da377ea2ecc17",
+      "accepted_source": "003-the-concert.md",
+      "kind": "chapter",
+      "title": "1. The concert",
+      "href": "doc-003.xhtml",
+      "words": 2648
+    },
+    {
+      "source": "final/book-i-collapse/004-call-when-nothing-happens.md",
+      "source_sha256": "81f41cc2e413a44bd9a45e50348f4d55372ff03232160da26573927a150991af",
+      "accepted_source": "004-call-when-nothing-happens.md",
+      "kind": "chapter",
+      "title": "2. Call when nothing happens",
+      "href": "doc-004.xhtml",
+      "words": 4927
+    },
+    {
+      "source": "final/book-i-collapse/005-thursday.md",
+      "source_sha256": "505c21426b9f304ad9e39e49f97d14a2107d9d350d3af85071ad421b5eaf2fe5",
+      "accepted_source": "005-thursday.md",
+      "kind": "chapter",
+      "title": "3. Thursday",
+      "href": "doc-005.xhtml",
+      "words": 2455
+    },
+    {
+      "source": "final/book-i-collapse/006-at-ten.md",
+      "source_sha256": "7e447adbfde8000724682bbb130db7221d22a73e5d0a2e9180f00ebf4adf3a16",
+      "accepted_source": "006-at-ten.md",
+      "kind": "chapter",
+      "title": "4. At ten",
+      "href": "doc-006.xhtml",
+      "words": 3114
+    },
+    {
+      "source": "final/book-i-collapse/007-the-upper-deck.md",
+      "source_sha256": "86771b814c207e9396fec9d38d7db9ce7aa968012165834e1e68608b6da54cdd",
+      "accepted_source": "007-the-upper-deck.md",
+      "kind": "chapter",
+      "title": "5. The upper deck",
+      "href": "doc-007.xhtml",
+      "words": 2599
+    },
+    {
+      "source": "final/book-i-collapse/008-the-last-piece.md",
+      "source_sha256": "9584202653885418b422bdf2c7742200a42fd10272b3fca706cc1157470dbca4",
+      "accepted_source": "008-the-last-piece.md",
+      "kind": "chapter",
+      "title": "6. The last piece",
+      "href": "doc-008.xhtml",
+      "words": 2262
+    },
+    {
+      "source": "final/book-i-collapse/009-there-was-no-back.md",
+      "source_sha256": "ee34f5927a1b7ac59783cbef9b270df7e54b213ca4f8397ad2271a652178a3f6",
+      "accepted_source": "009-there-was-no-back.md",
+      "kind": "chapter",
+      "title": "7. There was no back",
+      "href": "doc-009.xhtml",
+      "words": 1837
+    },
+    {
+      "source": "final/book-i-collapse/010-before-the-roof-comes-off.md",
+      "source_sha256": "c2b4f1cfcc5985958fa5d9d663961af2baec4c881a55163da9d408a23ba146e3",
+      "accepted_source": "010-before-the-roof-comes-off.md",
+      "kind": "chapter",
+      "title": "8. Before the roof comes off",
+      "href": "doc-010.xhtml",
+      "words": 3029
+    },
+    {
+      "source": "final/book-i-collapse/011-movement-ii.md",
+      "source_sha256": "9f4415223961b8c5c9623be121e4fcb45b15099bbe3643bf443cc85707fe955b",
+      "accepted_source": "011-movement-ii.md",
+      "kind": "movement",
+      "title": "Movement II",
+      "href": "doc-011.xhtml",
+      "words": 3
+    },
+    {
+      "source": "final/book-i-collapse/012-the-place-in-use.md",
+      "source_sha256": "913e119dfe4130bd005e81c18da50fc8577d36874e2ca5024513bf5e3ffac889",
+      "accepted_source": "012-the-place-in-use.md",
+      "kind": "chapter",
+      "title": "9. The place in use",
+      "href": "doc-012.xhtml",
+      "words": 2295
+    },
+    {
+      "source": "final/book-i-collapse/013-the-enterprise-i-joined.md",
+      "source_sha256": "4e1ef9a37d7dfcab42ef655e73dfae749361683082eaca44a5d77d038f5e6ef1",
+      "accepted_source": "013-the-enterprise-i-joined.md",
+      "kind": "chapter",
+      "title": "10. The enterprise I joined",
+      "href": "doc-013.xhtml",
+      "words": 2237
+    },
+    {
+      "source": "final/book-i-collapse/014-this-is-not-meaningful.md",
+      "source_sha256": "5050a128314702ea13273d604f3688ab71eb6f85c4d8ae099029399574a24512",
+      "accepted_source": "014-this-is-not-meaningful.md",
+      "kind": "chapter",
+      "title": "11. This is not meaningful",
+      "href": "doc-014.xhtml",
+      "words": 2289
+    },
+    {
+      "source": "final/book-i-collapse/015-the-room-above-the-exchange.md",
+      "source_sha256": "5572cb3093593ab0697ba94079f18a7e95ffd287f064a677fdcb2338df083a38",
+      "accepted_source": "015-the-room-above-the-exchange.md",
+      "kind": "chapter",
+      "title": "12. The room above the exchange",
+      "href": "doc-015.xhtml",
+      "words": 1780
+    },
+    {
+      "source": "final/book-i-collapse/016-something-worth-learning.md",
+      "source_sha256": "0ea3f0369175e88f98e75eb83ef843da362ca74220b26e2c538018c431e4774c",
+      "accepted_source": "016-something-worth-learning.md",
+      "kind": "chapter",
+      "title": "13. Something worth learning",
+      "href": "doc-016.xhtml",
+      "words": 2421
+    },
+    {
+      "source": "final/book-i-collapse/017-the-room-by-the-water.md",
+      "source_sha256": "94028f0c3e8911fde7e8a52a60a39f58120ba6399249469b860d5dfa5f019a64",
+      "accepted_source": "017-the-room-by-the-water.md",
+      "kind": "chapter",
+      "title": "14. The room by the water",
+      "href": "doc-017.xhtml",
+      "words": 2405
+    },
+    {
+      "source": "final/book-i-collapse/018-a-product-people-could-choose.md",
+      "source_sha256": "505f58a070ca32ae246b1cc54c8d176f65b73ee08f6fb1b450413bf4dd3bae23",
+      "accepted_source": "018-a-product-people-could-choose.md",
+      "kind": "chapter",
+      "title": "15. A product people could choose",
+      "href": "doc-018.xhtml",
+      "words": 1986
+    },
+    {
+      "source": "final/book-i-collapse/019-working-together.md",
+      "source_sha256": "d1a42d38ec6e357f2671523903931671ed4213d2c317e4a3a0df15fb33cb0efe",
+      "accepted_source": "019-working-together.md",
+      "kind": "chapter",
+      "title": "16. Working together",
+      "href": "doc-019.xhtml",
+      "words": 3264
+    },
+    {
+      "source": "final/book-i-collapse/020-the-next-landing.md",
+      "source_sha256": "b96c35dcc14e2e20d775f8304bce4ecf134ee96713596a8db331fb3c440931bd",
+      "accepted_source": "020-the-next-landing.md",
+      "kind": "chapter",
+      "title": "17. The next landing",
+      "href": "doc-020.xhtml",
+      "words": 2138
+    },
+    {
+      "source": "final/book-i-collapse/021-movement-iii.md",
+      "source_sha256": "a637501be8c30013da57269eb219d8a57c40e5146a660b297371ffdf4f3eff4b",
+      "accepted_source": "021-movement-iii.md",
+      "kind": "movement",
+      "title": "Movement III",
+      "href": "doc-021.xhtml",
+      "words": 3
+    },
+    {
+      "source": "final/book-i-collapse/022-at-first-there-was-no-we.md",
+      "source_sha256": "61b641cbb489b4fb2fe5eaa1270406af40b3a441b773119f1f3de3de214fe112",
+      "accepted_source": "022-at-first-there-was-no-we.md",
+      "kind": "chapter",
+      "title": "18. At first there was no we",
+      "href": "doc-022.xhtml",
+      "words": 1729
+    },
+    {
+      "source": "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md",
+      "source_sha256": "c7b198063394e0a005b70c60d63cea566f96306ae5a004fbfe9e384f22ec85f4",
+      "accepted_source": "023-the-first-service-provided-by-finance-is-regret.md",
+      "kind": "chapter",
+      "title": "19. The first service provided by finance is regret",
+      "href": "doc-023.xhtml",
+      "words": 1593
+    },
+    {
+      "source": "final/book-i-collapse/024-any-channel-now.md",
+      "source_sha256": "6e1c99e9ebc9ece84219570d90c566f98d6ad4a1fdcf0fb902c98e45b57961e2",
+      "accepted_source": "024-any-channel-now.md",
+      "kind": "chapter",
+      "title": "20. Any channel. Now.",
+      "href": "doc-024.xhtml",
+      "words": 452
+    },
+    {
+      "source": "final/book-i-collapse/025-six-months.md",
+      "source_sha256": "38db2d8d84a7cbab99052ca6b4baee87f6aa681dbb0bd1a1692bc37f38b8c94d",
+      "accepted_source": "025-six-months.md",
+      "kind": "chapter",
+      "title": "21. Six months",
+      "href": "doc-025.xhtml",
+      "words": 1586
+    },
+    {
+      "source": "final/book-i-collapse/026-the-shared-account.md",
+      "source_sha256": "8ef8731faba2f0c072f45c5a12b2e60c76da35190307596161c63c5e7822ced2",
+      "accepted_source": "026-the-shared-account.md",
+      "kind": "chapter",
+      "title": "22. The shared account",
+      "href": "doc-026.xhtml",
+      "words": 1844
+    },
+    {
+      "source": "final/book-i-collapse/027-the-neer-camp.md",
+      "source_sha256": "2219e5009aa0f0873439ec784d083a65e284b39452acaa417ba227741932fdbe",
+      "accepted_source": "027-the-neer-camp.md",
+      "kind": "chapter",
+      "title": "23. The Neer camp",
+      "href": "doc-027.xhtml",
+      "words": 2619
+    },
+    {
+      "source": "final/book-i-collapse/028-financial-wizard.md",
+      "source_sha256": "f1729a64601440c55eb1c4341cf5700396ab58d246c0a0b7792ac663c3bb2753",
+      "accepted_source": "028-financial-wizard.md",
+      "kind": "chapter",
+      "title": "24. Financial wizard",
+      "href": "doc-028.xhtml",
+      "words": 1488
+    },
+    {
+      "source": "final/book-i-collapse/029-the-people-who-came.md",
+      "source_sha256": "fb82dd76b62539499c18bc19ab9e07cdac377cd197c330368166d2e24d440b6d",
+      "accepted_source": "029-the-people-who-came.md",
+      "kind": "chapter",
+      "title": "25. The people who came",
+      "href": "doc-029.xhtml",
+      "words": 1957
+    },
+    {
+      "source": "final/book-i-collapse/030-the-shape-changed.md",
+      "source_sha256": "b5589f8b164c587afe9d936cdc6dc23a49a845122afc30a15f24823751951b21",
+      "accepted_source": "030-the-shape-changed.md",
+      "kind": "chapter",
+      "title": "26. The shape changed",
+      "href": "doc-030.xhtml",
+      "words": 2470
+    },
+    {
+      "source": "final/book-i-collapse/031-the-option.md",
+      "source_sha256": "cba58f0d242a8999dc953ee9555d0e0b777c0a0d65bddebe91e52e159105d585",
+      "accepted_source": "031-the-option.md",
+      "kind": "chapter",
+      "title": "27. The option",
+      "href": "doc-031.xhtml",
+      "words": 1443
+    },
+    {
+      "source": "final/book-i-collapse/032-the-wall.md",
+      "source_sha256": "fcdddd5296a94dfaf6722869996a7965bab7f00d40c8d8ef860ad77404ac6054",
+      "accepted_source": "032-the-wall.md",
+      "kind": "chapter",
+      "title": "28. The wall",
+      "href": "doc-032.xhtml",
+      "words": 1766
+    },
+    {
+      "source": "final/book-i-collapse/033-when-it-comes-back.md",
+      "source_sha256": "8875b143d76f92f8496661df35266d26b3c070cfad19d8e263c244d29f194b71",
+      "accepted_source": "033-when-it-comes-back.md",
+      "kind": "chapter",
+      "title": "29. When it comes back",
+      "href": "doc-033.xhtml",
+      "words": 1933
+    },
+    {
+      "source": "final/book-i-collapse/034-movement-iv.md",
+      "source_sha256": "a7bdd0760df58a0c3a89312b6f12d7e093b68b93b9d442b834ab50b8cc440c36",
+      "accepted_source": "034-movement-iv.md",
+      "kind": "movement",
+      "title": "Movement IV",
+      "href": "doc-034.xhtml",
+      "words": 3
+    },
+    {
+      "source": "final/book-i-collapse/035-the-other-key.md",
+      "source_sha256": "14a013ab448adf90129c5bfec72a863a3da6c15f75581fc56196909483dca14b",
+      "accepted_source": "035-the-other-key.md",
+      "kind": "chapter",
+      "title": "30. The other key",
+      "href": "doc-035.xhtml",
+      "words": 1595
+    },
+    {
+      "source": "final/book-i-collapse/036-the-building-across-the-lane.md",
+      "source_sha256": "7c1c08a073c4552f5b6c7722c4be6163e09aca13a6c9ad3f9aa5797df25877cb",
+      "accepted_source": "036-the-building-across-the-lane.md",
+      "kind": "chapter",
+      "title": "31. The building across the lane",
+      "href": "doc-036.xhtml",
+      "words": 1780
+    },
+    {
+      "source": "final/book-i-collapse/037-the-white-margin.md",
+      "source_sha256": "ffca35f44329ce4a18037b788d540d397d082f222a3421d204c5f391cdb863a6",
+      "accepted_source": "037-the-white-margin.md",
+      "kind": "chapter",
+      "title": "32. The white margin",
+      "href": "doc-037.xhtml",
+      "words": 1639
+    },
+    {
+      "source": "final/book-i-collapse/038-mostly-money-at-the-moment.md",
+      "source_sha256": "a345c6f07e3a8fa31d8aab8f51d0b8680ad61a2510d4a06a42581c4632535249",
+      "accepted_source": "038-mostly-money-at-the-moment.md",
+      "kind": "chapter",
+      "title": "33. Mostly money at the moment",
+      "href": "doc-038.xhtml",
+      "words": 1332
+    },
+    {
+      "source": "final/book-i-storm-trial-2026-10-09/01-the-winter-hours.md",
+      "source_sha256": "174989cf01440a1edcd4df49fd31cd72fe17795875e8029e2980e9c360187e6b",
+      "accepted_source": "039-the-winter-hours.md",
+      "kind": "chapter",
+      "title": "34. The winter hours",
+      "href": "doc-039.xhtml",
+      "words": 1784
+    },
+    {
+      "source": "final/book-i-storm-trial-2026-10-09/02-at-the-school.md",
+      "source_sha256": "50651ea4706d4ac8f3446c5876f26d63bec2800e4cf69a68e77ffa3fe5a4e1d2",
+      "accepted_source": "040-at-the-school.md",
+      "kind": "chapter",
+      "title": "35. At the school",
+      "href": "doc-040.xhtml",
+      "words": 3412
+    },
+    {
+      "source": "final/book-i-storm-trial-2026-10-09/03-storm-communications.md",
+      "source_sha256": "ef71455f009b1ea2e84893aeff68fc8b4ec96ae66fbfd5a5a1f669e3e85cd0c5",
+      "accepted_source": null,
+      "kind": "interstitial",
+      "title": "Public assistance channels — January 2047",
+      "href": "doc-041.xhtml",
+      "words": 185
+    },
+    {
+      "source": "final/book-i-collapse/041-the-days-they-chose.md",
+      "source_sha256": "e3abdf1d31b985267327c38e8a4b86824d77f933b3d13d4dbedd793dd948143b",
+      "accepted_source": "041-the-days-they-chose.md",
+      "kind": "chapter",
+      "title": "36. The days they chose",
+      "href": "doc-042.xhtml",
+      "words": 1688
+    },
+    {
+      "source": "final/book-i-storm-trial-2026-10-09/04-the-rooms-below.md",
+      "source_sha256": "83b048d7a636fb1553244bb8aa62e12b47868b60b1772a19bde09c9d3bf04c4e",
+      "accepted_source": null,
+      "kind": "chapter",
+      "title": "37. The rooms below",
+      "href": "doc-043.xhtml",
+      "words": 2125
+    },
+    {
+      "source": "final/book-i-collapse/042-the-part-i-wrote.md",
+      "source_sha256": "ce00de7176f199edd98a5aad35534d14d3b614d600f107f793843e78478f0339",
+      "accepted_source": "042-the-part-i-wrote.md",
+      "kind": "chapter",
+      "title": "38. The part I wrote",
+      "href": "doc-044.xhtml",
+      "words": 1485
+    },
+    {
+      "source": "final/book-i-collapse/043-the-yellow-soles.md",
+      "source_sha256": "ea3df459c7445c2c09b9b76e0ed04a7773032389f7dd8e6b39de4304ad06e450",
+      "accepted_source": "043-the-yellow-soles.md",
+      "kind": "chapter",
+      "title": "39. The yellow soles",
+      "href": "doc-045.xhtml",
+      "words": 1621
+    },
+    {
+      "source": "final/book-i-collapse/044-movement-v.md",
+      "source_sha256": "d52cc7f350699d157105699e42c58d1c1032ac736017a55fad4e9f8b474de011",
+      "accepted_source": "044-movement-v.md",
+      "kind": "movement",
+      "title": "Movement V",
+      "href": "doc-046.xhtml",
+      "words": 3
+    },
+    {
+      "source": "final/book-i-storm-trial-2026-10-09/06-the-rooms-available.md",
+      "source_sha256": "5607f660e5c4079e6f025add81c0a160961c4c8445563902b19496f7bb04b7b5",
+      "accepted_source": null,
+      "kind": "chapter",
+      "title": "40. The rooms available",
+      "href": "doc-047.xhtml",
+      "words": 444
+    },
+    {
+      "source": "final/book-i-collapse/045-room-for-the-bowl.md",
+      "source_sha256": "7cb596c90af763466a4e0496ca90b2ad66c0841c88c1886f5583f5806b96c39e",
+      "accepted_source": "045-room-for-the-bowl.md",
+      "kind": "chapter",
+      "title": "41. Room for the bowl",
+      "href": "doc-048.xhtml",
+      "words": 1387
+    },
+    {
+      "source": "final/book-i-collapse/046-the-long-way-back.md",
+      "source_sha256": "0bc32a7d982a538c15856ee0b668eb3f5e02519b7160e9c20185743737b98b1d",
+      "accepted_source": "046-the-long-way-back.md",
+      "kind": "chapter",
+      "title": "42. The long way back",
+      "href": "doc-049.xhtml",
+      "words": 879
+    },
+    {
+      "source": "final/book-i-collapse/047-ten-minutes.md",
+      "source_sha256": "6daaf51239ea2d0445702c544ae51a88a1039c8eaf34b3972ea9ed7876c6659c",
+      "accepted_source": "047-ten-minutes.md",
+      "kind": "chapter",
+      "title": "43. Ten minutes",
+      "href": "doc-050.xhtml",
+      "words": 2066
+    },
+    {
+      "source": "final/book-i-collapse/048-at-home.md",
+      "source_sha256": "1091115a188d5c68030e700d9fb7b0a5caac16744bd5c559cb2b34ed16d72533",
+      "accepted_source": "048-at-home.md",
+      "kind": "chapter",
+      "title": "44. At home",
+      "href": "doc-051.xhtml",
+      "words": 1224
+    },
+    {
+      "source": "final/book-i-collapse/049-the-record.md",
+      "source_sha256": "5ef8ce1168343e438c268844fbce71dd4d90939be434a238c13ce011a3220d45",
+      "accepted_source": "049-the-record.md",
+      "kind": "chapter",
+      "title": "45. The record",
+      "href": "doc-052.xhtml",
+      "words": 2424
+    }
+  ]
+}

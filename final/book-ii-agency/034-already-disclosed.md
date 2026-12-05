@@ -10,7 +10,7 @@ Three institutions had signed it. One was the forum to which Ruth had submitted 
 
 The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved. The public deserved clarity. The second described the correction to the Veld attribution. Its historical restriction had been restored. Current responsibility now sat with the appropriate living bodies.
 
-No one had answered who accepted it as a current independent review that morning.
+No one had answered who accepted it as a current independent review when the emergency setting was approved.
 
 The third paragraph named Korenmaat.
 

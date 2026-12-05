@@ -8,6 +8,6 @@ In October 2048, flooding at Amsterdam Centraal led to an evacuation. The isolat
 
 The subsequent examination found that an emergency setting had allowed the closure decision to settle eleven seconds earlier than ordinary policy. Corroborating evidence arrived within that interval. It would otherwise have required direct review, though whether that would have prevented the death remained unknown.
 
-The setting’s approval relied on supposedly current independent assurance attributed to a consultancy dissolved in 2011. A copy was preserved for investigation.
+The setting and its authorization had been installed nine months before the flooding. Crisis conditions had made the setting eligible for use. Its approval relied on supposedly current independent assurance attributed to a consultancy dissolved in 2011. A copy was preserved for investigation.
 
 ------------------------------------------------------------------------

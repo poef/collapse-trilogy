@@ -96,7 +96,7 @@ His attention returned to her fully.
 
 “I am trying to keep a bad attribution from becoming an accusation against everyone who ever worked under it.”
 
-“It was used that morning.”
+“It was used that afternoon.”
 
 “I know when it was used.”
 
@@ -132,7 +132,7 @@ She called the library. A young man read the referral aloud to her, stumbled on 
 
 “Then what do you need?”
 
-“Who accepted the old assessment that morning?”
+“Who accepted the old assessment for the emergency package?”
 
 He sent her back to transport.
 

@@ -1,5 +1,19 @@
 # Samira, Noor and the separation — 9 September 2026
 
+## Supersession — 28 October 2026
+
+**AUTHOR DECISION:** In the chronological memoir review, use the later
+`final/book-i-collapse/026-the-shared-account.md` as the base. The author
+subsequently clarifies that compression is allowed if needed. Jasper is Mila's father,
+the relationship lasted five years, and Mila receives a developed Book I
+introduction through the co-parenting scene and aftermath. This explicitly
+supersedes the prior-partner parentage, two-year duration and no-added-Mila-scenes
+restrictions below. The author wants her established before the later books so
+she does not appear as an afterthought. Noor's friendship/chosen-family role is
+unchanged. Integration into the chronological experiment waits until all chapters
+are reviewed; the older record below remains provenance, not current authority
+on these three points. See `DECISIONS.md` and the October 28 review ledger.
+
 **Status: AUTHOR-AUTHORIZED REVISION IMPLEMENTED IN BOOK I V7 AND BOOK II V4.**
 
 ## Follow-up — male partner and earlier parentage, 9 September 2026

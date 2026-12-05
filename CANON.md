@@ -1,11 +1,102 @@
 # Canon
 
-Last updated: 2026-10-05
+Last updated: 2026-12-05
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
 ## Current authority
 
+- **AUTHOR-REQUESTED BOOK I REPAIRS — 2026-12-05 / MARKDOWN AND EPUB INTEGRATED:**
+  The memoir source chapters, complete Markdown and official EPUB remove Leila's maternal
+  relationship, recover the household setup and notebook intention, and restore
+  bounded signal-analysis consent. Tariq is the childhood companion and photograph
+  source in the reconstruction. Noor has her own bedroom in Samira's household;
+  Mila keeps hers. The 407-word March 2048 scene brings the book to 44 chapters,
+  five movements and 54,906 narrative words. Ohrid remains excluded. At the
+  author’s request the official EPUB is rebuilt and validated against these
+  sources, with the established cover and typography preserved. The preceding
+  EPUB is archived; earlier pending statuses below are historical. See
+  [repair notes](final/book-i-collapse-memoir/OCTOBER-REPAIRS-2026-12-05.md).
+
+- **AUTHOR-ACCEPTED / INTEGRATED — 2026-12-04.** The three official EPUBs are in
+  `final/`. Book I’s memoir sources now include Pieter recalling the Neer horn in
+  “Financial wizard.” The Book II editing authority is `final/book-ii-agency/`,
+  including the October continuity and aftermath revision and the level-two Coda
+  before “Allowed To End.” This supersedes the earlier draft-only status of that
+  revision. In `final/book-iii-chrysalis/`, the four-post public thread between
+  “Good Standing” and “The Night Harbour” is intentionally undated. The prior
+  editions are in `final/archive/before-december-revisions-2026-12-04/`.
+
+- **AUTHOR-ACCEPTED CANONICAL BOOK I — 2026-11-04 / INTEGRATED:** The memoir
+  edition with the 57 added words in `manuscript/COLLAPSE-BOOK-I--.md` supersedes
+  the October 5 edition and the October 28 draft's “not accepted” status. Edit
+  `final/book-i-collapse-memoir/chapters/`, `frames/`, `opening.md` and
+  `afterword.md`; `structure.json` gives order. The assembled Markdown matches
+  that author-selected text at acceptance. Official reading edition:
+  `final/EMERGENCE-BOOK-I.epub`, with corrected yellow **Emergence I / Collapse**
+  cover. 43 chapters, five movements, now 54,458 narrative words after the
+  subsequent author-requested HIP peg restoration. The prior final
+  EPUB and sources are preserved in `final/archive/book-i-before-memoir-2026-11-04/`;
+  original drafts and comparison files remain unchanged. The HIP peg exchange
+  is now restored during Monday teardown, with 164 narrative words from V7 and
+  the Renske material/phone-call ending unchanged. Its pre-restoration canonical
+  sources and EPUB are archived in `final/archive/book-i-before-hip-peg-2026-11-04/`. Book II's separate continuity draft is still unaccepted;
+  its official EPUB and Book III are unchanged. Earlier authority entries below
+  are dated provenance and yield to this entry for Book I. See
+  `planning/BOOK-I-ACCEPTANCE-2026-11-04.md`.
+
+- **AUTHOR-AUTHORIZED BOOK II REVISION — 2026-10-28 / ASSEMBLED, NOT ACCEPTED:**
+  `manuscript/book-ii-revision-2026-10-28/chapters/` is the editable authority for
+  the separate continuity/aftermath draft. The nine-month emergency option and
+  authorization now agree with memoir Book I. The pending timing-debt statements
+  below describe the earlier stage and are superseded for these drafts only.
+  Exact activation time, prior-use history and the survival counterfactual remain
+  unresolved. “The Interview” and “The Open Position” retain their events with
+  less exhaustive argument and less conclusive self-understanding. The final two
+  narrative chapters are unchanged. The accepted October edition, memoir Book I,
+  Book III and all comparison versions remain preserved. See the draft's README
+  and CHANGES for implementation choices and checks; new prose is not yet accepted.
+
+- **AUTHOR-AUTHORIZED MEMOIR DRAFT — 2026-10-28 / ASSEMBLED, NOT ACCEPTED:**
+  Following the completed review, the author requests the new memoir version.
+  `manuscript/book-i-memoir-draft-2026-10-28/` is the editable authority for that
+  draft, with Markdown and EPUB reading copies: 43 chapters, five frames and
+  54,237 narrative words. The chronological baseline and individually agreed
+  later sources are combined with memoir/scenic compression. The earlier trial,
+  V7 and accepted October edition remain comparisons. The nine-month emergency
+  option is implemented here; Book II's connected timing references remain
+  pending. Frames II–V and the new prose/layout require literary judgment.
+  This supersedes the review-stage deferral of rewriting, not the preservation
+  of accepted editions. See the draft README and implementation map.
+- **AUTHOR DECISION — 2026-10-28 / NOT INTEGRATED:** Amsterdam's emergency
+  option and its relevant authorization are available nine months before the
+  disaster; the crisis supplies conditions for selecting it. This supersedes
+  the nine-minute package arrival and same-morning authorization in V7 and the
+  accepted later “The record.” The assurance anomaly and eleven-second lost
+  review opportunity remain. Prior activation history is unresolved. Book II's
+  references to arrival and approval that morning require corresponding repair;
+  those later-book references remain unchanged. The timing is now implemented
+  in the separate memoir draft above. See the dated decision and review ledger. The author's subsequent closure
+  of the chapter review also approves the later “The record” as the eventual
+  base with selective compression, now implemented in that draft only.
+- **AUTHOR DIRECTION — 2026-10-28 / EXPERIMENT, NOT INTEGRATED:** The next Book I
+  draft starts with intact pre-restructure V7, adds movement introductions from
+  Book III Pieter, then assesses compression across the trilogy. The new working
+  experiment is `manuscript/book-i-memoir-trial-2026-10-28/`. Its revised first
+  introduction is approved for this trial; movements II–V remain drafts. The
+  Recall walk is deliberately offered and recorded for Pieter, not generally
+  accessible private experience. The world is still changing beyond the
+  narrator's foresight. This supersedes the October 5 future opening and historical
+  braid as the direction for this experiment, while preserving that edition as
+  the last accepted text. It does not automatically re-approve V7's superseded
+  story details. The chapter review now resolves the opacity-hearing conflict:
+  remove the hearing, retain the personal reconstruction and restaurant material,
+  and repair the later maintenance-record reference during integration. Samira
+  and Pieter do not regain authorship of the station rules. Neer remains, with
+  its shorter restructured version now approved as the eventual base after
+  individual review; no cuts are authorized by the earlier assistant cut map.
+  See the experiment's README
+  and the October 28 decision entry.
 - **AUTHOR DECISION — 2026-10-05 / INTEGRATED:** The accepted Book I is the
   43-chapter neighbourhood/Sidetone version without “The Thursday room,” in
   `final/book-i-collapse/` and `final/EMERGENCE-BOOK-I.epub`. Its future opening,
@@ -81,6 +172,14 @@ These choices remain removable if prose produces a stronger form. Do not formall
 
 ## JASON / JANUS distinction
 
+- **AUTHOR CLARIFICATION — 2026-10-28:** Retain the early collective's Janus name.
+  The author accepts as a possibility that decentralized participation eventually
+  acquires organization, chapters and forecasting and becomes a complete system;
+  this evolution need not be explained. This qualifies the older provisional
+  two-name scheme below. Do not rename the early collective to enforce it or
+  require a historical bridge in prose. No particular lineage, global rename of
+  Meridian, or claim that Pieter founded the later system is established by this
+  clarification. Preserve the late JANUS disclosure and its uncertainty.
 - **PROVISIONAL CURRENT:** **JASON** denotes the hidden human institutional lineage/network that has spent decades intervening around long-horizon historical forecasts.
 - **PROVISIONAL CURRENT:** **JANUS** denotes JASON's later computational modelling system.
 - **PROVISIONAL CURRENT:** JANUS is not an oracle. It produces model ensembles, uncertainty, disagreement, sensitivity analysis and failed specific predictions.
@@ -90,14 +189,28 @@ These choices remain removable if prose produces a stronger form. Do not formall
 
 ## Recall
 
+- **AUTHOR REAFFIRMATION — 2026-12-04 / PROSE REPAIR PENDING:** Leila is not
+  Samira's mother. The author consciously removed that relationship because it
+  complicated the later books. Its return in the current memoir is a regression;
+  the October 28 review's contrary mother/researcher instruction and older
+  maternal assumptions are superseded. Leila remains a researcher. No new parent
+  biography is established. The current memoir and EPUB still require repair of
+  the introduction, home-use context and childhood reconstruction. See
+  [the recovery audit](planning/BOOK-I-OCTOBER-RECOVERY-AUDIT-2026-12-04.md).
+- **AUTHOR DECISION — 2026-12-04:** Do not recover the Ohrid holiday. It was an
+  experiment to give Tariq more life on the page; the author says he does not
+  need it and it contradicts some of the book's points. No substitute scene is
+  owed on that account. The October comparison remains preserved.
+
 - **PROVISIONAL CURRENT:** Recall is the major humane technological achievement of Pieter's middle life and must be shown being developed, negotiated and lived before its systemic implications dominate the story.
 - **PROVISIONAL CURRENT:** The music/context device is an earlier personal seed, not a predestined Recall prototype.
 - **PROVISIONAL CURRENT:** Renske, Leila, Samira, Noor and Tariq are high-value existing characters through whom Recall can acquire specific human meaning and limits.
 - **AUTHOR REAFFIRMATION — 2026-10-04 / FINAL BOOK I REPAIRED:** Samira and Noor share a home as friends and chosen family, with separate bedrooms. Housing affordability and proximity to work and friends contribute to the move; cohabitation does not imply romance. The restructured move-in scene's romantic cues were an error, not a new relationship decision. See `DECISIONS.md` for the narrow repair scope.
 - **AUTHOR DECISION — 2026-09-09 / IMPLEMENTED:** Noor is Samira's close friend and continuing chosen family, and Mila's honorary aunt; she is neither Samira's sister nor her romantic/former partner. Samira is Tariq's sister. This explicitly supersedes the former romantic Noor canon; see `DECISIONS.md` for provenance and trade-offs.
-- **AUTHOR-AUTHORIZED REVISION — 2026-09-09 / IMPLEMENTED:** A separate male partner, named **Jasper** in the revised prose, takes Noor's place in “The shared account.” This implements the unnamed-partner alternative after the author reconsidered Iris; Iris remains outside the romance. Jasper and Samira were together for two years and separated six weeks before the 2039 encounter. No courtship chapters were added. The subsequent author decision makes him male; the prior Janne version remains a comparison. Jasper's age and occupation remain open.
-- **AUTHOR DECISION — 2026-09-09:** Keep Mila's passing mention in Book I's “The record,” with no developed introduction or added Mila scenes in Book I. Her introduction belongs to Book II. Do not invent parentage or alter ages to fill off-page history. See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the cross-book work plan.
-- **AUTHOR DECISION — 2026-09-09:** Mila is the child of an earlier relationship of Samira's, preceding the relationship with Jasper. That relationship stays off page; no additional Book I family-history scene is required. The earlier partner's identity and Mila's exact birth date remain unspecified.
+- **AUTHOR DECISION — 2026-10-28 / REVIEW APPROVED, INTEGRATION DEFERRED:** Use the later `final/book-i-collapse/026-the-shared-account.md` as the base in the chronological experiment; the author subsequently clarifies that it may be compressed if needed. Jasper is Mila's father; he and Samira were together for five years and separated six weeks before the 2039 encounter, when Mila is four. Develop Mila in this Book I chapter through co-parenting and the aftermath so she does not arrive as an afterthought. This resolves the conflict with current Book II and explicitly supersedes the older relationship duration, parentage and introduction restrictions below. No additional restructured Mila scenes are automatically adopted.
+- **HISTORICAL AUTHOR-AUTHORIZED REVISION — 2026-09-09 / DURATION SUPERSEDED 2026-10-28:** A separate male partner, named **Jasper** in the revised prose, takes Noor's place in “The shared account.” This implements the unnamed-partner alternative after the author reconsidered Iris; Iris remains outside the romance. The older version gave Jasper and Samira two years together, superseded by five years above. The six-week separation remains. No courtship chapters were added. Jasper's age and occupation remain open; the prior Janne version remains a comparison.
+- **HISTORICAL AUTHOR DECISION — 2026-09-09 / SUPERSEDED 2026-10-28:** Restrict Mila to a passing mention in Book I's “The record” and introduce her in Book II. The author now chooses the later “Shared account,” including her developed Book I presence; compression is allowed. See `planning/SAMIRA-NOOR-PARTNER-REVISION-PLAN-2026-09-09.md` for the earlier work and explicit supersession.
+- **HISTORICAL AUTHOR DECISION — 2026-09-09 / SUPERSEDED 2026-10-28:** Make Mila the child of a relationship preceding Jasper. The author now chooses Jasper as her father, as in the later accepted prose.
 - **PROVISIONAL CURRENT:** Recall must save or materially improve named people's lives. Its benefits cannot remain abstract.
 - **PROVISIONAL CURRENT:** Later JANUS counterfactuals in which Recall never exists remain strong because they force Pieter to confront the loss of those concrete goods without eliminating convergence.
 

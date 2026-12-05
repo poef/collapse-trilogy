@@ -102,7 +102,7 @@ Ooms took off her glasses.
 
 The smile went away.
 
-Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed a current approval; that approval counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
+Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding; it counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
 
 Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The old assessment did not authorize the new package. A later matching service had treated consistency with it as sufficient assurance. That was the step the current approval could not substantiate.
 

@@ -88,7 +88,7 @@ The man with folded arms had voted for the loan. He was angry that the press acc
 
 Anouk asked whether the cooperative could commission an independent review. They had requested one. Two of the available advisers used services supplied by the same forecasting contractor. The third had offered an appointment after the renewal date.
 
-She began making a list of people she could call. Halfway through the second name she stopped. She could still help find an adviser. But she could hear herself preparing to solve their problem by providing another relationship they could not inspect.
+She began making a list of people she could call. Halfway through the second name she stopped.
 
 “We can help you find someone,” she said. “We’ll have to show you why we think they’re independent. Would that be useful?”
 
@@ -124,19 +124,17 @@ Sanne asked what happened when the prediction concerned the response to publicat
 
 “And the response to that?”
 
-The lawyer looked towards Farid. He had already opened an older port-planning record which Sofia had supplied with permission. The orders were completed; the forecasts could no longer divert the cargo. They could inspect the sequence without creating another one.
+The lawyer looked towards Farid. He opened a port-planning record Sofia had supplied. A forecast had sent firms towards the less congested of two terminals. The revised forecast had sent some back. Hauliers had already reassigned drivers; one terminal extended a shift, then shortened it again. A small carrier paid for vehicles it did not use.
 
-Two terminals had expected congestion during a maintenance closure. A shipping association circulated a forecast to its members identifying the less congested terminal. Enough firms switched their bookings to change the result. An updated forecast went to the firms still using the first version. Some switched back. Others expected a second reversal and held their place. Hauliers had already reassigned drivers; one terminal extended a shift, then shortened it again. A small carrier paid for vehicles it did not use and subsequently stopped accepting those advisories.
+“Was the original forecast wrong?” Anouk asked.
 
-Farid showed them the original errors and the changes produced by circulation. Neither account explained everything. The actual maintenance overran as well.
+“Partly. The maintenance overran too.”
 
-“If you correct the forecast every time people act on it, you can make the advice worse,” he said. “If you stop correcting it, someone will still trade on the knowledge that it’s obsolete. The consultancy in your proposal has another service to sell.”
+“Could a single shared forecast prevent the competing versions?” the lawyer asked.
 
-The lawyer asked whether a single shared forecast would prevent competing versions.
+“The terminals and the carriers don't want the same thing,” Sofia said. “Who chooses it?”
 
-Sofia shook her head. “Who gets to choose it? The terminal wants the ships to arrive when it has workers. The carriers want the berth when their other work allows it. We don’t all want the same result. Making one forecast official doesn’t settle that.”
-
-“And everybody seeing the same prediction can make them move together,” Farid said. “You don’t need rival forecasts for instability. People trying sensibly to avoid a shortage can create one.”
+Lotte asked Farid to circulate the older versions as well as the final account. The lawyer was still looking at the repayment terms from the cooperative.
 
 Anouk went back to the cooperative’s file. If every member could see the expected vote and the likely concessions, some would hold out for more. Others might accept quickly, afraid that delay would cost the loan. The consultant could forecast that response too. She could not tell which knowledge she was proposing to equalise, or at what moment equality would hold.
 
@@ -146,9 +144,13 @@ Anouk went back to the cooperative’s file. If every member could see the expec
 
 The room waited for more. She took the time to find what she meant.
 
-“I don’t want to let them keep an advantage because removing it is difficult. But I also don’t want to promise the members that receiving the file restores the position they would have had without it. It changes the negotiation again. We need to examine whether some of this work should have been done at all.”
+“I want the members to see what was done to them. I don’t know what they should do once they have it.”
 
-Lotte put that question into the next session. It pushed the programme beyond four. Anouk sent Nienke the unfinished housing letter and asked whether she could take it over.
+“They asked us to stop the continuing use,” Sanne said.
+
+Anouk looked at the request again.
+
+Lotte asked whether they could stay beyond four. The question of disclosure was still on the shared page. Anouk sent Nienke the unfinished housing letter and asked whether she could take it over.
 
 Nienke answered that she could. There was no reproach in the message. Anouk would have found reproach easier to answer.
 
@@ -176,21 +178,9 @@ Sofia wanted to know whether declining the offer became evidence against a patie
 
 Anouk asked whether aggregated forecasts would suffice. Farid reminded her that the cooperative had been targeted as a voting group. Names were not necessary if a service could identify the household at the end of the corridor or the three people whose withdrawal would break a proposal.
 
-They worked through the afternoon. A forecast of heavy rainfall could be distributed without the clouds responding to it. A forecast of which people would leave after the warning was another matter. A plan could reserve capacity without claiming to know who would use it. But once the plan began choosing which reassurance to send to which household, it might become an intervention guided by a behavioural forecast.
+Farid began drawing a distinction between planning capacity and choosing how to approach a particular person. The hospital witness asked where the offer of transport belonged. He went back to her example.
 
-Farid proposed requiring a delay between collecting behavioural observations and using them in a forecast. Older patterns could still help a service plan capacity. They would be less useful for choosing how to approach someone who had to decide that afternoon. He offered several possible intervals, none as a recommendation they could yet defend.
-
-The hospital’s witness asked how old information had to become before it was harmless, and how much older before it was useless. A delay which prevented the service from anticipating a patient’s change of mind might also conceal a new difficulty reaching the clinic.
-
-“We could keep live information about the journey,” Farid said. “Road conditions, the vehicle, the appointment. Restrict the model of the patient’s response.”
-
-Sanne asked who would establish when combining those fields amounted to modelling the response. The lawyer suggested restricting combinations across domains. Sofia wanted to know whether an employer would then be allowed to combine anything it could call employment, while workers had to separate housing, transport and care from the decisions those things constrained.
-
-Anouk began to understand why the technical members had wanted their own meeting. She also understood why these questions could not be left until after it. A boundary could be technically enforceable and give one party much more freedom than another.
-
-Lotte kept the delayed-data and domain proposals in the report for further examination. None supplied a complete answer. The pages describing their exceptions were becoming longer than the proposals themselves.
-
-Anouk wrote two proposed distinctions and deleted one. The surviving sentence still gave an emergency exception to the operator that declared the emergency. She left it on the shared page with a question beside it.
+Anouk opened the draft clause again. Beside it, comments were arriving faster than she could read them. She wrote an exception for emergencies, then saw that the operator would decide when it applied. She left a question beside it and went back to the hospital's submission.
 
 By six, Sanne was sitting sideways with one shoe off beneath the table. She had been defending the need to act in emergencies for much of the day. The short account of the session would probably quote the sentence with which she had opposed counting a person as an answer. Anouk asked whether she wanted to help prepare the briefing.
 
@@ -200,19 +190,19 @@ Anouk had a call with the public channel in twenty minutes. She said she would p
 
 “This would let someone authorise help in advance,” she said. “We mustn’t make them ask again every time just because we were counted without being asked. They may have made a decision precisely so they can stop attending to it.”
 
-Anouk read it twice. She had liked the earlier wording because it was simple enough to say aloud.
+Anouk read it twice. She had already sent the earlier wording to Lotte for the briefing.
 
 They submitted a report in September. Three members signed a dissent about restrictions on research. Sofia signed a separate objection to giving recognised institutions access that small associations could not afford. Sanne attached examples in which the proposed consent requirement would increase the burden on the people it was intended to protect.
 
-Anouk supported the report with those objections included. It recommended an independent agency, powers to investigate particular uses of behavioural forecasting, and temporary measures against concealed systems used to select interventions in human decisions. It did not claim that those measures would prevent convergence.
+Anouk supported the report with those objections included. It recommended an independent agency, powers to investigate particular uses of behavioural forecasting, and temporary measures against concealed systems used to select interventions in human decisions.
 
 The first summary sent to her for approval said the committee had outlined a route to averting the convergence threat.
 
 She called the editor. He asked what the agency would avert if it would not avert that.
 
-“It is supposed to prevent people acquiring hidden influence by modelling how the rest of us will behave,” she said. “The services can continue becoming dependent on one another without anyone doing that. We haven’t solved the other problem.”
+“We’re proposing restrictions on how forecasts can be used against people,” she said. “We haven’t established what that would do to convergence.”
 
-He wanted a shorter answer. They worked on one together, then used part of her original explanation because the shorter version made forecasting and coordination sound interchangeable.
+He wanted a shorter answer. She tried one, disliked it and asked him to use the passage from the report. When the interview appeared, the passage was there. The headline still promised a response to the convergence threat.
 
 That evening her father called to say she had handled the interview well. She thanked him before remembering that she had wanted to ask him not to watch every appearance.
 
@@ -244,9 +234,9 @@ Anouk asked who owned it. He gave her the foundation’s name. She recognised on
 
 “Send it to Lotte,” she said. “With the ownership and conditions. They can assess it with the other offers. I won’t take part in that decision.”
 
-He looked disappointed rather than offended. She disliked having made a reasonable offer into a procedure. She disliked, too, how easily she had imagined carrying the answer back to the committee.
+He looked disappointed rather than offended. She almost explained again, then her mother came back.
 
-Her mother returned with three lids, none of which fitted. Elias tried each of them while Anouk held the container. The food was still warm enough to cloud the plastic.
+She had found three lids, none of which fitted. Elias tried each of them while Anouk held the container. The food was still warm enough to cloud the plastic.
 
 ------------------------------------------------------------------------
 
@@ -314,7 +304,7 @@ Moth wanted to know when reproducing an old result became a new behavioural fore
 
 “No. Sometimes it does.”
 
-Anouk opened the draft clause. It had been narrowed after consultation, then broadened again after a service provider demonstrated that a restriction on named people could be avoided by defining them through enough attributes. Each amendment had a reason. Together they might prevent Moth from asking a question the agency wanted answered.
+Anouk opened the draft clause. It had been narrowed after consultation, then broadened again after a service provider demonstrated that a restriction on named people could be avoided by defining them through enough attributes. Anouk had supported both versions.
 
 “Submit the proposed work,” Anouk said. “We can get a written determination from the responsible authority.”
 
@@ -330,19 +320,19 @@ When they went downstairs, the coat was still on the terrace. Anouk found someon
 
 Anouk nodded. She had meant that she would help, and Moth knew it. They arranged dinner for the following week. Moth cancelled on the afternoon itself, then offered another date before Anouk had replied.
 
-In August, a delegation from two foreign regulators visited to compare their proposed restrictions. They had not come to adopt the Dutch model. One jurisdiction permitted institutional research under a broad exemption; the other regarded that exemption as a means by which influence would remain with established organisations. Both wanted access to the agency’s case material. Neither could agree to the other’s conditions for sharing it.
+In August, two foreign regulators sent delegations to compare restrictions. One allowed a research exemption the other opposed. Anouk chaired the public session. The interpreter asked her to slow down twice.
 
-Anouk chaired the public session. The interpreter asked her to slow down twice. She had prepared a paragraph about the agency’s limited authority and found herself shortening it because the room already knew the argument. Afterwards, a delegate from an organisation of small agricultural buyers asked whether any of the proposed international arrangements would help them.
-
-Their wholesalers could afford behavioural models. The buyers could not afford either the models or the lawyers needed to challenge them. Publishing the predictions might make buyers compete for stocks before a shortage had developed. Prohibiting collective forecasts might leave them unable to plan purchases together.
+Afterwards, a woman from an organisation of small agricultural buyers asked who would pay to investigate their wholesalers. The wholesalers could afford behavioural forecasts. The buyers could not afford the lawyers needed to challenge them.
 
 Anouk offered a meeting with the research team.
 
-“We have had meetings,” the woman said. “I am asking who would pay to establish what was done to us.”
+“We have had meetings,” the woman said.
 
-Anouk looked for Sofia and found her on the other side of the room, already in another conversation. She asked the woman to sit with her. They missed the group photograph while they worked out what a referral would require and which organisation might be able to fund it. The possibility depended on a fund that had not yet agreed to take such cases.
+Anouk looked for Sofia. She was on the other side of the room, already in another conversation.
 
-That evening Anouk rewrote the opening of her next speech. She removed the sentence saying that the agency gave affected people a place to turn. Some people had a place to send a request which nobody was yet funded to investigate. She wanted to say what would have to change before the promise became true.
+“Could you send me the application?”
+
+The woman took out her device. Anouk gave her an address and stayed while she found the file. By the time it arrived, Lotte was looking for them for the photograph.
 
 In November, the agency signed its first joint examination agreement with counterparts abroad. It gave the signatories a way to refer cases and preserve evidence across jurisdictions. It did not align their laws. Several organisations declined to sign because the safeguards were too weak; others thought they were too restrictive. The press called it the beginning of an international anti-forecasting agency.
 

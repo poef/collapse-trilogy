@@ -1,0 +1,65 @@
+{
+  "status": "Author-authorized experiment; assistant-drafted introductions not accepted",
+  "date": "2026-10-28",
+  "baseline": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+  "baseline_commit": "f9885e0",
+  "baseline_sha256": "e2a258065ef5be1d247850b46f59800bf70ce25a33e13103a0b7e03176bd5c5b",
+  "baseline_words_whitespace_including_markup": 66712,
+  "frame_words_including_datelines": 1210,
+  "reading_copy_words_whitespace_including_markup_and_markers": 67962,
+  "reading_copy": "COLLAPSE-BOOK-I-MEMOIR-TRIAL.md",
+  "reading_copy_sha256": "abfaea4e8e985ef024c73338ac3954943de2377ad6becafcb89d81a97914b867",
+  "chapter_count": 47,
+  "movement_count": 5,
+  "changes": [
+    "Book title Emergence changed to current title Collapse",
+    "Five marked frame insertions"
+  ],
+  "checks": [
+    "Removing frames and reversing title change reproduces V7 byte for byte",
+    "All 47 chapter headings and their order preserved",
+    "All five movement headings preserved"
+  ],
+  "frames": [
+    {
+      "movement": "I",
+      "file": "01-movement-i.md",
+      "sha256": "874e34ce719fcfbeaa762ed40947707e5fd3a12a7bf37518939ef8db36a0a203",
+      "words_including_dateline": 317,
+      "followed_by": "There was no back — 9 November 1989"
+    },
+    {
+      "movement": "II",
+      "file": "02-movement-ii.md",
+      "sha256": "2a12cf5f08b361c78d0aa2153d0b39aef494e01c6746519ff9388d54c6c3b4d7",
+      "words_including_dateline": 233,
+      "followed_by": "At first there was no we"
+    },
+    {
+      "movement": "III",
+      "file": "03-movement-iii.md",
+      "sha256": "0dbec0012ee99ee24474ab45cb6d78d2307aa15b90f004bc08b91be2aa60a5d2",
+      "words_including_dateline": 152,
+      "followed_by": "The Neer Camp — Third Day"
+    },
+    {
+      "movement": "IV",
+      "file": "04-movement-iv.md",
+      "sha256": "e2867e20f2f2f4f759e155bf83faf6dadbca6e8e5350c93d01fc60371fe31d4e",
+      "words_including_dateline": 230,
+      "followed_by": "Terms — 2025"
+    },
+    {
+      "movement": "V",
+      "file": "05-movement-v.md",
+      "sha256": "024fc9d70a8707d549e140c1b4a43ffa3a01defafc843b7540d1b955f18c0420",
+      "words_including_dateline": 278,
+      "followed_by": "No confirmation, no memory — 2033"
+    }
+  ],
+  "epub": {
+    "file": "COLLAPSE-BOOK-I-MEMOIR-TRIAL.epub",
+    "sha256": "ae293e4ee11a9007c4463bf9f439a9224112744f13cbbcd52501eefe59796c1a",
+    "validation": "EPUBCheck passed; full spine text equals rendered Markdown"
+  }
+}

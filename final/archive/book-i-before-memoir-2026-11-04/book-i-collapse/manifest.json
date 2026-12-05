@@ -1,0 +1,615 @@
+{
+  "book": "I",
+  "title": "Collapse",
+  "series": "Emergence",
+  "source_epub": "../EMERGENCE-BOOK-I.epub",
+  "source_sha256": "a9f933be7fc9982149c89d7fc2b1308bd803d67ac445856efeae4e72dcec470b",
+  "extracted": "2026-10-05",
+  "markdown_format": "markdown-smart",
+  "documents": [
+    {
+      "file": "000-title.md",
+      "kind": "front matter",
+      "title": "Title",
+      "headings": [
+        "Collapse"
+      ],
+      "source": "EPUB/title.xhtml",
+      "spine_position": 1,
+      "linear": "yes",
+      "source_sha256": "d01b220ef75a2dd8ad5e90091e2f245ca1382593267ce753f3695909dd618d1a"
+    },
+    {
+      "file": "001-opening.md",
+      "kind": "opening",
+      "title": "Opening",
+      "headings": [],
+      "source": "EPUB/opening.xhtml",
+      "spine_position": 2,
+      "linear": "yes",
+      "source_sha256": "748234972c936ffb4d7d6d818ee1e5a7d8c4ebc32dac8cd24e6a0f620a300fe0"
+    },
+    {
+      "file": "002-movement-i.md",
+      "kind": "movement",
+      "title": "Movement I",
+      "headings": [
+        "Movement I"
+      ],
+      "source": "EPUB/movement-i.xhtml",
+      "spine_position": 3,
+      "linear": "yes",
+      "source_sha256": "5f24058a614953066e2c69136856663911d6e67318c2d61c36c85af53c48c7a5"
+    },
+    {
+      "file": "003-the-concert.md",
+      "kind": "chapter",
+      "title": "1. The concert",
+      "headings": [
+        "1. The concert"
+      ],
+      "source": "EPUB/chapter-01.xhtml",
+      "spine_position": 4,
+      "linear": "yes",
+      "source_sha256": "6d1e9182b40c0716fad5d245f3cd876cbd673ddb283b8d6e8c532f5b1c0b15bb"
+    },
+    {
+      "file": "004-call-when-nothing-happens.md",
+      "kind": "chapter",
+      "title": "2. Call when nothing happens",
+      "headings": [
+        "2. Call when nothing happens"
+      ],
+      "source": "EPUB/chapter-02.xhtml",
+      "spine_position": 5,
+      "linear": "yes",
+      "source_sha256": "70e780c0f9bb2637ad34f972c0ee217fa663e45bf75b8d57dbc8c93172ed5d0c"
+    },
+    {
+      "file": "005-thursday.md",
+      "kind": "chapter",
+      "title": "3. Thursday",
+      "headings": [
+        "3. Thursday"
+      ],
+      "source": "EPUB/chapter-03.xhtml",
+      "spine_position": 6,
+      "linear": "yes",
+      "source_sha256": "b82cefc1a1560c49ac0eedbb89967d1f6c1fd63f3613ce23f21a087c3d875469"
+    },
+    {
+      "file": "006-at-ten.md",
+      "kind": "chapter",
+      "title": "4. At ten",
+      "headings": [
+        "4. At ten"
+      ],
+      "source": "EPUB/chapter-04.xhtml",
+      "spine_position": 7,
+      "linear": "yes",
+      "source_sha256": "561411254c06765710d24ff1e6b6810fcda80d081e5a8c458a5c6e333a1ce157"
+    },
+    {
+      "file": "007-the-upper-deck.md",
+      "kind": "chapter",
+      "title": "5. The upper deck",
+      "headings": [
+        "5. The upper deck"
+      ],
+      "source": "EPUB/chapter-05.xhtml",
+      "spine_position": 8,
+      "linear": "yes",
+      "source_sha256": "fcd5f35e53d2fbd8d6bd1ed63de8bfd14cb293f1ad3302c5a902492f25ec3016"
+    },
+    {
+      "file": "008-the-last-piece.md",
+      "kind": "chapter",
+      "title": "6. The last piece",
+      "headings": [
+        "6. The last piece"
+      ],
+      "source": "EPUB/chapter-06.xhtml",
+      "spine_position": 9,
+      "linear": "yes",
+      "source_sha256": "2b4fd46555c5dd40de82d698661037ee0952d70cc0d362e4e3b6554874f4240f"
+    },
+    {
+      "file": "009-there-was-no-back.md",
+      "kind": "chapter",
+      "title": "7. There was no back",
+      "headings": [
+        "7. There was no back"
+      ],
+      "source": "EPUB/chapter-07.xhtml",
+      "spine_position": 10,
+      "linear": "yes",
+      "source_sha256": "0ed5cc9c39b95c057927b43255d438b919b2d3ce32f9122ef4f7fc1b77ab92fe"
+    },
+    {
+      "file": "010-before-the-roof-comes-off.md",
+      "kind": "chapter",
+      "title": "8. Before the roof comes off",
+      "headings": [
+        "8. Before the roof comes off"
+      ],
+      "source": "EPUB/chapter-08.xhtml",
+      "spine_position": 11,
+      "linear": "yes",
+      "source_sha256": "0ece09fc796fceb2eaea6ef552ff958bff8f969b997948f7dc281e91449d6130"
+    },
+    {
+      "file": "011-movement-ii.md",
+      "kind": "movement",
+      "title": "Movement II",
+      "headings": [
+        "Movement II"
+      ],
+      "source": "EPUB/movement-ii.xhtml",
+      "spine_position": 12,
+      "linear": "yes",
+      "source_sha256": "0646a29a10cb0e9a5cb2dabede5e2986a1c957949c343f1464c4d4e5dabb3c97"
+    },
+    {
+      "file": "012-the-place-in-use.md",
+      "kind": "chapter",
+      "title": "9. The place in use",
+      "headings": [
+        "9. The place in use"
+      ],
+      "source": "EPUB/chapter-09.xhtml",
+      "spine_position": 13,
+      "linear": "yes",
+      "source_sha256": "635adffd23d14dc598a190e629facc400083733e4e95c6d2162d495aeae80b6a"
+    },
+    {
+      "file": "013-the-enterprise-i-joined.md",
+      "kind": "chapter",
+      "title": "10. The enterprise I joined",
+      "headings": [
+        "10. The enterprise I joined"
+      ],
+      "source": "EPUB/chapter-10.xhtml",
+      "spine_position": 14,
+      "linear": "yes",
+      "source_sha256": "e3a4ae286a610d05adfdae577df395a1eb5da22e55cbeedc2491fa8bae9a4e5e"
+    },
+    {
+      "file": "014-this-is-not-meaningful.md",
+      "kind": "chapter",
+      "title": "11. This is not meaningful",
+      "headings": [
+        "11. This is not meaningful"
+      ],
+      "source": "EPUB/chapter-11.xhtml",
+      "spine_position": 15,
+      "linear": "yes",
+      "source_sha256": "e7631ccae4a00f0c3184b57995ad2a4eb106f36d8c8b627f898c64aa24ea1aaf"
+    },
+    {
+      "file": "015-the-room-above-the-exchange.md",
+      "kind": "chapter",
+      "title": "12. The room above the exchange",
+      "headings": [
+        "12. The room above the exchange"
+      ],
+      "source": "EPUB/chapter-12.xhtml",
+      "spine_position": 16,
+      "linear": "yes",
+      "source_sha256": "45f430f64103282ec00495560a20798521602d7a375a658a4718bf9ed66b7c86"
+    },
+    {
+      "file": "016-something-worth-learning.md",
+      "kind": "chapter",
+      "title": "13. Something worth learning",
+      "headings": [
+        "13. Something worth learning"
+      ],
+      "source": "EPUB/chapter-13.xhtml",
+      "spine_position": 17,
+      "linear": "yes",
+      "source_sha256": "7d61d9d1ce3841ab3100aeaa09623188cc757c0beb88319141790ad06e88d8e5"
+    },
+    {
+      "file": "017-the-room-by-the-water.md",
+      "kind": "chapter",
+      "title": "14. The room by the water",
+      "headings": [
+        "14. The room by the water"
+      ],
+      "source": "EPUB/chapter-14.xhtml",
+      "spine_position": 18,
+      "linear": "yes",
+      "source_sha256": "cf764c6f21aa0a196076fcf4bbdfbc47b634bcab82f3f38fda60725488f59c5e"
+    },
+    {
+      "file": "018-a-product-people-could-choose.md",
+      "kind": "chapter",
+      "title": "15. A product people could choose",
+      "headings": [
+        "15. A product people could choose"
+      ],
+      "source": "EPUB/chapter-15.xhtml",
+      "spine_position": 19,
+      "linear": "yes",
+      "source_sha256": "a8c7b8d82e4698ef5b6b2bd9a45e0159ad42e320991d89fb337218fadb074c10"
+    },
+    {
+      "file": "019-working-together.md",
+      "kind": "chapter",
+      "title": "16. Working together",
+      "headings": [
+        "16. Working together"
+      ],
+      "source": "EPUB/chapter-16.xhtml",
+      "spine_position": 20,
+      "linear": "yes",
+      "source_sha256": "20775e22d98bfd13b2668cf41543fc75f7e07541fdec698ba02b9bc76ee95146"
+    },
+    {
+      "file": "020-the-next-landing.md",
+      "kind": "chapter",
+      "title": "17. The next landing",
+      "headings": [
+        "17. The next landing"
+      ],
+      "source": "EPUB/chapter-17.xhtml",
+      "spine_position": 21,
+      "linear": "yes",
+      "source_sha256": "eff62f82a5632b5940cb56d44a6c35e08eeadfb337215d63014f67e1d52f338a"
+    },
+    {
+      "file": "021-movement-iii.md",
+      "kind": "movement",
+      "title": "Movement III",
+      "headings": [
+        "Movement III"
+      ],
+      "source": "EPUB/movement-iii.xhtml",
+      "spine_position": 22,
+      "linear": "yes",
+      "source_sha256": "6f22b9a8ff8ace50c633679c0f360c0bf366b200512b96ac370387bb1e545da3"
+    },
+    {
+      "file": "022-at-first-there-was-no-we.md",
+      "kind": "chapter",
+      "title": "18. At first there was no we",
+      "headings": [
+        "18. At first there was no we"
+      ],
+      "source": "EPUB/chapter-18.xhtml",
+      "spine_position": 23,
+      "linear": "yes",
+      "source_sha256": "88fb78599ca030c086eb775c35e5ff7319423ef40c38a46ab6e631ebcd9ac6a2"
+    },
+    {
+      "file": "023-the-first-service-provided-by-finance-is-regret.md",
+      "kind": "chapter",
+      "title": "19. The first service provided by finance is regret",
+      "headings": [
+        "19. The first service provided by finance is regret"
+      ],
+      "source": "EPUB/chapter-19.xhtml",
+      "spine_position": 24,
+      "linear": "yes",
+      "source_sha256": "7161439456eea2739e3f17b672d657ce6d13f0a4cbe3584147d1d9befe01aff0"
+    },
+    {
+      "file": "024-any-channel-now.md",
+      "kind": "chapter",
+      "title": "20. Any channel. Now.",
+      "headings": [
+        "20. Any channel. Now."
+      ],
+      "source": "EPUB/chapter-20.xhtml",
+      "spine_position": 25,
+      "linear": "yes",
+      "source_sha256": "357824be8b1e15e3ba412c0807554287dbe0a5719f8e95e9d9ac72dae1812b5b"
+    },
+    {
+      "file": "025-six-months.md",
+      "kind": "chapter",
+      "title": "21. Six months",
+      "headings": [
+        "21. Six months"
+      ],
+      "source": "EPUB/chapter-21.xhtml",
+      "spine_position": 26,
+      "linear": "yes",
+      "source_sha256": "8b1164d6ea93ffb4fc98abe7e3de0ae0aba427357034260a1b41b7e157bda8a9"
+    },
+    {
+      "file": "026-the-shared-account.md",
+      "kind": "chapter",
+      "title": "22. The shared account",
+      "headings": [
+        "22. The shared account"
+      ],
+      "source": "EPUB/chapter-22.xhtml",
+      "spine_position": 27,
+      "linear": "yes",
+      "source_sha256": "2452444ffa45950d393e42f62fc8b0788478c8ca7e0d90c4c1e1796fc0c88aa0"
+    },
+    {
+      "file": "027-the-neer-camp.md",
+      "kind": "chapter",
+      "title": "23. The Neer camp",
+      "headings": [
+        "23. The Neer camp"
+      ],
+      "source": "EPUB/chapter-23.xhtml",
+      "spine_position": 28,
+      "linear": "yes",
+      "source_sha256": "e01d562e4434cfdccd7e1353d16507a35851fdd6d9df33200162fb3e0cc1c469"
+    },
+    {
+      "file": "028-financial-wizard.md",
+      "kind": "chapter",
+      "title": "24. Financial wizard",
+      "headings": [
+        "24. Financial wizard"
+      ],
+      "source": "EPUB/chapter-24.xhtml",
+      "spine_position": 29,
+      "linear": "yes",
+      "source_sha256": "af4b8991cc17191179dab4bc27c5238c78a375b6f7951e4427389a36d02e30bd"
+    },
+    {
+      "file": "029-the-people-who-came.md",
+      "kind": "chapter",
+      "title": "25. The people who came",
+      "headings": [
+        "25. The people who came"
+      ],
+      "source": "EPUB/chapter-25.xhtml",
+      "spine_position": 30,
+      "linear": "yes",
+      "source_sha256": "a97e47b01f3748fa09a66026211f4493df1a37cd11f47a581cb9215a98572856"
+    },
+    {
+      "file": "030-the-shape-changed.md",
+      "kind": "chapter",
+      "title": "26. The shape changed",
+      "headings": [
+        "26. The shape changed"
+      ],
+      "source": "EPUB/chapter-26.xhtml",
+      "spine_position": 31,
+      "linear": "yes",
+      "source_sha256": "c615bf687b6b491df87aa6127224cee79397fce73a80a656076f8906c0994725"
+    },
+    {
+      "file": "031-the-option.md",
+      "kind": "chapter",
+      "title": "27. The option",
+      "headings": [
+        "27. The option"
+      ],
+      "source": "EPUB/chapter-27.xhtml",
+      "spine_position": 32,
+      "linear": "yes",
+      "source_sha256": "d81d0c8a7e4a5ed29a26f085fe5138cc6c92078e51a34f0f6ef5932dcff22139"
+    },
+    {
+      "file": "032-the-wall.md",
+      "kind": "chapter",
+      "title": "28. The wall",
+      "headings": [
+        "28. The wall"
+      ],
+      "source": "EPUB/chapter-28.xhtml",
+      "spine_position": 33,
+      "linear": "yes",
+      "source_sha256": "0e53850374a9f632189a95606a2c45766065674db4d1e663d49bd928eb80acf2"
+    },
+    {
+      "file": "033-when-it-comes-back.md",
+      "kind": "chapter",
+      "title": "29. When it comes back",
+      "headings": [
+        "29. When it comes back"
+      ],
+      "source": "EPUB/chapter-29.xhtml",
+      "spine_position": 34,
+      "linear": "yes",
+      "source_sha256": "1018bd9243947ef601fad029a7c2ad2745328a51e56d9dd1fd94bc785cf66a1c"
+    },
+    {
+      "file": "034-movement-iv.md",
+      "kind": "movement",
+      "title": "Movement IV",
+      "headings": [
+        "Movement IV"
+      ],
+      "source": "EPUB/movement-iv.xhtml",
+      "spine_position": 35,
+      "linear": "yes",
+      "source_sha256": "4601f84fe2bf239cef96fdd90d05f639c8e84841d97c544b022f283ed0085679"
+    },
+    {
+      "file": "035-the-other-key.md",
+      "kind": "chapter",
+      "title": "30. The other key",
+      "headings": [
+        "30. The other key"
+      ],
+      "source": "EPUB/chapter-30.xhtml",
+      "spine_position": 36,
+      "linear": "yes",
+      "source_sha256": "6cace8a7c2049daecfc0f68fa931829f4b609f7d7d2feebdeb7be047e3fb29f3"
+    },
+    {
+      "file": "036-the-building-across-the-lane.md",
+      "kind": "chapter",
+      "title": "31. The building across the lane",
+      "headings": [
+        "31. The building across the lane"
+      ],
+      "source": "EPUB/chapter-31.xhtml",
+      "spine_position": 37,
+      "linear": "yes",
+      "source_sha256": "645b8cfdebdb861630ded645cd523868e882f4b8dcaf3db9dc501d0eaa67b240"
+    },
+    {
+      "file": "037-the-white-margin.md",
+      "kind": "chapter",
+      "title": "32. The white margin",
+      "headings": [
+        "32. The white margin"
+      ],
+      "source": "EPUB/chapter-32.xhtml",
+      "spine_position": 38,
+      "linear": "yes",
+      "source_sha256": "bc8c776982aa2f05594804227aad11c971c7f2a71e7d0091837d8b5a3b9626b9"
+    },
+    {
+      "file": "038-mostly-money-at-the-moment.md",
+      "kind": "chapter",
+      "title": "33. Mostly money at the moment",
+      "headings": [
+        "33. Mostly money at the moment"
+      ],
+      "source": "EPUB/chapter-33.xhtml",
+      "spine_position": 39,
+      "linear": "yes",
+      "source_sha256": "fde8b8639d71c19a202eb557984b02f62d5b19fe03895047ddc7090b213d4e79"
+    },
+    {
+      "file": "039-the-winter-hours.md",
+      "kind": "chapter",
+      "title": "34. The winter hours",
+      "headings": [
+        "34. The winter hours"
+      ],
+      "source": "EPUB/chapter-34.xhtml",
+      "spine_position": 40,
+      "linear": "yes",
+      "source_sha256": "ada931a48f98ae1111c86edd86b4a420ba7047966aa13f713cbda3a4d3c328b2"
+    },
+    {
+      "file": "040-at-the-school.md",
+      "kind": "chapter",
+      "title": "35. At the school",
+      "headings": [
+        "35. At the school"
+      ],
+      "source": "EPUB/chapter-35.xhtml",
+      "spine_position": 41,
+      "linear": "yes",
+      "source_sha256": "30fe94e2afc040ee2194c4d30de926d36c173a1e6ddf0d15db07618c08a33bf1"
+    },
+    {
+      "file": "041-the-days-they-chose.md",
+      "kind": "chapter",
+      "title": "36. The days they chose",
+      "headings": [
+        "36. The days they chose"
+      ],
+      "source": "EPUB/chapter-36.xhtml",
+      "spine_position": 42,
+      "linear": "yes",
+      "source_sha256": "74dd942651ee16bd6953c1960cc3288356bbc9e687515f85ef6d4ab27af39f35"
+    },
+    {
+      "file": "042-the-part-i-wrote.md",
+      "kind": "chapter",
+      "title": "37. The part I wrote",
+      "headings": [
+        "37. The part I wrote"
+      ],
+      "source": "EPUB/chapter-37.xhtml",
+      "spine_position": 43,
+      "linear": "yes",
+      "source_sha256": "fdf38fb59c5524fa0bdaf5b775d2283f2e56d679d51d99830f411924442f1536"
+    },
+    {
+      "file": "043-the-yellow-soles.md",
+      "kind": "chapter",
+      "title": "38. The yellow soles",
+      "headings": [
+        "38. The yellow soles"
+      ],
+      "source": "EPUB/chapter-38.xhtml",
+      "spine_position": 44,
+      "linear": "yes",
+      "source_sha256": "a07144c775bc60b795f8c97b3f869b0ec4de2e2823dd77090fc045ff61efc7fb"
+    },
+    {
+      "file": "044-movement-v.md",
+      "kind": "movement",
+      "title": "Movement V",
+      "headings": [
+        "Movement V"
+      ],
+      "source": "EPUB/movement-v.xhtml",
+      "spine_position": 45,
+      "linear": "yes",
+      "source_sha256": "80cea9ee952271212e53dcaff7af3eaa8dd24e84784804122cf4c76b954f56bd"
+    },
+    {
+      "file": "045-room-for-the-bowl.md",
+      "kind": "chapter",
+      "title": "39. Room for the bowl",
+      "headings": [
+        "39. Room for the bowl"
+      ],
+      "source": "EPUB/chapter-39.xhtml",
+      "spine_position": 46,
+      "linear": "yes",
+      "source_sha256": "5a7fbb11680d0b27ba39ff3c56e56a95b3bad9eddd3e684fd825f19ad13c8b8c"
+    },
+    {
+      "file": "046-the-long-way-back.md",
+      "kind": "chapter",
+      "title": "40. The long way back",
+      "headings": [
+        "40. The long way back"
+      ],
+      "source": "EPUB/chapter-40.xhtml",
+      "spine_position": 47,
+      "linear": "yes",
+      "source_sha256": "795516792c54bc59b8e9a88e5e3941026742252728cc91fff4244b6b61922c50"
+    },
+    {
+      "file": "047-ten-minutes.md",
+      "kind": "chapter",
+      "title": "41. Ten minutes",
+      "headings": [
+        "41. Ten minutes"
+      ],
+      "source": "EPUB/chapter-41.xhtml",
+      "spine_position": 48,
+      "linear": "yes",
+      "source_sha256": "08f467b3a3164ad0a7044a2d7452d0650147e2c742f22016983d3cb93293bc3f"
+    },
+    {
+      "file": "048-at-home.md",
+      "kind": "chapter",
+      "title": "42. At home",
+      "headings": [
+        "42. At home"
+      ],
+      "source": "EPUB/chapter-42.xhtml",
+      "spine_position": 49,
+      "linear": "yes",
+      "source_sha256": "5e78713c25c7693079d9c25e1173fbbc5175adc4310db4f0be57c2158f2a80aa"
+    },
+    {
+      "file": "049-the-record.md",
+      "kind": "chapter",
+      "title": "43. The record",
+      "headings": [
+        "43. The record"
+      ],
+      "source": "EPUB/chapter-43.xhtml",
+      "spine_position": 50,
+      "linear": "yes",
+      "source_sha256": "1d3f392212f38cb7143a7c1fe5afdce936f226e10e0f1f461ce52589352b08ff"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "EPUB/nav.xhtml",
+      "reason": "generated table of contents"
+    }
+  ]
+}

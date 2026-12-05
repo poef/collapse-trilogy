@@ -81,7 +81,7 @@ def content_type(roman, href):
         return "front matter"
     if "opening.xhtml" in href or "/before-" in href:
         return "opening" if roman == "I" else "recap"
-    if "/movement-" in href or "aftermath.xhtml" in href:
+    if "/movement-" in href or href in ("EPUB/text/aftermath.xhtml", "EPUB/text/coda.xhtml"):
         return "movement"
     if roman == "III" and href in [f"EPUB/text/ch{i:03}.xhtml" for i in (2, 13, 19)]:
         return "movement"

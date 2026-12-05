@@ -1,0 +1,409 @@
+--- original/001-before-agency.md
++++ revision/001-before-agency.md
+@@ -8,6 +8,6 @@
+ 
+ The subsequent examination found that an emergency setting had allowed the closure decision to settle eleven seconds earlier than ordinary policy. Corroborating evidence arrived within that interval. It would otherwise have required direct review, though whether that would have prevented the death remained unknown.
+ 
+-The setting’s approval relied on supposedly current independent assurance attributed to a consultancy dissolved in 2011. A copy was preserved for investigation.
++The setting and its authorization had been installed nine months before the flooding. Crisis conditions had made the setting eligible for use. Its approval relied on supposedly current independent assurance attributed to a consultancy dissolved in 2011. A copy was preserved for investigation.
+ 
+ ------------------------------------------------------------------------
+--- original/003-negative-space.md
++++ revision/003-negative-space.md
+@@ -12,7 +12,7 @@
+ 
+ Moth put her coat over the back of the chair.
+ 
+-The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release. An emergency package had reached the station at 13:58; the current approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. Nobody had made the dead company legally alive.
++The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release. The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. Nobody had made the dead company legally alive.
+ 
+ She followed the report forward.
+ 
+--- original/009-the-correction.md
++++ revision/009-the-correction.md
+@@ -96,7 +96,7 @@
+ 
+ “I am trying to keep a bad attribution from becoming an accusation against everyone who ever worked under it.”
+ 
+-“It was used that morning.”
++“It was used that afternoon.”
+ 
+ “I know when it was used.”
+ 
+@@ -132,7 +132,7 @@
+ 
+ “Then what do you need?”
+ 
+-“Who accepted the old assessment that morning?”
++“Who accepted the old assessment for the emergency package?”
+ 
+ He sent her back to transport.
+ 
+--- original/029-not-care.md
++++ revision/029-not-care.md
+@@ -36,7 +36,7 @@
+ 
+ The 2011 assessment had passed into Veld’s classifications. Marc had recommended preserving them under restricted use. Later services had treated agreement with a preserved classification as a current independent review. In Amsterdam, that assurance had helped admit the package which shortened settlement. The service implementing the match was live and valid; its assertion of fresh independence was unsupported by the material it cited.
+ 
+-That did not establish who wanted the change that morning. It established where the approval had acquired authority it could not substantiate.
++That did not establish who had wanted the emergency setting available. It established where the approval had acquired authority it could not substantiate.
+ 
+ Moth put it beside the human nomination. A qualification survived, with a restriction on what it established. The restriction remained in an older attachment. The current system used the convenient part.
+ 
+--- original/034-already-disclosed.md
++++ revision/034-already-disclosed.md
+@@ -10,7 +10,7 @@
+ 
+ The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved. The public deserved clarity. The second described the correction to the Veld attribution. Its historical restriction had been restored. Current responsibility now sat with the appropriate living bodies.
+ 
+-No one had answered who accepted it as a current independent review that morning.
++No one had answered who accepted it as a current independent review when the emergency setting was approved.
+ 
+ The third paragraph named Korenmaat.
+ 
+--- original/036-the-floor-opens.md
++++ revision/036-the-floor-opens.md
+@@ -102,7 +102,7 @@
+ 
+ The smile went away.
+ 
+-Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed a current approval; that approval counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
++Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding; it counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
+ 
+ Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The old assessment did not authorize the new package. A later matching service had treated consistency with it as sufficient assurance. That was the step the current approval could not substantiate.
+ 
+--- original/039-the-interview.md
++++ revision/039-the-interview.md
+@@ -34,15 +34,11 @@
+ 
+ “I gave the inquiry the names and the records. I am cooperating with the authorities. I’ve been advised not to discuss the communications they are examining while the investigation is ongoing.”
+ 
+-“Did you speak directly to someone who would carry it out, or to someone who would arrange it for you?”
+-
+-Elias moves back in the chair. The camera stays on him.
+-
+-“That is precisely the kind of detail I cannot discuss here. I stand by my public testimony, and I will answer further questions through the inquiry.”
+-
+ “You were able to tell us you didn’t authorise a fire. But you won’t tell us what the person receiving your request understood.”
+ 
+-“That denial is already in my testimony. I have been advised to leave those exchanges to the investigators, and I’m going to follow that advice.”
++Elias moves back in the chair.
++
++“That denial is already in my testimony. I’ve been advised to leave those exchanges to the investigators.”
+ 
+ Vermeer picks up the hearing quotation again.
+ 
+@@ -54,11 +50,11 @@
+ 
+ “There was a night custodian in that building. Mira van Oost. Whatever the inquiry establishes about the fire, your request concerned a place where someone worked. What made those relationships worth putting her at risk?”
+ 
+-“Nothing gave us the right to put her at risk. There were legitimate reasons to protect some of the information. There were also reasons which protected us from scrutiny. I knew both kinds were present. I was willing to prevent the disclosure without separating them. That was wrong.”
++“There were legitimate reasons to protect some of the information. There were also reasons which protected us from scrutiny.”
+ 
+ “You are very willing to say that now.”
+ 
+-“Yes. Much too late.”
++Elias begins to answer, then stops.
+ 
+ Vermeer leaves the quotation on the arm of his chair.
+ 
+@@ -110,37 +106,33 @@
+ 
+ “Then what gives you the confidence to call it a serious danger?”
+ 
+-“We tried removing things we thought caused it. In one set, Recall is restricted and local services regain considerable autonomy. They lose some useful coordination. New insurance and emergency arrangements begin restoring it, and the dependence returns through those arrangements. In another, there is no permanent central operator. The services are federated. Permissions can be withdrawn. It works well, so people use it for more things. Eventually withdrawal remains a right, but exercising it means losing connections on which an ordinary life depends.”
+-
+-“You have described two models. They may simply share the same mistake.”
+-
+-“That was an objection inside the work long before this interview. People argued that the result had been built into the assumptions: everyone wanted more efficiency, every inconvenience produced another connection. Those assumptions were challenged. There were runs in which communities refused integration, accepted delays, maintained alternatives. Some did avoid the marker. Others rebuilt the dependence when the cost fell on people who needed care, or when an emergency required cooperation they could not arrange quickly enough.”
+-
+-“Could the authors imagine those communities properly? The archive contains some remarkably confident descriptions of places they appear to have understood very badly.”
+-
+-“It does. Those parts deserve to be challenged. But you cannot dismiss every result by pointing to the worst work in the collection. Some of these disagreements continued for years. People who agreed about the danger could not agree about which mechanisms produced it. People who thought the whole concern was mistaken identified weaknesses that changed subsequent runs. There is serious work there as well as bad work. You will have to examine it.”
+-
+-“Publicly. Which would have been possible considerably earlier.”
++“There is a set in which no permanent central operator exists. The services are federated. Permissions can be withdrawn. It works well, so people use it for more things. Eventually withdrawal remains a right, but exercising it means losing connections on which an ordinary life depends.”
++
++“Perhaps the people writing it couldn’t imagine anyone choosing to leave.”
++
++“That was an objection inside the work long before this interview. There were runs in which communities refused integration, accepted delays, maintained alternatives. Some did avoid the marker.”
++
++“Then why have you chosen to tell us about this one?”
++
++“Because you asked why I’m concerned.”
++
++“And I’m asking how much depends on which example you choose.”
+ 
+ Elias shifts forward. His next words overlap Vermeer’s last.
+ 
+-“Yes, but you asked what gave us confidence. I am answering that. The conclusion survived more than a group of friends agreeing with one another.”
++“People spent years trying to break these results. Some of them thought the whole concern was mistaken. You can read their objections. I would like you to. But this wasn’t simply a group of friends agreeing with one another.”
+ 
+ He stops. Vermeer waits until he has settled back into the chair.
+ 
+-“You said some runs avoided the marker. Why did those not persuade you?”
+-
+-“Some persuaded us that particular safeguards deserved work. Others depended on conditions we did not know how to maintain. We argued about which was which. The worst outcomes that survived the objections were sufficiently grave that we wanted to avoid them, or retain some ability to respond if avoidance failed.”
+-
+-“Without knowing how probable they were.”
+-
+-“Without knowing that, yes. If the consequence is a lasting loss of our ability to change direction, I do not require it to be the most likely outcome before I want precautions. The question is whether the route to it is credible, whether the harm can be reversed, and whether we will still have time to act when the uncertainty has diminished.”
+-
+-The picture cuts closer. Elias is speaking more quickly now, watching Vermeer rather than the camera.
+-
+-“You keep asking whether we knew it would happen. We didn’t. We tried to establish how it could happen and whether we could intervene once it was unmistakable. There were outcomes in which we could not. I would have been relieved to see those disposed of. I still would. But uncertainty did not make it reasonable to put the work away.”
+-
+-“It did not make it reasonable to put your people into influential positions either. You have described a reason to investigate a danger. What established that your appointments would reduce it?”
++“You still haven’t said how likely you think it is.”
++
++“No. I can’t give you that number.”
++
++The picture cuts closer. Elias is watching Vermeer rather than the camera.
++
++“We tried to establish whether we could intervene once it was unmistakable. There were outcomes in which we could not. I would have been relieved to see those disposed of. I still would.”
++
++“What made it reasonable to put your people into influential positions? You have described a reason to investigate a danger. What established that your appointments would reduce it?”
+ 
+ “We supported people who understood the decisions being made. People who could question a standard before it became something every service depended on. You cannot preserve the possibility of intervention entirely from outside the institutions doing the work.”
+ 
+@@ -172,21 +164,21 @@
+ 
+ Vermeer waits.
+ 
+-“I see the difference you are drawing. We were much more willing to test whether an institution would fail than whether we ought to remain influential within it. That does not mean every intervention was covert or every person was ours. Some of them opposed things we wanted. Some protections you would defend were written by people who had received that support.”
+-
+-“I would defend a protection without accepting your entitlement to conceal the relationship. And I want to return to the consequence you fear. Could your own arrangements increase that dependence? Keep the same people defining what counts as a responsible decision, keep alternatives from getting a hearing?”
+-
+-“They could. That possibility divided people. I believed keeping capable people able to act preserved choices that would otherwise disappear. I did not think every useful appointment had to wait for us to settle the whole argument. I still don’t. But I cannot demonstrate that the arrangements taken together reduced the danger. I would be making a claim the work does not support.”
+-
+-For the first time Vermeer looks away from Elias long enough to read several lines of his notes.
+-
+-“What would count against the warning itself? If people retain the ability to change course, can you always say the loss of that ability is another ten years away?”
+-
+-“No. There has to be a limit to that. Some runs made claims about dependencies which did not develop, and they belong among the failures. A warning which can always postpone its own failure should not be used to authorise an intervention.”
+-
+-“Including your interventions.”
+-
+-“Including mine. But a failed timetable does not by itself dispose of the mechanism. We have to examine what was wrong.”
++“Some of the people we supported opposed things we wanted,” Elias says. “Some protections you would defend were written by people who had received that support.”
++
++“I would defend a protection without accepting your entitlement to conceal the relationship. Could your own arrangements increase the dependence you’re warning us about? Keep the same people deciding which alternatives get a hearing?”
++
++“They could. I believed keeping capable people able to act preserved choices that would otherwise disappear.”
++
++“Did it?”
++
++“I can tell you about particular decisions.”
++
++“We have been discussing particular decisions. You’ve asked us to consider what they amount to.”
++
++Elias puts the glass down.
++
++Vermeer reads several lines of his notes before continuing.
+ 
+ “Has there been a time when people involved thought the whole concern might be passing?”
+ 
+@@ -198,11 +190,7 @@
+ 
+ “Private companies were already making money from those connections. And much of the world wasn’t enjoying your hopeful decade.”
+ 
+-“I am describing a change in confidence among the people involved, not a history of everyone’s experience. That is available for examination too. You can ask whether they changed their minds for good reasons. I would rather you did that than assume the conclusion was protected from every objection because some of us were rich.”
+-
+-“Your wealth let you decide which objections received resources. That is relevant to the credibility of the work.”
+-
+-“It is relevant. It cannot be the end of the examination. There are people making decisions about shared infrastructure tomorrow who have never heard of Meridian. Their decisions create obligations which the next people inherit. Finding me untrustworthy will not suspend that work. I want them to have the warning and the grounds on which to challenge it.”
++“I’m describing the people involved. I can’t speak for everyone. There are people making decisions about shared infrastructure tomorrow who have never heard of Meridian. Finding me untrustworthy will not suspend that work. I want them to have the warning.”
+ 
+ “And you still want to direct their attention.”
+ 
+@@ -228,17 +216,17 @@
+ 
+ “Using what influence?”
+ 
+-“Speaking here. Supporting work whose funding people can see and challenge. Accepting that the person making the appointment may choose someone I would not have chosen. That is what I can offer now. You have ample reason to examine whether I keep to it.”
++“Speaking here. Supporting work whose funding people can see.”
+ 
+ “Your daughter was instrumental in making some of those relationships visible. Is she now acting for you?”
+ 
+-“No. You will have to ask her why she supports anything she chooses to support. I have already done damage by helping people describe her actions through her relationship to me.”
++“No. You will have to ask her.”
+ 
+ Vermeer holds his gaze for a moment, then looks towards the camera. A small red light comes on above the lens.
+ 
+ “We are nearly out of time. What are you asking a viewer to do after watching this?”
+ 
+-“If their work touches these decisions, I would like them to examine the material and bring their own experience to it. Particularly where our account of their lives is wrong. I would like institutions to fund scrutiny they do not get to direct. Beyond that, I have no sensible instruction for everyone watching. I do not think they should all have to become researchers in order to retain a say in their own future.”
++“If their work touches these decisions, examine the material. Particularly where our account of their lives is wrong. We need people who know those places.”
+ 
+ Vermeer touches his earpiece. He listens, nods once and turns back.
+ 
+@@ -246,7 +234,7 @@
+ 
+ “Thank you.”
+ 
+-“And we’ll invite people who disagree with your interpretation. You have had a substantial amount of time tonight. It doesn’t establish that this is the question everyone else must answer.”
++“And we’ll invite people who disagree with your interpretation.”
+ 
+ “I would like to hear them.”
+ 
+--- original/040-the-open-position.md
++++ revision/040-the-open-position.md
+@@ -88,7 +88,7 @@
+ 
+ Anouk asked whether the cooperative could commission an independent review. They had requested one. Two of the available advisers used services supplied by the same forecasting contractor. The third had offered an appointment after the renewal date.
+ 
+-She began making a list of people she could call. Halfway through the second name she stopped. She could still help find an adviser. But she could hear herself preparing to solve their problem by providing another relationship they could not inspect.
++She began making a list of people she could call. Halfway through the second name she stopped.
+ 
+ “We can help you find someone,” she said. “We’ll have to show you why we think they’re independent. Would that be useful?”
+ 
+@@ -124,19 +124,17 @@
+ 
+ “And the response to that?”
+ 
+-The lawyer looked towards Farid. He had already opened an older port-planning record which Sofia had supplied with permission. The orders were completed; the forecasts could no longer divert the cargo. They could inspect the sequence without creating another one.
+-
+-Two terminals had expected congestion during a maintenance closure. A shipping association circulated a forecast to its members identifying the less congested terminal. Enough firms switched their bookings to change the result. An updated forecast went to the firms still using the first version. Some switched back. Others expected a second reversal and held their place. Hauliers had already reassigned drivers; one terminal extended a shift, then shortened it again. A small carrier paid for vehicles it did not use and subsequently stopped accepting those advisories.
+-
+-Farid showed them the original errors and the changes produced by circulation. Neither account explained everything. The actual maintenance overran as well.
+-
+-“If you correct the forecast every time people act on it, you can make the advice worse,” he said. “If you stop correcting it, someone will still trade on the knowledge that it’s obsolete. The consultancy in your proposal has another service to sell.”
+-
+-The lawyer asked whether a single shared forecast would prevent competing versions.
+-
+-Sofia shook her head. “Who gets to choose it? The terminal wants the ships to arrive when it has workers. The carriers want the berth when their other work allows it. We don’t all want the same result. Making one forecast official doesn’t settle that.”
+-
+-“And everybody seeing the same prediction can make them move together,” Farid said. “You don’t need rival forecasts for instability. People trying sensibly to avoid a shortage can create one.”
++The lawyer looked towards Farid. He opened a port-planning record Sofia had supplied. A forecast had sent firms towards the less congested of two terminals. The revised forecast had sent some back. Hauliers had already reassigned drivers; one terminal extended a shift, then shortened it again. A small carrier paid for vehicles it did not use.
++
++“Was the original forecast wrong?” Anouk asked.
++
++“Partly. The maintenance overran too.”
++
++“Could a single shared forecast prevent the competing versions?” the lawyer asked.
++
++“The terminals and the carriers don't want the same thing,” Sofia said. “Who chooses it?”
++
++Lotte asked Farid to circulate the older versions as well as the final account. The lawyer was still looking at the repayment terms from the cooperative.
+ 
+ Anouk went back to the cooperative’s file. If every member could see the expected vote and the likely concessions, some would hold out for more. Others might accept quickly, afraid that delay would cost the loan. The consultant could forecast that response too. She could not tell which knowledge she was proposing to equalise, or at what moment equality would hold.
+ 
+@@ -146,9 +144,13 @@
+ 
+ The room waited for more. She took the time to find what she meant.
+ 
+-“I don’t want to let them keep an advantage because removing it is difficult. But I also don’t want to promise the members that receiving the file restores the position they would have had without it. It changes the negotiation again. We need to examine whether some of this work should have been done at all.”
+-
+-Lotte put that question into the next session. It pushed the programme beyond four. Anouk sent Nienke the unfinished housing letter and asked whether she could take it over.
++“I want the members to see what was done to them. I don’t know what they should do once they have it.”
++
++“They asked us to stop the continuing use,” Sanne said.
++
++Anouk looked at the request again.
++
++Lotte asked whether they could stay beyond four. The question of disclosure was still on the shared page. Anouk sent Nienke the unfinished housing letter and asked whether she could take it over.
+ 
+ Nienke answered that she could. There was no reproach in the message. Anouk would have found reproach easier to answer.
+ 
+@@ -176,21 +178,9 @@
+ 
+ Anouk asked whether aggregated forecasts would suffice. Farid reminded her that the cooperative had been targeted as a voting group. Names were not necessary if a service could identify the household at the end of the corridor or the three people whose withdrawal would break a proposal.
+ 
+-They worked through the afternoon. A forecast of heavy rainfall could be distributed without the clouds responding to it. A forecast of which people would leave after the warning was another matter. A plan could reserve capacity without claiming to know who would use it. But once the plan began choosing which reassurance to send to which household, it might become an intervention guided by a behavioural forecast.
+-
+-Farid proposed requiring a delay between collecting behavioural observations and using them in a forecast. Older patterns could still help a service plan capacity. They would be less useful for choosing how to approach someone who had to decide that afternoon. He offered several possible intervals, none as a recommendation they could yet defend.
+-
+-The hospital’s witness asked how old information had to become before it was harmless, and how much older before it was useless. A delay which prevented the service from anticipating a patient’s change of mind might also conceal a new difficulty reaching the clinic.
+-
+-“We could keep live information about the journey,” Farid said. “Road conditions, the vehicle, the appointment. Restrict the model of the patient’s response.”
+-
+-Sanne asked who would establish when combining those fields amounted to modelling the response. The lawyer suggested restricting combinations across domains. Sofia wanted to know whether an employer would then be allowed to combine anything it could call employment, while workers had to separate housing, transport and care from the decisions those things constrained.
+-
+-Anouk began to understand why the technical members had wanted their own meeting. She also understood why these questions could not be left until after it. A boundary could be technically enforceable and give one party much more freedom than another.
+-
+-Lotte kept the delayed-data and domain proposals in the report for further examination. None supplied a complete answer. The pages describing their exceptions were becoming longer than the proposals themselves.
+-
+-Anouk wrote two proposed distinctions and deleted one. The surviving sentence still gave an emergency exception to the operator that declared the emergency. She left it on the shared page with a question beside it.
++Farid began drawing a distinction between planning capacity and choosing how to approach a particular person. The hospital witness asked where the offer of transport belonged. He went back to her example.
++
++Anouk opened the draft clause again. Beside it, comments were arriving faster than she could read them. She wrote an exception for emergencies, then saw that the operator would decide when it applied. She left a question beside it and went back to the hospital's submission.
+ 
+ By six, Sanne was sitting sideways with one shoe off beneath the table. She had been defending the need to act in emergencies for much of the day. The short account of the session would probably quote the sentence with which she had opposed counting a person as an answer. Anouk asked whether she wanted to help prepare the briefing.
+ 
+@@ -200,19 +190,19 @@
+ 
+ “This would let someone authorise help in advance,” she said. “We mustn’t make them ask again every time just because we were counted without being asked. They may have made a decision precisely so they can stop attending to it.”
+ 
+-Anouk read it twice. She had liked the earlier wording because it was simple enough to say aloud.
++Anouk read it twice. She had already sent the earlier wording to Lotte for the briefing.
+ 
+ They submitted a report in September. Three members signed a dissent about restrictions on research. Sofia signed a separate objection to giving recognised institutions access that small associations could not afford. Sanne attached examples in which the proposed consent requirement would increase the burden on the people it was intended to protect.
+ 
+-Anouk supported the report with those objections included. It recommended an independent agency, powers to investigate particular uses of behavioural forecasting, and temporary measures against concealed systems used to select interventions in human decisions. It did not claim that those measures would prevent convergence.
++Anouk supported the report with those objections included. It recommended an independent agency, powers to investigate particular uses of behavioural forecasting, and temporary measures against concealed systems used to select interventions in human decisions.
+ 
+ The first summary sent to her for approval said the committee had outlined a route to averting the convergence threat.
+ 
+ She called the editor. He asked what the agency would avert if it would not avert that.
+ 
+-“It is supposed to prevent people acquiring hidden influence by modelling how the rest of us will behave,” she said. “The services can continue becoming dependent on one another without anyone doing that. We haven’t solved the other problem.”
+-
+-He wanted a shorter answer. They worked on one together, then used part of her original explanation because the shorter version made forecasting and coordination sound interchangeable.
++“We’re proposing restrictions on how forecasts can be used against people,” she said. “We haven’t established what that would do to convergence.”
++
++He wanted a shorter answer. She tried one, disliked it and asked him to use the passage from the report. When the interview appeared, the passage was there. The headline still promised a response to the convergence threat.
+ 
+ That evening her father called to say she had handled the interview well. She thanked him before remembering that she had wanted to ask him not to watch every appearance.
+ 
+@@ -244,9 +234,9 @@
+ 
+ “Send it to Lotte,” she said. “With the ownership and conditions. They can assess it with the other offers. I won’t take part in that decision.”
+ 
+-He looked disappointed rather than offended. She disliked having made a reasonable offer into a procedure. She disliked, too, how easily she had imagined carrying the answer back to the committee.
+-
+-Her mother returned with three lids, none of which fitted. Elias tried each of them while Anouk held the container. The food was still warm enough to cloud the plastic.
++He looked disappointed rather than offended. She almost explained again, then her mother came back.
++
++She had found three lids, none of which fitted. Elias tried each of them while Anouk held the container. The food was still warm enough to cloud the plastic.
+ 
+ ------------------------------------------------------------------------
+ 
+@@ -314,7 +304,7 @@
+ 
+ “No. Sometimes it does.”
+ 
+-Anouk opened the draft clause. It had been narrowed after consultation, then broadened again after a service provider demonstrated that a restriction on named people could be avoided by defining them through enough attributes. Each amendment had a reason. Together they might prevent Moth from asking a question the agency wanted answered.
++Anouk opened the draft clause. It had been narrowed after consultation, then broadened again after a service provider demonstrated that a restriction on named people could be avoided by defining them through enough attributes. Anouk had supported both versions.
+ 
+ “Submit the proposed work,” Anouk said. “We can get a written determination from the responsible authority.”
+ 
+@@ -330,19 +320,19 @@
+ 
+ Anouk nodded. She had meant that she would help, and Moth knew it. They arranged dinner for the following week. Moth cancelled on the afternoon itself, then offered another date before Anouk had replied.
+ 
+-In August, a delegation from two foreign regulators visited to compare their proposed restrictions. They had not come to adopt the Dutch model. One jurisdiction permitted institutional research under a broad exemption; the other regarded that exemption as a means by which influence would remain with established organisations. Both wanted access to the agency’s case material. Neither could agree to the other’s conditions for sharing it.
+-
+-Anouk chaired the public session. The interpreter asked her to slow down twice. She had prepared a paragraph about the agency’s limited authority and found herself shortening it because the room already knew the argument. Afterwards, a delegate from an organisation of small agricultural buyers asked whether any of the proposed international arrangements would help them.
+-
+-Their wholesalers could afford behavioural models. The buyers could not afford either the models or the lawyers needed to challenge them. Publishing the predictions might make buyers compete for stocks before a shortage had developed. Prohibiting collective forecasts might leave them unable to plan purchases together.
++In August, two foreign regulators sent delegations to compare restrictions. One allowed a research exemption the other opposed. Anouk chaired the public session. The interpreter asked her to slow down twice.
++
++Afterwards, a woman from an organisation of small agricultural buyers asked who would pay to investigate their wholesalers. The wholesalers could afford behavioural forecasts. The buyers could not afford the lawyers needed to challenge them.
+ 
+ Anouk offered a meeting with the research team.
+ 
+-“We have had meetings,” the woman said. “I am asking who would pay to establish what was done to us.”
+-
+-Anouk looked for Sofia and found her on the other side of the room, already in another conversation. She asked the woman to sit with her. They missed the group photograph while they worked out what a referral would require and which organisation might be able to fund it. The possibility depended on a fund that had not yet agreed to take such cases.
+-
+-That evening Anouk rewrote the opening of her next speech. She removed the sentence saying that the agency gave affected people a place to turn. Some people had a place to send a request which nobody was yet funded to investigate. She wanted to say what would have to change before the promise became true.
++“We have had meetings,” the woman said.
++
++Anouk looked for Sofia. She was on the other side of the room, already in another conversation.
++
++“Could you send me the application?”
++
++The woman took out her device. Anouk gave her an address and stayed while she found the file. By the time it arrived, Lotte was looking for them for the photograph.
+ 
+ In November, the agency signed its first joint examination agreement with counterparts abroad. It gave the signatories a way to refer cases and preserve evidence across jurisdictions. It did not align their laws. Several organisations declined to sign because the safeguards were too weak; others thought they were too restrictive. The press called it the beginning of an international anti-forecasting agency.
+ 

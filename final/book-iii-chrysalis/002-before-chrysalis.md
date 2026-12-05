@@ -8,7 +8,7 @@ The investigation also exposed arrangements that kept selected people qualified 
 
 A public hearing suspended reliance on the disputed assurances and placed supporting records under independent custody. Existing services continued under other valid arrangements or temporary measures for which institutions had to accept responsibility.
 
-Part of a forecasting archive called JANUS was then prepared for public release. Its forecasts had informed efforts to preserve influence over future decisions.
+Part of a forecasting archive called JANUS was then publicly released. Its forecasts had informed efforts to preserve influence over future decisions.
 
 Many projected increasing dependence on shared information and compatible systems, including in scenarios where Recall was restricted or decentralized. The archive called this convergence: separate institutions increasingly required the same background information to act.
 

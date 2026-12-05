@@ -36,7 +36,7 @@ Pieter sent Moth his comparison of the old retention note and the current packag
 
 The 2011 assessment had passed into Veld’s classifications. Marc had recommended preserving them under restricted use. Later services had treated agreement with a preserved classification as a current independent review. In Amsterdam, that assurance had helped admit the package which shortened settlement. The service implementing the match was live and valid; its assertion of fresh independence was unsupported by the material it cited.
 
-That did not establish who wanted the change that morning. It established where the approval had acquired authority it could not substantiate.
+That did not establish who had wanted the emergency setting available. It established where the approval had acquired authority it could not substantiate.
 
 Moth put it beside the human nomination. A qualification survived, with a restriction on what it established. The restriction remained in an older attachment. The current system used the convenient part.
 

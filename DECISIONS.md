@@ -1,5 +1,1264 @@
 # Decisions
 
+### 2026-12-05 — JANUS release in Book III’s recap
+
+**AUTHOR REQUEST / INTEGRATED.** The author clarifies that the JANUS files
+have been released. In “Before Chrysalis,” change “was then prepared for
+public release” to “was then publicly released.” Retain the partial-archive
+scope and the limits on what its forecasts establish. Update the official
+Book III EPUB; preserve the preceding recap and EPUB in
+`final/archive/book-iii-before-janus-recap-2026-12-05/`. No other narrative
+text changes.
+
+### 2026-12-05 — Update Book I's official EPUB with the repairs
+
+**AUTHOR REQUEST / INTEGRATED.** The author asks to update Book I's EPUB as
+well as its repaired Markdown. Rebuild the official `final/EMERGENCE-BOOK-I.epub`
+and the local memoir reading copy from the current 44-chapter sources.
+This supersedes the earlier EPUB-rebuild-pending status of the four repairs.
+
+The EPUB now removes Leila's maternal relationship, includes the household
+scene, clarifies the notebook intention and restores bounded signal-analysis
+consent. Ohrid remains excluded. No chapter prose changes during this build.
+The preceding edition is already preserved in
+`final/archive/book-i-before-october-repairs-2026-12-05/`.
+
+EPUBCheck passes without errors or warnings. Complete text, paragraph structure
+and emphasis match the Markdown; the cover, stylesheet, five movements and
+Afterword are preserved, with no inline chapter list. Books II/III and the
+completed Agency comparison are unchanged. See
+[repair notes](final/book-i-collapse-memoir/OCTOBER-REPAIRS-2026-12-05.md).
+
+### 2026-12-05 — Make Marc's withdrawn statement briefly public
+
+**AUTHOR CLARIFICATION / IMPLEMENTED IN COMPARISON MARKDOWN.** In
+“Already Disclosed,” Marc's second statement is briefly visible on his public
+channel before withdrawal. The author selects this mechanism over a limited
+private audience. Moth's glimpse therefore requires no access to a private draft
+or unpublished thought. The statement's withdrawal does not claim that every
+copy or memory of it disappears.
+
+The next paragraph says Marc could “stand by it” rather than “authorize it,”
+matching the public appearance while preserving his uncertain future response.
+Moth keeps the withdrawal notice and does not build the case on the glimpsed
+line. The chapter is otherwise retained, including the actual benefits, known
+omissions, current-reliance distinction and Anouk's wish to call him.
+The chapter and assembled trial Markdown match; EPUB rebuilding remains deferred.
+See [the review](manuscript/book-ii-comparison-2026-12-04/REVIEW-33-ALREADY-DISCLOSED.md).
+
+### 2026-12-05 — Apply Book I's targeted October recoveries
+
+**AUTHOR-REQUESTED / IMPLEMENTED IN MARKDOWN.** The author asks to add the
+repairs from the October audit. Remove the Leila–Samira mother/daughter
+relationship consistently; recover a bounded household scene, clearer notebook
+wording and the volunteer's permission for limited signal analysis. This
+supersedes the preceding proposal-only and prose-repair-pending statuses.
+
+Leila remains a researcher conducting agreed home trials and is removed from
+the household-channel exchange. Tariq supplies the childhood companion and
+photograph source in the reconstruction: a local drafting choice within the
+existing sibling relationship, without a new parent biography. Preserve the
+red-mug choice and reconstruction boundaries. Recover the first 407 body words
+of “Room for the bowl” as a March 2048 scene; Noor has her own bedroom and Mila
+keeps hers. The station visit and Ohrid holiday remain excluded.
+
+The source chapters, reading order, build and assembled Markdown match: 44
+chapters, five movements, 54,906 narrative words. The prior edition is archived.
+EPUB rebuilding is deferred; the official Book I EPUB still contains the
+preceding text. The new wording is available for literary review. Books II/III
+and the Agency trial are unchanged. See
+[repair notes](final/book-i-collapse-memoir/OCTOBER-REPAIRS-2026-12-05.md).
+
+### 2026-12-04 — Restore the intended Leila relationship; exclude Ohrid
+
+**AUTHOR REAFFIRMATION / BOOK I PROSE REPAIR PENDING.** The author confirms
+that removing Leila's motherhood of Samira was a conscious choice, made because
+it complicated the later books. The October edition preserves that choice.
+The memoir's return to the maternal relationship is a regression, not a new
+family decision. This supersedes the October 28 chapter-review instruction to
+keep Leila as both mother and researcher, and any older maternal assumptions.
+Preserve those records as provenance. Leila remains a researcher; no replacement
+parent biography is established. Repair the introduction, home-use context and
+childhood reconstruction consistently before calling this integrated.
+
+**AUTHOR DECISION / EXCLUDED FROM RECOVERY PLAN.** Do not restore the Ohrid
+holiday, “The room by the water.” The author identifies it as an experiment to
+give Tariq more life on the page, says he does not need it, and says it contradicts
+some of the book's points. The assistant's optional restoration recommendation
+is withdrawn. No replacement scene is requested to fulfil that proposed function.
+The precise thematic objection has not been further specified; do not invent it.
+
+The household setup, notebook clarification and bounded-analysis-consent repair
+remain assistant proposals, not accepted prose. See
+[the October recovery audit](planning/BOOK-I-OCTOBER-RECOVERY-AUDIT-2026-12-04.md).
+This review changes no manuscript or EPUB.
+
+### 2026-12-04 — Keep the bottle Amara’s
+
+**AUTHOR CLARIFICATION / IMPLEMENTED IN COMPARISON MARKDOWN.** The author
+confirms that the bottle in “The Part That Helped” remains Amara’s. The opening
+now describes her bringing her bottle to lunch, rather than returning it to
+Mila. The school table notices the bottle rather than a returned object.
+Mila’s continued use, the ownership prompt and the cleaning/apology remain;
+no gift or transfer of ownership is introduced. The chapter source and complete
+trial Markdown match. The separate Tijn exchange cut remains provisional.
+
+### 2026-12-04 — Ground Anouk's staff note in a submitted conflict notice
+
+**AUTHOR APPROVAL / IMPLEMENTED IN COMPARISON MARKDOWN.** The author approves
+a submitted conflict notice as the source of the staff note in “The Correction
+Around Her.” A public contact route alone does not establish how Anouk's
+employer knows of her contact with Moth or Marc's personal request.
+
+The notice supplies those contacts and her father's connections as grounds
+for additional context. The sender remains unnamed in the prose. This does
+not identify Elias as the source or claim that the submitter is untraceable.
+The mechanism adds a concrete reporting step while preserving the uncertainty
+about his involvement. The chapter and complete trial Markdown contain the
+narrow clarification; no other prose is changed in this chapter pass.
+
+### 2026-12-04 — Retain What Her Father Knew in the Agency trial
+
+**AUTHOR AGREEMENT / RETAINED AS WRITTEN.** The author agrees with retaining
+“What Her Father Knew” intact. Preserve Elias's qualified admissions, his fair
+defence of competence and the unresolved relationship between paternal care
+and participation in the pressure on Anouk. The chapter remains identical to
+the comparison baseline. The full trial continues under review.
+
+### 2026-12-04 — Cut the second generic question suggestion in Ask Badly
+
+**AUTHOR-SUPPLIED FEEDBACK / IMPLEMENTED IN COMPARISON MARKDOWN.** The author
+requests consideration of a specific early-reader cut in Part II, “Standing.”
+Remove “How does the Patch define meaningful consultation?” together with
+the panel offering that shorter version and Samira deleting it. Keep the
+initial suggested draft and the later rewrite of Samira's question about Dries,
+where the sick man and the helpers disappear from the wording.
+
+This revises the assistant's earlier assessment that all the suggested
+questions deserved their space. The cost is one further beat of interface
+persistence; the gain is reaching the consequential rewrite sooner. The
+chapter source, complete trial Markdown and review include this local change.
+The sequential review remains at Chapter 19, “Preservation.” EPUB rebuilding
+follows completion of the chapter pass.
+
+### 2026-12-04 — Keep the two Name One cuts in the Agency trial
+
+**AUTHOR AGREEMENT / RETAINED IN COMPARISON MARKDOWN.** The author agrees to
+retain the two proposed cuts in “Name One.” Remove the opening explanation
+that Samira does not know what observer standing will make her available for,
+and the later “They counted her” / “Yes” exchange at Maud's table.
+
+This accepts the local trade-off of less advance warning and shared reaction
+for the discovery on the slate and the decision's forward movement. Preserve
+the full relay mechanism, the different effects of the two withdrawals,
+Samira's repeated testimony and the limited institutional outcome. The full
+comparison trial remains under review. Continue with “The House Rests.”
+
+### 2026-12-04 — Keep the two Maud's Table cuts in the Agency trial
+
+**AUTHOR DECISION / RETAINED IN COMPARISON MARKDOWN.** The author calls the
+choice a tough one and asks to keep the two proposed cuts in “Maud's Table.”
+After Samira tastes the spread, omit the exchange ending “I am practicing”
+and Maud's delighted response. Also omit the narrated recap of the moderator,
+Dries's dissent and Samira's travelling words before she decides to attend.
+
+This retains the trial's reduction of explicit thematic interpretation while
+accepting the loss of some shared playfulness and interior association.
+The domestic scene, relational limits and relay explanation remain. This is
+acceptance of these local comparison edits; the full trial remains under review.
+Continue the sequential Markdown review with “Until Nine.”
+
+### 2026-12-04 — Make Maud's route request explicit in Ask Badly
+
+**AUTHOR APPROVAL / IMPLEMENTED IN COMPARISON MARKDOWN.** The author approves
+showing Maud requesting directions to the public consultation on her existing
+phone. The author confirms that “ugly” deliberately signals the phone's
+anachronism; preserve the device and its awkward use.
+
+Maud opens the public listing and requests directions, then shows Moth the
+screen. The route and witness-independence advice appear on her phone.
+The later journey check uses the same device. This replaces the unexplained
+appearance on everyone's devices and a public surface, together with the
+implication that changing trains fails to conceal a tracked destination.
+The separate-travel argument and the inconvenience of their chosen train remain.
+
+The chapter and complete trial Markdown contain the clarification. The two
+earlier compression edits remain provisional. EPUB rebuilding follows the
+completed chapter review.
+
+### 2026-12-04 — Ground the Rotterdam relay request in human disclosure
+
+**AUTHOR APPROVAL / IMPLEMENTED IN COMPARISON MARKDOWN.** The author points
+out that the relay's knowledge of the private meeting needs a clearer basis
+to preserve Recall's anonymity protections. The author approves the proposed
+exchange in which Lena opens the basis of the request and finds the earlier
+message asking for the meeting in Dries's support record.
+
+An intermediary entered that request while passing it on. The relay asks
+Lena whether the proposed contact is happening. The chapter makes the source
+of its information visible and leaves the intermediary's intent open.
+The notification arrives on Lena's phone. The paragraph linking the scene
+to the room's fire account and the emergency strip's pulsing are removed.
+
+This clarification appears in “The Protected Man” and the complete comparison
+Markdown. The earlier two compression edits remain available for comparison.
+EPUB rebuilding remains scheduled for completion of the chapter review pass.
+
+
+### 2026-12-04 — Clarify Agency's Rotterdam chronology
+
+**AUTHOR AGREEMENT / IMPLEMENTED IN COMPARISON MARKDOWN.** The author agrees
+that the school episode and Rotterdam visit occur the day after Marc's
+correction. The 17:23 correction therefore precedes the following day's
+15:52 arrival and 16:10 meeting. In “Before the Package,” Moth's account to
+Maud now identifies Marc's correction as occurring “the previous afternoon.”
+This resolves the previously unstated day transition with a three-word marker.
+
+The chapter source and complete comparison Markdown contain the change.
+EPUB rebuilding remains scheduled for completion of the chapter review pass.
+
+
+### 2026-12-04 — Create a separate Agency comparison experiment
+
+**AUTHOR REQUEST / EXPERIMENT.** The author requests another test version to
+compare revisions against the current book and judge which changes improve it.
+The author emphasizes Agency's role as the trilogy's hinge. The investigation
+must show how comprehensive records and intelligence inspecting them can
+freeze the world, and how people can exploit or introduce gaps. Avoiding
+repeated explanation must preserve intelligible failure mechanisms.
+
+The first trial uses the accepted December edition as its frozen baseline and
+tests four assistant-proposed changes in “Aftercare.” The remaining chapters
+await sequential review. Individual edits and the trial's literary effects
+await author judgment. The comparison EPUB, complete text, baseline and exact
+diff are in manuscript/book-ii-comparison-2026-12-04/.
+
+
+### 2026-12-04 — Publish the December reading editions
+
+**AUTHOR ACCEPTANCE / INTEGRATED.** The author approves both transition trials,
+including the deliberate omission of a year from the Book III public thread,
+and requests the latest final EPUBs. Book I adopts the single horn recollection
+as the director turns to Pieter after Sander explains his design. Book III adopts
+the four posts following Elena’s unsent message, before Caio irons his shirt.
+
+For Book II the edition promoted is the December Coda trial as read, built on
+the October 28 continuity and aftermath revision. This supersedes the October
+revision’s draft-only designation. “The Unfinished Run” closes V. Afterward.
+The Coda precedes “Allowed To End,” with all six section dividers at level two.
+The previous three EPUBs and their editing sources are preserved in
+`final/archive/before-december-revisions-2026-12-04/`.
+
+### 2026-11-04 — Implement the agreed HIP peg restoration
+
+**AUTHOR INSTRUCTION / INTEGRATED.** After the pending exchange and its scope
+were restated, the author says: “I still agree, lets add it back in.” This fulfills
+the October 28 next-revision decision; it refines the accepted memoir HIP chapter
+rather than reversing its shorter base. Restore the three-line Pvos/obelix
+exchange during Monday teardown, with the final clothesline, remaining core and
+IRC machine as its physical/social context. Recover the selected passages from
+V7 without inventing further explanation. Keep the Renske material and phone-call
+ending unchanged, and do not restore the entire old teardown.
+
+Implemented in `final/book-i-collapse-memoir/chapters/09-the-first-thing-we-built-was-a-queue.md`:
+164 narrative words added, 54,458 for the book on the existing measure. The gain
+is the pegs' material attachment to a shared temporary place; the cost is a longer
+Monday departure and another reflective pause before the private phone call.
+No concluding gloss is added. The prior canonical chapter, full source folder,
+Markdown and EPUB are preserved in `final/archive/book-i-before-hip-peg-2026-11-04/`.
+The official EPUB is rebuilt with the existing corrected cover. Earlier pending
+records remain provenance and are superseded by this completion. No other chapter,
+Book II/III text or comparison manuscript changes. No commit.
+
+
+### 2026-11-04 — Accept memoir Book I with the two author-selected additions
+
+**NEW AUTHOR DECISION / INTEGRATED.** “I'd like those changes incorporated into
+the canonical version of book 1, then create a new epub, with correct cover image
+and put it in final/ as the new book 1 epub.” In context, “those changes” are the
+57 added words identified against the October 28 memoir EPUB: the expanded
+opening reckoning and the Janus authority question in “Including zero.”
+
+The memoir edition becomes canonical in `final/book-i-collapse-memoir/`, with
+its chapter/frame files as editing authority and `final/EMERGENCE-BOOK-I.epub`
+as the official reading copy. The complete Markdown matches
+`manuscript/COLLAPSE-BOOK-I--.md` exactly at acceptance. This explicitly supersedes
+the October 5 acceptance and the October 28 memoir draft's non-acceptance status;
+those decisions are retained as provenance. It adopts the chronological memoir
+and its compression in place of the October historical braid, losing that version's
+more expansive neighbourhood material. The additions strengthen explicit moral
+self-questioning at the cost of some opening restraint. No extra prose is inferred.
+
+Preserve the former final EPUB and sources in
+`final/archive/book-i-before-memoir-2026-11-04/`; original memoir drafts, trials,
+V7 and the earlier final source folder remain unchanged. The pending HIP peg
+exchange is not implemented. Book II's draft is not accepted or integrated here;
+Books II and III remain unchanged. Correct the selected yellow puffin-mug cover's
+outdated series/book lettering to **Emergence I / Collapse**, preserving the
+original artwork as comparison. No commit. See the dated acceptance record.
+
+
+### 2026-10-28 — Restore the HIP peg exchange in the next Book I revision
+
+**AUTHOR-AGREED NEXT-REVISION NOTE / NOT IMPLEMENTED.** The author misses the
+peg exchange, calls it beautiful, and asks to note its restoration for the next
+revision. Recover the exchange from V7's “Call when nothing happens”:
+
+> `<Pvos>` it worked because people could see it
+>
+> `<obelix>` that is not a protocol property
+>
+> `<Pvos>` it was here
+
+Bring it into the memoir draft's combined HIP chapter with enough dismantling
+context to preserve its attachment to the temporary place and the people doing
+the work. Preserve the later version's Renske material and phone-call ending.
+Exact placement and surrounding prose remain to be drafted; this does not adopt
+the entire old teardown sequence or the reviewer's wider restoration proposals.
+
+This refines the earlier choice of the shorter HIP source: retain that version
+as the base while recovering this particular lost exchange. Its beauty and
+affection for the shared experience justify the return; no added explanation of
+the trilogy's themes is requested. Manuscripts and reading editions unchanged.
+
+### 2026-10-28 — Separate Book II revision for continuity and less conclusive aftermath
+
+**AUTHOR INSTRUCTION / IMPLEMENTED AS DRAFT, NOT ACCEPTED WORDING.** The author
+asks: “Can you create a new revision of book 2 that fixes the continuity issues,
+as well as makes these two chapters a bit less complete?” The preceding exchange
+explicitly identifies “The Interview” (Elias) and “The Open Position” (Anouk),
+not “The Unfinished Run” and “Allowed To End.” Preserve their story work; reduce
+the completeness of the characters' explanations and understanding, not merely
+word count. This is a focused revision rather than a new trilogy architecture.
+
+Created `manuscript/book-ii-revision-2026-10-28/` from the October final edition.
+The recap and five investigation chapters now align with the approved nine-month
+emergency-option/authorization history. The interview's exhaustive rebuttals and
+complete self-diagnosis are reduced; Anouk's policy survey and several resolved
+responses are narrowed. Their actions, institutional outcomes and subsequent
+chapter obligations remain. The other 35 documents are unchanged.
+
+The gain is more unanswered pressure on Elias's credibility and the agency's
+adequacy; the cost is less explicit argumentative coverage and reassurance about
+characters' self-understanding. Exact new wording is assistant draft prose, not
+an author decision. No new activation timestamp or prior-use history is inferred.
+The earlier timing debt is fulfilled for the separate Book I/II drafts; the
+accepted comparison editions and all prior decisions remain as provenance.
+
+40 narrative chapters, 60,921 words plus the 200-word recap; original narrative
+count 62,370 on the same measure. All 533 protected source files unchanged.
+EPUBCheck and all-document text/structure comparisons pass. See the draft's
+`CHANGES.md` and `revision.diff`. No commit or Book III revision.
+
+
+### 2026-10-28 — Assemble the new memoir Book I after the completed review
+
+**AUTHOR INSTRUCTION / DRAFTING AUTHORIZED.** “Lets try and put it together. Go
+ahead and make the new memoir version of book 1,” followed by “continue,”
+authorizes prose implementation of the agreed review. This supersedes the earlier
+review-only restriction; it does not authorize replacing the accepted October
+edition or committing changes.
+
+**IMPLEMENTED DRAFT, NOT AUTHOR ACCEPTANCE OF WORDING:** Created
+`manuscript/book-i-memoir-draft-2026-10-28/` with editable chapter/frame sources,
+assembled Markdown, validated EPUB, source map and comparison protection manifest.
+The 43-chapter layout combines HIP, the financial-wizard pair, investment/first
+working day and the first feedback pair, and adds a brief notification chapter.
+The laboratory encounter remains the Movement III ending, with terms opening IV.
+These are assistant implementation choices within the authorized assembly, not
+retroactive claims that the review had fixed chapter layout.
+
+54,237 narrative words including the five frames and confession, 18% below V7
+on the same measure. Frames II–V retain their previous draft wording. The chosen
+nine-month emergency-option/authorization history is implemented in Book I;
+connected Book II references remain documented future integration work. Leila's
+surname is omitted at the first introduction rather than silently deciding the
+Ochoa/Navarro discrepancy. All 475 protected comparison files remain unchanged.
+EPUBCheck and full EPUB/Markdown reading-order text comparison pass. No commit.
+
+### 2026-10-28 — Complete the Book I chapter review
+
+**AUTHOR AGREEMENT / REVIEW COMPLETE, NOT INTEGRATED.** The author accepts that
+the final timing resolution settles Book I's chapter review. Use the later
+“The record” as the eventual base with selective compression, approximately
+1,800–2,000 words as an estimate, incorporating the agreed nine-month availability
+and authorization of the emergency option. This resolves the broader final-unit
+proposal previously marked pending; it does not approve its existing wording
+unchanged or turn estimated lengths into quotas.
+
+All 47 source chapters have now been considered through their related prose
+units. The chronological V7 baseline, memoir framing and recorded retention,
+compression and selective-source decisions form the agreed revision direction.
+Preserve the short notification, Amsterdam's force, Samira's refusal, Pieter's
+unsettled responsibility and the investigative obligations carried into Book II.
+
+Review completion is not manuscript completion or a fresh full-trilogy validation.
+Exact cuts, transitions, layout, frames II–V and the identified continuity repairs
+remain for the prose/integration pass. No rewriting, manuscript replacement,
+reading-edition rebuild or commit is authorized by this closure. The prior
+pending entries remain the history of decisions made in stages.
+
+### 2026-10-28 — Make the emergency option available nine months before Amsterdam
+
+**AUTHOR AGREEMENT / REVIEW DECISION, NOT INTEGRATED.** The emergency option
+and its relevant authorization, relying on the inherited assurance, are already
+available nine months before the disaster. Crisis conditions permit selection
+of that existing option. This replaces the package arriving nine minutes before
+Tariq's message and the relevant approval being dated that morning. It does not
+introduce newly written code during the crisis. Whether the option has been used
+before remains unresolved; availability establishes neither prior success nor
+first activation at Amsterdam.
+
+This explicitly supersedes the timing in the September 10 approved “The record,”
+retained in V7 and the later accepted edition. Preserve those versions as history.
+The gain is an established capability whose consequences emerge under pressure;
+the loss is the sharp timing clue suggesting a targeted last-minute intervention.
+Neither deliberate influence nor its absence is established by the new timing.
+The eleven-second difference, second signal, Malik's continuing stop authority,
+uncertain survival counterfactual, Pieter's responsibility and dissolved-consultancy
+assurance anomaly remain.
+
+During eventual integration, distinguish ordinary and emergency operation rather
+than implying that the emergency option replaced a six-week-old installation
+that afternoon. Move the relevant authorization back with the option. Book II's
+“Negative Space,” “The Correction,” “Not Care” and “Already Disclosed” must
+separate earlier authorization from crisis-time use; preserve the investigation
+of how inherited assurance acquired authority. Exact activation time and mechanism
+remain open. No Book I or II prose edits now. This agreement settles the timing
+question, not the still-pending full chapter treatment or 1,800–2,000-word estimate.
+
+### 2026-10-28 — Keep a brief death notification, without a developed homecoming
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Following the climax concern below, retain
+approximately 250–400 words of elapsed waiting and notification, using the later
+notification as the core. Preserve Samira asking to go to Tariq before understanding,
+the direct statement that he died and her physical response. A brief decision
+about Jasper telling Mila can carry the family consequence. Exact wording and
+length remain for the prose pass. Omit the developed homecoming; do not transplant
+it wholesale into Book II. This accepts the narrowed proposal and supersedes its
+pending status below, not the preserved historical account of the earlier proposal.
+
+Avoid repeating V7's death announcement in “The record”; redistribute the forensic
+facts into that investigation and preserve the consequential reconstruction refusal
+there. The final investigation is the next review, not approved by this agreement.
+No manuscript edits or new chapter layout are authorized.
+
+### 2026-10-28 — Protect Amsterdam's climax while distinguishing Book I's loss from Book II's grief
+
+**AUTHOR CONCERN / REVIEW CONSTRAINT, NOT APPROVAL OF A NEW SCENE.** The author
+questions the proposed 850–1,000-word aftermath: Amsterdam is where Book I shows
+its character, and subsequent material may soften its impact. Samira's grief
+must be acknowledged here because it is central to Book II, without taking over
+that book's work. The author has not approved “At home” or a replacement length.
+
+**ASSISTANT REVISED PROPOSAL / PENDING:** Withdraw the recommendation for a full
+waiting-and-homecoming unit. Consider approximately 250–400 words of elapsed
+waiting and the death notification, including a brief decision about telling
+Mila, followed by the investigation. Omit the developed homecoming from this
+experiment rather than moving it wholesale into Book II. Review “The record”
+against the same climax-pressure constraint. This is a proposal, not a new author
+decision; no prose edits.
+
+### 2026-10-28 — Use Ten minutes as the station-disaster base
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Use the later
+`final/book-i-collapse/047-ten-minutes.md` (2,057 body words) as the eventual base
+for V7 chapter 46 (1,909 words), with compression available. Adopt the maintenance
+history, March repair and report Tariq showed Samira instead of the discarded
+hearing reference. Retain the named duty authority, Malik, who can suspend
+isolation and understands that Tariq may still be below; the risk to the western
+stairs, practical help, present-tense countdown and unseen door remain.
+
+This explicitly revises September's withholding of whether her claim affected
+the decision. The later scene shows consideration and commitment before movement.
+The final investigation must account for that disclosure while preserving its
+specific pause, eleven-second difference, uncertain rescue counterfactual,
+Pieter's responsibility and assurance mystery. Accept the later Noor call,
+family context and ambulance ending without the red balloon. The 148-word source
+increase is not a protected final length. The separate “At home” aftermath is
+not adopted by this decision and is reviewed next. No manuscript edits yet.
+
+### 2026-10-28 — Remove the opacity hearing; retain the personal episodes
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For chapter 45, remove the 816-word
+hearing and retain the reconstructed-memory/notebook episode and restaurant
+material (237 + 236 words), approximately 400–500 words with a light transition.
+Title and placement remain open. Preserve Samira's chosen but unsettling
+reconstruction, the notebook's unresolved sentences, and the genuine benefits
+of assistance for Pieter and the child. No replacement policy-making memoir.
+
+This resolves the restored V7 conflict in favor of October's decision against
+Samira and Pieter authoring the station rules, explicitly superseding September's
+retention of this hearing. The loss of political agency, refuge advocacy and
+debate is accepted. The next two chapters must retain credible maintenance
+knowledge and the distinction between preserving a claim and stopping an action.
+The reference to a telephone complaint filed before the hearing requires repair;
+the later maintenance-history alternative remains for chapter 46's review.
+No prose edits before all chapters are reviewed.
+
+### 2026-10-28 — Retain Nijmegen's successful evacuation with modest compression
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 44, “The city remembers”
+(1,121 words), with approximately 950–1,050 words as an estimate. Shorten arrival
+setup and the catalogue of coordination while preserving Henk and Inez's scene,
+capacity constraints, the driver's agreement, other passengers' delay and safe
+arrival. Preserve the distributed activity Pieter cannot immediately trace,
+Tariq's route correction, ordinary friction, the successful evacuation and its
+multiple causes, adoption with safeguards, and Inez asking when they can go home.
+
+The benefit must remain experienced rather than asserted by a memoir summary.
+This refines September's revision and retains its emergence addition. It does
+not approve the following opacity hearing or make Nijmegen the origin of the
+station's later rules. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Allow compression of the chosen later Shared account
+
+**AUTHOR CLARIFICATION / REVIEW REFINEMENT.** The later version remains the
+chosen base, but may be compressed if needed. This qualifies the preceding
+“intact” wording and the assistant's interpretation that its full length was
+protected. Preserve the resolved parentage, five-year relationship, developed
+Mila introduction, co-parenting and family experience; do not revert to V7's
+shorter family history. The 1,832 words are a source length, not a required final
+length. No new target is set and no prose edits begin before the review is complete.
+
+### 2026-10-28 — Keep the later Shared account intact; resolve Mila's parentage and introduction
+
+**AUTHOR DECISION / EXPLICIT SUPERSESSION.** Use the later
+`final/book-i-collapse/026-the-shared-account.md` intact as the eventual chapter
+43 replacement in the chronological memoir experiment: 1,832 body words rather
+than V7's 1,117. The author chooses it because it resolves Mila's parentage and
+introduces her early enough to avoid making her seem an afterthought. Preserve
+the five-year relationship, Jasper as Mila's father, co-parenting arrangements,
+the particular happy memory and the aftermath with Mila. No compression requested.
+
+This supersedes September 9's two-year relationship, Mila's parentage in a prior
+off-page relationship, and the restriction to a passing Book I mention before
+her Book II introduction. It also supersedes the assistant's recommendation to
+retain the shorter V7 chapter. The cost is 715 additional words and the loss of
+V7's purposeless retained channel; the gain is established family history and
+the need to separate former intimacy from continuing parental coordination.
+Current Book II's identification of Jasper as her father now agrees with this
+decision; the reported parentage conflict is resolved.
+
+This does not adopt all earlier Mila appearances from the restructured book or
+reverse the decision against importing “Working together.” Noor remains a friend
+and chosen family. Record now; integrate only after all chapters are reviewed.
+No manuscript edits or commit.
+
+### 2026-10-28 — Shorten both parts of Enkhuizen while retaining the teaching extension
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 42's station/ferry and
+museum units in scene, with selective compression from 2,674 narrative words
+toward an estimated 1,900–2,100. Shorten repeated journey procedure, canopy
+iterations and timber assembly while preserving the unfinished conversation,
+Samira's own purpose and contribution, the children's activity and ordinary
+pleasure. Preserve her quiet moment in the sun and the approved coffee/house ending.
+
+Keep Younes learning to pause, resume and request shorter portions of wanted
+inward assistance; his curiosity must survive. This qualifies September's accepted
+length while retaining the deliberately approved museum extension and friendship
+premise. No return to the ferry-only version, new technology audit, explanation
+of pilot sponsorship or foreshadowing of Amsterdam. No manuscript edits before
+the full review is complete.
+
+### 2026-10-28 — Retain the game afternoon with light compression
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 41, “The cheese is not
+neutral” (1,264 words), in scene, with approximately 1,050–1,150 words as an
+estimate. Shorten game setup, play-by-play and menu explanations. Preserve the
+sibling rivalry, Noor/Iris alliance, maintenance-control loophole, cheese accident,
+Iris's victory, Tariq's appeal and the inert block. Keep the quieter departure
+and Noor/Samira aftermath substantially intact, including the friendship repair.
+
+The afternoon supplies ordinary pleasure and shared creation as well as relational
+history for Book II. Do not replace it with memoir summary, add retrospective
+elegy or make the game predict Amsterdam. The later controller references do not
+establish that Iris's blue controller is the same object. No manuscript edits
+before the full review is complete.
+
+### 2026-10-28 — Shorten Samira's public work; retain the notebook friendship
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 40, “What survives
+translation” (1,273 words), in Samira's viewpoint. Shorten the 808-word public-work
+sequence toward approximately 600–650 words, preserving shared practical
+achievement, constraints, dissent and the actual improvement. Retain most of the
+96-word notebook gift and 369-word kitchen encounter. Overall 1,050–1,150 words
+remains an estimate.
+
+Keep the notebook's missing pages and visible damage, Samira's unresolved curiosity
+and the ordinary conversation with Pieter. The later explanation of Noor wanting
+the pages gone while remembering their removal is available for a small clarity
+repair. Preserve September 12's less explicit “ask too many questions.” Do not
+adopt the expanded “Working together” story or its early Mila appearance. No
+manuscript edits before the full review is complete.
+
+### 2026-10-28 — Shorten The red mug while protecting its unrecorded selection
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** The author agrees to the remaining
+chapter 39 treatment after protecting the stairway exchange. Retain Samira's
+viewpoint and V7's morning/clinic story, with selective compression from 1,361
+words toward an estimated 1,000–1,150. Shorten repeated permission/fitting
+exchanges, the message transcript and bag inventory; the final recording
+assurance is available for removal. Preserve the mug acquiring sourced context,
+Leila's mixed role, the old recorder and staged home-use continuity, household
+automation's independence from Recall, the self-authored instruction and Samira's
+action for Noor, including “I still had to come.”
+
+Clarify that Samira can change the ten o'clock release time and chooses to wait,
+as in the later version. Retain the full question / “Selection unrecorded” /
+“Good” exchange. The estimate must accommodate that protection. The later
+“At ten” home passage is not adopted wholesale. The red mug remains the intended
+cover image; no cover work or prose edits are authorized by this review decision.
+
+### 2026-10-28 — Protect the red mug's unrecorded selection; intended cover image
+
+**AUTHOR DIRECTION / REVIEW REFINEMENT.** Retain the stairway exchange in
+“The red mug,” including “Selection unrecorded” and Samira's response. The author
+identifies this as important to the trilogy's themes and intends to use the red
+mug as Book I's cover image. Cover design itself is not commissioned here.
+
+This reaffirms September 10's retention of the exchange and rejects the assistant's
+latest proposed cut; it does not reverse an approved author decision. The assistant
+had treated the beat too narrowly as repeated privacy explanation. The mug can
+acquire useful recorded context while its present selection remains unaccounted
+for. That absence does not prove an unmediated choice or erase the value of memory.
+Preserve the ordinary object without adding a thematic explanation for the cover.
+Other chapter 39 cuts and the proposed length remain under discussion, not approved
+by this clarification. No manuscript or cover changes.
+
+### 2026-10-28 — Shorten the memory programme opening while retaining Samira's design work
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 38, “No confirmation,
+no memory” (1,462 words), with the opening volunteer test compressed to a memoir
+anecdote and light trimming around Samira's arrival. Approximately 1,200–1,300
+words remains an estimate. Preserve the difference between attempted speech and
+a guessed past reason, Samira's chosen experiment and rejection of the guess,
+and the failed confirmation-batching session followed by an imperfect repair.
+
+Keep her continuing work with Pieter visible in scene, alongside Noor and ordinary
+life. The existing transition explains deliberate silent speech; no earlier
+demonstration is required. The later expanded “At ten” is not adopted wholesale.
+This preserves September 10's development repair while shortening preliminaries.
+No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Retain The option substantially intact
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 37, “The option,”
+substantially in V7's 1,356-word form, without substantial compression or memoir
+replacement. Preserve the explicit promise, appointment workaround, incomplete
+account to Ilse, her clarification, the accurate kitchen callback and Renske's
+“Those are my maybes” speech. Prefer this version to the later softened ending.
+The sustained action earns its length through Pieter's deliberate circumvention
+of an explicit refusal, distinct from his public overreach in “Proof.” This
+preserves the September 10 choices; no added aftermath or manuscript edits.
+
+### 2026-10-28 — Shorten workplace expectations and Proof while retaining V7's conflict
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapters 35–36, “Other people's
+Pieter” and “Proof” (2,444 words), as a linked story with memoir compression of
+meeting and hearing mechanics. Approximately 1,500–1,700 words remains an estimate.
+Preserve Iris's independent position and salary-review request, Bilal's benefit
+and concern about declining use, and their different power relationships.
+
+Keep V7's unapproved public offer, Leila's resulting constraint, the later work
+of approval and staffing, and the funding/commercial success. Do not substitute
+the restructured version's prepared, board-approved proposal as a neutral cut.
+Retain the sound's felt movement at the offer without treating it as authority
+for the decision. The proposal's genuine promise must survive alongside the
+breach; the hearing must not exist solely to earn a rebuke. No manuscript edits
+before the full review is complete.
+
+### 2026-10-28 — Shorten Renske's day and the home visit while retaining both viewpoints
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapters 33–34, “Renske's Tuesday”
+and “Arriving in time” (2,159 words), in Renske's viewpoint with selective compression.
+Approximately 650–750 and 850–950 words respectively, totaling 1,500–1,700, remain
+estimates. Shorten municipal procedure, repeated setup and recounting rather than
+replacing her day with Pieter's retrospective explanation.
+
+Preserve her work pressure, Monique's help, the mother's capabilities and preferences,
+Renske's voluntary disclosure and the kitchen encounter recalled in “The option.”
+The device does not supply the market incident. Retain the study exclusion, mother's
+agreement to be present, repaired geography, ordinary conversation after the equipment
+is packed and the invitation to return. This refines the September 10 revisions'
+length while preserving their viewpoint and inference repairs. No manuscript edits
+before the full review is complete.
+
+### 2026-10-28 — Reduce Winter calibrations to two scenes and a memoir anecdote
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For chapter 32 (963 words), retain
+Saskia's episode (223 words) and January's upgrade conflict (190) substantially
+in V7 form. Compress the hotel (257) to a brief memoir anecdote, approximately
+80–120 words, preserving the toothbrush interference and Noor's interrupted sleep.
+Remove the tram episode (293). Approximately 500–600 words overall remains an
+estimate, not a quota.
+
+This explicitly revises September 9's retention of all four episodes for the
+compact memoir experiment. The loss includes professional comedy and ordinary
+coffee with Renske; the gain is less repeated interference testing. The following
+Renske chapter supplies the power-sharing context independently. Do not import
+the later 535-word silent-command demonstration here; assess the existing memory
+programme transition when it is reached. No manuscript edits before the full
+review is complete.
+
+### 2026-10-28 — Use the shorter first feedback experiments
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For “The wrong product” and “Bad music”
+(chapters 30–31, 1,629 words together), use the first two sections of the later
+`final/book-i-collapse/016-something-worth-learning.md` as the eventual base:
+1,327 words. Preserve wanting the sound, uncertain recognition, Jules's contribution,
+Pieter's trust in Leila and the abandoned filename; compress the delivery dispute.
+
+Accept the later punctual room handover. This explicitly qualifies September 9's
+retention of the agent-suppressed warning and twelve-minute displacement of
+Saskia's appointment: that particular cost of Pieter's priorities is removed,
+while his premature classifications and absorption remain. Do not treat it as
+unchanged wording or a certificate of permanent improvement.
+
+The rest of “Something worth learning” is not adopted by this decision. Chapter
+layout remains open. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Retain a shorter cooperative dinner in Renske's viewpoint
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 29, “The room above the
+exchange” (1,498 words), as a scene in Renske's viewpoint with selective compression
+to approximately 1,100–1,250 words. Preserve her invitation, shared pleasure,
+the tentative music observation, her mother's call and Pieter's unanswered message.
+Her perspective remains compatible with the trial's independently narrated scenes;
+do not invent access to her private experience through Recall.
+
+Shorten the chairman's history, repeated investment approaches and expense dispute;
+omit the agent's falsely reassuring summary. Preserve enough of the chairman's
+earlier contribution and the dinner's life to avoid retaining only a demonstration
+of the invention. Do not import the later cake photograph and renewed invitation.
+The observation remains confounded by fatigue and the changing evening, not a
+proof of the device's mechanism. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Use the shorter neural-company sequence with two restorations
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Assess chapters 26–28, “Signals nobody
+can use,” “Terms” and “Tuesday,” as one connected unit (4,169 words). Use the
+later `final/book-i-collapse/013-the-enterprise-i-joined.md` (2,222 words)
+selectively as the eventual base. Approximately 2,300–2,450 words after the
+restorations remains an estimate.
+
+Preserve Saskia and Henk, Pieter's personal reason for seeking feedback, Leila's
+existing work, consent limits and the cost of protecting the assistive programme.
+Retain the specific Sidetone introduction and briefly restore Pieter's discovery
+that his own circulated data clause contradicts his promise about existing data.
+Keep the supervised home visits limited; his useful staffing intervention does
+not settle certification or permanent access.
+
+This supersedes the September 8 chapters' scenic extent for this trial while
+preserving their core choices. Chapter headings, the Movement III/IV split and
+any adjustment to its draft frame remain open; no chapter merger or boundary move
+is approved by treating the prose as a review unit. Reconcile the differing Leila
+surnames at integration rather than silently adopting a rename. No manuscript
+edits before the full review is complete.
+
+### 2026-10-28 — Retain Burgos substantially intact
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain “Half a second later” (chapter 25,
+562 words) substantially intact, including the September 8 approved reflection
+on accumulated human work, the cathedral's ordinary activity and Renske's reply.
+No substantial compression or additional memoir explanation is required.
+
+Canterbury and Burgos remain distinct experiences. Retaining Burgos does not
+complete the deferred connection between older forms of emergence and the later
+future; that remains an open question for the convergence material. Preserve the
+eight-year jump to 2025 without a biographical bridge. No manuscript edits before
+the full review is complete.
+
+### 2026-10-28 — Shorten Sidetone while retaining the second outage in scene
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain V7's structure for chapter 24,
+“Mostly money at the moment” (890 words), with selective memoir compression.
+Approximately 600–700 words remains a working estimate. Keep Pieter's mistaken
+first intervention as brief remembered context, and preserve the second outage's
+pressure: he wants to join the technical work but contributes under Maaike's
+direction by reaching the carrier. Retain the direct-number handover and some
+of Arjen's independent boat business.
+
+Borrow only a brief customer consequence from the later 1,319-word version:
+the interrupted calling-card service affected customers who had already paid.
+Do not restore the full first outage and review. Compress acquisition details
+and repeated routing/testing procedure without making Pieter merely a chastened
+observer or certifying permanent maturity. Preserve Sidetone's investment role,
+which supplies the later introduction to Leila. This refines September 8's
+structure. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Retain the separation without importing an aftermath
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Keep V7's “This is not meaningful”
+(chapter 23, 1,130 words) substantially intact and predominantly in scene.
+Import none of the three aftermath passages from the restructured version.
+The train-timetable ending, continuing attachment within the separation and
+later Burgos exchange are sufficient; no bridge into 2015 is required.
+
+The assistant's proposed 1,400–1,500-word expansion is withdrawn and preserved
+as provenance in the review ledger. Small adjustments to repeated corrective
+dialogue, the latch booklet and moving logistics remain under consideration;
+the agreement does not fix particular line cuts. The approved Spain return-home
+passage remains unaffected. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Retain Spain's return home and the brief Framewerk withdrawal
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For Renske's Spain trip in chapter 22,
+use the later 277-word passage in `final/book-i-collapse/030-the-shape-changed.md`
+as the eventual base instead of V7's 182 words. Preserve her independent choice,
+the cathedral photograph that leads to Burgos, and the affectionate return home.
+The additional 95 words give the continuing relationship room alongside its
+frustration. Do not add an explanation of the photograph's symbolism or make
+Renske's return a lesson Pieter fails to learn.
+
+Retain V7's 91-word Framewerk withdrawal substantially intact, including Lotte's
+and Farid's continuation and Koen's “FORMERLY” badge. Do not import the later
+232-word expansion with office lunch and Thursday invitation. The later version
+remains comparison material. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Substantially compress Vitrine through memoir narration
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain Vitrine's place in Pieter's
+history, but substantially compress the three business passages in chapter 22
+(1,696 words). The suggested 600–800 words remains an untested working range,
+excluding the apartment, summer, Spain and Framewerk withdrawal passages.
+Do not adopt the later 1,229-word version largely intact.
+
+Preserve the useful product, credible commercial opportunity, Pieter's own
+approval and enough of the failure to understand his responsibility. Give more
+relative weight to the years he devotes to the dispute and their personal costs.
+The short lawyer exchange is a candidate for retained dialogue; the full sequence
+of demonstrations, tests, failures and payment milestones is not protected.
+Retain some particular humour and texture without requiring every good incident
+to survive. Renske's independent choices must not become merely consequences
+of the lawsuit.
+
+This explicitly qualifies the September 8 restoration of V1's engineering
+scenes for the memoir experiment: some engineering pleasure and ensemble time
+will be lost in exchange for proportion and momentum. The dispute's direct
+role in the separation carries more weight than thematic similarities to later
+books; no necessary Vitrine technical lineage was identified in Books II/III.
+The earlier assistant recommendation remains in the ledger as provenance.
+No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Retain the shared apartment and summer scene
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain V7's apartment introduction
+(138 words) and summer intimacy scene (268 words) substantially intact in their
+current positions around the Vitrine introduction. Prefer the original quiet
+ending with the balcony handle and neither of them getting up. Do not replace
+the experience with a memoir summary of their happiness. The later version's
+33-word saving is not sufficient reason to substitute its different ending.
+
+The table and latch return during the separation; assess that later use without
+amplifying the symbolism here. Their ordinary pleasure also matters independently
+of the eventual loss. No manuscript edits before the full review is complete.
+
+### 2026-10-28 — Use the shorter Framewerk opening
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For the first 471 words of chapter 22,
+use the existing 341-word opening of `final/book-i-collapse/030-the-shape-changed.md`,
+ending before the apartment introduction. Retain the name-continuity joke,
+bounded investment and customer work, Lotte's practical contribution, the theatre
+secretary's first edit and Marije's useful arrival. This already supplies concise
+memoir narration with a small scene; no extra commentary or further reduction is
+required. This decision does not adopt the rest of that later chapter. No prose
+changes before the full review is complete.
+
+### 2026-10-28 — Use the shorter reputation and departure sequence with two restorations
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Treat “Financial wizard” and “The wizard
+at the table” as a linked review unit (1,759 words). Use the later combined
+`final/book-i-collapse/028-financial-wizard.md` (1,477 words) as the eventual base,
+retaining the brief supplier-screening/watch-list question approved on September
+11 and Sander's “My work or yours?” challenge before Pieter acknowledges whose
+work needs covering.
+
+Preserve Pieter's shift from resisting a distorted reputation to accepting its
+benefits, the genuine usefulness of the new project, the partners' contributions
+and the old company's competent continuation after he leaves. Use memoir for
+repeated explanation and elapsed work; retain Renske's dinner joke, Lotte's test
+and the shared manuals. The suggested 1,500–1,600 words remains an estimate.
+This does not yet authorize chapter merging or prose integration. No manuscript
+edits before the full review is complete.
+
+### 2026-10-28 — Retain Neer using the shorter restructured version
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Keep Neer as an immersive episode and
+use `final/book-i-collapse/027-the-neer-camp.md` (2,612 body words) as the eventual
+base instead of V7's 2,916 words. Preserve the sustained fantasy register, the
+deception joke's explanation and the complete game-ending aftermath. No further
+large reduction or replacement by memoir summary is agreed.
+
+This explicitly revises the September 8 protection against tightening Neer for
+the chronological memoir branch. It accepts the later cuts to repeated description,
+companion explanations and the ownership-versus-occupancy exchange, while
+preserving the specific comic passage the author protected. The new movement
+frame's gentler entrance and reduced surprise are accepted trade-offs; its wording
+remains a draft. No manuscript changes before the full review is complete.
+
+### 2026-10-28 — Retain Any channel. Now. as Movement II's ending
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 18 substantially intact
+(438 body words), including present tense, pauses, the friend on the telephone,
+expectation of retaliation and repeated-footage ending. This renews the September
+8 scene-level choice within the memoir branch. Functioning connections do not
+give Pieter knowledge or practical power over the event. Book II's interview
+explicitly returns to the subsequent demand for institutional information
+integration. Preserve independence from his financial gain: the warrants have
+already been sold. No substantial cut or additional interpretive ending is
+required. Assess the transition through the new frame into Neer separately.
+No manuscript changes before the full review is complete.
+
+### 2026-10-28 — Compress the investment sequence without losing its relationship changes
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Treat chapter 17's investment, waiting
+and changed independence as one unit (1,866 words). Use the restructured chapter
+selectively, removing its now-redundant Cash damage recap and Niels reintroduction,
+while retaining a shorter Renske confrontation and a brief account of the company
+negotiating customer payment terms to reduce dependence on Pieter's loans.
+
+Carry more market and business chronology through memoir. Preserve understandable
+risk, uncertain timing, losses and imperfect exits, Ivo's privacy refusal,
+Sander's request to close the account window, Bram's unease, holiday affection
+and the uneven celebration. Renske's objection concerns their shared future,
+not legal ownership of his money. The sale remains before September 11. The
+proposed 1,500–1,650 words is an estimate, not a quota. No manuscript changes
+until the full review is complete.
+
+### 2026-10-28 — Retain a compressed Cash damage encounter
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Keep a shorter scene for chapter 16
+(799 words), using memoir narration to reduce repeated lists, payment procedure
+and collection work. Preserve the allocation by immediate need, Sander's approved
+discomfort at receiving more than others, and Pieter lending ten thousand while
+retaining sixteen thousand as a safety net. Preserve the distinction between a
+documented loan and a gift. Shorten the Renske coda, keeping the distinct value
+of her own difficult day and refusal rather than another full missed-dinner beat.
+
+The proposed 500–600 words is an estimate. Do not simply substitute the later
+one-paragraph summary embedded in the restructured investment chapter: the
+financial facts alone lose the partnership pressure. Older Pieter may reckon
+with his protected position. No manuscript edits before the full review ends.
+
+### 2026-10-28 — Retain The Saturday blast as a brief scene
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain chapter 15 substantially intact
+(340 body words). Preserve the telephone exchange with Jeroen's mother, the
+homecoming messages and the other names continuing on the channel. Pieter's
+limited practical help distinguishes this episode from the later 9/11 experience
+of watching and guessing through functioning connections. No substantial saving
+or added interpretation is required. Standalone heading/layout remains open.
+No manuscript changes before the full review is complete.
+
+### 2026-10-28 — Compress the office move; retain a shorter Y2K scene
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Assess chapter 14 as two units. Carry
+most of the office move (789 words) through memoir narration, retaining Ivo,
+the separate hosting business, selected physical/social details and the evening
+with Renske at the reclaimed living-room table. Substantially condense the client
+meeting and repeated descriptions of the workplace. Suggested 350–450 words
+remains an estimate.
+
+Retain Y2K (705 words) as a shorter shared experience, compressing preparations
+and repeated international reports/faults. Preserve anticipation, successful
+collective preparation, celebration and Renske's separate plans. Suggested
+450–550 words remains an estimate. Older Pieter may explain why successful
+prevention mattered to him; avoid repeating that explanation in several forms.
+No manuscript changes before the full review is complete.
+
+### 2026-10-28 — Retain the branch dispute; allow the memoir to draw lessons
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain the branch argument, Renske's
+interrupted afternoon and the two subsequent visits principally in scene.
+Compress repeated job descriptions and technical procedure in this 1,288-word
+unit; the proposed 1,000–1,150 words remains an estimate. Preserve the legitimacy
+of Pieter's technical concerns alongside the problems in how he treats others.
+
+**AUTHOR QUALIFICATION / NARRATOR GUIDANCE.** The memoir promises a reckoning;
+a neat lesson is not inherently a fault. This supersedes the assistant's blanket
+instruction in the review to avoid adding older Pieter's moral at the end.
+Explicit understanding, judgment and earned lessons are available to this voice;
+do not require every reflection to remain tentative or unresolved. The remaining
+craft concern is unearned closure, not reflection itself: Pieter's understanding
+need not settle other people's views or erase consequences. This refines the
+application of the anti-essay/residue guidance to memoir, rather than abandoning
+it. No new reflective passage or manuscript edit is made during the review.
+
+### 2026-10-28 — Compress company formation with selective memoir narration
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Treat “At first there was no we” and
+the opening of “The apple is divisible” through Niels joining as the company
+formation unit (1,932 words). Reduce repeated procedure and explanation through
+memoir narration, retaining the customer/Bram encounter, Sander's conditions,
+the other owners' independent choices and the shared first success/payment.
+Preserve the provenance of Pieter's personal architecture reserve, distinct from
+company money, and the brief continuation with Renske after HIP. The suggested
+1,400–1,600 words remains an estimate, not a quota. Do not turn the other owners
+into a list of useful recruits. No prose changes until the full review is complete.
+
+### 2026-10-28 — Use the existing restructured HIP chapter as the memoir branch's base
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** For the HIP/Renske unit in V7 chapters
+9–11, use `final/book-i-collapse/004-call-when-nothing-happens.md` as the eventual
+base: 4,898 body words against 6,701. The author also agrees with the reservations:
+consider a light trim of the schematic political debate, and assess the detailed
+outage through its changed relational role before cutting it. Pieter leaving the
+repair to someone else so he can join Renske gives that work additional pressure.
+Keep the unit predominantly scenic; no extra memoir bridges or numerical target
+are required merely to fit the new format.
+
+This accepts selective later prose for the chronological experiment, not the
+restructured edition's ordering. It supersedes the assistant's initial proposal
+to devise a fresh 4,300–4,800-word compression and specifically protect the Danish
+participant's accommodation episode. The accepted loss is some communal departure
+and that episode; the gain is a shorter camp sequence with more mutual attraction
+and independent life for Renske. Check surrounding chronological references during
+eventual integration. All chapters must still be reviewed before rewriting; no
+manuscript changes now.
+
+### 2026-10-28 — Keep the Underworld return; compress Janus without explaining its evolution
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain the brief Eva/Northstar return
+substantially intact in its chronological position. Retain the Janus origin,
+adopted identity, privacy conflict and archive exchange while compressing repeated
+examples of its spread. The proposed 800–1,000 words remains an estimate.
+
+**AUTHOR CLARIFICATION:** The author suspects earlier JASON/JANUS names became
+mixed, but prefers the current version. A wholly decentralized Janus could become
+more organized, acquire chapters and forecasting, and develop into a complete
+system. This is an accepted possible development, not a specified institutional
+history. The author explicitly says it does not need explanation.
+
+This qualifies the older provisional JASON-human-network/JANUS-computational-system
+division in `CANON.md` and supersedes the assistant's proposed need to resolve
+the missing historical bridge. Gain: continuity can remain emergent and partly
+unrecoverable. Loss: a clean two-name distinction and an explicit origin account.
+Do not rename the early collective merely to enforce that older scheme; do not
+infer a global rename of Meridian or a new proven lineage. Pieter's invention of
+a name does not by itself establish authorship of the later system. The earlier
+decision protecting JANUS's late shock and withholding forecasting exposition
+stands. No manuscript changes and no new explanatory scene commissioned.
+
+### 2026-10-28 — Compress StudentNet mainly through memoir narration
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Treat “Two rectangles and a line” and
+the command-review opening of “Including zero” as one StudentNet unit. Condense
+most foundation, charter and early operational procedure into memoir narration;
+retain the command-review encounter and reduce the printer episode to a brief
+anecdote preserving the student's concern and Marit's reassurance. Keep the
+university's operating role, StudentNet's representation/support role, and the
+other people's contributions to its foundation. The suggested 700–1,000 words
+is an estimate, not a quota. The following Underworld return and Janus history
+require separate review. No prose changes before the full review is complete.
+
+### 2026-10-28 — Retain Koen's withdrawal; shorten the preceding hacking success
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Keep the hacking/withdrawal episode as
+one unit, preserving the confrontation, the list passing to Marit, the deletion
+of useful access and Koen's continuing friendship. Shorten the preceding technical
+success chiefly through reduced procedure and repeated waits, but retain enough
+of the shared achievement to make its surrender felt. Do not turn unauthorized
+access into a harmless or authorized repair story. The suggested 1,150–1,300
+words is an estimate, not a quota. No added retrospective lesson and no prose
+revision before the review is complete.
+
+### 2026-10-28 — Retain Canterbury as a brief remembered scene
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain “The information stopped”
+substantially intact at its existing short scale. Preserve the family context,
+sensory experience, interruption and unresolved agreement with Pieter's father.
+Do not add a paragraph explaining its significance. Its chapter heading or
+presentation as an unheaded interlude remains open. Track the explicit reference
+in the later Burgos scene without moving the memory out of chronology or making
+it the designated origin of Recall. No target reduction and no prose changes.
+
+### 2026-10-28 — Retain Underworld's encounter; compress the maze mechanics later
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain the Underworld encounter as a
+shorter scene, substantially compressing the maze mechanics and walkthrough.
+Protect shared exploration, Eva's invested effort and unresolved objection,
+their laughter, Pieter's wizard identity and the benefits of mediated conversation.
+Do not add an older narrator's concluding lesson. The suggested 1,000–1,150 words
+is a working estimate, not a quota. The gain and the loss of puzzle texture are
+recorded in the review ledger. Continue the full review before any rewriting.
+
+### 2026-10-28 — Provisionally retain and compress the Crosslink/student-group unit
+
+**PROVISIONAL AUTHOR AGREEMENT.** The author considers the proposed treatment
+“probably right”: assess the Crosslink arrival and “One important ingredient”
+together, retaining the roof encounter and social life while using memoir
+narration to condense technical setup, the fault investigation and overlapping
+introductions. The direction is provisional; the suggested 1,900–2,200 words is
+not a binding target and individual cuts are not settled. Preserve the loss/gain
+assessment in the chapter-review ledger. Continue reviewing before rewriting.
+
+### 2026-10-28 — Retain the Berlin unit; continue by related prose units
+
+**AUTHOR AGREEMENT / REVIEW DECISION.** Retain the Berlin crossing and the Anke
+call as scenes. Leave the compact call substantially intact; consider only the
+previously discussed light trim of repeated crowd movement in the later revision
+pass. No memoir replacement of the Berlin unit is planned.
+
+The author asks to continue by finding units of prose that belong together,
+including across current chapter boundaries. This generalizes the earlier Berlin
+clarification; it does not authorize merging chapters or rewriting before the
+full review is complete. The ledger's next assistant proposal groups the Crosslink
+arrival with “One important ingredient.” That proposed grouping and treatment
+have not yet been approved. No manuscript or reading-edition changes.
+
+### 2026-10-28 — Clarify review units: Berlin and Anke together; Crosslink separately
+
+**AUTHOR CLARIFICATION.** The instruction to assess the opening together refers
+to Berlin and its aftermath, not all material presently in chapter 2. Evaluate
+the crossing (1,826 words) and Anke call (594) as one 2,420-word unit. Give the
+1,167-word Crosslink episode a separate treatment decision. Current chapter
+boundaries may reflect earlier compression and must not determine review units.
+
+This refines the preceding review instruction and corrects the assistant's
+overbroad grouping. No scene merger, separation, cut or rewrite is authorized.
+The author recalls Crosslink's former standalone status; that history has not
+been independently verified in this pass. The review ledger records the clarified
+units and keeps assistant proposals separate from agreed decisions.
+
+### 2026-10-28 — Review all chapters before rewriting; assess the opening pair together
+
+**AUTHOR DECISION / REVIEW MODE.** Complete the chapter-by-chapter review before
+starting any rewriting, and record decisions as they are made. The author agrees
+with retaining Berlin substantially as a scene, with possible light trimming of
+repeated crowd movement deferred to the later revision pass. The earlier
+100–200-word saving is an assistant estimate, not a required reduction.
+
+Assess “There was no back” and “Almost there is not there” together because they
+belong to one another. This establishes a review unit, not an approved chapter
+merge. The detailed treatment of the Anke call and Crosslink section remains
+under discussion. See `planning/BOOK-I-MEMOIR-CHAPTER-REVIEW-2026-10-28.md` for the
+ledger, including visibly separate assistant proposals. No chapter text, memoir
+frame or reading edition changes in this pass. No commit.
+
+### 2026-10-28 — Adopt the combined first memoir introduction within the trial
+
+**AUTHOR-APPROVED REFINEMENT / IMPLEMENTED IN THE SEPARATE TRIAL.** Combine the
+author's reflective reckoning with a concrete Recall experience. The woman offers
+to record the walk for Pieter and sends it to him; remove the incidental shopping
+to avoid implying general access to other people's private experience. Pieter
+still thinks of “history books” as paper books and acknowledges his own habit.
+End with: “Berlin, November 1989. I remember how much we expected of the morning.”
+
+This replaces the first assistant introduction in
+`manuscript/book-i-memoir-trial-2026-10-28/01-movement-i.md`, not the original
+two-line confession. It gives the narration a more personal purpose and makes
+sharing deliberate, while losing the earlier service-demonstration episode and
+its explicit mention of ongoing requests. The world remains in flux; the three
+endings remain unnamed. This refines the framing decision, not the book structure.
+
+The prior introduction, standalone collection, full Markdown, EPUB and manifest
+are preserved under the trial's
+`archive/before-first-intro-author-revision-2026-10-28/`. The reading copies are
+rebuilt. The first introduction is now 268 words including its dateline; all five
+total 1,161. Movements II–V and all 47 source chapters remain unchanged. This is
+approval of the first introduction for the experiment, not acceptance of the
+complete edition or permission for cuts. No commit.
+
+### 2026-10-28 — Restore the pre-restructure baseline; test memoir framing before cuts
+
+**NEW AUTHOR DECISION / DRAFTING DIRECTION.** Begin the new Book I experiment
+with the last intact version before restructuring. Add memoir introductions for
+each movement, then assess what can be omitted or summarized. Use Book III
+Pieter looking back while the world-ending/changing events continue; he cannot
+foresee their outcome and does not speak from a settled successor world.
+
+The identified baseline is `manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md`, identical
+to its September 12 state at `f9885e0`, with 47 chapters and five movements.
+This reverses the October 5 future opening and historical braid for the new
+working experiment. It gains chronological accumulation and a prospective way
+to establish the genre early; it gives up that opening's immediate dramatic
+future scene and does not yet carry over the later neighbourhood rewrites.
+The October 5 accepted edition and October 9 trials remain comparison sources.
+
+**AUTHOR CONSTRAINT:** Judge eventual cuts against the whole trilogy, including
+material whose value becomes apparent only in Books II and III. Neer remains an
+unresolved choice. A more compact book is the aim; no earlier assistant cut list
+is approval to remove chapters. The latest instruction supersedes the assistant's
+selective-rebuild/cut-first proposal: restore, frame, read, then compress.
+
+**ASSISTANT DRAFT / NOT ACCEPTED PROSE:** The separate experiment is in
+`manuscript/book-i-memoir-trial-2026-10-28/`. Five introductions dated Amsterdam,
+2058 add 1,210 words including datelines. The first follows the original
+confession before Berlin, experimentally superseding the prior immediate
+confession-to-Berlin transition. All 47 source chapters are unchanged. Only the
+book title is updated to *Collapse*. The new everyday details are inventions for
+the experiment, not automatically canon; no later-book revelation is explained.
+
+**UNRESOLVED CONFLICT:** Restoring V7 also restores “The right to opacity,” with
+Samira's hearing and the station emergency exception before the disaster. This
+conflicts with the later accepted removal of that policy construction. Retain it
+in the intact baseline and judge it explicitly; do not infer that restoration
+repeals the August 24 or October 5 story decisions. No late chapter rewrite or
+trilogy continuity reconciliation is performed here.
+
+Next: author reading of the frames in place, followed by a trilogy-aware
+compression assessment that preserves specific lived residue. The accepted
+edition, frozen comparisons and Books II/III are untouched. No commit.
+
+### 2026-10-09 — Compare the storm trial without its two later interstitials
+
+**AUTHOR-AUTHORIZED EXPERIMENT / NOT ACCEPTED.** Following the supplied reader
+comparison and discussion, the author requests testing removal of the passenger
+association notice and Belgian family messages. Retain the storm communications.
+This is an experimental narrowing of the earlier three-fragment drafting
+hypothesis, not approval to integrate the storm revision or delete its originals.
+
+The separate edition in `final/book-i-storm-one-interstitial-2026-10-09/` omits
+exactly those two fragments. All surviving prose is unchanged. The earlier trial
+remains intact. The gain is more continuous character attention; the loss is the
+direct depiction of lasting storm consequences in foreign communities, including
+the inherited landing access. No material is transplanted to compensate.
+
+**ASSISTANT ASSESSMENT:** Prefer the one-fragment version, especially the direct
+concert invitation-to-performance transition and the less repetitive opening of
+Movement V. This preference awaits author judgment. European emergency scale
+remains visible, but its foreign aftermath receives less attention. See the
+new folder's `COMPARISON.md` for qualifications and exact checks.
+
+45 chapters, five movements, one interstitial, 91,675 narrative words including
+headings: 283 fewer than the three-fragment trial. “The part I wrote,” Centraal
+and all other surviving chapters are unchanged. The accepted October 5 edition
+remains authority. No integration or commit.
+
+### 2026-10-09 — Authorize a separate Book I storm draft and compare its aftermath
+
+**AUTHOR-ACCEPTED DRAFTING HYPOTHESIS / PROSE NOT ACCEPTED.** Develop the first
+storm scenario through the neighbourhood: successful evacuation, the accommodation
+not reopening, and Renske's longer emotional undertaking. Preserve Farah's
+authority and residents' choices. Give Nadia a credible alternative future and
+independent unresolved concerns before drafting. Preserve “The part I wrote” and
+do not revise the station sequence or connect the storm to Centraal's causality.
+
+Draft the school sequence, June recovery and three short documentary interstitials.
+The first consists of storm-time communications placed after the local dramatic
+outcome. Other records pursue their own purposes. Test February for independent
+value; the author explicitly permits compression or relocation if it only resolves
+the housing thread. Evaluate IV and the beginning of V against the accepted text.
+
+This authorizes a comparison, not integration. It partially reopens the aftermath
+compression accepted October 5, with a possible gain in forward pressure and a
+cost in length before the ending. The August 24 decision against assembling the
+station's moral mechanism in advance stands. No return of “The Thursday room”
+or late emergency-policy authorship is authorized.
+
+**ASSISTANT IMPLEMENTATION / READING JUDGMENT PENDING:** Separate drafts and full
+reading editions are in `final/book-i-storm-trial-2026-10-09/`. Only the comparison's
+“The winter hours” and “At the school” replace existing prose. The full 1,036-word
+February test is retained; the main edition uses a 443-word version. Nadia's new
+biography and the housing details are assistant inventions for this experiment,
+not promoted canon. See its `NADIA.md`, `README.md` and `REVIEW.md`.
+
+The comparison adds 5,056 words including narrative headings, for 91,958 plus a
+nine-word trial label. It has 45 chapters, five movements and three interstitials.
+Protected manuscripts, accepted chapter files and official EPUBs remain unchanged.
+EPUBCheck has no errors or warnings. No integration or commit.
+
 ### 2026-10-05 — Adopt the complete 43-chapter Book I neighbourhood version
 
 **AUTHOR-APPROVED / INTEGRATED.** The author reports that both critics agree the

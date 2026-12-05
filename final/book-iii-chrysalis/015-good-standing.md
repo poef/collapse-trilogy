@@ -659,3 +659,23 @@ Elena typed:
 They already had one.
 
 She did not send it.
+
+------------------------------------------------------------------------
+
+\[public thread excerpt\]
+
+If you came off the six o’clock ferry with a blue bag full of lemons, I have your work boots. I go back across at eight.
+
+–
+
+does anybody have the alto part on its own. i can sing it standing next to Marja but Marja is going to her daughter’s for a month
+
+–
+
+We tried the wedding procession in my aunt’s kitchen. My father took such little steps coming up the aisle that the fridge started beeping behind him. You can hear it all through the music. He wants that version for Saturday.
+
+–
+
+North baths have my glasses. Whoever’s on in the morning, please put them in the drawer this time. I know where the drawer is.
+
+------------------------------------------------------------------------

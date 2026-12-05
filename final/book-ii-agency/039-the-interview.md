@@ -34,15 +34,11 @@ Elias waits until Vermeer looks up from the quotation.
 
 “I gave the inquiry the names and the records. I am cooperating with the authorities. I’ve been advised not to discuss the communications they are examining while the investigation is ongoing.”
 
-“Did you speak directly to someone who would carry it out, or to someone who would arrange it for you?”
-
-Elias moves back in the chair. The camera stays on him.
-
-“That is precisely the kind of detail I cannot discuss here. I stand by my public testimony, and I will answer further questions through the inquiry.”
-
 “You were able to tell us you didn’t authorise a fire. But you won’t tell us what the person receiving your request understood.”
 
-“That denial is already in my testimony. I have been advised to leave those exchanges to the investigators, and I’m going to follow that advice.”
+Elias moves back in the chair.
+
+“That denial is already in my testimony. I’ve been advised to leave those exchanges to the investigators.”
 
 Vermeer picks up the hearing quotation again.
 
@@ -54,11 +50,11 @@ Vermeer leans forward.
 
 “There was a night custodian in that building. Mira van Oost. Whatever the inquiry establishes about the fire, your request concerned a place where someone worked. What made those relationships worth putting her at risk?”
 
-“Nothing gave us the right to put her at risk. There were legitimate reasons to protect some of the information. There were also reasons which protected us from scrutiny. I knew both kinds were present. I was willing to prevent the disclosure without separating them. That was wrong.”
+“There were legitimate reasons to protect some of the information. There were also reasons which protected us from scrutiny.”
 
 “You are very willing to say that now.”
 
-“Yes. Much too late.”
+Elias begins to answer, then stops.
 
 Vermeer leaves the quotation on the arm of his chair.
 
@@ -110,37 +106,33 @@ Vermeer raises his hand, then lowers it as Elias continues.
 
 “Then what gives you the confidence to call it a serious danger?”
 
-“We tried removing things we thought caused it. In one set, Recall is restricted and local services regain considerable autonomy. They lose some useful coordination. New insurance and emergency arrangements begin restoring it, and the dependence returns through those arrangements. In another, there is no permanent central operator. The services are federated. Permissions can be withdrawn. It works well, so people use it for more things. Eventually withdrawal remains a right, but exercising it means losing connections on which an ordinary life depends.”
+“There is a set in which no permanent central operator exists. The services are federated. Permissions can be withdrawn. It works well, so people use it for more things. Eventually withdrawal remains a right, but exercising it means losing connections on which an ordinary life depends.”
 
-“You have described two models. They may simply share the same mistake.”
+“Perhaps the people writing it couldn’t imagine anyone choosing to leave.”
 
-“That was an objection inside the work long before this interview. People argued that the result had been built into the assumptions: everyone wanted more efficiency, every inconvenience produced another connection. Those assumptions were challenged. There were runs in which communities refused integration, accepted delays, maintained alternatives. Some did avoid the marker. Others rebuilt the dependence when the cost fell on people who needed care, or when an emergency required cooperation they could not arrange quickly enough.”
+“That was an objection inside the work long before this interview. There were runs in which communities refused integration, accepted delays, maintained alternatives. Some did avoid the marker.”
 
-“Could the authors imagine those communities properly? The archive contains some remarkably confident descriptions of places they appear to have understood very badly.”
+“Then why have you chosen to tell us about this one?”
 
-“It does. Those parts deserve to be challenged. But you cannot dismiss every result by pointing to the worst work in the collection. Some of these disagreements continued for years. People who agreed about the danger could not agree about which mechanisms produced it. People who thought the whole concern was mistaken identified weaknesses that changed subsequent runs. There is serious work there as well as bad work. You will have to examine it.”
+“Because you asked why I’m concerned.”
 
-“Publicly. Which would have been possible considerably earlier.”
+“And I’m asking how much depends on which example you choose.”
 
 Elias shifts forward. His next words overlap Vermeer’s last.
 
-“Yes, but you asked what gave us confidence. I am answering that. The conclusion survived more than a group of friends agreeing with one another.”
+“People spent years trying to break these results. Some of them thought the whole concern was mistaken. You can read their objections. I would like you to. But this wasn’t simply a group of friends agreeing with one another.”
 
 He stops. Vermeer waits until he has settled back into the chair.
 
-“You said some runs avoided the marker. Why did those not persuade you?”
+“You still haven’t said how likely you think it is.”
 
-“Some persuaded us that particular safeguards deserved work. Others depended on conditions we did not know how to maintain. We argued about which was which. The worst outcomes that survived the objections were sufficiently grave that we wanted to avoid them, or retain some ability to respond if avoidance failed.”
+“No. I can’t give you that number.”
 
-“Without knowing how probable they were.”
+The picture cuts closer. Elias is watching Vermeer rather than the camera.
 
-“Without knowing that, yes. If the consequence is a lasting loss of our ability to change direction, I do not require it to be the most likely outcome before I want precautions. The question is whether the route to it is credible, whether the harm can be reversed, and whether we will still have time to act when the uncertainty has diminished.”
+“We tried to establish whether we could intervene once it was unmistakable. There were outcomes in which we could not. I would have been relieved to see those disposed of. I still would.”
 
-The picture cuts closer. Elias is speaking more quickly now, watching Vermeer rather than the camera.
-
-“You keep asking whether we knew it would happen. We didn’t. We tried to establish how it could happen and whether we could intervene once it was unmistakable. There were outcomes in which we could not. I would have been relieved to see those disposed of. I still would. But uncertainty did not make it reasonable to put the work away.”
-
-“It did not make it reasonable to put your people into influential positions either. You have described a reason to investigate a danger. What established that your appointments would reduce it?”
+“What made it reasonable to put your people into influential positions? You have described a reason to investigate a danger. What established that your appointments would reduce it?”
 
 “We supported people who understood the decisions being made. People who could question a standard before it became something every service depended on. You cannot preserve the possibility of intervention entirely from outside the institutions doing the work.”
 
@@ -172,21 +164,21 @@ Elias picks up the glass but does not drink.
 
 Vermeer waits.
 
-“I see the difference you are drawing. We were much more willing to test whether an institution would fail than whether we ought to remain influential within it. That does not mean every intervention was covert or every person was ours. Some of them opposed things we wanted. Some protections you would defend were written by people who had received that support.”
+“Some of the people we supported opposed things we wanted,” Elias says. “Some protections you would defend were written by people who had received that support.”
 
-“I would defend a protection without accepting your entitlement to conceal the relationship. And I want to return to the consequence you fear. Could your own arrangements increase that dependence? Keep the same people defining what counts as a responsible decision, keep alternatives from getting a hearing?”
+“I would defend a protection without accepting your entitlement to conceal the relationship. Could your own arrangements increase the dependence you’re warning us about? Keep the same people deciding which alternatives get a hearing?”
 
-“They could. That possibility divided people. I believed keeping capable people able to act preserved choices that would otherwise disappear. I did not think every useful appointment had to wait for us to settle the whole argument. I still don’t. But I cannot demonstrate that the arrangements taken together reduced the danger. I would be making a claim the work does not support.”
+“They could. I believed keeping capable people able to act preserved choices that would otherwise disappear.”
 
-For the first time Vermeer looks away from Elias long enough to read several lines of his notes.
+“Did it?”
 
-“What would count against the warning itself? If people retain the ability to change course, can you always say the loss of that ability is another ten years away?”
+“I can tell you about particular decisions.”
 
-“No. There has to be a limit to that. Some runs made claims about dependencies which did not develop, and they belong among the failures. A warning which can always postpone its own failure should not be used to authorise an intervention.”
+“We have been discussing particular decisions. You’ve asked us to consider what they amount to.”
 
-“Including your interventions.”
+Elias puts the glass down.
 
-“Including mine. But a failed timetable does not by itself dispose of the mechanism. We have to examine what was wrong.”
+Vermeer reads several lines of his notes before continuing.
 
 “Has there been a time when people involved thought the whole concern might be passing?”
 
@@ -198,11 +190,7 @@ For the first time Vermeer looks away from Elias long enough to read several lin
 
 “Private companies were already making money from those connections. And much of the world wasn’t enjoying your hopeful decade.”
 
-“I am describing a change in confidence among the people involved, not a history of everyone’s experience. That is available for examination too. You can ask whether they changed their minds for good reasons. I would rather you did that than assume the conclusion was protected from every objection because some of us were rich.”
-
-“Your wealth let you decide which objections received resources. That is relevant to the credibility of the work.”
-
-“It is relevant. It cannot be the end of the examination. There are people making decisions about shared infrastructure tomorrow who have never heard of Meridian. Their decisions create obligations which the next people inherit. Finding me untrustworthy will not suspend that work. I want them to have the warning and the grounds on which to challenge it.”
+“I’m describing the people involved. I can’t speak for everyone. There are people making decisions about shared infrastructure tomorrow who have never heard of Meridian. Finding me untrustworthy will not suspend that work. I want them to have the warning.”
 
 “And you still want to direct their attention.”
 
@@ -228,17 +216,17 @@ He looks down at his hand and loosens it.
 
 “Using what influence?”
 
-“Speaking here. Supporting work whose funding people can see and challenge. Accepting that the person making the appointment may choose someone I would not have chosen. That is what I can offer now. You have ample reason to examine whether I keep to it.”
+“Speaking here. Supporting work whose funding people can see.”
 
 “Your daughter was instrumental in making some of those relationships visible. Is she now acting for you?”
 
-“No. You will have to ask her why she supports anything she chooses to support. I have already done damage by helping people describe her actions through her relationship to me.”
+“No. You will have to ask her.”
 
 Vermeer holds his gaze for a moment, then looks towards the camera. A small red light comes on above the lens.
 
 “We are nearly out of time. What are you asking a viewer to do after watching this?”
 
-“If their work touches these decisions, I would like them to examine the material and bring their own experience to it. Particularly where our account of their lives is wrong. I would like institutions to fund scrutiny they do not get to direct. Beyond that, I have no sensible instruction for everyone watching. I do not think they should all have to become researchers in order to retain a say in their own future.”
+“If their work touches these decisions, examine the material. Particularly where our account of their lives is wrong. We need people who know those places.”
 
 Vermeer touches his earpiece. He listens, nods once and turns back.
 
@@ -246,7 +234,7 @@ Vermeer touches his earpiece. He listens, nods once and turns back.
 
 “Thank you.”
 
-“And we’ll invite people who disagree with your interpretation. You have had a substantial amount of time tonight. It doesn’t establish that this is the question everyone else must answer.”
+“And we’ll invite people who disagree with your interpretation.”
 
 “I would like to hear them.”
 

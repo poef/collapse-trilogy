@@ -1,38 +1,45 @@
-# Emergence — final adjustments
+# Emergence — final editions and editing sources
 
-The chapter files below are the editing sources for the final adjustment pass.
-Book I was updated to the author-approved version on 5 October 2026; Books II
-and III retain their 4 October extractions.
+Books I and III reading editions updated 5 December 2026; Book II retains its
+4 December edition.
 
-- [Book I — Collapse](book-i-collapse/README.md): 43 chapters; synchronized with
-  [the official EPUB](EMERGENCE-BOOK-I.epub).
-- [Book II — Agency](book-ii-agency/README.md): 40 chapters.
-- [Book III — Chrysalis](book-iii-chrysalis/README.md): 17 chapters.
+- [Book I — Collapse](book-i-collapse-memoir/README.md): 44 chapters in five
+  movements; [official EPUB](EMERGENCE-BOOK-I.epub) and
+  [complete Markdown](book-i-collapse-memoir/EMERGENCE-BOOK-I.md) include all
+  [5 December repairs](book-i-collapse-memoir/OCTOBER-REPAIRS-2026-12-05.md).
+- [Book II — Agency](book-ii-agency/README.md), 40 chapters, including the October
+  continuity and aftermath revision and a separate Coda. [Official EPUB](EMERGENCE-BOOK-II.epub).
+- [Book III — Chrysalis](book-iii-chrysalis/README.md), 17 chapters. The undated
+  public thread follows “Good Standing.” [Official EPUB](EMERGENCE-BOOK-III.epub).
 
-Each book has one Markdown file per chapter, plus separate files for front matter
-and standalone movement dividers. The numeric filename prefixes give reading
-order, including this additional material. Original heading text and numbering
-are retained. Each book's README links the full sequence; `manifest.json` records
-the source EPUB entry for every file and the order for a future build.
+All three covers use the series line **Emergence Book I**, **II** or **III**
+above the individual title. To rebuild both sequels, run
+`python3 final/build-sequels.py`. The build reads the numbered sources in
+manifest order, uses Book I’s reading stylesheet and Afterword, and validates
+both EPUBs before replacing the reading copies. The [preceding reading editions](archive/before-series-cover-and-layout-2026-12-04/) retain their original covers and layout. The recaps open the books
+after their title pages. Chapter navigation is available in the reader menu.
 
-Edit these Markdown files for the upcoming pass. These sources supersede the
-older versioned manuscripts for this work. Book I's prior chapter folder and
-EPUB are preserved in `archive/book-i-before-acceptance-2026-10-05/`; its trial
-editions remain in `book-i-neighbourhood-trial-2026-10-04/`. Books II and III's
-EPUBs are unchanged extraction baselines. Later Markdown edits do not update
-EPUBs automatically. Covers and final typography remain deferred. See
-[Book I's acceptance record](../planning/BOOK-I-ACCEPTANCE-2026-10-05.md).
+For Book I, edit `book-i-collapse-memoir/chapters/`, `frames/`, `opening.md` and
+`afterword.md`. Rebuild with
+`python3 final/book-i-collapse-memoir/build.py --epub`. The build validates the
+EPUB before replacing `EMERGENCE-BOOK-I.epub`; it embeds the corrected yellow
+puffin-mug cover. See the [acceptance record](../planning/BOOK-I-ACCEPTANCE-2026-11-04.md).
 
-The extraction preserves prose, punctuation, paragraphs, emphasis, heading levels,
-scene breaks and embedded movement dividers. Generated navigation is excluded.
-Book III's two title documents and shortened title-page author credit are retained
-for the later front-matter pass. Book II's newer aftermath chapters and Book III's
-approved ending edits are included.
+The superseded October Book I EPUB, chapter sources and index are preserved in
+[the pre-memoir archive](archive/book-i-before-memoir-2026-11-04/README.md).
+`book-i-collapse/` also remains unchanged as comparison material, not current
+editing authority. Earlier October and September comparisons are preserved.
+The subsequently approved HIP peg restoration is now included in the canonical
+chapter and rebuilt EPUB; the pre-restoration edition is archived in
+`archive/book-i-before-hip-peg-2026-11-04/`.
 
-`extract-chapters.py` records the conversion procedure and refuses to overwrite
-existing book folders. With Pandoc installed, run
-`python3 final/extract-chapters.py --check` to compare the files to the source
-EPUBs. This checks visible text and
-document structure; it will report differences once intentional editing begins.
-Do not re-extract over edited files. If the reading order changes, update each
-book's manifest and index along with its files.
+The December Book I edition adds Pieter’s memory of the Neer horn in “Financial
+wizard.” Books II and III retain their numbered chapter files and manifest
+reading orders. The [December archive](archive/before-december-revisions-2026-12-04/)
+preserves the preceding three EPUBs and their editing sources.
+
+`extract-chapters.py` documents the original EPUB extraction. Its legacy Book I
+folder mapping predates this acceptance; do not re-extract over editing sources
+or use its old Book I mapping as current authority. Use the memoir build's
+text/cover validation for current Book I. Markdown changes require a fresh EPUB
+build; they do not update reading editions automatically.

@@ -2,9 +2,9 @@
   "book": "III",
   "title": "Chrysalis",
   "series": "Emergence",
-  "source_epub": "../EMERGENCE-BOOK-III.epub",
-  "source_sha256": "83a6fa7401e7151c624c5a4ba0afdfb6d1fd592f15c51969b3e24ca170fa44ac",
-  "extracted": "2026-10-04",
+  "source_epub": "../archive/before-series-cover-and-layout-2026-12-04/EMERGENCE-BOOK-III.epub",
+  "source_sha256": "92dc706ae96b953d55c1349a639c0f6ad19744118bf61050f47bf73ee8561e4a",
+  "extracted": "2026-12-04",
   "markdown_format": "markdown-smart",
   "documents": [
     {
@@ -197,7 +197,7 @@
       "source": "EPUB/text/ch015.xhtml",
       "spine_position": 16,
       "linear": "yes",
-      "source_sha256": "fc9299011a24c8dfefee29090d914e59c3618e76b201493af36a37a507541007"
+      "source_sha256": "1dbdce8823c8ca17dd3fca476584cc4d1be8a67d3551ca2bc855a856ef28e247"
     },
     {
       "file": "016-the-night-harbour.md",

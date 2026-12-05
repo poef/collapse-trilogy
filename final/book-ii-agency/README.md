@@ -1,6 +1,6 @@
 # Book II — Agency
 
-Editing source extracted from `../EMERGENCE-BOOK-II.epub` on 4 October 2026.
+The 4 December 2026 edition adopts the October continuity and aftermath revision and the final Coda.
 
 40 narrative chapters, plus front matter and movement material.
 Edit the numbered Markdown files here. Numeric prefixes preserve EPUB
@@ -10,14 +10,10 @@ reading order; they are file-order numbers, not new chapter numbering.
 It is the assembly order for a later build; exclude this README from the book.
 If adding, removing or moving files, update the manifest and this index.
 
-Text, paragraph structure, emphasis, heading levels and scene breaks were
-checked against the original XHTML. Typography and layout controlled by CSS
-remain in the source EPUB for the later production pass. Generated EPUB
-navigation is excluded; all other reading-order documents are included.
-
-Movement I shares the Aftercare file; movements II, III and IV remain
-at the ends of The Correction, The House Rests and Not One Statement,
-respectively, exactly where the EPUB places them. V. Afterward is separate.
+The [production build](../build-sequels.py) uses these sources in manifest
+order, with a single title page, the original recap, separate movement and
+chapter openings, and the shared Author-Director Afterword. The manifest’s
+source EPUB is the archived edition from which the Markdown was extracted.
 
 ## Reading order
 
@@ -63,4 +59,5 @@ respectively, exactly where the EPUB places them. V. Afterward is separate.
 - [039-the-interview.md](039-the-interview.md) — chapter
 - [040-the-open-position.md](040-the-open-position.md) — chapter
 - [041-the-unfinished-run.md](041-the-unfinished-run.md) — chapter
-- [042-allowed-to-end.md](042-allowed-to-end.md) — chapter
+- [042-coda.md](042-coda.md) — movement
+- [043-allowed-to-end.md](043-allowed-to-end.md) — chapter

@@ -1,6 +1,6 @@
 # Agency
 
-## Book II of the Collapse Trilogy
+## Book II of the Emergence Trilogy
 
 ---
 

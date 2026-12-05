@@ -1,6 +1,13 @@
 # Book III — Chrysalis
 
-Editing source extracted from `../EMERGENCE-BOOK-III.epub` on 4 October 2026.
+The 5 December 2026 recap correction states that the JANUS files were publicly
+released, rather than only prepared for release. The official EPUB includes
+this correction. EPUBCheck passes without errors or warnings; all other reading
+pages, the cover, stylesheet and navigation remain byte-identical.
+The preceding recap and EPUB are archived in
+[the previous edition](../archive/book-iii-before-janus-recap-2026-12-05/).
+
+The 4 December 2026 edition includes the undated public thread at the end of “Good Standing,” before “The Night Harbour.”
 
 17 narrative chapters, plus front matter and movement material.
 Edit the numbered Markdown files here. Numeric prefixes preserve EPUB
@@ -10,15 +17,10 @@ reading order; they are file-order numbers, not new chapter numbering.
 It is the assembly order for a later build; exclude this README from the book.
 If adding, removing or moving files, update the manifest and this index.
 
-Text, paragraph structure, emphasis, heading levels and scene breaks were
-checked against the original XHTML. Typography and layout controlled by CSS
-remain in the source EPUB for the later production pass. Generated EPUB
-navigation is excluded; all other reading-order documents are included.
-
-Both existing title documents are retained, including the generated
-title page's author credit ‘Auke’. Consolidating these belongs to the
-later front-matter pass. The closing chapter includes the approved
-removal of references to the title of Pieter's book.
+The [production build](../build-sequels.py) uses these sources in manifest
+order, with a single title page, the current recap, separate movement and
+chapter openings, and the shared Author-Director Afterword. The manifest’s
+source EPUB is the archived edition from which the Markdown was extracted.
 
 ## Reading order
 
