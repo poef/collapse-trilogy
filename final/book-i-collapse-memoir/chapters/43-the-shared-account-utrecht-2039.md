@@ -108,7 +108,7 @@ She stopped. Through the wall came the short, repeated sound of somebody drillin
 
 “Yes.” He unfolded one corner of his coat and laid it flat again. “Of course you can.”
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The account asked whether they wanted to stop using shared history to anticipate contact. Jasper confirmed. Samira opened the examples first.
 

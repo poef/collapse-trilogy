@@ -42,7 +42,7 @@ The first shop had three screens above a row of travel cases. Two showed a woman
 
 “No,” Lotte said. “That is the television being on the wrong input.”
 
-The player did better. When the office fax interrupted its connection, the film continued. That night it finished collecting tomorrow's campaign and switched the local copy into the playlist. The manager rang to ask whether he could leave during the next upload. He stayed on the telephone until it reached two percent.
+The player did better. When the office fax interrupted its connection, the film continued. That night it finished collecting tomorrow's campaign and switched the local copy into the playlist. The manager rang to ask whether he could leave during the next upload. He stayed on the telephone until it reached two per cent.
 
 Daan Verhoef saw three hundred shops where we had installed three screens. His group would sell, source and deploy; Framewerk would build the software and receive shares. I put in twenty thousand euros personally and another twenty through Framewerk. This time I brought the proposal home before investing. Renske asked what I would actually be doing. We talked until she had to leave for a meeting. I still had the proposal open when she returned.
 
@@ -132,6 +132,24 @@ Our lawyer put my email on the table.
 
 He asked where we had agreed what it meant. I kept opening emails while he waited.
 
+In the autumn Daan’s investors offered to settle for a third of the unpaid invoices if we dropped the hardware claim.
+
+Lotte brought the letter into the back room and laid it beside the kettle.
+
+“Take it,” she said.
+
+“They shipped fifty machines that fail in a warm cupboard and billed us for their own release notes.”
+
+“We have three museum sites waiting and two people who haven’t taken a full week off since May.” She looked at the boxes of returned players stacked beneath the window. “The company can survive losing that money, Pieter. It cannot survive you spending another year proving what equivalent means.”
+
+“I’m paying the legal costs myself.”
+
+“You’re not paying my Thursdays.” She tapped the letter once. “Or Farid’s, when the lawyers want another chronology of a bug we fixed two winters ago.”
+
+I told her that signing their draft meant accepting that the fault had been ours. She said nobody outside that room cared whose fault a shop player had been in 2006.
+
+I did not sign. I asked Farid for one more set of logs; by the next month, Lotte and he were deciding the website schedule without waiting for me to come back from the lawyer’s office.
+
 The case lasted long enough for the product to become old. Connections improved; screens became cheaper. Some original players went on working while we reconstructed decisions for experts. I remember those years through filings and hearings, which is one of the things I regret about them. Framewerk had gone back to websites. I was still spending a day a week on the dispute, then two before each filing, then whole months. Renske learned the names of lawyers she had never met.
 
 “When's the hearing?” she asked over dinner.
@@ -204,7 +222,7 @@ Then I stopped having a desk.
 
 Lotte became managing director. Farid took responsibility for architecture and immediately changed two decisions he had opposed for years. The platform did not collapse. Customers continued calling the correct people.
 
-At a conference, the organizer printed **Pieter Vos, Pieter Vos Software** beneath my name again.
+At a conference, the organiser printed **Pieter Vos, Pieter Vos Software** beneath my name again.
 
 I sent the badge to Koen.
 

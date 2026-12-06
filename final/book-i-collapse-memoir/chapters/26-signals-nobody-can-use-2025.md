@@ -8,7 +8,7 @@ Leila sat beside the woman and watched the signal trace rather than the cursor.
 
 The woman looked towards the upper-left square. The cursor did not move. She closed her eyes, opened them and tried again.
 
-A line rose above the noise. The cursor travelled left, stopped, then drifted upward until it entered the square.
+A line rose above the noise. The cursor travelled left, stopped, then drifted upwards until it entered the square.
 
 A tone sounded. The woman smiled. The movement had taken eleven seconds.
 

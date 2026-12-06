@@ -1,6 +1,6 @@
 ## The option — 2033
 
-Renske’s mother was found on a tram toward Haarlem without a ticket.
+Renske’s mother was found on a tram towards Haarlem without a ticket.
 
 Her shopping bag contained three library books, a jar of mustard and the remote control from her television. She knew her name and Renske’s number, which she gave to the transit officer. She did not know why she had left home.
 
@@ -30,7 +30,7 @@ A low unresolved line formed.
 
 “Pieter.”
 
-I stopped tracing the organization.
+I stopped tracing the organisation.
 
 “I do not want your company involved,” she said.
 
@@ -88,7 +88,7 @@ In the kitchen, Renske had put both cups in the sink.
 
 Renske nodded once. The pattern remained.
 
-We spoke about other things. Middennet had finally removed the laundry’s voting rights and removed its energy allocation with them. The fund wanted the published protocol translated into machine-verifiable compliance rules before the protocol stabilized. The market fish seller had retired and his daughter replaced the stall with prepared meals.
+We spoke about other things. Middennet had finally removed the laundry’s voting rights and removed its energy allocation with them. The fund wanted the published protocol translated into machine-verifiable compliance rules before the protocol stabilised. The market fish seller had retired and his daughter replaced the stall with prepared meals.
 
 When I left, Renske did not walk downstairs.
 
@@ -174,7 +174,7 @@ The line strengthened. I heard fear in it, grief, something she had not yet said
 
 Renske made a sound that stopped me.
 
-“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked toward reception, where Ilse was trying not to become part of the scene. “I told you not to do this. You said you wouldn’t.”
+“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked towards reception, where Ilse was trying not to become part of the scene. “I told you not to do this. You said you wouldn’t.”
 
 “I thought you might want it later.”
 
@@ -208,7 +208,7 @@ Ilse looked at me, then cancelled the slot.
 
 “Thank you.”
 
-Renske moved toward the stairs. I followed her to the landing. The device continued producing the held-open line.
+Renske moved towards the stairs. I followed her to the landing. The device continued producing the held-open line.
 
 “Renske.”
 

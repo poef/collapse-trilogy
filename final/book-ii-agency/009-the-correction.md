@@ -50,9 +50,9 @@ He stopped moving the box.
 
 “I can find out who maintains the mapping.”
 
-“That isn’t what I asked.”
+“I asked who let it count as a review, Marc.”
 
-“It may be who can answer.”
+“The maintainer may be who can answer.”
 
 He looked away, read something and returned with more confidence.
 
@@ -122,7 +122,7 @@ Before ending the call, he asked her to send any other errors she found directly
 
 She said she would consider it.
 
-At 17:23 the new attribution appeared. It acknowledged the historical restriction and directed current questions to a civic assurance library. The library accepted questions about future applications. It referred questions about the Amsterdam approval to the transport review. The transport review linked the corrected attribution as its answer to the discrepancy.
+At 17:23 the revised attribution appeared. It acknowledged the historical restriction and directed current questions to a civic assurance library. The library accepted questions about future uses and referred questions about the Amsterdam approval to the transport review. The transport review linked back to the revised attribution as its answer to the discrepancy.
 
 Her original copy had not changed by a character.
 

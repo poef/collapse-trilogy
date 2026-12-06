@@ -1,0 +1,7 @@
+body { line-height: 1.4; }
+p { margin: 0 0 .7em; }
+h1, h2 { break-after: avoid; }
+.page-break { break-after: page; page-break-after: always; }
+.scene-break { text-align: center; margin: 1.2em 0; }
+.confession-page { margin-top: 25%; font-style: italic; }
+blockquote { margin-left: 1.5em; margin-right: 1em; }

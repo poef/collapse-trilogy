@@ -25,7 +25,7 @@ def epub(output):
     target=output.with_suffix('.epub')
     rights=' '.join((ROOT/'final/license.md').read_text().split('\n\n',1)[1].split()).replace('<','').replace('>','')
     cover=ROOT/'cover-art/EMERGENCE-BOOK-I-COLLAPSE-COVER-2026-12-04.png'
-    subprocess.run(['pandoc',str(output),'--from=markdown','--to=epub3','--metadata=title:Collapse','--metadata=author:Auke van Slooten','--metadata=lang:en-GB','--metadata=date:2026-12-05','--metadata=belongs-to-collection:Emergence','--metadata=group-position:1','--metadata=rights:'+rights,'--epub-cover-image='+str(cover),'--epub-title-page=false','--split-level=2','--toc-depth=2','--css='+str(HERE/'reading.css'),'--output='+str(target)],check=True)
+    subprocess.run(['pandoc',str(output),'--from=markdown','--to=epub3','--metadata=title:Collapse','--metadata=author:Auke van Slooten','--metadata=lang:en-GB','--metadata=date:2026-12-06','--metadata=belongs-to-collection:Emergence','--metadata=group-position:1','--metadata=rights:'+rights,'--epub-cover-image='+str(cover),'--epub-title-page=false','--split-level=2','--toc-depth=2','--css='+str(HERE/'reading.css'),'--output='+str(target)],check=True)
     checker=Path(shutil.which('epubcheck') or 'epubcheck').resolve()
     cmd=['java','-jar',str(checker)] if checker.suffix=='.jar' else [str(checker)]
     subprocess.run(cmd+[str(target)],check=True)
@@ -53,7 +53,7 @@ def epub(output):
     return {'file':target.name,'official_file':str(official.relative_to(ROOT)),'sha256':digest(target),'cover':str(cover.relative_to(ROOT)),'cover_sha256':digest(cover),'validation':'EPUBCheck passed; complete spine text matches Markdown rendering; embedded cover matches selected asset'}
 def main():
     protected=check_sources();structure=json.loads((HERE/'structure.json').read_text())
-    assert len(structure)==44
+    assert len(structure)==45
     assert all(r['treatment']!='pending' for r in structure)
     assert {n for r in structure for n in r['source_chapters']} == set(range(1,48)), 'Source chapter coverage is incomplete'
     source=(ROOT/'manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md').read_text()
@@ -72,14 +72,15 @@ def main():
     sections.append((HERE/'afterword.md').read_text().strip())
     assembled='\n\n'.join(sections)+'\n';output=HERE/'EMERGENCE-BOOK-I.md'
     output.write_text(assembled)
+    if (ROOT/'final/EMERGENCE-BOOK-I.md').exists():shutil.copyfile(output,ROOT/'final/EMERGENCE-BOOK-I.md')
     assert assembled.count('This is the third time I’ve seen the world end.')==1
     assert assembled.count('This time, it was because of me.')==1
     assert assembled.count('Later, I would give it a number.')==1
     assert len(re.findall(r'^# Movement ',assembled,re.M))==5
-    assert len(re.findall(r'^## ',assembled,re.M))==44
+    assert len(re.findall(r'^## ',assembled,re.M))==45
     assert 'nine minutes before Tariq' not in assembled and '13:58' not in assembled
     assert 'Selection unrecorded.' in assembled and 'Those are my maybes.' in assembled
-    manifest={'status':'Author-accepted canonical memoir Book I, including December repairs and the accepted attribution, Recall and Iris editorial revisions','date':'2026-12-05','baseline':'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md','baseline_sha256':digest(ROOT/'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md'),'acceptance_baseline_text':'manuscript/COLLAPSE-BOOK-I--.md','superseded_edition_archive':'final/archive/before-editorial-integration-2026-12-05/','chapter_count':44,'movement_count':5,'narrative_words_including_frames_and_confession':total,'word_count_method':'Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword','reading_copy':output.name,'reading_copy_sha256':digest(output),'protected_files_unchanged':protected,'frames':frames,'chapters':chapters}
+    manifest={'status':'Author-accepted canonical memoir Book I (45 chapters), including December repairs, editorial/polish revisions, Movement III pressure pass and chronological May 2043 concert chapter','date':'2026-12-06','baseline':'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md','baseline_sha256':digest(ROOT/'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md'),'acceptance_baseline_text':'manuscript/COLLAPSE-BOOK-I--.md','superseded_edition_archive':'final/archive/before-book-i-pressure-concert-2026-12-06/','chapter_count':45,'movement_count':5,'narrative_words_including_frames_and_confession':total,'word_count_method':'Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword','reading_copy':output.name,'reading_copy_sha256':digest(output),'protected_files_unchanged':protected,'frames':frames,'chapters':chapters}
     manifest['license']={'name':'CC BY 4.0','url':'https://creativecommons.org/licenses/by/4.0/','scope':'Text and cover artwork','notice':'final/license.md','notice_sha256':digest(ROOT/'final/license.md')}
     if '--epub' in sys.argv:manifest['epub']=epub(output)
     else:manifest['epub_status']='EPUB not rebuilt by this invocation; consult README for the current reading edition'

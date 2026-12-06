@@ -2,9 +2,9 @@
 
 **Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-Author-selected latest edition, integrated 5 December 2026. 40 narrative chapters.
+Author-selected latest edition, integrated 6 December 2026. 40 narrative chapters.
 
-The current edition includes the completed chapter pass, shorter Afterward, restored Sofia exchange, printer correction and all agreed investigation clarifications.
+The current edition builds on the 5 December release (completed chapter pass, shorter Afterward, restored Sofia exchange, printer correction and investigation orientation clarifications) and both 6 December Book II passes: the precision-safe investigation clarity pass (14 chapters, 35 edits, +128 words) and the selective Recall-aware voice pass (10 chapters, 16 edits, +323 words).
 
 Read the [official EPUB](../EMERGENCE-BOOK-II.epub) or
 [complete Markdown](EMERGENCE-BOOK-II.md). Edit the numbered sources below;
@@ -12,13 +12,15 @@ numeric prefixes preserve source identity, not chapter numbering. `manifest.json
 gives the current reading order. Its source-EPUB fields retain original extraction
 provenance; `current_edition` records this integration.
 
-Rebuild with `python3 final/build-sequels.py` from the repository root.
+Rebuild Book II alone with `python3 final/build-sequels.py --book II` (or both
+sequels with `python3 final/build-sequels.py`) from the repository root.
 The build produces Markdown and validated EPUBs with the approved cover, shared
 reading stylesheet, opening recap, movement/section layouts and common Afterword.
 There is no inline chapter list. Reader-menu navigation remains available.
 
-See [verification and provenance](../EDITORIAL-INTEGRATION-2026-12-05.md) and
-[the preceding editions](../archive/before-editorial-integration-2026-12-05/README.md).
+See [voice integration verification](../BOOK-II-VOICE-INTEGRATION-2026-12-06.md),
+[clarity integration verification](../BOOK-II-CLARITY-INTEGRATION-2026-12-06.md), and
+[the preceding Book II edition](../archive/before-book-ii-voice-2026-12-06/README.md).
 
 ## Reading order
 

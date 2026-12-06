@@ -60,7 +60,9 @@ Her qualification covered cross-institutional human assurance. That broad class 
 
 “Who?”
 
-Hélène sorted through the mail, then abandoned it and opened the digital originals. The room let them read French and Dutch together. Once a technical term failed to settle between the languages; Hélène explained what she had actually done, and the confusion went away.
+Hélène sorted through the mail, then abandoned it and opened the digital originals. The room let them read French and Dutch together, smoothing most of it before Moth noticed the switch. Once, a term refused to settle—Recall offered *assurance*, then *oversight*, then left a faint query beside both.
+
+“Never mind what it’s calling it,” Hélène said, waving the gloss away. “I checked whether care instructions still meant the same thing after someone translated them for a different hospital. That was the whole job.”
 
 She had left the standards work in 2039. Her employer stopped paying for the qualification. Marc found another body willing to pay the renewal costs, and later arranged the few updates needed to keep her eligible. The renewals had occurred several times since.
 

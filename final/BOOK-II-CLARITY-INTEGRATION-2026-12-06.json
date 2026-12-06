@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "book": "Book II — Agency",
+  "selected_source": "manuscript/book-ii-clarity-trial-v2-2026-12-06",
+  "preceding_edition_archive": "final/archive/before-book-ii-clarity-2026-12-06",
+  "changed_chapters": [
+    "003-negative-space.md",
+    "007-thirty-minutes.md",
+    "009-the-correction.md",
+    "018-cleared.md",
+    "020-preservation.md",
+    "025-the-public-side.md",
+    "027-the-name-it-had-then.md",
+    "028-dead-rooms.md",
+    "029-not-care.md",
+    "031-what-she-signed.md",
+    "033-not-one-statement.md",
+    "034-already-disclosed.md",
+    "035-what-they-gave-us.md",
+    "036-the-floor-opens.md"
+  ],
+  "changed_chapter_count": 14,
+  "edit_count": 35,
+  "net_words_added": 128,
+  "narrative_chapters": 40,
+  "official_epub": "final/EMERGENCE-BOOK-II.epub",
+  "official_epub_sha256": "10c104c65e8b7ca73c296034da8d5d6de20a4603a4bad5895ce43070b93edc4e",
+  "complete_markdown": "final/book-ii-agency/EMERGENCE-BOOK-II.md",
+  "complete_markdown_sha256": "3b2f94e48adb91c8a11b7e549e4d650240ad9707b3562c2f7d0ecc717342c493",
+  "root_markdown_matches": true,
+  "cover_sha256": "ec66f42595c0358046b86babf79e501993c7721323a80d12279be743218a8aeb",
+  "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+  "rights_metadata": "© 2026 Auke van Slooten The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+  "checks": {
+    "epubcheck": "0 fatals / 0 errors / 0 warnings / 0 infos",
+    "spine_text_matches_markdown": true,
+    "paragraph_emphasis_strong_counts": {
+      "p": 4470,
+      "em": 18,
+      "strong": 161
+    },
+    "level_two_section_dividers": 6,
+    "nav_outside_spine": true,
+    "book_i_and_iii_unchanged": true
+  }
+}

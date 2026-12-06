@@ -44,7 +44,7 @@ Saskia selected:
 
 My system, running in parallel, produced the sequence I still thought of as held-open.
 
-Saskia turned toward me and composed another line.
+Saskia turned towards me and composed another line.
 
 > DO NOT STEAL MY KNOCK.
 
@@ -60,7 +60,7 @@ Those desires occupied the same budget.
 
 ### January
 
-A software update cut calibration time by forty percent and erased two patterns I had learned over eighteen months.
+A software update cut calibration time by forty per cent and erased two patterns I had learned over eighteen months.
 
 The model was cleaner, more stable and easier for new users.
 

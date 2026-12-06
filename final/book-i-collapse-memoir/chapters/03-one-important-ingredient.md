@@ -30,7 +30,7 @@ The conversation moved too quickly.
 
 A joke about the university rector became a discussion of a Unix command, became a story about someone’s failed date, became an argument over whether the onions were burning. I understood each transition after it had happened. By then everyone else had already moved again.
 
-After a while Inge turned toward me.
+After a while Inge turned towards me.
 
 “Have you said anything since I arrived?”
 
@@ -68,7 +68,7 @@ Marit lifted the lid of the pan.
 
 Koen looked at the terminal, then held out his plate. I went back to the table too.
 
-The fault was still there afterward.
+The fault was still there afterwards.
 
 We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Inge went ahead, arms linked, still discussing the protest, then turned back for something Eva had forgotten. Koen carried tools. Marit carried the association keys and a container of leftover food.
 
@@ -186,7 +186,7 @@ Marit put the pan back on the stove while we cleared enough space to sit down. K
 
 I took it and tried two lids. Neither fitted. Marit told me the right one was probably at Eva’s, and Eva called from the doorway that hers was blue.
 
-Koen pushed the larger lid toward me.
+Koen pushed the larger lid towards me.
 
 “Keep it upright.”
 

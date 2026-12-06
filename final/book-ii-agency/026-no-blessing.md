@@ -332,11 +332,7 @@ Samira watched them reach the far door, where the child turned and held it for t
 
 “I will stop using Amsterdam as part of the comparison.”
 
-“That is not what I asked.”
-
-“No.”
-
-“Would you stop looking?”
+Samira held the phone closer to her mouth over the hum of the heat pumps. “Pieter. Would you stop looking?”
 
 “I don’t know.”
 

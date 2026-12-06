@@ -76,7 +76,7 @@ Samira reopened it.
 
 “Do you want the plan stopped?”
 
-“No. I want you not to tell me afterward that I agreed.”
+“No. I want you not to tell me afterwards that I agreed.”
 
 Samira left her statement beside the plan. It took Iris a moment to find a meeting status that did not count Mevrouw Smit among the people approving it.
 

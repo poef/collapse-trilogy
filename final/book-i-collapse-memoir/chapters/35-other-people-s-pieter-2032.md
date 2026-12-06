@@ -46,7 +46,7 @@ Two of the excluded users had been told to shorten their sessions. The model tre
 
 “Why didn’t I see this?” I asked.
 
-“You did. Your agent summarized it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
+“You did. Your agent summarised it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
 
 I opened the message. Seven paragraphs sat behind the sentence I remembered. I read them while everyone waited. There was a link to the trace Iris and Noor had worked on that Sunday.
 
@@ -98,6 +98,6 @@ She nodded and went to get her lunch.
 
 At the salary review, I wore it.
 
-Afterward, people began asking whether I would have it on before difficult meetings.
+Afterwards, people began asking whether I would have it on before difficult meetings.
 
 Nobody asked me to bring the uninstrumented version instead.

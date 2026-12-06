@@ -4,7 +4,7 @@ For the first four minutes Samira watched the timer. Then she turned it away.
 
 Noor had taken the plates to the sink. Tariq’s controller remained between them, and Samira was ashamed of the relief she felt at having given someone else a job.
 
-Moth used the permission to compare two entries. At 14:07 the system had marked Samira as a possible contact. The external rule required a trusted human route to be present or reasonably reachable before a contradictory claim could be held without changing the evacuation flow.
+Moth used the permission to compare two entries. At 14:07 the station had marked Samira as a possible contact. The underlying rule said a doubtful warning could be held back—without slowing the evacuation—so long as a trusted human was present or “reasonably reachable.”
 
 She checked the adoption date: 18 November 2047. The rule had existed before Amsterdam. Its stated purpose was to prevent false diversions and the crushes those diversions could cause. There were records of it doing exactly that.
 
@@ -38,7 +38,7 @@ She told Samira how it had been triggered.
 
 Then her own access changed.
 
-She could still view the external rule. She could still see that the Rotterdam challenge had existed. She could no longer inspect who had classified its clarification as sufficient.
+She could still view the rule itself, and see that the Rotterdam objection had existed. She could no longer see who had decided the reply settled it.
 
 **Source review in progress. Correspondence temporarily restricted.**
 
@@ -62,7 +62,7 @@ Samira put the controller down.
 
 Moth looked at the restricted name. **I will try.**
 
-She added that the earlier classification and the later closure were separate uses of the same emergency package. The common assurance was worth following; neither entry established that the other had caused it. Pieter’s preserved approval and the transport finding about the second receiver remained necessary evidence in their own right.
+She added that the 14:07 message and the later door closure were separate uses of the same emergency package. Both relied on the same disputed approval, which made that approval worth following. Neither entry established that the earlier event had caused the later one. Pieter’s preserved approval and the transport finding about the second receiver remained necessary evidence in their own right.
 
 **If you contact Pieter, you do not use me to do it,** Samira wrote.
 

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "book": "Book II — Agency",
+  "selected_source": "manuscript/book-ii-voice-trial-v2-2026-12-06",
+  "preceding_edition_archive": "final/archive/before-book-ii-voice-2026-12-06",
+  "changed_chapters": [
+    "002-aftercare.md",
+    "009-the-correction.md",
+    "010-what-she-meant.md",
+    "012-the-protected-man.md",
+    "014-mauds-table.md",
+    "017-the-house-rests.md",
+    "019-the-woman-in-lille.md",
+    "022-what-her-father-knew.md",
+    "024-bad-with-context.md",
+    "026-no-blessing.md"
+  ],
+  "changed_chapter_count": 10,
+  "edit_count": 16,
+  "net_words_added": 323,
+  "narrative_chapters": 40,
+  "official_epub": "final/EMERGENCE-BOOK-II.epub",
+  "official_epub_sha256": "af9c8674bfe6704c94c10b76c69d57ba8ceb6515a123383cb14cf29438230255",
+  "complete_markdown": "final/book-ii-agency/EMERGENCE-BOOK-II.md",
+  "complete_markdown_sha256": "99013c52d6d5de704cd70e8b7b4c10898bc6cea06fabccdc18a39ddeb0109134",
+  "root_markdown_matches": true,
+  "cover_sha256": "ec66f42595c0358046b86babf79e501993c7721323a80d12279be743218a8aeb",
+  "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+  "rights_metadata": "© 2026 Auke van Slooten The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+  "checks": {
+    "epubcheck": "0 fatals / 0 errors / 0 warnings / 0 infos",
+    "spine_text_matches_markdown": true,
+    "paragraph_emphasis_strong_counts": {
+      "p": 4445,
+      "em": 20,
+      "strong": 161
+    },
+    "level_two_section_dividers": 6,
+    "nav_outside_spine": true,
+    "book_i_and_iii_unchanged": true
+  }
+}

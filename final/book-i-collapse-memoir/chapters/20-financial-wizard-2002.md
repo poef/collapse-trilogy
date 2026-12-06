@@ -84,7 +84,7 @@ He wrote the sentence down. We won the work.
 
 Above Koen's handwriting, the photograph showed the locked corridor, a strip of light from Ivo's server room and me standing where Bram and the monitor had been.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The following year, a conference placed me between a bank economist and a man who had founded three Internet companies, two of them after the first had failed. The session was called **SEEING THE NEXT CRASH**. I objected. The organiser said the title was already on four hundred folders.
 
@@ -140,7 +140,7 @@ She checked the empty bracket where the light had been.
 
 At the restaurant the reservation was under **Vos Software**. Renske laughed hard enough that the waiter looked concerned. I didn't explain why it was funny.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Lotte came to the foundation meeting the following week. She worked for the agency managing the new site and had a list of things its staff had tried to change themselves.
 

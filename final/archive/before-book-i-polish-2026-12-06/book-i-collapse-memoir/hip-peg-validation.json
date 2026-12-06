@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-04",
+  "only_changed_narrative_source": "final/book-i-collapse-memoir/chapters/09-the-first-thing-we-built-was-a-queue.md",
+  "narrative_words_restored": 164,
+  "total_narrative_words": 54458,
+  "chapter_and_movement_counts": [
+    43,
+    5
+  ],
+  "renske_material_and_phone_call_ending_byte_identical": true,
+  "all_earlier_hip_material_byte_identical": true,
+  "prior_canonical_sources_and_epub_archive_byte_identical": true,
+  "protected_comparison_files_unchanged": 535,
+  "books_ii_and_iii_unchanged": true,
+  "cover_unchanged": true,
+  "epubcheck": "0 errors, 0 warnings",
+  "complete_epub_spine_matches_markdown": true,
+  "new_epub_sha256": "16165eb98d16fd8c5a416d60130f4f11cd6d3dfcbdf7b6d75bc9e71d8c9ff6f4",
+  "modified_preexisting_files": [
+    "CANON.md",
+    "DECISIONS.md",
+    "final/README.md",
+    "final/EMERGENCE-BOOK-I.epub",
+    "planning/STATUS.md",
+    "final/book-i-collapse-memoir/manifest.json",
+    "final/book-i-collapse-memoir/build.py",
+    "final/book-i-collapse-memoir/EMERGENCE-BOOK-I.md",
+    "final/book-i-collapse-memoir/README.md",
+    "final/book-i-collapse-memoir/structure.json",
+    "final/book-i-collapse-memoir/EMERGENCE-BOOK-I.epub",
+    "final/book-i-collapse-memoir/chapters/09-the-first-thing-we-built-was-a-queue.md"
+  ]
+}

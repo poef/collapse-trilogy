@@ -54,7 +54,7 @@ The crowd put me down.
 
 My shoe slipped. I caught it before it came off, hopping once on the other foot, and a hand appeared beneath my elbow. I never saw whose. By the time I had my balance, the hand was gone.
 
-Ahead, the guard on the step turned toward the booth.
+Ahead, the guard on the step turned towards the booth.
 
 The crowd quietened.
 
@@ -62,7 +62,7 @@ Not all at once. The chant broke apart near the front and the silence passed bac
 
 The guard disappeared inside.
 
-Every face around me tilted toward the empty step.
+Every face around me tilted towards the empty step.
 
 A woman had climbed onto something to see. Her hand rested on my shoulder as though we knew each other. She was crying, though nothing had happened. She wiped her face with her sleeve and leaned farther forward.
 
@@ -76,7 +76,7 @@ The other guard shook his head.
 
 The crowd leaned forward. The woman’s weight came down on my shoulder and I braced myself. One of the guards looked up.
 
-One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned toward the booth, then toward the barrier, then back toward the crowd.
+One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned towards the booth, then towards the barrier, then back towards the crowd.
 
 For a moment nobody moved.
 
@@ -118,7 +118,7 @@ For an instant there was only white. When I could see again, the booth was behin
 
 “Pieter!”
 
-I turned toward the voice.
+I turned towards the voice.
 
 Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No one I knew.
 
@@ -126,7 +126,7 @@ Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No 
 
 I called back, but someone beside me shouted something similar. Someone else answered. I couldn’t tell whether they had heard me or were calling for somebody of their own.
 
-I tried to stay turned toward the voice. We hadn’t agreed where to meet if we lost each other. Another shout went up ahead and I looked round before I could stop myself. I didn’t want to miss it.
+I tried to stay turned towards the voice. We hadn’t agreed where to meet if we lost each other. Another shout went up ahead and I looked round before I could stop myself. I didn’t want to miss it.
 
 The road narrowed between a fence and a line of parked cars.
 
@@ -152,7 +152,7 @@ I looked back for the person who had called me, but all I could see was the woma
 
 There were people beyond the fence running alongside us. They shouted and reached through the wire, and I reached out too. My fingers struck somebody’s palm. The hand closed around mine for less than a second. A man’s face appeared between the links, eyes wide, laughing or crying. I tried to hold on long enough to say something, but the crowd pulled me onward.
 
-Beyond the end of the fence there was open pavement, though we were still pressed together. People began stepping out toward the parked cars. A shoulder moved away from mine and the man in the leather coat was suddenly three steps ahead. I followed him, almost catching up, until someone crossed between us to reach a woman waiting with a bottle.
+Beyond the end of the fence there was open pavement, though we were still pressed together. People began stepping out towards the parked cars. A shoulder moved away from mine and the man in the leather coat was suddenly three steps ahead. I followed him, almost catching up, until someone crossed between us to reach a woman waiting with a bottle.
 
 Then nobody touched me.
 
@@ -182,6 +182,6 @@ The words came out too loud. Nobody cared.
 
 Behind me, another cheer began at the checkpoint. I looked back in time to see the barrier rising higher, although it was already high enough. Perhaps someone had touched it. Perhaps nothing had happened at all.
 
-The cheer spread anyway. I turned with the people around me, then looked back toward the car to make sure the arm was still there.
+The cheer spread anyway. I turned with the people around me, then looked back towards the car to make sure the arm was still there.
 
 It was. I waved again and began squeezing between the people standing in the road.

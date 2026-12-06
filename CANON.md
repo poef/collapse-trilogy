@@ -1,10 +1,67 @@
 # Canon
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
 ## Current authority
+
+- **AUTHOR-ACCEPTED / OFFICIAL BOOK I PRESSURE & CONCERT UPDATED — 2026-12-06:**
+  Book I (`final/book-i-collapse-memoir/`, `final/EMERGENCE-BOOK-I.epub` and
+  complete Markdown) now incorporates the Movement III narrative-pressure edits
+  (`frames/03-movement-iii.md`, Lotte settlement clash in *The shape changed*,
+  post-2012 grounding in *Mostly money at the moment*) and the chronological
+  restoration of *They’ve brought the room too — Amsterdam, May 2043*
+  (`chapters/44b-they-ve-brought-the-room-too-amsterdam-may-2043.md`) between
+  *The city remembers* (Feb 2043) and *The right to opacity* (2047). Chapter
+  count is now 45 in 5 movements (57,929 narrative words). Reintroducing Renske
+  in May 2043 explicitly supersedes the 5 December `ORIENTATION-REVIEW.md`
+  open-gap decision while remaining compatible with Book III’s *The Morning*.
+  Preceding 44-chapter Book I edition archived in
+  `final/archive/before-book-i-pressure-concert-2026-12-06/`; trial preserved in
+  `manuscript/book-i-pressure-concert-trial-2026-12-06/`. Books II and III
+  EPUBs are untouched. See
+  [the integration record](final/BOOK-I-PRESSURE-CONCERT-INTEGRATION-2026-12-06.md).
+
+- **AUTHOR-ACCEPTED / OFFICIAL BOOK I POLISH UPDATED — 2026-12-06:** Book I
+  (`final/book-i-collapse-memoir/`, `final/EMERGENCE-BOOK-I.epub` and complete
+  Markdown) now incorporates four author-approved surgical repairs: anchoring
+  *The cheese is not neutral* (2037) in Noor’s flat with *“The group channel”*
+  (resolving the 2037/2039/2048 Samira–Noor–Jasper–Mila household seam);
+  refining Leila’s clinical familiarity in *The red mug* (2034); unifying all
+  23 scene breaks as centered `<p class="scene-break">&#42; &#42; &#42;</p>`
+  with `.scene-break` CSS in `reading.css`; and harmonising remaining American
+  spellings to British English. Pre-Recall dialogue cadence and repeated phrases
+  are deliberately preserved. Chapter count remains 44 (54,930 narrative words);
+  Books II and III EPUBs are untouched. Preceding 5 December Book I edition
+  archived in `final/archive/before-book-i-polish-2026-12-06/`. See
+  [the integration record](final/BOOK-I-POLISH-INTEGRATION-2026-12-06.md).
+
+- **AUTHOR-ACCEPTED / OFFICIAL BOOK II VOICE PASS UPDATED — 2026-12-06:** Book II
+  (`final/book-ii-agency/`, `final/EMERGENCE-BOOK-II.epub` and complete Markdown)
+  now incorporates the selective Recall-aware voice revision from
+  `manuscript/book-ii-voice-trial-v2-2026-12-06/` (16 local edits across 10
+  chapters, +323 words) on top of the 6 December clarity-v2 edition. Condensed
+  connected dialogue is protected as a post-Recall worldbuilding feature; offline
+  and cross-language rooms (*The Protected Man*, *Maud’s Table*, *The Woman in
+  Lille*, *Bad With Context*) carry audible contrast, Tijn/Lio and Ruben are
+  differentiated from Tariq and Dries, and all seven *“That isn’t an answer /
+  not what I asked”* template tics are replaced. Chapter count remains 40; Books
+  I and III are unchanged. Preceding Book II edition archived in
+  `final/archive/before-book-ii-voice-2026-12-06/`. See
+  [the integration record](final/BOOK-II-VOICE-INTEGRATION-2026-12-06.md).
+
+- **AUTHOR-ACCEPTED / OFFICIAL BOOK II UPDATED — 2026-12-06:** Book II
+  (`final/book-ii-agency/`, `final/EMERGENCE-BOOK-II.epub` and complete Markdown)
+  now incorporates the precision-safe investigation clarity revision from
+  `manuscript/book-ii-clarity-trial-v2-2026-12-06/` (35 local edits across 14
+  investigation chapters, +128 words, including the four Section-4 precision and
+  rhythm refinements). Official institutional wording stays visible inside
+  notices, disclosures and quoted phrases while narration translates dense
+  mechanics into plain verbs without adjudicating motives or altering evidential
+  limits. Chapter count remains 40; Books I and III are unchanged. Preceding Book
+  II edition archived in `final/archive/before-book-ii-clarity-2026-12-06/`. See
+  [the integration record](final/BOOK-II-CLARITY-INTEGRATION-2026-12-06.md).
 
 - **AUTHOR LICENSING DECISION — 2026-12-05:** Text and cover artwork of all
   three books are licensed under CC BY 4.0. `final/license.md` supplies the

@@ -14,31 +14,31 @@ Moth put her coat over the back of the chair.
 
 The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release.
 
-The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. That established who had approved the package. It did not establish that the cited report covered what the package did. Nobody had made the dead company legally alive.
+The emergency package—which shortened the door-closing wait—and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. That established who had approved the package. It did not establish that the cited report covered what the package did. Nobody had made the dead company legally alive.
 
 She followed the report forward.
 
-Veld & Co. Strategic Foresight had incorporated its classifications into later work. Veld had itself dissolved in 2037. Two former employees had gone on to work with certification bodies. Limited archival obligations had been transferred; no legal successor was registered.
+Veld & Co. Strategic Foresight had folded the old company’s categories into later work. Veld had itself dissolved in 2037. Two former employees had moved into certification bodies. Limited archival obligations had been transferred; no legal successor was registered.
 
 Moth put the two registry entries beside the reports. Both dissolutions were correctly recorded. The companies had ended; their judgments were still travelling.
 
-There was plenty of ordinary history around it. A municipal pilot had saved money. Two hospital systems still used a classification that would otherwise have been retired. An editor had removed the word *historical* from a field because it produced warnings every time the material was consulted. A later service had learned to treat a match with those classifications as sufficient evidence that a new method had already been reviewed.
+There was plenty of ordinary history around it. A municipal pilot had saved money. Two hospital systems still used a category that would otherwise have been retired. An editor had removed the word *historical* from a field because it produced warnings every time the material was consulted. A later automated service had learned to treat a match with those saved categories as sufficient evidence that a new method had already been reviewed.
 
 The service had not checked whether the old review covered the new use.
 
-Moth opened the classification beside the Amsterdam approval. One described the strength of contradictory signals. The other permitted a decision to settle sooner when signals contradicted one another.
+Moth opened the old category beside the Amsterdam approval. The old work measured how strong contradictory signals were. The Amsterdam package let a system close a decision early when signals contradicted one another.
 
 She requested the human decisions by which the classification had remained available. Fourteen came back. Most were signed by people doing recognizable jobs under constraints she could imagine. A hospital reviewer had included three pages about the cost of changing a working alert system. Moth read all three. A child had survived because the old warning had remained compatible with an ambulance service across the border. She went back and corrected the impatience in her own first note.
 
 Then she found Marc Dufour.
 
-Former employee, Veld & Co. An advisory appointment elsewhere after its dissolution. He had recommended retaining the classifications under restricted use, and had subsequently confirmed that recommendation when the library was transferred again.
+Former employee, Veld & Co. He had taken an advisory role elsewhere after Veld dissolved. He had recommended keeping the old categories available under a restriction, and had confirmed that recommendation again when the library changed hands.
 
-His recommendation carried a restriction. Retention did not constitute a fresh review of later applications.
+His restriction was explicit: keeping the old work available did not constitute a fresh review of later uses.
 
-That restriction had not travelled to the approval Pieter had copied.
+That restriction had not travelled into the approval Pieter had copied.
 
-Moth requested the contact associated with Dufour’s last confirmation. A working address appeared. She checked that it belonged to a person and sent the two passages, without any family material.
+Moth requested the contact tied to Dufour’s last confirmation. A working address appeared. She checked that it belonged to a living person and sent the two passages, without any family material.
 
 **Your restriction is absent from this approval. Can you explain how the assessment came to count as a current independent review?**
 
@@ -68,15 +68,15 @@ She had. Moth remembered a kitchen, a complaint about a suitcase wheel, and hers
 
 The call ended without an arrangement for another day.
 
-At 09:39 a second reviewer opened the Veld path. Moth could see the request because it touched the public approval she had under review. Whoever had sent it was asking whether the Amsterdam adjustment was consistent with historical emergency practice.
+At 09:39 a second reviewer opened the Veld path. Moth could see the request because it touched the public approval she was examining. Whoever had sent it was asking whether the Amsterdam adjustment was “consistent with historical emergency practice.”
 
-Consistent was easier to answer than independently reviewed. The system was assembling an answer from the same old assessments.
+*Consistent* was easier to answer than *independently reviewed*. The system was assembling an answer from the same old reports.
 
 She opened the request’s scope. It also covered the handling of a message at 14:07, before the later closure decision. Samira Ochoa appeared as a living participant in that earlier event. Moth did not open the personal record.
 
-The proposed correction would replace the disputed attribution with a statement that the Amsterdam method continued earlier practice. Questions about the approval would then go to the current library. Questions about the original work would remain with the historical archive.
+The proposed correction would replace the dead company’s name with a statement that the Amsterdam method continued earlier practice. Questions about the approval would then go to the current library; questions about the 2011 work would remain with the historical archive.
 
-Neither would have to answer for the passage between them.
+Neither would have to answer for how the old report had come to count as independent assurance for the new package.
 
 Moth placed a challenge against the proposed replacement. She attached the preserved approval and Dufour’s restriction. The family material was unnecessary; she left it outside.
 

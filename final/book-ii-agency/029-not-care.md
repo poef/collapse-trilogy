@@ -2,7 +2,7 @@
 
 Anouk’s correction was shorter than the first one she had written on the train.
 
-Korenmaat had funded and maintained professional relationships before its obligations were acquired by a care trust. Treating the older organisation as care administration alone misdescribed the material held in Arnhem.
+Before its obligations were acquired by a care trust, Korenmaat had funded fellowships, bridged gaps between jobs and kept people’s qualifications current. Describing the older organisation as “care administration” alone misdescribed what the Arnhem files held.
 
 She cited the public custody categories and declared her family connection. She did not offer her childhood as verification of anyone else’s nomination.
 
@@ -32,19 +32,19 @@ Anouk sat very still. She had imagined getting the work back after proving she h
 
 Nienke asked whether she wanted to come to lunch on Friday. Anouk almost declined because appearing socially might look like asking to be restored professionally. Then she heard what she was doing to the invitation and said yes.
 
-Pieter sent Moth his comparison of the old retention note and the current package approval. He had returned to the specific technical question instead of trying to explain the whole pattern.
+Pieter sent Moth his trace of how the old retention note had reached the Amsterdam approval. He had returned to the specific technical chain instead of trying to explain the whole pattern.
 
-The 2011 assessment had passed into Veld’s classifications. Marc had recommended preserving them under restricted use. Later services had treated agreement with a preserved classification as a current independent review. In Amsterdam, that assurance had helped admit the package which shortened settlement. The service implementing the match was live and valid; its assertion of fresh independence was unsupported by the material it cited.
+A 2011 safety assessment from a dissolved company had passed into Veld’s classifications. Marc had recommended keeping them available under one condition: retention did not count as a fresh review for new uses. Later automated services had matched Amsterdam’s emergency door-closing package against those saved classifications and treated the match as a current independent review. The live service running the match was valid; the fresh independence it claimed was unsupported by the record it cited.
 
 That did not establish who had wanted the emergency setting available. It established where the approval had acquired authority it could not substantiate.
 
-Moth put it beside the human nomination. A qualification survived, with a restriction on what it established. The restriction remained in an older attachment. The current system used the convenient part.
+Moth put Hélène’s nomination beside Pieter’s trace. The same shape appeared in both: a qualification carried over, a restriction left behind in an older attachment, and a live system using only the convenient part.
 
 Keeping an old assessment available did not make it a new review. Keeping a person qualified did not make them independent.
 
 The two histories were different. Marc’s part in both gave her a reason to investigate the connection; it did not establish one.
 
-Keuning’s office replied that evening. The current trust would not rely on any individual whose independence was reasonably in doubt. The review would obtain updated declarations from affected nominees. Historical questions could then be separated from current availability.
+Keuning’s office replied that evening. The current trust would not rely on any individual whose independence was reasonably in doubt; instead, the review would obtain fresh declarations from affected nominees, separating historical questions from current availability.
 
 There was the next intervention. Fresh declarations could be necessary and honest. They could also replace a history that was becoming inconvenient.
 

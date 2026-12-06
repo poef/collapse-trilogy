@@ -90,7 +90,7 @@ He stared at the screen behind me.
 
 I closed the account window. When he turned to his own machine, I wanted to open it again.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 

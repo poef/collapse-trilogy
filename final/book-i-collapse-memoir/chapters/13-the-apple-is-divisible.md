@@ -130,13 +130,13 @@ Renske put on her coat.
 
 “It is still after lunch.”
 
-She looked toward the door Sander had closed. “I did not come here to referee your company.”
+She looked towards the door Sander had closed. “I did not come here to referee your company.”
 
 “I did not ask you to.”
 
 “No. You forgot I had come at all.”
 
-We walked because it was too late for the plan we had made. At the corner Renske turned toward the shops. She needed bread and washing powder. I carried the bag back to her apartment and stayed for tea.
+We walked because it was too late for the plan we had made. At the corner Renske turned towards the shops. She needed bread and washing powder. I carried the bag back to her apartment and stayed for tea.
 
 The next morning I went to Sander’s house.
 
@@ -168,7 +168,7 @@ The corridor contained posters, newsletters and half-packed boxes. Two people as
 
 “I can see that.”
 
-She looked back toward the meeting room.
+She looked back towards the meeting room.
 
 “I have half an hour.”
 

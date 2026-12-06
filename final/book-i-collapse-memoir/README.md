@@ -2,11 +2,14 @@
 
 **Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-Author-selected latest memoir edition; Markdown and EPUB updated 5 December 2026.
-44 narrative chapters in five movements; 54,918 narrative words including frames
+Author-selected latest memoir edition; Markdown and EPUB updated 6 December 2026.
+45 narrative chapters in five movements; 57,929 narrative words including frames
 and confession. The current text includes the December relationship, household,
-notebook and consent repairs, and the accepted attribution, private Recall and
-Iris refinements from the editorial comparison.
+notebook and consent repairs, the accepted attribution, private Recall and
+Iris refinements, the 6 December continuity, centered scene-break and British
+spelling polish pass, the Movement III narrative-pressure pass, and the
+chronological restoration of *They’ve brought the room too — Amsterdam, May 2043*
+in Movement V.
 
 Read the [official EPUB](../EMERGENCE-BOOK-I.epub) or
 [complete Markdown](EMERGENCE-BOOK-I.md). The yellow puffin-mug cover retains
@@ -19,8 +22,10 @@ Edit `chapters/`, `frames/`, `opening.md` and `afterword.md`.
 The protected V7 source supplies the unchanged confession. The build regenerates
 the complete Markdown and both the local and official EPUB copies.
 
-See [the current integration record](../EDITORIAL-INTEGRATION-2026-12-05.md)
-and [preceding edition archive](../archive/before-editorial-integration-2026-12-05/README.md).
+See [the current 6 December pressure & concert integration](../BOOK-I-PRESSURE-CONCERT-INTEGRATION-2026-12-06.md),
+[the 6 December polish integration](../BOOK-I-POLISH-INTEGRATION-2026-12-06.md),
+[the 5 December integration record](../EDITORIAL-INTEGRATION-2026-12-05.md)
+and [preceding edition archive](../archive/before-book-i-pressure-concert-2026-12-06/README.md).
 The earlier records below document previous acceptance and repairs.
 
 ## Scope and provenance

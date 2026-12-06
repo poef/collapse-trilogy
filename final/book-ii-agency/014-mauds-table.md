@@ -160,7 +160,7 @@ Maud put a bowl beside his hand. He thanked her without looking up. She moved th
 
 “Before it’s cold,” she said.
 
-They worked. Moth wrote too small. Maud asked her to repeat two names and marked them in orange. Samira kept moving the transcript away from a patch of glue on the table. Pieter drew boxes for the institutions, then crossed them out when he could not establish what connected them.
+They worked. Without a shared surface between them, they kept having to check whether they meant the same office or the same afternoon. Moth wrote too small. Maud asked her to repeat two names and marked them in orange. Samira kept moving the transcript away from a patch of glue on the table. Pieter drew boxes for the institutions, then crossed them out when he could not establish what connected them.
 
 “Which of those is confirmed?” Samira asked.
 
@@ -280,9 +280,7 @@ Moth’s face became closed.
 
 Pieter said, “Then they are not mine to get from you.”
 
-“That was not the question.”
-
-“No.”
+Samira looked at him without softening. “I wasn’t offering them, Pieter. I asked what happens if they aren’t public.”
 
 He rubbed his forehead and looked again at the space where he had crossed out a box.
 

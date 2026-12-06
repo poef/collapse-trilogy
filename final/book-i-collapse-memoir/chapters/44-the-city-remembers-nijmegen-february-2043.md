@@ -30,7 +30,7 @@ A warning appeared around one pair of residents.
 
 Henk’s name took me several seconds to place. In 2025 he had tried to move a cursor left and watched it move right. He had asked for lunch while we argued over which labels to change.
 
-He was seventy-three now. In the intervening years his speech had become less reliable, and his partner, Inez, had learned to recognize signals the devices missed. After one manufacturer transition left his home equipment unusable, she had become his main interpreter. The current system could usually understand him without her.
+He was seventy-three now. In the intervening years his speech had become less reliable, and his partner, Inez, had learned to recognise signals the devices missed. After one manufacturer transition left his home equipment unusable, she had become his main interpreter. The current system could usually understand him without her.
 
 The route assigned Henk to a clinical site with compatible equipment. Inez would go to a hotel shelter with space for residents who could walk without assistance.
 
@@ -92,7 +92,7 @@ He went back to the radio. I carried his untouched sandwich over from the meetin
 
 By evening, the rain arrived weaker than forecast. The pumps restarted before the river reached the temporary barriers. The care complex lost power for forty-one minutes and completed its evacuation without injury.
 
-Afterward, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports.
+Afterwards, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports.
 
 The city council met the next morning. It made the coordination layer the default for future emergencies, subject to human override, source preservation and manual fallback.
 

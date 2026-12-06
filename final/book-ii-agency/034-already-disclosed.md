@@ -6,11 +6,11 @@ She had unplugged it. That had not made the piece any less inaccessible. When th
 
 **Preliminary Source Context on Legacy Continuity Roles.**
 
-Three institutions had signed it. One was the forum to which Ruth had submitted the challenge. Another was the present archive responsible for the Korenmaat material. The third was a review desk whose remit included the deferred relay.
+Three institutions had signed it: the forum to which Ruth had submitted her challenge, the archive holding the Korenmaat records, and the review desk overseeing the deferred relay.
 
-The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved. The public deserved clarity. The second described the correction to the Veld attribution. Its historical restriction had been restored. Current responsibility now sat with the appropriate living bodies.
+The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved; the public deserved clarity. The second announced that the Veld attribution had been corrected, its historical restriction restored, and current responsibility placed with the appropriate living bodies.
 
-No one had answered who accepted it as a current independent review when the emergency setting was approved.
+Neither paragraph answered who had accepted the old report as a current independent review when the emergency setting was approved.
 
 The third paragraph named Korenmaat.
 
@@ -36,7 +36,7 @@ Moth opened the correction receipt. Keuning’s office had acknowledged it befor
 
 Anouk arrived without breakfast. Moth offered her the other slice of toast. It was cold and had no butter. Anouk ate it while reading the paragraph about her father.
 
-His circle was acknowledged as one source of historical overreach. The account made that circle a sufficient boundary around the problem without explicitly saying it was the whole network.
+Her father’s circle was named as one source of “historical overreach”—drawn as a sufficient boundary around the problem without explicitly claiming nobody else had been involved.
 
 “This is how they let him survive,” Anouk said.
 
@@ -48,21 +48,21 @@ She turned to the Arnhem paragraph.
 
 **The 2041 archive fire accelerated already-planned custody transitions and contributed to later reliance on successor classifications. Post-incident arrangements are being corrected through current review.**
 
-It did not mention the instruction separating nominators from eligibility before the fire. It did not mention the assessor who later declined to certify independence without the missing support. Those were in Ruth’s submission. The disclosure could not treat their absence as something its authors had not yet been told.
+It did not mention Keuning’s 18 June instruction leaving nominators out of the catalogue before the fire. It did not mention the 2043 assessor declining to certify independence without the missing support. Both records were already in Ruth’s submission; the disclosure could not treat their absence as something its authors had not yet been told.
 
 “Do they think nobody will compare them?” Anouk asked.
 
 “Most people won’t have to. They’ll be given this first.”
 
-The public summaries arrived within minutes. Legacy mentoring arrangements reviewed. Historical ambiguities corrected. Dufour cooperating. Founder-linked allegations partly anticipated by disclosure.
+The public summaries arrived within minutes. *Legacy mentoring arrangements reviewed. Historical ambiguities corrected. Dufour cooperating. Founder-linked allegations partly anticipated by disclosure.*
 
 Pieter called. He was angry before anyone had asked him to be careful.
 
-“They have restored the restriction in the old document and kept the resulting assurance in the current system.”
+“They restored the restriction in the old document and left the resulting approval standing in the current system.”
 
 “Yes,” Moth said.
 
-“The correction should make the current reliance harder to defend. They’ve used it to say the problem has been resolved.”
+“The correction should make current reliance harder to defend. They’ve used it to say the problem has been resolved.”
 
 He wanted to publish the technical comparison immediately. Ruth, listening on the same call, told him to publish it under his own name if he chose. He would need to state which part of the original design remained his and which part the new package changed.
 
@@ -96,15 +96,15 @@ Anouk moved to the window. A delivery cart was waiting while two people disagree
 
 Moth left her alone by the window. The toast was still inside the unplugged machine. She turned it upside down over the sink and shook until the piece fell out, together with months of crumbs.
 
-At 09:06 the forum recommended integrating the preliminary disclosure before considering additional submissions. Ruth’s request now risked being classified as a dispute about an account already corrected through proper review.
+At 09:06 the forum recommended integrating the preliminary disclosure as the baseline before considering other filings. If that passed, Ruth’s challenge risked being treated as a dispute over an account already corrected through proper review.
 
 Ruth called again.
 
-“The correction receipt gets us a hearing,” she said. “The chair will hear a present contradiction. They will try to keep everything else historical.”
+“Hélène’s correction receipt gets us a hearing,” she said. “The chair will hear a present contradiction. They will try to treat everything else as historical.”
 
-“Can they suspend the source family?”
+“Can they suspend both chains?”
 
-“If we establish that current reliance remains defective. The old story alone won’t do it.”
+“Only if we establish that current reliance remains defective. The old story alone won’t do it.”
 
 Anouk turned from the window.
 

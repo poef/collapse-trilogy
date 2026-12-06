@@ -20,7 +20,7 @@ Anke answered on the third ring.
 
 “Yes, now you are.”
 
-There was enough silence afterward for me to understand that this was not a useful answer.
+There was enough silence afterwards for me to understand that this was not a useful answer.
 
 “Mam called the hostel twice. The first time they said they didn’t know where you were, and the second time they said half the guests had gone out.”
 
@@ -68,7 +68,7 @@ She waited.
 
 I watched a man at the next telephone argue with the operator. Outside the glass booth, people were buying newspapers with headlines large enough to read from across the street.
 
-“My hands shook afterward,” I said. “I noticed that.”
+“My hands shook afterwards,” I said. “I noticed that.”
 
 “Oh, Pieter.”
 
@@ -156,7 +156,7 @@ Each salvaged box offered eight serial ports on the ring.
 
 “One. It’s going over there.”
 
-He pointed toward a building farther away.
+He pointed towards a building farther away.
 
 “Our building is closer,” I said.
 

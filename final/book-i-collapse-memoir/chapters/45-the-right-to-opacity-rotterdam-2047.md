@@ -46,7 +46,7 @@ Later that week, Samira met Pieter in a restaurant near the river. There were no
 
 Pieter moved carefully when he sat. The effort was small enough that the room helped him conceal it, shifting the chair before his hand reached the back.
 
-He was seventy-six now. Assistance had become most convincing in the places where pride was slowest. Conversations arrived with names restored and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about his fatigue without being told he had authorized them.
+He was seventy-six now. Assistance had become most convincing in the places where pride was slowest. Conversations arrived with names restored and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about his fatigue without being told he had authorised them.
 
 The world was kind to him in ways no person could have sustained.
 

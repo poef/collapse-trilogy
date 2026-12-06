@@ -4,7 +4,7 @@ Renske accepted a job in Delft before she told me she had applied for it.
 
 This was not how she described the sequence.
 
-According to Renske, she had mentioned the vacancy in January, discussed the interview in February and told me she expected an offer in March. According to me, she had described a project, a meeting and an organization whose funding had not yet been approved.
+According to Renske, she had mentioned the vacancy in January, discussed the interview in February and told me she expected an offer in March. According to me, she had described a project, a meeting and an organisation whose funding had not yet been approved.
 
 Both accounts contained the same conversations.
 
@@ -110,7 +110,7 @@ The kitchen table had become one of the things she was leaving. Its surface carr
 
 “Because the move is what I can tell you.”
 
-She looked toward the balcony door. The latch had finally been replaced. The new handle closed without needing to be lifted.
+She looked towards the balcony door. The latch had finally been replaced. The new handle closed without needing to be lifted.
 
 “I don't know whether I want to live here anymore,” she said.
 
@@ -264,6 +264,6 @@ In the background someone carried something up the stairs and complained about t
 
 “Good night.”
 
-Afterward I checked the timetable to Delft.
+Afterwards I checked the timetable to Delft.
 
 The next train left in thirty-eight minutes.

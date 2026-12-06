@@ -4,7 +4,7 @@ The cathedral was open for Mass and closed for tourists.
 
 This produced a queue of visitors asking whether they counted as worshippers. A man at the rope answered in Spanish, English and French. He had no test for sincerity. People who said they wished to pray were admitted through a side aisle. Several immediately photographed the ceiling.
 
-I had come because of Renske’s photograph from Spain: nave, tourists looking upward, people seated in a side chapel. At the time I had enlarged the roof. Ten years later, I found the side chapel more difficult to ignore.
+I had come because of Renske’s photograph from Spain: nave, tourists looking upwards, people seated in a side chapel. At the time I had enlarged the roof. Ten years later, I found the side chapel more difficult to ignore.
 
 The cathedral did not produce the physical dislocation I remembered from Canterbury.
 
@@ -38,7 +38,7 @@ After the service, the rope was removed. Tour groups entered. The congregation d
 
 I found the place from Renske’s photograph.
 
-The scaffolding was gone. Three local women stood beside the memorial in the side chapel, speaking with the low intensity of people discussing another person’s behaviour. One pointed toward the altar. The others disagreed.
+The scaffolding was gone. Three local women stood beside the memorial in the side chapel, speaking with the low intensity of people discussing another person’s behaviour. One pointed towards the altar. The others disagreed.
 
 I sent Renske a photograph.
 

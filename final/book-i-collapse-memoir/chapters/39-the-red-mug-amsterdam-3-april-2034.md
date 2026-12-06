@@ -48,7 +48,7 @@ Leila knocked at the time they had agreed, waited, then entered.
 
 Samira hated the waiting. It was considerate. It also meant Leila knew she might need time to discover why someone was at the door.
 
-“You are dressed,” Leila said.
+“You are ready,” Leila said.
 
 “Congratulations to me.”
 
@@ -150,7 +150,7 @@ The recording ended with the sound of the red mug being put down too hard. It ca
 
 “Stay until ten,” she said.
 
-Leila washed a clean plate and then washed it again. She did not ask about tea; the tea already existed.
+Leila checked the battery level on the case and then checked it again. She did not ask about tea; the tea already existed.
 
 The household channel changed while they waited.
 
@@ -172,7 +172,7 @@ The dread found its object.
 
 It did not disappear. It acquired direction.
 
-Samira stood so quickly the chair struck the wall. The apartment offered a route using Tariq’s disruption report. Leila reached for her bag.
+Samira stood so quickly the chair struck the wall. The apartment offered a route using Tariq’s disruption report. Leila started towards the hooks by the door.
 
 “No,” Samira said.
 

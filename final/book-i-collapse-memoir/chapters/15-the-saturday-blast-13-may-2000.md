@@ -56,4 +56,4 @@ I told him his mother had asked me to tell him to come home.
 [23:49] <JeroenT> she mentioned that
 ```
 
-The channel continued with names I did not recognize.
+The channel continued with names I did not recognise.

@@ -16,7 +16,7 @@ Renske’s mother called at seven thirteen and asked whether the market still op
 
 Renske did not know which other one. On the table lay the energy agreement she had been reading since five. Each revision gave the communal laundry a vote in the cooperative. Her mother said she had minutes to write for the neighbourhood archive. Renske promised to call later.
 
-At nine, Monique arrived at Middennet with two paper folders. The energy agent had rejected their authorization again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
+At nine, Monique arrived at Middennet with two paper folders. The energy agent had rejected their authorisation again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
 
 “The laundry still votes,” Monique said.
 
@@ -44,7 +44,7 @@ Her bicycle was downstairs. On her screen, the municipal call was twenty minutes
 
 Monique held out her hand for the bicycle key. Renske took it from her pocket and gave it to her. She did not thank her.
 
-The municipal official joined seven minutes late. His agent summarized the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
+The municipal official joined seven minutes late. His agent summarised the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
 
 While she spoke, Monique sent:
 

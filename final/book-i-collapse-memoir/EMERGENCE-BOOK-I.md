@@ -102,7 +102,7 @@ The crowd put me down.
 
 My shoe slipped. I caught it before it came off, hopping once on the other foot, and a hand appeared beneath my elbow. I never saw whose. By the time I had my balance, the hand was gone.
 
-Ahead, the guard on the step turned toward the booth.
+Ahead, the guard on the step turned towards the booth.
 
 The crowd quietened.
 
@@ -110,7 +110,7 @@ Not all at once. The chant broke apart near the front and the silence passed bac
 
 The guard disappeared inside.
 
-Every face around me tilted toward the empty step.
+Every face around me tilted towards the empty step.
 
 A woman had climbed onto something to see. Her hand rested on my shoulder as though we knew each other. She was crying, though nothing had happened. She wiped her face with her sleeve and leaned farther forward.
 
@@ -124,7 +124,7 @@ The other guard shook his head.
 
 The crowd leaned forward. The woman’s weight came down on my shoulder and I braced myself. One of the guards looked up.
 
-One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned toward the booth, then toward the barrier, then back toward the crowd.
+One raised both hands. He said something to the people immediately in front of him. They shouted questions back. He turned towards the booth, then towards the barrier, then back towards the crowd.
 
 For a moment nobody moved.
 
@@ -166,7 +166,7 @@ For an instant there was only white. When I could see again, the booth was behin
 
 “Pieter!”
 
-I turned toward the voice.
+I turned towards the voice.
 
 Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No one I knew.
 
@@ -174,7 +174,7 @@ Faces. Hats. A bottle raised in salute. A man standing on the roof of a car. No 
 
 I called back, but someone beside me shouted something similar. Someone else answered. I couldn’t tell whether they had heard me or were calling for somebody of their own.
 
-I tried to stay turned toward the voice. We hadn’t agreed where to meet if we lost each other. Another shout went up ahead and I looked round before I could stop myself. I didn’t want to miss it.
+I tried to stay turned towards the voice. We hadn’t agreed where to meet if we lost each other. Another shout went up ahead and I looked round before I could stop myself. I didn’t want to miss it.
 
 The road narrowed between a fence and a line of parked cars.
 
@@ -200,7 +200,7 @@ I looked back for the person who had called me, but all I could see was the woma
 
 There were people beyond the fence running alongside us. They shouted and reached through the wire, and I reached out too. My fingers struck somebody’s palm. The hand closed around mine for less than a second. A man’s face appeared between the links, eyes wide, laughing or crying. I tried to hold on long enough to say something, but the crowd pulled me onward.
 
-Beyond the end of the fence there was open pavement, though we were still pressed together. People began stepping out toward the parked cars. A shoulder moved away from mine and the man in the leather coat was suddenly three steps ahead. I followed him, almost catching up, until someone crossed between us to reach a woman waiting with a bottle.
+Beyond the end of the fence there was open pavement, though we were still pressed together. People began stepping out towards the parked cars. A shoulder moved away from mine and the man in the leather coat was suddenly three steps ahead. I followed him, almost catching up, until someone crossed between us to reach a woman waiting with a bottle.
 
 Then nobody touched me.
 
@@ -230,7 +230,7 @@ The words came out too loud. Nobody cared.
 
 Behind me, another cheer began at the checkpoint. I looked back in time to see the barrier rising higher, although it was already high enough. Perhaps someone had touched it. Perhaps nothing had happened at all.
 
-The cheer spread anyway. I turned with the people around me, then looked back toward the car to make sure the arm was still there.
+The cheer spread anyway. I turned with the people around me, then looked back towards the car to make sure the arm was still there.
 
 It was. I waved again and began squeezing between the people standing in the road.
 
@@ -256,7 +256,7 @@ Anke answered on the third ring.
 
 “Yes, now you are.”
 
-There was enough silence afterward for me to understand that this was not a useful answer.
+There was enough silence afterwards for me to understand that this was not a useful answer.
 
 “Mam called the hostel twice. The first time they said they didn’t know where you were, and the second time they said half the guests had gone out.”
 
@@ -304,7 +304,7 @@ She waited.
 
 I watched a man at the next telephone argue with the operator. Outside the glass booth, people were buying newspapers with headlines large enough to read from across the street.
 
-“My hands shook afterward,” I said. “I noticed that.”
+“My hands shook afterwards,” I said. “I noticed that.”
 
 “Oh, Pieter.”
 
@@ -392,7 +392,7 @@ Each salvaged box offered eight serial ports on the ring.
 
 “One. It’s going over there.”
 
-He pointed toward a building farther away.
+He pointed towards a building farther away.
 
 “Our building is closer,” I said.
 
@@ -528,7 +528,7 @@ The conversation moved too quickly.
 
 A joke about the university rector became a discussion of a Unix command, became a story about someone’s failed date, became an argument over whether the onions were burning. I understood each transition after it had happened. By then everyone else had already moved again.
 
-After a while Inge turned toward me.
+After a while Inge turned towards me.
 
 “Have you said anything since I arrived?”
 
@@ -566,7 +566,7 @@ Marit lifted the lid of the pan.
 
 Koen looked at the terminal, then held out his plate. I went back to the table too.
 
-The fault was still there afterward.
+The fault was still there afterwards.
 
 We walked across campus in a group that gradually lost members to other conversations and destinations. The night was cold. Eva and Inge went ahead, arms linked, still discussing the protest, then turned back for something Eva had forgotten. Koen carried tools. Marit carried the association keys and a container of leftover food.
 
@@ -684,7 +684,7 @@ Marit put the pan back on the stove while we cleared enough space to sit down. K
 
 I took it and tried two lids. Neither fitted. Marit told me the right one was probably at Eva’s, and Eva called from the doorway that hers was blue.
 
-Koen pushed the larger lid toward me.
+Koen pushed the larger lid towards me.
 
 “Keep it upright.”
 
@@ -780,7 +780,7 @@ He pushed himself out far enough to answer. Eva gathered two of the sheets and l
 
 She moved her chair aside. I sat at the other terminal and entered the maze. The same room description filled the screen. A pile of coins lay on the floor.
 
-I kept choosing south or east, working toward the bottom right corner. When the direction I wanted disappeared, I went out and came back for a fresh pair of exits. Eva tried to follow with her pencil, then watched my hands.
+I kept choosing south or east, working towards the bottom right corner. When the direction I wanted disappeared, I went out and came back for a fresh pair of exits. Eva tried to follow with her pencil, then watched my hands.
 
 In two rooms near the southeast corner I had made an exception: one direction would never appear. A few quick returns made that refusal visible. I knew to look for it.
 
@@ -841,7 +841,7 @@ My title appeared whenever I spoke: **Pieter the Wizard**.
 
 It meant I could create rooms, repair objects and accidentally delete everyone’s possessions. It was an ordinary title inside the game. Still, the first time someone used it without irony, the word settled around me like a coat that happened to fit.
 
-Conversation was easier there. The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upward. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands.
+Conversation was easier there. The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upwards. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands.
 
 Eva put the folded sheets beside the keyboard. She left one flat, with the pencil across it, and went to see whether Marit wanted coffee.
 
@@ -916,7 +916,7 @@ The flaw let an ordinary account gain control of the machine. The repair changed
 [01:58] <Kain> we don't have to replace everything tonight
 ```
 
-I turned toward Eva.
+I turned towards Eva.
 
 “It works.”
 
@@ -1038,7 +1038,7 @@ That was a different requirement.
 
 Eva closed her book.
 
-“Some of the machines we found independently afterward,” I said. “The original route may have been yours, but—”
+“Some of the machines we found independently afterwards,” I said. “The original route may have been yours, but—”
 
 Koen pushed the empty chair under the table.
 
@@ -1088,7 +1088,7 @@ Koen opened the lid, pulled out the strips and tore the rest by hand.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
-Not long afterward, unauthorized access acquired a clearer legal meaning. Someone would mention an unguarded system and somebody else would ask how many years it was worth. Some people stopped. Others stopped talking about it.
+Not long afterwards, unauthorised access acquired a clearer legal meaning. Someone would mention an unguarded system and somebody else would ask how many years it was worth. Some people stopped. Others stopped talking about it.
 
 Koen still came on Thursdays.
 
@@ -1186,7 +1186,7 @@ Eva had been silent for nearly an hour. I had thought she had gone to bed.
 <Lemma> don't
 ```
 
-She joined him in the maze. I watched them work toward the southeast corner, separate, find one another again. Once she went back for him and they both ended up farther away. I kept my hands off the keyboard.
+She joined him in the maze. I watched them work towards the southeast corner, separate, find one another again. Once she went back for him and they both ended up farther away. I kept my hands off the keyboard.
 
 When they reached the courtyard, he asked whether there was anything worth seeing beyond it. Eva took him south. I followed them into the crypt, where he asked why the dead man was standing up.
 
@@ -1200,7 +1200,7 @@ The subject was:
 
 **JANUS COLLECTIVE ACTIVITY FROM YOUR NETWORK**
 
-It listed three machines. Two were at student addresses I recognized. I did not recognize the third address.
+It listed three machines. Two were at student addresses I recognised. I did not recognise the third address.
 
 I asked the helpdesk to contact the two students and arrange a time when we could look at their machines. Then I called Koen.
 
@@ -1216,7 +1216,7 @@ I asked the helpdesk to contact the two students and arrange a time when we coul
 
 “Neither have I.”
 
-He asked me to read out the addresses. He did not recognize the third one either.
+He asked me to read out the addresses. He did not recognise the third one either.
 
 “I’ll come round after work,” he said.
 
@@ -1232,7 +1232,7 @@ I typed:
 
 Koen asked privately why. I said Janus had two faces and a collective could contain any number of people, including zero. He said that was unnecessarily educated.
 
-For a while it was useful. We sometimes put JANUS in our temporary files. When someone asked who had been on a machine, the name was already there for them to find. People who had never met could appear to belong to the same organization. We did not discourage this.
+For a while it was useful. We sometimes put JANUS in our temporary files. When someone asked who had been on a machine, the name was already there for them to find. People who had never met could appear to belong to the same organisation. We did not discourage this.
 
 Then Koen got caught, and we stopped using it.
 
@@ -1248,7 +1248,7 @@ The third address in the Swedish complaint belonged to a Danish university. Eva 
 
 “We’ve been busy.”
 
-There was a logo too: two faces and some incorrect Latin. I got as far as explaining a case ending before Koen asked where the knife was. The accompanying text described a European network opposed to centralized control of information.
+There was a logo too: two faces and some incorrect Latin. I got as far as explaining a case ending before Koen asked where the knife was. The accompanying text described a European network opposed to centralised control of information.
 
 “That wasn’t what it was for,” I said.
 
@@ -1264,7 +1264,7 @@ He began to laugh. Eva saved the logo, losing one face's nose in the process.
 
 One of our students had been compromised; we spent an afternoon reinstalling his machine. The other had moved and lent an account to a friend. I sent the university what we knew and asked Sweden to contact Denmark directly. Being chairman meant answering for the name in a way inventing it never had.
 
-I tried to trace who had adopted it. Every person sent me to somebody else. People were arguing over membership and whether rules would violate Janus's decentralized origins. It had existed for less than a year.
+I tried to trace who had adopted it. Every person sent me to somebody else. People were arguing over membership and whether rules would violate Janus's decentralised origins. It had existed for less than a year.
 
 Marit suggested I tell them I had invented it. The person I told asked for proof, then asked which cell I belonged to. I disconnected.
 
@@ -1300,7 +1300,7 @@ A week later I received an email from someone I had never met.
 
 The message contained only three lines.
 
-> We are reorganizing the archive.
+> We are reorganising the archive.
 > Your early material is incomplete.
 > Do you still have the original JANUS files?
 
@@ -1492,7 +1492,7 @@ She unwrapped the bread again and sat on the edge of the table.
 
 “Five minutes, then.”
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 By Friday, the paths had become broad strips of flattened grass. People arrived carrying desktop computers wrapped in towels, monitors strapped into car seats, cable, bedding and tents they had never assembled. Near registration, someone planted a fake gravestone for Bill Gates. A woman passing it left a flower.
 
@@ -1690,7 +1690,7 @@ She looked at me and began laughing again.
 
 The soup was cold. I had two bowls.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 After dinner, the camp became less legible.
 
@@ -1872,7 +1872,7 @@ I put my wrist in the water.
 
 She laughed harder.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Saturday morning, thunder moved across the polder before the rain arrived.
 
@@ -1910,7 +1910,7 @@ Sunday morning began with a queue for coffee and a dispute about whether coffee 
 
 The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
 
-I joined the queue with the bucket. Someone farther back called me Pvos. A man behind me heard the name and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee. At the front of the queue, he noticed my knee.
+I joined the queue with the bucket. Someone farther back called me Pvos. A man behind me heard the name and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved towards coffee. At the front of the queue, he noticed my knee.
 
 “Horsefly?”
 
@@ -1934,7 +1934,7 @@ The French participant looked at me. I looked at him.
 
 He closed the terminal window and checked the cable again.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Sunday afternoon, the clotheslines in the network tent began to empty. Participants leaving for long journeys returned their pegs. Some asked whether they could keep them. Joris told them to wait until their computer was disconnected.
 
@@ -2028,7 +2028,7 @@ She took the path towards the road. Twice she stopped to say goodbye to someone.
 
 I raised my hand. She raised hers.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Monday, we pulled the cables out of the grass.
 
@@ -2412,13 +2412,13 @@ Renske put on her coat.
 
 “It is still after lunch.”
 
-She looked toward the door Sander had closed. “I did not come here to referee your company.”
+She looked towards the door Sander had closed. “I did not come here to referee your company.”
 
 “I did not ask you to.”
 
 “No. You forgot I had come at all.”
 
-We walked because it was too late for the plan we had made. At the corner Renske turned toward the shops. She needed bread and washing powder. I carried the bag back to her apartment and stayed for tea.
+We walked because it was too late for the plan we had made. At the corner Renske turned towards the shops. She needed bread and washing powder. I carried the bag back to her apartment and stayed for tea.
 
 The next morning I went to Sander’s house.
 
@@ -2450,7 +2450,7 @@ The corridor contained posters, newsletters and half-packed boxes. Two people as
 
 “I can see that.”
 
-She looked back toward the meeting room.
+She looked back towards the meeting room.
 
 “I have half an hour.”
 
@@ -2510,13 +2510,13 @@ The refrigerator started in the kitchen.
 
 “Yes,” I said.
 
-She pushed one of the containers toward me. “Eat before it gets colder.”
+She pushed one of the containers towards me. “Eat before it gets colder.”
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
 At eleven fifty-eight, every clock in the room showed a different time.
 
-The hosting company had synchronized its servers. Our workstations had been checked, corrected and checked again. The wall clock above the office door remained four minutes slow because nobody trusted it enough to repair it and everyone trusted it enough to use while making coffee.
+The hosting company had synchronised its servers. Our workstations had been checked, corrected and checked again. The wall clock above the office door remained four minutes slow because nobody trusted it enough to repair it and everyone trusted it enough to use while making coffee.
 
 We had spent months testing Y2K. Raster used four-digit years; imported customer records and other people’s software were another matter. One old machine rejected 2000 and accepted 1900 without complaint. Ivo kept paper contact lists beside the monitors.
 
@@ -2560,7 +2560,7 @@ Renske left shortly after two. I walked her through the empty bank corridors to 
 
 “It is.”
 
-She kissed me again, then cycled toward the fireworks.
+She kissed me again, then cycled towards the fireworks.
 
 At four, people slept in chairs and beneath desks. Ivo and I walked past the racks checking lights that told us little we had not already seen on the monitors.
 
@@ -2624,7 +2624,7 @@ I told him his mother had asked me to tell him to come home.
 [23:49] <JeroenT> she mentioned that
 ```
 
-The channel continued with names I did not recognize.
+The channel continued with names I did not recognise.
 
 ## Cash damage
 
@@ -2772,7 +2772,7 @@ He stared at the screen behind me.
 
 I closed the account window. When he turned to his own machine, I wanted to open it again.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The first envelope came back from an office park outside Amsterdam with **ADDRESSEE UNKNOWN** stamped across the window.
 
@@ -2968,6 +2968,8 @@ When I think of those years without the text in front of me, I remember going pl
 I was usually responsible for fitting everything into the car. I liked being good at it. Renske would stand beside the things still on the pavement and ask whether there would be room for her. There always was, although once I had to ask her to hold something until we reached the motorway. By then she was asleep beneath it.
 
 There is a photograph somewhere of the two of us asleep in a car. I know it exists because I remember objecting to it. I have not found it yet.
+
+When I look at the records from those same years, the car is rarely in them. There are company filings, legal correspondence, a press cutting Koen taped to a door, and more than one arrangement I thought I had left cleanly. Money had stopped being the thing that decided my week. I noticed the relief immediately. It took longer to notice what else went with it.
 
 <div class="page-break"></div>
 
@@ -3423,7 +3425,7 @@ He wrote the sentence down. We won the work.
 
 Above Koen's handwriting, the photograph showed the locked corridor, a strip of light from Ivo's server room and me standing where Bram and the monitor had been.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The following year, a conference placed me between a bank economist and a man who had founded three Internet companies, two of them after the first had failed. The session was called **SEEING THE NEXT CRASH**. I objected. The organiser said the title was already on four hundred folders.
 
@@ -3479,7 +3481,7 @@ She checked the empty bracket where the light had been.
 
 At the restaurant the reservation was under **Vos Software**. Renske laughed hard enough that the waiter looked concerned. I didn't explain why it was funny.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 Lotte came to the foundation meeting the following week. She worked for the agency managing the new site and had a list of things its staff had tried to change themselves.
 
@@ -3595,7 +3597,7 @@ The first shop had three screens above a row of travel cases. Two showed a woman
 
 “No,” Lotte said. “That is the television being on the wrong input.”
 
-The player did better. When the office fax interrupted its connection, the film continued. That night it finished collecting tomorrow's campaign and switched the local copy into the playlist. The manager rang to ask whether he could leave during the next upload. He stayed on the telephone until it reached two percent.
+The player did better. When the office fax interrupted its connection, the film continued. That night it finished collecting tomorrow's campaign and switched the local copy into the playlist. The manager rang to ask whether he could leave during the next upload. He stayed on the telephone until it reached two per cent.
 
 Daan Verhoef saw three hundred shops where we had installed three screens. His group would sell, source and deploy; Framewerk would build the software and receive shares. I put in twenty thousand euros personally and another twenty through Framewerk. This time I brought the proposal home before investing. Renske asked what I would actually be doing. We talked until she had to leave for a meeting. I still had the proposal open when she returned.
 
@@ -3685,6 +3687,24 @@ Our lawyer put my email on the table.
 
 He asked where we had agreed what it meant. I kept opening emails while he waited.
 
+In the autumn Daan’s investors offered to settle for a third of the unpaid invoices if we dropped the hardware claim.
+
+Lotte brought the letter into the back room and laid it beside the kettle.
+
+“Take it,” she said.
+
+“They shipped fifty machines that fail in a warm cupboard and billed us for their own release notes.”
+
+“We have three museum sites waiting and two people who haven’t taken a full week off since May.” She looked at the boxes of returned players stacked beneath the window. “The company can survive losing that money, Pieter. It cannot survive you spending another year proving what equivalent means.”
+
+“I’m paying the legal costs myself.”
+
+“You’re not paying my Thursdays.” She tapped the letter once. “Or Farid’s, when the lawyers want another chronology of a bug we fixed two winters ago.”
+
+I told her that signing their draft meant accepting that the fault had been ours. She said nobody outside that room cared whose fault a shop player had been in 2006.
+
+I did not sign. I asked Farid for one more set of logs; by the next month, Lotte and he were deciding the website schedule without waiting for me to come back from the lawyer’s office.
+
 The case lasted long enough for the product to become old. Connections improved; screens became cheaper. Some original players went on working while we reconstructed decisions for experts. I remember those years through filings and hearings, which is one of the things I regret about them. Framewerk had gone back to websites. I was still spending a day a week on the dispute, then two before each filing, then whole months. Renske learned the names of lawyers she had never met.
 
 “When's the hearing?” she asked over dinner.
@@ -3757,7 +3777,7 @@ Then I stopped having a desk.
 
 Lotte became managing director. Farid took responsibility for architecture and immediately changed two decisions he had opposed for years. The platform did not collapse. Customers continued calling the correct people.
 
-At a conference, the organizer printed **Pieter Vos, Pieter Vos Software** beneath my name again.
+At a conference, the organiser printed **Pieter Vos, Pieter Vos Software** beneath my name again.
 
 I sent the badge to Koen.
 
@@ -3769,7 +3789,7 @@ Renske accepted a job in Delft before she told me she had applied for it.
 
 This was not how she described the sequence.
 
-According to Renske, she had mentioned the vacancy in January, discussed the interview in February and told me she expected an offer in March. According to me, she had described a project, a meeting and an organization whose funding had not yet been approved.
+According to Renske, she had mentioned the vacancy in January, discussed the interview in February and told me she expected an offer in March. According to me, she had described a project, a meeting and an organisation whose funding had not yet been approved.
 
 Both accounts contained the same conversations.
 
@@ -3875,7 +3895,7 @@ The kitchen table had become one of the things she was leaving. Its surface carr
 
 “Because the move is what I can tell you.”
 
-She looked toward the balcony door. The latch had finally been replaced. The new handle closed without needing to be lifted.
+She looked towards the balcony door. The latch had finally been replaced. The new handle closed without needing to be lifted.
 
 “I don't know whether I want to live here anymore,” she said.
 
@@ -4029,7 +4049,7 @@ In the background someone carried something up the stairs and complained about t
 
 “Good night.”
 
-Afterward I checked the timetable to Delft.
+Afterwards I checked the timetable to Delft.
 
 The next train left in thirty-eight minutes.
 
@@ -4042,6 +4062,8 @@ Sidetone occupied a low building beside the railway in Nieuwegein. Its fourteen 
 I bought a controlling share. Arjen kept enough ownership to object and enough office hours to ask why I was doing things he had already tried. He introduced me as an investor. Someone asked what I owned here.
 
 “Mostly money at the moment,” Arjen said.
+
+I had been living alone for three years. Pieter Vos Software did not need me, Framewerk ran better without my meetings, and the apartment near the railway stayed exactly as I had left it whenever I returned from a trip. When Arjen offered the stake, I told myself the carrier agreements were interesting. Mostly I wanted a room where something broke and people still needed another pair of hands.
 
 I took a desk near the technical team. Maaike ran operations, Yusuf maintained the switching platform and Ellen dealt with billing and number transfers. People took questions past me to Arjen. I read the carrier agreements and listened to the answers.
 
@@ -4065,7 +4087,7 @@ I opened the carrier agreement. There was an emergency route we could use withou
 
 I had the number because the account manager had taken me to lunch after the acquisition. He answered on the first attempt.
 
-I asked for someone who could tell Maaike what the carrier was doing. He began describing the escalation process. Through the glass, I could see Yusuf turn his monitor toward Ellen. She pointed at something and he moved the keyboard to let her type. I wanted to hear them.
+I asked for someone who could tell Maaike what the carrier was doing. He began describing the escalation process. Through the glass, I could see Yusuf turn his monitor towards Ellen. She pointed at something and he moved the keyboard to let her type. I wanted to hear them.
 
 “Can you get that person on this call?” I asked.
 
@@ -4091,7 +4113,7 @@ The cathedral was open for Mass and closed for tourists.
 
 This produced a queue of visitors asking whether they counted as worshippers. A man at the rope answered in Spanish, English and French. He had no test for sincerity. People who said they wished to pray were admitted through a side aisle. Several immediately photographed the ceiling.
 
-I had come because of Renske’s photograph from Spain: nave, tourists looking upward, people seated in a side chapel. At the time I had enlarged the roof. Ten years later, I found the side chapel more difficult to ignore.
+I had come because of Renske’s photograph from Spain: nave, tourists looking upwards, people seated in a side chapel. At the time I had enlarged the roof. Ten years later, I found the side chapel more difficult to ignore.
 
 The cathedral did not produce the physical dislocation I remembered from Canterbury.
 
@@ -4125,7 +4147,7 @@ After the service, the rope was removed. Tour groups entered. The congregation d
 
 I found the place from Renske’s photograph.
 
-The scaffolding was gone. Three local women stood beside the memorial in the side chapel, speaking with the low intensity of people discussing another person’s behaviour. One pointed toward the altar. The others disagreed.
+The scaffolding was gone. Three local women stood beside the memorial in the side chapel, speaking with the low intensity of people discussing another person’s behaviour. One pointed towards the altar. The others disagreed.
 
 I sent Renske a photograph.
 
@@ -4143,7 +4165,7 @@ Leila sat beside the woman and watched the signal trace rather than the cursor.
 
 The woman looked towards the upper-left square. The cursor did not move. She closed her eyes, opened them and tried again.
 
-A line rose above the noise. The cursor travelled left, stopped, then drifted upward until it entered the square.
+A line rose above the noise. The cursor travelled left, stopped, then drifted upwards until it entered the square.
 
 A tone sounded. The woman smiled. The movement had taken eleven seconds.
 
@@ -4395,7 +4417,7 @@ She read the figures again.
 
 “So do I.”
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The departing investor wanted more for his shares and a claim on future licensing revenue. I wanted most of the money to go into the company. It took another fortnight to agree.
 
@@ -4431,7 +4453,7 @@ Transport for Henk. Tuesday.
 
 I approved it.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Tuesday Henk arrived forty minutes late. Noor came out of the laboratory wearing one glove and carrying a cable in her teeth.
 
@@ -4575,7 +4597,7 @@ Pieter hung his coat over a chair and followed her.
 
 The music returned while they were looking through the claims. Someone turned it down because the chairman could not hear. There was no more sitting with Pieter by the window. He stayed until about nine, mostly listening, and carried two folding chairs downstairs when Monique asked the nearest person.
 
-The chairman’s agent had summarized his departure as unanimous, with no discrepancy found. Renske saved the recording with **Human minutes to follow** and closed it before she could begin writing them.
+The chairman’s agent had summarised his departure as unanimous, with no discrepancy found. Renske saved the recording with **Human minutes to follow** and closed it before she could begin writing them.
 
 On the tram home, Pieter wrote:
 
@@ -4863,7 +4885,7 @@ Saskia selected:
 
 My system, running in parallel, produced the sequence I still thought of as held-open.
 
-Saskia turned toward me and composed another line.
+Saskia turned towards me and composed another line.
 
 > DO NOT STEAL MY KNOCK.
 
@@ -4879,7 +4901,7 @@ Those desires occupied the same budget.
 
 ### January
 
-A software update cut calibration time by forty percent and erased two patterns I had learned over eighteen months.
+A software update cut calibration time by forty per cent and erased two patterns I had learned over eighteen months.
 
 The model was cleaner, more stable and easier for new users.
 
@@ -4939,7 +4961,7 @@ Renske’s mother called at seven thirteen and asked whether the market still op
 
 Renske did not know which other one. On the table lay the energy agreement she had been reading since five. Each revision gave the communal laundry a vote in the cooperative. Her mother said she had minutes to write for the neighbourhood archive. Renske promised to call later.
 
-At nine, Monique arrived at Middennet with two paper folders. The energy agent had rejected their authorization again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
+At nine, Monique arrived at Middennet with two paper folders. The energy agent had rejected their authorisation again. They would have to show the municipality that all three records referred to the same decision to share power between the exchange, the school and the housing blocks.
 
 “The laundry still votes,” Monique said.
 
@@ -4967,7 +4989,7 @@ Her bicycle was downstairs. On her screen, the municipal call was twenty minutes
 
 Monique held out her hand for the bicycle key. Renske took it from her pocket and gave it to her. She did not thank her.
 
-The municipal official joined seven minutes late. His agent summarized the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
+The municipal official joined seven minutes late. His agent summarised the matter as a dispute over membership eligibility. Renske spent half an hour explaining that everyone agreed who the members were; the system could not express the thing they owned together.
 
 While she spoke, Monique sent:
 
@@ -5213,7 +5235,7 @@ Two of the excluded users had been told to shorten their sessions. The model tre
 
 “Why didn’t I see this?” I asked.
 
-“You did. Your agent summarized it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
+“You did. Your agent summarised it as four edge cases requiring manual follow-up. I assumed you had read the original before the meeting.”
 
 I opened the message. Seven paragraphs sat behind the sentence I remembered. I read them while everyone waited. There was a link to the trace Iris and Noor had worked on that Sunday.
 
@@ -5265,7 +5287,7 @@ She nodded and went to get her lunch.
 
 At the salary review, I wore it.
 
-Afterward, people began asking whether I would have it on before difficult meetings.
+Afterwards, people began asking whether I would have it on before difficult meetings.
 
 Nobody asked me to bring the uninstrumented version instead.
 
@@ -5425,7 +5447,7 @@ For the first time, people asked where they could buy the person I appeared to b
 
 ## The option — 2033
 
-Renske’s mother was found on a tram toward Haarlem without a ticket.
+Renske’s mother was found on a tram towards Haarlem without a ticket.
 
 Her shopping bag contained three library books, a jar of mustard and the remote control from her television. She knew her name and Renske’s number, which she gave to the transit officer. She did not know why she had left home.
 
@@ -5455,7 +5477,7 @@ A low unresolved line formed.
 
 “Pieter.”
 
-I stopped tracing the organization.
+I stopped tracing the organisation.
 
 “I do not want your company involved,” she said.
 
@@ -5513,7 +5535,7 @@ In the kitchen, Renske had put both cups in the sink.
 
 Renske nodded once. The pattern remained.
 
-We spoke about other things. Middennet had finally removed the laundry’s voting rights and removed its energy allocation with them. The fund wanted the published protocol translated into machine-verifiable compliance rules before the protocol stabilized. The market fish seller had retired and his daughter replaced the stall with prepared meals.
+We spoke about other things. Middennet had finally removed the laundry’s voting rights and removed its energy allocation with them. The fund wanted the published protocol translated into machine-verifiable compliance rules before the protocol stabilised. The market fish seller had retired and his daughter replaced the stall with prepared meals.
 
 When I left, Renske did not walk downstairs.
 
@@ -5599,7 +5621,7 @@ The line strengthened. I heard fear in it, grief, something she had not yet said
 
 Renske made a sound that stopped me.
 
-“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked toward reception, where Ilse was trying not to become part of the scene. “I told you not to do this. You said you wouldn’t.”
+“Yes. I am frightened. Obviously. My mother got on a tram and could not tell anyone why.” She looked towards reception, where Ilse was trying not to become part of the scene. “I told you not to do this. You said you wouldn’t.”
 
 “I thought you might want it later.”
 
@@ -5633,7 +5655,7 @@ Ilse looked at me, then cancelled the slot.
 
 “Thank you.”
 
-Renske moved toward the stairs. I followed her to the landing. The device continued producing the held-open line.
+Renske moved towards the stairs. I followed her to the landing. The device continued producing the held-open line.
 
 “Renske.”
 
@@ -5919,7 +5941,7 @@ Leila knocked at the time they had agreed, waited, then entered.
 
 Samira hated the waiting. It was considerate. It also meant Leila knew she might need time to discover why someone was at the door.
 
-“You are dressed,” Leila said.
+“You are ready,” Leila said.
 
 “Congratulations to me.”
 
@@ -6021,7 +6043,7 @@ The recording ended with the sound of the red mug being put down too hard. It ca
 
 “Stay until ten,” she said.
 
-Leila washed a clean plate and then washed it again. She did not ask about tea; the tea already existed.
+Leila checked the battery level on the case and then checked it again. She did not ask about tea; the tea already existed.
 
 The household channel changed while they waited.
 
@@ -6043,7 +6065,7 @@ The dread found its object.
 
 It did not disappear. It acquired direction.
 
-Samira stood so quickly the chair struck the wall. The apartment offered a route using Tariq’s disruption report. Leila reached for her bag.
+Samira stood so quickly the chair struck the wall. The apartment offered a route using Tariq’s disruption report. Leila started towards the hooks by the door.
 
 “No,” Samira said.
 
@@ -6176,7 +6198,7 @@ Samira reopened it.
 
 “Do you want the plan stopped?”
 
-“No. I want you not to tell me afterward that I agreed.”
+“No. I want you not to tell me afterwards that I agreed.”
 
 Samira left her statement beside the plan. It took Iris a moment to find a meeting status that did not count Mevrouw Smit among the people approving it.
 
@@ -6284,7 +6306,7 @@ Leila came in later, found them arguing about whether soup became more or less s
 
 ## The cheese is not neutral — Amsterdam, 2037
 
-The game began because rain cancelled the picnic and Noor refused to spend the afternoon choosing a film.
+The game began at Noor’s flat because rain cancelled the picnic and she refused to spend the afternoon choosing a film.
 
 “Four players,” she told the room. “Short rounds. We build the course and then have to survive it. No questions about films. No economy.”
 
@@ -6338,7 +6360,7 @@ Noor paused the game while Iris threw a cushion at him.
 
 Lunch remained on the low table: bread, olives, sliced vegetables and a bowl of cheese sauce Tariq had made by heating three things whose packaging contained incompatible instructions. He insisted it was meant to thicken as it cooled. It had cooled into a surface capable of supporting an olive.
 
-Samira pushed the bowl toward him.
+Samira pushed the bowl towards him.
 
 “You made it.”
 
@@ -6408,7 +6430,7 @@ During the run, Tariq stopped before the block. Samira jumped over him, reached 
 
 The block did nothing.
 
-He inspected it afterward anyway.
+He inspected it afterwards anyway.
 
 When Iris left, the generator asked whether to preserve the game. The original recipe remained unchanged; their version could be saved privately, shared or released for other groups to alter.
 
@@ -6428,7 +6450,7 @@ to the right whenever anyone touched it.
 Noor sat cross-legged on the floor with a cloth around one finger and tried to
 remove cheese from beneath the trigger.
 
-“We can buy another one,” Samira said.
+“We can buy you another one,” Samira said.
 
 “That is not an answer to cheese.”
 
@@ -6457,7 +6479,7 @@ Noor wiped along the seam, turning the controller to catch the light.
 
 Noor laughed and handed it back.
 
-The household channel offered to reschedule the picnic for the next dry interval.
+The group channel offered to reschedule the picnic for the next dry interval.
 Noor dismissed it without looking.
 
 “Tomorrow?” Samira asked.
@@ -6918,7 +6940,7 @@ She stopped. Through the wall came the short, repeated sound of somebody drillin
 
 “Yes.” He unfolded one corner of his coat and laid it flat again. “Of course you can.”
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 The account asked whether they wanted to stop using shared history to anticipate contact. Jasper confirmed. Samira opened the examples first.
 
@@ -7098,7 +7120,7 @@ A warning appeared around one pair of residents.
 
 Henk’s name took me several seconds to place. In 2025 he had tried to move a cursor left and watched it move right. He had asked for lunch while we argued over which labels to change.
 
-He was seventy-three now. In the intervening years his speech had become less reliable, and his partner, Inez, had learned to recognize signals the devices missed. After one manufacturer transition left his home equipment unusable, she had become his main interpreter. The current system could usually understand him without her.
+He was seventy-three now. In the intervening years his speech had become less reliable, and his partner, Inez, had learned to recognise signals the devices missed. After one manufacturer transition left his home equipment unusable, she had become his main interpreter. The current system could usually understand him without her.
 
 The route assigned Henk to a clinical site with compatible equipment. Inez would go to a hotel shelter with space for residents who could walk without assistance.
 
@@ -7160,11 +7182,421 @@ He went back to the radio. I carried his untouched sandwich over from the meetin
 
 By evening, the rain arrived weaker than forecast. The pumps restarted before the river reached the temporary barriers. The care complex lost power for forty-one minutes and completed its evacuation without injury.
 
-Afterward, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports.
+Afterwards, the centre generated an incident account. Samira added the proposed separation of Henk and Inez and the records that had changed it. Tariq attached a photograph of his map and marked five routes corrected after manual reports.
 
 The city council met the next morning. It made the coordination layer the default for future emergencies, subject to human override, source preservation and manual fallback.
 
 I read the announcement while waiting for my train. Inez had sent another message. Did anyone know when they could go home?
+
+## They’ve brought the room too — Amsterdam, May 2043
+
+When I arrived, the front rows were sitting in the bicycle lane.
+
+A woman was trying the view from three adjacent seats. Each time she moved, the small delivery vehicle waiting behind her moved too. She had not noticed it. Farther along, a man unrolled a carpet across the road while two children stood on the end he had already unrolled.
+
+*Am I at the right entrance?*
+
+I sent the question to Recall without speaking.
+
+> The concert has moved outside. Samira is by the hall doors.
+
+The reply stayed private beneath the street noise. I turned towards the doors. A double bass emerged first, followed by its owner, who could see almost nothing around the case.
+
+Samira caught the door and pointed him towards the far side of the carpet. He tried to look round the case, gave up, and let her guide him.
+
+“The cooling stopped,” she told me. “They could have stayed inside if everyone agreed to breathe less.”
+
+“When?”
+
+“About twenty minutes ago.”
+
+A bus passed the end of the street. Its destination changed while I watched. Two people waiting at the corner turned together and began walking towards the next bridge.
+
+*How much have they closed?*
+
+> Three streets until eleven. Residents retain access from the east. Two delivery intervals. The bus takes four minutes longer.
+
+A woman came out of the bakery with a tray balanced against her hip. The waiting vehicle opened its side, accepted the tray and moved off through a gap that had not been there a moment earlier.
+
+“You did this?” I asked.
+
+“Some of it. I got here early.”
+
+Samira touched the frame of her glasses. For a few seconds her attention remained elsewhere. A row of people approaching from the bridge divided around the chairs, and a man pushing an equipment trolley came through the space they left.
+
+“Now they want to know whether the music will sound dreadful.”
+
+“Who does?”
+
+“The musicians. Everything’s ready except the thing people came for.”
+
+She offered me the sound team’s working view. I accepted. Pale shapes appeared over the street, enclosing the platform and the first rows of chairs. Most of the audience lay outside them.
+
+“That’s the hall,” I said.
+
+“They brought the equipment out.”
+
+“They’ve brought the room too.”
+
+Samira enlarged the shape. It cut through a tree and ended halfway across the road.
+
+*Who did the outdoor trials with Jules? The ones where we sat in the rain.*
+
+> There were two. Rotterdam in May, Utrecht in September.
+
+*The one that worked.*
+
+> Utrecht. The report is available.
+
+I remembered cold water entering a shoe, and Jules refusing to move until someone had played the same passage again. Recall gave me the names from the report. Two were still attached to the current sound system.
+
+*Send the sound team that report. Ask whether they can use the street as the room. Keep the limits at the windows.*
+
+Samira watched the shapes lengthen towards the canal.
+
+“You know this?”
+
+“I know the people who were trying to do it.”
+
+“Was it expensive?”
+
+“It rained on a very expensive microphone.”
+
+She smiled. I sent Jules a message saying where I was and what we were attempting. The system offered to send the concert’s working state with it. I chose the sound arrangement alone.
+
+The sound team returned a proposed listening area using the balconies on one side and a row of small speakers along the canal. Their technician had marked a narrow strip beside the water as uncertain.
+
+The pianist played four notes, then four more. Near the platform the piano sounded firm and close. Beyond the first rows it became thin. I walked towards the bridge. Halfway there, its lower register returned so abruptly that I stopped.
+
+*Tell them where I am.*
+
+The uneven patch moved past me. The piano gained a little distance without becoming quieter. I could hear the spaces between its notes.
+
+Samira came to stand beside me.
+
+“That?”
+
+“Better.”
+
+Jules replied.
+
+> Don’t sit under the loudspeaker at the canal end. They’ll still be fixing that.
+
+I laughed and showed her.
+
+“Does he always answer that quickly?”
+
+“He’s supposed to be working.”
+
+We walked back along the chairs while the musicians tried a passage together. Other listeners’ responses appeared in the working view. Someone near the front asked for less piano. The technician made another adjustment.
+
+The musicians agreed.
+
+I released the working view. The outlines disappeared from the buildings. Above the bakery, a woman who had been watching the speakers had returned to laying her table.
+
+“Is Renske here?” I asked.
+
+Samira looked up.
+
+“She invited you?”
+
+“Yes.”
+
+“I didn’t know.”
+
+“She sent me the programme.”
+
+“So did she invite you, or did she send you the programme?”
+
+“She said we could go.”
+
+“That sounds promising.”
+
+I must have looked at her oddly, because she added, “For knowing whether you were invited.”
+
+There were three empty seats beside a plane tree, behind the last complete row. I asked for them. Their small lights changed, and Samira went to see whether we could hear from there.
+
+I opened Renske’s message. There were four lines and a link to the programme. Nothing had changed since I read it on the tram.
+
+The first piece was one we had heard together years earlier. She had written that she wanted to hear it again. Then: *We could go. Thursday.*
+
+I had replied before checking Thursday.
+
+Samira waved me over.
+
+“You’re reading it again.”
+
+“I was checking the time.”
+
+“The concert starts at eight.”
+
+“I know.”
+
+I sat beside her, leaving the third chair free.
+
+From there I could see the bridge. A narrow band of sound shifted behind my left ear. I had been listening through the resonator all afternoon; in the street noise it had almost disappeared. Now it thickened briefly as a group of people came over the bridge.
+
+Renske was not among them.
+
+“Do you see each other much?” Samira asked.
+
+“Sometimes.”
+
+“How much is sometimes?”
+
+I thought back. A lunch cancelled because her train had stopped. A photograph. We had spoken after her operation, though that was longer ago than I first thought.
+
+“Not enough to answer without consulting something.”
+
+“Don’t. I’m only asking.”
+
+A man stopped beside our empty chair.
+
+“Is this one taken?”
+
+“Someone’s coming,” Samira said.
+
+He looked along the row. There were six empty chairs.
+
+“Are they all waiting for somebody?”
+
+I opened the seating view again. Four of them were reserved. Two were being kept together for people arriving from the hall.
+
+“There’s one on the other side of the tree,” I said.
+
+He turned towards it.
+
+“Can I just sit there?”
+
+Samira went with him. When she came back, he was sitting with his coat folded across his knees.
+
+“He’s been round twice,” she said.
+
+I closed the seating view.
+
+“How long did you live together?” she asked.
+
+“A long time.”
+
+“I didn’t realise.”
+
+“Neither did I, until we had to divide the books.”
+
+She laughed.
+
+“Was it horrible at the end?”
+
+“No.”
+
+The pianist had begun adjusting his stool. I watched him turn the seat through several revolutions before trying it again.
+
+“Some evenings were,” I said. “There were also ordinary ones. We bought things we expected to use together. I remember being annoyed about a pan.”
+
+“Who kept it?”
+
+“She did. It was a good pan.”
+
+“Is that why you remember?”
+
+“Probably.”
+
+Samira leaned forward to look past me at the platform. The piano was being moved again. Four people were guiding it along two joined lengths of track to make room for the bass player. One kept saying *slowly*, although it was barely moving.
+
+“Was Renske the one who got you to go camping?”
+
+“It was a hacker camp.”
+
+“Still camping.”
+
+“There was a network.”
+
+“Of course there was.”
+
+I began to tell her about the bucket, but Samira raised a hand. Someone needed to come through behind our row.
+
+Two people were approaching from the bridge, one walking beside a powered chair. The route showed briefly along the ground. Samira moved her seat; I moved mine. They passed us and continued to a place near the front.
+
+The line vanished. We put our chairs back.
+
+“Are you hoping you’ll see more of her?” Samira asked.
+
+“Yes.”
+
+It came out quickly enough that she looked at me.
+
+“We keep saying we should have lunch,” I said. “Then one of us asks about a date, and by the time the other answers there is something else.”
+
+“You could let it arrange that.”
+
+“We have. We have had some very efficiently arranged lunches.”
+
+She waited.
+
+For nearly two years after the afternoon at the laboratory, Renske and I had exchanged little more than birthday greetings. Then she sent me a photograph of the old exchange with scaffolding around it. I asked what they were doing to the building. She told me about the scaffolding and asked whether I was well.
+
+We had gradually found other things to talk about.
+
+There had been other people in our lives since we separated. We had talked once about trying again. Renske had said she didn’t want to, and after the conversation I had slept better than I expected. She had a home I visited occasionally, with cupboards I could not open without asking where things were. I liked the people she had chosen. When she spoke about her plans, I understood that most of them would happen without me.
+
+But I had missed hearing about a journey until she was back. I had learned that she was leaving a job from somebody who assumed I already knew. She had told me what the work meant to her for years, and then I had not known she was finishing it.
+
+I would have liked to hear about the next thing while she was still deciding.
+
+“I used to know what she was thinking about,” I said. “Some of it.”
+
+“You can ask.”
+
+“Yes.”
+
+Samira looked as though she might say something else, then changed her mind.
+
+I was grateful. After a while I was disappointed too.
+
+“What about you?” I asked.
+
+“What about me?”
+
+“Are you having a good evening?”
+
+“I was. Then someone asked me to move a concert.”
+
+“You seem to have done it.”
+
+“I helped clear three streets. The person doing the concert is inside arguing about a piano stool.”
+
+“Noor told me to keep my shoes clean,” she added.
+
+“Why?”
+
+“We’re going somewhere afterwards.”
+
+“Where?”
+
+“I don’t know. That’s why she told me about the shoes.”
+
+She examined one heel, using her other foot to turn it towards the light.
+
+I offered to get water. She asked for something cold that had never been near a cucumber.
+
+By the time I returned, the bakery had become the end of a long table. Two people were setting out glasses beneath an awning that reached from the shopfront to the tree. I had heard no announcement. A man coming from the bridge looked at the water, looked at his companion, and said something that made her turn back for a photograph.
+
+The pianist played a scale.
+
+It sounded close despite the distance. Now that I had stopped helping adjust it, the effect surprised me. I could hear an enclosed warmth that should not have been there with open sky above us.
+
+There were limits. The nearest upper window remained quiet. Behind it, a person was laying a table. A strip of flowers along the sill trembled when the pianist tried the bass.
+
+I found Renske beside the bridge.
+
+She was watching a cyclist try to work out whether he could still cross. He got off and pushed. She stepped aside for him, then saw me and raised a hand.
+
+I lifted the drinks.
+
+Samira turned.
+
+Renske came between the chairs with a paper bag tucked under her arm. Her hair was shorter. I had seen it in a photograph but had forgotten.
+
+“You found each other,” she said.
+
+“He’s been useful,” Samira told her.
+
+“That must have been nice.”
+
+“The sound,” I said. “Jules worked on a way to—”
+
+“Tell me when I’ve sat down. I’ve been walking since the station.”
+
+She kissed my cheek, then Samira’s, and put the bag on the empty chair.
+
+“Are these ours?”
+
+“We thought you might come,” I said.
+
+“I asked you.”
+
+“Yes.”
+
+She looked at me for a moment, smiling slightly, then took the water from my hand.
+
+The bag contained two pastries on a piece of folded paper. Renske broke one, inspected the filling and handed me the larger part.
+
+“Try that.”
+
+“Is it good?”
+
+“I haven’t tried it.”
+
+I took a bite. Something sharp arrived after the sweetness. She watched my face, then ate her piece.
+
+“Apricot?” I asked.
+
+“Possibly. I liked the woman selling them.”
+
+Samira held out her hand. Renske broke the other pastry and gave her half.
+
+From the front came the clear, amplified sound of someone tapping a microphone they had been asked not to tap.
+
+Renske sat between us. She asked Samira about her work and knew enough to ask a second question I would not have thought of. Samira began answering, stopped to swallow, and brushed crumbs from her skirt.
+
+I listened. I had seen Samira three days earlier and had not heard about any of this.
+
+A delivery vehicle appeared at the far end of the street. People lifted glasses and drew their feet beneath their chairs. It came through slowly, carrying a stack of empty crates. The pianist watched it pass before returning to his stool.
+
+“How long have you been here?” I asked Renske.
+
+“Since half past seven.”
+
+“I thought you’d only just arrived.”
+
+“I was on the bridge.”
+
+“For half an hour?”
+
+“I went to the other side first. There’s a boat unloading flowers.”
+
+I looked towards the water. The boat was below the parapet; I could see only the top of a man’s head and, above it, an arm lifting a bucket.
+
+“They’re for tomorrow,” she said. “He lets the woman in the corner shop have the broken ones.”
+
+“That is a lot of flowers to break.”
+
+“She said he’s getting clumsier.”
+
+Renske turned towards the platform.
+
+The microphone gave a low knock. The pianist waited until the chairs stopped moving, then rested his hands above the keys.
+
+I remembered the piece as beginning quietly.
+
+It did not.
+
+The first notes were separate and forceful, with a gap after each in which I expected another. I had been remembering something later. Beside the piano, the bass player held his bow still. A third musician lifted a clarinet and waited.
+
+I could follow the piano’s two hands easily at first. Then the lower figure shifted beneath a phrase I thought I knew, and the clarinet entered where I had expected the piano to return.
+
+Renske moved her foot. I looked down and found mine moving too, at a different point in the phrase.
+
+The sound behind my ear thinned. I lowered it until I could no longer tell whether it remained. Across the canal, the person laying the table came back to the window carrying a bowl. For several bars they stood there, holding it.
+
+A cyclist stopped on the bridge. The next cyclist dismounted without being asked.
+
+I began to recognise the passage I had remembered. Before it arrived, the bass did something that made Renske turn towards me. Her expression was amused, almost accusing.
+
+There. That part.
+
+I had forgotten it completely.
+
+She turned back. A little later she leaned close enough to speak without disturbing Samira.
+
+“They’ve changed it.”
+
+“Are you sure?”
+
+“No. I want to hear it again.”
+
+I could ask Recall for the earlier recording. It had the date and the programme; finding the performance would take very little.
+
+The clarinet began another phrase. Renske sat back to listen, still holding the folded paper from the pastries. I kept the question until the end.
 
 ## The right to opacity — Rotterdam, 2047
 
@@ -7214,7 +7646,7 @@ Later that week, Samira met Pieter in a restaurant near the river. There were no
 
 Pieter moved carefully when he sat. The effort was small enough that the room helped him conceal it, shifting the chair before his hand reached the back.
 
-He was seventy-six now. Assistance had become most convincing in the places where pride was slowest. Conversations arrived with names restored and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about his fatigue without being told he had authorized them.
+He was seventy-six now. Assistance had become most convincing in the places where pride was slowest. Conversations arrived with names restored and none of the embarrassment. Food appeared before hunger became nausea. Medication waited beside the correct glass. People received warnings about his fatigue without being told he had authorised them.
 
 The world was kind to him in ways no person could have sustained.
 

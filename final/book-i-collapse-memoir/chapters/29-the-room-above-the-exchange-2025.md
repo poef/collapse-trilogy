@@ -106,7 +106,7 @@ Pieter hung his coat over a chair and followed her.
 
 The music returned while they were looking through the claims. Someone turned it down because the chairman could not hear. There was no more sitting with Pieter by the window. He stayed until about nine, mostly listening, and carried two folding chairs downstairs when Monique asked the nearest person.
 
-The chairman’s agent had summarized his departure as unanimous, with no discrepancy found. Renske saved the recording with **Human minutes to follow** and closed it before she could begin writing them.
+The chairman’s agent had summarised his departure as unanimous, with no discrepancy found. Renske saved the recording with **Human minutes to follow** and closed it before she could begin writing them.
 
 On the tram home, Pieter wrote:
 

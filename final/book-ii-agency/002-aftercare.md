@@ -42,13 +42,13 @@ Samira sat down.
 
 The packet greeted her by name, then stopped. It had learned overnight that greetings were not helpful before nine. Samira waited for the next thing it would ask her to do.
 
-Noor put coffee beside the tea.
+Noor put coffee beside the tea. She did not need to look at the table to know what Samira was staring at; the household layer kept their shared state lightly between them.
 
 “You don’t have to do any of it now.”
 
-“I know.”
+“I’m not.”
 
-“You say that like you don’t.”
+“You say that like you’re about to.”
 
 “I keep looking at it.”
 
@@ -152,11 +152,7 @@ Noor said, “What does he want?”
 
 “To be careful.”
 
-“That isn’t an answer.”
-
-“No.”
-
-“What does he want?”
+Noor did not move from the table. “Pieter is always careful. What is he asking for?”
 
 Samira read the message again.
 

@@ -1,0 +1,178 @@
+[
+  {
+    "file": "002-aftercare.md",
+    "chapter": "Aftercare",
+    "category": "Recall substrate cue",
+    "purpose": "Show the shared household semantic layer lightly carrying what Samira is looking at—teaching the reader early how condensed connected dialogue works—and replace a standalone 'I know.'",
+    "before": "Noor put coffee beside the tea.\n\n“You don’t have to do any of it now.”\n\n“I know.”\n\n“You say that like you don’t.”\n\n“I keep looking at it.”",
+    "after": "Noor put coffee beside the tea. She did not need to look at the table to know which panel Samira had open; the household layer kept their shared state lightly between them.\n\n“You don’t have to do any of it now.”\n\n“I’m not.”\n\n“You say that like you’re about to.”\n\n“I keep looking at it.”"
+  },
+  {
+    "file": "002-aftercare.md",
+    "chapter": "Aftercare",
+    "category": "Break house tic",
+    "purpose": "Replace the recurring 'That isn’t an answer' template with Noor's blunt, affectionate directness.",
+    "before": "Noor said, “What does he want?”\n\n“To be careful.”\n\n“That isn’t an answer.”\n\n“No.”\n\n“What does he want?”",
+    "after": "Noor said, “What does he want?”\n\n“To be careful.”\n\nNoor did not move from the table. “Pieter is always careful. What is he asking for?”"
+  },
+  {
+    "file": "005-correct.md",
+    "chapter": "Correct",
+    "category": "Recall substrate cue",
+    "purpose": "Subtly mark the missing shared household context on Pieter's voice-only call without tech exposition.",
+    "before": "Pieter took long enough that Samira looked at the clock.",
+    "after": "Pieter took long enough that Samira looked at the clock; without her household layer open, he had to check which version she had already seen."
+  },
+  {
+    "file": "009-the-correction.md",
+    "chapter": "The Correction",
+    "category": "Break house tic",
+    "purpose": "Replace 'That isn’t what I asked' with Moth holding Marc to the specific question by name.",
+    "before": "“Who?”\n\n“I can find out who maintains the mapping.”\n\n“That isn’t what I asked.”\n\n“It may be who can answer.”",
+    "after": "“Who?”\n\n“I can find out who maintains the mapping.”\n\n“I asked who let it count as a review, Marc.”\n\n“The maintainer may be who can answer.”"
+  },
+  {
+    "file": "010-what-she-meant.md",
+    "chapter": "What She Meant",
+    "category": "Voice differentiation (Tijn/Lio vs. Tariq)",
+    "purpose": "Shift Tijn and Lio's classroom banter away from Tariq's mock-legalistic puns ('grief jurisprudence', 'procedurally weak') toward Tijn's concrete teen absurdity.",
+    "before": "Lio looked at Tijn’s wrist. “I’m just glad it wasn’t my hand.”\n\nTijn pointed at them. “That is why you are our moral philosopher.”\n\n“No. I am snack logistics.”\n\n“I thought I was snack monarch.”\n\n“You were overthrown during grief jurisprudence.”\n\n“That seems procedurally weak.”\n\nMila laughed. Tijn held up his hand again, pleased to have made her look.",
+    "after": "Lio looked at Tijn’s wrist, where the ink crown had smudged into a grey blob. “I’m just glad it wasn’t my hand.”\n\nTijn stared at the smear. “My crown is ruined. I’m ruling over nothing.”\n\n“You’ve still got the sauce,” Lio said.\n\n“Half a bottle. And Mila kept her pear.”\n\n“You asked for her pear,” Amara said.\n\n“And she didn’t give it to me. Total collapse of authority.”\n\nMila laughed. Tijn held up his smudged hand anyway, pleased to have made her look."
+  },
+  {
+    "file": "012-the-protected-man.md",
+    "chapter": "The Protected Man",
+    "category": "Offline contrast + Dries voice",
+    "purpose": "Make the offline back room sound slower, fuller, and physically winded—differentiating Dries from Ruben and making the absence of mediated prompts audible.",
+    "before": "“Havenlicht dissolved six months before the clarification,” Moth said.\n\nDries looked at her sharply.\n\n“You know that.”\n\n“I know a successor mapping persisted.”\n\n“Then you know nobody forged my signature.”\n\n“Yes.”\n\n“Say it.”\n\nMoth said, “Nobody forged your signature.”\n\n“Say the uglier thing.”\n\nMoth’s mouth tightened.\n\n“Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”\n\nDries sat back.\n\n“There. That is what happened to me.”",
+    "after": "“Havenlicht dissolved six months before the clarification,” Moth said.\n\nDries looked at her sharply, leaning his weight back into the chair. “So you did look that far. Most people stop at the date I signed. And if you know Havenlicht closed, then you know nobody forged my signature either.”\n\n“No,” Moth said. “Nobody forged it.”\n\n“Go on, then. Say the rest of it out loud, since we haven’t got a screen doing the polite part for us.”\n\nMoth’s mouth tightened. “Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”\n\nDries let out a long breath through his nose. “There. That’s what happened to me. Nobody broke a lock.”"
+  },
+  {
+    "file": "012-the-protected-man.md",
+    "chapter": "The Protected Man",
+    "category": "Offline contrast + Dries voice",
+    "purpose": "Loosen staccato ping-pong ('Beside / Not under / Good') into Dries's slower, older offline cadence.",
+    "before": "Dries smiled.\n\n“Beside,” he said.\n\n“Not under.”\n\n“Good.”",
+    "after": "Dries smiled, a little crookedly on the stiff side of his mouth. “Beside, not under. I like that. Go on, then.”"
+  },
+  {
+    "file": "012-the-protected-man.md",
+    "chapter": "The Protected Man",
+    "category": "Offline contrast + Dries voice",
+    "purpose": "Replace the clipped 'I know / Do you? / Late / Yes' ping-pong with fuller, physically grounded offline speech.",
+    "before": "Dries kept the page.\n\n“You don’t get the paper,” he said.\n\n“I know,” Moth said.\n\n“Do you?”\n\n“I am learning.”\n\n“Late.”\n\n“Yes.”",
+    "after": "Dries drew the page back toward his own side of the table.\n\n“You don’t take the paper with you,” he told Moth. “You’ve got the words. The paper stays in my coat.”\n\n“I wasn’t going to ask for it,” Moth said.\n\n“You thought about it for half a second.” He folded it slowly along the soft creases. “Still, better late than never.”"
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Voice differentiation (Maud vs. Noor)",
+    "purpose": "Give Maud a brisker, warmer, more colloquial cadence in her offline stairwell instead of symmetrical epigrammatic ping-pong ('Terrible manners. Correct instinct.').",
+    "before": "“You invited a national monument to my flat,” Maud said.\n\n“I did,” Samira said.\n\n“Without asking me.”\n\n“Yes.”\n\nMaud shifted one shopping bag higher on her hip and looked up the stairs.\n\n“Terrible manners,” she said. “Correct instinct.”",
+    "after": "“You invited a national monument to my flat without even asking me,” Maud said, shifting a shopping bag higher on her hip and looking up the stairs.\n\n“I’m sorry,” Samira said.\n\n“Don’t be sorry, just take the other bag. Terrible manners, though you probably had the right idea—my flat’s quieter than yours.”"
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Voice differentiation (Maud vs. Noor/Tariq)",
+    "purpose": "Replace Maud's aphoristic 'philosophy with crackers' joke with brisk, practical everyday directness.",
+    "before": "“What is that?” Moth asked.\n\n“If you need certainty, don’t eat it.”\n\n“That is not food safety.”\n\n“It is a philosophy with crackers.”",
+    "after": "“What is that?” Moth asked.\n\n“Chickpeas, I think. Or white beans from Tuesday. Smell it first—if you’re nervous, stick to the cheese.”"
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Voice differentiation (Maud vs. Noor)",
+    "purpose": "Keep Maud's parenting insight warm and conversational rather than aphoristic ping-pong.",
+    "before": "“What will you do?”\n\n“Be available and underqualified.”\n\n“That is a role?”\n\n“It is most of parenting.”",
+    "after": "“So what do you actually do?”\n\n“Hang around, try not to offer advice she didn’t ask for, and hope she tells me anyway. Mostly being available and out of my depth.”"
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Offline contrast + Pieter/Maud voice",
+    "purpose": "Loosen Pieter's offline hallway arrival from clipped banter into slightly awkward, explicit speech.",
+    "before": "“You brought pears,” Maud said.\n\n“I was told not to bring an interface.”\n\n“That is not the usual alternative.”\n\n“It was what the shop had.”\n\n“Acceptable.”\n\nHe handed her the bag. Maud emptied the pears into the chipped fruit bowl as if they had always belonged there.",
+    "after": "“You brought pears,” Maud said, blinking at the cloth bag.\n\n“I was told not to bring an interface, and I didn’t want to arrive empty-handed. The shop on the corner was already closing.”\n\n“Well, they’ll get eaten.” She took the bag and emptied the pears into the chipped fruit bowl as if they had always belonged there."
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Offline contrast",
+    "purpose": "Make the missing shared semantic surface quietly tangible while they work offline at Maud's table.",
+    "before": "They worked. Moth wrote too small. Maud asked her to repeat two names and marked them in orange.",
+    "after": "They worked. Without a shared surface between them, they kept having to check whether they meant the same office or the same afternoon. Moth wrote too small. Maud asked her to repeat two names and marked them in orange."
+  },
+  {
+    "file": "014-mauds-table.md",
+    "chapter": "Maud’s Table",
+    "category": "Break house tic",
+    "purpose": "Replace 'That was not the question' with Samira answering Pieter directly.",
+    "before": "Pieter said, “Then they are not mine to get from you.”\n\n“That was not the question.”\n\n“No.”",
+    "after": "Pieter said, “Then they are not mine to get from you.”\n\nSamira looked at him without softening. “I wasn’t offering them, Pieter. I asked what happens if they aren’t public.”"
+  },
+  {
+    "file": "017-the-house-rests.md",
+    "chapter": "The House Rests",
+    "category": "Break standalone 'I know' cluster",
+    "purpose": "Break up a cluster of three standalone 'I know.' lines within twenty lines while preserving Samira and Mila's quiet grief rhythm.",
+    "before": "“I might want it later.”\n\n“I know.”\n\n“Then why did you decline?”",
+    "after": "“I might want it later.”\n\n“You might.”\n\n“Then why did you decline?”"
+  },
+  {
+    "file": "019-the-woman-in-lille.md",
+    "chapter": "The Woman in Lille",
+    "category": "Cross-language Recall contrast",
+    "purpose": "Make Recall's French-Dutch translation hesitation briefly audible so Hélène cuts through it in her own plain, practical voice.",
+    "before": "The room let them read French and Dutch together. Once a technical term failed to settle between the languages; Hélène explained what she had actually done, and the confusion went away.",
+    "after": "The room let them read French and Dutch together, smoothing most of it before Moth noticed the switch. Once, a term refused to settle—Recall offered *assurance*, then *oversight*, then left a faint query beside both.\n\n“Never mind what it’s calling it,” Hélène said, waving the gloss away. “I checked whether care instructions still meant the same thing after someone translated them for a different hospital. That was the whole job.”"
+  },
+  {
+    "file": "022-what-her-father-knew.md",
+    "chapter": "What Her Father Knew",
+    "category": "Break house tic",
+    "purpose": "Replace 'That isn’t an answer' with Elias's paternal deflection.",
+    "before": "“Marc contacted me.”\n\n“That isn’t an answer.”\n\n“Neither is a sandwich.”",
+    "after": "“Marc contacted me.”\n\n“I asked whether you’d eaten, Anouk.”\n\n“I don’t want a sandwich.”"
+  },
+  {
+    "file": "022-what-her-father-knew.md",
+    "chapter": "What Her Father Knew",
+    "category": "Break house tic",
+    "purpose": "Replace 'That isn’t what I’m asking / I know' with Anouk using Elias's first name in anger and Elias meeting her with silence.",
+    "before": "“They had their own judgment.”\n\n“That isn’t what I’m asking.”\n\n“I know.”\n\nA gardener passed the window carrying a ladder.",
+    "after": "“They had their own judgment.”\n\n“Independent of you, Elias. Not whether they were clever.”\n\nHe did not answer that. A gardener passed the window carrying a ladder."
+  },
+  {
+    "file": "024-bad-with-context.md",
+    "chapter": "Bad With Context",
+    "category": "Offline contrast + Ruben voice",
+    "purpose": "Differentiate Ruben from Dries: make him rougher, blunter, and less epigrammatic in his offline conversation under Utrecht Centraal.",
+    "before": "“Leave him smaller than that,” he said.\n\nAnouk waited.\n\n“Marc could be a shit. He could also help somebody for years without getting much back. Neither makes him big enough for this.”\n\n“You still like him?”\n\n“Yes.”\n\n“Even now?”\n\n“I’ve known him a long time.”",
+    "after": "“Don’t turn him into the architect of the whole thing,” Ruben said. “Marc could be a shit, plenty of times. He could also spend years helping somebody out without getting much back for it. Neither makes him big enough to carry this.”\n\n“You still like him?” Anouk asked.\n\n“What’s liking got to do with it? I’ve known him thirty years. You don’t stop knowing somebody just because their name turns up in a notice.”"
+  },
+  {
+    "file": "024-bad-with-context.md",
+    "chapter": "Bad With Context",
+    "category": "Voice differentiation (Ruben vs. Dries)",
+    "purpose": "Replace the epigrammatic 'I warned the sentence' ping-pong with Ruben's blunt self-contempt.",
+    "before": "“You warned them.”\n\n“I warned the sentence.”\n\n“That is not the same thing.”\n\n“No.”",
+    "after": "“You warned them.”\n\n“I put a note in a register,” Ruben said flatly. “I didn’t walk over there and pull anyone out by the arm. Don’t dress it up for me.”"
+  },
+  {
+    "file": "024-bad-with-context.md",
+    "chapter": "Bad With Context",
+    "category": "Break house tic + Ruben voice",
+    "purpose": "Replace 'That was not the question' and staccato one-word replies with Ruben's impatient offline bluntness.",
+    "before": "Moth said, “Can we say you gave this to us?”\n\n“No.”\n\n“Can we say someone did?”\n\n“No.”\n\n“Can we say the diagram exists?”\n\n“It does.”\n\n“That was not the question.”\n\n“It is the only answer you get from me.”",
+    "after": "Moth said, “Can we say you gave this to us?”\n\n“No. And don’t say ‘a source gave it to us’ either, because half the people reading that will know who you mean in ten minutes.”\n\n“Then what can we say about the diagram?”\n\n“That it’s in the first training package and anybody with eyes can ask for it. That’s all you’re getting from me.”"
+  },
+  {
+    "file": "026-no-blessing.md",
+    "chapter": "No Blessing",
+    "category": "Break house tic",
+    "purpose": "Replace the sixth 'That is not what I asked' with Samira pressing Pieter directly over the noise of the courtyard heat pumps.",
+    "before": "“If I say stop,” Samira said, “will you stop?”\n\n“I will stop using Amsterdam as part of the comparison.”\n\n“That is not what I asked.”\n\n“No.”\n\n“Would you stop looking?”",
+    "after": "“If I say stop,” Samira said, “will you stop?”\n\n“I will stop using Amsterdam as part of the comparison.”\n\nSamira held the phone closer to her mouth over the hum of the heat pumps. “Pieter. Would you stop looking?”"
+  }
+]

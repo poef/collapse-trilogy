@@ -8,11 +8,11 @@ Anouk helped. Hester shut the door because the corridor radiator was making a no
 
 Through the window they could see the delivery yard on the site of the north wing. A driver was eating from a paper bag in the cab of a stationary van. There was nothing left of the room they had come to ask about.
 
-Hester had printed the public transfer history. Care Federation Trust had acquired Korenmaat’s remaining obligations in 2047. The current trust name appeared against older holdings as their present custodian, not as the name that had existed when they were created.
+Hester had printed the public transfer history. Care Federation Trust had acquired Korenmaat’s remaining obligations in 2047. In the archive index, the modern trust’s name appeared over older holdings as their present custodian, obscuring the name they had carried when they were created.
 
 “The interface keeps offering to put the modern name everywhere,” Hester said. “It’s useful until somebody asks a historical question.”
 
-Korenmaat Continuity Fellowship had held a temporary custody desk in room 2.14. Training material, recommendations, financial support records and continuing professional obligations were listed as categories. Individual schedules remained restricted.
+Before the fire, Korenmaat Continuity Fellowship had held a temporary custody desk in room 2.14. The index listed its categories: training material, recommendations, financial support records and continuing professional obligations. Individual schedules remained restricted.
 
 Hélène’s reference fitted the room and the period. It was a connection, not her missing document.
 
@@ -44,11 +44,11 @@ She said only that Korenmaat had helped people remain in a professional circle w
 
 Anouk gave her a look. Moth let the question go.
 
-Hester returned with a thin register. Before the fire, a migration contractor had been preparing to combine the fellowship’s local material with other institutional records. The work had been stopped. The register included receipts for instructions delivered to the contractor and the building custodian.
+Hester returned with a thin register. Before the fire, a migration contractor had been preparing to merge Korenmaat’s local files into a shared catalogue with other institutions. That work had been stopped. The register included delivery receipts for instructions sent to the contractor and the building custodian.
 
 Moth asked whether the instructions survived.
 
-“One service copy,” Hester said. “It’s included because it changed the contractor’s work. It doesn’t contain anyone’s nomination schedule. You can inspect it under the building-file access.”
+“One service copy,” Hester said. “It stayed in the building file because it changed the contractor’s work. It doesn’t contain anyone’s nomination schedule, so you can inspect it under building-file access.”
 
 She placed the copy on the table.
 
@@ -56,13 +56,13 @@ She placed the copy on the table.
 
 Three things were to remain searchable in the proposed shared catalogue: what a person was qualified to do, when that qualification expired, and whether they were still available. Someone looking for a candidate would not see who had put the name forward or who kept in touch with them. Those fields were to stay outside the shared catalogue.
 
-The reason given was protection of confidential relationships.
+The reason given was “protection of confidential relationships.”
 
 Keuning had authorized the instruction.
 
-Moth checked the full identity against the member supervising the present review. It matched. She set both records beside one another without speaking.
+Moth checked the full identity against the official supervising the current review. It matched. She set both records side by side without speaking.
 
-Anouk read the date again. The instruction preceded the fire. It also preceded any need to explain the loss of nomination records in that fire.
+Anouk read the date again. Two days before the fire. The decision to leave nominators out of the shared catalogue had come before any fire could explain their absence.
 
 “This doesn’t order destruction,” Hester said.
 
@@ -70,9 +70,9 @@ Anouk read the date again. The instruction preceded the fire. It also preceded a
 
 “I need that understood. I’ve had people photograph half a page and give the whole file a different meaning.”
 
-They read the full instruction. The original relationship records were to remain locally held. It might have been an attempt to protect privacy.
+They read the full instruction. The original relationship records were to remain locally held in room 2.14. It might genuinely have been an attempt to protect privacy.
 
-“What happened to the local records?” Anouk asked.
+“What happened to those local records?” Anouk asked.
 
 Hester turned to the loss schedule. Some had been destroyed. Some had become unreadable. A few had been reconstructed from recipients’ copies, which were often incomplete. No complete surviving original was listed for the schedule supporting Hélène’s recommendation.
 

@@ -1,0 +1,198 @@
+{
+  "status": "Separate Markdown comparison trial — awaiting author judgment (not promoted to final/ or EPUB)",
+  "date": "2026-12-06",
+  "baseline_source": "final/book-ii-agency/",
+  "baseline_reading_copy_sha256": "f8402e44b3f5c21c1f22134455a9c4c817ffb8bf0115b5f46d57858da9b2a79f",
+  "scope": [
+    "003-negative-space.md",
+    "007-thirty-minutes.md",
+    "009-the-correction.md",
+    "018-cleared.md",
+    "020-preservation.md",
+    "025-the-public-side.md",
+    "027-the-name-it-had-then.md",
+    "028-dead-rooms.md",
+    "029-not-care.md",
+    "031-what-she-signed.md",
+    "033-not-one-statement.md",
+    "034-already-disclosed.md",
+    "035-what-they-gave-us.md",
+    "036-the-floor-opens.md"
+  ],
+  "changed_chapter_count": 14,
+  "edit_count": 36,
+  "chapter_count": 40,
+  "word_counts_including_headings": {
+    "003-negative-space.md": {
+      "before": 1504,
+      "after": 1553,
+      "delta": 49
+    },
+    "007-thirty-minutes.md": {
+      "before": 772,
+      "after": 776,
+      "delta": 4
+    },
+    "009-the-correction.md": {
+      "before": 932,
+      "after": 935,
+      "delta": 3
+    },
+    "018-cleared.md": {
+      "before": 1089,
+      "after": 1094,
+      "delta": 5
+    },
+    "020-preservation.md": {
+      "before": 661,
+      "after": 664,
+      "delta": 3
+    },
+    "025-the-public-side.md": {
+      "before": 957,
+      "after": 971,
+      "delta": 14
+    },
+    "027-the-name-it-had-then.md": {
+      "before": 847,
+      "after": 875,
+      "delta": 28
+    },
+    "028-dead-rooms.md": {
+      "before": 1127,
+      "after": 1136,
+      "delta": 9
+    },
+    "029-not-care.md": {
+      "before": 568,
+      "after": 595,
+      "delta": 27
+    },
+    "031-what-she-signed.md": {
+      "before": 1032,
+      "after": 1046,
+      "delta": 14
+    },
+    "033-not-one-statement.md": {
+      "before": 754,
+      "after": 768,
+      "delta": 14
+    },
+    "034-already-disclosed.md": {
+      "before": 998,
+      "after": 992,
+      "delta": -6
+    },
+    "035-what-they-gave-us.md": {
+      "before": 857,
+      "after": 860,
+      "delta": 3
+    },
+    "036-the-floor-opens.md": {
+      "before": 2763,
+      "after": 2795,
+      "delta": 32
+    }
+  },
+  "net_words_added": 199,
+  "edits_sha256": "ab3343478f8c875bb0312f92818f0b0b37ebc2805b5229da8becb701d743fb26",
+  "reading_copy": "AGENCY-CLARITY-TRIAL.md",
+  "reading_copy_sha256": "a9e2e4cd7eff15b53636de044f38f6abbb29e6515546d09804069ed07ec7400c",
+  "excerpt": "REVISED-CHAPTERS.md",
+  "excerpt_sha256": "c9f51e67a6d0c8059568aef68d6a6e8eb3f5f58b6fba3e688068f4f231d3f95a",
+  "changes_sha256": "de38bb1fd59e29dcf22a15bd9391378baed93b5bb14f1470927c71d81ea339c0",
+  "diff_sha256": "e7ad248517aa626bcc497017099b8c9a5354636e9d717cc34f88e9c7570a62e1",
+  "baseline_chapter_hashes": {
+    "000-title.md": "8bde2f67bddbeba66e238ec4bad88a6c536087eda712140ae453c5acdc156483",
+    "001-before-agency.md": "b45579295ceffafca637bfd2923cc3d38ecb8cf3ad48dc79d58f8234de693702",
+    "002-aftercare.md": "9e4f6f0a7dd0cf4d2f38f9b17bfdcac94d23a24fb5a04613fb16d5354f03900a",
+    "003-negative-space.md": "bc90c3a4deb90c1262a124bda6336da8ed2c143723d1b0ecaf9cc41239d6653d",
+    "004-the-wrong-engine.md": "cedba904233161df4ba726439b187dc70af02b78f92905620cb0b7f629a55ece",
+    "005-correct.md": "42bb864df04ad7b4e87978b66ed3231799730f2e2ad121c1e075635018e8a0c1",
+    "006-what-the-source-supports.md": "fdcaf714a8870dee83d65ea9234a31c74df71e1b097456fb6c41fd49caa71dff",
+    "007-thirty-minutes.md": "f34e5653348267659f727b797de8dcadc44e9d721464e716d6ba93f3882089df",
+    "008-under-review.md": "bce243c4864e67e54bda1beb471a0b1a6a06119adb623614d9d5ad2ca514bf05",
+    "009-the-correction.md": "0a66ad8a271d451cf5865a080d82c396ded6635b3c7e3b6272e17e79e170735a",
+    "010-what-she-meant.md": "1153e586a90784c27e4cb00668433ae5427e78160fbdd0822a1f6b2bc6047321",
+    "011-before-the-package.md": "b1fca9986b5ce379587ae5c1ecf0bb9c8dac64fcccd13396caf8f4cad72c76eb",
+    "012-the-protected-man.md": "4263a03a1ae1fdbf87b8ada6797ffc855a93903afe57aa28cbe697fc9e793428",
+    "013-ask-badly.md": "612e281da1abcebfb4ed8bfdbcdc3cd954ab7a2ad2cae1569a87ec686c8d10ba",
+    "014-mauds-table.md": "11c624ecf90fc259a17ad12e33725d8f8df4b928d295110d6ca34929569784d5",
+    "015-until-nine.md": "9229e2a13da28f5fd70a253401cc67220dd9db11f8c3bb22ddc0877dabbe6cab",
+    "016-name-one.md": "3696172bd17dce24cea5279ad2d6463c1f02107933cce116266ade5e146b8681",
+    "017-the-house-rests.md": "60a5b069e94e96b9c1d6b59ab7435591ec06d3e3c0db3e317398c8027a0198ab",
+    "018-cleared.md": "b56ff379f37ab139c37126dc48d5cb7e9dfac6f2ed543d2ab7c7e3d6324c30a6",
+    "019-the-woman-in-lille.md": "17d5a80144f48e92dd857dcf0f24abe32b4f3da063b0afdc3fc02da8328c1d6c",
+    "020-preservation.md": "a59b0c32c9ea2bee86e27c1db8ddbf2a03327dd01994a42927fbbd8d8bf79a8e",
+    "021-the-names-came-first.md": "bd04046d96c8f8bb33887057f232a8d58714d071f160fad67473b45a26389704",
+    "022-what-her-father-knew.md": "220f60278095c6835048c7e9e44fc58c493d761b7fdfaf6da4a84021ed780cbc",
+    "023-the-correction-around-her.md": "1ea533d6716bd4c70f4de785f60669b4dcd44f76881ae6a250ac8eac8412bf7a",
+    "024-bad-with-context.md": "908233069b19fce3f1fc03dc96f4102eea4b627e3a875672ff62142e9e3fe4f7",
+    "025-the-public-side.md": "b641dc8bb8889de296ad1b9937bb2fe011f3947789d2349adcbd5acf07216802",
+    "026-no-blessing.md": "1c83dda5de35c6e25ed9218bc319f6eb63e575e1e658a8c1011f8067924bee10",
+    "027-the-name-it-had-then.md": "cca9ee3fa96e3d579fb3a4b094f2080142a3ea1a427e83a7bbd2d511f4243e66",
+    "028-dead-rooms.md": "d56db62c7fbdee74834c6f0d1d0fac54d4d1440a7e875a34ab464e01a61aa95a",
+    "029-not-care.md": "10d91a044281703c9f7a9a38dd1e97abae72197d72776f082b61041e72fbfcba",
+    "030-no-longer-small.md": "471eb3786eca1cbda326e59d21113ecf186d7c795a27311cb7fd57641bcd1ebd",
+    "031-what-she-signed.md": "af0eb149494349bee893cb50fd03572c2b54e5a7998c4a1e40f2964cdcda9fc6",
+    "032-the-part-that-helped.md": "c4e9aff25f5b0ad5443027897a483ce5dccf1413a88256956023dd61243b00f4",
+    "033-not-one-statement.md": "791f94e7c99d499a43cec4ba423f8e69d04d6b61263fec95fcde2e372585229c",
+    "034-already-disclosed.md": "880fd25e3e177053203cab13910ea6d4ed990c40cd154bdaaf60cbf2bcc4877b",
+    "035-what-they-gave-us.md": "21b29bac7deac8f5778e77dc86cc3b72f7c9acaea78b01b5e9fe67ab8189f32b",
+    "036-the-floor-opens.md": "c383f2321ddb5a5deff5c15a84d3f3afca3ff544a625670261f78d512c8d4f36",
+    "037-what-we-saw.md": "8d0a7ee5d91ad529789a110fa92c430800552ccc6a0a2db25a26c496a03e5352",
+    "038-v-afterward.md": "5b4427f971d291e95f231049df1dbffd6f02feeb2f87f3dc58d47542eec39627",
+    "039-the-interview.md": "5ec46d56b2c8966b765c68ae2b2de5e9d175efd45acf2c8038e10620035e7127",
+    "040-the-open-position.md": "ce7cbf36ab9b97283e8e8f6db5650aca45bc3b10f92f9f62e02d0da546b6ce33",
+    "041-the-unfinished-run.md": "b234b843d8afff424fe67b1d77fa486238ed713fc3dca0ebc170a3e88113773a",
+    "042-coda.md": "482427208569d3d1d893a9b81d1766eea9bd21e4b5fae22657bdb30ea2166ec9",
+    "043-allowed-to-end.md": "fee45c2c3fd32e1512eca2a6e7423668e01b7d3322f44ad73bfc90002605b2b5"
+  },
+  "trial_chapter_hashes": {
+    "000-title.md": "8bde2f67bddbeba66e238ec4bad88a6c536087eda712140ae453c5acdc156483",
+    "001-before-agency.md": "b45579295ceffafca637bfd2923cc3d38ecb8cf3ad48dc79d58f8234de693702",
+    "002-aftercare.md": "9e4f6f0a7dd0cf4d2f38f9b17bfdcac94d23a24fb5a04613fb16d5354f03900a",
+    "003-negative-space.md": "a3d48218c299cde7a9f73e805edfb00d0326889b4f21b2e8505035230f1d1e76",
+    "004-the-wrong-engine.md": "cedba904233161df4ba726439b187dc70af02b78f92905620cb0b7f629a55ece",
+    "005-correct.md": "42bb864df04ad7b4e87978b66ed3231799730f2e2ad121c1e075635018e8a0c1",
+    "006-what-the-source-supports.md": "fdcaf714a8870dee83d65ea9234a31c74df71e1b097456fb6c41fd49caa71dff",
+    "007-thirty-minutes.md": "948856ee2d00512e31384350f2e1896e5e49410837dc0fad1682aa775aaa2363",
+    "008-under-review.md": "bce243c4864e67e54bda1beb471a0b1a6a06119adb623614d9d5ad2ca514bf05",
+    "009-the-correction.md": "c6c384f40ad775b2357582f5d6baf04c087293861a188cc9c9a5be2a8b96236e",
+    "010-what-she-meant.md": "1153e586a90784c27e4cb00668433ae5427e78160fbdd0822a1f6b2bc6047321",
+    "011-before-the-package.md": "b1fca9986b5ce379587ae5c1ecf0bb9c8dac64fcccd13396caf8f4cad72c76eb",
+    "012-the-protected-man.md": "4263a03a1ae1fdbf87b8ada6797ffc855a93903afe57aa28cbe697fc9e793428",
+    "013-ask-badly.md": "612e281da1abcebfb4ed8bfdbcdc3cd954ab7a2ad2cae1569a87ec686c8d10ba",
+    "014-mauds-table.md": "11c624ecf90fc259a17ad12e33725d8f8df4b928d295110d6ca34929569784d5",
+    "015-until-nine.md": "9229e2a13da28f5fd70a253401cc67220dd9db11f8c3bb22ddc0877dabbe6cab",
+    "016-name-one.md": "3696172bd17dce24cea5279ad2d6463c1f02107933cce116266ade5e146b8681",
+    "017-the-house-rests.md": "60a5b069e94e96b9c1d6b59ab7435591ec06d3e3c0db3e317398c8027a0198ab",
+    "018-cleared.md": "65b22ce1ca6c34e8ffe121f520300afac575e09c7e8d541310232bcf80cef870",
+    "019-the-woman-in-lille.md": "17d5a80144f48e92dd857dcf0f24abe32b4f3da063b0afdc3fc02da8328c1d6c",
+    "020-preservation.md": "a1e8736406ccc711993d5d5b40ccc0363cd963d3a5ed2fabc9963f554b1cdaf7",
+    "021-the-names-came-first.md": "bd04046d96c8f8bb33887057f232a8d58714d071f160fad67473b45a26389704",
+    "022-what-her-father-knew.md": "220f60278095c6835048c7e9e44fc58c493d761b7fdfaf6da4a84021ed780cbc",
+    "023-the-correction-around-her.md": "1ea533d6716bd4c70f4de785f60669b4dcd44f76881ae6a250ac8eac8412bf7a",
+    "024-bad-with-context.md": "908233069b19fce3f1fc03dc96f4102eea4b627e3a875672ff62142e9e3fe4f7",
+    "025-the-public-side.md": "7688bcb527267d315794c19d51391c609089be78fa9820670e84204baafacb85",
+    "026-no-blessing.md": "1c83dda5de35c6e25ed9218bc319f6eb63e575e1e658a8c1011f8067924bee10",
+    "027-the-name-it-had-then.md": "ed7848256981940e2b9577a6732adf681f41bd4db306c6d3450aa4f5f25e7c40",
+    "028-dead-rooms.md": "d2fcdb67d1d97404e090ec739ffac12cbfa45fdb6c5654a8b46a79e9c340d6b1",
+    "029-not-care.md": "a729acd326e5a4034f2554cf079c367a8f652f9a01052d37491ea4fdf1dd8ee4",
+    "030-no-longer-small.md": "471eb3786eca1cbda326e59d21113ecf186d7c795a27311cb7fd57641bcd1ebd",
+    "031-what-she-signed.md": "9bda43a33751ab6a1ab5321df5faf7fe3385c21e518b0dc7cf41cf9f9e268ef3",
+    "032-the-part-that-helped.md": "c4e9aff25f5b0ad5443027897a483ce5dccf1413a88256956023dd61243b00f4",
+    "033-not-one-statement.md": "70a2887d0deb400730d4c8356ddf9d6092b9e7dd18cf04ba1de3623e41da12ee",
+    "034-already-disclosed.md": "32ece5176b39a594f83cc02d392f51f1cf5caa13859ff365e170e8ba3bad2985",
+    "035-what-they-gave-us.md": "ef6fb3bad32f62f9c13f418f426478da038524a9eaae4edeb58055c6118b7884",
+    "036-the-floor-opens.md": "d6b1a40544bb9167338702cb2c263ad6193fbeacb8cfe3794b9660978707b97f",
+    "037-what-we-saw.md": "8d0a7ee5d91ad529789a110fa92c430800552ccc6a0a2db25a26c496a03e5352",
+    "038-v-afterward.md": "5b4427f971d291e95f231049df1dbffd6f02feeb2f87f3dc58d47542eec39627",
+    "039-the-interview.md": "5ec46d56b2c8966b765c68ae2b2de5e9d175efd45acf2c8038e10620035e7127",
+    "040-the-open-position.md": "ce7cbf36ab9b97283e8e8f6db5650aca45bc3b10f92f9f62e02d0da546b6ce33",
+    "041-the-unfinished-run.md": "b234b843d8afff424fe67b1d77fa486238ed713fc3dca0ebc170a3e88113773a",
+    "042-coda.md": "482427208569d3d1d893a9b81d1766eea9bd21e4b5fae22657bdb30ea2166ec9",
+    "043-allowed-to-end.md": "fee45c2c3fd32e1512eca2a6e7423668e01b7d3322f44ad73bfc90002605b2b5"
+  },
+  "validation": "Frozen baseline matches final/book-ii-agency/ byte for byte; all 36 edits replay cleanly across exactly 14 chapter files; 26 narrative chapters, front matter, recap, movement dividers, license and Afterword remain byte-identical; 40 narrative chapters and all headings retained; inverse replacement recovers official EMERGENCE-BOOK-II.md byte for byte. No EPUB generated."
+}

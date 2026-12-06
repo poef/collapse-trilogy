@@ -1,5 +1,34 @@
 # Decisions
 
+### 2026-12-06 — Accept Book I Movement III pressure edits and May 2043 concert chapter, update EPUB
+
+**AUTHOR ACCEPTANCE / INTEGRATED / EXPLICIT SUPERSESSION.** To address low cumulative narrative pressure across Movement III’s business years and the lack of visible everyday positive progress before Centraal, the author approves three surgical Movement III additions (`frames/03-movement-iii.md` +66w retrospective turn; `chapters/22-the-shape-changed-2004-2011.md` +205w Lotte settlement clash; `chapters/24-mostly-money-at-the-moment-2015.md` +69w post-2012 grounding) and supplies a revised outdoor concert chapter (`chapters/44b-they-ve-brought-the-room-too-amsterdam-may-2043.md`, +2,659w, with the opening Recall tutorial trimmed to a brief private cue) placed chronologically between `The city remembers` (Feb 2043) and `The right to opacity` (2047).
+
+Reintroducing Renske in May 2043 with a quiet two-year post-laboratory bridge explicitly supersedes the 5 December 2026 decision (`ORIENTATION-REVIEW.md`) to leave her absent after 2033 until Book III’s *The Morning*, giving readers emotional closure on Pieter and Renske while remaining compatible with Book III’s 2058 rhythm and preserving the 4 November chronological Berlin-first memoir structure. Promoted from `manuscript/book-i-pressure-concert-trial-2026-12-06/` to `final/book-i-collapse-memoir/`, `final/EMERGENCE-BOOK-I.epub`, and `final/EMERGENCE-BOOK-I.md` (45 chapters, 57,929 narrative words). Preceding 44-chapter Book I edition archived in `final/archive/before-book-i-pressure-concert-2026-12-06/`. EPUBCheck (0 errors/warnings), 535 protected files, spine text, 45 chapter headings, 23 centered scene breaks and CC BY 4.0 licence/rights pass. Books II and III untouched. No commit. See `final/BOOK-I-PRESSURE-CONCERT-INTEGRATION-2026-12-06.md`.
+
+### 2026-12-06 — Book I continuity, centered scene-break and British spelling polish
+
+**AUTHOR DECISION / INTEGRATED.** Following a full read-through critique of Book I (*Collapse*), the author accepts four targeted repairs and declines any broad dialogue-loosening pass (noting that terse shared-understanding banter between technical peers in Movements I–II is authentic and intentional) as well as keeping the minor repeated phrases *“the colour of old paper”* and *“Those are not opposites.”* Applied directly to `final/book-i-collapse-memoir/` and rebuilt into `final/EMERGENCE-BOOK-I.epub`:
+
+1. `The cheese is not neutral — Amsterdam, 2037` is anchored in Noor’s flat with *“The group channel”* and *“We can buy you another one”*, resolving the 2037/2039/2048 Samira–Noor–Jasper–Mila household continuity seam.
+2. `The red mug — Amsterdam, 3 April 2034` refines Leila’s clinical familiarity (*“You are ready,”* checking the prototype battery level instead of duplicating Renske’s clean-dish washing tic, and starting towards the hooks by the door).
+3. All 23 scene breaks use `<p class="scene-break">&#42; &#42; &#42;</p>` with centered `.scene-break` styling added to `final/book-i-collapse-memoir/reading.css`.
+4. Remaining US spelling drift (`-ize`, `percent`, `toward`, `afterward`, adverbial `upward`) is harmonised to British English.
+
+Preceding 5 December Book I edition archived in `final/archive/before-book-i-polish-2026-12-06/`. EPUBCheck (0 errors/warnings), 535 protected comparison hashes, full spine text, 23 centered scene breaks, CC BY 4.0 licence/rights and byte-identical `final/EMERGENCE-BOOK-I.md` sync pass. Books II and III EPUBs are untouched. No commit. See `final/BOOK-I-POLISH-INTEGRATION-2026-12-06.md`.
+
+### 2026-12-06 — Accept Book II selective Recall-aware voice revision and update EPUB
+
+**AUTHOR ACCEPTANCE / INTEGRATED.** Rather than flattening condensed late-era dialogue into contemporary speech, the author treats condensed connected speech as a post-Recall semantic-substrate feature and tests making the contrast audible when Recall is absent, restricted, or crossing languages (`manuscript/book-ii-voice-trial-2026-12-06/`). Following comparative review, Voice Trial v2 (`manuscript/book-ii-voice-trial-v2-2026-12-06/`) fixes two continuity slips (*Aftercare* panel sequence; *The Protected Man* duplicate paper-folding plus observable cue), restores Pieter’s ambiguous pause in *Correct*, Dries’s *“Say the uglier thing”* and *“Beside. / Not under. / Good.,”* Maud’s classic lines and Pieter’s pear arrival in *Maud’s Table*, and merges Ruben’s *“I warned the sentence”* into his blunter cadence. By explicit author call, Anouk keeps *Elias* in `022` and Ruben uses *“a long time”* in `024`.
+
+The author accepts Voice Trial v2 and promotes it to `final/book-ii-agency/` and `final/EMERGENCE-BOOK-II.epub` (16 edits across 10 chapters; +323 net words; 30 narrative chapters, all clarity-v2 precision edits, *Afterward*, *Coda*, recap, Afterword and CC BY 4.0 licence unchanged). No further broad voice pass is queued. Preceding Book II clarity-v2 edition archived in `final/archive/before-book-ii-voice-2026-12-06/`; Books I and III remain byte-identical. EPUBCheck (0 errors/warnings) and full spine text/structure checks pass. No commit or external publication. See `final/BOOK-II-VOICE-INTEGRATION-2026-12-06.md`.
+
+### 2026-12-06 — Accept Book II precision-safe clarity revision and update EPUB
+
+**AUTHOR ACCEPTANCE / INTEGRATED.** Rather than converting Maud into a reader stand-in or adding *Big Short*–style documentary explainers (rejected as conflicting with Maud’s independent life, *Agency*’s tone and its critique of smooth summaries), the author tests keeping bureaucratic wording inside official notices, disclosures and quoted phrases while translating dense investigation narration into explicit subjects and plain verbs. Following a comparative critique of Trial v1 (`manuscript/book-ii-clarity-trial-2026-12-06/`), Trial v2 (`manuscript/book-ii-clarity-trial-v2-2026-12-06/`) removes v1’s thriller idioms, implied motives and six factual/evidential regressions, and incorporates four final Section-4 micro-refinements (*Negative Space* assurance wording, *Thirty Minutes* causal agnosticism, *What She Signed* standalone refusal rhythm, and *The Public Side* reference/local-confirmation wording).
+
+The author judges v2 markedly better and promotes it to `final/book-ii-agency/` and `final/EMERGENCE-BOOK-II.epub` (35 edits across 14 chapters; +128 net words; 26 narrative chapters, *Afterward*, *Coda*, recap, Afterword and CC BY 4.0 licence unchanged). No further general clarity pass is queued. Preceding Book II sources and EPUB are archived in `final/archive/before-book-ii-clarity-2026-12-06/`; Books I and III remain byte-identical. EPUBCheck (0 errors/warnings) and full spine text/structure checks pass. No commit or external publication. See `final/BOOK-II-CLARITY-INTEGRATION-2026-12-06.md`.
+
 ### 2026-12-05 — License the text and cover artwork under CC BY 4.0
 
 **EXPLICIT AUTHOR DECISION / INTEGRATED.** The author chooses Creative

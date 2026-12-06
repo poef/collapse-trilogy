@@ -5,14 +5,15 @@ from hashlib import sha256
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from zipfile import ZipFile
 
 FINAL = Path(__file__).resolve().parent
 REFERENCE = FINAL / 'book-i-collapse-memoir'
 BOOKS = [
-    ('II', 2, 'Agency', '5ecbac50-8f74-4ff8-bcde-bef588e499ad'),
-    ('III', 3, 'Chrysalis', 'd986da82-1b8a-451d-bedc-c2bb353ad747'),
+    ('II', 2, 'Agency', '5ecbac50-8f74-4ff8-bcde-bef588e499ad', '2026-12-06'),
+    ('III', 3, 'Chrysalis', 'd986da82-1b8a-451d-bedc-c2bb353ad747', '2026-12-05'),
 ]
 
 
@@ -43,14 +44,14 @@ def assemble(folder, roman, title):
     return '\n\n'.join(sections) + '\n', dividers
 
 
-def build(roman, number, title, identifier, temp):
+def build(roman, number, title, identifier, pub_date, temp):
     folder = FINAL / f'book-{roman.lower()}-{title.lower()}'
     text, dividers = assemble(folder, roman, title)
     manuscript = temp / f'{title}.md'
     manuscript.write_text(text)
     cover = FINAL.parent / 'cover-art' / f'EMERGENCE-BOOK-{roman}-{title.upper()}-COVER-2026-12-04.png'
     metadata = {'title': title, 'author': 'Auke van Slooten', 'lang': 'en-GB',
-                'date': '2026-12-05', 'identifier': 'urn:uuid:' + identifier,
+                'date': pub_date, 'identifier': 'urn:uuid:' + identifier,
                 'belongs-to-collection': 'Emergence', 'group-position': str(number)}
     metadata['rights'] = ' '.join((FINAL / 'license.md').read_text().split('\n\n', 1)[1].split()).replace('<', '').replace('>', '')
     raw = temp / (title + '.epub')
@@ -79,12 +80,21 @@ def build(roman, number, title, identifier, temp):
 
 
 if __name__ == '__main__':
+    selected = BOOKS
+    if '--book' in sys.argv:
+        wanted = sys.argv[sys.argv.index('--book') + 1].upper()
+        selected = [b for b in BOOKS if b[0] == wanted]
+        assert selected, f'Unknown book: {wanted}'
     with tempfile.TemporaryDirectory(dir=FINAL) as folder:
-        editions = [build(*book, Path(folder)) for book in BOOKS]
+        editions = [build(*book, Path(folder)) for book in selected]
         for edition, manuscript, source_folder in editions:
             shutil.copyfile(manuscript, source_folder / (edition.stem + '.md'))
+            if (FINAL / (edition.stem + '.md')).exists():
+                shutil.copyfile(manuscript, FINAL / (edition.stem + '.md'))
             manifest_path = source_folder / 'manifest.json'
             manifest = json.loads(manifest_path.read_text())
+            for doc in manifest['documents']:
+                doc['current_markdown_sha256'] = sha256((source_folder / doc['file']).read_bytes()).hexdigest()
             manifest['current_edition'].update({
                 'reading_copy_sha256': sha256(manuscript.read_bytes()).hexdigest(),
                 'epub_sha256': sha256(edition.read_bytes()).hexdigest(),
@@ -92,7 +102,6 @@ if __name__ == '__main__':
                 'license_url': 'https://creativecommons.org/licenses/by/4.0/',
                 'license_scope': 'Text and cover artwork',
                 'license_notice_sha256': sha256((FINAL / 'license.md').read_bytes()).hexdigest(),
-                'validation': '../LICENSING-2026-12-05.json',
             })
             manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
             edition.replace(FINAL / edition.name)

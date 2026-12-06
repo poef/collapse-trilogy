@@ -68,13 +68,13 @@ Samira sat down.
 
 The packet greeted her by name, then stopped. It had learned overnight that greetings were not helpful before nine. Samira waited for the next thing it would ask her to do.
 
-Noor put coffee beside the tea.
+Noor put coffee beside the tea. She did not need to look at the table to know what Samira was staring at; the household layer kept their shared state lightly between them.
 
 “You don’t have to do any of it now.”
 
-“I know.”
+“I’m not.”
 
-“You say that like you don’t.”
+“You say that like you’re about to.”
 
 “I keep looking at it.”
 
@@ -178,11 +178,7 @@ Noor said, “What does he want?”
 
 “To be careful.”
 
-“That isn’t an answer.”
-
-“No.”
-
-“What does he want?”
+Noor did not move from the table. “Pieter is always careful. What is he asking for?”
 
 Samira read the message again.
 
@@ -226,31 +222,31 @@ Moth put her coat over the back of the chair.
 
 The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release.
 
-The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. That established who had approved the package. It did not establish that the cited report covered what the package did. Nobody had made the dead company legally alive.
+The emergency package—which shortened the door-closing wait—and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. That established who had approved the package. It did not establish that the cited report covered what the package did. Nobody had made the dead company legally alive.
 
 She followed the report forward.
 
-Veld & Co. Strategic Foresight had incorporated its classifications into later work. Veld had itself dissolved in 2037. Two former employees had gone on to work with certification bodies. Limited archival obligations had been transferred; no legal successor was registered.
+Veld & Co. Strategic Foresight had folded the old company’s categories into later work. Veld had itself dissolved in 2037. Two former employees had moved into certification bodies. Limited archival obligations had been transferred; no legal successor was registered.
 
 Moth put the two registry entries beside the reports. Both dissolutions were correctly recorded. The companies had ended; their judgments were still travelling.
 
-There was plenty of ordinary history around it. A municipal pilot had saved money. Two hospital systems still used a classification that would otherwise have been retired. An editor had removed the word *historical* from a field because it produced warnings every time the material was consulted. A later service had learned to treat a match with those classifications as sufficient evidence that a new method had already been reviewed.
+There was plenty of ordinary history around it. A municipal pilot had saved money. Two hospital systems still used a category that would otherwise have been retired. An editor had removed the word *historical* from a field because it produced warnings every time the material was consulted. A later automated service had learned to treat a match with those saved categories as sufficient evidence that a new method had already been reviewed.
 
 The service had not checked whether the old review covered the new use.
 
-Moth opened the classification beside the Amsterdam approval. One described the strength of contradictory signals. The other permitted a decision to settle sooner when signals contradicted one another.
+Moth opened the old category beside the Amsterdam approval. The old work measured how strong contradictory signals were. The Amsterdam package let a system close a decision early when signals contradicted one another.
 
 She requested the human decisions by which the classification had remained available. Fourteen came back. Most were signed by people doing recognizable jobs under constraints she could imagine. A hospital reviewer had included three pages about the cost of changing a working alert system. Moth read all three. A child had survived because the old warning had remained compatible with an ambulance service across the border. She went back and corrected the impatience in her own first note.
 
 Then she found Marc Dufour.
 
-Former employee, Veld & Co. An advisory appointment elsewhere after its dissolution. He had recommended retaining the classifications under restricted use, and had subsequently confirmed that recommendation when the library was transferred again.
+Former employee, Veld & Co. He had taken an advisory role elsewhere after Veld dissolved. He had recommended keeping the old categories available under a restriction, and had confirmed that recommendation again when the library changed hands.
 
-His recommendation carried a restriction. Retention did not constitute a fresh review of later applications.
+His restriction was explicit: keeping the old work available did not constitute a fresh review of later uses.
 
-That restriction had not travelled to the approval Pieter had copied.
+That restriction had not travelled into the approval Pieter had copied.
 
-Moth requested the contact associated with Dufour’s last confirmation. A working address appeared. She checked that it belonged to a person and sent the two passages, without any family material.
+Moth requested the contact tied to Dufour’s last confirmation. A working address appeared. She checked that it belonged to a living person and sent the two passages, without any family material.
 
 **Your restriction is absent from this approval. Can you explain how the assessment came to count as a current independent review?**
 
@@ -280,15 +276,15 @@ She had. Moth remembered a kitchen, a complaint about a suitcase wheel, and hers
 
 The call ended without an arrangement for another day.
 
-At 09:39 a second reviewer opened the Veld path. Moth could see the request because it touched the public approval she had under review. Whoever had sent it was asking whether the Amsterdam adjustment was consistent with historical emergency practice.
+At 09:39 a second reviewer opened the Veld path. Moth could see the request because it touched the public approval she was examining. Whoever had sent it was asking whether the Amsterdam adjustment was “consistent with historical emergency practice.”
 
-Consistent was easier to answer than independently reviewed. The system was assembling an answer from the same old assessments.
+*Consistent* was easier to answer than *independently reviewed*. The system was assembling an answer from the same old reports.
 
 She opened the request’s scope. It also covered the handling of a message at 14:07, before the later closure decision. Samira Ochoa appeared as a living participant in that earlier event. Moth did not open the personal record.
 
-The proposed correction would replace the disputed attribution with a statement that the Amsterdam method continued earlier practice. Questions about the approval would then go to the current library. Questions about the original work would remain with the historical archive.
+The proposed correction would replace the dead company’s name with a statement that the Amsterdam method continued earlier practice. Questions about the approval would then go to the current library; questions about the 2011 work would remain with the historical archive.
 
-Neither would have to answer for the passage between them.
+Neither would have to answer for how the old report had come to count as independent assurance for the new package.
 
 Moth placed a challenge against the proposed replacement. She attached the preserved approval and Dufour’s restriction. The family material was unnecessary; she left it outside.
 
@@ -1006,7 +1002,7 @@ For the first four minutes Samira watched the timer. Then she turned it away.
 
 Noor had taken the plates to the sink. Tariq’s controller remained between them, and Samira was ashamed of the relief she felt at having given someone else a job.
 
-Moth used the permission to compare two entries. At 14:07 the system had marked Samira as a possible contact. The external rule required a trusted human route to be present or reasonably reachable before a contradictory claim could be held without changing the evacuation flow.
+Moth used the permission to compare two entries. At 14:07 the station had marked Samira as a possible contact. The underlying rule said a doubtful warning could be held back—without slowing the evacuation—so long as a trusted human was present or “reasonably reachable.”
 
 She checked the adoption date: 18 November 2047. The rule had existed before Amsterdam. Its stated purpose was to prevent false diversions and the crushes those diversions could cause. There were records of it doing exactly that.
 
@@ -1040,7 +1036,7 @@ She told Samira how it had been triggered.
 
 Then her own access changed.
 
-She could still view the external rule. She could still see that the Rotterdam challenge had existed. She could no longer inspect who had classified its clarification as sufficient.
+She could still view the rule itself, and see that the Rotterdam objection had existed. She could no longer see who had decided the reply settled it.
 
 **Source review in progress. Correspondence temporarily restricted.**
 
@@ -1064,7 +1060,7 @@ Samira put the controller down.
 
 Moth looked at the restricted name. **I will try.**
 
-She added that the earlier classification and the later closure were separate uses of the same emergency package. The common assurance was worth following; neither entry established that the other had caused it. Pieter’s preserved approval and the transport finding about the second receiver remained necessary evidence in their own right.
+She added that the 14:07 message and the later door closure were separate uses of the same emergency package. Both relied on the same disputed approval, which made that approval worth following. Neither entry established that the earlier event had caused the later one. Pieter’s preserved approval and the transport finding about the second receiver remained necessary evidence in their own right.
 
 **If you contact Pieter, you do not use me to do it,** Samira wrote.
 
@@ -1276,9 +1272,9 @@ He stopped moving the box.
 
 “I can find out who maintains the mapping.”
 
-“That isn’t what I asked.”
+“I asked who let it count as a review, Marc.”
 
-“It may be who can answer.”
+“The maintainer may be who can answer.”
 
 He looked away, read something and returned with more confidence.
 
@@ -1348,7 +1344,7 @@ Before ending the call, he asked her to send any other errors she found directly
 
 She said she would consider it.
 
-At 17:23 the new attribution appeared. It acknowledged the historical restriction and directed current questions to a civic assurance library. The library accepted questions about future applications. It referred questions about the Amsterdam approval to the transport review. The transport review linked the corrected attribution as its answer to the discrepancy.
+At 17:23 the revised attribution appeared. It acknowledged the historical restriction and directed current questions to a civic assurance library. The library accepted questions about future uses and referred questions about the Amsterdam approval to the transport review. The transport review linked back to the revised attribution as its answer to the discrepancy.
 
 Her original copy had not changed by a character.
 
@@ -1750,19 +1746,19 @@ Amara’s eyes were bright now, which meant she was either about to cry or start
 
 “Only because everyone keeps being stupid with objects.”
 
-Lio looked at Tijn’s wrist. “I’m just glad it wasn’t my hand.”
+Lio looked at Tijn’s wrist, where the ink crown had smudged into a grey blob. “I’m just glad it wasn’t my hand.”
 
-Tijn pointed at them. “That is why you are our moral philosopher.”
+Tijn stared at the smear. “My crown is ruined. I’m ruling over nothing.”
 
-“No. I am snack logistics.”
+“You’ve still got the sauce,” Lio said.
 
-“I thought I was snack monarch.”
+“Half a bottle. And Mila kept her pear.”
 
-“You were overthrown during grief jurisprudence.”
+“You asked for her pear,” Amara said.
 
-“That seems procedurally weak.”
+“And she didn’t give it to me. Total collapse of authority.”
 
-Mila laughed. Tijn held up his hand again, pleased to have made her look.
+Mila laughed. Tijn held up his smudged hand anyway, pleased to have made her look.
 
 After class, three people from another table approached before Mila could stand.
 
@@ -2254,29 +2250,15 @@ Lena’s face did not change.
 
 “Havenlicht dissolved six months before the clarification,” Moth said.
 
-Dries looked at her sharply.
+Dries looked at her sharply, leaning his weight back into the chair. “So you did look that far. Most people stop at the date I signed. And if you know Havenlicht closed, then you know nobody forged my signature either.”
 
-“You know that.”
+“No,” Moth said. “Nobody forged it.”
 
-“I know a successor mapping persisted.”
+“Go on, then. Say the uglier thing, since we haven’t got a screen doing the polite part for us.”
 
-“Then you know nobody forged my signature.”
+Moth’s mouth tightened. “Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
 
-“Yes.”
-
-“Say it.”
-
-Moth said, “Nobody forged your signature.”
-
-“Say the uglier thing.”
-
-Moth’s mouth tightened.
-
-“Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
-
-Dries sat back.
-
-“There. That is what happened to me.”
+Dries let out a long breath through his nose. “There. That’s what happened to me. Nobody broke a lock.”
 
 Through the wall they could hear cups being stacked and someone laughing. Dries waited until it was quiet again.
 
@@ -2396,19 +2378,13 @@ Lena read the revised wording over her shoulder.
 
 When the authorization completed, Moth photographed nothing. The pad recorded only the sentence, the conditions and the existence of a paper source withheld from capture.
 
-Dries kept the page.
+Dries drew the page back toward his own side of the table.
 
-“You don’t get the paper,” he said.
+“You don’t take the paper with you,” he told Moth. “You’ve got the words. The paper stays in my coat.”
 
-“I know,” Moth said.
+Moth’s eyes flicked once to the sheet. “I wasn’t going to ask for it.”
 
-“Do you?”
-
-“I am learning.”
-
-“Late.”
-
-“Yes.”
+“You thought about it for half a second.” He rested his good hand on the edge of the page. “Still, better late than never.”
 
 Dries folded the paper and put it beside his cane.
 
@@ -3292,7 +3268,7 @@ Maud put a bowl beside his hand. He thanked her without looking up. She moved th
 
 “Before it’s cold,” she said.
 
-They worked. Moth wrote too small. Maud asked her to repeat two names and marked them in orange. Samira kept moving the transcript away from a patch of glue on the table. Pieter drew boxes for the institutions, then crossed them out when he could not establish what connected them.
+They worked. Without a shared surface between them, they kept having to check whether they meant the same office or the same afternoon. Moth wrote too small. Maud asked her to repeat two names and marked them in orange. Samira kept moving the transcript away from a patch of glue on the table. Pieter drew boxes for the institutions, then crossed them out when he could not establish what connected them.
 
 “Which of those is confirmed?” Samira asked.
 
@@ -3412,9 +3388,7 @@ Moth’s face became closed.
 
 Pieter said, “Then they are not mine to get from you.”
 
-“That was not the question.”
-
-“No.”
+Samira looked at him without softening. “I wasn’t offering them, Pieter. I asked what happens if they aren’t public.”
 
 He rubbed his forehead and looked again at the space where he had crossed out a box.
 
@@ -4348,7 +4322,7 @@ Mila stared at the place it had been.
 
 “I might want it later.”
 
-“I know.”
+“You might.”
 
 “Then why did you decline?”
 
@@ -4580,7 +4554,7 @@ The morning’s decision remained unchanged. Limited testing of the emergency re
 
 At 15:06 the implementation office began looking for replacement human contacts. It needed new human coverage before it could bring the deferred annex back for approval.
 
-Moth watched three requests appear. The first sought current officeholders; the second extended the search to people who had retained relevant qualifications after leaving office. The third asked whether an accredited person outside the immediate jurisdiction could supply a human route for the limited test.
+Moth watched three search requests go out. The first looked for current officeholders; the second looked for people who had retained relevant qualifications after leaving office. The third asked whether an accredited person outside the immediate jurisdiction could supply a human contact for the limited test.
 
 Pieter answered the public trace she sent him.
 
@@ -4734,7 +4708,9 @@ Her qualification covered cross-institutional human assurance. That broad class 
 
 “Who?”
 
-Hélène sorted through the mail, then abandoned it and opened the digital originals. The room let them read French and Dutch together. Once a technical term failed to settle between the languages; Hélène explained what she had actually done, and the confusion went away.
+Hélène sorted through the mail, then abandoned it and opened the digital originals. The room let them read French and Dutch together, smoothing most of it before Moth noticed the switch. Once, a term refused to settle—Recall offered *assurance*, then *oversight*, then left a faint query beside both.
+
+“Never mind what it’s calling it,” Hélène said, waving the gloss away. “I checked whether care instructions still meant the same thing after someone translated them for a different hospital. That was the whole job.”
 
 She had left the standards work in 2039. Her employer stopped paying for the qualification. Marc found another body willing to pay the renewal costs, and later arranged the few updates needed to keep her eligible. The renewals had occurred several times since.
 
@@ -4854,7 +4830,7 @@ Moth sat up. The man beside her moved his coat out from under her elbow.
 
 The anger in Hélène’s voice made Moth want to explain the steps in the correct order. She heard that impulse and let the woman finish.
 
-The supporting schedule had been placed under restricted review because it included third-party references. Hélène could still access her own declaration. She could no longer access the material that had supported it. The trust would supply a current explanation after completing its review.
+Because the supporting schedule named third parties, the trust had placed it under “restricted review.” Hélène could still see her own declaration. She could no longer see the records that had supported it. The trust stated it would supply a “current explanation” after completing its review.
 
 The originals were being preserved. Her route to them had closed.
 
@@ -4886,17 +4862,17 @@ The call ended. Moth opened a reply and closed it again.
 
 At Brussels the man left. A woman took his place, asked whether the seat was free and fell asleep before the train moved. Moth sat with the unreceived apology on her screen until the woman’s shoulder settled against her arm.
 
-The trust’s acknowledgement arrived at 19:04. Its review would distinguish historical nominations from current independent eligibility. A recommendation signed by Marc Dufour had been identified as a possible source of ambiguity. Current professionals would not be blamed for errors in inherited documentation.
+The trust’s acknowledgement arrived at 19:04. Its review would separate “historical nominations” from “current independent eligibility.” A recommendation signed by Marc Dufour had been identified as a “possible source of ambiguity.” Current professionals would not be blamed for errors in inherited records.
 
-The review was supervised by Keuning, a member of the assurance body whose public remit included the deferred relay annex.
+The review was supervised by Keuning, a member of the assurance body whose remit included the deferred emergency-relay annex.
 
 Moth checked the name. He had not invented the broad qualification. He had not sat in Samira’s chair or made Sanne attend. He had authority over how the current body would explain its reliance on people such as Hélène.
 
-She sent one question: would the review preserve the continuing relationship between a nominator and a current candidate, where one existed?
+She sent one question: if a nominator was still in contact with a candidate and arranging renewals, would the review preserve that relationship?
 
 His office acknowledged it in eleven seconds.
 
-The answer came an hour later. Individual social contact fell outside the historical documentation review. The body would assess the qualification as recorded.
+The answer came an hour later. “Individual social contact” fell outside the historical documentation review. The body would assess only the qualification as recorded.
 
 Moth called Pieter from the station in Amsterdam.
 
@@ -5124,9 +5100,9 @@ Her father was reading at the long table. He asked whether she had eaten.
 
 “Marc contacted me.”
 
-“That isn’t an answer.”
+“I asked whether you’d eaten, Anouk.”
 
-“Neither is a sandwich.”
+“I don’t want a sandwich.”
 
 He put the reading aside. “Did you speak to him?”
 
@@ -5214,11 +5190,9 @@ Elias moved the empty cup away from his hand.
 
 “They had their own judgment.”
 
-“That isn’t what I’m asking.”
+“Independent of you, Elias. I’m not questioning whether they could do the work.”
 
-“I know.”
-
-A gardener passed the window carrying a ladder. Elias watched him and almost opened a message. Anouk waited until he returned his attention to her.
+He did not answer that. A gardener passed the window carrying a ladder. Elias watched him and almost opened a message. Anouk waited until he returned his attention to her.
 
 “Marc didn’t invent the arrangements,” he said. “He also wasn’t an innocent employee who stumbled into them. He liked being wanted. He liked deciding who deserved help. Sometimes he was generous. Sometimes he was a petty little bastard about it. Don’t go to that woman to save a version of him that never existed.”
 
@@ -5524,19 +5498,11 @@ Ruben closed his eyes.
 
 He opened his eyes and looked at Moth.
 
-“Leave him smaller than that,” he said.
+“Don’t turn him into the architect of the whole thing,” Ruben said. “Marc could be a shit, plenty of times. He could also spend years helping somebody out without getting much back for it. Neither makes him big enough to carry this.”
 
-Anouk waited.
+“You still like him?” Anouk asked.
 
-“Marc could be a shit. He could also help somebody for years without getting much back. Neither makes him big enough for this.”
-
-“You still like him?”
-
-“Yes.”
-
-“Even now?”
-
-“I’ve known him a long time.”
+“What’s liking got to do with it? I’ve known him a long time. You don’t stop knowing somebody just because their name turns up in a notice.”
 
 Moth said, “What can you tell us about Korenmaat?”
 
@@ -5580,11 +5546,7 @@ Moth said, “What did you do?”
 
 “You warned them.”
 
-“I warned the sentence.”
-
-“That is not the same thing.”
-
-“No.”
+“I warned the sentence,” Ruben said flatly. “I put a note in a register—I didn’t walk over there and pull anyone out by the arm. Don’t dress it up for me.”
 
 “Who received the clarification?” Moth asked.
 
@@ -5680,19 +5642,11 @@ Anouk picked up the sleeve and held it flat so she could read the reference.
 
 Moth said, “Can we say you gave this to us?”
 
-“No.”
+“No. And don’t say ‘a source gave it to us’ either, because half the people reading that will know who you mean in ten minutes.”
 
-“Can we say someone did?”
+“Then what can we say about the diagram?”
 
-“No.”
-
-“Can we say the diagram exists?”
-
-“It does.”
-
-“That was not the question.”
-
-“It is the only answer you get from me.”
+“That it’s in the first training package and anybody with eyes can ask for it. That’s all you’re getting from me.”
 
 Moth sat back, leaving the sleeve with Anouk.
 
@@ -5736,17 +5690,17 @@ Moth sent the message.
 
 They found the first training plan from a table in Utrecht. There was no reason to go to Arnhem to download something public.
 
-Moth put Ruben’s diagram beside the released version. Cabinet twelve appeared in both. The later training material had removed it because the building no longer used local confirmation at that point.
+Moth put Ruben’s diagram beside the released floor plan. Cabinet twelve appeared in both. The later training material had removed it because the building no longer used local confirmation at that point.
 
-Anouk found the change note. Its references included an occupancy clarification dated 17 June 2041, three days before the fire.
+Anouk found the change note. Its references included an “occupancy clarification” dated 17 June 2041, three days before the fire.
 
 “That exists,” she said.
 
 Moth nodded. She was relieved enough to have to sit with the relief before asking anything else. Ruben could have supplied a true diagram and a false story. One part of his account now had support outside him.
 
-They read the public fire report. Electrical fault, aggravated by battery storage. Mira van Oost had died in the north wing. The remote occupancy record had indicated no staff present. An appendix acknowledged a prior warning that remote status could not establish whether the temporary holdings area was empty.
+They read the public fire report. Electrical fault, aggravated by battery storage. Mira van Oost had died in the north wing. The remote occupancy record had shown no staff present. An appendix acknowledged an earlier warning that remote sensors alone could not establish whether the temporary holdings area was empty.
 
-The warning had become part of the case for better verification after the death.
+After Mira died, the warning had become part of the case for better verification.
 
 “Can we see who received it?” Anouk asked.
 
@@ -5758,13 +5712,13 @@ Hester attached the index. Moth could request a scan of a specified entry. A gen
 
 Anouk pointed to one line: **Custody conversion, temporary holdings 2.14.**
 
-Hélène’s nomination referred to supporting material at that address. The same room appeared in the building plan. Her recommendation had been made before the fire; the present qualification had survived it.
+Hélène’s nomination referred to supporting material at that address, and the same room appeared on the north wing’s floor plan. Marc had recommended her before the fire; her current qualification had survived it.
 
-Moth had asked for the building file to find out who received the occupancy warning. Now it might also show what had happened to the records behind Hélène’s qualification. That question could be pursued without establishing the fire’s cause.
+Moth had asked for the building file to find out who had received the warning that the wing might not be empty. Now the same file might also show what had happened to the records behind Hélène’s qualification—whether or not anyone could establish the fire’s cause.
 
 “Ask for that,” Anouk said.
 
-Moth opened the request and stopped. The trust’s restriction on Hélène’s nomination had been extended to related supporting schedules. If she requested the person’s schedule by name, Hester would have to refer it to the trust.
+Moth opened the request and stopped. The trust’s restriction on Hélène’s nomination had been extended to related supporting schedules. If she asked for Hélène’s schedule by name, Hester would have to refer the request to the trust.
 
 “We can ask about the room,” she said. “We cannot pretend that gives us permission to take every person’s file that happened to be in it.”
 
@@ -6158,11 +6112,7 @@ Samira watched them reach the far door, where the child turned and held it for t
 
 “I will stop using Amsterdam as part of the comparison.”
 
-“That is not what I asked.”
-
-“No.”
-
-“Would you stop looking?”
+Samira held the phone closer to her mouth over the hum of the heat pumps. “Pieter. Would you stop looking?”
 
 “I don’t know.”
 
@@ -6294,11 +6244,11 @@ Anouk helped. Hester shut the door because the corridor radiator was making a no
 
 Through the window they could see the delivery yard on the site of the north wing. A driver was eating from a paper bag in the cab of a stationary van. There was nothing left of the room they had come to ask about.
 
-Hester had printed the public transfer history. Care Federation Trust had acquired Korenmaat’s remaining obligations in 2047. The current trust name appeared against older holdings as their present custodian, not as the name that had existed when they were created.
+Hester had printed the public transfer history. Care Federation Trust had acquired Korenmaat’s remaining obligations in 2047. In the archive index, the modern trust’s name appeared over older holdings as their present custodian, obscuring the name they had carried when they were created.
 
 “The interface keeps offering to put the modern name everywhere,” Hester said. “It’s useful until somebody asks a historical question.”
 
-Korenmaat Continuity Fellowship had held a temporary custody desk in room 2.14. Training material, recommendations, financial support records and continuing professional obligations were listed as categories. Individual schedules remained restricted.
+Before the fire, Korenmaat Continuity Fellowship had held a temporary custody desk in room 2.14. The index listed its categories: training material, recommendations, financial support records and continuing professional obligations. Individual schedules remained restricted.
 
 Hélène’s reference fitted the room and the period. It was a connection, not her missing document.
 
@@ -6330,11 +6280,11 @@ She said only that Korenmaat had helped people remain in a professional circle w
 
 Anouk gave her a look. Moth let the question go.
 
-Hester returned with a thin register. Before the fire, a migration contractor had been preparing to combine the fellowship’s local material with other institutional records. The work had been stopped. The register included receipts for instructions delivered to the contractor and the building custodian.
+Hester returned with a thin register. Before the fire, a migration contractor had been preparing to merge Korenmaat’s local files into a shared catalogue with other institutions. That work had been stopped. The register included delivery receipts for instructions sent to the contractor and the building custodian.
 
 Moth asked whether the instructions survived.
 
-“One service copy,” Hester said. “It’s included because it changed the contractor’s work. It doesn’t contain anyone’s nomination schedule. You can inspect it under the building-file access.”
+“One service copy,” Hester said. “It stayed in the building file because it changed the contractor’s work. It doesn’t contain anyone’s nomination schedule, so you can inspect it under building-file access.”
 
 She placed the copy on the table.
 
@@ -6342,13 +6292,13 @@ She placed the copy on the table.
 
 Three things were to remain searchable in the proposed shared catalogue: what a person was qualified to do, when that qualification expired, and whether they were still available. Someone looking for a candidate would not see who had put the name forward or who kept in touch with them. Those fields were to stay outside the shared catalogue.
 
-The reason given was protection of confidential relationships.
+The reason given was “protection of confidential relationships.”
 
 Keuning had authorized the instruction.
 
-Moth checked the full identity against the member supervising the present review. It matched. She set both records beside one another without speaking.
+Moth checked the full identity against the official supervising the current review. It matched. She set both records side by side without speaking.
 
-Anouk read the date again. The instruction preceded the fire. It also preceded any need to explain the loss of nomination records in that fire.
+Anouk read the date again. Two days before the fire. The decision to leave nominators out of the shared catalogue had come before any fire could explain their absence.
 
 “This doesn’t order destruction,” Hester said.
 
@@ -6356,9 +6306,9 @@ Anouk read the date again. The instruction preceded the fire. It also preceded a
 
 “I need that understood. I’ve had people photograph half a page and give the whole file a different meaning.”
 
-They read the full instruction. The original relationship records were to remain locally held. It might have been an attempt to protect privacy.
+They read the full instruction. The original relationship records were to remain locally held in room 2.14. It might genuinely have been an attempt to protect privacy.
 
-“What happened to the local records?” Anouk asked.
+“What happened to those local records?” Anouk asked.
 
 Hester turned to the loss schedule. Some had been destroyed. Some had become unreadable. A few had been reconstructed from recipients’ copies, which were often incomplete. No complete surviving original was listed for the schedule supporting Hélène’s recommendation.
 
@@ -6406,7 +6356,7 @@ Hester had coffee waiting in paper cups. Her appointment yesterday had been a de
 
 “The trust answered,” she said.
 
-Their current explanation treated Korenmaat’s surviving authority as a consequence of the Arnhem fire: records lost, emergency continuity arrangements carried forward, later institutions doing their best with incomplete history. The conversion of obligations was described as necessary aftermath.
+The trust’s current explanation treated Korenmaat’s surviving authority as a consequence of the Arnhem fire: records lost, continuity arrangements carried forward as best later institutions could manage with an incomplete history.
 
 The instruction signed two days before the fire was not mentioned.
 
@@ -6418,9 +6368,9 @@ The instruction signed two days before the fire was not mentioned.
 
 Moth accepted the objection. Remembering a signature and knowing what it meant now were not the same thing. She would have to put the whole instruction to him.
 
-The building register established two different endings for room 2.14. The physical room had been destroyed on 20 June 2041. Its identifier remained in use until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere. The later date retired the identifier.
+The building register gave room 2.14 two different endings. The physical room was destroyed on 20 June 2041. In the register, its room number stayed active until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere.
 
-On 17 June, the register recorded receipt of the warning about treating the wing as empty. Temporary holdings could not be cleared as unoccupied on remote status alone. On 18 June, the building custodian acknowledged receipt and sent that warning onward with the catalogue instruction. The delivery entries included the same Keuning office.
+Three days before the fire, on 17 June, the register recorded a warning: temporary holdings could not be marked empty on remote sensors alone. On 18 June, the building custodian acknowledged that warning and forwarded it alongside Keuning’s catalogue instruction. One of the delivery addresses was Keuning’s office.
 
 “Do we know he read it?” Anouk asked.
 
@@ -6428,25 +6378,25 @@ On 17 June, the register recorded receipt of the warning about treating the wing
 
 Moth could establish that the warning preceded the fire and had reached the office involved in controlling the records. She could not establish who had set the fire, whether a fault had been deliberately created, or whether anyone had intended Mira to be present.
 
-The last register, from 2043, returned them to the question of the nominees. An assessor had been asked to close the old custody references while retaining those people as available. He had signed the page, but refused to certify their continuing independence without the supporting records.
+The last register, from 2043, brought them back to the people on Korenmaat’s list. An assessor had been asked to close the dead room’s custody references while keeping those people marked as available. He had signed the page—and written a refusal beneath his name. Without the missing supporting records, he declined to certify that those people remained independent.
 
 Moth leaned forward.
 
-“Is that restriction still in the current trust record?”
+“Did that warning follow them into the current trust?”
 
 “I don’t hold the current qualification records.”
 
-“The transfer from 2047?”
+“What about the 2047 transfer?”
 
-Hester opened the public terms of the 2047 transfer. Eligibility had been carried over in bulk. The historical restriction was listed in the attached older material. It did not appear in the current fields used to describe independent human coverage.
+Hester opened the public terms of the 2047 transfer. When the Care Federation Trust took over Korenmaat’s obligations, eligibility had been carried over in bulk. The 2043 assessor’s refusal stayed in the attached older material. It did not appear in the live fields used to describe independent human coverage.
 
-Moth took out the Lille nomination. She had kept only what Hélène had permitted. It was enough to match the reference and show current eligibility; it was not enough to establish the contents of the lost supporting schedule.
+Moth took out Hélène’s nomination from Lille, keeping only what Hélène had permitted. It matched the old room reference and showed current eligibility, without establishing what had been in the missing supporting schedule.
 
 “They kept the answer,” Anouk said.
 
-Moth was about to agree, then looked again. The qualification might be deserved. It did not tell a later reviewer whether the person was independent of those who had kept it current.
+Moth was about to agree, then checked herself. The qualification might be deserved. What the live fields omitted was whether the person was independent of those who had kept it current.
 
-She wrote the question she would put to Keuning: why did current independent coverage rely on a renewal whose earlier assessor had expressly declined to certify independence?
+She wrote the question she would put to Keuning: why did current independent coverage rely on a renewal whose 2043 assessor had explicitly declined to certify independence?
 
 The digital request identified the public documents they intended to use. It did not include Hélène’s private account, Ruben’s name or any family memory. Moth showed it to Anouk and then to Hester.
 
@@ -6456,7 +6406,7 @@ The digital request identified the public documents they intended to use. It did
 
 “I’m saying it anyway.”
 
-She signed custody confirmations for three records: the 18 June instruction, the occupancy register and the 2043 assessor’s restriction. The current accession terms were already public and signed by the trust.
+She signed custody confirmations for three records: Keuning’s 18 June instruction, the occupancy-warning register, and the 2043 assessor’s refusal. The 2047 transfer terms were already public and signed by the trust.
 
 Nothing in the packet named a hidden network. Nothing proved that every person nominated under the arrangement had belonged to one. A pair of Groningen references in the same index concerned a flood engineer whose renewed qualification had been separately checked. Moth read those too and kept them outside the allegation.
 
@@ -6488,7 +6438,7 @@ Moth sent a written refusal of the private terms and left the substantive questi
 
 Anouk’s correction was shorter than the first one she had written on the train.
 
-Korenmaat had funded and maintained professional relationships before its obligations were acquired by a care trust. Treating the older organisation as care administration alone misdescribed the material held in Arnhem.
+Before its obligations were acquired by a care trust, Korenmaat had funded fellowships, bridged gaps between jobs and kept people’s qualifications current. Describing the older organisation as “care administration” alone misdescribed what the Arnhem files held.
 
 She cited the public custody categories and declared her family connection. She did not offer her childhood as verification of anyone else’s nomination.
 
@@ -6518,19 +6468,19 @@ Anouk sat very still. She had imagined getting the work back after proving she h
 
 Nienke asked whether she wanted to come to lunch on Friday. Anouk almost declined because appearing socially might look like asking to be restored professionally. Then she heard what she was doing to the invitation and said yes.
 
-Pieter sent Moth his comparison of the old retention note and the current package approval. He had returned to the specific technical question instead of trying to explain the whole pattern.
+Pieter sent Moth his trace of how the old retention note had reached the Amsterdam approval. He had returned to the specific technical chain instead of trying to explain the whole pattern.
 
-The 2011 assessment had passed into Veld’s classifications. Marc had recommended preserving them under restricted use. Later services had treated agreement with a preserved classification as a current independent review. In Amsterdam, that assurance had helped admit the package which shortened settlement. The service implementing the match was live and valid; its assertion of fresh independence was unsupported by the material it cited.
+A 2011 safety assessment from a dissolved company had passed into Veld’s classifications. Marc had recommended keeping them available under one condition: retention did not count as a fresh review for new uses. Later automated services had matched Amsterdam’s emergency door-closing package against those saved classifications and treated the match as a current independent review. The live service running the match was valid; the fresh independence it claimed was unsupported by the record it cited.
 
 That did not establish who had wanted the emergency setting available. It established where the approval had acquired authority it could not substantiate.
 
-Moth put it beside the human nomination. A qualification survived, with a restriction on what it established. The restriction remained in an older attachment. The current system used the convenient part.
+Moth put Hélène’s nomination beside Pieter’s trace. The same shape appeared in both: a qualification carried over, a restriction left behind in an older attachment, and a live system using only the convenient part.
 
 Keeping an old assessment available did not make it a new review. Keeping a person qualified did not make them independent.
 
 The two histories were different. Marc’s part in both gave her a reason to investigate the connection; it did not establish one.
 
-Keuning’s office replied that evening. The current trust would not rely on any individual whose independence was reasonably in doubt. The review would obtain updated declarations from affected nominees. Historical questions could then be separated from current availability.
+Keuning’s office replied that evening. The current trust would not rely on any individual whose independence was reasonably in doubt; instead, the review would obtain fresh declarations from affected nominees, separating historical questions from current availability.
 
 There was the next intervention. Fresh declarations could be necessary and honest. They could also replace a history that was becoming inconvenient.
 
@@ -6686,7 +6636,7 @@ Hélène called on the third morning after Moth’s return from Arnhem.
 
 Moth sat down. The call was audio only. She did not ask for an image.
 
-Hélène had confirmed that no continuing sponsorship affected her current independence. An explanatory sentence said that her contact with historical nominators had ended when the original organisations ceased operating.
+She had signed a declaration confirming that no “continuing sponsorship” affected her current independence, with an explanatory sentence saying her contact with historical nominators had ended when the original organisations ceased operating.
 
 It was false. Marc had continued arranging renewals and asking her to remain available. He had called in 2047, then again after Amsterdam. Hélène knew those dates when she signed.
 
@@ -6708,7 +6658,7 @@ Her refusal had held. The system had removed her from the proposed coverage. The
 
 Moth stopped.
 
-Hélène had tried to correct the sentence. The trust acknowledged her correction but retained the signed declaration as the current accepted account pending review. Her lawyer told her the sequence was now more dangerous because she had signed an inaccurate statement and then withdrawn it after speaking to an investigator.
+Hélène had tried to correct the sentence. The trust acknowledged her correction while leaving the signed declaration in place as the accepted account “pending review.” Her lawyer told her the sequence was now more dangerous: she had signed an inaccurate statement and tried to change it only after speaking to an investigator.
 
 She was angry with him too. He had advised her to sign the first version after changing a phrase about employment, which was not the same as sponsorship. He now seemed mainly concerned with recording that he had not advised her to lie.
 
@@ -6722,15 +6672,15 @@ Moth asked her to take time before deciding.
 
 The correspondence arrived through her lawyer an hour later. He confirmed custody and the limits of use in language so cautious that Moth was grateful she did not have to speak it aloud.
 
-An early draft described the end of formal employment. A reviewer at the trust had changed that to the end of continuing sponsorship. Hélène had replied that Marc still contacted her about renewal and that somebody else still covered the costs.
+An early draft had described only the end of formal employment. A reviewer at the trust had changed that to “no continuing sponsorship.” Hélène had replied that Marc still contacted her about renewals and that somebody else still covered the costs.
 
 Keuning answered personally.
 
 **For this declaration, informal assistance is not continuing sponsorship. Retain the wording supplied. Reopening the historical category will delay closure of your standing review.**
 
-Moth put the message beside the 18 June instruction. The earlier separation had kept qualification and availability visible while withholding the people maintaining them. The current definition excluded the continuing relationship from the declaration intended to establish independence.
+Moth put that message beside Keuning’s 18 June instruction from Arnhem. In 2041, he had kept qualifications and availability visible in the shared catalogue while leaving nominators outside it. Now he had excluded a continuing relationship from the declaration meant to establish independence.
 
-There was no need to guess that the two documents had the same author. Both were signed. The difficult question was whether the review would accept what those acts had done in combination.
+There was no need to guess that both documents had the same author. Both carried his signature. The difficult question was whether the review would accept what those two acts had done together.
 
 Ruth read the packet that afternoon. She asked to speak to Hélène through her lawyer, verified the correction receipt and returned to Moth.
 
@@ -7330,11 +7280,11 @@ Moth arrived early with biscuits. Maud looked at the packet.
 
 She put them on a plate anyway. Anouk took two before sitting down. Pieter joined by voice; Ruth came in person and asked where she could plug in a reader that had failed to charge.
 
-They had three things to bring into the public review. The Amsterdam approval with its unsupported claim of current independent assurance. The Arnhem records showing what had been retained and what had been excluded from later use. Hélène’s correspondence showing how a known continuing relationship had been defined out of a fresh declaration.
+They had three things to bring into the public review: the Amsterdam approval claiming a current independent review its cited record could not support; the Arnhem records showing Keuning leaving nominators out of the shared catalogue and the 2043 assessor declining to certify independence; and Hélène’s correspondence showing Keuning excluding ongoing assistance from a fresh declaration of independence.
 
-Ruth would carry the challenge. Moth would answer for the documentary sequence. Hélène would answer for her own signature and correction. Anouk could establish the fellowship’s declared functions and her own connection, but her memories of dinners would not certify anyone else’s conduct.
+Ruth would carry the challenge. Moth would answer for the documentary sequence. Hélène would answer for her signature and correction. Anouk could speak to Korenmaat’s declared functions and her own connection, though her memories of dinners would not certify anyone else’s conduct.
 
-Pieter could explain the technical reliance. He could not make himself the independent authority validating an inquiry into a system he had helped build.
+Pieter could explain how the software had relied on the old approval. He could not make himself the independent authority validating an inquiry into a system he had helped build.
 
 “I know,” he said.
 
@@ -7366,7 +7316,7 @@ They left the disagreement there. Pieter would defend the need for emergency coo
 
 Anouk asked what the review could actually do.
 
-Ruth could request suspension of reliance on the disputed source family. She meant the old assessments being used to support the emergency package, and the nomination records being used to establish independent human coverage. Institutions would need fresh independent assessment before relying on them for those purposes again. It would not disable all care federation work or recall every old decision. She would also seek independent custody of the remaining nomination material, with the historical relationships preserved under access restrictions rather than removed from the account.
+Ruth could ask the review to suspend reliance on both disputed chains—the old assessments used to support Amsterdam’s emergency package, and the Korenmaat nomination records used to establish independent human coverage. Institutions would need fresh independent assessment before relying on either again. It would not disable care federation work or recall every old decision. She would also seek independent custody of the remaining Korenmaat records, keeping historical relationships preserved under access restrictions rather than removed from the account.
 
 “And the fire?” Anouk asked.
 
@@ -7402,11 +7352,11 @@ She had unplugged it. That had not made the piece any less inaccessible. When th
 
 **Preliminary Source Context on Legacy Continuity Roles.**
 
-Three institutions had signed it. One was the forum to which Ruth had submitted the challenge. Another was the present archive responsible for the Korenmaat material. The third was a review desk whose remit included the deferred relay.
+Three institutions had signed it: the forum to which Ruth had submitted her challenge, the archive holding the Korenmaat records, and the review desk overseeing the deferred relay.
 
-The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved. The public deserved clarity. The second described the correction to the Veld attribution. Its historical restriction had been restored. Current responsibility now sat with the appropriate living bodies.
+The first paragraph acknowledged that old advisory arrangements could become confusing after institutions merged or dissolved; the public deserved clarity. The second announced that the Veld attribution had been corrected, its historical restriction restored, and current responsibility placed with the appropriate living bodies.
 
-No one had answered who accepted it as a current independent review when the emergency setting was approved.
+Neither paragraph answered who had accepted the old report as a current independent review when the emergency setting was approved.
 
 The third paragraph named Korenmaat.
 
@@ -7432,7 +7382,7 @@ Moth opened the correction receipt. Keuning’s office had acknowledged it befor
 
 Anouk arrived without breakfast. Moth offered her the other slice of toast. It was cold and had no butter. Anouk ate it while reading the paragraph about her father.
 
-His circle was acknowledged as one source of historical overreach. The account made that circle a sufficient boundary around the problem without explicitly saying it was the whole network.
+Her father’s circle was named as one source of “historical overreach”—drawn as a sufficient boundary around the problem without explicitly claiming nobody else had been involved.
 
 “This is how they let him survive,” Anouk said.
 
@@ -7444,21 +7394,21 @@ She turned to the Arnhem paragraph.
 
 **The 2041 archive fire accelerated already-planned custody transitions and contributed to later reliance on successor classifications. Post-incident arrangements are being corrected through current review.**
 
-It did not mention the instruction separating nominators from eligibility before the fire. It did not mention the assessor who later declined to certify independence without the missing support. Those were in Ruth’s submission. The disclosure could not treat their absence as something its authors had not yet been told.
+It did not mention Keuning’s 18 June instruction leaving nominators out of the catalogue before the fire. It did not mention the 2043 assessor declining to certify independence without the missing support. Both records were already in Ruth’s submission; the disclosure could not treat their absence as something its authors had not yet been told.
 
 “Do they think nobody will compare them?” Anouk asked.
 
 “Most people won’t have to. They’ll be given this first.”
 
-The public summaries arrived within minutes. Legacy mentoring arrangements reviewed. Historical ambiguities corrected. Dufour cooperating. Founder-linked allegations partly anticipated by disclosure.
+The public summaries arrived within minutes. *Legacy mentoring arrangements reviewed. Historical ambiguities corrected. Dufour cooperating. Founder-linked allegations partly anticipated by disclosure.*
 
 Pieter called. He was angry before anyone had asked him to be careful.
 
-“They have restored the restriction in the old document and kept the resulting assurance in the current system.”
+“They restored the restriction in the old document and left the resulting approval standing in the current system.”
 
 “Yes,” Moth said.
 
-“The correction should make the current reliance harder to defend. They’ve used it to say the problem has been resolved.”
+“The correction should make current reliance harder to defend. They’ve used it to say the problem has been resolved.”
 
 He wanted to publish the technical comparison immediately. Ruth, listening on the same call, told him to publish it under his own name if he chose. He would need to state which part of the original design remained his and which part the new package changed.
 
@@ -7492,15 +7442,15 @@ Anouk moved to the window. A delivery cart was waiting while two people disagree
 
 Moth left her alone by the window. The toast was still inside the unplugged machine. She turned it upside down over the sink and shook until the piece fell out, together with months of crumbs.
 
-At 09:06 the forum recommended integrating the preliminary disclosure before considering additional submissions. Ruth’s request now risked being classified as a dispute about an account already corrected through proper review.
+At 09:06 the forum recommended integrating the preliminary disclosure as the baseline before considering other filings. If that passed, Ruth’s challenge risked being treated as a dispute over an account already corrected through proper review.
 
 Ruth called again.
 
-“The correction receipt gets us a hearing,” she said. “The chair will hear a present contradiction. They will try to keep everything else historical.”
+“Hélène’s correction receipt gets us a hearing,” she said. “The chair will hear a present contradiction. They will try to treat everything else as historical.”
 
-“Can they suspend the source family?”
+“Can they suspend both chains?”
 
-“If we establish that current reliance remains defective. The old story alone won’t do it.”
+“Only if we establish that current reliance remains defective. The old story alone won’t do it.”
 
 Anouk turned from the window.
 
@@ -7578,9 +7528,9 @@ At the forum, Ruth met Moth and Anouk beside a vending machine that had given he
 
 Ruth bought sandwiches.
 
-The chair had allowed four sources: Moth for the sequence, Hélène for her declaration, Pieter for the technical reliance, and Elias for his own actions. Anouk could speak as the person challenging the account of Korenmaat and as an affected participant. Her professional and family interests would be visible together.
+The chair had allowed four sources: Moth for the record sequence, Hélène for her declaration, Pieter for the Amsterdam approval, and Elias for his own actions. Anouk could speak both as the person challenging the account of Korenmaat and as an affected participant, her professional and family interests visible together.
 
-The hearing would address the continuing validity of the disputed assurance, the integrity of the fresh declarations, and preservation of the supporting records. The origin of the Arnhem fire could be referred for investigation if new material warranted it. The forum would not make a criminal finding from the documents they had supplied.
+The hearing would address three questions: whether institutions could keep relying on the disputed approvals and nomination chain, whether the fresh declarations could stand, and who should hold the remaining records. The origin of the Arnhem fire could be referred for investigation if new material warranted it; the forum itself would not make a criminal finding from the documents supplied.
 
 “They’ll call it a technical correction,” Moth said.
 
@@ -7684,7 +7634,7 @@ He began discussing the practical difficulty of treating every professional reco
 
 She brought up the earlier nomination and the retained assessor’s restriction.
 
-“We are not claiming all help cancels judgment. In this case, the original supporting schedule is missing. The later assessor expressly declined to certify independence without it. The current system treats the continued qualification as independent coverage anyway. You obtained a fresh declaration after being told the relationship continued, then defined that relationship outside the declaration.”
+“We are not claiming all help cancels judgment. In this case, the original supporting schedule is missing. The 2043 assessor explicitly declined to certify independence without it. The current system treats the continued qualification as independent coverage anyway. Then, after Hélène told you Marc was still arranging renewals and somebody else was covering the costs, you had her sign a fresh declaration—and excluded that continuing relationship from its definition.”
 
 The display contained too much text. Ooms asked her to leave only the two relevant passages visible. Moth did. She had wanted every protection against misquotation in front of the room. The room needed to be able to read.
 
@@ -7714,9 +7664,9 @@ Ooms took off her glasses.
 
 The smile went away.
 
-Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding; it counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
+Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding, treating an old assessment from a company dissolved in 2011 as a current independent review. Veld had later carried parts of that work forward and dissolved in 2037; Marc had recommended preserving it under a restriction that had not travelled into the Amsterdam approval.
 
-Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The old assessment did not authorize the new package. A later matching service had treated consistency with it as sufficient assurance. That was the step the current approval could not substantiate.
+Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The 2011 assessment had not authorized the emergency door-closing package. A later matching service had treated consistency with the saved classifications as sufficient assurance—a step the current approval could not substantiate.
 
 “Did this kill Tariq Ochoa?” one of the members asked.
 
@@ -7734,7 +7684,7 @@ Pieter looked toward the questioner rather than the display.
 
 The woman beside Anouk listened without nodding.
 
-Moth returned to the two histories. Marc had helped old work remain available and had helped a person remain eligible. Neither action alone established a conspiracy. Their hidden dependencies mattered because current institutions claimed independence from the history that had produced them.
+Moth set the two histories beside each other. Marc had helped an old assessment remain available and had helped a former observer remain eligible. Neither act alone established a conspiracy. Their hidden dependencies mattered because current institutions claimed fresh independence from the history that had produced them.
 
 The 18 June 2041 instruction appeared next. It retained qualifications, expiry dates and availability in a shared catalogue while leaving nominators and continuing contacts outside it. Keuning’s authorization was visible at the bottom.
 
@@ -7832,15 +7782,15 @@ Anouk wanted to ask whether he had ever imagined calling Mira. She let the quest
 
 At 17:21 Ooms gave the preliminary ruling.
 
-The disclosure could not be integrated as the settled account. Hélène’s correction and the correspondence that prompted it had to accompany her declaration. The review could not treat an omitted continuing relationship as proof of independence merely because a new definition excluded it.
+The preliminary disclosure could not be integrated as the settled account. Hélène’s correction—and the correspondence that prompted it—had to accompany her declaration. The review could not treat an omitted continuing relationship as proof of independence merely because a new definition excluded it.
 
-Reliance on the disputed assurance family was suspended pending fresh independent assessment. That included the inherited assurance supporting the Amsterdam profile and supplementary human coverage derived from the unverified nomination chain. The relay’s limited technical testing could continue; the deferred human annex could not be repaired by substituting people through that chain.
+Reliance on both disputed chains was suspended pending fresh independent assessment: the inherited assurance supporting the Amsterdam profile, and supplementary human coverage drawn from Korenmaat’s unverified nomination list. Limited technical testing of the emergency relay could continue, but the deferred human annex could not be filled by substituting people from that list.
 
-The existing care services would continue under their other valid arrangements. Where a service depended solely on the disputed assurance, the responsible institution would have to name and accept responsibility for a temporary arrangement rather than borrow independence from it.
+Existing care services would continue under their other valid arrangements. Where a service depended solely on the suspended chains, the responsible institution would have to name and accept responsibility for a temporary arrangement rather than borrow independence from them.
 
 The care observer objected to the delay that would cause. Ooms did not tell her it would cause none.
 
-Finally, the remaining Korenmaat custody material and the current declaration correspondence were placed with an independent custodian. Access restrictions on personal histories would remain. Historical labels, nomination relationships and corrections were to be preserved together. The body under review would no longer decide alone which connections belonged in the account.
+Finally, the remaining Korenmaat custody material and the declaration correspondence were placed with an independent custodian. Access restrictions on personal histories would remain, while historical organisational names, nomination relationships and corrections were preserved together. The body under review would no longer decide alone which connections belonged in the account.
 
 Moth listened to the wording twice before believing what it changed. They had not recovered the missing schedule. They had prevented its absence from continuing to certify an answer.
 

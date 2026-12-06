@@ -16,7 +16,7 @@ Eva had been silent for nearly an hour. I had thought she had gone to bed.
 <Lemma> don't
 ```
 
-She joined him in the maze. I watched them work toward the southeast corner, separate, find one another again. Once she went back for him and they both ended up farther away. I kept my hands off the keyboard.
+She joined him in the maze. I watched them work towards the southeast corner, separate, find one another again. Once she went back for him and they both ended up farther away. I kept my hands off the keyboard.
 
 When they reached the courtyard, he asked whether there was anything worth seeing beyond it. Eva took him south. I followed them into the crypt, where he asked why the dead man was standing up.
 
@@ -30,7 +30,7 @@ The subject was:
 
 **JANUS COLLECTIVE ACTIVITY FROM YOUR NETWORK**
 
-It listed three machines. Two were at student addresses I recognized. I did not recognize the third address.
+It listed three machines. Two were at student addresses I recognised. I did not recognise the third address.
 
 I asked the helpdesk to contact the two students and arrange a time when we could look at their machines. Then I called Koen.
 
@@ -46,7 +46,7 @@ I asked the helpdesk to contact the two students and arrange a time when we coul
 
 “Neither have I.”
 
-He asked me to read out the addresses. He did not recognize the third one either.
+He asked me to read out the addresses. He did not recognise the third one either.
 
 “I’ll come round after work,” he said.
 
@@ -62,7 +62,7 @@ I typed:
 
 Koen asked privately why. I said Janus had two faces and a collective could contain any number of people, including zero. He said that was unnecessarily educated.
 
-For a while it was useful. We sometimes put JANUS in our temporary files. When someone asked who had been on a machine, the name was already there for them to find. People who had never met could appear to belong to the same organization. We did not discourage this.
+For a while it was useful. We sometimes put JANUS in our temporary files. When someone asked who had been on a machine, the name was already there for them to find. People who had never met could appear to belong to the same organisation. We did not discourage this.
 
 Then Koen got caught, and we stopped using it.
 
@@ -78,7 +78,7 @@ The third address in the Swedish complaint belonged to a Danish university. Eva 
 
 “We’ve been busy.”
 
-There was a logo too: two faces and some incorrect Latin. I got as far as explaining a case ending before Koen asked where the knife was. The accompanying text described a European network opposed to centralized control of information.
+There was a logo too: two faces and some incorrect Latin. I got as far as explaining a case ending before Koen asked where the knife was. The accompanying text described a European network opposed to centralised control of information.
 
 “That wasn’t what it was for,” I said.
 
@@ -94,7 +94,7 @@ He began to laugh. Eva saved the logo, losing one face's nose in the process.
 
 One of our students had been compromised; we spent an afternoon reinstalling his machine. The other had moved and lent an account to a friend. I sent the university what we knew and asked Sweden to contact Denmark directly. Being chairman meant answering for the name in a way inventing it never had.
 
-I tried to trace who had adopted it. Every person sent me to somebody else. People were arguing over membership and whether rules would violate Janus's decentralized origins. It had existed for less than a year.
+I tried to trace who had adopted it. Every person sent me to somebody else. People were arguing over membership and whether rules would violate Janus's decentralised origins. It had existed for less than a year.
 
 Marit suggested I tell them I had invented it. The person I told asked for proof, then asked which cell I belonged to. I disconnected.
 
@@ -130,7 +130,7 @@ A week later I received an email from someone I had never met.
 
 The message contained only three lines.
 
-> We are reorganizing the archive.
+> We are reorganising the archive.
 > Your early material is incomplete.
 > Do you still have the original JANUS files?
 

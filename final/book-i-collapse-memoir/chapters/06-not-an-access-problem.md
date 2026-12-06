@@ -27,7 +27,7 @@ The flaw let an ordinary account gain control of the machine. The repair changed
 [01:58] <Kain> we don't have to replace everything tonight
 ```
 
-I turned toward Eva.
+I turned towards Eva.
 
 “It works.”
 
@@ -149,7 +149,7 @@ That was a different requirement.
 
 Eva closed her book.
 
-“Some of the machines we found independently afterward,” I said. “The original route may have been yours, but—”
+“Some of the machines we found independently afterwards,” I said. “The original route may have been yours, but—”
 
 Koen pushed the empty chair under the table.
 
@@ -199,7 +199,7 @@ Koen opened the lid, pulled out the strips and tore the rest by hand.
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
-Not long afterward, unauthorized access acquired a clearer legal meaning. Someone would mention an unguarded system and somebody else would ask how many years it was worth. Some people stopped. Others stopped talking about it.
+Not long afterwards, unauthorised access acquired a clearer legal meaning. Someone would mention an unguarded system and somebody else would ask how many years it was worth. Some people stopped. Others stopped talking about it.
 
 Koen still came on Thursdays.
 

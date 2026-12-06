@@ -82,19 +82,11 @@ Ruben closed his eyes.
 
 He opened his eyes and looked at Moth.
 
-“Leave him smaller than that,” he said.
+“Don’t turn him into the architect of the whole thing,” Ruben said. “Marc could be a shit, plenty of times. He could also spend years helping somebody out without getting much back for it. Neither makes him big enough to carry this.”
 
-Anouk waited.
+“You still like him?” Anouk asked.
 
-“Marc could be a shit. He could also help somebody for years without getting much back. Neither makes him big enough for this.”
-
-“You still like him?”
-
-“Yes.”
-
-“Even now?”
-
-“I’ve known him a long time.”
+“What’s liking got to do with it? I’ve known him a long time. You don’t stop knowing somebody just because their name turns up in a notice.”
 
 Moth said, “What can you tell us about Korenmaat?”
 
@@ -138,11 +130,7 @@ Moth said, “What did you do?”
 
 “You warned them.”
 
-“I warned the sentence.”
-
-“That is not the same thing.”
-
-“No.”
+“I warned the sentence,” Ruben said flatly. “I put a note in a register—I didn’t walk over there and pull anyone out by the arm. Don’t dress it up for me.”
 
 “Who received the clarification?” Moth asked.
 
@@ -238,19 +226,11 @@ Anouk picked up the sleeve and held it flat so she could read the reference.
 
 Moth said, “Can we say you gave this to us?”
 
-“No.”
+“No. And don’t say ‘a source gave it to us’ either, because half the people reading that will know who you mean in ten minutes.”
 
-“Can we say someone did?”
+“Then what can we say about the diagram?”
 
-“No.”
-
-“Can we say the diagram exists?”
-
-“It does.”
-
-“That was not the question.”
-
-“It is the only answer you get from me.”
+“That it’s in the first training package and anybody with eyes can ask for it. That’s all you’re getting from me.”
 
 Moth sat back, leaving the sleeve with Anouk.
 

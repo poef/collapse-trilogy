@@ -1,16 +1,16 @@
 {
-  "status": "Author-accepted canonical memoir Book I, including December repairs and the accepted attribution, Recall and Iris editorial revisions",
-  "date": "2026-12-05",
+  "status": "Author-accepted canonical memoir Book I (45 chapters), including December repairs, editorial/polish revisions, Movement III pressure pass and chronological May 2043 concert chapter",
+  "date": "2026-12-06",
   "baseline": "manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md",
   "baseline_sha256": "53d4724d5a77e2a98397660e705f2a9a501b0ada831b51723d46fd40a2a6fcc2",
   "acceptance_baseline_text": "manuscript/COLLAPSE-BOOK-I--.md",
-  "superseded_edition_archive": "final/archive/before-editorial-integration-2026-12-05/",
-  "chapter_count": 44,
+  "superseded_edition_archive": "final/archive/before-book-i-pressure-concert-2026-12-06/",
+  "chapter_count": 45,
   "movement_count": 5,
-  "narrative_words_including_frames_and_confession": 54918,
+  "narrative_words_including_frames_and_confession": 57929,
   "word_count_method": "Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword",
   "reading_copy": "EMERGENCE-BOOK-I.md",
-  "reading_copy_sha256": "dbb0b6c680c2519f6469609b47f16d7822936a7c90578cd5ac55f8f38804ba7a",
+  "reading_copy_sha256": "e6a930f2dceda105a29a47eacfb5052baa2e5642fbfcaaac784bca10cb0489b6",
   "protected_files_unchanged": 535,
   "frames": [
     {
@@ -28,8 +28,8 @@
     {
       "movement": "III",
       "file": "frames/03-movement-iii.md",
-      "words": 152,
-      "sha256": "0dbec0012ee99ee24474ab45cb6d78d2307aa15b90f004bc08b91be2aa60a5d2"
+      "words": 218,
+      "sha256": "cf3b2cae76d1bd607111d34fc4e9922ec8337537c1e770049e0957f133aeb2bb"
     },
     {
       "movement": "IV",
@@ -59,7 +59,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1826,
-      "sha256": "31c5c68bb92ae005f029c64a1ffe2b5bd7fe5ce845dd16168a1bedb57722b986"
+      "sha256": "97fd1e729d3aa20d90ba346908066040124b311569c256e55cdd655cda01b311"
     },
     {
       "source_chapter": 2,
@@ -75,7 +75,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1522,
-      "sha256": "ba2bae16a2c934c1fb5a9fe8bbfa22b1d8eb205f1b696ff20d026c6f3d30dd01"
+      "sha256": "0068ac1692504d099058ae4d3d21de9efbdb765d2f1d534ea7a3cb4ca67c234a"
     },
     {
       "source_chapter": 3,
@@ -91,7 +91,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1430,
-      "sha256": "0747378fb869fb97537cacc6182599748dfe4330c42d308491ee439e2158c1ba"
+      "sha256": "118c2b9e0cf02aa97e051cb9d6566f0d093a85b79c34bdb44f80bb610f67b4cc"
     },
     {
       "source_chapter": 4,
@@ -107,7 +107,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1083,
-      "sha256": "89e06e1953d147e99bd967cac1447632b56555ea9b981de30ba9003326964d5b"
+      "sha256": "f9d4f544073cd2e691fc76204a9e646eefe1fa204ac8c7bd884b5637585d17aa"
     },
     {
       "source_chapter": 5,
@@ -139,7 +139,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1176,
-      "sha256": "1511403749d1431778bc4c26373c7f005ee35aecb46913f5c0ea88a439eca50c"
+      "sha256": "caead1ab22bb215820c8f01f62cf3d53f577706f59168e23baacbd91c7850900"
     },
     {
       "source_chapter": 7,
@@ -171,7 +171,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1194,
-      "sha256": "5699e4047119432e4291aa6182b191bfbabbfe1accf0f2cd82076cdfaeda192c"
+      "sha256": "dd6f1a6810c3983a5b26f430e00ebb0df7243dd75893e506286b13e446d11d69"
     },
     {
       "source_chapter": 9,
@@ -190,7 +190,7 @@
         "final/book-i-collapse/004-call-when-nothing-happens.md"
       ],
       "words": 5008,
-      "sha256": "d45aa9f87b8fff29e8a6897596f6e582069c82386afd0069e9a7874618e8fc23"
+      "sha256": "954b0318ca834734bcb3eea316d9baf05fd55f6af9c6946d329e06e4ffe09ec2"
     },
     {
       "source_chapter": 12,
@@ -222,7 +222,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1300,
-      "sha256": "1acdf687a3397c4af03171b1d7021e625c0822b4406e69e338fc03e742f15cb4"
+      "sha256": "bb0a30546a7f47eb3abceed95406f92f5624f9711be4b7aa59d0581ea7bae9f6"
     },
     {
       "source_chapter": 14,
@@ -238,7 +238,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 794,
-      "sha256": "126d22d5b36c15e4910888972bef7ef5154e100eb98148d4ec1d0720e5c96a84"
+      "sha256": "9899c865c66b236e2a3f7e29b9e23e1b535e3bc5a32b24372d1cb3805a59d672"
     },
     {
       "source_chapter": 15,
@@ -254,7 +254,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 340,
-      "sha256": "9d3cea08c5832d4dc9a8bf75ce27021ebf94a72c36c64f75df772f5082429934"
+      "sha256": "ae3ffab74510df56564a935ffd2b10650685437b8e71de7e624c75ce56c0eab4"
     },
     {
       "source_chapter": 16,
@@ -287,7 +287,7 @@
         "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md"
       ],
       "words": 1611,
-      "sha256": "aeb51ba7152d0a68f488b0f780c390a128a1ee89933a37db6d4ae01a77d7c752"
+      "sha256": "e711b61ce75a71a4ace1656ffe695ac48ba234def691b0d56c8dbc6d5c9f6336"
     },
     {
       "source_chapter": 18,
@@ -338,7 +338,7 @@
         "final/book-i-collapse/028-financial-wizard.md"
       ],
       "words": 1549,
-      "sha256": "6c12a82ec379c22205201646a2657ba83305939c2b986d6d75af2a0e0c67cd9b"
+      "sha256": "9def14789dd485a71a6620eb8e0b5f361270c0257fff4af54c9bb8340c747f31"
     },
     {
       "source_chapter": 22,
@@ -354,8 +354,8 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
         "final/book-i-collapse/030-the-shape-changed.md"
       ],
-      "words": 1862,
-      "sha256": "ccde18d969fbc5638723c3c2afa154acd5fb83cd1506ba0e65e1dc39ed3c8c58"
+      "words": 2068,
+      "sha256": "52d3d13afb2c4571d59a39f8273c7dc5fc192ac498fafed3e80a747314a72dfb"
     },
     {
       "source_chapter": 23,
@@ -371,7 +371,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1130,
-      "sha256": "e75a1d22ca36b4849b96c8cda708244f21e829c3fd1ad9d0e75ba32df94201e4"
+      "sha256": "0c8d6457bc1523e6a0b7ba5e0174ce5c41b8a8856737b8c933d759c805d8d1f7"
     },
     {
       "source_chapter": 24,
@@ -386,8 +386,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 765,
-      "sha256": "351d750df88151a49daef287375fea266eefdb9338f73e7f4e6bc0215c8a2a20"
+      "words": 834,
+      "sha256": "374e2521318db52f2b678d469e02de5c9e77c8647d296a8c22d554ae121ae102"
     },
     {
       "source_chapter": 25,
@@ -403,7 +403,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 562,
-      "sha256": "6b6ac2f52347c732e4503ed836c22817964870ab691d5e6740f20f1b8653f0b3"
+      "sha256": "d69eaeff67d6913769a9cc09adef242fcd26f6f4346c7aedf0067fd7761c5a03"
     },
     {
       "source_chapter": 26,
@@ -420,7 +420,7 @@
         "final/book-i-collapse/013-the-enterprise-i-joined.md"
       ],
       "words": 1346,
-      "sha256": "2b90b288ad06aff676b2186dc68a00865c770cf651eea0d88c8e8b2cece755f4"
+      "sha256": "3f04e310f522bda5f9bf1c480c257730fa071c902e8eb0e8dfff94b080744bf3"
     },
     {
       "source_chapter": 27,
@@ -438,7 +438,7 @@
         "final/book-i-collapse/013-the-enterprise-i-joined.md"
       ],
       "words": 987,
-      "sha256": "3ee97c87b15051a826d5942b2bd92b7bda783436436085a2bdf685237c3b8f23"
+      "sha256": "48b266a44a4bae5b752a6f9078b66cb1a2cecce089f90d8dbe0b0b979f92310d"
     },
     {
       "source_chapter": 29,
@@ -454,7 +454,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1222,
-      "sha256": "fe28158bd4dc3ec6fbcf8941ff1bdb5ddfc24b08712776e0588ddfe31af0f588"
+      "sha256": "259bf217ea2510a485f1c140a64d830ee7bdd401a6ebdcfb3d476bced1010eb4"
     },
     {
       "source_chapter": 30,
@@ -487,8 +487,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 515,
-      "sha256": "2125fe1a388932ef86790ee64d71eb82464db6b6fba345cd45c22d8723bdb71c"
+      "words": 516,
+      "sha256": "7cbce1ca8fd6036e85b9fdfa7a8ab0448b81d09dfdd6c33bdaf699e48a1541a9"
     },
     {
       "source_chapter": 33,
@@ -504,7 +504,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 744,
-      "sha256": "95d03fadcebbdf0122b101a670947fdc888cac65c93fe68cf4adb9cb95e0c7fd"
+      "sha256": "e200daf4406727664474ff3bcaf54e535852f705cab8b893b51a02f562100a90"
     },
     {
       "source_chapter": 34,
@@ -536,7 +536,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 734,
-      "sha256": "36649ba5d0315a4e78d59d7b8b5c5c35e80c4c441268d9cbcadf5ff35377aa94"
+      "sha256": "40a81f4cd8558f7d8e043181b4a4142d01af464f4355d734431246f8fd07d156"
     },
     {
       "source_chapter": 36,
@@ -568,7 +568,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1356,
-      "sha256": "3050e987db416fe7ff30fc917cfa8d19e09004b1c998f70df33c4a21417bc28f"
+      "sha256": "6b4c31e006376d44769e16c4755d2f22490b97e2ac2326ab8778f1cbff355eed"
     },
     {
       "source_chapter": 38,
@@ -600,8 +600,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 1072,
-      "sha256": "793c7b5322d5c6e43cf54a4bc8cb47903ad5f573e799830d4d28079753820e2d"
+      "words": 1078,
+      "sha256": "46b804f03a6b23029ab2316e0db0673368c8b497d323ddc49368200f3e834b27"
     },
     {
       "source_chapter": 40,
@@ -618,7 +618,7 @@
         "final/book-i-collapse/019-working-together.md"
       ],
       "words": 1123,
-      "sha256": "587b5d77e1f52e67c65e6fcf7ed5a7cec5e3f42804d244e78ab90276103f8880"
+      "sha256": "9198f4b56b86f154655eda0a6dadc5d4db8bb824055e13ffe531e469a81b6cee"
     },
     {
       "source_chapter": 41,
@@ -633,8 +633,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 1087,
-      "sha256": "8be3adb568c95c2a0bbaf1bf9bd6dbe3999fb4fe0760abfef45c93b8c1bbf04a"
+      "words": 1091,
+      "sha256": "1bf91cb178c8a5e9f884a6c169d24f74e75e94decfc1503caf17ff38e3b72be1"
     },
     {
       "source_chapter": 42,
@@ -667,7 +667,7 @@
         "final/book-i-collapse/026-the-shared-account.md"
       ],
       "words": 1832,
-      "sha256": "4572d9ea60ae7d2532988faf2a13a111f3257e36688868a101924c39b5da3d03"
+      "sha256": "d8b998912934cd1354b6ad084ac9bd79675e4fce959045feb94264caae87ca0e"
     },
     {
       "source_chapter": 44,
@@ -683,7 +683,21 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 990,
-      "sha256": "265224374a4270f4c5d7b9110e092aa64b89677867f5d8d4b824ce86e09d58bd"
+      "sha256": "03d05aa28a5b65326a2244d2d0b1fad614001b00ca3bba7dcfee39838e0301f1"
+    },
+    {
+      "source_chapter": "44b",
+      "file": "chapters/44b-they-ve-brought-the-room-too-amsterdam-may-2043.md",
+      "title": "They’ve brought the room too — Amsterdam, May 2043",
+      "movement": 5,
+      "source": "final/book-i-collapse/003-the-concert.md",
+      "treatment": "6 December trial addition: author-revised outdoor concert placed chronologically in Movement V; includes unassisted-chair friction and 2033 post-rupture bridge with Renske",
+      "source_chapters": [],
+      "source_files": [
+        "final/book-i-collapse/003-the-concert.md"
+      ],
+      "words": 2659,
+      "sha256": "820d095c938778e14b0bae00147fc5f5464933b991753eebdd582ca0b23e068a"
     },
     {
       "source_chapter": 45,
@@ -699,7 +713,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 473,
-      "sha256": "24ba3096fe15b5fecf5a3b362dafa23276777fb25d157207153ed8e64c061db3"
+      "sha256": "1fedb47d916d596d34eaf06eee7f9e4af068db9ab1a17ea870d3059c5e2882b1"
     },
     {
       "source_chapter": "45b",
@@ -776,7 +790,7 @@
   "epub": {
     "file": "EMERGENCE-BOOK-I.epub",
     "official_file": "final/EMERGENCE-BOOK-I.epub",
-    "sha256": "5530ae5dddc2bffcc40945ed6433ab5c76476c5bf36851fd2f042673058bacc7",
+    "sha256": "a6c03a76d1c557152aaa04728f002ffdd5722ed093eb6c78ea7bdd2ca37e38ee",
     "cover": "cover-art/EMERGENCE-BOOK-I-COLLAPSE-COVER-2026-12-04.png",
     "cover_sha256": "4598f781af1587282d3d7b3c20de1022b5814093228b49dfd01a3feda5531523",
     "validation": "EPUBCheck passed; complete spine text matches Markdown rendering; embedded cover matches selected asset"

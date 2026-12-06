@@ -1,0 +1,646 @@
+[
+  {
+    "source_chapter": 1,
+    "file": "chapters/01-there-was-no-back-9-november-1989.md",
+    "title": "There was no back — 9 November 1989",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      1
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 2,
+    "file": "chapters/02-almost-there-is-not-there.md",
+    "title": "Almost there is not there",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "Berlin call retained; Crosslink installation compressed",
+    "source_chapters": [
+      2
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 3,
+    "file": "chapters/03-one-important-ingredient.md",
+    "title": "One important ingredient",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "social scene retained; fault tracing compressed",
+    "source_chapters": [
+      3
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 4,
+    "file": "chapters/04-the-crypt-is-still-broken-1991.md",
+    "title": "The crypt is still broken — 1991",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "maze mechanics compressed; discovery, refusal and crypt retained",
+    "source_chapters": [
+      4
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 5,
+    "file": "chapters/05-the-information-stopped-canterbury-1992.md",
+    "title": "The information stopped — Canterbury, 1992",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      5
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 6,
+    "file": "chapters/06-not-an-access-problem.md",
+    "title": "Not an access problem",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "technical success shortened; withdrawal retained",
+    "source_chapters": [
+      6
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 7,
+    "file": "chapters/07-two-rectangles-and-a-line.md",
+    "title": "Two rectangles and a line",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "StudentNet memoir compression, printer anecdote and command-review scene",
+    "source_chapters": [
+      7
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 8,
+    "file": "chapters/08-including-zero.md",
+    "title": "Including zero",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "Underworld return retained; Janus history partly memoir",
+    "source_chapters": [
+      8
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 9,
+    "file": "chapters/09-the-first-thing-we-built-was-a-queue.md",
+    "title": "Call when nothing happens — HIP, August 1997",
+    "movement": 1,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later HIP source 004; light political trim and chronological introductions repaired; V7 peg exchange and bounded Monday teardown restored 2026-11-04",
+    "source_chapters": [
+      9,
+      10,
+      11
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/004-call-when-nothing-happens.md"
+    ]
+  },
+  {
+    "source_chapter": 12,
+    "file": "chapters/12-at-first-there-was-no-we.md",
+    "title": "At first there was no we",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "formation shortened with retrospective bridges; partners and reserve retained",
+    "source_chapters": [
+      12
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 13,
+    "file": "chapters/13-the-apple-is-divisible.md",
+    "title": "The apple is divisible",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "branch argument retained; work setup and mechanics shortened",
+    "source_chapters": [
+      13
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 14,
+    "file": "chapters/14-heating-works-when-the-building-believes-in-winter.md",
+    "title": "Heating works when the building believes in winter",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "office move in memoir; Y2K retained with repeated checks compressed",
+    "source_chapters": [
+      14
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 15,
+    "file": "chapters/15-the-saturday-blast-13-may-2000.md",
+    "title": "The Saturday blast — 13 May 2000",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      15
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 16,
+    "file": "chapters/16-cash-damage.md",
+    "title": "Cash damage",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "allocation scene retained; collection logistics compressed",
+    "source_chapters": [
+      16
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 17,
+    "file": "chapters/17-the-first-service-provided-by-finance-is-regret.md",
+    "title": "The first service provided by finance is regret",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later finance 023 with concise Renske objection and chronology repairs",
+    "source_chapters": [
+      17
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/023-the-first-service-provided-by-finance-is-regret.md"
+    ]
+  },
+  {
+    "source_chapter": 18,
+    "file": "chapters/18-any-channel-now-11-september-2001.md",
+    "title": "Any channel. Now. — 11 September 2001",
+    "movement": 2,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      18
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 19,
+    "file": "chapters/19-the-neer-camp-third-day.md",
+    "title": "The Neer Camp — Third Day",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "selected later source 027",
+    "source_chapters": [
+      19
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/027-the-neer-camp.md"
+    ]
+  },
+  {
+    "source_chapter": 20,
+    "file": "chapters/20-financial-wizard-2002.md",
+    "title": "Financial wizard — 2002–2003",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later 028 plus supplier screening and Sander challenge",
+    "source_chapters": [
+      20,
+      21
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/028-financial-wizard.md"
+    ]
+  },
+  {
+    "source_chapter": 22,
+    "file": "chapters/22-the-shape-changed-2004-2011.md",
+    "title": "The shape changed — 2004–2011",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later Framewerk opening and Spain; V7 domestic life/withdrawal; Vitrine memoir compression",
+    "source_chapters": [
+      22
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/030-the-shape-changed.md"
+    ]
+  },
+  {
+    "source_chapter": 23,
+    "file": "chapters/23-this-is-not-meaningful-2012.md",
+    "title": "This is not meaningful — 2012",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      23
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 24,
+    "file": "chapters/24-mostly-money-at-the-moment-2015.md",
+    "title": "Mostly money at the moment — 2015",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "first outage memoir with customer cost; second outage under Maaike retained",
+    "source_chapters": [
+      24
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 25,
+    "file": "chapters/25-half-a-second-later-burgos-2017.md",
+    "title": "Half a second later — Burgos, 2017",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      25
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 26,
+    "file": "chapters/26-signals-nobody-can-use-2025.md",
+    "title": "Signals nobody can use — 2025",
+    "movement": 3,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later 013 laboratory encounter; Sidetone introduction restored; surname withheld pending resolution",
+    "source_chapters": [
+      26
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/013-the-enterprise-i-joined.md"
+    ]
+  },
+  {
+    "source_chapter": 27,
+    "file": "chapters/27-terms-2025.md",
+    "title": "Terms — 2025",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later 013 terms and first working day; Pieter’s contradictory draft data clause restored",
+    "source_chapters": [
+      27,
+      28
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/013-the-enterprise-i-joined.md"
+    ]
+  },
+  {
+    "source_chapter": 29,
+    "file": "chapters/29-the-room-above-the-exchange-2025.md",
+    "title": "The room above the exchange — 2025",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "Renske dinner retained; investment and administrative repetition shortened",
+    "source_chapters": [
+      29
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 30,
+    "file": "chapters/30-the-wrong-product-2026.md",
+    "title": "The wrong product — 2026",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "first two sections of later 016; punctual handover accepted",
+    "source_chapters": [
+      30,
+      31
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/016-something-worth-learning.md"
+    ]
+  },
+  {
+    "source_chapter": 32,
+    "file": "chapters/32-winter-calibrations-2026-2031.md",
+    "title": "Winter calibrations — 2026–2031",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "hotel memoir anecdote; Saskia and January retained; tram removed",
+    "source_chapters": [
+      32
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 33,
+    "file": "chapters/33-renske-s-tuesday-2031.md",
+    "title": "Renske’s Tuesday — 2031",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "Renske’s work and mother retained; repeated logistics compressed",
+    "source_chapters": [
+      33
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 34,
+    "file": "chapters/34-arriving-in-time-2031.md",
+    "title": "Arriving in time — 2031",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "Renske’s voluntary disclosure and visit retained; repeated setup and exchanges shortened",
+    "source_chapters": [
+      34
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 35,
+    "file": "chapters/35-other-people-s-pieter-2032.md",
+    "title": "Other people’s Pieter — 2032",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "workplace scene shortened; Iris’s agency and salary-review request retained",
+    "source_chapters": [
+      35
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 36,
+    "file": "chapters/36-proof-2033.md",
+    "title": "Proof — 2033",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "hearing compressed; Bilal, Iris and unapproved public offer preserved",
+    "source_chapters": [
+      36
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 37,
+    "file": "chapters/37-the-option-2033.md",
+    "title": "The option — 2033",
+    "movement": 4,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "V7 retained",
+    "source_chapters": [
+      37
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 38,
+    "file": "chapters/38-no-confirmation-no-memory-2033.md",
+    "title": "No confirmation, no memory — 2033",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "opening memoir anecdote; orange tab and failed batching retained; December repair: Noor introduces her friend to the study; bounded signal-analysis consent restored",
+    "source_chapters": [
+      38
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/006-at-ten.md"
+    ]
+  },
+  {
+    "source_chapter": 39,
+    "file": "chapters/39-the-red-mug-amsterdam-3-april-2034.md",
+    "title": "The red mug — Amsterdam, 3 April 2034",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "home-use scene trimmed; explicit choice to wait; unrecorded red-mug selection retained; December repair: scheduled researcher home trials, no maternal or household-channel role for Leila",
+    "source_chapters": [
+      39
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 40,
+    "file": "chapters/40-what-survives-translation-amsterdam-2036.md",
+    "title": "What survives translation — Amsterdam, 2036",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "public-work mechanics shortened; notebook and kitchen friendship retained; December repair: October notebook intention restored",
+    "source_chapters": [
+      40
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/019-working-together.md"
+    ]
+  },
+  {
+    "source_chapter": 41,
+    "file": "chapters/41-the-cheese-is-not-neutral-amsterdam-2037.md",
+    "title": "The cheese is not neutral — Amsterdam, 2037",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "game setup/play shortened; sibling rivalry, cheese, inert block and quiet ending retained",
+    "source_chapters": [
+      41
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 42,
+    "file": "chapters/42-enkhuizen-2038.md",
+    "title": "Enkhuizen — 2038",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "ferry planning/canopy and assembly repetitions shortened; friendship, inward assistance and learning retained",
+    "source_chapters": [
+      42
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": 43,
+    "file": "chapters/43-the-shared-account-utrecht-2039.md",
+    "title": "The shared account — Utrecht, 2039",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "selected later source 026",
+    "source_chapters": [
+      43
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/026-the-shared-account.md"
+    ]
+  },
+  {
+    "source_chapter": 44,
+    "file": "chapters/44-the-city-remembers-nijmegen-february-2043.md",
+    "title": "The city remembers — Nijmegen, February 2043",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "civic response retained; setup and coordination catalogue shortened",
+    "source_chapters": [
+      44
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": "44b",
+    "file": "chapters/44b-they-ve-brought-the-room-too-amsterdam-may-2043.md",
+    "title": "They’ve brought the room too — Amsterdam, May 2043",
+    "movement": 5,
+    "source": "final/book-i-collapse/003-the-concert.md",
+    "treatment": "6 December trial addition: author-revised outdoor concert placed chronologically in Movement V; includes unassisted-chair friction and 2033 post-rupture bridge with Renske",
+    "source_chapters": [],
+    "source_files": [
+      "final/book-i-collapse/003-the-concert.md"
+    ]
+  },
+  {
+    "source_chapter": 45,
+    "file": "chapters/45-the-right-to-opacity-rotterdam-2047.md",
+    "title": "The right to opacity — Rotterdam, 2047",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "opacity hearing removed; reconstruction and restaurant retained; December repair: Tariq replaces Leila as childhood companion and photograph source",
+    "source_chapters": [
+      45
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
+    ]
+  },
+  {
+    "source_chapter": "45b",
+    "file": "chapters/45b-room-for-the-bowl-amsterdam-march-2048.md",
+    "title": "Room for the bowl — Amsterdam, March 2048",
+    "movement": 5,
+    "source": "final/book-i-collapse/045-room-for-the-bowl.md",
+    "treatment": "December recovery: opening move-in scene through the empty jar; separate bedrooms and household setup; later arrivals and station visit omitted",
+    "source_chapters": [],
+    "source_files": [
+      "final/book-i-collapse/045-room-for-the-bowl.md"
+    ]
+  },
+  {
+    "source_chapter": 46,
+    "file": "chapters/46-amsterdam-centraal-october-2048.md",
+    "title": "Ten minutes — Amsterdam Centraal, October 2048",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "selected later source 047",
+    "source_chapters": [
+      46
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/047-ten-minutes.md"
+    ]
+  },
+  {
+    "source_chapter": "46b",
+    "file": "chapters/46b-the-news.md",
+    "title": "The news — Amsterdam, October 2048",
+    "movement": 5,
+    "source": "final/book-i-collapse/048-at-home.md",
+    "treatment": "brief wait and death notification; no homecoming",
+    "source_chapters": [
+      47
+    ],
+    "source_files": [
+      "final/book-i-collapse/048-at-home.md"
+    ]
+  },
+  {
+    "source_chapter": 47,
+    "file": "chapters/47-the-record-amsterdam-october-2048.md",
+    "title": "The record — Amsterdam, October 2048",
+    "movement": 5,
+    "source": "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+    "treatment": "later 049 compressed; emergency option and authorization nine months earlier",
+    "source_chapters": [
+      47
+    ],
+    "source_files": [
+      "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
+      "final/book-i-collapse/049-the-record.md"
+    ]
+  }
+]

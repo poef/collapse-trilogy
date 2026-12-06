@@ -10,7 +10,7 @@ Hélène called on the third morning after Moth’s return from Arnhem.
 
 Moth sat down. The call was audio only. She did not ask for an image.
 
-Hélène had confirmed that no continuing sponsorship affected her current independence. An explanatory sentence said that her contact with historical nominators had ended when the original organisations ceased operating.
+She had signed a declaration confirming that no “continuing sponsorship” affected her current independence, with an explanatory sentence saying her contact with historical nominators had ended when the original organisations ceased operating.
 
 It was false. Marc had continued arranging renewals and asking her to remain available. He had called in 2047, then again after Amsterdam. Hélène knew those dates when she signed.
 
@@ -32,7 +32,7 @@ Her refusal had held. The system had removed her from the proposed coverage. The
 
 Moth stopped.
 
-Hélène had tried to correct the sentence. The trust acknowledged her correction but retained the signed declaration as the current accepted account pending review. Her lawyer told her the sequence was now more dangerous because she had signed an inaccurate statement and then withdrawn it after speaking to an investigator.
+Hélène had tried to correct the sentence. The trust acknowledged her correction while leaving the signed declaration in place as the accepted account “pending review.” Her lawyer told her the sequence was now more dangerous: she had signed an inaccurate statement and tried to change it only after speaking to an investigator.
 
 She was angry with him too. He had advised her to sign the first version after changing a phrase about employment, which was not the same as sponsorship. He now seemed mainly concerned with recording that he had not advised her to lie.
 
@@ -46,15 +46,15 @@ Moth asked her to take time before deciding.
 
 The correspondence arrived through her lawyer an hour later. He confirmed custody and the limits of use in language so cautious that Moth was grateful she did not have to speak it aloud.
 
-An early draft described the end of formal employment. A reviewer at the trust had changed that to the end of continuing sponsorship. Hélène had replied that Marc still contacted her about renewal and that somebody else still covered the costs.
+An early draft had described only the end of formal employment. A reviewer at the trust had changed that to “no continuing sponsorship.” Hélène had replied that Marc still contacted her about renewals and that somebody else still covered the costs.
 
 Keuning answered personally.
 
 **For this declaration, informal assistance is not continuing sponsorship. Retain the wording supplied. Reopening the historical category will delay closure of your standing review.**
 
-Moth put the message beside the 18 June instruction. The earlier separation had kept qualification and availability visible while withholding the people maintaining them. The current definition excluded the continuing relationship from the declaration intended to establish independence.
+Moth put that message beside Keuning’s 18 June instruction from Arnhem. In 2041, he had kept qualifications and availability visible in the shared catalogue while leaving nominators outside it. Now he had excluded a continuing relationship from the declaration meant to establish independence.
 
-There was no need to guess that the two documents had the same author. Both were signed. The difficult question was whether the review would accept what those acts had done in combination.
+There was no need to guess that both documents had the same author. Both carried his signature. The difficult question was whether the review would accept what those two acts had done together.
 
 Ruth read the packet that afternoon. She asked to speak to Hélène through her lawyer, verified the correction receipt and returned to Moth.
 

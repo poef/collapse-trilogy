@@ -24,7 +24,7 @@ Moth sat up. The man beside her moved his coat out from under her elbow.
 
 The anger in Hélène’s voice made Moth want to explain the steps in the correct order. She heard that impulse and let the woman finish.
 
-The supporting schedule had been placed under restricted review because it included third-party references. Hélène could still access her own declaration. She could no longer access the material that had supported it. The trust would supply a current explanation after completing its review.
+Because the supporting schedule named third parties, the trust had placed it under “restricted review.” Hélène could still see her own declaration. She could no longer see the records that had supported it. The trust stated it would supply a “current explanation” after completing its review.
 
 The originals were being preserved. Her route to them had closed.
 
@@ -56,17 +56,17 @@ The call ended. Moth opened a reply and closed it again.
 
 At Brussels the man left. A woman took his place, asked whether the seat was free and fell asleep before the train moved. Moth sat with the unreceived apology on her screen until the woman’s shoulder settled against her arm.
 
-The trust’s acknowledgement arrived at 19:04. Its review would distinguish historical nominations from current independent eligibility. A recommendation signed by Marc Dufour had been identified as a possible source of ambiguity. Current professionals would not be blamed for errors in inherited documentation.
+The trust’s acknowledgement arrived at 19:04. Its review would separate “historical nominations” from “current independent eligibility.” A recommendation signed by Marc Dufour had been identified as a “possible source of ambiguity.” Current professionals would not be blamed for errors in inherited records.
 
-The review was supervised by Keuning, a member of the assurance body whose public remit included the deferred relay annex.
+The review was supervised by Keuning, a member of the assurance body whose remit included the deferred emergency-relay annex.
 
 Moth checked the name. He had not invented the broad qualification. He had not sat in Samira’s chair or made Sanne attend. He had authority over how the current body would explain its reliance on people such as Hélène.
 
-She sent one question: would the review preserve the continuing relationship between a nominator and a current candidate, where one existed?
+She sent one question: if a nominator was still in contact with a candidate and arranging renewals, would the review preserve that relationship?
 
 His office acknowledged it in eleven seconds.
 
-The answer came an hour later. Individual social contact fell outside the historical documentation review. The body would assess the qualification as recorded.
+The answer came an hour later. “Individual social contact” fell outside the historical documentation review. The body would assess only the qualification as recorded.
 
 Moth called Pieter from the station in Amsterdam.
 

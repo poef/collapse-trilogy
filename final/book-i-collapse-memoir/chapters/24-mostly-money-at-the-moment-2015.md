@@ -8,6 +8,8 @@ I bought a controlling share. Arjen kept enough ownership to object and enough o
 
 “Mostly money at the moment,” Arjen said.
 
+I had been living alone for three years. Pieter Vos Software did not need me, Framewerk ran better without my meetings, and the apartment near the railway stayed exactly as I had left it whenever I returned from a trip. When Arjen offered the stake, I told myself the carrier agreements were interesting. Mostly I wanted a room where something broke and people still needed another pair of hands.
+
 I took a desk near the technical team. Maaike ran operations, Yusuf maintained the switching platform and Ellen dealt with billing and number transfers. People took questions past me to Arjen. I read the carrier agreements and listened to the answers.
 
 I liked the work. A call from Utrecht to Rotterdam could pass through Germany because that route cost less. Somewhere in the contracts was a reason for each turn, though it might take an afternoon to find it. At the end of it, somebody's telephone rang.
@@ -30,7 +32,7 @@ I opened the carrier agreement. There was an emergency route we could use withou
 
 I had the number because the account manager had taken me to lunch after the acquisition. He answered on the first attempt.
 
-I asked for someone who could tell Maaike what the carrier was doing. He began describing the escalation process. Through the glass, I could see Yusuf turn his monitor toward Ellen. She pointed at something and he moved the keyboard to let her type. I wanted to hear them.
+I asked for someone who could tell Maaike what the carrier was doing. He began describing the escalation process. Through the glass, I could see Yusuf turn his monitor towards Ellen. She pointed at something and he moved the keyboard to let her type. I wanted to hear them.
 
 “Can you get that person on this call?” I asked.
 

@@ -160,7 +160,7 @@ She unwrapped the bread again and sat on the edge of the table.
 
 “Five minutes, then.”
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 By Friday, the paths had become broad strips of flattened grass. People arrived carrying desktop computers wrapped in towels, monitors strapped into car seats, cable, bedding and tents they had never assembled. Near registration, someone planted a fake gravestone for Bill Gates. A woman passing it left a flower.
 
@@ -358,7 +358,7 @@ She looked at me and began laughing again.
 
 The soup was cold. I had two bowls.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 After dinner, the camp became less legible.
 
@@ -540,7 +540,7 @@ I put my wrist in the water.
 
 She laughed harder.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Saturday morning, thunder moved across the polder before the rain arrived.
 
@@ -578,7 +578,7 @@ Sunday morning began with a queue for coffee and a dispute about whether coffee 
 
 The person serving it said yes. The network volunteer waiting for it said only when available. Renske said the distinction could be resolved by refusing service to anyone who answered incorrectly.
 
-I joined the queue with the bucket. Someone farther back called me Pvos. A man behind me heard the name and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved toward coffee. At the front of the queue, he noticed my knee.
+I joined the queue with the bucket. Someone farther back called me Pvos. A man behind me heard the name and began discussing a piece of code I had posted two years earlier. He had modified it for a radio project in Spain. Before HIP, this would have been an exchange of mail spread across weeks. Now he drew the changes on the back of the programme while we moved towards coffee. At the front of the queue, he noticed my knee.
 
 “Horsefly?”
 
@@ -602,7 +602,7 @@ The French participant looked at me. I looked at him.
 
 He closed the terminal window and checked the cable again.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Sunday afternoon, the clotheslines in the network tent began to empty. Participants leaving for long journeys returned their pegs. Some asked whether they could keep them. Joris told them to wait until their computer was disconnected.
 
@@ -696,7 +696,7 @@ She took the path towards the road. Twice she stopped to say goodbye to someone.
 
 I raised my hand. She raised hers.
 
-\* \* \*
+<p class="scene-break">&#42; &#42; &#42;</p>
 
 On Monday, we pulled the cables out of the grass.
 

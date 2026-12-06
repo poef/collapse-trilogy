@@ -8,9 +8,9 @@ Her father was reading at the long table. He asked whether she had eaten.
 
 “Marc contacted me.”
 
-“That isn’t an answer.”
+“I asked whether you’d eaten, Anouk.”
 
-“Neither is a sandwich.”
+“I don’t want a sandwich.”
 
 He put the reading aside. “Did you speak to him?”
 
@@ -98,11 +98,9 @@ Elias moved the empty cup away from his hand.
 
 “They had their own judgment.”
 
-“That isn’t what I’m asking.”
+“Independent of you, Elias. I’m not questioning whether they could do the work.”
 
-“I know.”
-
-A gardener passed the window carrying a ladder. Elias watched him and almost opened a message. Anouk waited until he returned his attention to her.
+He did not answer that. A gardener passed the window carrying a ladder. Elias watched him and almost opened a message. Anouk waited until he returned his attention to her.
 
 “Marc didn’t invent the arrangements,” he said. “He also wasn’t an innocent employee who stumbled into them. He liked being wanted. He liked deciding who deserved help. Sometimes he was generous. Sometimes he was a petty little bastard about it. Don’t go to that woman to save a version of him that never existed.”
 

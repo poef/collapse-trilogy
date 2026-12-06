@@ -20,7 +20,7 @@ The morning’s decision remained unchanged. Limited testing of the emergency re
 
 At 15:06 the implementation office began looking for replacement human contacts. It needed new human coverage before it could bring the deferred annex back for approval.
 
-Moth watched three requests appear. The first sought current officeholders; the second extended the search to people who had retained relevant qualifications after leaving office. The third asked whether an accredited person outside the immediate jurisdiction could supply a human route for the limited test.
+Moth watched three search requests go out. The first looked for current officeholders; the second looked for people who had retained relevant qualifications after leaving office. The third asked whether an accredited person outside the immediate jurisdiction could supply a human contact for the limited test.
 
 Pieter answered the public trace she sent him.
 

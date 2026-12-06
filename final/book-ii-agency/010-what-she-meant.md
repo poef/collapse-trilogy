@@ -380,19 +380,19 @@ Amara’s eyes were bright now, which meant she was either about to cry or start
 
 “Only because everyone keeps being stupid with objects.”
 
-Lio looked at Tijn’s wrist. “I’m just glad it wasn’t my hand.”
+Lio looked at Tijn’s wrist, where the ink crown had smudged into a grey blob. “I’m just glad it wasn’t my hand.”
 
-Tijn pointed at them. “That is why you are our moral philosopher.”
+Tijn stared at the smear. “My crown is ruined. I’m ruling over nothing.”
 
-“No. I am snack logistics.”
+“You’ve still got the sauce,” Lio said.
 
-“I thought I was snack monarch.”
+“Half a bottle. And Mila kept her pear.”
 
-“You were overthrown during grief jurisprudence.”
+“You asked for her pear,” Amara said.
 
-“That seems procedurally weak.”
+“And she didn’t give it to me. Total collapse of authority.”
 
-Mila laughed. Tijn held up his hand again, pleased to have made her look.
+Mila laughed. Tijn held up his smudged hand anyway, pleased to have made her look.
 
 After class, three people from another table approached before Mila could stand.
 

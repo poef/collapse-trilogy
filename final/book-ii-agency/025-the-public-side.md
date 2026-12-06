@@ -2,17 +2,17 @@
 
 They found the first training plan from a table in Utrecht. There was no reason to go to Arnhem to download something public.
 
-Moth put Ruben’s diagram beside the released version. Cabinet twelve appeared in both. The later training material had removed it because the building no longer used local confirmation at that point.
+Moth put Ruben’s diagram beside the released floor plan. Cabinet twelve appeared in both. The later training material had removed it because the building no longer used local confirmation at that point.
 
-Anouk found the change note. Its references included an occupancy clarification dated 17 June 2041, three days before the fire.
+Anouk found the change note. Its references included an “occupancy clarification” dated 17 June 2041, three days before the fire.
 
 “That exists,” she said.
 
 Moth nodded. She was relieved enough to have to sit with the relief before asking anything else. Ruben could have supplied a true diagram and a false story. One part of his account now had support outside him.
 
-They read the public fire report. Electrical fault, aggravated by battery storage. Mira van Oost had died in the north wing. The remote occupancy record had indicated no staff present. An appendix acknowledged a prior warning that remote status could not establish whether the temporary holdings area was empty.
+They read the public fire report. Electrical fault, aggravated by battery storage. Mira van Oost had died in the north wing. The remote occupancy record had shown no staff present. An appendix acknowledged an earlier warning that remote sensors alone could not establish whether the temporary holdings area was empty.
 
-The warning had become part of the case for better verification after the death.
+After Mira died, the warning had become part of the case for better verification.
 
 “Can we see who received it?” Anouk asked.
 
@@ -24,13 +24,13 @@ Hester attached the index. Moth could request a scan of a specified entry. A gen
 
 Anouk pointed to one line: **Custody conversion, temporary holdings 2.14.**
 
-Hélène’s nomination referred to supporting material at that address. The same room appeared in the building plan. Her recommendation had been made before the fire; the present qualification had survived it.
+Hélène’s nomination referred to supporting material at that address, and the same room appeared on the north wing’s floor plan. Marc had recommended her before the fire; her current qualification had survived it.
 
-Moth had asked for the building file to find out who received the occupancy warning. Now it might also show what had happened to the records behind Hélène’s qualification. That question could be pursued without establishing the fire’s cause.
+Moth had asked for the building file to find out who had received the warning that the wing might not be empty. Now the same file might also show what had happened to the records behind Hélène’s qualification—whether or not anyone could establish the fire’s cause.
 
 “Ask for that,” Anouk said.
 
-Moth opened the request and stopped. The trust’s restriction on Hélène’s nomination had been extended to related supporting schedules. If she requested the person’s schedule by name, Hester would have to refer it to the trust.
+Moth opened the request and stopped. The trust’s restriction on Hélène’s nomination had been extended to related supporting schedules. If she asked for Hélène’s schedule by name, Hester would have to refer the request to the trust.
 
 “We can ask about the room,” she said. “We cannot pretend that gives us permission to take every person’s file that happened to be in it.”
 

@@ -84,7 +84,7 @@ He pushed himself out far enough to answer. Eva gathered two of the sheets and l
 
 She moved her chair aside. I sat at the other terminal and entered the maze. The same room description filled the screen. A pile of coins lay on the floor.
 
-I kept choosing south or east, working toward the bottom right corner. When the direction I wanted disappeared, I went out and came back for a fresh pair of exits. Eva tried to follow with her pencil, then watched my hands.
+I kept choosing south or east, working towards the bottom right corner. When the direction I wanted disappeared, I went out and came back for a fresh pair of exits. Eva tried to follow with her pencil, then watched my hands.
 
 In two rooms near the southeast corner I had made an exception: one direction would never appear. A few quick returns made that refusal visible. I knew to look for it.
 
@@ -145,6 +145,6 @@ My title appeared whenever I spoke: **Pieter the Wizard**.
 
 It meant I could create rooms, repair objects and accidentally delete everyone’s possessions. It was an ordinary title inside the game. Still, the first time someone used it without irony, the word settled around me like a coat that happened to fit.
 
-Conversation was easier there. The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upward. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands.
+Conversation was easier there. The screen announced who entered and who left. If I missed the moment when a joke became an argument, I could scroll upwards. I could remain silent until I understood what people expected, then speak without first deciding what to do with my hands.
 
 Eva put the folded sheets beside the keyboard. She left one flat, with the pencil across it, and went to see whether Marit wanted coffee.

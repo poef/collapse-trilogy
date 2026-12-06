@@ -66,9 +66,9 @@ At the forum, Ruth met Moth and Anouk beside a vending machine that had given he
 
 Ruth bought sandwiches.
 
-The chair had allowed four sources: Moth for the sequence, Hélène for her declaration, Pieter for the technical reliance, and Elias for his own actions. Anouk could speak as the person challenging the account of Korenmaat and as an affected participant. Her professional and family interests would be visible together.
+The chair had allowed four sources: Moth for the record sequence, Hélène for her declaration, Pieter for the Amsterdam approval, and Elias for his own actions. Anouk could speak both as the person challenging the account of Korenmaat and as an affected participant, her professional and family interests visible together.
 
-The hearing would address the continuing validity of the disputed assurance, the integrity of the fresh declarations, and preservation of the supporting records. The origin of the Arnhem fire could be referred for investigation if new material warranted it. The forum would not make a criminal finding from the documents they had supplied.
+The hearing would address three questions: whether institutions could keep relying on the disputed approvals and nomination chain, whether the fresh declarations could stand, and who should hold the remaining records. The origin of the Arnhem fire could be referred for investigation if new material warranted it; the forum itself would not make a criminal finding from the documents supplied.
 
 “They’ll call it a technical correction,” Moth said.
 

@@ -1,6 +1,6 @@
 ## The cheese is not neutral — Amsterdam, 2037
 
-The game began because rain cancelled the picnic and Noor refused to spend the afternoon choosing a film.
+The game began at Noor’s flat because rain cancelled the picnic and she refused to spend the afternoon choosing a film.
 
 “Four players,” she told the room. “Short rounds. We build the course and then have to survive it. No questions about films. No economy.”
 
@@ -54,7 +54,7 @@ Noor paused the game while Iris threw a cushion at him.
 
 Lunch remained on the low table: bread, olives, sliced vegetables and a bowl of cheese sauce Tariq had made by heating three things whose packaging contained incompatible instructions. He insisted it was meant to thicken as it cooled. It had cooled into a surface capable of supporting an olive.
 
-Samira pushed the bowl toward him.
+Samira pushed the bowl towards him.
 
 “You made it.”
 
@@ -124,7 +124,7 @@ During the run, Tariq stopped before the block. Samira jumped over him, reached 
 
 The block did nothing.
 
-He inspected it afterward anyway.
+He inspected it afterwards anyway.
 
 When Iris left, the generator asked whether to preserve the game. The original recipe remained unchanged; their version could be saved privately, shared or released for other groups to alter.
 
@@ -144,7 +144,7 @@ to the right whenever anyone touched it.
 Noor sat cross-legged on the floor with a cloth around one finger and tried to
 remove cheese from beneath the trigger.
 
-“We can buy another one,” Samira said.
+“We can buy you another one,” Samira said.
 
 “That is not an answer to cheese.”
 
@@ -173,7 +173,7 @@ Noor wiped along the seam, turning the controller to catch the light.
 
 Noor laughed and handed it back.
 
-The household channel offered to reschedule the picnic for the next dry interval.
+The group channel offered to reschedule the picnic for the next dry interval.
 Noor dismissed it without looking.
 
 “Tomorrow?” Samira asked.

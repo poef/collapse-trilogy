@@ -254,29 +254,15 @@ Lena’s face did not change.
 
 “Havenlicht dissolved six months before the clarification,” Moth said.
 
-Dries looked at her sharply.
+Dries looked at her sharply, leaning his weight back into the chair. “So you did look that far. Most people stop at the date I signed. And if you know Havenlicht closed, then you know nobody forged my signature either.”
 
-“You know that.”
+“No,” Moth said. “Nobody forged it.”
 
-“I know a successor mapping persisted.”
+“Go on, then. Say the uglier thing, since we haven’t got a screen doing the polite part for us.”
 
-“Then you know nobody forged my signature.”
+Moth’s mouth tightened. “Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
 
-“Yes.”
-
-“Say it.”
-
-Moth said, “Nobody forged your signature.”
-
-“Say the uglier thing.”
-
-Moth’s mouth tightened.
-
-“Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
-
-Dries sat back.
-
-“There. That is what happened to me.”
+Dries let out a long breath through his nose. “There. That’s what happened to me. Nobody broke a lock.”
 
 Through the wall they could hear cups being stacked and someone laughing. Dries waited until it was quiet again.
 
@@ -396,19 +382,13 @@ Lena read the revised wording over her shoulder.
 
 When the authorization completed, Moth photographed nothing. The pad recorded only the sentence, the conditions and the existence of a paper source withheld from capture.
 
-Dries kept the page.
+Dries drew the page back toward his own side of the table.
 
-“You don’t get the paper,” he said.
+“You don’t take the paper with you,” he told Moth. “You’ve got the words. The paper stays in my coat.”
 
-“I know,” Moth said.
+Moth’s eyes flicked once to the sheet. “I wasn’t going to ask for it.”
 
-“Do you?”
-
-“I am learning.”
-
-“Late.”
-
-“Yes.”
+“You thought about it for half a second.” He rested his good hand on the edge of the page. “Still, better late than never.”
 
 Dries folded the paper and put it beside his cane.
 

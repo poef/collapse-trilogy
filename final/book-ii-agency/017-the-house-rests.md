@@ -274,7 +274,7 @@ Mila stared at the place it had been.
 
 “I might want it later.”
 
-“I know.”
+“You might.”
 
 “Then why did you decline?”
 

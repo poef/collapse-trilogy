@@ -72,7 +72,7 @@ He began discussing the practical difficulty of treating every professional reco
 
 She brought up the earlier nomination and the retained assessor’s restriction.
 
-“We are not claiming all help cancels judgment. In this case, the original supporting schedule is missing. The later assessor expressly declined to certify independence without it. The current system treats the continued qualification as independent coverage anyway. You obtained a fresh declaration after being told the relationship continued, then defined that relationship outside the declaration.”
+“We are not claiming all help cancels judgment. In this case, the original supporting schedule is missing. The 2043 assessor explicitly declined to certify independence without it. The current system treats the continued qualification as independent coverage anyway. Then, after Hélène told you Marc was still arranging renewals and somebody else was covering the costs, you had her sign a fresh declaration—and excluded that continuing relationship from its definition.”
 
 The display contained too much text. Ooms asked her to leave only the two relevant passages visible. Moth did. She had wanted every protection against misquotation in front of the room. The room needed to be able to read.
 
@@ -102,9 +102,9 @@ Ooms took off her glasses.
 
 The smile went away.
 
-Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding; it counted old assurance as a current independent review. The first consultancy had dissolved in 2011. Veld later carried parts of its work forward and dissolved in 2037. Marc’s recommendation preserved the work under a restriction that had not travelled into the new approval.
+Moth put the Amsterdam approval on the display. She did not put Tariq’s image beside it. The transport service had signed the approval nine months before the flooding, treating an old assessment from a company dissolved in 2011 as a current independent review. Veld had later carried parts of that work forward and dissolved in 2037; Marc had recommended preserving it under a restriction that had not travelled into the Amsterdam approval.
 
-Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The old assessment did not authorize the new package. A later matching service had treated consistency with it as sufficient assurance. That was the step the current approval could not substantiate.
+Pieter explained the technical reliance. He spoke slowly and stopped once to correct himself. The 2011 assessment had not authorized the emergency door-closing package. A later matching service had treated consistency with the saved classifications as sufficient assurance—a step the current approval could not substantiate.
 
 “Did this kill Tariq Ochoa?” one of the members asked.
 
@@ -122,7 +122,7 @@ Pieter looked toward the questioner rather than the display.
 
 The woman beside Anouk listened without nodding.
 
-Moth returned to the two histories. Marc had helped old work remain available and had helped a person remain eligible. Neither action alone established a conspiracy. Their hidden dependencies mattered because current institutions claimed independence from the history that had produced them.
+Moth set the two histories beside each other. Marc had helped an old assessment remain available and had helped a former observer remain eligible. Neither act alone established a conspiracy. Their hidden dependencies mattered because current institutions claimed fresh independence from the history that had produced them.
 
 The 18 June 2041 instruction appeared next. It retained qualifications, expiry dates and availability in a shared catalogue while leaving nominators and continuing contacts outside it. Keuning’s authorization was visible at the bottom.
 
@@ -220,15 +220,15 @@ Anouk wanted to ask whether he had ever imagined calling Mira. She let the quest
 
 At 17:21 Ooms gave the preliminary ruling.
 
-The disclosure could not be integrated as the settled account. Hélène’s correction and the correspondence that prompted it had to accompany her declaration. The review could not treat an omitted continuing relationship as proof of independence merely because a new definition excluded it.
+The preliminary disclosure could not be integrated as the settled account. Hélène’s correction—and the correspondence that prompted it—had to accompany her declaration. The review could not treat an omitted continuing relationship as proof of independence merely because a new definition excluded it.
 
-Reliance on the disputed assurance family was suspended pending fresh independent assessment. That included the inherited assurance supporting the Amsterdam profile and supplementary human coverage derived from the unverified nomination chain. The relay’s limited technical testing could continue; the deferred human annex could not be repaired by substituting people through that chain.
+Reliance on both disputed chains was suspended pending fresh independent assessment: the inherited assurance supporting the Amsterdam profile, and supplementary human coverage drawn from Korenmaat’s unverified nomination list. Limited technical testing of the emergency relay could continue, but the deferred human annex could not be filled by substituting people from that list.
 
-The existing care services would continue under their other valid arrangements. Where a service depended solely on the disputed assurance, the responsible institution would have to name and accept responsibility for a temporary arrangement rather than borrow independence from it.
+Existing care services would continue under their other valid arrangements. Where a service depended solely on the suspended chains, the responsible institution would have to name and accept responsibility for a temporary arrangement rather than borrow independence from them.
 
 The care observer objected to the delay that would cause. Ooms did not tell her it would cause none.
 
-Finally, the remaining Korenmaat custody material and the current declaration correspondence were placed with an independent custodian. Access restrictions on personal histories would remain. Historical labels, nomination relationships and corrections were to be preserved together. The body under review would no longer decide alone which connections belonged in the account.
+Finally, the remaining Korenmaat custody material and the declaration correspondence were placed with an independent custodian. Access restrictions on personal histories would remain, while historical organisational names, nomination relationships and corrections were preserved together. The body under review would no longer decide alone which connections belonged in the account.
 
 Moth listened to the wording twice before believing what it changed. They had not recovered the missing schedule. They had prevented its absence from continuing to certify an answer.
 

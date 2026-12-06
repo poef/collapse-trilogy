@@ -40,13 +40,13 @@ The refrigerator started in the kitchen.
 
 “Yes,” I said.
 
-She pushed one of the containers toward me. “Eat before it gets colder.”
+She pushed one of the containers towards me. “Eat before it gets colder.”
 
 <p class="scene-break">&#42; &#42; &#42;</p>
 
 At eleven fifty-eight, every clock in the room showed a different time.
 
-The hosting company had synchronized its servers. Our workstations had been checked, corrected and checked again. The wall clock above the office door remained four minutes slow because nobody trusted it enough to repair it and everyone trusted it enough to use while making coffee.
+The hosting company had synchronised its servers. Our workstations had been checked, corrected and checked again. The wall clock above the office door remained four minutes slow because nobody trusted it enough to repair it and everyone trusted it enough to use while making coffee.
 
 We had spent months testing Y2K. Raster used four-digit years; imported customer records and other people’s software were another matter. One old machine rejected 2000 and accepted 1900 without complaint. Ivo kept paper contact lists beside the monitors.
 
@@ -90,7 +90,7 @@ Renske left shortly after two. I walked her through the empty bank corridors to 
 
 “It is.”
 
-She kissed me again, then cycled toward the fireworks.
+She kissed me again, then cycled towards the fireworks.
 
 At four, people slept in chairs and beneath desks. Ivo and I walked past the racks checking lights that told us little we had not already seen on the monitors.
 

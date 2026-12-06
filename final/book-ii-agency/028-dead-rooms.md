@@ -34,7 +34,7 @@ Hester had coffee waiting in paper cups. Her appointment yesterday had been a de
 
 “The trust answered,” she said.
 
-Their current explanation treated Korenmaat’s surviving authority as a consequence of the Arnhem fire: records lost, emergency continuity arrangements carried forward, later institutions doing their best with incomplete history. The conversion of obligations was described as necessary aftermath.
+The trust’s current explanation treated Korenmaat’s surviving authority as a consequence of the Arnhem fire: records lost, continuity arrangements carried forward as best later institutions could manage with an incomplete history.
 
 The instruction signed two days before the fire was not mentioned.
 
@@ -46,9 +46,9 @@ The instruction signed two days before the fire was not mentioned.
 
 Moth accepted the objection. Remembering a signature and knowing what it meant now were not the same thing. She would have to put the whole instruction to him.
 
-The building register established two different endings for room 2.14. The physical room had been destroyed on 20 June 2041. Its identifier remained in use until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere. The later date retired the identifier.
+The building register gave room 2.14 two different endings. The physical room was destroyed on 20 June 2041. In the register, its room number stayed active until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere.
 
-On 17 June, the register recorded receipt of the warning about treating the wing as empty. Temporary holdings could not be cleared as unoccupied on remote status alone. On 18 June, the building custodian acknowledged receipt and sent that warning onward with the catalogue instruction. The delivery entries included the same Keuning office.
+Three days before the fire, on 17 June, the register recorded a warning: temporary holdings could not be marked empty on remote sensors alone. On 18 June, the building custodian acknowledged that warning and forwarded it alongside Keuning’s catalogue instruction. One of the delivery addresses was Keuning’s office.
 
 “Do we know he read it?” Anouk asked.
 
@@ -56,25 +56,25 @@ On 17 June, the register recorded receipt of the warning about treating the wing
 
 Moth could establish that the warning preceded the fire and had reached the office involved in controlling the records. She could not establish who had set the fire, whether a fault had been deliberately created, or whether anyone had intended Mira to be present.
 
-The last register, from 2043, returned them to the question of the nominees. An assessor had been asked to close the old custody references while retaining those people as available. He had signed the page, but refused to certify their continuing independence without the supporting records.
+The last register, from 2043, brought them back to the people on Korenmaat’s list. An assessor had been asked to close the dead room’s custody references while keeping those people marked as available. He had signed the page—and written a refusal beneath his name. Without the missing supporting records, he declined to certify that those people remained independent.
 
 Moth leaned forward.
 
-“Is that restriction still in the current trust record?”
+“Did that warning follow them into the current trust?”
 
 “I don’t hold the current qualification records.”
 
-“The transfer from 2047?”
+“What about the 2047 transfer?”
 
-Hester opened the public terms of the 2047 transfer. Eligibility had been carried over in bulk. The historical restriction was listed in the attached older material. It did not appear in the current fields used to describe independent human coverage.
+Hester opened the public terms of the 2047 transfer. When the Care Federation Trust took over Korenmaat’s obligations, eligibility had been carried over in bulk. The 2043 assessor’s refusal stayed in the attached older material. It did not appear in the live fields used to describe independent human coverage.
 
-Moth took out the Lille nomination. She had kept only what Hélène had permitted. It was enough to match the reference and show current eligibility; it was not enough to establish the contents of the lost supporting schedule.
+Moth took out Hélène’s nomination from Lille, keeping only what Hélène had permitted. It matched the old room reference and showed current eligibility, without establishing what had been in the missing supporting schedule.
 
 “They kept the answer,” Anouk said.
 
-Moth was about to agree, then looked again. The qualification might be deserved. It did not tell a later reviewer whether the person was independent of those who had kept it current.
+Moth was about to agree, then checked herself. The qualification might be deserved. What the live fields omitted was whether the person was independent of those who had kept it current.
 
-She wrote the question she would put to Keuning: why did current independent coverage rely on a renewal whose earlier assessor had expressly declined to certify independence?
+She wrote the question she would put to Keuning: why did current independent coverage rely on a renewal whose 2043 assessor had explicitly declined to certify independence?
 
 The digital request identified the public documents they intended to use. It did not include Hélène’s private account, Ruben’s name or any family memory. Moth showed it to Anouk and then to Hester.
 
@@ -84,7 +84,7 @@ The digital request identified the public documents they intended to use. It did
 
 “I’m saying it anyway.”
 
-She signed custody confirmations for three records: the 18 June instruction, the occupancy register and the 2043 assessor’s restriction. The current accession terms were already public and signed by the trust.
+She signed custody confirmations for three records: Keuning’s 18 June instruction, the occupancy-warning register, and the 2043 assessor’s refusal. The 2047 transfer terms were already public and signed by the trust.
 
 Nothing in the packet named a hidden network. Nothing proved that every person nominated under the arrangement had belonged to one. A pair of Groningen references in the same index concerned a flood engineer whose renewed qualification had been separately checked. Moth read those too and kept them outside the allegation.
 
