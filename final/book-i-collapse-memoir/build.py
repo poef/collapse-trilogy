@@ -23,8 +23,9 @@ def check_sources():
     return len(expected)
 def epub(output):
     target=output.with_suffix('.epub')
+    rights=' '.join((ROOT/'final/license.md').read_text().split('\n\n',1)[1].split()).replace('<','').replace('>','')
     cover=ROOT/'cover-art/EMERGENCE-BOOK-I-COLLAPSE-COVER-2026-12-04.png'
-    subprocess.run(['pandoc',str(output),'--from=markdown','--to=epub3','--metadata=title:Collapse','--metadata=author:Auke van Slooten','--metadata=lang:en-GB','--metadata=date:2026-12-05','--metadata=belongs-to-collection:Emergence','--metadata=group-position:1','--epub-cover-image='+str(cover),'--epub-title-page=false','--split-level=2','--toc-depth=2','--css='+str(HERE/'reading.css'),'--output='+str(target)],check=True)
+    subprocess.run(['pandoc',str(output),'--from=markdown','--to=epub3','--metadata=title:Collapse','--metadata=author:Auke van Slooten','--metadata=lang:en-GB','--metadata=date:2026-12-05','--metadata=belongs-to-collection:Emergence','--metadata=group-position:1','--metadata=rights:'+rights,'--epub-cover-image='+str(cover),'--epub-title-page=false','--split-level=2','--toc-depth=2','--css='+str(HERE/'reading.css'),'--output='+str(target)],check=True)
     checker=Path(shutil.which('epubcheck') or 'epubcheck').resolve()
     cmd=['java','-jar',str(checker)] if checker.suffix=='.jar' else [str(checker)]
     subprocess.run(cmd+[str(target)],check=True)
@@ -57,7 +58,7 @@ def main():
     assert {n for r in structure for n in r['source_chapters']} == set(range(1,48)), 'Source chapter coverage is incomplete'
     source=(ROOT/'manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md').read_text()
     confession=source.split('# Movement I\n',1)[1].split('\n## ',1)[0].strip()
-    sections=[(HERE/'opening.md').read_text().strip()];frames=[];chapters=[];total=words(confession)
+    sections=[(HERE/'opening.md').read_text().strip(),(ROOT/'final/license.md').read_text().strip()];frames=[];chapters=[];total=words(confession)
     for m,roman in enumerate(ROMANS,1):
         sections.append('# Movement '+roman)
         if m==1:sections.append(confession)
@@ -78,7 +79,8 @@ def main():
     assert len(re.findall(r'^## ',assembled,re.M))==44
     assert 'nine minutes before Tariq' not in assembled and '13:58' not in assembled
     assert 'Selection unrecorded.' in assembled and 'Those are my maybes.' in assembled
-    manifest={'status':'Author-accepted canonical memoir Book I, including the author-requested December relationship, household, notebook and consent repairs','date':'2026-12-05','baseline':'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md','baseline_sha256':digest(ROOT/'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md'),'acceptance_baseline_text':'manuscript/COLLAPSE-BOOK-I--.md','superseded_edition_archive':'final/archive/book-i-before-october-repairs-2026-12-05/','chapter_count':44,'movement_count':5,'narrative_words_including_frames_and_confession':total,'word_count_method':'Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword','reading_copy':output.name,'reading_copy_sha256':digest(output),'protected_files_unchanged':protected,'frames':frames,'chapters':chapters}
+    manifest={'status':'Author-accepted canonical memoir Book I, including December repairs and the accepted attribution, Recall and Iris editorial revisions','date':'2026-12-05','baseline':'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md','baseline_sha256':digest(ROOT/'manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md'),'acceptance_baseline_text':'manuscript/COLLAPSE-BOOK-I--.md','superseded_edition_archive':'final/archive/before-editorial-integration-2026-12-05/','chapter_count':44,'movement_count':5,'narrative_words_including_frames_and_confession':total,'word_count_method':'Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword','reading_copy':output.name,'reading_copy_sha256':digest(output),'protected_files_unchanged':protected,'frames':frames,'chapters':chapters}
+    manifest['license']={'name':'CC BY 4.0','url':'https://creativecommons.org/licenses/by/4.0/','scope':'Text and cover artwork','notice':'final/license.md','notice_sha256':digest(ROOT/'final/license.md')}
     if '--epub' in sys.argv:manifest['epub']=epub(output)
     else:manifest['epub_status']='EPUB not rebuilt by this invocation; consult README for the current reading edition'
     (HERE/'manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')

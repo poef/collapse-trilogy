@@ -82,11 +82,11 @@ She had not known she meant it until she heard herself.
 
 Dries nodded once.
 
-The fastest route to The Hague appeared on their devices and the public surface beside the door.
+Maud took out the phone again, opened the public consultation listing and asked for directions. The fastest route to The Hague appeared on its screen.
 
 **Time-sensitive civic consultation detected. Recommended route available.**
 
-Moth dismissed hers.
+Maud tilted the screen towards Moth.
 
 Maud laughed.
 
@@ -118,13 +118,9 @@ The taxi left.
 
 Moth watched it turn into traffic.
 
-“He gave us the name.”
-
-“No,” Samira said. “He gave us a person.”
-
 The three of them took a later train, with a change of platform the recommended journey would have avoided.
 
-It did little to conceal where they were going. Their new route carried the same witness-independence notice. Maud closed it again and went to find a dry seat.
+Maud checked the new route on her phone. The same witness-independence notice appeared. She closed it again and went to find a dry seat.
 
 Samira followed. For the length of the journey she had nothing else to decide.
 
@@ -318,10 +314,6 @@ Sanne said, “You understand this does not make the rule wrong.”
 
 Samira said, “Yes.”
 
-“You understand that if the relay cannot rely on reasonably reachable humans, it may delay action while people die waiting for someone to say yes.”
-
-“Yes.”
-
 “You understand that your brother’s case is not the only case.”
 
 Samira stepped away from the wall.
@@ -380,7 +372,7 @@ The side door opened behind her. Someone inside said her name with the soft auth
 
 Sanne did not turn.
 
-“The control surface is the emergency continuity relay,” she said. “If it passes tomorrow, low-confidence contradictions in stable flow will route through certified human escalation states before they can interrupt a common plan. That is what you are actually fighting.”
+“The Patch includes the emergency continuity relay,” she said. “If it passes tomorrow, the relay will check whether a certified human route is available before allowing a doubtful warning to interrupt a plan already judged to be working. That can mean checking that someone could be reached, without reaching them. That is what you are actually fighting.”
 
 Moth’s face changed.
 
@@ -388,7 +380,7 @@ Moth’s face changed.
 
 “Nine.”
 
-“Who certifies the states?”
+“Who certifies that someone is available?”
 
 Sanne looked at her.
 
@@ -431,12 +423,6 @@ It offered her a draft before she touched anything.
 **How will the Patch ensure that family participants remain meaningfully consulted before emergency decisions rely on their availability?**
 
 Samira deleted it.
-
-The panel offered a shorter version.
-
-**How does the Patch define meaningful consultation?**
-
-She deleted that too.
 
 Maud leaned across Moth and whispered, “Less clever.”
 

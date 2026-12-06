@@ -122,7 +122,7 @@ Samira opened the public matters panel.
 
 The municipal memorial text appeared with the parts requiring family review marked in amber. It called Amsterdam Centraal “the coordination event” and said Tariq had died “during emergency routing operations.” His actions and presence formed part of “the unresolved human record of the incident.”
 
-She could see the hands around every phrase: lawyers removing causation, grief officers removing coldness, civic staff removing blame, technicians removing impossibility. Someone had left “unresolved.” She wondered who had fought for that.
+Someone had left “unresolved.” She wondered who had fought for that.
 
 Noor read over her shoulder.
 
@@ -140,13 +140,11 @@ Options unfolded.
 
 Approve. Reject. Suggest alternate. Defer. Restrict use. Request human review. Attach family note. Open contested-language workspace.
 
-The system had a place for everything except not yet.
-
 She chose nothing.
 
 A message arrived from Pieter at 09:42. Text, because he had known better than to make her refuse his face.
 
-**The approval we kept is safe. There is also an earlier incident state at 14:07, including your identification as a possible contact. The review is due to attach its formal explanation to that record this afternoon. I need your permission to preserve that part separately before it does. No reconstruction. You do not have to interpret it today.**
+**The approval we kept is safe. There is also a record from 14:07, when you were listed as a possible contact. The review will attach its formal explanation this afternoon. I need your permission to keep a separate copy of your part before then, so we can compare what was recorded with what they say it meant. No reconstruction. You do not have to interpret it today.**
 
 Samira looked at the message until the house dimmed the panels.
 

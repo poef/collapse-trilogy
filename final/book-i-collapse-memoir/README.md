@@ -1,38 +1,27 @@
 # Book I — Collapse
 
-Author-accepted canonical memoir edition; Markdown and EPUB updated 5 December 2026.
+**Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-The author requests that the memoir edition with the two additions in
-`manuscript/COLLAPSE-BOOK-I--.md` become canonical and replace the final Book I
-EPUB. This supersedes the October 5 edition and the October 28 memoir draft's
-“not yet accepted” status. Earlier records remain provenance.
+Author-selected latest memoir edition; Markdown and EPUB updated 5 December 2026.
+44 narrative chapters in five movements; 54,918 narrative words including frames
+and confession. The current text includes the December relationship, household,
+notebook and consent repairs, and the accepted attribution, private Recall and
+Iris refinements from the editorial comparison.
 
-The current edition has 44 narrative chapters in five movements and 54,906
-narrative words including frames and confession. The 5 December repairs remove
-Leila’s maternal relationship, recover the household setup, clarify the notebook
-and restore bounded signal-analysis consent. See [repair notes](OCTOBER-REPAIRS-2026-12-05.md).
-The official EPUB now includes all four repairs and matches the assembled
-Markdown. It passes EPUBCheck and complete text/structure verification.
-Following the HIP restoration,
-the author approved the 14-word memory of the Neer horn in “Financial wizard.”
-Read the [assembled Markdown](EMERGENCE-BOOK-I.md). The [official EPUB](../EMERGENCE-BOOK-I.epub) includes the corrected
-yellow puffin-mug cover: **Emergence Book I / Collapse / Auke van Slooten**.
+Read the [official EPUB](../EMERGENCE-BOOK-I.epub) or
+[complete Markdown](EMERGENCE-BOOK-I.md). The yellow puffin-mug cover retains
+**Emergence Book I / Collapse / Auke van Slooten**. EPUBCheck and complete
+reading-order text, paragraph/emphasis and heading checks pass.
 
-Edit the files in `chapters/` and `frames/`, plus `opening.md` and `afterword.md`.
-`structure.json` specifies order and retained source provenance. The assembled
-Markdown and EPUB are generated copies; `manifest.json` records counts and hashes.
-The chapter and frame files here supersede both the older `final/book-i-collapse/`
-and the October 28 memoir-draft sources as the editable authority for Book I.
+Edit `chapters/`, `frames/`, `opening.md` and `afterword.md`.
+`structure.json` gives the reading order. Rebuild with
+`python3 final/book-i-collapse-memoir/build.py --epub` from the repository root.
+The protected V7 source supplies the unchanged confession. The build regenerates
+the complete Markdown and both the local and official EPUB copies.
 
-Rebuild and publish the validated EPUB from the repository root:
-
-```sh
-python3 final/book-i-collapse-memoir/build.py --epub
-```
-
-The build checks protected comparison files, chapter coverage, key retained details,
-EPUBCheck, complete EPUB reading-order text and the embedded cover bytes before
-copying the EPUB to `final/EMERGENCE-BOOK-I.epub`.
+See [the current integration record](../EDITORIAL-INTEGRATION-2026-12-05.md)
+and [preceding edition archive](../archive/before-editorial-integration-2026-12-05/README.md).
+The earlier records below document previous acceptance and repairs.
 
 ## Scope and provenance
 

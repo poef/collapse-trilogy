@@ -54,8 +54,6 @@ The man beside Moth looked away. He had understood enough without hearing Hélè
 
 The call ended. Moth opened a reply and closed it again.
 
-She had protected a reference and lost a person who could explain it. That was not what preservation meant in the advice she gave other people.
-
 At Brussels the man left. A woman took his place, asked whether the seat was free and fell asleep before the train moved. Moth sat with the unreceived apology on her screen until the woman’s shoulder settled against her arm.
 
 The trust’s acknowledgement arrived at 19:04. Its review would distinguish historical nominations from current independent eligibility. A recommendation signed by Marc Dufour had been identified as a possible source of ambiguity. Current professionals would not be blamed for errors in inherited documentation.

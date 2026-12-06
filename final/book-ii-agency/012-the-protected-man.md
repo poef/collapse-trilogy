@@ -272,15 +272,7 @@ Moth said, “Nobody forged your signature.”
 
 Moth’s mouth tightened.
 
-“Your prior authorization remained functionally active through successor support.”
-
-“Uglier.”
-
-Moth looked at Samira.
-
-Samira said, “Say it.”
-
-Moth said, “Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
+“Havenlicht was gone, but the people who took over your support could still act on the permission you’d given it.”
 
 Dries sat back.
 
@@ -420,15 +412,11 @@ Dries kept the page.
 
 Dries folded the paper and put it beside his cane.
 
-The room had no ambient record. It still had a fire account: anonymous occupancy, device classes, support-status handshakes, enough building-level knowledge to keep doors legal without knowing what anyone had said.
+Lena took a small, battered phone from her pocket as it sounded.
 
-The emergency strip above the door pulsed white.
-
-Lena looked up and swore softly.
+She read the screen and swore softly.
 
 “What is it?” Maud asked.
-
-Lena took a small, battered phone from her pocket.
 
 “Context request,” Lena said.
 
@@ -443,6 +431,22 @@ Moth’s face changed.
 Lena read, then laughed without amusement.
 
 “Whether Dries van Houten is currently receiving unmediated contact from a person under Amsterdam review and whether supported withdrawal preferences should be reconfirmed.”
+
+“How do they know we’re here?” Moth asked.
+
+Lena opened the basis of the request.
+
+“The message asking for this meeting. Someone put it in his support record.”
+
+Maud looked at her.
+
+“I asked them to pass it on.”
+
+“They did.”
+
+Lena read further.
+
+“They’re asking whether you came.”
 
 Dries closed his eyes and let his head rest against the wall.
 
@@ -512,7 +516,7 @@ Lena changed the first sentence.
 
 The pad accepted that.
 
-The emergency strip stopped pulsing.
+Lena put her phone down.
 
 Dries opened his eyes.
 
@@ -575,10 +579,6 @@ Maud stopped.
 “I haven’t dialled.”
 
 Samira looked at the folded dissent.
-
-Reasonable reachability converts a living person into procedural reassurance.
-
-She thought of Tariq in the station. She thought of herself near enough to count. She thought of Mila in a classroom, asked to explain a sentence that had left the house before Samira understood its route.
 
 Then she looked at Moth.
 

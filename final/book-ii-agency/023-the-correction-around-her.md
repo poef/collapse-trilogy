@@ -4,7 +4,7 @@ By morning, a note about Anouk had appeared beside her case list.
 
 **Context enrichment available for staff member involved in Amsterdam-adjacent provenance query.**
 
-It was marked private and non-disciplinary. Anouk had contacted Moth through a public route; Marc had requested personal contact; her father knew people involved in the older continuity work. The note listed each connection as a reason her work might benefit from additional context.
+It was marked private and non-disciplinary. The source was a submitted conflict notice listing her contact with Moth, Marc’s personal request and her father’s connections to the older continuity work. Each had become a reason her work might benefit from additional context.
 
 Nienke arrived with no pastries.
 

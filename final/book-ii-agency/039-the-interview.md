@@ -42,7 +42,7 @@ Elias moves back in the chair.
 
 Vermeer picks up the hearing quotation again.
 
-“Then we are left with what you have admitted. You wanted the transfer stopped, knew physical damage was being considered, and avoided asking enough to find out whether you should intervene. Your denial that you ordered a fire does not answer for those decisions.”
+“Then we are left with what you have admitted. Your denial that you ordered a fire does not answer for those decisions.”
 
 “No. It does not. I will have to answer for them.”
 

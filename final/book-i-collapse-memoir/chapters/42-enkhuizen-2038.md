@@ -88,7 +88,7 @@ She asked for the previous version. It could be lowered against the evening sun.
 
 *Which photograph had the windows?*
 
-The answer came in the familiar voice, close and quiet beneath the engine.
+My Recall answered in the familiar voice, close and quiet beneath the engine.
 
 *Third photograph. The kitchen windows face the table.*
 

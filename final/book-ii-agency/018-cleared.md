@@ -6,7 +6,7 @@ The notice arrived while she sat in a municipal insurance office where she had n
 
 **Professional provenance status: restored. No adverse finding.**
 
-Samira and Sanne’s public correction had supplied the corroboration her work was said to require. Voskamp’s office had accepted it. The release he had delayed was now scheduled for the following week, after its intended recipient’s deadline.
+Samira and Sanne’s public correction had supplied the corroboration her work was said to require. Voskamp’s office accepted that she had identified a present misuse of recorded authority, not merely a misleading attribution to an old company. The release he had delayed was now scheduled for the following week, after its intended recipient’s deadline.
 
 She called the archive. No, they could not move it forward. Restoration did not put her back at the front of the queue.
 
@@ -18,11 +18,9 @@ She wrote that she understood and began explaining why she might still need the 
 
 The morning’s decision remained unchanged. Limited testing of the emergency relay could proceed. The human escalation annex was deferred until named delegation had been reviewed.
 
-At 15:06 the implementation office began looking for substitutes.
+At 15:06 the implementation office began looking for replacement human contacts. It needed new human coverage before it could bring the deferred annex back for approval.
 
 Moth watched three requests appear. The first sought current officeholders; the second extended the search to people who had retained relevant qualifications after leaving office. The third asked whether an accredited person outside the immediate jurisdiction could supply a human route for the limited test.
-
-This was a reasonable response to a real problem. A system could not compel Samira and Sanne to remain available. It could look for others.
 
 Pieter answered the public trace she sent him.
 

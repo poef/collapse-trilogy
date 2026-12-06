@@ -22,7 +22,7 @@ Anouk called Nienke.
 
 “Because they’re tired. He knows the case now.”
 
-Anouk sat very still. She had imagined getting the work back after proving she had not done anything wrong. Other people had continued without her, for reasons that did not need to be part of an operation against her.
+Anouk sat very still. She had imagined getting the work back after proving she had not done anything wrong.
 
 “Tell him to watch the Tuesday arrangement,” she said.
 
@@ -39,6 +39,8 @@ The 2011 assessment had passed into Veld’s classifications. Marc had recommend
 That did not establish who had wanted the emergency setting available. It established where the approval had acquired authority it could not substantiate.
 
 Moth put it beside the human nomination. A qualification survived, with a restriction on what it established. The restriction remained in an older attachment. The current system used the convenient part.
+
+Keeping an old assessment available did not make it a new review. Keeping a person qualified did not make them independent.
 
 The two histories were different. Marc’s part in both gave her a reason to investigate the connection; it did not establish one.
 

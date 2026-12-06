@@ -82,9 +82,9 @@ Anouk read it twice.
 
 “The denial of coordination. He may have told himself every individual introduction was harmless. He knew they belonged together.”
 
-Nine seconds later, a second version appeared and was withdrawn before ordinary publication completed. Moth saw one line: **No individual should be asked to carry what was prepared by many hands.**
+Nine seconds later, a second version briefly appeared on Marc’s public channel. Moth saw one line before it was withdrawn: **No individual should be asked to carry what was prepared by many hands.**
 
-She preserved the withdrawal notice. The line they had glimpsed would not become the foundation of the case. Marc could authorize it, deny it or refuse to discuss it. They had evidence that did not require him to become brave.
+She preserved the withdrawal notice. The line they had glimpsed would not become the foundation of the case. Marc could stand by it, deny it or refuse to discuss it. They had evidence that did not require him to become brave.
 
 Anouk moved to the window. A delivery cart was waiting while two people disagreed about which house had ordered its contents. The disagreement grew louder. One of them was plainly at the wrong address and would not look at the number.
 

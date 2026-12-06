@@ -2,6 +2,299 @@
 
 Last updated: 2026-12-05
 
+## CC BY 4.0 added to all three editions, 5 December 2026
+
+**EXPLICIT AUTHOR DECISION / INTEGRATED.** The author chooses Creative
+Commons Attribution 4.0 International (CC BY 4.0) for both the text and cover
+artwork of all three books and requests the notice be added. Each EPUB now has
+a copyright/licence page after its title page and matching `dc:rights` metadata.
+The shared source is `final/license.md`; both build paths retain it automatically.
+The complete Markdown copies contain the same notice.
+
+All three EPUBs pass EPUBCheck without errors or warnings. Complete text and
+paragraph/emphasis/heading verification passes; removing the new notice recovers
+the preceding Markdown byte for byte. Narrative sources, covers, stylesheet,
+recaps and Afterword remain unchanged. The preceding editions and build sources
+are preserved in `final/archive/before-cc-by-2026-12-05/`. No commit or external
+publication. See `final/LICENSING-2026-12-05.md` for scope and verification.
+
+## Latest trilogy revisions accepted and EPUBs updated, 5 December 2026
+
+**AUTHOR ACCEPTANCE / OFFICIAL EDITIONS UPDATED.** The author judges the
+latest versions a marked improvement and requests all three EPUBs be updated.
+This selects the latest Book I/III editorial comparison and the latest Agency
+orientation trial, including its final Cleared and Not Care clarifications.
+Their earlier provisional/full-promotion-pending labels are now superseded.
+
+The current editing authorities are `final/book-i-collapse-memoir/`,
+`final/book-ii-agency/` and `final/book-iii-chrysalis/`. Complete Markdown and
+official EPUBs match the selected versions: 44, 40 and 16 narrative chapters.
+Agency includes the agreed shortened Afterward and restored Sofia scene.
+Chrysalis omits The Lung Room, retains the JANUS recap correction and incorporates
+the completed Body pass. No further prose changes were made during integration.
+
+All three EPUBs pass EPUBCheck with zero errors/warnings. Full spine text,
+paragraph/emphasis and heading checks match Markdown; approved covers and shared
+stylesheet are retained. The recaps, public threads and common Afterword remain;
+no inline chapter list is introduced. Prior EPUBs and editing sources are archived
+in `final/archive/before-editorial-integration-2026-12-05/`; comparison sources
+remain unchanged. No commit or external publication.
+
+## Agency: final local orientation clarifications, 5 December 2026
+
+**AUTHOR DECISIONS / INTEGRATED.** The author approves the Cleared clarification and chooses the extra two-sentence summary in Not Care because the investigation remains demanding. This explicitly supersedes the assistant’s recommendation to leave Not Care unchanged. The summary precedes the existing statement that Marc’s involvement gives grounds to investigate a connection, without establishing one. Ruth’s demand for evidence of current dependence remains. The Cleared wording explains the office’s reason for withdrawing its advisory; it does not vindicate the whole investigation.
+
+The two local changes add 38 words. The orientation trial now adds 125 words against its frozen baseline, with seventeen replacements across eight chapters. Both Markdown reading copies are rebuilt; the preceding working files are archived. Exact-change, chapter-count and inverse-recovery checks pass. No other chapter prose, Afterward or EPUB changes.
+
+## Agency: availability-question correction, 5 December 2026
+
+**AUTHOR-SUPPLIED CORRECTION APPLIED.** In Ask Badly, “Who certifies the states?” becomes “Who certifies that someone is available?” because the revised preceding dialogue no longer introduces states. The current orientation trial now adds 87 words across fifteen replacements in seven chapters. Its complete reading copy and excerpt are rebuilt; the preceding working files are archived within the trial. Exact-change and inverse-recovery checks pass. No other chapter prose or EPUB changes.
+
+## Agency: investigation orientation trial ready, 5 December 2026
+
+**AUTHOR-AGREED SCOPE / SEPARATE MARKDOWN TRIAL.** Following review of all
+36 investigation chapters, the author agrees to seven local orientation repairs.
+Fourteen replacements add 85 words overall. The new comparison is
+`manuscript/book-ii-orientation-trial-2026-12-05/`; it inherits the shorter
+Afterward with Sofia restored and the printer repair. All other chapter sources
+are identical to that preceding trial. Exact new wording remains available for
+literary comparison; this is not promotion to the official edition.
+
+Frozen-source, exact-replacement, chapter-count and inverse-recovery checks pass.
+All 40 narrative chapters remain. The inquiry retains its limits on evidence,
+access and anonymity. The seven repairs explain connections and practical
+consequences; they add no new finding about the fire or universal nominee guilt.
+The earlier trial and all EPUBs remain unchanged. Afterward cuts stay closed.
+
+Read [the complete trial](../manuscript/book-ii-orientation-trial-2026-12-05/AGENCY-ORIENTATION-TRIAL.md)
+or [the exact changes](../manuscript/book-ii-orientation-trial-2026-12-05/CHANGES.md).
+
+## Agency: Sofia restored; Afterward cuts closed, 5 December 2026
+
+**AUTHOR-AGREED DIRECTION / RESTORATION APPLIED.** Keep the shorter structure
+and restore the original 206-word lunch exchange with Sofia, including Anouk's
+defensive reaction and the food. The wider forecasting debate remains cut.
+The author agrees to stop cutting Afterward for now; no further pass is queued.
+
+The Open Position is now 2,560 words including heading/dateline; The Unfinished
+Run remains 2,909. The pair is 4,500 words shorter than the preceding trial.
+The printer repair remains. Both reading copies and the diff are rebuilt;
+exact-insertion, frozen-baseline and inverse-recovery checks pass. The preceding
+shorter version is archived. All other prose and all EPUBs remain unchanged.
+No automatic promotion to the official edition.
+
+Read [the ending](../manuscript/book-ii-afterward-trial-2026-12-05/AFTERWARD-AND-CODA.md)
+and [restoration record](../manuscript/book-ii-afterward-trial-2026-12-05/SOFIA-RESTORATION-2026-12-05.md).
+The pending Sofia labels and earlier counts below record superseded stages.
+
+## Agency: printer correction applied, 5 December 2026
+
+**AUTHOR-APPROVED LOCAL REPAIR.** The shorter Afterward trial removes Anouk's
+office printer and its warm-paper callback, preserving the desk and blue pot.
+The Open Position now has 2,354 words including heading/dateline; the two shortened
+chapters total 5,263, a reduction of 4,706 from the December chapter-pass trial.
+The initial shorter version is archived. Both reading copies and the diff are
+rebuilt; exact-change, frozen-baseline and inverse-recovery checks pass.
+
+The reviewer suggests restoring Sofia's lunch exchange; this remains a proposal
+under discussion. No further prose change or EPUB update is included. See
+[the correction](../manuscript/book-ii-afterward-trial-2026-12-05/PRINTER-REPAIR-2026-12-05.md).
+The earlier trial counts below document its initial state.
+
+## Agency: shorter Afterward comparison ready, 5 December 2026
+
+**AUTHOR-AUTHORIZED EXPERIMENT / PROSE PENDING JUDGMENT.** The author's aim for
+Afterward is character closure and enough of a bridge to understand Chrysalis.
+The separate trial shortens The Open Position from 4,654 to 2,366 words and The
+Unfinished Run from 5,315 to 2,909, including headings/datelines. The combined
+reduction is 4,694 words. The Interview, the coda and all earlier sources are
+unchanged from the completed December Agency comparison, which remains preserved.
+
+Read [Afterward through the coda](../manuscript/book-ii-afterward-trial-2026-12-05/AFTERWARD-AND-CODA.md)
+or [the complete new trial](../manuscript/book-ii-afterward-trial-2026-12-05/AGENCY-AFTERWARD-TRIAL.md).
+See [trade-offs and preservation checks](../manuscript/book-ii-afterward-trial-2026-12-05/CHANGES.md).
+Editable authority for this experiment alone is its `chapters/` directory.
+The preceding full reading copy and chapter files are frozen in its `baseline/`.
+No official edition or EPUB changes; all forty narrative chapters remain.
+
+Next: literary comparison of the shortened ending, not automatic promotion or a
+whole-book procedural pass. Book III's Body review is complete and the author
+has chosen to leave Mind and Soul as they stand. The older queue below is
+superseded on that point; the Book I/III trial itself is unchanged.
+
+## Body review complete: The Exercise Layer, 5 December 2026
+
+**EIGHT RETAINED BODY CHAPTERS REVIEWED / FERRY CLARIFICATION INTEGRATED.**
+The author confirms that the sunset ferry makes a later crossing and Lia
+thinks of the earlier passengers. Two local replacements preserve the rescue
+timing and sunset ending. The chapter's dialogue, opposing cases, refusal
+costs and limited expiry remain unchanged. The preceding trial is archived;
+reading-copy, baseline, explicit-removal and exact-reversal checks pass.
+
+See [the chapter review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-08-THE-EXERCISE-LAYER.md)
+and [Body pass summary](../manuscript/editorial-comparison-2026-12-05/BODY-PASS-2026-12-05.md).
+The Second Gate's seven-word cut remains provisional. The Lung Room remains
+removed by author decision; Chrysalis has sixteen narrative chapters.
+Official sources, all EPUBs, Book I and Agency reading copies are unchanged.
+
+The next narrative chapter is Ninety Days Old, in Mind. Body's completed
+review does not constitute a fresh review of Mind/Soul or acceptance of the
+full trial. No automatic promotion or EPUB rebuild.
+
+## Body review: The Clean Contract, 5 December 2026
+
+**SEVENTH RETAINED BODY CHAPTER REVIEWED / RETAIN CURRENT TRIAL.** The
+assistant recommends keeping the procurement exchange cut and making no
+further change. Caroline's connection problem, funded first-loss reserve
+and replication objection retain force; Kofa's own registration and actual
+liability complicate the demonstration. See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-07-THE-CLEAN-CONTRACT.md).
+
+The Exercise Layer is next, the last of the eight retained Body chapters.
+The Lung Room remains removed; the active Chrysalis trial has sixteen
+narrative chapters. No manuscript or EPUB changes at this review step.
+
+## Body review: The Second Gate, 5 December 2026
+
+**SIXTH RETAINED BODY CHAPTER REVIEWED / ONE PROVISIONAL CUT APPLIED.**
+The assistant tests removing “He smiled then. A small one. Better.” after
+Daniel's renewal question. The question, Mireille's reply, all conditions,
+events, field-walk arrangement and public thread remain. The seven-word
+cut is a reversible assistant choice, not separately accepted author prose.
+See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-06-THE-SECOND-GATE.md).
+
+The chapter, complete Markdown and diff agree; the preceding trial is archived.
+Frozen-baseline, explicit-removal and exact-edit checks pass. Official sources,
+EPUBs, the Book I reading copy and Agency comparison remain unchanged.
+The Clean Contract is next. The Lung Room remains removed; Chrysalis has
+sixteen narrative chapters. The net trial reduction is now 4,835 words.
+
+## Body review: The Three-Legged Route, 5 December 2026
+
+**FIFTH RETAINED BODY CHAPTER REVIEWED / RETAIN UNCHANGED.** The assistant
+recommends retaining the complete chapter. Tigor's local knowledge depends
+on other people's decisions; the photograph defeats his reassurance and
+his questions acquire a protocol label despite his refusal. The existing
+Lina revision preserves a meaningful limit to knowledge. See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-05-THE-THREE-LEGGED-ROUTE.md).
+
+The Second Gate is next. The Lung Room remains removed; the active Chrysalis
+trial still has sixteen chapters. Manuscripts, reading copies, baselines and
+EPUBs remain unchanged during this review step.
+
+## Body review: The Quiet Table, 5 December 2026
+
+**FOURTH RETAINED BODY CHAPTER REVIEWED / RETAIN UNCHANGED.** The assistant
+recommends retaining the complete chapter and public thread. Airi's refusals
+have costs; Kenji's preparation does not confer advance knowledge, and his
+independent defence of the layer matters. The earlier Kenji revision remains
+sufficient. See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-04-THE-QUIET-TABLE.md).
+
+The Three-Legged Route is next; The Lung Room remains removed and is skipped.
+The active Chrysalis trial still has sixteen chapters. Manuscripts, reading
+copies, baselines and EPUBs remain unchanged in this review step.
+
+## Body review: The Borrowed Shift, 5 December 2026
+
+**THIRD CHAPTER REVIEWED / RETAIN UNCHANGED.** The current chapter retains
+Joana's responsibility, Iago's independent wishes, Rui's useful support and
+legitimate objection, Lucia's limited availability and the unresolved claim.
+The assistant recommends no new prose changes; the earlier accepted next-shift
+version stands. See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-03-THE-BORROWED-SHIFT.md).
+
+The Quiet Table is next. The Lung Room remains removed; the active Chrysalis
+trial still has sixteen chapters. Manuscripts, reading copies, baselines and
+EPUBs remain unchanged during this review step.
+
+## The Lung Room removed, 5 December 2026
+
+**AUTHOR DECISION / INTEGRATED IN ACTIVE MARKDOWN TRIAL.** Remove the chapter
+entirely for its limited added value and disruption of progression. The trial
+now has 16 narrative chapters (8 Body, 5 Mind, 3 Soul). The revised chapter and
+preceding reading copy are archived. The Quiet Table, with its public thread,
+now leads directly to The Three-Legged Route; no replacement prose is added.
+
+The reading copy and diff are rebuilt and validated as exactly the preceding
+trial minus this chapter. The remaining text, Book I and Agency comparisons,
+official sources and EPUBs are unchanged. Earlier retention judgments and
+chapter counts below are superseded for the active trial. EPUBs remain deferred.
+See [the decision and checks](../manuscript/editorial-comparison-2026-12-05/LUNG-ROOM-REMOVAL-2026-12-05.md).
+The Borrowed Shift is next; The Lung Room is removed from the review queue.
+
+## Body review: The White Run, 5 December 2026
+
+**SECOND CHAPTER REVIEWED / ONE AUTHOR-APPROVED TIME TRANSITION APPLIED.**
+The author confirms that The White Run spans the day. The Markdown trial now
+marks late afternoon when Hassan reaches line three. Its dialogue, immersion,
+family conflict, three-day deferral and ending are retained. The change adds
+three words; the full trial now changes eleven chapters through seventeen
+local changes (22 exact ledger entries). The preceding version is archived.
+
+See [the review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-02-THE-WHITE-RUN.md).
+The Borrowed Shift is next. Reading-copy, baseline and exact-edit checks pass.
+Official sources, all EPUBs, the Book I reading copy and the Agency comparison
+remain unchanged. Full comparison acceptance remains pending.
+
+## Sequential Body review, 5 December 2026
+
+**AUTHOR-AUTHORIZED / FIRST CHAPTER REVIEWED / NO NEW PROSE EDIT.** Following
+review of the Book I/III comparison, the author requests the proposed closer
+chapter review of judgment, competing obligations and speech under pressure.
+The assistant recommends retaining “The Shaded Line” in its current trial
+form, including the three earlier cuts. Its clinical urgency, weapons boundary,
+resource conflict and final question already limit Aicha's authority. Preserve
+the earlier author direction against manufacturing incompetence.
+
+Read [the chapter review](../manuscript/editorial-comparison-2026-12-05/REVIEW-BODY-01-THE-SHADED-LINE.md).
+The White Run is next. This recommendation is not new author acceptance.
+All manuscript sources, reading copies, EPUBs and baselines remain unchanged.
+
+## Orientation changes applied, 5 December 2026
+
+**AUTHOR-APPROVED / INTEGRATED IN COMPARISON MARKDOWN.** Iris has moved to the
+city, as the author confirms; the trial adds the short bridge to her earlier
+company role. Adult Salma is now Inès in all seven occurrences. Bram, Renske
+and Jasper remain unchanged by agreement. The earlier pending labels below
+describe the review stage; no orientation question remains pending.
+
+The Book I/III trial now changes ten chapters with sixteen local changes,
+represented by 21 exact ledger entries. Reading copies and diff are rebuilt
+and validated. The previous trial is archived. Official sources, all EPUBs
+and the Agency comparison remain unchanged; full-trial acceptance is pending.
+See [the orientation review](../manuscript/editorial-comparison-2026-12-05/ORIENTATION-REVIEW.md).
+
+## Claude-list orientation review, 5 December 2026
+
+**REVIEW COMPLETE / PROSE UNCHANGED / ONE FACTUAL QUESTION PENDING.** The
+continuation examines Iris's employment connection, the Bram and Salma/Selma
+names, Renske's long gap and Jasper's absence from the birth. The assistant
+recommends a small Iris bridge once her employer in 2036 is clarified and
+proposes Inès for adult Salma; neither is accepted or applied. Bram, Renske
+and Jasper are recommended unchanged. See [the review](../manuscript/editorial-comparison-2026-12-05/ORIENTATION-REVIEW.md).
+The fourteen-edit Book I/III trial, Agency comparison and all official editions
+remain unchanged. Optional Saskia and Mira craft questions remain separate.
+
+## Agency selective restorations, 5 December 2026
+
+**AUTHOR-APPROVED / INTEGRATED IN COMPARISON MARKDOWN AND EPUB.** Restore the
+two final sentences about “ask” in “Aftercare” and the compression/jars joke
+in “The House Rests.” The updated trial gains 28 words; other cuts and
+clarifications remain. Full-edition acceptance is still pending. The preceding
+trial is archived, and the official editions and Book I/III trial are unchanged.
+See [the restoration note](../manuscript/book-ii-comparison-2026-12-04/SELECTIVE-RESTORATIONS-2026-12-05.md).
+
+## Focused editorial comparison, 5 December 2026
+
+**AUTHOR-AUTHORIZED MARKDOWN TRIAL / AWAITING EVALUATION.** Following review
+triage, the author agrees to Book I attribution and private Recall clarity,
+a selective voice pass and a review of Book III's repeated dramatic patterns.
+A separate comparison contains fourteen local edits across eight chapters:
+four in Book I and four in Book III. Book I's spoken words and Book III's
+underlying events and failure mechanisms remain intact. The pattern review
+retains the other examined resolutions rather than manufacturing new failures.
+
+Read [the comparison and review](../manuscript/editorial-comparison-2026-12-05/README.md).
+The official sources and EPUBs, and the completed Agency comparison, are
+unchanged. Individual trial wordings have not been accepted by the author.
+
 ## Book III recap correction, 5 December 2026
 
 **AUTHOR-REQUESTED / INTEGRATED.** “Before Chrysalis” now states that part of

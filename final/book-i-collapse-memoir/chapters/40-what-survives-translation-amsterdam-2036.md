@@ -16,6 +16,8 @@ She entered the municipal design office and recognised the woman at reception.
 
 Iris looked relieved. Samira had meant to answer the message. She still had not decided what to say.
 
+Iris had left Pieter’s company for the municipal design office.
+
 The city planned to widen a canal for heat storage. Three housing blocks would remain, but the ground-floor shops would move for three years. Nobody agreed what would come back with them.
 
 The planning agent showed requirements for accessible routes, continuous residence and guaranteed return. Everyone heard the meeting in their chosen language.

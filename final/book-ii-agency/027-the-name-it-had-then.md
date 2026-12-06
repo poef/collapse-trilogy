@@ -18,9 +18,7 @@ Hélène’s reference fitted the room and the period. It was a connection, not 
 
 Anouk had stopped turning pages.
 
-“You know the name,” Moth said.
-
-“Yes.”
+“What do you remember?” Moth asked.
 
 Hester looked between them, then went out to collect another box. Anouk waited for the door to close.
 
@@ -29,10 +27,6 @@ Hester looked between them, then went out to collect another box. Anouk waited f
 “Marc?”
 
 “Among other people. I knew it from home.”
-
-“Your father?”
-
-“Yes.”
 
 She did not want to give Moth a story about the dinners. The evening she remembered most clearly had been miserable for reasons that had nothing to do with who funded whom. Her parents had fought about a holiday. Marc had made the children play outside, then forgotten they were there. Her mother had found them after dark.
 
@@ -60,7 +54,7 @@ She placed the copy on the table.
 
 **18 June 2041. Korenmaat holdings conversion.**
 
-Three categories were to be retained in the proposed shared catalogue: the person’s qualification, its expiry date, and whether the person remained available. The fields identifying who had nominated them and who maintained contact were to stay out of the shared catalogue.
+Three things were to remain searchable in the proposed shared catalogue: what a person was qualified to do, when that qualification expired, and whether they were still available. Someone looking for a candidate would not see who had put the name forward or who kept in touch with them. Those fields were to stay outside the shared catalogue.
 
 The reason given was protection of confidential relationships.
 
@@ -76,7 +70,7 @@ Anouk read the date again. The instruction preceded the fire. It also preceded a
 
 “I need that understood. I’ve had people photograph half a page and give the whole file a different meaning.”
 
-They read the full instruction. The original relationship records were to remain locally held. It might have been an attempt to protect privacy. It also meant that a later user of the shared catalogue could find a qualified, available person without seeing the arrangement that had kept them there.
+They read the full instruction. The original relationship records were to remain locally held. It might have been an attempt to protect privacy.
 
 “What happened to the local records?” Anouk asked.
 

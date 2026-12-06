@@ -48,7 +48,7 @@ They left the disagreement there. Pieter would defend the need for emergency coo
 
 Anouk asked what the review could actually do.
 
-Ruth could request suspension of reliance on the disputed source family until fresh independent assessment had been performed. That would affect the supplementary human routes derived from it, and the unresolved assurance behind the emergency package. It would not disable all care federation work or recall every old decision. She would also seek independent custody of the remaining nomination material, with the historical relationships preserved under access restrictions rather than removed from the account.
+Ruth could request suspension of reliance on the disputed source family. She meant the old assessments being used to support the emergency package, and the nomination records being used to establish independent human coverage. Institutions would need fresh independent assessment before relying on them for those purposes again. It would not disable all care federation work or recall every old decision. She would also seek independent custody of the remaining nomination material, with the historical relationships preserved under access restrictions rather than removed from the account.
 
 “And the fire?” Anouk asked.
 

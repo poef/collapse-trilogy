@@ -1,6 +1,6 @@
 # The Part That Helped
 
-Amara returned the bottle without the sticker.
+Amara brought her bottle to lunch without the sticker.
 
 She put it on the school table between Mila’s lunch and Lio’s unfinished maths work, then kept both hands around it.
 
@@ -32,7 +32,7 @@ Amara’s mouth tightened. “I’m sorry.”
 
 Amara nodded and looked away. She had started checking Mila’s face before every joke. Mila wished she would forget, just once, and say something without looking first.
 
-The school table noticed the returned object and offered to reconcile ownership.
+The school table noticed the bottle and offered to reconcile ownership.
 
 All four of them looked at the prompt.
 
@@ -213,22 +213,6 @@ Lio kept the surface closed.
 She sat against a planter, pulling her coat beneath her to keep it off the wet paving.
 
 Amara sat beside her, not touching.
-
-After a while Tijn said, “My father says the clean version is going to win.”
-
-“What clean version?”
-
-“He says people will settle on the rule without the name. Because using the name looks bad.”
-
-“Good.”
-
-“He didn’t mean good.”
-
-Mila looked at him.
-
-“He meant then people can use it without feeling bad.”
-
-Lio muttered something Mila did not catch.
 
 The roof door opened.
 

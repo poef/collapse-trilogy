@@ -6,6 +6,57 @@ This file contains only decisions that remain authoritative after the 10 August 
 
 ## Current authority
 
+- **AUTHOR LICENSING DECISION — 2026-12-05:** Text and cover artwork of all
+  three books are licensed under CC BY 4.0. `final/license.md` supplies the
+  visible notice and rights metadata to both build paths. Current official
+  EPUBs and complete Markdown include the notice; narrative authority and
+  chapter counts remain unchanged. See
+  [the licensing record](final/LICENSING-2026-12-05.md).
+
+- **AUTHOR-ACCEPTED / OFFICIAL EDITIONS INTEGRATED — 2026-12-05:** The author
+  selects the latest revisions and requests all three EPUBs be updated. The
+  authorities are now `final/book-i-collapse-memoir/`, `final/book-ii-agency/`
+  and `final/book-iii-chrysalis/`, with matching complete Markdown and official
+  EPUBs. These incorporate the latest Book I/III editorial comparison and Agency
+  orientation trial, including the final Cleared and Not Care clarifications,
+  shortened Afterward and Sofia restoration. Chapter counts are 44/40/16;
+  The Lung Room is removed from the current Chrysalis edition. This supersedes
+  earlier provisional or promotion-pending labels below. Earlier versions and
+  comparison records remain preserved. See
+  [the integration record](final/EDITORIAL-INTEGRATION-2026-12-05.md).
+
+- **AUTHOR DIRECTION — 2026-12-05 / INVESTIGATION ORIENTATION COMPARISON:**
+  The latest Agency comparison is
+  `manuscript/book-ii-orientation-trial-2026-12-05/chapters/`.
+  It inherits the shortened Afterward, Sofia restoration and printer repair,
+  and makes agreed local repairs in eight investigation chapters, including
+  the author-approved reinstatement clarification and explicit Not Care summary.
+  The wording remains available for comparison. No new canonical facts about
+  the fire, dependence or private access are established. All other chapters,
+  prior trials and the official edition remain preserved; no EPUB is rebuilt.
+  See [the trial](manuscript/book-ii-orientation-trial-2026-12-05/README.md).
+
+- **AUTHOR DIRECTION — 2026-12-05 / SEPARATE AGENCY EXPERIMENT:** Afterward
+  should close the principal characters' stories and supply enough context for
+  Chrysalis, without needing a detailed account of institutional construction.
+  `manuscript/book-ii-afterward-trial-2026-12-05/chapters/` is the authority for
+  the new shorter comparison only. The Open Position and The Unfinished Run
+  are provisionally revised; The Interview, the coda and earlier chapters remain
+  as in the December chapter-pass trial. Exact new prose awaits judgment.
+  Official sources, earlier comparisons and EPUBs remain unchanged. JANUS's
+  uncertainty and limited findings remain; no new canonical resolution is added.
+  See [the trial](manuscript/book-ii-afterward-trial-2026-12-05/README.md).
+
+- **AUTHOR DECISION — 2026-12-05 / ACTIVE MARKDOWN TRIAL UPDATED:** Remove
+  The Lung Room entirely from Chrysalis. The revised chapter is archived; the
+  active Book I/III editorial comparison now contains sixteen Book III narrative
+  chapters, eight in Body. The Quiet Table leads directly into The Three-Legged
+  Route, retaining the intervening public thread. This supersedes earlier
+  retention recommendations and seventeen-chapter counts for the active trial.
+  The official EPUB and its sources remain the previously published edition
+  pending later integration; no EPUB rebuild is part of this Markdown pass.
+  See [the removal record](manuscript/editorial-comparison-2026-12-05/LUNG-ROOM-REMOVAL-2026-12-05.md).
+
 - **AUTHOR-REQUESTED BOOK I REPAIRS — 2026-12-05 / MARKDOWN AND EPUB INTEGRATED:**
   The memoir source chapters, complete Markdown and official EPUB remove Leila's maternal
   relationship, recover the household setup and notebook intention, and restore

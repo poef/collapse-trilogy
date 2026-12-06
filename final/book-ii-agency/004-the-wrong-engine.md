@@ -156,15 +156,7 @@ That got him.
 
 He turned, not his character but himself, and looked at her over the controller. There was still orange pulp on his thumb.
 
-“Careful.”
-
-“What?”
-
-“Useful to whom. You have to finish the sentence.”
-
-“I don’t have to finish every sentence just because you like finding traps in them.”
-
-“I don’t like finding them. I provide a public service.”
+“I provide a public service.”
 
 “You provide delays.”
 
@@ -444,7 +436,7 @@ She wiped the controller with the edge of her sleeve and put it on the chair bes
 
 He let her.
 
-There had been another level waiting, and he had let her take it. Sometimes, beneath the noise, he knew when to stop making her carry the room. She had forgotten that.
+There had been another level waiting, and he had let her take it. She had forgotten that.
 
 Then the memory loosened.
 

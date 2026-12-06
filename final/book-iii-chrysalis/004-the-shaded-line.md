@@ -16,7 +16,7 @@ Outside, the town was bright enough to hurt. The solar field beyond the clinic w
 
 In the cold room, the upper shelf held insulin, oxytocin, measles vaccine, antibiotics, antivenom and three vials of the long fever drug the regional network still called experimental because it had not yet decided how to price success. The lower shelf held a sealed tray of sorghum seed from the restoration office.
 
-The tray was labelled **emergency germination stock** in careful French and **Mariam’s problem** in Aicha’s head. During the last heat week, the agriculture shed had lost cooling for six hours and Mariam Cisse had arrived with the tray under one arm and a face that made refusal feel childish. The seed had stayed. Temporary things often did, if they belonged to people who knew how to look temporary while winning.
+The tray was labelled **emergency germination stock** in careful French and **Mariam’s problem** in Aicha’s head. During the last heat week, the agriculture shed had lost cooling for six hours and Mariam Cisse had arrived with the tray under one arm and a face that made refusal feel childish. The seed had stayed.
 
 Aicha closed the drawer.
 
@@ -45,8 +45,6 @@ At the water wall, two boys were scraping dust paste from a filter screen while 
 Past the plots, the solar field threw white light back at the sky. Three girls in school scarves moved along the first row with soft brushes, too slowly for the teacher watching them and too quickly for the man from the repair shed who believed all young people cleaned panels as if they were sweeping a room they did not own. At the shed door, someone tested a motor and made it cough blue smoke. The smoke drifted over the charging rack where six phones, two lamps, one hearing unit and a cracked tablet waited under numbers written on tape.
 
 Before sunset, if the mesh held, Tansala would send harvest figures to three markets and receive six prices back, two honest, three insulting and one written by a buyer who thought distance made people grateful. The town stored its own power badly but locally, repaired its own panels slowly but often and argued over water with excellent memory. Visitors saw dry land, patched roofs, women carrying water when the pump queue grew stupid, boys riding motorbikes with three different owners’ parts, and looked for rescue. Tansala had known rescue often enough to distrust the shape of it.
-
-It had problems success had made more expensive.
 
 A woman named Kadia appeared in the doorway with a sealed jar under one arm.
 
@@ -419,8 +417,6 @@ Hamadou said, “Can you ask without saying how he came?”
 “I can ask badly.”
 
 “Will bad help be enough?”
-
-No one answered because the question had blood on it.
 
 Aicha opened the consult request.
 

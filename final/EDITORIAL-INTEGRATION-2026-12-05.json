@@ -1,0 +1,118 @@
+{
+  "I": {
+    "title": "Collapse",
+    "chapters": 44,
+    "epub": "final/EMERGENCE-BOOK-I.epub",
+    "epub_sha256": "42c071953ae639d95a73dd207708eff30d5292584b18038dcedae9be952154af",
+    "markdown": "final/book-i-collapse-memoir/EMERGENCE-BOOK-I.md",
+    "markdown_sha256": "a8ed2c3bf179e688485cc19cdaace7b81105e29112bdfb59cc6505000e775b2d",
+    "selected_source": "manuscript/editorial-comparison-2026-12-05/COLLAPSE-EDITORIAL-TRIAL.md",
+    "selected_source_sha256": "a8ed2c3bf179e688485cc19cdaace7b81105e29112bdfb59cc6505000e775b2d",
+    "semantic_elements_checked": 4068,
+    "cover_sha256": "4598f781af1587282d3d7b3c20de1022b5814093228b49dfd01a3feda5531523",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Complete Markdown equals latest selected trial (Agency trial label removed)",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "Cover visually inspected: correct title, author and Emergence Book Roman numeral"
+    ],
+    "changed_chapters_from_preceding_official_edition": [
+      "chapters/37-the-option-2033.md",
+      "chapters/42-enkhuizen-2038.md",
+      "chapters/36-proof-2033.md",
+      "chapters/40-what-survives-translation-amsterdam-2036.md",
+      "chapters/34-arriving-in-time-2031.md"
+    ]
+  },
+  "II": {
+    "title": "Agency",
+    "chapters": 40,
+    "epub": "final/EMERGENCE-BOOK-II.epub",
+    "epub_sha256": "a19dc366ec56da7b33e3f88d31bbd4934046f5bba7be0851e28b479831c88f05",
+    "markdown": "final/book-ii-agency/EMERGENCE-BOOK-II.md",
+    "markdown_sha256": "1bd806a79993955e542e5597ba0e1c92957c364598c4924170f972a8aa63f98c",
+    "selected_source": "manuscript/book-ii-orientation-trial-2026-12-05/AGENCY-ORIENTATION-TRIAL.md",
+    "selected_source_sha256": "b75f24018d52eaf9ff10bffd44cb6b372770f5c3857782a78f29b415bad0251a",
+    "semantic_elements_checked": 4693,
+    "cover_sha256": "ec66f42595c0358046b86babf79e501993c7721323a80d12279be743218a8aeb",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Complete Markdown equals latest selected trial (Agency trial label removed)",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "Cover visually inspected: correct title, author and Emergence Book Roman numeral"
+    ],
+    "changed_chapters_from_preceding_official_edition": [
+      "002-aftercare.md",
+      "003-negative-space.md",
+      "004-the-wrong-engine.md",
+      "005-correct.md",
+      "007-thirty-minutes.md",
+      "008-under-review.md",
+      "009-the-correction.md",
+      "010-what-she-meant.md",
+      "011-before-the-package.md",
+      "012-the-protected-man.md",
+      "013-ask-badly.md",
+      "014-mauds-table.md",
+      "015-until-nine.md",
+      "016-name-one.md",
+      "017-the-house-rests.md",
+      "018-cleared.md",
+      "020-preservation.md",
+      "021-the-names-came-first.md",
+      "023-the-correction-around-her.md",
+      "024-bad-with-context.md",
+      "025-the-public-side.md",
+      "026-no-blessing.md",
+      "027-the-name-it-had-then.md",
+      "028-dead-rooms.md",
+      "029-not-care.md",
+      "031-what-she-signed.md",
+      "032-the-part-that-helped.md",
+      "033-not-one-statement.md",
+      "034-already-disclosed.md",
+      "036-the-floor-opens.md",
+      "039-the-interview.md",
+      "040-the-open-position.md",
+      "041-the-unfinished-run.md"
+    ]
+  },
+  "III": {
+    "title": "Chrysalis",
+    "chapters": 16,
+    "epub": "final/EMERGENCE-BOOK-III.epub",
+    "epub_sha256": "aede915bd19988bd1d5c6431d25382e5c78cd090a15add3c57086927bb92d355",
+    "markdown": "final/book-iii-chrysalis/EMERGENCE-BOOK-III.md",
+    "markdown_sha256": "95d665494dac2c8bbe918d8b3af45931b0f3931b4df1915e3048e715787ca357",
+    "selected_source": "manuscript/editorial-comparison-2026-12-05/CHRYSALIS-EDITORIAL-TRIAL.md",
+    "selected_source_sha256": "95d665494dac2c8bbe918d8b3af45931b0f3931b4df1915e3048e715787ca357",
+    "semantic_elements_checked": 4754,
+    "cover_sha256": "2d663ac017e4c90befa18056160eca346fa39bb007e95341f07df4dfdf1ff250",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Complete Markdown equals latest selected trial (Agency trial label removed)",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "Cover visually inspected: correct title, author and Emergence Book Roman numeral"
+    ],
+    "changed_chapters_from_preceding_official_edition": [
+      "004-the-shaded-line.md",
+      "005-the-white-run.md",
+      "010-the-second-gate.md",
+      "011-the-clean-contract.md",
+      "012-the-exercise-layer.md",
+      "017-the-window-bench.md"
+    ],
+    "removed_chapters": [
+      "008-the-lung-room.md"
+    ]
+  }
+}

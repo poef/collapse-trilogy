@@ -1,16 +1,16 @@
 {
-  "status": "Author-accepted canonical memoir Book I, including the author-requested December relationship, household, notebook and consent repairs",
+  "status": "Author-accepted canonical memoir Book I, including December repairs and the accepted attribution, Recall and Iris editorial revisions",
   "date": "2026-12-05",
   "baseline": "manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md",
   "baseline_sha256": "53d4724d5a77e2a98397660e705f2a9a501b0ada831b51723d46fd40a2a6fcc2",
   "acceptance_baseline_text": "manuscript/COLLAPSE-BOOK-I--.md",
-  "superseded_edition_archive": "final/archive/book-i-before-october-repairs-2026-12-05/",
+  "superseded_edition_archive": "final/archive/before-editorial-integration-2026-12-05/",
   "chapter_count": 44,
   "movement_count": 5,
-  "narrative_words_including_frames_and_confession": 54906,
+  "narrative_words_including_frames_and_confession": 54918,
   "word_count_method": "Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword",
   "reading_copy": "EMERGENCE-BOOK-I.md",
-  "reading_copy_sha256": "fe2850877ec31ed2e27c1b35f0c35c64784416764b894eb9b70ba3581d6b6636",
+  "reading_copy_sha256": "dbb0b6c680c2519f6469609b47f16d7822936a7c90578cd5ac55f8f38804ba7a",
   "protected_files_unchanged": 535,
   "frames": [
     {
@@ -519,8 +519,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 918,
-      "sha256": "7b324bc4004129585e76d02c633ce4603784f6c04c11ee42fb3103c9e12c977a"
+      "words": 922,
+      "sha256": "06b9bc08d7273643d36f22c9d6766f7759d401812abb46fc519882f860f9f9f7"
     },
     {
       "source_chapter": 35,
@@ -551,8 +551,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 1078,
-      "sha256": "e57cbd80dde57c20ed0764def910bf210ea68e020ba932d7cb5bd3210d921a48"
+      "words": 1076,
+      "sha256": "77e038c96c3526a8c9513762a47cd0790d4d4c5690f884e48ee8d257a6b72a41"
     },
     {
       "source_chapter": 37,
@@ -568,7 +568,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 1356,
-      "sha256": "39d18ffdee21d12fb36a24fa95bad80430915b0e30972d71749ddcc6e453af34"
+      "sha256": "3050e987db416fe7ff30fc917cfa8d19e09004b1c998f70df33c4a21417bc28f"
     },
     {
       "source_chapter": 38,
@@ -617,8 +617,8 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
         "final/book-i-collapse/019-working-together.md"
       ],
-      "words": 1113,
-      "sha256": "7db1090895a7d754492ed2b8173501583ddfc151b96fed9a9b5e44f72ec36b63"
+      "words": 1123,
+      "sha256": "587b5d77e1f52e67c65e6fcf7ed5a7cec5e3f42804d244e78ab90276103f8880"
     },
     {
       "source_chapter": 41,
@@ -650,7 +650,7 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
       "words": 2067,
-      "sha256": "514a8a7602321e42c710d6ef420d722ec26f0049a7d3e263b5826a30e6e4e38b"
+      "sha256": "c032e01d858e0ee4453ae4c114a07fd896f462eeadf2e00b360dfa13d4bf311f"
     },
     {
       "source_chapter": 43,
@@ -766,10 +766,17 @@
       "sha256": "f5ad7c3bab20fff355ff568d22dfaaf3a30b1570275f9c172bd0d61c248dcd0f"
     }
   ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "scope": "Text and cover artwork",
+    "notice": "final/license.md",
+    "notice_sha256": "5b80018bb5638f1c94f345595c1b62c4743e6798e974507f89ab70f5b22a31a8"
+  },
   "epub": {
     "file": "EMERGENCE-BOOK-I.epub",
     "official_file": "final/EMERGENCE-BOOK-I.epub",
-    "sha256": "72119df59c95c309d185bd8622089aa21c61ea8ee31012370140818058e97d70",
+    "sha256": "5530ae5dddc2bffcc40945ed6433ab5c76476c5bf36851fd2f042673058bacc7",
     "cover": "cover-art/EMERGENCE-BOOK-I-COLLAPSE-COVER-2026-12-04.png",
     "cover_sha256": "4598f781af1587282d3d7b3c20de1022b5814093228b49dfd01a3feda5531523",
     "validation": "EPUBCheck passed; complete spine text matches Markdown rendering; embedded cover matches selected asset"

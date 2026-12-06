@@ -610,7 +610,7 @@ The exercise closed at sunset with incomplete scores, delayed launches, one disp
 
 Nobody knew where to put that.
 
-Later, after the observers left and the military room finally warmed enough to smell human, Lia found Moura outside beside the harbor rail. The Portuguese escorts had turned on their low lights. The uncrewed skiffs were being hauled back aboard by people who looked too tired to be replaced by machines. Across the water, the ferry moved late toward Santo Antao with its ordinary lights on.
+Later, after the observers left and the military room finally warmed enough to smell human, Lia found Moura outside beside the harbor rail. The Portuguese escorts had turned on their low lights. The uncrewed skiffs were being hauled back aboard by people who looked too tired to be replaced by machines. Across the water, the ferry was making another crossing to Santo Antao, its ordinary lights on.
 
 “You were right about the son,” Lia said.
 
@@ -638,7 +638,7 @@ Moura accepted it without performance.
 
 “That is also why you call us.”
 
-Lia watched the ferry. Somewhere on it were tomatoes, school cooks, a cracked battery case, a son who had reached the gate late and a mother who no longer needed the cooling chair.
+Lia watched the ferry. She thought of the earlier crossing: tomatoes, school cooks, a cracked battery case, a son who had reached the gate late and a mother who no longer needed the cooling chair.
 
 “Yes,” Lia said.
 

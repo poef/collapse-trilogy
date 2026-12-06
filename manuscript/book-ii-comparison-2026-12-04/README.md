@@ -1,7 +1,13 @@
 # Agency comparison trial
 
 Started 4 December 2026; chapter pass completed 5 December 2026.
-Author-requested experiment, pending comparative reading and evaluation.
+Author-requested experiment; two selective restorations approved and applied
+5 December 2026. Full-edition acceptance remains pending.
+
+The current trial restores the two final sentences about “ask” in “Aftercare”
+and the compression/jars joke in “The House Rests”: 28 words. Other cuts and
+clarifications remain. See [the decision and verification](SELECTIVE-RESTORATIONS-2026-12-05.md)
+and [the preceding trial](archive/before-selective-restorations-2026-12-05/README.md).
 
 Read the [completed trial EPUB](AGENCY-TRIAL.epub) or
 [complete trial Markdown](AGENCY-TRIAL.md), alongside the
@@ -113,6 +119,10 @@ These are editorial questions for the trial. Their usefulness and the
 effectiveness of the new prose await the author's judgment.
 
 ## Aftercare review and proposed changes
+
+**Later author decision, 5 December:** restore the ending about “ask” described
+as cut in item 4 below. Items 1–3 remain in the trial. The original assessment
+below is preserved as the rationale for the comparison, not the current ending.
 
 The scene gives Samira incompatible needs. She wants release from
 administration while switching it off would leave her responsible for

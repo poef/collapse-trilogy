@@ -476,8 +476,6 @@ The school roof had a covered strip beside the stairwell. They could sit there o
 
 Mila looked towards the main exit. At home she would have to explain why she had come back early, or ask to be left alone. She was tired of asking.
 
-She loved that house and hated it. She was tired of everything being both.
-
 “Ten minutes,” she said.
 
 Tijn pointed at her bag.

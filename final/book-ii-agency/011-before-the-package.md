@@ -64,7 +64,7 @@ Moth held up the review packet.
 
 “Put that away. I meant what have you brought me into.”
 
-She told Maud about the practice review. About Marc’s correction and the three offices that now referred her to one another. About her sister’s train, which had nothing to do with any of it and came out anyway.
+She told Maud about the practice review. About Marc’s correction the previous afternoon and the three offices that now referred her to one another. About her sister’s train, which had nothing to do with any of it and came out anyway.
 
 Maud shifted the bag of rolls to her other hand.
 

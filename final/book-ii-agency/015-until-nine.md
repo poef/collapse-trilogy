@@ -256,7 +256,7 @@ Noor looked at her coat.
 
 “You smell like lentils and cherries.”
 
-“Different houses.”
+“The cherries were hair dye.”
 
 “Good. I was worried about the recipe.”
 

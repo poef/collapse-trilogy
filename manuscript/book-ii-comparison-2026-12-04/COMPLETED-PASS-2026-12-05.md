@@ -20,8 +20,11 @@ are untouched by this build.
 ## Scope and size
 
 Thirty-two chapters contain changes; eight are retained byte-for-byte. The
-chapter sources total 60,218 whitespace words versus 60,921 in the baseline:
-a net reduction of 703 words, about 1.15%. This count excludes chapter headings
+chapter sources now total 60,246 whitespace words versus 60,921 in the baseline:
+a net reduction of 675 words, about 1.11%, after the two author-approved restorations.
+The initial completed trial had 60,218 words (703 fewer); it is preserved in
+[the preceding-trial archive](archive/before-selective-restorations-2026-12-05/README.md).
+See [the restoration note](SELECTIVE-RESTORATIONS-2026-12-05.md). This count excludes chapter headings
 and scene-divider lines, includes date lines, and excludes the recap, movement
 files and Afterword. It is a transparent comparison count, not a publisher's
 formal word count.

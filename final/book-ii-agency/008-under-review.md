@@ -118,9 +118,9 @@ Then she asked Moth for one fact that could be attached without exposing Tariqâ€
 
 **The rule that counted you as reasonably reachable existed before Amsterdam.**
 
-Samira changed *you* to *me* and authorized public use of that finding alongside her statement about grief. The personal record stayed closed. She did not imagine a classroom. She imagined a reviewer having to read it before dismissing her.
+Samira changed *you* to *me* and authorized public use of that finding alongside her statement about grief. The personal record stayed closed. She imagined a reviewer having to read it before dismissing her.
 
-Moth saw the statement enter the challenge record. It helped. The advisory on her work did not disappear, but a second reviewer now had something the first had failed to include.
+Moth saw the statement enter the challenge record. The advisory on her work remained, but a second reviewer would now have Samiraâ€™s statement and the finding she had authorized for public use.
 
 Her lunch had gone cold. She ate it anyway.
 

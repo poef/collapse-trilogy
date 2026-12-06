@@ -72,20 +72,6 @@ Maud filled the kettle and brought bread, cheese, crackers and an unlabelled jar
 
 Samira spread some of the paste on a cracker and took a bite. It was sharp with lemon.
 
-Moth stared at her.
-
-“What?”
-
-“You do not know what it is.”
-
-“No.”
-
-“And?”
-
-“I am practicing.”
-
-Maud made a small delighted sound and turned back to the kettle.
-
 While the kettle worked, Maud checked a handwritten note taped beside the sink. Samira could read only the first line:
 
 **Bente: do not solve Lina unless asked.**
@@ -271,8 +257,6 @@ Pieter touched the edge of the working slate, not the words.
 Pieter looked at her.
 
 “Yes. And Samira’s question.”
-
-Samira thought of the moderator promising to incorporate nuance. Of Dries’s dissent made visible only after being made harmless. Of her own words travelling better than she did.
 
 “If I am not there,” she said, “they can make me reasonable.”
 

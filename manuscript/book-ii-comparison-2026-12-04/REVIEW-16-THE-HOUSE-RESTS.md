@@ -1,5 +1,11 @@
 # Chapter 16 — The House Rests
 
+**Author decision after comparative review, 5 December 2026:** restore the
+compression/jars joke (the first proposed cut below). Keep the second cut,
+“She did not label it.” The original assessment and diff remain dated provenance;
+the current complete diff and [restoration note](SELECTIVE-RESTORATIONS-2026-12-05.md)
+describe the updated trial.
+
 Reviewed and revised provisionally on 4 December 2026.
 Two local cuts are assistant proposals for comparison, awaiting author judgment.
 

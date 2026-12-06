@@ -2,7 +2,7 @@
 
 At 08:51 Samira Ochoa sat in a decision room with rain darkening one cuff of her coat.
 
-Her chair was labelled AFFECTED-FAMILY OBSERVER. She had asked for the standing at seven, without knowing what it would make her available for.
+Her chair was labelled AFFECTED-FAMILY OBSERVER. She had asked for the standing at seven.
 
 Sanne Kooijman sat two places away with an insulated cup and no lid. She looked at Samira once, then returned to the implementation slate.
 
@@ -205,10 +205,6 @@ The public feed showed Samira’s challenge as active. It showed one new line be
 **Affected-family route: withdrawn by named participant.**
 
 Pieter leaned closer, then stopped himself.
-
-“They counted her,” Maud said.
-
-Moth said, “Yes.”
 
 At 09:00 the decision panel opened.
 

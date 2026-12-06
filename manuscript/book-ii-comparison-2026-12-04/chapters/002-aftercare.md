@@ -182,6 +182,6 @@ Then, because Pieter had found a minute, she added:
 
 **Do not ask me for him today.**
 
-The system underlined *useful* as a term requiring scope.
+The system underlined *useful* as a term requiring scope. It did not underline *ask*. That one was an error.
 
 ------------------------------------------------------------------------

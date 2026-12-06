@@ -106,7 +106,7 @@ She closed the guidance.
 
 They returned to the bicycle. Anouk asked Harun to show the two possible positions again.
 
-She kept losing track of what he was saying. Marc had not arranged those gatherings alone. If the review stopped with him, she would know it had stopped too soon.
+She kept losing track of what he was saying.
 
 Twenty-three minutes later, Marc’s request arrived without sound.
 

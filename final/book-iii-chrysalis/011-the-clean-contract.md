@@ -654,16 +654,6 @@ Ayo waited for the sentence to become less true. It did not.
 
 “Then write the disagreement,” he said.
 
-“You all negotiate like people who have been harmed by procurement.”
-
-“We have.”
-
-“So have we.”
-
-“Then perhaps we can be unpleasant in compatible ways.”
-
-This time her laugh had less purchase in it.
-
 “Six months,” she said. “Local continuation protected. Replication rights unsettled.”
 
 “No promise before either,” Alma said.

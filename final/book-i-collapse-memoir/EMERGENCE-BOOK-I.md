@@ -4,6 +4,14 @@ Auke van Slooten
 
 This is a work of fiction. Some scenes draw on the author's experiences. The characters are fictional, and their actions, relationships and dialogue should not be read as accounts of actual people.
 
+# Copyright and licence
+
+© 2026 Auke van Slooten
+
+The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+<https://creativecommons.org/licenses/by/4.0/>
+
 # Movement I
 
 <div class="page-break"></div>
@@ -5033,9 +5041,9 @@ She did not mention the market.
 
 Renske moved the bowl of apples to the windowsill so Noor could put the processor on the table. Her mother took one before she moved it.
 
-“How much room does he need?”
+“How much room does he need?” Renske asked.
 
-“This should be enough.”
+“This should be enough,” Noor said.
 
 Pieter was waiting near the door with his coat over his arm. Renske pulled out the chair beside her and he hung the coat over its back.
 
@@ -5291,15 +5299,11 @@ The reviewer asked whether a shared model could reduce the cost of learning. I h
 
 The reviewer asked whether someone could keep what they had learned if they changed providers. I began explaining the translation layer. Bilal raised his hand.
 
-“Can I ask about using it at work?”
-
-“It lets me work a longer afternoon,” he said. “I’m glad of that. But what happens on a day I don’t want to wear it?”
+“Can I ask about using it at work? It lets me work a longer afternoon. I’m glad of that. But what happens on a day I don’t want to wear it?”
 
 “Our terms make it voluntary.”
 
-“I know. I’m asking about going to work without it.”
-
-“You wear it in meetings?” Bilal asked.
+“I know. I’m asking about going to work without it. You wear it in meetings?” Bilal asked.
 
 “Yes.”
 
@@ -5637,11 +5641,9 @@ She stopped without turning.
 
 “I was trying to make sure you still had a choice.”
 
-Renske turned.
-
 “I had one.”
 
-“I said no. That was the choice I had made. Maybe tomorrow I change it. Maybe my brother wears me down. Maybe she gets worse and I call you and hate that I need to. Those are my maybes. You do not get to move into all of them before I do.”
+Renske turned. “I said no. That was the choice I had made. Maybe tomorrow I change it. Maybe my brother wears me down. Maybe she gets worse and I call you and hate that I need to. Those are my maybes. You do not get to move into all of them before I do.”
 
 The music widened.
 
@@ -6114,6 +6116,8 @@ She entered the municipal design office and recognised the woman at reception.
 
 Iris looked relieved. Samira had meant to answer the message. She still had not decided what to say.
 
+Iris had left Pieter’s company for the municipal design office.
+
 The city planned to widen a canal for heat storage. Three housing blocks would remain, but the ground-floor shops would move for three years. Nobody agreed what would come back with them.
 
 The planning agent showed requirements for accessible routes, continuous residence and guaranteed return. Everyone heard the meeting in their chosen language.
@@ -6572,7 +6576,7 @@ She asked for the previous version. It could be lowered against the evening sun.
 
 *Which photograph had the windows?*
 
-The answer came in the familiar voice, close and quiet beneath the engine.
+My Recall answered in the familiar voice, close and quiet beneath the engine.
 
 *Third photograph. The kitchen windows face the table.*
 

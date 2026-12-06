@@ -360,7 +360,7 @@ At three, the prospective household in Cremona gathered around its kitchen table
 
 Miran was in the music school’s repair room in Sarajevo. Dina had asked for some time alone in the shop, and he had instruments waiting here anyway. Through the high window he could see a strip of hillside between buildings. Older colleagues still spoke about winter days when you could not see that hillside at all. The ventilation outlet above his bench blew cool air against his wrists. He pulled his sleeves down before joining the call.
 
-Three people appeared around the Italian table. Salma’s partner had left a message because he was teaching until four. Miran had met Salma during the first housing attempt. She was coming from Lyon to study acoustic measurement and had been trying to find a home where occasional quiet did not depend on everyone being absent.
+Three people appeared around the Italian table. Inès’s partner had left a message because he was teaching until four. Miran had met Inès during the first housing attempt. She was coming from Lyon to study acoustic measurement and had been trying to find a home where occasional quiet did not depend on everyone being absent.
 
 The downstairs resident was Beatrice. She wanted to know whether he cooked.
 
@@ -374,7 +374,7 @@ Paolo, beside her, raised a hand. “I make other things now.”
 
 They showed him the room. The tree was closer than it had appeared in the proposal. In summer its leaves would reduce the light, but the window faced away from the evening sun. There was a narrow bed, a wardrobe and a desk which Beatrice said could go if he preferred his own. He did not own a desk worth moving across a continent.
 
-They had tried several ways of sharing the house. Salma wanted to eat together often but needed to work alone afterward. Paolo taught late and did not want everyone waiting for him. Beatrice sometimes had family staying. Her grandson had added a mattress under the table during one rehearsal and refused to consider any other location.
+They had tried several ways of sharing the house. Inès wanted to eat together often but needed to work alone afterward. Paolo taught late and did not want everyone waiting for him. Beatrice sometimes had family staying. Her grandson had added a mattress under the table during one rehearsal and refused to consider any other location.
 
 The household assistance let Miran step through the arrangements they were willing to try. It kept the alternatives beside one another. He could feel the difference between arriving to a quiet kitchen and being expected at a meal; both appealed to him. When he added his working hours, the possibilities shifted. Beatrice looked at the new mornings and asked whether he really intended to leave that early.
 
@@ -382,17 +382,17 @@ The household assistance let Miran step through the arrangements they were willi
 
 “You’ll need a key for the side door.”
 
-Salma had already asked about his work. Paolo wanted to know whether he played well enough to join them sometimes, and accepted his answer that he played well enough to know when he was playing badly. Someone they played with had taught for a year at Miran’s school. They spent a while trying to remember whether it had been the same year.
+Inès had already asked about his work. Paolo wanted to know whether he played well enough to join them sometimes, and accepted his answer that he played well enough to know when he was playing badly. Someone they played with had taught for a year at Miran’s school. They spent a while trying to remember whether it had been the same year.
 
 Beatrice herself had once worked in the teaching workshops in Tunis. She kept a room available there through a group of former colleagues and went back when she could. The furniture she wanted to move out of Miran’s room had come from a house she had shared with two of them in Cremona. She tried to show him how the desk came apart, failed to find the catch, and asked Paolo to help.
 
-They argued over which side held the catch. Salma waited with the patient expression of someone who had seen the desk demonstrated before.
+They argued over which side held the catch. Inès waited with the patient expression of someone who had seen the desk demonstrated before.
 
 Miran found himself laughing.
 
 They returned to the kitchen without dismantling it.
 
-Beatrice offered to hold the room until Friday. They invited him to join a meal later in the week, whether or not he had decided. Salma would be there in person by then. She was bringing a rice cooker which Paolo insisted they already had, although she said his wasn’t the same thing.
+Beatrice offered to hold the room until Friday. They invited him to join a meal later in the week, whether or not he had decided. Inès would be there in person by then. She was bringing a rice cooker which Paolo insisted they already had, although she said his wasn’t the same thing.
 
 When he left, his own room seemed unusually still. A student outside was practising the same run, stopping before the difficult part and beginning again. Miran knew how long the teacher would let that continue. After the fourth repetition, he heard a chair move.
 
@@ -472,7 +472,7 @@ Miran sat on the crate. He let her work.
 
 After a while she asked him to stand in the doorway with his case, to see whether a customer could pass while someone was seated at the table. They tried it twice. He suggested putting the case rack farther back. She left the suggestion where she could find it and returned to the wider table.
 
-In Cremona, Salma had added a possible evening meal to the house’s week. A second possibility left everyone to eat when they got home. Both now had room for him. Farther along, there were teaching days in Tunis which Teresa’s workshop had not yet committed to. Moving those would change when another apprentice could come to Cremona; he could see that person’s proposed weeks waiting beside theirs.
+In Cremona, Inès had added a possible evening meal to the house’s week. A second possibility left everyone to eat when they got home. Both now had room for him. Farther along, there were teaching days in Tunis which Teresa’s workshop had not yet committed to. Moving those would change when another apprentice could come to Cremona; he could see that person’s proposed weeks waiting beside theirs.
 
 He left those farther possibilities alone and sent Teresa his answer.
 

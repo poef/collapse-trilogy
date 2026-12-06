@@ -46,9 +46,9 @@ The instruction signed two days before the fire was not mentioned.
 
 Moth accepted the objection. Remembering a signature and knowing what it meant now were not the same thing. She would have to put the whole instruction to him.
 
-The building register established two different endings for room 2.14. The physical room had been destroyed on 20 June 2041. Its identifier remained in use until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere. The later date retired the identifier. It did not mean a room had survived for two years after burning.
+The building register established two different endings for room 2.14. The physical room had been destroyed on 20 June 2041. Its identifier remained in use until 14 September 2043, while salvage, payments and continuing obligations were assigned elsewhere. The later date retired the identifier.
 
-On 17 June, the register recorded receipt of the occupancy clarification. Temporary holdings could not be cleared as unoccupied on remote status alone. On 18 June, the building custodian acknowledged receipt and sent the clarification onward with the conversion instruction. The delivery entries included the same Keuning office.
+On 17 June, the register recorded receipt of the warning about treating the wing as empty. Temporary holdings could not be cleared as unoccupied on remote status alone. On 18 June, the building custodian acknowledged receipt and sent that warning onward with the catalogue instruction. The delivery entries included the same Keuning office.
 
 “Do we know he read it?” Anouk asked.
 
@@ -56,7 +56,7 @@ On 17 June, the register recorded receipt of the occupancy clarification. Tempor
 
 Moth could establish that the warning preceded the fire and had reached the office involved in controlling the records. She could not establish who had set the fire, whether a fault had been deliberately created, or whether anyone had intended Mira to be present.
 
-The last register was from 2043. An assessor had been asked to close the old custody references while retaining the availability of the people whose obligations had been transferred. He had signed the page. In a note below it, he had declined to certify the continuing independence of individual nominees without their supporting records.
+The last register, from 2043, returned them to the question of the nominees. An assessor had been asked to close the old custody references while retaining those people as available. He had signed the page, but refused to certify their continuing independence without the supporting records.
 
 Moth leaned forward.
 
@@ -66,13 +66,13 @@ Moth leaned forward.
 
 “The transfer from 2047?”
 
-Hester opened the public accession terms. Eligibility had been carried over in bulk. The historical restriction was listed in the attached older material. It did not appear in the current fields used to describe independent human coverage.
+Hester opened the public terms of the 2047 transfer. Eligibility had been carried over in bulk. The historical restriction was listed in the attached older material. It did not appear in the current fields used to describe independent human coverage.
 
 Moth took out the Lille nomination. She had kept only what Hélène had permitted. It was enough to match the reference and show current eligibility; it was not enough to establish the contents of the lost supporting schedule.
 
 “They kept the answer,” Anouk said.
 
-Moth was about to agree, then looked again. That sentence was too easy. They had retained a qualification that might be deserved. The problem was what they said it established, and what they had stopped asking in order to keep saying it.
+Moth was about to agree, then looked again. The qualification might be deserved. It did not tell a later reviewer whether the person was independent of those who had kept it current.
 
 She wrote the question she would put to Keuning: why did current independent coverage rely on a renewal whose earlier assessor had expressly declined to certify independence?
 

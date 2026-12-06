@@ -216,11 +216,9 @@ She stopped without turning.
 
 “I was trying to make sure you still had a choice.”
 
-Renske turned.
-
 “I had one.”
 
-“I said no. That was the choice I had made. Maybe tomorrow I change it. Maybe my brother wears me down. Maybe she gets worse and I call you and hate that I need to. Those are my maybes. You do not get to move into all of them before I do.”
+Renske turned. “I said no. That was the choice I had made. Maybe tomorrow I change it. Maybe my brother wears me down. Maybe she gets worse and I call you and hate that I need to. Those are my maybes. You do not get to move into all of them before I do.”
 
 The music widened.
 

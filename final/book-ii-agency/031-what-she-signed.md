@@ -52,8 +52,6 @@ Keuning answered personally.
 
 **For this declaration, informal assistance is not continuing sponsorship. Retain the wording supplied. Reopening the historical category will delay closure of your standing review.**
 
-He had chosen the definition after being told the facts. Hélène had signed it because she wanted the delay to end.
-
 Moth put the message beside the 18 June instruction. The earlier separation had kept qualification and availability visible while withholding the people maintaining them. The current definition excluded the continuing relationship from the declaration intended to establish independence.
 
 There was no need to guess that the two documents had the same author. Both were signed. The difficult question was whether the review would accept what those acts had done in combination.

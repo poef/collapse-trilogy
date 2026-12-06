@@ -26,6 +26,8 @@ Anouk pointed to one line: **Custody conversion, temporary holdings 2.14.**
 
 Hélène’s nomination referred to supporting material at that address. The same room appeared in the building plan. Her recommendation had been made before the fire; the present qualification had survived it.
 
+Moth had asked for the building file to find out who received the occupancy warning. Now it might also show what had happened to the records behind Hélène’s qualification. That question could be pursued without establishing the fire’s cause.
+
 “Ask for that,” Anouk said.
 
 Moth opened the request and stopped. The trust’s restriction on Hélène’s nomination had been extended to related supporting schedules. If she requested the person’s schedule by name, Hester would have to refer it to the trust.
@@ -46,7 +48,7 @@ Before they left, Moth sent Pieter the public report and the matching clarificat
 
 “You called the folder containment.”
 
-Moth looked at the label. She had taken Ruben’s word into her own workspace before verifying it. She changed the name to the date.
+Moth looked at the label. She changed the name to the date.
 
 “Thank you,” she said, unwillingly.
 

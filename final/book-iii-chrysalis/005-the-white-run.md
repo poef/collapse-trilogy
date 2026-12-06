@@ -112,7 +112,7 @@ Abshir pointed the bread at her. “You are one of the reasons I sometimes think
 
 Hassan continued walking before the genealogy became technical.
 
-At line three he stopped and touched the guide rail with the back of his gloved hand. The vibration came thin and regular through the ceramic thread. The seam was five breaths late, which was not yet a fault. Something had roughened near the west return. He glanced at the wall surface mounted beside the date palms.
+Late that afternoon, at line three, he stopped and touched the guide rail with the back of his gloved hand. The vibration came thin and regular through the ceramic thread. The seam was five breaths late, which was not yet a fault. Something had roughened near the west return. He glanced at the wall surface mounted beside the date palms.
 
 **Wind turn: 18:40-18:52.**
 

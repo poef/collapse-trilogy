@@ -2,9 +2,9 @@
 
 Renske moved the bowl of apples to the windowsill so Noor could put the processor on the table. Her mother took one before she moved it.
 
-“How much room does he need?”
+“How much room does he need?” Renske asked.
 
-“This should be enough.”
+“This should be enough,” Noor said.
 
 Pieter was waiting near the door with his coat over his arm. Renske pulled out the chair beside her and he hung the coat over its back.
 

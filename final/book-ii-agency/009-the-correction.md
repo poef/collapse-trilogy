@@ -116,7 +116,7 @@ She asked about the Rotterdam objection. He knew that there had been one. He sai
 
 “They’re trying to make the human escalation explicit. A named person someone can actually reach. There’s a review coming. You should talk to the people doing that.”
 
-Moth wrote down *named person*. His answer had been offered as reassurance. She was not yet sure why it failed.
+Moth wrote down *named person*.
 
 Before ending the call, he asked her to send any other errors she found directly to him. He could get things corrected faster than a contested public inquiry.
 
@@ -137,8 +137,6 @@ She called the library. A young man read the referral aloud to her, stumbled on 
 He sent her back to transport.
 
 Moth opened Marc’s unanswered question. A note had been attached: **Historical adviser has assisted correction. Further response through current maintainer.**
-
-He had promised to find someone who could answer. He had helped produce three places that would not.
 
 She called him once more. This time he let it ring.
 

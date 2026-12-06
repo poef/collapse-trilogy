@@ -1,6 +1,7 @@
 """Rebuild Agency and Chrysalis from the ordered editing sources."""
 from pathlib import Path
 import json
+from hashlib import sha256
 import re
 import shutil
 import subprocess
@@ -18,6 +19,7 @@ BOOKS = [
 def assemble(folder, roman, title):
     manifest = json.loads((folder / 'manifest.json').read_text())
     sections = [f'# {title}\n\nAuke van Slooten\n\nBook {roman} of the Emergence Trilogy']
+    sections.append((FINAL / 'license.md').read_text().strip())
     dividers = set()
     for document in manifest['documents']:
         if document['kind'] == 'front matter':
@@ -48,8 +50,9 @@ def build(roman, number, title, identifier, temp):
     manuscript.write_text(text)
     cover = FINAL.parent / 'cover-art' / f'EMERGENCE-BOOK-{roman}-{title.upper()}-COVER-2026-12-04.png'
     metadata = {'title': title, 'author': 'Auke van Slooten', 'lang': 'en-GB',
-                'date': '2026-12-04', 'identifier': 'urn:uuid:' + identifier,
+                'date': '2026-12-05', 'identifier': 'urn:uuid:' + identifier,
                 'belongs-to-collection': 'Emergence', 'group-position': str(number)}
+    metadata['rights'] = ' '.join((FINAL / 'license.md').read_text().split('\n\n', 1)[1].split()).replace('<', '').replace('>', '')
     raw = temp / (title + '.epub')
     subprocess.run(['pandoc', str(manuscript), '-f', 'markdown-smart', '-t', 'epub3',
                     '--epub-title-page=false', '--split-level=2', '--toc-depth=2',
@@ -72,11 +75,24 @@ def build(roman, number, title, identifier, temp):
     checker = Path(shutil.which('epubcheck') or 'epubcheck').resolve()
     command = ['java', '-jar', str(checker)] if checker.suffix == '.jar' else [str(checker)]
     subprocess.run([*command, str(target)], check=True)
-    return target
+    return target, manuscript, folder
 
 
 if __name__ == '__main__':
     with tempfile.TemporaryDirectory(dir=FINAL) as folder:
         editions = [build(*book, Path(folder)) for book in BOOKS]
-        for edition in editions:
+        for edition, manuscript, source_folder in editions:
+            shutil.copyfile(manuscript, source_folder / (edition.stem + '.md'))
+            manifest_path = source_folder / 'manifest.json'
+            manifest = json.loads(manifest_path.read_text())
+            manifest['current_edition'].update({
+                'reading_copy_sha256': sha256(manuscript.read_bytes()).hexdigest(),
+                'epub_sha256': sha256(edition.read_bytes()).hexdigest(),
+                'license': 'CC BY 4.0',
+                'license_url': 'https://creativecommons.org/licenses/by/4.0/',
+                'license_scope': 'Text and cover artwork',
+                'license_notice_sha256': sha256((FINAL / 'license.md').read_bytes()).hexdigest(),
+                'validation': '../LICENSING-2026-12-05.json',
+            })
+            manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
             edition.replace(FINAL / edition.name)

@@ -12,7 +12,7 @@ Mila came home with someone else’s bottle in her bag. The house identified it 
 
 “The house is you with better pipes.”
 
-Samira was cutting onions. Noor had sent from the tram that she would be late, so she had left the eggs until last. There was rice to wash and a pepper going soft in the fridge. The kitchen had suggested lentils. Samira had rejected them because Tariq had once said they tasted like civic patience and now she could not cook them without hearing him.
+Samira was cutting onions. Noor had sent from the tram that she would be late, so she had left the eggs until last. There was rice to wash and a pepper going soft in the fridge. She had considered lentils. Samira had rejected them because Tariq had once said they tasted like civic patience and now she could not cook them without hearing him.
 
 Mila brought the bottle from the entry shelf and put it on the table.
 

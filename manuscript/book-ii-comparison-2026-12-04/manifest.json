@@ -1,5 +1,5 @@
 {
-  "status": "Author-requested comparison experiment; all 40 chapters reviewed; literary evaluation pending",
+  "status": "Author-requested comparison; all 40 chapters reviewed; two restorations accepted; full-edition acceptance pending",
   "date": "2026-12-05",
   "created": "2026-12-04",
   "baseline": "final/EMERGENCE-BOOK-II.epub",
@@ -99,7 +99,7 @@
   "expected_source_hashes": {
     "000-title.md": "8bde2f67bddbeba66e238ec4bad88a6c536087eda712140ae453c5acdc156483",
     "001-before-agency.md": "b45579295ceffafca637bfd2923cc3d38ecb8cf3ad48dc79d58f8234de693702",
-    "002-aftercare.md": "8685e13d787560fe542b227f8844854d9574e1210521ba74c990df8da68b9028",
+    "002-aftercare.md": "9e4f6f0a7dd0cf4d2f38f9b17bfdcac94d23a24fb5a04613fb16d5354f03900a",
     "003-negative-space.md": "949d43356f03c473e5862616e2f377c9ae082305d7fe4f0a98b444b1d9f06bf9",
     "004-the-wrong-engine.md": "cedba904233161df4ba726439b187dc70af02b78f92905620cb0b7f629a55ece",
     "005-correct.md": "42bb864df04ad7b4e87978b66ed3231799730f2e2ad121c1e075635018e8a0c1",
@@ -114,7 +114,7 @@
     "014-mauds-table.md": "11c624ecf90fc259a17ad12e33725d8f8df4b928d295110d6ca34929569784d5",
     "015-until-nine.md": "9229e2a13da28f5fd70a253401cc67220dd9db11f8c3bb22ddc0877dabbe6cab",
     "016-name-one.md": "3696172bd17dce24cea5279ad2d6463c1f02107933cce116266ade5e146b8681",
-    "017-the-house-rests.md": "7c6673413f22b9c7f77bdfa5e9db7ca6d9dd35a5b870aca5b7f916701ff26db0",
+    "017-the-house-rests.md": "60a5b069e94e96b9c1d6b59ab7435591ec06d3e3c0db3e317398c8027a0198ab",
     "018-cleared.md": "c68c32dfef4eb0d022102d87b48d770fc8d6b6758f159363a3358484dffc4e6f",
     "019-the-woman-in-lille.md": "17d5a80144f48e92dd857dcf0f24abe32b4f3da063b0afdc3fc02da8328c1d6c",
     "020-preservation.md": "a59b0c32c9ea2bee86e27c1db8ddbf2a03327dd01994a42927fbbd8d8bf79a8e",
@@ -234,7 +234,18 @@
     "The Unfinished Run"
   ],
   "unchanged_reading_document_count": 17,
-  "trial_sha256": "0460266c8e6b1c97cca929894d559a32fed7a49621108c1cc19d183063fbd95b",
-  "trial_markdown_sha256": "0a5eb18c06244cffd5e06621bef51bee19a5da2b6e8572498fb81b7a7b2e0d43",
-  "revision_diff_sha256": "2fe44dc0234f49ebb73f778592b3ad5d9b13509778a91024104f23d2cea84f86"
+  "trial_sha256": "c23e8bb0a03f1e131785635ecf08c4f360f4a652dbcaf5e430e585584ca9bb13",
+  "trial_markdown_sha256": "5e89c00723acde2f766a2c51269f0c8ac8a159e5ae9a00d0ec4efd240635df78",
+  "revision_diff_sha256": "18c5b35fa093dfa01257b6cea90ba02cc0980248c1894b0c6025327253e19bd1",
+  "selective_restorations": {
+    "date": "2026-12-05",
+    "status": "Author approved and applied to the comparison",
+    "chapters": [
+      "002-aftercare.md",
+      "017-the-house-rests.md"
+    ],
+    "words_restored": 28,
+    "preceding_trial_archive": "archive/before-selective-restorations-2026-12-05/",
+    "note": "SELECTIVE-RESTORATIONS-2026-12-05.md"
+  }
 }

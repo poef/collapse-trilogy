@@ -534,8 +534,6 @@ He wrote more slowly.
 
 “Exactly.”
 
-He smiled then. A small one. Better.
-
 “Write: external systems may ask route questions. Not answer them for us.”
 
 Daniel scrolled back to the freight file.
@@ -587,10 +585,6 @@ Tell the compact it owes me two sacks.
 Mireille pinned the message to Saturday labor, not to the compact. Some jokes should not be given to systems that would pay them literally.
 
 The rain stopped after two. The heat came back at once, rising from the road, the tarps, the wet sacks and the bodies of people who had spent the morning holding more than their share of the island together. At the old inspection post, a boy in a municipal vest changed the sign from FLOOD WATCH to ROAD PASSABLE. The post had been a checkpoint once. Mireille remembered men there with rifles, young enough to be afraid of their own hands. Now the post stored cones, a first-aid box, three shovels and a charger that worked if you kicked it gently.
-
-Bad memories did not disappear.
-
-Sometimes they accepted smaller jobs.
 
 Mireille set the bitten pin on the narrow shelf below the second gate slat and slid the beads into place.
 

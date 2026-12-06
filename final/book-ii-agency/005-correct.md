@@ -90,7 +90,7 @@ She waited. He did not add a promise about finding someone responsible.
 
 Noor moved the unused tea away before it could spill. Her sleeve caught the spoon. It struck the floor and stayed there.
 
-Samira looked back at 14:07:03. Somebody had made a place for her in a decision while she knew nothing about it. The message had been kept. Her brother’s punctuation was intact. **Again.** The call point had been repaired in March. She could not tell from his message what had failed this time.
+Samira looked back at 14:07:03. The message had been kept. Her brother’s punctuation was intact. **Again.** The call point had been repaired in March. She could not tell from his message what had failed this time.
 
 “Call this part fourteen-oh-seven,” she said. “Until I tell you otherwise.”
 
@@ -123,7 +123,5 @@ Pieter sent one last note. New explanations had begun attaching themselves to th
 Samira opened his message again.
 
 **Preserve the corrections too.**
-
-She sent it before finding a sentence that would explain why.
 
 ------------------------------------------------------------------------

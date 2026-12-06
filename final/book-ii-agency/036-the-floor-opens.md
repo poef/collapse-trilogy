@@ -236,8 +236,6 @@ Keuning asked whether these measures implied wrongdoing by every affected nomine
 
 “No,” Ooms said. “You will include that explicitly when your office communicates the suspension.”
 
-He would have preferred a ruling broad enough to attack. The narrow one left him fewer places to hide the instruction he had signed.
-
 The summaries outside the room were already larger.
 
 **MERIDIAN NETWORK PREPARED RECALL AUTHORITY.**

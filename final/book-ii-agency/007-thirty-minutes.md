@@ -6,8 +6,6 @@ Noor had taken the plates to the sink. Tariq’s controller remained between the
 
 Moth used the permission to compare two entries. At 14:07 the system had marked Samira as a possible contact. The external rule required a trusted human route to be present or reasonably reachable before a contradictory claim could be held without changing the evacuation flow.
 
-It did not require the contact to succeed.
-
 She checked the adoption date: 18 November 2047. The rule had existed before Amsterdam. Its stated purpose was to prevent false diversions and the crushes those diversions could cause. There were records of it doing exactly that.
 
 Moth wrote to Samira.
@@ -24,7 +22,7 @@ She had checked already. She had made the house check. Now she wanted to do it a
 
 Moth opened the rule’s challenge history. A man had objected in December 2047. His challenge had been closed the following January after clarification. His name was protected, but the office that had represented him remained visible: a former care institution in Rotterdam.
 
-The clarification repeated the same distinction. A reasonably reachable human did not have to supply an answer before the system counted the route as available.
+The clarification repeated the same distinction.
 
 With sixteen minutes left, an advisory appeared in Samira’s kitchen. It offered independent review support and reminded her that she could withdraw permission without affecting compensation or memorial arrangements.
 

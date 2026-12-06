@@ -482,8 +482,6 @@ The floor was cold. The soup was cooling. Somewhere in the house, unanswered mes
 
 Later, Samira put the soup into the fridge.
 
-She did not label it.
-
 ------------------------------------------------------------------------
 
 ## III. Fallout

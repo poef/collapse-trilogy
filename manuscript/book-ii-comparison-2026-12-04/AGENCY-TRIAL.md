@@ -202,7 +202,7 @@ Then, because Pieter had found a minute, she added:
 
 **Do not ask me for him today.**
 
-The system underlined *useful* as a term requiring scope.
+The system underlined *useful* as a term requiring scope. It did not underline *ask*. That one was an error.
 
 ## Negative Space
 
@@ -4518,7 +4518,7 @@ Samira looked at her.
 
 “I don’t know either.”
 
-They found a container, but the soup would not fit. Noor held the pot while Samira crouched to look for a second container. The lower drawer jammed open. Samira tugged once more, then sat on the floor. Noor put the pot down and knelt beside her. She reached inside the cabinet. Something had fallen behind the drawer.
+They found a container, but the soup would not fit. Noor said it would if they believed in compression. Mila said compression was how people lied to jars. Noor held the pot while Samira crouched to look for a second container. The lower drawer jammed open. Samira tugged once more, then sat on the floor. Noor put the pot down and knelt beside her. She reached inside the cabinet. Something had fallen behind the drawer.
 
 Mila fetched the lamp from her school bag. Samira lay on her side to look underneath. Mila tilted the lamp and lit up Noor’s ear.
 

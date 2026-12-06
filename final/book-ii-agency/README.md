@@ -1,19 +1,24 @@
 # Book II — Agency
 
-The 4 December 2026 edition adopts the October continuity and aftermath revision and the final Coda.
+**Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-40 narrative chapters, plus front matter and movement material.
-Edit the numbered Markdown files here. Numeric prefixes preserve EPUB
-reading order; they are file-order numbers, not new chapter numbering.
+Author-selected latest edition, integrated 5 December 2026. 40 narrative chapters.
 
-`manifest.json` records the ordered files and their original EPUB entries.
-It is the assembly order for a later build; exclude this README from the book.
-If adding, removing or moving files, update the manifest and this index.
+The current edition includes the completed chapter pass, shorter Afterward, restored Sofia exchange, printer correction and all agreed investigation clarifications.
 
-The [production build](../build-sequels.py) uses these sources in manifest
-order, with a single title page, the original recap, separate movement and
-chapter openings, and the shared Author-Director Afterword. The manifest’s
-source EPUB is the archived edition from which the Markdown was extracted.
+Read the [official EPUB](../EMERGENCE-BOOK-II.epub) or
+[complete Markdown](EMERGENCE-BOOK-II.md). Edit the numbered sources below;
+numeric prefixes preserve source identity, not chapter numbering. `manifest.json`
+gives the current reading order. Its source-EPUB fields retain original extraction
+provenance; `current_edition` records this integration.
+
+Rebuild with `python3 final/build-sequels.py` from the repository root.
+The build produces Markdown and validated EPUBs with the approved cover, shared
+reading stylesheet, opening recap, movement/section layouts and common Afterword.
+There is no inline chapter list. Reader-menu navigation remains available.
+
+See [verification and provenance](../EDITORIAL-INTEGRATION-2026-12-05.md) and
+[the preceding editions](../archive/before-editorial-integration-2026-12-05/README.md).
 
 ## Reading order
 

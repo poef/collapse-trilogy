@@ -1,0 +1,71 @@
+{
+  "I": {
+    "title": "Collapse",
+    "chapters": 44,
+    "epub": "final/EMERGENCE-BOOK-I.epub",
+    "epub_sha256": "5530ae5dddc2bffcc40945ed6433ab5c76476c5bf36851fd2f042673058bacc7",
+    "markdown": "final/book-i-collapse-memoir/EMERGENCE-BOOK-I.md",
+    "markdown_sha256": "dbb0b6c680c2519f6469609b47f16d7822936a7c90578cd5ac55f8f38804ba7a",
+    "previous_markdown_sha256": "a8ed2c3bf179e688485cc19cdaace7b81105e29112bdfb59cc6505000e775b2d",
+    "license": "CC BY 4.0",
+    "scope": "Text and cover artwork",
+    "rights_metadata": "© 2026 Auke van Slooten The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+    "semantic_elements_checked": 4072,
+    "cover_sha256": "4598f781af1587282d3d7b3c20de1022b5814093228b49dfd01a3feda5531523",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Removing the single licence page recovers the preceding Markdown byte for byte",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "One licence page after title, with working target URL; matching dc:rights metadata"
+    ]
+  },
+  "II": {
+    "title": "Agency",
+    "chapters": 40,
+    "epub": "final/EMERGENCE-BOOK-II.epub",
+    "epub_sha256": "16b2d7c770bf08c80adc9ecbf033bd3f126e8ed469ec108627b921c7dde1dc5d",
+    "markdown": "final/book-ii-agency/EMERGENCE-BOOK-II.md",
+    "markdown_sha256": "f8402e44b3f5c21c1f22134455a9c4c817ffb8bf0115b5f46d57858da9b2a79f",
+    "previous_markdown_sha256": "1bd806a79993955e542e5597ba0e1c92957c364598c4924170f972a8aa63f98c",
+    "license": "CC BY 4.0",
+    "scope": "Text and cover artwork",
+    "rights_metadata": "© 2026 Auke van Slooten The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+    "semantic_elements_checked": 4697,
+    "cover_sha256": "ec66f42595c0358046b86babf79e501993c7721323a80d12279be743218a8aeb",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Removing the single licence page recovers the preceding Markdown byte for byte",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "One licence page after title, with working target URL; matching dc:rights metadata"
+    ]
+  },
+  "III": {
+    "title": "Chrysalis",
+    "chapters": 16,
+    "epub": "final/EMERGENCE-BOOK-III.epub",
+    "epub_sha256": "a04ca9b468beddc1e4bef7f998adc8ced37199a734e5a71fa6ae383a97bda14d",
+    "markdown": "final/book-iii-chrysalis/EMERGENCE-BOOK-III.md",
+    "markdown_sha256": "3b8c4a92568555eb1cce645f758c3fa1ee45c73a1fd63f200520769b3721cfb7",
+    "previous_markdown_sha256": "95d665494dac2c8bbe918d8b3af45931b0f3931b4df1915e3048e715787ca357",
+    "license": "CC BY 4.0",
+    "scope": "Text and cover artwork",
+    "rights_metadata": "© 2026 Auke van Slooten The text and cover artwork of this book are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/",
+    "semantic_elements_checked": 4758,
+    "cover_sha256": "2d663ac017e4c90befa18056160eca346fa39bb007e95341f07df4dfdf1ff250",
+    "stylesheet_sha256": "44f6beff687e18bf6c405692c629b869a2bf047e0f3cb1597b548d0c0cfd9cd1",
+    "checks": [
+      "EPUBCheck: no errors or warnings",
+      "Removing the single licence page recovers the preceding Markdown byte for byte",
+      "Complete EPUB spine text and paragraph/emphasis/heading sequence match Markdown",
+      "Approved cover unchanged; shared reading stylesheet identical",
+      "No inline chapter list; reader navigation retained; common Afterword present",
+      "One licence page after title, with working target URL; matching dc:rights metadata"
+    ]
+  }
+}

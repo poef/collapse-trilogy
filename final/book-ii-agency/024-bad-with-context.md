@@ -14,7 +14,7 @@ Moth arrived first and bought nothing.
 
 She put down her canvas bag: a scarf, two mandarins from the office bowl and her gloves. She had brought no file and left her contact display closed.
 
-Anouk had worked with Pieter on the evening programme. She knew how quickly a question could become his project. Moth had the current route into his investigation. That was exactly why Anouk had not asked for him.
+Anouk had worked with Pieter on the evening programme. She knew how quickly a question could become his project.
 
 “Pieter?” Moth asked.
 

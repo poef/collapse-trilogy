@@ -12,7 +12,9 @@ Her sister sent the name of a café.
 
 Moth put her coat over the back of the chair.
 
-The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release. The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. Nobody had made the dead company legally alive.
+The Amsterdam approval was in her other window. The transport review had released the technical approval chain that morning, with the preservation time Pieter Vos had supplied beside his copy. Moth requested that version before breakfast. The family’s personal incident record remained outside the public release.
+
+The emergency package and its approval had been installed nine months before the flooding. The crisis had met the conditions for using it. The approval treated a report from a company dissolved in 2011 as independent assurance. The transport service’s signature was valid. That established who had approved the package. It did not establish that the cited report covered what the package did. Nobody had made the dead company legally alive.
 
 She followed the report forward.
 
@@ -20,15 +22,11 @@ Veld & Co. Strategic Foresight had incorporated its classifications into later 
 
 Moth put the two registry entries beside the reports. Both dissolutions were correctly recorded. The companies had ended; their judgments were still travelling.
 
-Veld was the later link in the same history Pieter had found.
-
 There was plenty of ordinary history around it. A municipal pilot had saved money. Two hospital systems still used a classification that would otherwise have been retired. An editor had removed the word *historical* from a field because it produced warnings every time the material was consulted. A later service had learned to treat a match with those classifications as sufficient evidence that a new method had already been reviewed.
 
 The service had not checked whether the old review covered the new use.
 
 Moth opened the classification beside the Amsterdam approval. One described the strength of contradictory signals. The other permitted a decision to settle sooner when signals contradicted one another.
-
-It was possible to agree with both and still object to the space between them.
 
 She requested the human decisions by which the classification had remained available. Fourteen came back. Most were signed by people doing recognizable jobs under constraints she could imagine. A hospital reviewer had included three pages about the cost of changing a working alert system. Moth read all three. A child had survived because the old warning had remained compatible with an ambulance service across the border. She went back and corrected the impatience in her own first note.
 
@@ -36,9 +34,9 @@ Then she found Marc Dufour.
 
 Former employee, Veld & Co. An advisory appointment elsewhere after its dissolution. He had recommended retaining the classifications under restricted use, and had subsequently confirmed that recommendation when the library was transferred again.
 
-His recorded qualification was specific. Retention did not constitute a fresh review of later applications.
+His recommendation carried a restriction. Retention did not constitute a fresh review of later applications.
 
-That qualification had not travelled to the approval Pieter had copied.
+That restriction had not travelled to the approval Pieter had copied.
 
 Moth requested the contact associated with Dufour’s last confirmation. A working address appeared. She checked that it belonged to a person and sent the two passages, without any family material.
 
@@ -76,11 +74,11 @@ Consistent was easier to answer than independently reviewed. The system was asse
 
 She opened the request’s scope. It also covered the handling of a message at 14:07, before the later closure decision. Samira Ochoa appeared as a living participant in that earlier event. Moth did not open the personal record.
 
-At the bottom of the request sat a proposed disposition: replace the ambiguous attribution with a current statement of methodological continuity. Once that was done, questions about the approval would be directed to the current library. Questions about the original work would remain with the historical archive.
+The proposed correction would replace the disputed attribution with a statement that the Amsterdam method continued earlier practice. Questions about the approval would then go to the current library. Questions about the original work would remain with the historical archive.
 
 Neither would have to answer for the passage between them.
 
-Moth placed a challenge against the proposed replacement. She attached the preserved approval and Dufour’s qualification. The family material was unnecessary; she left it outside.
+Moth placed a challenge against the proposed replacement. She attached the preserved approval and Dufour’s restriction. The family material was unnecessary; she left it outside.
 
 The service asked what remedy she wanted.
 

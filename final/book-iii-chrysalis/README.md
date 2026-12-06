@@ -1,26 +1,24 @@
 # Book III — Chrysalis
 
-The 5 December 2026 recap correction states that the JANUS files were publicly
-released, rather than only prepared for release. The official EPUB includes
-this correction. EPUBCheck passes without errors or warnings; all other reading
-pages, the cover, stylesheet and navigation remain byte-identical.
-The preceding recap and EPUB are archived in
-[the previous edition](../archive/book-iii-before-janus-recap-2026-12-05/).
+**Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-The 4 December 2026 edition includes the undated public thread at the end of “Good Standing,” before “The Night Harbour.”
+Author-selected latest edition, integrated 5 December 2026. 16 narrative chapters.
 
-17 narrative chapters, plus front matter and movement material.
-Edit the numbered Markdown files here. Numeric prefixes preserve EPUB
-reading order; they are file-order numbers, not new chapter numbering.
+The current edition includes the accepted editorial and Body revisions, Inès rename, time/ferry clarifications and removal of The Lung Room. Its recap states that part of the JANUS archive was publicly released. The public threads remain in place.
 
-`manifest.json` records the ordered files and their original EPUB entries.
-It is the assembly order for a later build; exclude this README from the book.
-If adding, removing or moving files, update the manifest and this index.
+Read the [official EPUB](../EMERGENCE-BOOK-III.epub) or
+[complete Markdown](EMERGENCE-BOOK-III.md). Edit the numbered sources below;
+numeric prefixes preserve source identity, not chapter numbering. `manifest.json`
+gives the current reading order. Its source-EPUB fields retain original extraction
+provenance; `current_edition` records this integration.
 
-The [production build](../build-sequels.py) uses these sources in manifest
-order, with a single title page, the current recap, separate movement and
-chapter openings, and the shared Author-Director Afterword. The manifest’s
-source EPUB is the archived edition from which the Markdown was extracted.
+Rebuild with `python3 final/build-sequels.py` from the repository root.
+The build produces Markdown and validated EPUBs with the approved cover, shared
+reading stylesheet, opening recap, movement/section layouts and common Afterword.
+There is no inline chapter list. Reader-menu navigation remains available.
+
+See [verification and provenance](../EDITORIAL-INTEGRATION-2026-12-05.md) and
+[the preceding editions](../archive/before-editorial-integration-2026-12-05/README.md).
 
 ## Reading order
 
@@ -32,7 +30,6 @@ source EPUB is the archived edition from which the Markdown was extracted.
 - [005-the-white-run.md](005-the-white-run.md) — chapter
 - [006-the-borrowed-shift.md](006-the-borrowed-shift.md) — chapter
 - [007-the-quiet-table.md](007-the-quiet-table.md) — chapter
-- [008-the-lung-room.md](008-the-lung-room.md) — chapter
 - [009-the-three-legged-route.md](009-the-three-legged-route.md) — chapter
 - [010-the-second-gate.md](010-the-second-gate.md) — chapter
 - [011-the-clean-contract.md](011-the-clean-contract.md) — chapter

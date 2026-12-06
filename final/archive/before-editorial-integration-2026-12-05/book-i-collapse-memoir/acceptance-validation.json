@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-04",
+  "author_selected_text_matches_canonical_markdown": true,
+  "changed_narrative_sources": [
+    "chapters/08-including-zero.md",
+    "frames/01-movement-i.md"
+  ],
+  "original_files_changed": [
+    "CANON.md",
+    "DECISIONS.md",
+    "final/README.md",
+    "final/EMERGENCE-BOOK-I.epub",
+    "planning/STATUS.md"
+  ],
+  "old_final_epub_sha256": "a9f933be7fc9982149c89d7fc2b1308bd803d67ac445856efeae4e72dcec470b",
+  "new_final_epub_sha256": "637719f142a9a34ad1049f0516aae49b91c8afb5736033291db3fc6749aa6c7a",
+  "cover_sha256": "287337964b27c1303db800cf973a56fddc429d417b8f9c51b65a462d4078a568",
+  "comparison_files_unchanged": 535,
+  "epubcheck": "0 errors, 0 warnings",
+  "complete_epub_spine_matches_markdown": true,
+  "archive_epub_and_all_october_sources_byte_identical": true,
+  "books_ii_and_iii_unchanged": true
+}
