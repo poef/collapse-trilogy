@@ -554,15 +554,7 @@ Nikhil looked at the final map.
 
 “Parts of it,” Aditi said.
 
-The system requested a closing category.
-
-Nikhil entered:
-
-FESTIVAL HEAT VARIANCE.
-
-The system accepted it.
-
-Jaya lifted her head when the approval tone sounded.
+Jaya drew her screen closer.
 
 “Don’t,” Aditi said.
 

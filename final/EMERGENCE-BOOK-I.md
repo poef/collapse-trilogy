@@ -1532,11 +1532,7 @@ The path we had moved was still straight.
 
 She found the current file on a disk someone had left beside the telephone. While she checked it, I changed the printing script so another failure would not fill the machine.
 
-“Can it say what it's doing?” she asked.
-
-“It does.”
-
-“Where?”
+“Where can he see what it’s doing?” Renske asked.
 
 I pointed at the small window behind two others.
 
@@ -7656,19 +7652,17 @@ The world was kind to him in ways no person could have sustained.
 
 “The ability to become something the system does not already understand.”
 
-“That sounds good.”
+“I wrote something the other day,” Samira said.
 
-“You disagree?”
+As she took out the notebook, Pieter moved his plate to give her room. She opened it on her knee.
 
-“No. I am waiting for the part where you decide which sacrifice protects it.”
+“‘I hated the sea.’”
 
-He smiled. “You have known me too long.”
+“Did you?”
 
-“Recall agrees.”
+“I don’t know. I liked writing it.”
 
-> Humour. No factual query.
-
-She dismissed the annotation.
+She looked at the line about Noor. She would have liked to tell him about the scarf if there had been a way to begin with how much it tickled. She closed the book.
 
 Across the room, a child changed her mind about dessert. The restaurant adapted before she spoke. The first plate turned away on the service track. A different one arrived.
 
@@ -8263,21 +8257,11 @@ The transport service’s signature was valid. Malik had not written or personal
 
 I followed its approval to the assurance counted as an independent review. It was attributed to a forecasting consultancy dissolved in 2011.
 
-I opened the registry beside it.
+I opened the registry beside the approval and checked the two identifiers. They matched. The registry gave the date of dissolution and listed no successor.
 
-“Is it the wrong company?” Noor asked.
+The approval was nine months old. It counted the consultancy’s assurance as current. No new review was attached.
 
-The identifiers matched. The registry recorded the dissolution correctly.
-
-“A successor?”
-
-“None listed here.”
-
-“Then who reviewed it?”
-
-The approval dated from the installation nine months earlier. It counted the old assurance as current; no new review was attached.
-
-“Can we tell how it got there?”
+“Can we tell how it got there?” Noor asked.
 
 “Not from this.”
 

@@ -1,5 +1,33 @@
 # Decisions
 
+### 2026-12-08 — Adopt the Arnhem cut in The Interview
+
+**Author decision, integrated.** The [accepted trial](manuscript/book-ii-interview-trial-2026-12-08/039-the-interview.md) supersedes three paragraphs of the previously retained broadcast. After Elias refers the disputed communications to the investigators, Vermeer names Mira van Oost and asks what justified putting her at risk. The [preceding edition](final/archive/before-book-ii-interview-2026-12-08/README.md) preserves Elias’s second concession.
+
+### 2026-12-08 — Adopt the two Mind opening chapters
+
+**Author decision, integrated.** Both chapters of the [Mind opening trial](manuscript/book-iii-mind-opening-trial-2026-12-08/) supersede their previous readings. In *Ninety Days Old*, Jaya draws her screen closer after Aditi answers her question about legality. In *Good Standing*, Ben seals the drawer directly after Rania defines the metric. Her interview ends on “That was already the world.” The [preceding edition](final/archive/before-book-iii-mind-opening-2026-12-08/README.md) preserves the closing category, the “Firstness” passage and the rest of the interview.
+
+### 2026-12-08 — Cut two narrative aphorisms and Ayo’s final inventory exchange
+
+**Author decision, integrated.** In *The White Run*, “No one corrected her” leads straight to Mahad asking for full speed. In *The Three-Legged Route*, Tigor’s chapter ends on “Outside, the street looked almost ordinary.” These cuts refine the December retention judgments for the two chapters. In *The Clean Contract*, the author chooses the earlier proposal to remove the request for a host and Ayo’s “Hosted elsewhere” exchange, superseding the later suggestion to defer this cut. Preye records the deployment. Ayo sees the empty slot and the people around it. The music and the pump close the chapter. The [preceding edition](final/archive/before-book-iii-body-cuts-2026-12-08/README.md) preserves all three passages.
+
+### 2026-12-07 — Adopt Efe’s viewpoint in The Exercise Layer
+
+**Author decision, integrated.** Adopt Commander Efe Okonkwo’s chapter with the agreed Rua Dois wording. The shift in viewpoint supersedes the Lia-centred ending retained on 5 December. The ferry still makes a later crossing. Efe sees Lia and Moura at the rail and continues down to the landing, beyond earshot of their conversation. The [accepted trial](manuscript/book-iii-exercise-layer-efe-trial-2026-12-07/012-the-exercise-layer.md) and [preceding Lia edition](final/archive/before-book-iii-efe-2026-12-07/README.md) preserve both versions.
+
+### 2026-12-07 — Adopt Daniel’s viewpoint in The Second Gate
+
+**Author decision, integrated.** Daniel carries the depot pin to the gate and speaks with Berto about Saturday. Mireille tells him about the armed checkpoint when she closes the human approval field. Jonas’s two-sack message is explicitly his note beneath the photograph. This supersedes the earlier choice of Mireille as viewpoint character. The September decision about the freight question, the field walk and the unresolved renewal authority still holds. The [accepted trial](manuscript/book-iii-second-gate-daniel-trial-2026-12-07/010-the-second-gate-v2.md) and [preceding Mireille edition](final/archive/before-book-iii-daniel-2026-12-07/README.md) preserve both readings.
+
+### 2026-12-07 — Book I dialogue trial selections
+
+**Author decision, integrated.** Adopt the reviewer’s printer and registry hybrids in *Call when nothing happens* and *The record*, and the trial dinner in *The right to opacity* verbatim. Keep the 6 December concert exchange, including “How much is sometimes?” The first hybrid restores Renske’s insistence on trying the printer herself. The second gives Noor the question about the origin of the approval. The [trial comparison](manuscript/book-i-voice-trial-2026-12-07/COMPARE.md) and [preceding edition](final/archive/before-book-i-voice-2026-12-07/README.md) preserve the alternatives.
+
+### 2026-12-06 — Ruben answers Anouk about Marc
+
+**AUTHOR DECISION.** In Book II’s *Bad With Context*, this exchange supersedes the corresponding lines of the accepted voice trial v2. Ruben answers “You still like him?” with “Yes.” Anouk asks “Even now?” His irritation comes on her second question, with “I heard you. I’ve known him a long time.”
+
 ### 2026-12-06 — Accept Book I Movement III pressure edits and May 2043 concert chapter, update EPUB
 
 **AUTHOR ACCEPTANCE / INTEGRATED / EXPLICIT SUPERSESSION.** To address low cumulative narrative pressure across Movement III’s business years and the lack of visible everyday positive progress before Centraal, the author approves three surgical Movement III additions (`frames/03-movement-iii.md` +66w retrospective turn; `chapters/22-the-shape-changed-2004-2011.md` +205w Lotte settlement clash; `chapters/24-mostly-money-at-the-moment-2015.md` +69w post-2012 grounding) and supplies a revised outdoor concert chapter (`chapters/44b-they-ve-brought-the-room-too-amsterdam-may-2043.md`, +2,659w, with the opening Recall tutorial trimmed to a brief private cue) placed chronologically between `The city remembers` (Feb 2043) and `The right to opacity` (2047).

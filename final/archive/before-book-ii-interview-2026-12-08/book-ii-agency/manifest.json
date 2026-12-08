@@ -1,0 +1,609 @@
+{
+  "book": "II",
+  "title": "Agency",
+  "series": "Emergence",
+  "source_epub": "../archive/before-series-cover-and-layout-2026-12-04/EMERGENCE-BOOK-II.epub",
+  "source_sha256": "2aa49169b76a0ac6bc2e181d165eadfb02a84567ec0d64c87d47633e3fe76e28",
+  "extracted": "2026-12-04",
+  "markdown_format": "markdown-smart",
+  "documents": [
+    {
+      "file": "000-title.md",
+      "kind": "front matter",
+      "title": "Title",
+      "headings": [
+        "Agency",
+        "Book II of the Emergence Trilogy"
+      ],
+      "source": "EPUB/text/ch001.xhtml",
+      "spine_position": 2,
+      "linear": "yes",
+      "source_sha256": "8e72a9875d71942f016776d9dcc4bd3882badd89b5c83853e42d654cb81112aa",
+      "current_markdown_sha256": "8bde2f67bddbeba66e238ec4bad88a6c536087eda712140ae453c5acdc156483"
+    },
+    {
+      "file": "001-before-agency.md",
+      "kind": "recap",
+      "title": "Before Agency",
+      "headings": [
+        "Before Agency"
+      ],
+      "source": "EPUB/text/before-agency.xhtml",
+      "spine_position": 3,
+      "linear": "yes",
+      "source_sha256": "c75c811b34760caf12756e8ace4f0ef2802add408aa43995c3556f5ef4681949",
+      "current_markdown_sha256": "b45579295ceffafca637bfd2923cc3d38ecb8cf3ad48dc79d58f8234de693702"
+    },
+    {
+      "file": "002-aftercare.md",
+      "kind": "chapter",
+      "title": "Aftercare",
+      "headings": [
+        "I. Aftercare",
+        "Aftercare"
+      ],
+      "source": "EPUB/text/ch002.xhtml",
+      "spine_position": 4,
+      "linear": "yes",
+      "source_sha256": "5c36f71d5ead2ac9238fc20c5ca5bf8fd3d5a8f5d80d7e684379d8d12d172813",
+      "current_markdown_sha256": "3383a37a8a3a8b8a4e978682067ec36a673fe7dd5ba98e22d65294e690e4766e"
+    },
+    {
+      "file": "003-negative-space.md",
+      "kind": "chapter",
+      "title": "Negative Space",
+      "headings": [
+        "Negative Space"
+      ],
+      "source": "EPUB/text/ch003.xhtml",
+      "spine_position": 5,
+      "linear": "yes",
+      "source_sha256": "a61acdd7129d1cb8444c3d9d9bbc990224de9c2ea4d5eea3f9ee086d77a2185c",
+      "current_markdown_sha256": "10b17f90b66006d1212b77a0e3ac0ba156f6c509e8c6a70f31d4660c0cb1ea21"
+    },
+    {
+      "file": "004-the-wrong-engine.md",
+      "kind": "chapter",
+      "title": "The Wrong Engine",
+      "headings": [
+        "The Wrong Engine"
+      ],
+      "source": "EPUB/text/ch004.xhtml",
+      "spine_position": 6,
+      "linear": "yes",
+      "source_sha256": "b48f73f93b77044ac49fbe548b6168e2bf71572c9671532ff4f0051657314673",
+      "current_markdown_sha256": "cedba904233161df4ba726439b187dc70af02b78f92905620cb0b7f629a55ece"
+    },
+    {
+      "file": "005-correct.md",
+      "kind": "chapter",
+      "title": "Correct",
+      "headings": [
+        "Correct"
+      ],
+      "source": "EPUB/text/ch005.xhtml",
+      "spine_position": 7,
+      "linear": "yes",
+      "source_sha256": "972d2cbfa50e315a00c2f4e413eb5041ea250b1b0dc888a878be8534596e8578",
+      "current_markdown_sha256": "42bb864df04ad7b4e87978b66ed3231799730f2e2ad121c1e075635018e8a0c1"
+    },
+    {
+      "file": "006-what-the-source-supports.md",
+      "kind": "chapter",
+      "title": "What the Source Supports",
+      "headings": [
+        "What the Source Supports"
+      ],
+      "source": "EPUB/text/ch006.xhtml",
+      "spine_position": 8,
+      "linear": "yes",
+      "source_sha256": "411da9457bb65b384a6ba8c697c505b7e02f5328830a07099849489ec37dfca2",
+      "current_markdown_sha256": "fdcaf714a8870dee83d65ea9234a31c74df71e1b097456fb6c41fd49caa71dff"
+    },
+    {
+      "file": "007-thirty-minutes.md",
+      "kind": "chapter",
+      "title": "Thirty Minutes",
+      "headings": [
+        "Thirty Minutes"
+      ],
+      "source": "EPUB/text/ch007.xhtml",
+      "spine_position": 9,
+      "linear": "yes",
+      "source_sha256": "6889b930415aa1bf4bfdeeffecd9939f34d4015c5415055229df40a1cc2ee42d",
+      "current_markdown_sha256": "9fc27fb70f8cbe18cf80b1fdf0a9f2f9ef63c0def87f25bc48fce30976c30817"
+    },
+    {
+      "file": "008-under-review.md",
+      "kind": "chapter",
+      "title": "Under Review",
+      "headings": [
+        "Under Review"
+      ],
+      "source": "EPUB/text/ch008.xhtml",
+      "spine_position": 10,
+      "linear": "yes",
+      "source_sha256": "728480799c5d38046f9ff09b5c82d6b28c470b78860fc5361c974496f8b54036",
+      "current_markdown_sha256": "bce243c4864e67e54bda1beb471a0b1a6a06119adb623614d9d5ad2ca514bf05"
+    },
+    {
+      "file": "009-the-correction.md",
+      "kind": "chapter",
+      "title": "The Correction",
+      "headings": [
+        "The Correction",
+        "II. Standing"
+      ],
+      "source": "EPUB/text/ch009.xhtml",
+      "spine_position": 11,
+      "linear": "yes",
+      "source_sha256": "c108e392a00ebdbc3d6b8313307e754a7f5ff9e1c483acf63df0ba19a4f6e27e",
+      "current_markdown_sha256": "1485dd5c60f87cb72434bc8039bc02f119cca4f49745f1a7dd862c7c9298c809"
+    },
+    {
+      "file": "010-what-she-meant.md",
+      "kind": "chapter",
+      "title": "What She Meant",
+      "headings": [
+        "What She Meant"
+      ],
+      "source": "EPUB/text/ch010.xhtml",
+      "spine_position": 12,
+      "linear": "yes",
+      "source_sha256": "510dbc550407d8682205d8037d72f6fe8e563146a81b4968abea26f1c1b06f8a",
+      "current_markdown_sha256": "58c39658564c7bb1773fd64e8e4340ee8bde1be16f969cc24e480d18f78c4845"
+    },
+    {
+      "file": "011-before-the-package.md",
+      "kind": "chapter",
+      "title": "Before the Package",
+      "headings": [
+        "Before the Package"
+      ],
+      "source": "EPUB/text/ch011.xhtml",
+      "spine_position": 13,
+      "linear": "yes",
+      "source_sha256": "affb44bc73bf4710dee67a481db49d85f2f4c63bcd37031379c5cf2907a637b4",
+      "current_markdown_sha256": "b1fca9986b5ce379587ae5c1ecf0bb9c8dac64fcccd13396caf8f4cad72c76eb"
+    },
+    {
+      "file": "012-the-protected-man.md",
+      "kind": "chapter",
+      "title": "The Protected Man",
+      "headings": [
+        "The Protected Man"
+      ],
+      "source": "EPUB/text/ch012.xhtml",
+      "spine_position": 14,
+      "linear": "yes",
+      "source_sha256": "c8a7175c7e8418828a7d9d63b3d6c65bc9b0def36f143fb590db7dfad60a0e60",
+      "current_markdown_sha256": "63c9034962ef0f69525fc0d96383f4dd17c99e9fd137ed65f35abaa0d19c29af"
+    },
+    {
+      "file": "013-ask-badly.md",
+      "kind": "chapter",
+      "title": "Ask Badly",
+      "headings": [
+        "Ask Badly"
+      ],
+      "source": "EPUB/text/ch013.xhtml",
+      "spine_position": 15,
+      "linear": "yes",
+      "source_sha256": "fdbe6d1ffed504eb6360004076f7953bb545ce956bf442d97b19d655f127e2ac",
+      "current_markdown_sha256": "612e281da1abcebfb4ed8bfdbcdc3cd954ab7a2ad2cae1569a87ec686c8d10ba"
+    },
+    {
+      "file": "014-mauds-table.md",
+      "kind": "chapter",
+      "title": "Maud’s Table",
+      "headings": [
+        "Maud’s Table"
+      ],
+      "source": "EPUB/text/ch014.xhtml",
+      "spine_position": 16,
+      "linear": "yes",
+      "source_sha256": "b9d4cb92a6e79f6a93507c418f7ddec5ff7fa2b3ae000b31e229da1f32f67c99",
+      "current_markdown_sha256": "716347801f1d67d5f43a21f694010757bde04d6633b1dccff1a60c6d80fb7851"
+    },
+    {
+      "file": "015-until-nine.md",
+      "kind": "chapter",
+      "title": "Until Nine",
+      "headings": [
+        "Until Nine"
+      ],
+      "source": "EPUB/text/ch015.xhtml",
+      "spine_position": 17,
+      "linear": "yes",
+      "source_sha256": "1f7504cb0c1c205d8215ae8777752ae37ee77f6da942c03741013007641a6a98",
+      "current_markdown_sha256": "9229e2a13da28f5fd70a253401cc67220dd9db11f8c3bb22ddc0877dabbe6cab"
+    },
+    {
+      "file": "016-name-one.md",
+      "kind": "chapter",
+      "title": "Name One",
+      "headings": [
+        "Name One"
+      ],
+      "source": "EPUB/text/ch016.xhtml",
+      "spine_position": 18,
+      "linear": "yes",
+      "source_sha256": "6d949f50905b67b8a2299425922ba54fa37dc35a242685a8d298106a17f4dbf7",
+      "current_markdown_sha256": "3696172bd17dce24cea5279ad2d6463c1f02107933cce116266ade5e146b8681"
+    },
+    {
+      "file": "017-the-house-rests.md",
+      "kind": "chapter",
+      "title": "The House Rests",
+      "headings": [
+        "The House Rests",
+        "III. Fallout"
+      ],
+      "source": "EPUB/text/ch017.xhtml",
+      "spine_position": 19,
+      "linear": "yes",
+      "source_sha256": "540bf40e2fb0b4e27127d3f45b8f5f534913d43cabc275116e9d03aaf0010250",
+      "current_markdown_sha256": "032e73b534e93339cad5defc14171777cf0f47a56229a49c6d2b209921f040bb"
+    },
+    {
+      "file": "018-cleared.md",
+      "kind": "chapter",
+      "title": "Cleared",
+      "headings": [
+        "Cleared"
+      ],
+      "source": "EPUB/text/ch018.xhtml",
+      "spine_position": 20,
+      "linear": "yes",
+      "source_sha256": "e31ece5da804aa0cc3a646ace9207c2883824294a69d7d6521f8a41712043efc",
+      "current_markdown_sha256": "e6908253b4052a4d69a345c0df60a97f13df73155f31167291d3ab160ca39ebc"
+    },
+    {
+      "file": "019-the-woman-in-lille.md",
+      "kind": "chapter",
+      "title": "The Woman in Lille",
+      "headings": [
+        "The Woman in Lille"
+      ],
+      "source": "EPUB/text/ch019.xhtml",
+      "spine_position": 21,
+      "linear": "yes",
+      "source_sha256": "5916ab4eedae2a57d1b81f7fd57eb2450bde4089e964a7a1d6c27251fe6caf94",
+      "current_markdown_sha256": "12806c83d2f5143fac01fea76d3fea029c36f076041928c7e93c482bf8e25fad"
+    },
+    {
+      "file": "020-preservation.md",
+      "kind": "chapter",
+      "title": "Preservation",
+      "headings": [
+        "Preservation"
+      ],
+      "source": "EPUB/text/ch020.xhtml",
+      "spine_position": 22,
+      "linear": "yes",
+      "source_sha256": "07f4b7d447c345254b92ddf98c639aa009c23d13cc1fc247b98a51e9e76da3fe",
+      "current_markdown_sha256": "8ab62005c4f2098875ac95ae5d5a62d52955a74e670833ff5467c65da217a1c4"
+    },
+    {
+      "file": "021-the-names-came-first.md",
+      "kind": "chapter",
+      "title": "The Names Came First",
+      "headings": [
+        "The Names Came First"
+      ],
+      "source": "EPUB/text/ch021.xhtml",
+      "spine_position": 23,
+      "linear": "yes",
+      "source_sha256": "e2bbd895e52885cd4870bbf2ca64f6717a18bfa0bdb7c2db27570c2fe6fd7e33",
+      "current_markdown_sha256": "bd04046d96c8f8bb33887057f232a8d58714d071f160fad67473b45a26389704"
+    },
+    {
+      "file": "022-what-her-father-knew.md",
+      "kind": "chapter",
+      "title": "What Her Father Knew",
+      "headings": [
+        "What Her Father Knew"
+      ],
+      "source": "EPUB/text/ch022.xhtml",
+      "spine_position": 24,
+      "linear": "yes",
+      "source_sha256": "5b8e44b3c0aecbdbb5acf049564471ee23432a4f6e8dfbec300471415f444acc",
+      "current_markdown_sha256": "e2a765f0ea161291431440aa13aed951b5606a76cbcdb96b76249230638a8524"
+    },
+    {
+      "file": "023-the-correction-around-her.md",
+      "kind": "chapter",
+      "title": "The Correction Around Her",
+      "headings": [
+        "The Correction Around Her"
+      ],
+      "source": "EPUB/text/ch023.xhtml",
+      "spine_position": 25,
+      "linear": "yes",
+      "source_sha256": "5b6014ac81ccacae28b87f4e76a76e42c22b8a79e10869ad8af7255d626b6df7",
+      "current_markdown_sha256": "1ea533d6716bd4c70f4de785f60669b4dcd44f76881ae6a250ac8eac8412bf7a"
+    },
+    {
+      "file": "024-bad-with-context.md",
+      "kind": "chapter",
+      "title": "Bad With Context",
+      "headings": [
+        "Bad With Context"
+      ],
+      "source": "EPUB/text/ch024.xhtml",
+      "spine_position": 26,
+      "linear": "yes",
+      "source_sha256": "a2ebeeeb9a349e27ec309340692686596a87d892e16f6494ee8d4fee8f8e3016",
+      "current_markdown_sha256": "340e11a5cbf218be51927ca32348d11a48b230ef49b3b5c6b036847d7f62ace5"
+    },
+    {
+      "file": "025-the-public-side.md",
+      "kind": "chapter",
+      "title": "The Public Side",
+      "headings": [
+        "The Public Side"
+      ],
+      "source": "EPUB/text/ch025.xhtml",
+      "spine_position": 27,
+      "linear": "yes",
+      "source_sha256": "6dc910a913f5bfd2bc77774759b24f8c5ff06a4599f0c62e0348b31c3fc1c618",
+      "current_markdown_sha256": "a29f7ef1330ea91bd703b363e4eee80aeda92808ca0c6ba7b77e98c18791f016"
+    },
+    {
+      "file": "026-no-blessing.md",
+      "kind": "chapter",
+      "title": "No Blessing",
+      "headings": [
+        "No Blessing"
+      ],
+      "source": "EPUB/text/ch026.xhtml",
+      "spine_position": 28,
+      "linear": "yes",
+      "source_sha256": "0909ce55834e5b0dca2c9c792bbee51b76440d6d3ac57b278e3b05e8b6fb0f89",
+      "current_markdown_sha256": "3a225a1b2e323c7d341423b594f343c0914a7f37556ae87d57a9d908d73cdc60"
+    },
+    {
+      "file": "027-the-name-it-had-then.md",
+      "kind": "chapter",
+      "title": "The Name It Had Then",
+      "headings": [
+        "The Name It Had Then"
+      ],
+      "source": "EPUB/text/ch027.xhtml",
+      "spine_position": 29,
+      "linear": "yes",
+      "source_sha256": "4b8eb134e1d4bb4d9487073c3369d13e67300bcd30aaae050ef2c9f5740fc6f2",
+      "current_markdown_sha256": "33592d8bca749c703c9c16707177640cd24c79fd071d673ede25ae7a0df9b9d4"
+    },
+    {
+      "file": "028-dead-rooms.md",
+      "kind": "chapter",
+      "title": "Dead Rooms",
+      "headings": [
+        "Dead Rooms"
+      ],
+      "source": "EPUB/text/ch028.xhtml",
+      "spine_position": 30,
+      "linear": "yes",
+      "source_sha256": "a7307783f69742a8a302d4968618e9cdab29c2f74150667b174a930321c747ed",
+      "current_markdown_sha256": "c9bafb64efc2c8afde296b3bef44fa346d15e494b656e38cd26aecf330b260ed"
+    },
+    {
+      "file": "029-not-care.md",
+      "kind": "chapter",
+      "title": "Not Care",
+      "headings": [
+        "Not Care"
+      ],
+      "source": "EPUB/text/ch029.xhtml",
+      "spine_position": 31,
+      "linear": "yes",
+      "source_sha256": "6384fb5f73cd36dd9a50ac1164eeed7cc1491a33204a8fe29024363ad17ae8ea",
+      "current_markdown_sha256": "baa755bf1fdc1977be90c4107364553759f1f1f24ea8249ef93f2be0a70a7036"
+    },
+    {
+      "file": "030-no-longer-small.md",
+      "kind": "chapter",
+      "title": "No Longer Small",
+      "headings": [
+        "No Longer Small"
+      ],
+      "source": "EPUB/text/ch030.xhtml",
+      "spine_position": 32,
+      "linear": "yes",
+      "source_sha256": "66dfcf8f385940c9edabe02f8e225108379f5197add43d10180d53686645b253",
+      "current_markdown_sha256": "471eb3786eca1cbda326e59d21113ecf186d7c795a27311cb7fd57641bcd1ebd"
+    },
+    {
+      "file": "031-what-she-signed.md",
+      "kind": "chapter",
+      "title": "What She Signed",
+      "headings": [
+        "What She Signed"
+      ],
+      "source": "EPUB/text/ch031.xhtml",
+      "spine_position": 33,
+      "linear": "yes",
+      "source_sha256": "2b6909ebed53ed1354f3edc409ae54bb613706563d915ab0366d38c59801080e",
+      "current_markdown_sha256": "68bbb98110e953ce7f3a89b22390cdb00b49221891f4f9179a5ac8ef373e4184"
+    },
+    {
+      "file": "032-the-part-that-helped.md",
+      "kind": "chapter",
+      "title": "The Part That Helped",
+      "headings": [
+        "The Part That Helped"
+      ],
+      "source": "EPUB/text/ch032.xhtml",
+      "spine_position": 34,
+      "linear": "yes",
+      "source_sha256": "610b09245e1ab1f2a12f0fd803f6cd43e5ccc33ad0b4429478646ee735859af2",
+      "current_markdown_sha256": "c4e9aff25f5b0ad5443027897a483ce5dccf1413a88256956023dd61243b00f4"
+    },
+    {
+      "file": "033-not-one-statement.md",
+      "kind": "chapter",
+      "title": "Not One Statement",
+      "headings": [
+        "Not One Statement",
+        "IV. Disclosure"
+      ],
+      "source": "EPUB/text/ch033.xhtml",
+      "spine_position": 35,
+      "linear": "yes",
+      "source_sha256": "243e85402896989cf232181fdb033c7927c18b325ec9185eca6395ae0c760982",
+      "current_markdown_sha256": "34c7d3c840f7eeafef8e85e30a6a7c0cb45be9af2b514d919ee82a757898c46f"
+    },
+    {
+      "file": "034-already-disclosed.md",
+      "kind": "chapter",
+      "title": "Already Disclosed",
+      "headings": [
+        "Already Disclosed"
+      ],
+      "source": "EPUB/text/ch034.xhtml",
+      "spine_position": 36,
+      "linear": "yes",
+      "source_sha256": "ed46e86846d072140c75151d31086f237eff3da0886e7be1ea97514af970f6a1",
+      "current_markdown_sha256": "dacf8b915d3eb2fea33c1969429c40b6bbca0b25e4764d5ff69ac1ee25592061"
+    },
+    {
+      "file": "035-what-they-gave-us.md",
+      "kind": "chapter",
+      "title": "What They Gave Us",
+      "headings": [
+        "What They Gave Us"
+      ],
+      "source": "EPUB/text/ch035.xhtml",
+      "spine_position": 37,
+      "linear": "yes",
+      "source_sha256": "f7f4ee96d7de2c12fdc900e17d723c54a23efbac105cbc34a753ce84fbca13ab",
+      "current_markdown_sha256": "a196246a470336b9fb9d16b1c4fee4c582d256267d8120845c4c91ae4225f8b3"
+    },
+    {
+      "file": "036-the-floor-opens.md",
+      "kind": "chapter",
+      "title": "The Floor Opens",
+      "headings": [
+        "The Floor Opens"
+      ],
+      "source": "EPUB/text/ch036.xhtml",
+      "spine_position": 38,
+      "linear": "yes",
+      "source_sha256": "b60e50f159ef30278bb69c5727bfbe38b0cccdb9b1e3ce111713a8beab653568",
+      "current_markdown_sha256": "f5dc3a1f846cb9408f79a2a41d725f9a300f8b6f93768c428a88f0c5eded1044"
+    },
+    {
+      "file": "037-what-we-saw.md",
+      "kind": "chapter",
+      "title": "What We Saw",
+      "headings": [
+        "What We Saw"
+      ],
+      "source": "EPUB/text/ch037.xhtml",
+      "spine_position": 39,
+      "linear": "yes",
+      "source_sha256": "d7c3a3d87e60614e81006ee0fd58cbbbd50aaaa6298962c8eeac87e75896413e",
+      "current_markdown_sha256": "8d0a7ee5d91ad529789a110fa92c430800552ccc6a0a2db25a26c496a03e5352"
+    },
+    {
+      "file": "038-v-afterward.md",
+      "kind": "movement",
+      "title": "V. Afterward",
+      "headings": [
+        "V. Afterward"
+      ],
+      "source": "EPUB/text/aftermath.xhtml",
+      "spine_position": 40,
+      "linear": "yes",
+      "source_sha256": "d327adca2fc91f420370e2ebef37883abdff7710c97443b3d97c3a08532200ce",
+      "current_markdown_sha256": "5b4427f971d291e95f231049df1dbffd6f02feeb2f87f3dc58d47542eec39627"
+    },
+    {
+      "file": "039-the-interview.md",
+      "kind": "chapter",
+      "title": "The Interview",
+      "headings": [
+        "The Interview"
+      ],
+      "source": "EPUB/text/the-interview.xhtml",
+      "spine_position": 41,
+      "linear": "yes",
+      "source_sha256": "3de02e6eeac65c451c3f0b84db045af98efee982243ca6ccc4ee8f5d92b26a5b",
+      "current_markdown_sha256": "5ec46d56b2c8966b765c68ae2b2de5e9d175efd45acf2c8038e10620035e7127"
+    },
+    {
+      "file": "040-the-open-position.md",
+      "kind": "chapter",
+      "title": "The Open Position",
+      "headings": [
+        "The Open Position"
+      ],
+      "source": "EPUB/text/the-open-position.xhtml",
+      "spine_position": 42,
+      "linear": "yes",
+      "source_sha256": "89233cf6ecc1429e2fc978fb4d6f675eae805f211862af089b3b14854e69ece7",
+      "current_markdown_sha256": "ce7cbf36ab9b97283e8e8f6db5650aca45bc3b10f92f9f62e02d0da546b6ce33"
+    },
+    {
+      "file": "041-the-unfinished-run.md",
+      "kind": "chapter",
+      "title": "The Unfinished Run",
+      "headings": [
+        "The Unfinished Run"
+      ],
+      "source": "EPUB/text/the-unfinished-run.xhtml",
+      "spine_position": 43,
+      "linear": "yes",
+      "source_sha256": "dec8a2343ddfce85f5612d60695a6b189da5f6fe2fb9ee7b04d968e6ffc3f6aa",
+      "current_markdown_sha256": "b234b843d8afff424fe67b1d77fa486238ed713fc3dca0ebc170a3e88113773a"
+    },
+    {
+      "file": "042-coda.md",
+      "kind": "movement",
+      "title": "Coda",
+      "headings": [
+        "Coda"
+      ],
+      "source": "EPUB/text/coda.xhtml",
+      "spine_position": 44,
+      "linear": "yes",
+      "source_sha256": "04f2b825508f7769b7a5b3df7d925d3949490a17fbe8a9361724941385dc886d",
+      "current_markdown_sha256": "482427208569d3d1d893a9b81d1766eea9bd21e4b5fae22657bdb30ea2166ec9"
+    },
+    {
+      "file": "043-allowed-to-end.md",
+      "kind": "chapter",
+      "title": "Allowed To End",
+      "headings": [
+        "Allowed To End"
+      ],
+      "source": "EPUB/text/ch038.xhtml",
+      "spine_position": 45,
+      "linear": "yes",
+      "source_sha256": "9b9b67696fe6de7e46f1b3e7d0f9e0d342c64593d3e62065ecc432dbffa2ea6b",
+      "current_markdown_sha256": "fee45c2c3fd32e1512eca2a6e7423668e01b7d3322f44ad73bfc90002605b2b5"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "EPUB/nav.xhtml",
+      "reason": "generated table of contents"
+    }
+  ],
+  "current_edition": {
+    "accepted": "2026-12-06",
+    "source": "manuscript/book-ii-voice-trial-v2-2026-12-06",
+    "status": "Author-selected selective Recall-aware voice revision integrated into the official EPUB",
+    "preceding_edition": "final/archive/before-book-ii-voice-2026-12-06",
+    "reading_copy": "EMERGENCE-BOOK-II.md",
+    "reading_copy_sha256": "4d81889368ad60dec954cca1cd3891146de5beada81fce7714943db8d1cfce49",
+    "epub_sha256": "4b3a6bccf4fa01adb0f2b65c7cb1f8e83eebb1a7be1d6bba8696d0b292d413f6",
+    "chapter_count": 40,
+    "validation": "../BOOK-II-VOICE-INTEGRATION-2026-12-06.json",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_scope": "Text and cover artwork",
+    "license_notice_sha256": "5b80018bb5638f1c94f345595c1b62c4743e6798e974507f89ab70f5b22a31a8"
+  }
+}

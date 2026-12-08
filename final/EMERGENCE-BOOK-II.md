@@ -5502,7 +5502,11 @@ He opened his eyes and looked at Moth.
 
 “You still like him?” Anouk asked.
 
-“What’s liking got to do with it? I’ve known him a long time. You don’t stop knowing somebody just because their name turns up in a notice.”
+“Yes.”
+
+“Even now?”
+
+“I heard you. I’ve known him a long time.”
 
 Moth said, “What can you tell us about Korenmaat?”
 
@@ -8027,12 +8031,6 @@ Elias waits until Vermeer looks up from the quotation.
 Elias moves back in the chair.
 
 “That denial is already in my testimony. I’ve been advised to leave those exchanges to the investigators.”
-
-Vermeer picks up the hearing quotation again.
-
-“Then we are left with what you have admitted. Your denial that you ordered a fire does not answer for those decisions.”
-
-“No. It does not. I will have to answer for them.”
 
 Vermeer leans forward.
 

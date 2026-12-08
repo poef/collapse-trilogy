@@ -154,21 +154,11 @@ The transport service’s signature was valid. Malik had not written or personal
 
 I followed its approval to the assurance counted as an independent review. It was attributed to a forecasting consultancy dissolved in 2011.
 
-I opened the registry beside it.
+I opened the registry beside the approval and checked the two identifiers. They matched. The registry gave the date of dissolution and listed no successor.
 
-“Is it the wrong company?” Noor asked.
+The approval was nine months old. It counted the consultancy’s assurance as current. No new review was attached.
 
-The identifiers matched. The registry recorded the dissolution correctly.
-
-“A successor?”
-
-“None listed here.”
-
-“Then who reviewed it?”
-
-The approval dated from the installation nine months earlier. It counted the old assurance as current; no new review was attached.
-
-“Can we tell how it got there?”
+“Can we tell how it got there?” Noor asked.
 
 “Not from this.”
 

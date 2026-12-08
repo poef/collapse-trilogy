@@ -575,5 +575,3 @@ The request accepted the note and filed it under terminology.
 Tigor closed the old standing layer and opened the shop shutter fully for the first time that day.
 
 Outside, the street looked almost ordinary.
-
-Almost was one of the city’s honest words.

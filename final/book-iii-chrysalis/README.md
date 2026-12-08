@@ -2,7 +2,11 @@
 
 **Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-Author-selected latest edition, integrated 5 December 2026. 16 narrative chapters.
+The 8 December 2026 edition has 16 narrative chapters. It incorporates two aphorism cuts and the shorter inventory scene in *The Clean Contract*. The [7 December edition](../archive/before-book-iii-body-cuts-2026-12-08/README.md) preserves the three passages for comparison.
+
+The author also accepted the revised *Ninety Days Old* and *Good Standing*. The [preceding 8 December edition](../archive/before-book-iii-mind-opening-2026-12-08/README.md) preserves their earlier readings.
+
+Commander Efe Okonkwo is the viewpoint character in *The Exercise Layer*. The [preceding Lia edition](../archive/before-book-iii-efe-2026-12-07/README.md) preserves her chapter and records verification. Daniel is the viewpoint character in *The Second Gate*. The [preceding Mireille edition](../archive/before-book-iii-daniel-2026-12-07/README.md) is archived with verification of the revision.
 
 The current edition includes the accepted editorial and Body revisions, Inès rename, time/ferry clarifications and removal of The Lung Room. Its recap states that part of the JANUS archive was publicly released. The public threads remain in place.
 

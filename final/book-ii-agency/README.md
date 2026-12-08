@@ -2,7 +2,7 @@
 
 **Licence:** Text and cover artwork are licensed under [CC BY 4.0](../license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](../LICENSING-2026-12-05.md).
 
-Author-selected latest edition, integrated 6 December 2026. 40 narrative chapters.
+The 8 December 2026 edition has 40 narrative chapters and incorporates the accepted 40-word cut in *The Interview*. The [preceding edition](../archive/before-book-ii-interview-2026-12-08/README.md) preserves the earlier broadcast.
 
 The current edition builds on the 5 December release (completed chapter pass, shorter Afterward, restored Sofia exchange, printer correction and investigation orientation clarifications) and both 6 December Book II passes: the precision-safe investigation clarity pass (14 chapters, 35 edits, +128 words) and the selective Recall-aware voice pass (10 chapters, 16 edits, +323 words).
 
@@ -20,7 +20,7 @@ There is no inline chapter list. Reader-menu navigation remains available.
 
 See [voice integration verification](../BOOK-II-VOICE-INTEGRATION-2026-12-06.md),
 [clarity integration verification](../BOOK-II-CLARITY-INTEGRATION-2026-12-06.md), and
-[the preceding Book II edition](../archive/before-book-ii-voice-2026-12-06/README.md).
+[the edition before the voice revisions](../archive/before-book-ii-voice-2026-12-06/README.md).
 
 ## Reading order
 

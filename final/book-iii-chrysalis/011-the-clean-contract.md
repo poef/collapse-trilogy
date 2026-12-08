@@ -658,18 +658,8 @@ Ayo waited for the sentence to become less true. It did not.
 
 “No promise before either,” Alma said.
 
-Preye opened the inventory screen and moved the missing part from demo stock to field deployment. The form asked for a host.
-
-She turned the screen so Ayo could see it.
-
-“What should I call that?”
+Preye opened the inventory screen and moved the missing part from demo stock to field deployment.
 
 Ayo looked at the empty slot, the temporary terms, Caroline’s white jacket, the young parish clerk holding his light as if he had forgotten he could lower his arm, Chika already calculating what the smaller contract would cost them, and Alma waiting with her good wrench.
-
-“Hosted elsewhere,” he said.
-
-Preye entered it.
-
-The form accepted the phrase.
 
 Inside the warehouse, the music found its way back to the room. Outside, the pump kept running.

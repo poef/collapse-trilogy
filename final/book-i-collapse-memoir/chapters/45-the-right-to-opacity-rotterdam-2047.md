@@ -56,19 +56,17 @@ The world was kind to him in ways no person could have sustained.
 
 “The ability to become something the system does not already understand.”
 
-“That sounds good.”
+“I wrote something the other day,” Samira said.
 
-“You disagree?”
+As she took out the notebook, Pieter moved his plate to give her room. She opened it on her knee.
 
-“No. I am waiting for the part where you decide which sacrifice protects it.”
+“‘I hated the sea.’”
 
-He smiled. “You have known me too long.”
+“Did you?”
 
-“Recall agrees.”
+“I don’t know. I liked writing it.”
 
-> Humour. No factual query.
-
-She dismissed the annotation.
+She looked at the line about Noor. She would have liked to tell him about the scarf if there had been a way to begin with how much it tickled. She closed the book.
 
 Across the room, a child changed her mind about dessert. The restaurant adapted before she spoke. The first plate turned away on the service track. A different one arrived.
 

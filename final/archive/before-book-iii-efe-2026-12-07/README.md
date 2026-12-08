@@ -1,0 +1,5 @@
+# Chrysalis before the Efe revision
+
+This archive preserves the [EPUB](EMERGENCE-BOOK-III.epub), [complete Markdown](EMERGENCE-BOOK-III.md) and [editing sources](book-iii-chrysalis/) immediately before the author adopted Commander Efe Okonkwo’s viewpoint in *The Exercise Layer* on 7 December 2026. This edition includes Daniel’s *The Second Gate* and [Lia’s account of the exercise](book-iii-chrysalis/012-the-exercise-layer.md), including her conversation with Moura at the rail.
+
+The [new official chapter](../../book-iii-chrysalis/012-the-exercise-layer.md) matches the [accepted trial](../../../manuscript/book-iii-exercise-layer-efe-trial-2026-12-07/012-the-exercise-layer.md) byte for byte. EPUBCheck reported zero errors and warnings. Verification matched all 133 chapter paragraphs against the trial. Only the exercise chapter page and package metadata changed inside the EPUB. Both complete Markdown copies match, and replacing Lia’s chapter with the accepted trial in the archived reading copy reproduces the new text. The book has sixteen narrative chapters.

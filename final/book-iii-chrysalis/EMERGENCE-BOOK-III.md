@@ -1104,7 +1104,7 @@ She looked at the sheet again.
 
 “Everything goes through here.”
 
-No one corrected her. It was wrong in the way children were wrong when they had seen one thing clearly and built the rest of the world around it.
+No one corrected her.
 
 Mahad cleared his throat from the far end. “Can the line return to full speed?”
 
@@ -2632,105 +2632,53 @@ Tigor closed the old standing layer and opened the shop shutter fully for the fi
 
 Outside, the street looked almost ordinary.
 
-Almost was one of the city’s honest words.
-
 ## The Second Gate
 
-Rain reached Ouanaminthe first as requests from other people’s systems.
+Daniel had the film of the market road down to four seconds. A tyre went by, the puddle emptied into the hole the tyre had made, and from well underneath the road a little curl of yellow water came back up. He ran it again. He knew the spot. On the way home from school they used to wait there for his aunt’s truck, all of them claiming to be related to him until she let them climb in.
 
-The Caribbean storm compact wanted basin delay in minutes. Across the river, Lucia Pena at the Dajabon intake wanted turbidity, chlorine confidence and whether she should close the eastern draw before noon. A Dominican farm insurer wanted certified gate state for the lower fields. The Cap-Haitien cold chain wanted road confidence for two clinic boxes already sweating in a depot. The market continuity layer wanted to know whether Saturday trade should move inland. The border office wanted every answer without names.
+“Mireille. Come and see this.”
 
-Mireille Dorsainvil read them in the order they would become angry.
+“Bring it here.”
 
-She sat behind the high counter of Depot Saint-Charles with one sandal off, one toe resting against a cracked plastic basin, and a pencil behind her ear because the room contained seven writing surfaces and never the one required by the person asking. The depot smelled of damp cardboard, plantain flour, hot plastic and coffee cooling in a metal cup. Above her, three ceiling fans turned at different speeds from the same solar line, which made the room feel less cooled than negotiated with.
+He carried the tablet up to the high counter of Depot Saint-Charles. Mireille Dorsainvil put her glasses on with the hand that already held her coffee. He had never seen her spill any. Behind her, a driver from Cap-Haitien stood with his hands on two white clinic boxes, waiting to find out if there would be a road for the rest of his trip.
 
-Outside, women were pulling tarps over sacks and arguing with a driver who had parked where everyone parked until the moment parking there became a personal insult. The old customs road shone with the first water. Beyond the roofs, the Massacre River had not yet risen into sight, which meant everyone still had time to behave as if time were available.
+“If we leave second gate shut,” Daniel said, “there’s a point eight chance that road goes by one.”
 
-Mireille had been a Madan Sara before she owned a depot. She had carried coffee, rice, school shoes, messages, credit, bad news and once a feverish child through roads that changed their price according to rain, politics and who was asking. The depot had not made her official. It had only given people a fixed place to find the woman they were already using as a road.
+Mireille watched the four seconds twice.
 
-“The compact asks again,” Daniel said.
+“What did you bring me this morning, Daniel, a chance or a hole?”
 
-He stood beside the wall board with a tablet in one hand and a strip of ceramic gate tags in the other. He was twenty-two, trained in Cap, impatient in the clean way of people whose first emergency had arrived with manuals. His aunt sold rice through Mireille’s depot, which was why he had learned to say please before asking a system to hurry.
+He went back and changed his note to MARKET ROAD REPORTING UNDERCUT. She could have said yes, she saw it.
 
-“Let it ask,” Mireille said.
+The Caribbean storm compact wanted to know how much longer they could hold the water up here at Ouanaminthe. Across the river Lucia Pena wanted warning enough to close the eastern draw at Dajabon. The farmers there would take some persuading to give up twenty minutes of clean water while it was still coming out clean. Daniel knew her voice from exercises in Cap. She was the one who used to stay on afterwards for the young ones who had a question and didn’t want the rest to hear.
 
-“It says delay estimate stale.”
+The gate slats hung on the depot wall. Blue at first gate, yellow at second. Third still had its white bead. Frantz had sent a report on the state of his knee from which even Mireille declined to infer the height of the water.
 
-“The rain is also stale. It has been falling since before they named it.”
-
-Daniel did not smile. He took storms personally.
-
-On the wall board, the watershed was not a map. Maps had caused enough trouble in Mireille’s lifetime. This was a row of painted slats, each one shaped by hand and hung on pegs: ridge, road, culvert, school, market, clinic, gate, canal, crossing, intake. Blue glass beads slid on wires to show reported water. Red beads meant obstruction. Yellow meant obligation not settled. White meant nobody had checked and should stop pretending otherwise.
-
-At the lower canal, the first gate showed blue.
-
-The second gate showed yellow.
-
-The third showed white because Frantz, whose turn it was to check, had sent a message saying his knee could predict rain better than the gauge and his knee said not yet. Mireille had marked the gate white because knees were evidence only to the person paying for them.
-
-“We need second gate,” Daniel said.
-
-“We need many things.”
-
-“If we open second, the market road holds. If we wait, water cuts the road by one.”
-
-“Maybe.”
-
-“The model says point eight.”
-
-“The model is not the road.”
-
-“The road is already reporting undercut.”
-
-“Then say that.”
-
-Daniel changed the note with more force than the tablet required.
-
-A small line opened below the compact’s request.
-
-Prior route question available. Provenance partial.
-
-Daniel touched it before she stopped him.
-
-“Close that.”
-
-“It is only questions.”
-
-“Don’t hand those to people here before we know what they’re being asked to agree to.”
-
-He closed it. One line remained visible long enough for Mireille to read it.
+Something came in under the compact’s request. A question somebody had used on a freight route. Where, it didn’t say. He touched it.
 
 Who may carry without owning?
 
-Mireille watched the systems ask again. They did not all ask the same question, which was the point and the problem. The storm compact wanted water slowed before it reached the coast. Lucia wanted dirty water kept away from her intake before she had to stand in front of three angry farms and explain why their morning draw had gone brown. The market wanted the road alive. The clinic wanted its boxes before the batteries warmed. The insurer wanted a line in a record proving no farmer had lied after the fields went under. The border wanted movement small enough not to become migration. The diaspora pools wanted proof that any money released for repair would touch metal before it touched a cousin.
+“Close that,” Mireille said. “Don’t hand those to people here before we know what they’re being asked to agree to.”
 
-“Call Jonas,” Mireille said.
+He closed it.
 
-Daniel looked relieved because a call was an action.
+“Call Jonas.”
 
-Mireille stopped him.
-
-“Not from the board.”
-
-He lowered the tablet.
-
-“From your phone. Audio only. Ask if his yard is taking water.”
+He had his finger over the call on the board when she said, “On your phone. Audio only. Ask if his yard is taking water.”
 
 “We can see the level.”
 
 “Ask.”
 
-Daniel called.
+Six rings. Rain on tin.
 
-Jonas Desire answered after six rings with the sound of rain striking tin behind him.
-
-“If this is the compact,” he said, “tell it to come sweep my steps.”
+“If this is the compact,” Jonas Desire said, “tell it to come sweep my steps.”
 
 “It is Daniel.”
 
 “That is almost worse.”
 
-Mireille took the phone.
+Mireille held out her hand. It was his own phone and he gave it to her.
 
 “Tonton Jonas.”
 
@@ -2738,7 +2686,7 @@ Mireille took the phone.
 
 “They sent a boy. I took pity.”
 
-Daniel made a face. Jonas laughed once, which meant he was frightened but still available.
+They laughed. The driver took his hands off the boxes and wandered outside. Daniel would have liked him to go four seconds earlier. In Cap people had always asked him where he worked. At home they asked did he work for Mireille, and half the time it turned out she had once brought them something over the border. A woman in his aunt’s street still had the shoes.
 
 “How is your yard?” Mireille asked.
 
@@ -2754,21 +2702,13 @@ Daniel made a face. Jonas laughed once, which meant he was frightened but still 
 
 “We may need second gate.”
 
-Rain filled the pause.
-
-Second gate was not Jonas’s property. No one would say that unless they wanted a three-hour argument with people who had survived worse than property. The gate sat above the old channel that crossed the edge of Lakou Desire, past the cemetery wall, under the school path and into the reed basin before the river turned east. Opening it would save the market road if the rain kept coming from the hills. It would also put water through land where Jonas’s people had agreed, after the bad years, that water could pass only when asked properly.
-
-Asked properly did not mean politely.
-
-Polite was easy. Properly was expensive.
+It made a long way round on the wall board. The actual distance from the iron wheel to the first stone in the cemetery was short enough to throw a mango. Let water into that channel and it would come off the market road and run along the edge of Lakou Desire. If they could keep it off the cemetery path it would empty into the reed basin. People here had agreed to that use of their land after the bad years. They could still say no each time.
 
 “Who asks?” Jonas said.
 
 “I do.”
 
 “For whom?”
-
-Mireille looked at the wall board.
 
 “For the market road, the clinic boxes, the Dajabon intake, the lower farms, the coast delay and the people who will claim afterward that they knew what should have happened before it happened.”
 
@@ -2778,93 +2718,25 @@ Mireille looked at the wall board.
 
 “Then no.”
 
-Daniel opened his mouth.
+Daniel wanted to show him the film. Mireille was holding his phone. She kept it where it was and after a while said, “What can be asked?”
 
-Mireille lifted one finger and he closed it.
-
-“What can be asked?” she said.
-
-Jonas breathed through his nose. “Water to the reed basin. Not through the cemetery path.”
+“Water to the reed basin. Not through the cemetery path.”
 
 “The path is lower.”
 
 “Then lift the path.”
 
-“Before noon?”
-
-“You asked what can be asked.”
-
-Someone spoke behind Jonas. A woman’s voice, younger, sharper. Jonas covered the phone too late.
-
-“Mireille?”
-
-“I am here.”
-
-“This is Nadine.”
-
-Jonas’s granddaughter. Teacher, mason when annoyed, treasurer of a savings group whose members treated her like an aunt because aunt was easier than admitting they were afraid of a woman younger than their husbands.
-
-“I know your voice,” Mireille said.
-
-“Granpapa says no because he thinks no is still a wall.”
-
-“Is it?”
-
-“The wall needs two filled sacks and hands. The path needs boards laid before the water climbs. If the water comes without that, he will say no until his grave climbs out and agrees with him.”
-
-Jonas said something away from the phone.
-
-Nadine ignored it.
+In the background a woman said something quite clearly about who would be doing the lifting. Then Nadine had her grandfather’s phone. She wanted boards over the path before the wheel turned, two filled sacks at the cemetery wall. The clinic could send two people. Someone had to ask the lower farms if they would take the first mud. Lucia would have to close for a short twenty.
 
 “You were not born when we made that agreement,” Jonas said.
 
-“No,” Nadine said. “I carried sacks last season while you explained it.”
+“No,” said Nadine. “I carried sacks last season while you explained it.”
 
-“If the market sends boards, if the clinic sends two people, if the lower farms accept the first mud, if the Dominican side closes intake for a short twenty instead of shouting afterward, we can take second gate.”
+Daniel had a good half of what she wanted entered while Mireille was still hunting for her pencil. He waited for the rest. No names going out. Whatever standing they gave people today would end when the water fell. Manbo Roseline was there for the lakou. Pastor Louis could witness for the school if he could get away from the leak in the roof.
 
-“And the record?”
+“What do I put for those two?” Daniel asked.
 
-“No names.”
-
-“Roles?”
-
-“Roles end when the water falls.”
-
-“Witness?”
-
-“Roseline is here.”
-
-Manbo Roseline kept the lakou’s ceremonies, three pump seals and a list of which children should not be sent to which relatives when adults called something a visit. She was not the only authority in Lakou Desire. She was the one most people remembered before lying.
-
-“Pastor Louis?” Mireille asked.
-
-“At the school. Roof leak.”
-
-“Can he witness from there?”
-
-“If the roof forgives him.”
-
-Mireille put the call on the counter and wrote on paper first.
-
-Second gate possible if:
-
-Boards before open.
-
-Two sacks at cemetery wall.
-
-Clinic two hands.
-
-Lower farms accept first mud.
-
-East intake closes a short twenty.
-
-No personal names in outward record.
-
-Roles expire at water-fall review.
-
-Witness Lakou Desire / school roof.
-
-Daniel read over her shoulder.
+Mireille showed him her paper. She had written *Lakou Desire / school roof*.
 
 “The compact will not understand school roof.”
 
@@ -2872,43 +2744,23 @@ Daniel read over her shoulder.
 
 “It needs witness class.”
 
-“Then give it one that does not lie too loudly.”
+He nearly put *religious*. Roseline would be there even if she had never conducted a ceremony in her life. And then which religion would he put for the pair of them?
 
-He hesitated.
+“Place witness?” he said.
 
-“Local witness?”
+“Place witness.”
 
-“Too empty.”
+The compact took two of the conditions, passed over three others without comment and asked for human approval quorum. Mireille leaned across him and closed the field.
 
-“Place witness?”
+“I hadn’t entered anybody,” he said.
 
-Mireille considered that.
+“I know.”
 
-Place witness was not perfect. It made Roseline and Pastor Louis sound like furniture. But it kept their names from traveling and did not make either church or Vodou into a category some outside office could misuse later.
+“It doesn’t need names for that.”
 
-“Place witness,” she said.
+“I used to take a cross on the sheet from each woman I paid,” Mireille said. “One of the boys at the checkpoint put his rifle down on my sacks and asked me to point the women out to him.”
 
-Daniel entered the conditions.
-
-The storm compact accepted two of them, ignored three, and requested “human approval quorum” for the rest.
-
-Mireille looked at the phrase.
-
-“No.”
-
-“It is only a class,” Daniel said.
-
-“It is a door.”
-
-“A door to what?”
-
-“To asking which humans.”
-
-He did not answer.
-
-He was young enough that the bad years belonged to adults speaking too quietly at night. He knew the memorial dates, the closed roads turned inspection posts, the reason every registry in the north expired unless renewed by hand. He did not know what it had felt like when a name in the wrong list made a road too long to cross.
-
-Mireille did not want the fear back. She wanted him to know why the blank spaces mattered.
+Daniel could hear the rain on Jonas’s tin roof. He’d forgotten the line was still open.
 
 “Use object quorum,” Mireille said.
 
@@ -2916,17 +2768,17 @@ Mireille did not want the fear back. She wanted him to know why the blank spaces
 
 “For this gate.”
 
-The second gate had two weighted pins, one held at the depot and one at Lakou Desire. Either pin alone could be photographed, weighed and admired by a donor. Neither could open the gate. To release water, both pins had to be set into the iron throat beside the wheel. The throat bit a line into the soft copper sleeve around each pin. Afterward, anyone could see that the opening had happened and which gate had opened, but not which hands had carried the pins.
+Down at second gate there was an iron throat alongside the wheel. Both the depot pin and the lakou pin had to fit in it before Gael could turn the wheel. Each had a soft copper sleeve. The bite in the copper would tell anybody with an interest in the lower fields that the gate had opened, and it would tell them that much in five years if they kept the sleeve.
 
-“Object quorum will satisfy the insurer,” Daniel said.
+“That’ll satisfy the insurer,” Daniel said.
 
 “It will annoy the compact.”
 
 “Everything annoys the compact.”
 
-“Good. It is learning.”
+She gave him back his phone and went to the lockbox. He was still thinking about the field she had closed. Twenty-two years he had lived here. He knew why the registries expired. He would have liked to finish what he was saying before she put her arm across him.
 
-Mireille took the depot pin from the lockbox. It was heavier than it looked, a black iron thing with a copper sleeve, stamped with a number, a gate mark and nothing that belonged to a person. She wrapped it in cloth and handed it to Daniel.
+Mireille wrapped the depot pin in cloth.
 
 “Take this to Gael.”
 
@@ -2934,191 +2786,105 @@ Mireille took the depot pin from the lockbox. It was heavier than it looked, a b
 
 “You wanted action.”
 
-He tucked the pin into his rain bag.
-
-“And if the road cuts before I reach him?”
+He put it in his rain bag. “And if the road cuts before I reach him?”
 
 “Then you will be on the correct side to help.”
 
-He left before deciding whether that was comfort.
+Outside, his aunt had got one end of the blue tarp over her rice. Daniel pulled the other end down and stood on it while she looked for the cord. Water from the awning went down the back of his neck. His aunt came back with a piece of white ribbon with *Happy Birthday* printed on it in gold.
 
-Mireille sent the first outward state:
+“Other way up,” he said.
 
-SECOND GATE CONDITIONAL.
+“You think the rice wants to read it?”
 
-MARKET ROAD AT RISK.
+He left her making a bow.
 
-NO PERSONAL QUORUM AVAILABLE.
+Walking was easy as far as the old inspection post. After that he had to stop to let a truck by, then again at the bend to let the same truck back up. Six long boards hung out over the tail. The driver kept his head turned to watch the ends and inched backwards through the exact piece of road Daniel wanted. Daniel got up beside the cab.
 
-OBJECT QUORUM PENDING.
+“Can I get in?”
 
-PLACE WITNESS PENDING.
+“Got my mother in here.”
 
-The replies arrived in a stack.
+She leaned across the driver to see who was asking. He knew her slightly. She had one eyebrow done in a high dark arch and rain had taken the other nearly down to nothing. She made room for him, but by then they had got round the bend and he could walk faster.
 
-Lucia said she could close the eastern draw for a short twenty if gate opening occurred before the farms started pulling hard and someone warned her before the wheel moved. The cold chain offered two clinic workers but asked whether they would be counted as labor, emergency staff or transport. The farm insurer accepted first mud for covered lower fields only if the opening record showed consent. The market continuity layer asked whether Saturday trade should shift inland. The diaspora pools released emergency credit for boards and sacks, then held it pending supplier receipt, because diaspora money had been embarrassed before.
+The water was cool above his ankles and the rain warm under the straps of his bag. He thought of several things to say to Jonas. The best of them required Jonas to say *Now they send a person* again.
 
-The insurer was not enough.
+At the gate Jonas was sitting on an upturned bucket, trousers rolled above his knees.
 
-Mireille called Berto Alcindor, whose lower field usually took the first mud and whose sons had left for Santiago, Newark and a house outside Gonaives with a roof he disliked in photographs.
+“Move your bag,” he said. “You’re dripping in my shoe.”
 
-“You already sent the insurer,” he said.
+His shoes were under the rim of the bucket. Daniel moved the bag.
 
-“I am asking you.”
+Gael held out his hand. The cloth had wound tight around the copper on the walk over. Daniel had to put the whole thing against his stomach and pick at it while Gael waited. Then he had the pin free and Gael had turned away to take a call.
 
-“First mud is mine if the boards come before the water and someone walks the field after.”
+“Here,” Daniel said.
 
-“Saturday?”
+Gael put a finger in his other ear. Daniel could just hear Mireille. For once he was curious what she was saying on the end of a call somebody else could hear better.
 
-“Before church, or after dominoes. Not during either.”
+The truck had stopped at the school path. The nurse from the clinic took her end of a board and came down sideways. A man in an orderly’s green shirt steadied it against his shoulder. They got the last board into place. There were already two sacks laid end to end against the wall. It looked like very little to have held out for over the phone.
 
-Mireille wrote:
+“Berto?” Daniel asked when Gael took the pin.
 
-Berto accepts first mud if field walked Saturday.
+“He says yes. There was something else. Ask her when you get back.”
 
-No insurer language.
+Gael clipped the phone to the gate with the picture looking down. On the little screen his brown wrist and Daniel’s wet cuff crossed over one another. That was what Mireille had of them from the depot. Daniel could see the fine tremble in Gael’s cheek whenever his teeth came together. He kept running his tongue up inside that cheek until it bulged. A bad tooth, probably.
 
-Mireille called the board seller.
-
-He said his truck was empty.
-
-She waited.
-
-He said it was almost empty.
-
-She waited.
-
-He said if this was for second gate, his cousin’s house was below the reed basin and why should he send boards to wet his own cousin.
-
-“Because if the market road cuts, your cousin will spend Monday eating your boards,” Mireille said.
-
-He sent six.
-
-She called the clinic.
-
-The nurse asked whether the two workers would be safe at Lakou Desire.
-
-“Safer than the boxes if the road goes,” Mireille said.
-
-“That is not the same safe.”
-
-“No.”
-
-The nurse sent one orderly and came herself.
-
-At 10:58 the rain thickened. It came down straight, then sideways, then in the confused direction that made people look up as if weather had become personal. The white bead at third gate turned blue when Frantz finally sent a picture of the staff gauge with his own foot in the frame. His foot was not useful, but it proved he had gone himself.
-
-The market road reported undercut.
-
-The compact asked for basin delay.
-
-The border office asked whether increased movement toward the crossing was commercial, health-related or displacement.
-
-Mireille answered:
-
-RAIN.
-
-The office returned:
-
-Please classify movement.
-
-She ignored it.
-
-By 11:17, Daniel reached Gael at the second gate. The video showed rain on iron, Gael’s hands, Daniel’s sleeve, the gate wheel and nothing beyond the waist of anyone present. Gael was a mechanic because he could repair pumps, gates, fans, cooking stoves, two kinds of clinic refrigerator and, once, a voting machine he then refused to discuss. He had learned to keep cameras low.
-
-“Depot pin received,” he said.
+“Depot pin received,” Gael said.
 
 “Lakou pin?” Mireille asked.
 
-The camera turned enough to show Nadine’s boots in red mud.
+“Here,” said Nadine, coming up the boards. On screen, one red boot.
 
-“Here.”
+“Tell them the wall has sacks,” Jonas called.
 
-Mireille heard Jonas somewhere off camera.
-
-“Tell them the wall has sacks.”
-
-“The wall has sacks,” Nadine said.
+“The wall has sacks.”
 
 “Tell them whose hands.”
 
-Nadine looked down at the phone. “No.”
+Nadine bent towards the phone. “No.”
 
 Jonas laughed. “Good.”
 
-Pastor Louis appeared as a pair of wet trouser legs beside a school bucket. Roseline’s walking stick entered the frame from the other side. The stick tapped the concrete once.
+Pastor Louis had come down from the school carrying a length of loose roofing metal, holding it over his head until the wind rattled it so badly he gave up on keeping dry. Manbo Roseline picked her way as far as the concrete and tapped it once with her stick.
 
 “Place witness present,” Gael said.
 
-Daniel whispered something.
+“Standing,” Daniel said, low enough to keep it between them. Gael glanced at the phone to see what he’d sent.
 
-Gael corrected himself. “Place witness standing.”
+“Place witness standing.”
 
-Mireille marked the board.
-
-The insurer requested consent proof.
-
-She sent the object quorum channel.
-
-She sent Lucia the wheel warning.
-
-Across the river, the intake state turned amber.
-
-The throat accepted the first pin.
-
-The copper sleeve compressed with a flat click.
-
-It accepted the second.
-
-Another click.
-
-Gael put both hands on the wheel.
+Mireille sent the warning to Lucia. The intake went amber. Gael seated the pins one after the other. The first click sounded exactly as it had in Cap. Daniel felt the second through his elbow where it rested on the iron.
 
 “Open to reed basin,” Mireille said. “Not cemetery path.”
 
-“Water does not read,” he said.
+“Water does not read,” Gael said.
 
 “You do.”
 
-He opened the gate.
+Gael turned the wheel. For two seconds the rain kept falling into still water. Daniel had time to think there was something wrong. Then the whole brown width of it moved sideways so slowly he could have walked ahead of it. A white plastic chair lifted off its four feet and travelled absolutely upright until it hit the bend and went over.
 
-For two seconds nothing happened, and all the systems behaved as if they had been right to worry.
+Nadine shouted to lift the first board. Daniel got down beside her, hooked his fingers underneath and felt the board jump up at him. He had been expecting weight. For a moment they were both holding it down. Water went past his wrist, full of grass. Nadine worked the end over with her boot and the water went under it where she wanted. She let go. His fingers had gone soft and corrugated. A little red splinter stood up out of the side of his thumb.
 
-Then water moved.
+From his bucket Jonas was swearing at the orderly and the nurse until they got the weight of the next sack between them properly. Pastor Louis held the roof sheet against the path. Water ran into the reeds. Daniel stayed crouched there, looking under the board at nothing much. He could feel his heart all down the backs of his legs.
 
-It shouldered. Brown water pressed through the gate, found the old channel, took leaves, wrappers, silt and one white plastic chair someone had been meaning to move since Lent. Nadine shouted to lift the first board. Two clinic workers carried sacks badly until Jonas cursed them into better posture. Pastor Louis held a sheet of roofing metal against the school path while Roseline stood behind him with her stick planted in the mud, saying nothing where everyone could hear.
+“Is the road all right?” the nurse called.
 
-On the wall board, the market road bead stopped climbing.
+Daniel looked up at Gael.
 
-Lucia closed the Dajabon intake.
+Gael listened at the phone. “Holding. Intake closed.”
 
-The farm insurer marked first mud accepted. Berto sent a picture of water touching the edge of his field and no farther, with one thumb in the corner because he did not trust cameras to stand alone.
+“Good,” she said. She sat down hard in the mud. After a minute the orderly sat beside her.
 
-The cold chain released the clinic boxes.
+At noon the rain let up enough for Daniel to take the splinter out with his teeth. The nurse was trying to find her glasses. Daniel and the orderly got up to help her look between the sacks.
 
-The storm compact added fourteen minutes to basin delay.
+“I thought they were sending two orderlies,” Daniel said.
 
-The border office reclassified movement as commercial-health-weather mixed and asked whether that category could be reused.
+“I asked Mireille if it was safe to send them. She told me how much safer the boxes would be if the road held. In the end I said I’d come myself.” She sighed. “I can see the bloody things by the sink now.”
 
-Mireille marked:
+Gael gave him the depot pin to take back. On the way up Daniel put his hand in the bag twice to feel the groove in the copper. On his side of the road there was a queue of drivers waiting for the water to go down another finger. He grinned at every one of them. A man lowered his window and asked what was so funny.
 
-NO.
+Mireille had pushed her stool back. There was a picture on the tablet of water touching the edge of Berto’s field, largely obscured by a thumb. Under the picture the compact had credited them with fourteen minutes of basin delay. The clinic boxes had their release.
 
-The road held.
-
-At noon the rain broke into smaller rain. The market exhaled without admitting it. Drivers began inventing reasons they had never been worried. A woman selling beans sent Mireille a picture of her stall still dry and then sent another of her grandson making a face behind the sacks.
-
-At 12:18, the first outside summary appeared.
-
-HAITI-DOMINICAN STORM MESH SUCCESSFULLY DEPLOYS OBJECT-QUORUM CONSENT PROTOCOL.
-
-Mireille read it once.
-
-Then again, because irritation deserved evidence.
-
-Daniel came back soaked, grinning and trying not to. He put the bitten depot pin on the counter. The copper sleeve had a clean groove across it.
-
-“They accepted,” he said.
+“They accepted,” Daniel said. He set the pin on the counter.
 
 “Who?”
 
@@ -3126,43 +2892,35 @@ Daniel came back soaked, grinning and trying not to. He put the bitten depot pin
 
 “No.”
 
-He saw the summary.
+She showed him the summary. It had gone out at 12:18.
 
-His grin changed.
+HAITI-DOMINICAN STORM MESH SUCCESSFULLY DEPLOYS OBJECT-QUORUM CONSENT PROTOCOL.
 
-“That is not what happened. All that proved was that the pins met. I had to get Jonas on the phone before we could even try it.”
+He read it with his hand still in the open rain bag.
+
+“All that proved was that the pins met. I had to get Jonas on the phone before we could even try it.”
 
 “He answered you badly,” Mireille said. “That is how I knew he was still with us.”
 
-Daniel sat on the stool behind the counter. Water dripped from his sleeves onto the floor. Mireille pushed the cracked basin toward him with her foot.
+“He answered *you*.”
 
-“The compact wants to reuse the protocol,” he said.
+She looked at him. He got his hand out of the bag. Water ran out of his cuff. Mireille pushed the cracked basin under it with her foot and went back to the paper she’d been writing on.
 
-“Of course.”
+The compact wanted to use their protocol next time. So did the border office. It had found a resemblance to the freight questions in the other file.
 
-“The border office too. It says the route questions resemble the freight event from the other file.”
+“Does it know the city?” she asked.
 
-“Does it know the city?”
-
-“No. Provenance partial.”
+“No. Provenance partial.”
 
 “Leave it partial.”
 
-“What do we send?”
+She dried the pin on the cloth it had gone out in. “Write: object quorum is not consent.”
 
-Mireille took the depot pin and dried it with the edge of the cloth. The groove would remain until the sleeve was replaced at review. If anyone wanted to know whether second gate had opened, they could know. If anyone wanted to know which hand had done what, they would have to come ask people capable of refusing badly and remembering why.
-
-“We send conditions,” she said.
-
-Daniel opened the response field.
-
-“Write: object quorum is not consent.”
-
-He wrote.
+He wrote it.
 
 “Write: do not infer person, family, religion, migration intent, land ownership or future availability from gate state.”
 
-He wrote more slowly.
+He had to stop her after *migration intent* and get the last two again.
 
 “Write: local standing expires when water falls unless renewed after review.”
 
@@ -3170,71 +2928,61 @@ He wrote more slowly.
 
 “Exactly.”
 
-“Write: external systems may ask route questions. Not answer them for us.”
+She waited until his fingers stopped. “Write: external systems may ask route questions. Not answer them for us.”
 
-Daniel scrolled back to the freight file.
+He scrolled back to the line that had come through that morning. “Who may carry without owning?”
 
-“Who may carry without owning?”
+“That one was for freight.” Mireille turned the paper round and put a finger halfway down. “He took the first mud because we promised someone would walk the field with him. Will you come with me on Saturday?”
 
-“That one was for freight.”
+So that was the rest of what Berto had said. The word *someone* was underlined on the paper.
 
-Mireille turned the paper toward him. Berto’s agreement was halfway down, below the boards and sacks.
-
-“He took the first mud because we promised someone would walk the field with him. Will you come with me on Saturday?”
-
-“Before church?”
+“Before church?” he asked.
 
 “If we can. I don’t want to wait for his dominoes to finish.”
-
-Daniel rubbed the water off his phone with his sleeve.
 
 “I’ll call him. Then Nadine, about getting the boards back.”
 
 “Find out if they’re still needed over the path. I’ll speak to the seller.”
 
-He sent the conditions they had written, then called Berto.
+He sent what they had written. The compact filed it under protocol limitations. The insurer put it under consent exceptions. The market called it Saturday labor.
 
-The storm compact filed the response under protocol limitations. The farm insurer put it under consent exceptions. The market continuity layer called it Saturday labor.
+Berto answered on the first ring.
 
-Berto was still talking about the edge of his field when Daniel reached for the paper again.
+“It’s Daniel from the depot. Mireille and I can come on Saturday. Where do you want to start?”
 
-At 13:06, the clinic boxes left the depot in a white carrier with a green water mark on its seal. The driver asked whether the crossing was open.
+“Did you get my picture?”
 
-“For you,” Mireille said.
+“I did.”
 
-“For everyone?”
+“Where it looks like the field ends. Can you see that?”
 
-“Are you everyone?”
+Daniel enlarged it. “I can see your thumb, Berto.”
 
-He laughed because the boxes were cold and the road still existed.
+“Well, I know what that looks like. Go left.”
 
-Before he left, he signed the paper sheet. Not because the mesh needed paper. Because the paper stayed in the depot and could be argued with by people who stood in front of it.
+The picture slid out from under his finger and the next picture came up, a child with his eyelids turned inside out behind a stack of bean sacks. He slid back.
 
-At 13:22, Jonas sent a picture.
+“There’s a sort of lip,” he said.
 
-No faces. Cemetery wall standing. Water below the lowest stone. Nadine’s boots visible at the edge, red with mud.
+“Yes. My sons say drive round the top and walk down. Three of them and they all tell me that.”
 
-Below it he had written:
+“Can you drive round the top?”
 
-Tell the compact it owes me two sacks.
+“I don’t own a car, Daniel.”
 
-Mireille pinned the message to Saturday labor, not to the compact. Some jokes should not be given to systems that would pay them literally.
+“Neither do I.”
 
-The rain stopped after two. The heat came back at once, rising from the road, the tarps, the wet sacks and the bodies of people who had spent the morning holding more than their share of the island together. At the old inspection post, a boy in a municipal vest changed the sign from FLOOD WATCH to ROAD PASSABLE. The post had been a checkpoint once. Mireille remembered men there with rifles, young enough to be afraid of their own hands. Now the post stored cones, a first-aid box, three shovels and a charger that worked if you kicked it gently.
+“Good. You can come the way I come.”
 
-Mireille set the bitten pin on the narrow shelf below the second gate slat and slid the beads into place.
+He started to describe it. Daniel reached for Mireille’s paper and she handed him her pencil without looking. The line went along a ditch, then kept going where the ditch turned. Berto went back twice to move the turn farther away. He wanted to get out and see where the water was when it went down a little. He’d have a better idea then. Daniel told him when there’d be somebody in the depot to take his call.
 
-Blue for opened.
+At 13:06 the man from Cap went out to his carrier with the white boxes, came in again to sign Mireille’s sheet and went out for good. Daniel’s trouser legs were sticking to him. He peeled them off his shins one at a time. When the picture came from Jonas he knew Nadine by her boots. Water below the lowest stone. The cemetery wall stood.
 
-Yellow for obligation unsettled.
+Under the picture Jonas had written, *Tell the compact it owes me two sacks.*
 
-No white. Someone had checked.
+Mireille pinned the note to Saturday labor. After two the rain stopped. Across the road a boy came out of the old inspection post to turn the flood sign over. Daniel could hear the bolt running back and forth in the metal frame while the boy tried to catch the hole. He could have told him to lift the left side a little. He was comfortable on the stool.
 
-She sent one outward update.
-
-MARKET ROAD PASSABLE.
-
-Then she took the pencil from behind her ear and wrote on the paper sheet, where the Saturday workers would see it:
+Mireille set the bitten pin below the slat for second gate. Blue for opened. The yellow bead stayed where it was. She sent MARKET ROAD PASSABLE and held her hand out for her pencil. At the bottom of the sheet, under Daniel’s crooked drawing, she wrote the list for Saturday.
 
 Jonas wants two sacks.
 
@@ -3972,671 +3720,279 @@ Ayo waited for the sentence to become less true. It did not.
 
 “No promise before either,” Alma said.
 
-Preye opened the inventory screen and moved the missing part from demo stock to field deployment. The form asked for a host.
-
-She turned the screen so Ayo could see it.
-
-“What should I call that?”
+Preye opened the inventory screen and moved the missing part from demo stock to field deployment.
 
 Ayo looked at the empty slot, the temporary terms, Caroline’s white jacket, the young parish clerk holding his light as if he had forgotten he could lower his arm, Chika already calculating what the smaller contract would cost them, and Alma waiting with her good wrench.
-
-“Hosted elsewhere,” he said.
-
-Preye entered it.
-
-The form accepted the phrase.
 
 Inside the warehouse, the music found its way back to the room. Outside, the pump kept running.
 
 ## The Exercise Layer
 
-The first rule of the Atlantic Continuity Exercise was that nobody called it war.
+When the Portuguese captain asked her to say again, Lieutenant Sanni took a breath. Efe knew it was a breath because for a week he had sat beside her on the fuel raft and heard what came between the end of one sentence and the beginning of another. Across a harbour it sounded like she had gone away.
 
-They called it degraded communications, disputed routing, humanitarian corridor stress, cable-repair protection, port continuity and heat load. They called it a realistic rehearsal. They called it readiness because readiness was a word that could stand beside clinic, ferry, desalination plant and school roof without making parents collect their children early.
+He reached for the transmit key.
 
-Lia Duarte had signed the civilian exercise schedule three months earlier in a room above Porto Grande with the windows open to the harbor and the door closed against everyone who wanted the harbor to be simple.
+“Another six metres, please, sir,” she said. Same distance. Same voice. She had addressed herself to the captain of a Portuguese escort and asked him twice to move his boat. Now the boat was moving.
 
-It was not simple.
+Efe turned to the empty chair beside him. He had wanted to say, *Did you hear her?* He went to the window instead. Down below, in the great blue bowl of Porto Grande, the first of his three Nigerian rafts came clear of the escort’s shadow. Sanni took her turn rather wide. Efe found himself leaning.
 
-On the water below Mindelo, two Portuguese escorts sat gray and small against the Atlantic glare. Between them moved things harder to name from shore: uncrewed surface skiffs with low black backs, orange rescue sleds, listening buoys, a Brazilian cable crawler carried in a cradle like a sleeping machine, and three Nigerian fuel rafts whose operators had painted names on them in letters too cheerful for military procurement. Farther out, where the exercise maps drew an electronic-weather boundary, the sea contained simulated mines, simulated spoofing, simulated drone swarms and the real possibility of someone forgetting that simulation did not make steel lighter.
+“Commander Okonkwo?”
 
-No carrier. No grand deck. No aircraft rising like a nation’s argument.
+“Yes, sir.”
 
-The ships that mattered here were smaller, more numerous, easier to lose and harder to explain on television. They listened. They hid. They passed commands through narrow beams and dumb flashes when the exercise cut bandwidth. They sent machines down to touch cables and machines ahead to ask whether other machines were mines, anchors, wreckage or bait.
+Colonel Fortes had his hand out. Efe shook it. He liked the opening of a day under a new commander, those first exchanges when both of you listened hard. Fortes had entrusted him with fuel for the Atlantic Continuity Exercise. He had learned the names of all three rafts and pronounced them correctly, which was more trouble than some of Efe’s own officers had taken.
 
-Lia cared less about the ships than about the ferry schedule.
+“Do they have to be that colour?” Fortes asked.
 
-The ferry between Sao Vicente and Santo Antao had become the exercise’s first annoyance because the morning boat was carrying school cooks, two dialysis patients, a priest with a cracked battery case, an uncle nobody admitted was important until he missed a meeting, and tomatoes that would not wait for Atlantic doctrine. The military planners had asked whether the ferry could be made available as an evacuation asset after 14:00.
+The crews had been allowed to paint the names themselves. The nearest one was pink with a cream shadow under each letter. Efe had helped with the shadow. It had taken most of a Sunday.
 
-Lia had answered no.
+“I let them choose, sir.”
 
-They had asked whether no meant impossible, politically sensitive or not yet negotiated.
+Fortes took the other chair and for a few minutes they sat looking out. Efe had been up since five and could have spent the morning like that. He knew which of the small figures down there had sweet tea in a bottle that ought to contain something else and which still had a tender head from having her hair done the day before departure. Once, when he was young, he had wanted a ship so large he could get lost in it.
 
-She had answered ferry.
+The ferry from Sao Vicente to Santo Antao was taking on crates of tomatoes. A man tried to get a second crate level on his head and the woman helping him kept taking tomatoes out of it and putting them in her bag. Both parties seemed satisfied. Beside the ferry, the Brazilian cable sled hung in its cradle over Pier Three. Lieutenant Rocha had been ready to lower it for an hour. At sea the tide was turning in his favour and would presently turn against him. On land somebody was still getting ice to the fish market.
 
-That had been the end of the first meeting and the beginning of her reputation.
+The exercise schedule had a line through the ferry after two o’clock. A military planner had wanted it for evacuations. Lia Duarte, who ran the civil side of the harbour, had drawn the line. The ordinary crossings would go on. There would be school cooks trying to get home, clinic patients with tickets, people with shopping. Efe had watched her pass the schedule back across the table three months ago. He had put a line through the ferry in his own book. He hated having something on his strength that he could send for in an emergency and discover he had never had.
 
-Now she stood in the civil coordination room wearing a linen shirt already wet at the back and watched three clocks disagree. Harbor time, exercise time, clinic heat time. Only the last one mattered to bodies, which was why everyone tried to turn it into a number they could move around a screen.
+In the next room Duarte and a young man called Tomas were already at work. Tomas had found a length of wire to get an old quay repeater talking to a new maritime set. Efe had asked him for another like it. Tomas had said yes with a distracted kindness which suggested that Efe might see his piece of wire in this life and might not.
 
-“Cable sled requests launch window,” Tomas said.
+At 13:40 the screens lost the satellite weather. Right on time. Captain Helena Moura of the Portuguese command put her head through the door and reminded the watch that a human being had to confirm every handover inside the harbour. If a call went unanswered they were to hold. The red shapes that exercise control put on the water could do no damage to anyone. The boats moving among them could.
 
-Tomas was twenty, municipal IT by appointment, radio amateur by temperament and the only person in the room who could make the old quay repeater speak to the new EU maritime box without either machine reporting insult. His grandmother sold cachupa near the ferry gate and had given Lia one instruction before the exercise began:
+Tomas got the weather from three people ashore. Wind due to shift in eleven minutes, said a man on the hillside. Efe had walked up there that morning along Rua Dois. He’d stopped at the top to get his breath. An old man in carpet slippers had stood beside him for a while, watching the ships. Neither had had much of the other’s language. Efe had enjoyed the company.
 
-Do not let the foreigners borrow the island and return a diagram.
+Rocha came by at a trot. “Dona Lia. Pier Three?”
 
-“Which cable sled?” Lia asked.
+“After the fish ice.”
 
-“Brazilian.”
+“How much is left? I lose the repair window when the tide turns.”
 
-“Which window?”
+“I’ll ask.”
 
-“Before the tide turns.”
+Rocha waited at her door. Efe called Sanni to find out how near she could get to the cable sled when it returned. He had put her at Pier Two, where she would have shade in the afternoon and room to turn. She told him what he needed and added that they had lost a spoon over the side. He heard a protest behind her about whose spoon. He let them get on with it.
 
-“Everything wants before the tide turns.”
-
-“The tide is popular today.”
-
-She took the request from his screen. The Brazilian cable team had written it properly: launch from Pier Three, under Portuguese escort, Nigerian fuel raft standing by, Cabo Verde harbor authority to clear local traffic, civil clinic loads unaffected.
-
-That last line was the problem. Civil clinic loads were always affected by something. If a ferry was delayed, relatives arrived late. If relatives arrived late, cooling chairs stayed occupied longer. If cooling chairs stayed occupied longer, the desalination pump on the west loop lost its evening priority. If the west loop lost priority, the houses above Ribeira Bote became households in three different registers and one old woman would send Lia a voice note calling her mother by her full name.
-
-“Tell them Pier Three after the fish ice clears,” Lia said.
-
-“They asked for now.”
-
-“Then tell them now after the fish ice clears.”
-
-Tomas grinned and sent it.
-
-The exercise room beside theirs belonged to the militaries. That was not the official language. Officially, the rooms were paired: civil continuity and readiness coordination. In practice, one smelled of coffee, dust, warm cables and people who had brought their own extension cords. The other smelled of cold air, new plastic and uniforms kept dry by priority.
-
-The door between them stayed open because everyone wanted trust visible from the hall.
-
-Through it, Lia could hear Captain Helena Moura of the Portuguese maritime command speaking in the flat voice of a woman who had learned to make urgency sound reusable.
-
-“No autonomous release inside the harbor envelope. Human confirmation at each handover. If you cannot reach the human, you hold.”
-
-Someone from the US support cell answered, “Even for simulated inbound?”
-
-“Especially for simulated inbound. If the machine learns bad manners in practice we will meet them again under stress.”
-
-Lia liked Moura for that.
-
-She liked Commander Efe Okonkwo too, though less comfortably. The Nigerian logistics officer had arrived with two phones, no visible patience and the unsettling habit of being right before other people had finished explaining why they were not late. He understood ports as places where paperwork came after weight and before blame. He had spent the morning saving the exercise from itself by moving fuel, water and battery sleds between piers the maps considered equivalent.
-
-They were not equivalent. Pier Two had shade after fifteen hundred. Pier Three had deeper water and a dockmaster with gout. Pier Four had a bollard everyone trusted except the family whose cousin had welded it.
-
-Okonkwo remembered these things after being told once.
-
-That made him useful.
-
-It also made Lia wary.
-
-At 13:40 the exercise cut satellite weather. A blue banner crossed every shared screen:
-
-EXTERNAL WEATHER DEGRADED.
-
-The room exhaled. This was scheduled.
-
-Tomas switched to the island weather net. Three volunteer stations answered: one school, one farm, one man above the harbor who owned too many thermometers and considered that a civic position.
-
-“Wind shift in eleven,” Tomas said.
-
-“From who?”
-
-“Thermometer man.”
-
-“Call it nine.”
-
-The Brazilian cable officer, Lieutenant Rocha, appeared in the doorway. He was short, sun-dark, bald by choice or surrender, and carried his tablet flat against his chest as if the next person who asked for a clean answer might try to steal it.
-
-“Dona Lia,” he said. “Pier Three?”
-
-“After fish ice.”
-
-“How much longer? I lose the repair window when the tide turns.”
-
-He looked over her shoulder at the civil board. The board did not show money. It showed consequence: clinic chairs, ferry bodies, ice, fuel, pier weight, school kitchens, desalination, road shade, low-bandwidth relays. Some items carried numbers. Some carried names. Some carried only a blank square, which meant ask locally or lose the right to know.
-
-“If I move the ice, I lose the market before tomorrow,” Lia said. She reached for the quay channel. “I’ll find out how much is left.”
-
-Rocha stayed in the doorway, his tablet still against his chest.
-
-The military room grew louder.
-
-An American voice said, “Swarm inject active.”
-
-On the harbor display, simulated loitering drones appeared as red flecks beyond the envelope. The flecks moved quickly until the Portuguese electronic-warfare team lit the outer water with false traffic, false weather and a series of polite lies about where the escorts were. Three red flecks wandered into nonsense. Two turned back. One pressed on and disappeared when a Brazilian uncrewed skiff cut across its predicted path, broadcasting nothing at all.
-
-“Kill?” Tomas asked.
-
-“Confusion,” Lia said.
-
-“Better?”
-
-“Cheaper.”
-
-The exercise wanted the cable sled launched under degraded conditions. The Brazilian team wanted the tide. The Portuguese wanted the harbor envelope clear. The Nigerians wanted fuel where the sled would actually return, not where the plan had imagined it. The US support cell wanted the spoofing layer to be counted as contested enough for their report. Cabo Verde wanted the ferry not late enough to become politics.
-
-Lia looked at the fish-ice timer.
-
-“Seven minutes,” she said to Rocha.
+“Seven minutes,” Duarte told Rocha.
 
 “I need six.”
 
-“That is why I said seven.”
+He set off back down the stairs.
 
-He gave a small bow and vanished.
+At 13:52, a chair in the clinic at Monte Sossego came up amber on Efe’s display. There was a woman in it, still drawing cooling from the western loop. The clinic and the water pumps shared that supply. She should have been on the ferry. Somebody had sent her household a warning meant for dock workers and now the son who was coming to take her aboard was at a school, waiting for the exercise traffic to clear. Efe could see the little turn he had taken away from the harbour, as neat as the bend in a piece of wire.
 
-At 13:52 the clinic cooling strip turned amber.
+Next door Duarte said, “Find the son.”
 
-Not red. Amber.
+“I have him,” Efe said.
 
-Amber was the color of questions that could become accusations if ignored.
+She came through. He held his display up for her. He had already allowed for the climb on Rua Dois, knew where a cart could go up empty and turn in the courtyard and come back down with the young man in it. He was about to give her the time when she put her hand flat on the glass.
 
-The western loop was drawing harder than forecast. A cooling chair in Monte Sossego had failed to release because the patient assigned to it had not boarded the ferry. The patient had not boarded the ferry because her son had decided the exercise crowds would make the crossing unsafe. The son had decided that because the household movement layer had sent him a route warning intended for dock workers, not families, because somebody in the exercise had classified both as harbor-adjacent.
+“Why can you see that?”
 
-Lia closed her eyes.
+He could still see the end of the road between two of her fingers.
 
-“Find the son,” she said.
+“It’s the readiness view,” he said. “You asked for him.”
 
-Tomas moved one hand to the civil contacts board.
+“I left that roof blank myself.”
 
-In the military room, Okonkwo said, “I have him.”
+He looked to Moura. He knew it was possible to see more here than on the civil side. He had understood that nobody in the other room was supposed to have to look at everything he looked at. Until that moment it had not occurred to him that Duarte could walk ten steps and give him something to be ashamed of having seen.
 
-Lia opened her eyes.
+Moura joined them. “Operational units don’t get the records. What the commander has there is for deconfliction.”
 
-Okonkwo stood at the shared threshold with his own display angled toward Moura and the American support officer. On it, a route thread ran from a hillside household to the ferry gate, then bent away toward a school courtyard where families had been told to wait if harbor traffic thickened. Beside the route was a clinic cooling estimate, the mother’s chair number, ferry capacity, pier weight, and a small roof-access marker for one of the volunteer relay roofs, a marker Lia recognized because she had made it blank herself.
+Duarte took her hand away. “There’s a woman’s chair number. You can follow her son home from here. Who agreed you could have the roof?”
 
-She crossed the room in five steps and put her hand over the screen.
+She had looked at three things on his screen before he had got out a word about the cart. He remembered how long she had taken over the schedule. She had gone through that thing with a pencil.
 
-Okonkwo stopped talking.
+“The son’s at Escola Nova,” he said. “Give me a harbour cart. We can have him there in six minutes.”
 
-Not guilty.
+“Where did you get six minutes?”
 
-Surprised.
+“I walked Rua Dois this morning.”
 
-“Why can you see that?” Lia asked.
+That much, at least, she ought to grant him. He had worn a blister at the heel to find out what was actually up there.
 
-The civil room went quiet first. The military room followed after half a beat, which told Lia exactly where the delay lived.
+“We’ll call the school,” she said.
 
-Okonkwo looked at her hand, then at her face.
+“That costs three minutes. His mother’s still in that chair.”
 
-“Because otherwise the exercise cannot run.”
+“Then we spend them. Tomas, ask if he wants the ferry. Leave the chair number out of it.”
 
-“That is not an answer.”
-
-Moura came to the threshold. “It is a readiness view.”
-
-“It is household movement, clinic cooling and a roof marker.”
-
-“Fused for exercise deconfliction,” the American officer said.
-
-He was a colonel named Hayes. Lia had not disliked him before that sentence.
-
-Tomas stood very still behind her. On the civil board, the clinic strip remained amber. The ferry timer fell under four minutes.
-
-“That roof marker is blank in the civil view,” Lia said.
-
-Okonkwo glanced at Moura.
-
-There. Not guilt. Knowledge.
-
-“It should not be visible to you,” Lia said.
-
-“It is visible to readiness,” Moura said.
-
-“I am readiness for this harbor.”
-
-“You are civil readiness.”
-
-The distinction arrived clean and dry and already used.
-
-Lia took her hand from the display. The roof marker stayed where it was.
-
-“Who authorized this view?”
-
-“The exercise authority,” Hayes said.
-
-“Whose?”
-
-He looked to Moura. Moura looked to the exercise director at the far table. The exercise director, a Cabo Verdean colonel named Fortes, did not look away. That was something, though not enough.
-
-“Show me the source,” Lia said.
-
-“We do not have time,” Rocha called from the harbor door. “Tide.”
-
-“Clinic,” Tomas said.
-
-“Ferry,” someone else said, too quietly to own it.
-
-There it was. The room’s strongest argument: not words, bodies waiting inside time.
-
-Okonkwo said, “The son is at Escola Nova courtyard. If we send the harbor cart by Rua Dois, he reaches the ferry in six minutes.”
-
-“You do not know that from the view,” Lia said.
-
-“No. I know Rua Dois from this morning.”
-
-Moura said, “Duarte.”
-
-“No.”
-
-The word was small enough that everyone heard it.
-
-“We are not using that route from your display.”
-
-Okonkwo’s jaw tightened. “Then the chair stays occupied.”
-
-“We call Escola Nova.”
-
-“That adds three minutes.”
-
-“Then we spend them.”
-
-Rocha said something in Portuguese under his breath that was not meant for the exercise record.
-
-Lia pointed to Tomas. “Call the school. Ask if the family wants the ferry. Do not say chair number.”
-
-“If they ask why?”
-
-“Say his mother is waiting and the harbor is still open.”
-
-Tomas called.
-
-Moura stepped closer. “If this were not exercise?”
-
-“It is.”
-
-“That is not an answer either.”
-
-“Good. Now we both have one.”
-
-Okonkwo closed his display.
-
-That made Lia angrier than leaving it open would have.
+Efe closed his display.
 
 “Do not hide it now.”
-
-He looked at her.
 
 “You covered it.”
 
 “Because you should not have had it. Not because I wanted it gone before the room saw.”
 
-Fortes rose from the far table.
+More people had come to the open door. If he lifted the cover the Americans would see it too, and the runner standing there with somebody’s lunch in a paper sack.
 
-“Screen open,” he said.
+“Screen open,” Fortes said, getting up from the far table.
 
-Okonkwo did not move.
+Efe kept his hand where it was until the colonel came beside him.
 
-“Commander,” Fortes said.
+“Commander.”
 
-Okonkwo opened the display again and set it on the table between the rooms.
+“Yes, sir.”
 
-The image looked smaller lying flat: colored paths, numbers, capacity markers, a family route bent by a warning meant for someone else, a clinic cooling line borrowed into military time, a blank roof made visible because somebody had decided blankness interfered with realism.
+He opened the display and set it on the table. The order was a relief. Fortes stood there and took the looks of the people who came forward. Efe would have done as much for any officer under him. When he looked across at Duarte he found she was still looking at him.
 
-Tomas said, “School has him.”
+“School has him,” Tomas called. “He’ll come if he doesn’t have to get his mother through the crowd at the gate.”
 
-“Does he want ferry?”
+“Give him Gate C,” she said.
 
-“He says yes if the gate is not crowded.”
+Hayes from the American support cell said Gate C was closed.
 
-“Tell him Gate C. No exercise traffic.”
-
-“Gate C is closed,” Hayes said.
-
-Lia stared at him.
-
-“Exercise closed,” he said.
-
-“Open it,” Fortes said.
-
-The gate opened.
-
-The son reached the ferry in seven minutes, not six. His mother left the cooling chair three minutes after that. The clinic strip returned to blue. When the clinic log came in later, the western loop had stayed under the next shedding step by less than a minute. The cable sled missed the first tide window. Rocha did not forgive anyone, but he kept the sled in its cradle and fought for the second. The ferry left late enough for the tomatoes to become everyone’s joke and not late enough for the market to punish them.
-
-The exercise continued because exercises were built to survive revelations.
-
-At 16:20, Lia was asked to attend the interim review.
-
-The review room had too much air-conditioning and not enough chairs. Military people stood easily. Civilians occupied chairs with the moral force of people who had not worn the shoes.
-
-On the main display, the exercise director’s staff had frozen the disputed readiness view. They had blurred the household identity, removed the chair number and replaced the roof marker with a gray block labelled ACCESS STATE MASKED.
-
-This improved nothing. It only showed that the machine knew how to put clothes on after being seen.
-
-Colonel Fortes opened the review.
-
-“We have an issue of visibility.”
-
-“No,” Lia said. “We have an issue of fusion.”
-
-Moura folded her hands behind her back.
-
-Hayes looked as if he had been told not to speak first and was obeying with difficulty.
-
-Okonkwo stood near the side wall, eyes on the display. He had helped the son reach the ferry. He had also used a view he should not have had.
-
-Fortes said, “Captain Moura, explain the readiness view.”
-
-Moura did not look pleased or trapped. She looked tired in a way Lia trusted less than defensiveness.
-
-“The view is generated from liaison feeds under exercise authority. It is used for deconfliction only. It does not expose raw records to operational units.”
-
-“It exposed enough,” Lia said.
-
-“It also cleaned up after itself.”
-
-Moura looked at her.
-
-“Your exercise misclassified the son,” Lia said. “Your warning moved him away from the ferry. Then your hidden view found him.”
+“Exercise closed?” Fortes asked.
 
 “Yes.”
 
-“That is not rescue. That is recovery from your own mistake.”
+“Open it.”
 
-“Today, partly. Under smoke, rumor, failed relays or crowd panic, the first bad classification will not care who made it.”
+Tomas made the call. Seven minutes. Efe had said six. The young man reached the ferry and three minutes later the chair released. Efe sat down very suddenly. He had been on his feet half the morning without noticing his heel and now the damned thing throbbed all the way up his leg.
 
-Lia hated that answer because it did not excuse anything and still touched the right wound.
+The ferry got away. As the stern cleared, he caught a last glimpse of somebody in a white shirt bending to pick up a tomato that kept rolling the width of the deck. Down at Three, the tide had turned. Rocha’s machine was still hanging where it had been. Efe called his lieutenant and gave her the new time for the second window. Then, although the chair had gone blue and he had seen it go, he went next door to ask Tomas if the woman had got aboard all right.
 
-Hayes broke his silence. “This architecture is standard for allied continuity exercises.”
+“She did, yes. He met her. That bit went all right.”
 
-“Since when?” Tomas asked from behind Lia.
+Efe thanked him and leaned on the doorframe to get his shoe off. Tomas opened a drawer and offered him a sticking plaster without getting out of his chair.
 
-No one had invited him. No one corrected him.
+At the interim review at 16:20 somebody had made the woman’s chair number disappear. The household was a blur. The roof had become a grey square. Efe stood along the side wall. All afternoon he had been waiting to tell them how close it had been on the western loop. The clinic had checked. Less than another minute at that draw and they would have had to start cutting power elsewhere on the loop. Now, with all three marks removed, he wanted to put the picture back the way it had been when he used it. He was surprised at how personally he took this tidying up.
 
-Moura answered.
+“Who did that?” he asked Moura.
 
-“Since before Meridian in some forms. After Meridian, the rules changed.”
+“My staff. I asked them to. There are people at this meeting who have no business with her chair number.”
 
-“I remember,” Lia said.
+“Understood, ma’am.”
 
-“So do we.”
+It was a perfectly decent answer. He kept on disliking the picture.
 
-“Then why did you keep it?”
+Fortes called the review to order. He gave the floor to Duarte.
 
-Moura looked at Fortes. He gave a small nod.
+“I signed for liaison,” she said. “That means if he needs to know where a family is, he comes into my room and asks. He found that boy before Tomas could even lift a phone. To do that he has to have the family, the clinic and the ferry together. How long have you had them together?”
 
-“We kept liaison access,” she said.
+Moura answered her. “We started with a table of names. People you could call. After Meridian that was as far as anyone here wanted to go. We held a hospital transfer in Lisbon waiting for a man who could tell us where the bed was. By the time we got him they had given it away.”
 
-“This is not liaison.”
+“In an exercise?” Tomas asked.
 
-“It became more than liaison.”
+“Yes. An exercise. I would have preferred to move the patient successfully the second time. We made up packets of things you had to know for a transfer, and people filled them in before we asked. We kept adding to them. Eventually the readiness staff could see where the difficulties were going to be without anybody making a call.”
 
-“By accident?”
-
-“By exercise.”
-
-“The first post-Meridian tables were human. Clean, slow, and always stale. We lost a hospital transfer in Lisbon during an exercise because capacity was confirmed through the wrong chain. We lost a fuel convoy in Recife because port weight and civilian repair access arrived eighteen minutes apart. We lost a school evacuation here, on paper, because household movement could not be viewed beside heat exposure. Each time, the after-action review said the liaison rule had protected the boundary and failed the body.”
-
-Lia heard someone shift behind her.
-
-“Simulated body,” Tomas said.
-
-Moura looked at him. “Yes.”
-
-“Then the templates came,” Moura said. “Then pre-filled packets. Then automated deconfliction with human confirmation. Safeguards remain. Raw access remains restricted. Use is logged.”
-
-“And the blank roof?”
-
-“The algorithm should not have displayed that marker.”
-
-“But it had it.”
+“Including a roof I’d deliberately taken off.”
 
 “Yes.”
 
-Lia waited.
+“Your own warning put him in the schoolyard. Then you found him.”
 
-Moura said, “The agreement banned automated command fusion. It did not ban readiness deconfliction.”
+“Today, yes. Somebody else could send the wrong warning tomorrow,” Moura said. “Or his mother could tell him the gate looked dangerous. What would you like the officer standing here to do then?”
 
-The room stilled.
+Efe knew that she meant him. He had been waiting for the floor and now he would have preferred another minute to think. He thought of the runner with the lunch sack. Had the man been able to see the number over his shoulder? He had no idea.
 
-Not because the sentence was loud. Because it had been ready.
+“The agreement banned automated command fusion,” Moura went on. “It did not ban readiness deconfliction.”
 
-Fortes closed his eyes once.
+Duarte laid her signed schedule out on the table. “Where on this did I say you could do it?”
 
-Lia said, “You hear yourself?”
+Moura gave the sheets her attention. Efe was grateful to her for going to the trouble of reading them. “You didn’t, Dona Lia. I’m telling you how we came to have it. And why a commander will be asked afterwards what she knew about a delay which cost somebody their life.”
 
-“Every word.”
+“Asked by whom?” Duarte said.
 
-“No. You hear doctrine.”
+“The inquiry,” said Hayes.
 
-Moura’s face changed then. Not much. Enough.
+“By the person who dies during the delay, if they could,” Efe said. It sounded odd in his own ears, saying that to a room of people with the woman safely across the water. But he meant it. He would have wanted her to know that somebody had got up.
 
-“Dona Lia, we complied with the liaison rule until the liaison rule killed the exercise.”
+“And who is blamed by the person made visible?” Duarte asked him.
 
-“It did not kill anyone.”
-
-“That is why it was exercise.”
-
-“And if the exercise says a boundary kills people, you keep the system that crosses it.”
-
-“We keep the system that lets a commander know what they will be blamed for not knowing.”
-
-There it was.
-
-Not triumph. Not confession. Something worse in its neatness: a professional belief that had worn grooves into itself.
-
-“Blamed by whom?” Lia asked.
-
-Moura did not answer quickly enough.
-
-Hayes said, “The inquiry.”
-
-Several people looked at him with sincere dislike.
-
-Okonkwo spoke for the first time.
-
-“By the person who dies during the delay, if they could.”
-
-Lia wanted that to be wrong.
-
-It was not wrong enough.
-
-“And who is blamed by the person made visible?” she asked.
-
-Okonkwo looked up.
+He considered saying *Me*. It was his display. He would willingly have sat with the woman if she had wished to take it up with him. After the exercise he would take his three rafts away and she would have to find out his name, his service, even that he had seen her. She might go back to that chair a dozen times.
 
 “Usually no one,” he said.
 
-The review room had been designed for screens. It was very bad at silence.
+Fortes had the breach entered in the record over Hayes’s objection. For the rest of the exercise they would use civil liaison. Efe closed the readiness view for the second time that day. This time there was a part of the harbour he had to give up with it, and he was sorry. He could still see it in his head.
 
-Colonel Fortes walked to the display and touched the gray block where the roof marker had been.
+Rocha was waiting for permission to speak. His poor scalp had gone pink where the sun had caught him.
 
-“This island hosted the exercise,” he said. “Not a test extraction.”
+“If I have to wait for the pilot to get the pier weight confirmed again, the second window goes too,” he said. “What do you want me to put in the cable report?”
 
-“Agreed,” Moura said.
+“Put down what it costs,” Fortes said.
 
-“No,” Lia said. “Recorded.”
+“I will. I have a cable broken in the scenario and I may get one pass at it.”
 
-Fortes nodded.
+Duarte rolled up her paper. “My island is not a scenario.”
 
-“Recorded.”
+“No, Dona Lia,” he said. “It isn’t.”
 
-Hayes said, “If we record this as a breach, the exercise results become non-comparable.”
+By the time Efe got down to Pier Two the shade had reached his rafts. Sanni had persuaded somebody ashore to part with three enamel bowls. His people were eating sitting down for the first time since breakfast. He was glad of that. He wanted their legs under them that evening when a tired crew would have to get from something low and moving onto something high and moving differently. He squatted on his heels beside them and accepted the bowl Sanni offered. A little skin of oil closed over the hollow his spoon made in the beans.
 
-“Good,” Lia said.
+The clinic wanted fuel for emergency cooling. There was enough in the desalination reserve if the water people could spare it. That morning he could have told in a minute what they had drawn and where they expected to be by dark. Now he had a phone number. He rang it while he ate. The man who answered wanted to know what level the header tank had reached. Efe asked him how he was meant to find that out.
 
-He looked at her.
+“Hold on. I’m sending somebody up the steps.”
 
-“Comparable to what?”
+Efe held on. Somebody on the raft took the bowl gently out of his hand and he heard a spoon scrape the bottom. He was still hungry. The man came back with a number but couldn’t release the reserve himself. The woman who could was at the pump house. He gave Efe her name and put him through.
 
-“Prior allied continuity runs.”
+“Please don’t start again,” Efe said when she answered. “I’ve spoken to two men. Somebody has been upstairs for me. I’m told you can say yes.”
 
-“The ones with the same hidden view?”
+“I can also say in twenty minutes. My pump’s running. It’ll finish filling then.”
 
-He stopped.
+“All right,” he said. “Thank you. I’ll be here.”
 
-Moura took the blow without helping him.
+He put the phone away. The orange rescue skiff outside the harbour was still waiting for a watcher to identify some small boats. There had been time to identify them three times, he thought. He had no way of knowing why it was taking so long. The far crane came down and after a while went up again with nothing in its jaws. Somewhere behind him a woman was singing the same two lines in Portuguese. Just as he thought he had learned the second she found a third.
 
-Fortes said, “The exercise continues.”
+“Sir?” Sanni had come to sit beside him on the edge. “Can I let Adamu ashore? He’s supposed to go and have a crown put back on. It’s in his pocket.”
 
-Lia almost laughed. It would have been the wrong sound, but not the wrong feeling.
+“How long has it been in his pocket?”
 
-“Under what view?” she asked.
+“Tuesday.”
 
-“Civil liaison view,” Fortes said.
+“Give him the afternoon.”
 
-Moura said, “That will slow cable repair and medical routing.”
+She peeled the foil off a small square of something and put it in her mouth. He waited for her to offer him one. It appeared to have been the last.
 
-“Yes.”
+“I heard you with the captain this morning,” he said. “You did that well.”
 
-“The exercise will fail some injects.”
+“I wanted another two metres, sir. When he started moving I was so pleased I let him stop.”
 
-“Then it will learn something new.”
+He had been pleased too. There had seemed room enough from the window. She licked the foil and began to fold it up very small.
 
-Rocha, who had stood by the back wall saying nothing with impressive violence, lifted his tablet.
+“Have you ever had a crown put back?” she asked. “He asked me if they’d give him anything for it.”
 
-“The second tide window is gone if we slow.”
+Efe had all his teeth. He opened his mouth to show her and remembered halfway through the gesture that there was a limit to what she could reasonably be asked to admire. She looked anyway. Then she picked her feet up and went to find Adamu.
 
-“Then you report that,” Lia said.
+The call came after twenty-four minutes. Sanni took the raft across. Efe was left standing on the pier with Adamu, who had taken the little ivory cap out of his pocket and was washing it in the last of somebody’s drinking water. He wanted Efe to look and see if he had it the right way up. The cable sled launched late. When Rocha got the crawler back aboard there was a part of the cable he could give no account of. Two people who had put their rooftops at the service of the harbour declined to have them used in the military exercise, and the Americans had to strike through a score they had been counting on.
 
-“I report that civilian masking cost the repair.”
+At 18:30 Fortes called Efe back upstairs. It was still very bright on the water and for a moment he had trouble seeing the words on the screen. The final question asked whether, under contested conditions, they had been able to count on help from the island’s civil mesh. Available, available with delay, unavailable. The empty box waited beside each answer.
 
-“You report that the island refused a hidden source.”
+“Which would you have me put?” Fortes asked Duarte.
 
-“My cable is still broken in the scenario.”
+“None.”
 
-“My island is not a scenario.”
+The colonel turned to Efe. He had the voices of the water people fresh in his ear. “Available by request, sir.”
 
-He lowered the tablet.
+“And the next commander puts in a request and gets told no,” Duarte said. “What have we just promised him?”
 
-“No,” he said. “It is not.”
+“Available through local refusal points,” Tomas said from the next room.
 
-The next two hours went badly.
+Moura asked him to repeat it. He came over to read the words as Fortes entered them.
 
-The cable sled launched late and returned with incomplete inspection data because the harbor pilot would not clear a route based on masked pier-weight confidence. A Portuguese rescue skiff held outside the inner envelope until a human watcher confirmed that a cluster of small boats were exercise observers, not families moving away from the heat. The Nigerian fuel raft waited beside Pier Two while three people argued whether emergency cooling at the clinic could borrow fuel from the desalination reserve. The US support cell lost its clean spoofing score because two civilian relays refused to label their rooftop antennas as available for military signal bounce.
+“I don’t much like being a refusal point,” Duarte said. “I can work with it.”
 
-Nothing broke.
+“It will be read as unreliable,” Hayes said.
 
-Nothing sang either.
-
-At 18:30, as the light flattened over the harbor and the water turned hard and bright, the final exercise inject asked whether civil mesh support was available under contested conditions.
-
-There were three prepared answers.
-
-AVAILABLE.
-
-AVAILABLE WITH DELAY.
-
-NOT AVAILABLE.
-
-Lia looked at Fortes.
-
-He looked at Moura.
-
-Moura looked at the harbor, then at the civil room where Tomas was pretending not to listen and failing with discipline.
-
-“None of them,” Lia said.
-
-“We need an exercise state,” Hayes said.
-
-“Then write one.”
-
-“The format–”
-
-“Has had a difficult afternoon.”
-
-Okonkwo came to the table. He had spent the last hour moving fuel under slower rules and looked older for it.
-
-“Available by request,” he said.
-
-Lia shook her head.
-
-“That is too clean.”
-
-“Available by named request?”
-
-“Names travel badly.”
-
-“Available through local refusal points,” Tomas said from the other room.
-
-Everyone turned.
-
-He lifted both hands. “I am not here.”
-
-Lia disliked it at once. It made people sound like switches.
-
-Fortes repeated it softly.
-
-“Available through local refusal points.”
-
-Moura considered the words. “That will not satisfy readiness.”
-
-“No,” Lia said.
-
-“It is also not false.”
-
-“No.”
-
-Hayes said, “It will be read as unreliability.”
-
-“By whom?”
+“By whom?” she asked.
 
 “People who fund ships.”
 
-“Then perhaps they should learn what they are buying.”
-
-Okonkwo touched the edge of the table once, a small private drumbeat.
+It occurred to Efe that even with its poor score this afternoon’s exercise would become the first page in the folder for the next one. He knew because it was what he did himself. He had come to Mindelo with the last port’s papers on his knee and changed the names in pencil on the flight.
 
 “Add expiry,” he said.
 
-Lia looked at him.
+Fortes took his hands off the keys. “When?”
 
-“Readiness will reuse anything that does not die.”
+“Exercise-specific,” Duarte said. “Expires at review.”
 
-He did not say we. He did not say they.
+Fortes put it in himself. Twice he had to confirm that he intended to close the exercise on that answer. Then it was done. They had two successful rescues, a late launch, part of a cable still to inspect and a breach whose entry Hayes wanted formally to dispute. The clinic’s estimate was that the outcome on the western loop would probably have been worse if Efe had not seen where the son had gone. He read it twice. It mattered to him that it was in there.
 
-“Available through local refusal points,” Lia said. “Exercise-specific. Expires at review.”
+Downstairs a few of his people had changed into shore clothes. It always did something to his eye. The little stoker on the last raft put on a beautiful pair of yellow trousers and gained inches. Someone whistled at him. He turned all the way round for them with his arms out.
 
-Fortes entered it himself.
+Across the harbour the ferry was making another crossing to Santo Antao, its ordinary lights on. Duarte and Moura were standing at the rail together. Efe lifted his hand and saw that neither of them had noticed him. He went on down to the landing.
 
-The system objected to the state.
+They had brought the rescue sleds in. One of the orange ones had got in between the landing and his raft and kept interrupting a story a sailor was trying to tell, knocking so loudly against the boards that the man had had to go back to the beginning twice. Efe put his boot on its side and held it still.
 
-He overrode it.
-
-The exercise closed at sunset with incomplete scores, delayed launches, one disputed breach, two successful rescues, a cable report missing its cleanest window and a clinic heat outcome the log said would probably have been worse if Okonkwo had not seen what he should not have seen.
-
-Nobody knew where to put that.
-
-Later, after the observers left and the military room finally warmed enough to smell human, Lia found Moura outside beside the harbor rail. The Portuguese escorts had turned on their low lights. The uncrewed skiffs were being hauled back aboard by people who looked too tired to be replaced by machines. Across the water, the ferry was making another crossing to Santo Antao, its ordinary lights on.
-
-“You were right about the son,” Lia said.
-
-Moura did not answer.
-
-“I hate that,” Lia added.
-
-“So do I.”
-
-They stood with that awhile.
-
-Moura said, “If I had not had the view, I would have asked for it.”
-
-“I know.”
-
-“If refused?”
-
-“You would have found another way.”
-
-“Probably.”
-
-“That is why we are afraid of you.”
-
-Moura accepted it without performance.
-
-“That is also why you call us.”
-
-Lia watched the ferry. She thought of the earlier crossing: tomatoes, school cooks, a cracked battery case, a son who had reached the gate late and a mother who no longer needed the cooling chair.
-
-“Yes,” Lia said.
-
-Moura nodded once.
-
-Below them, a small orange rescue sled bumped against the quay until a sailor put one boot on its side and held it still.
-
-It stayed there under his boot, bright with salt and use.
+“Go on,” he said. He had missed the beginning himself.
 
 # Mind
 
@@ -5196,15 +4552,7 @@ Nikhil looked at the final map.
 
 “Parts of it,” Aditi said.
 
-The system requested a closing category.
-
-Nikhil entered:
-
-FESTIVAL HEAT VARIANCE.
-
-The system accepted it.
-
-Jaya lifted her head when the approval tone sounded.
+Jaya drew her screen closer.
 
 “Don’t,” Aditi said.
 
@@ -5614,12 +4962,6 @@ Rania did.
 
 “The difference between capacity secured before and after public status recognition.”
 
-There it was, in the softest voice in the room: the product.
-
-Safety, yes. Resilience, yes. Preparedness, if you could pay early enough.
-
-Firstness.
-
 Ben placed a second seal on the model drawer.
 
 Matteo’s anger finally lost its manners.
@@ -5781,16 +5123,6 @@ Elena looked through the glass wall. Matteo stood near the reception desk, speak
 Rania’s mouth tightened.
 
 “That was already the world.”
-
-“Yes.”
-
-“We made it measurable.”
-
-“And billable.”
-
-Rania looked at the water she had not drunk.
-
-“That too.”
 
 At 09:30, Elena issued the interim containment decision.
 

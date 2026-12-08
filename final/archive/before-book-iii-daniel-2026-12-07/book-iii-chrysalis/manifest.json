@@ -1,0 +1,313 @@
+{
+  "book": "III",
+  "title": "Chrysalis",
+  "series": "Emergence",
+  "source_epub": "../archive/before-series-cover-and-layout-2026-12-04/EMERGENCE-BOOK-III.epub",
+  "source_sha256": "92dc706ae96b953d55c1349a639c0f6ad19744118bf61050f47bf73ee8561e4a",
+  "extracted": "2026-12-04",
+  "markdown_format": "markdown-smart",
+  "documents": [
+    {
+      "file": "000-title-page.md",
+      "kind": "front matter",
+      "title": "Title page",
+      "headings": [
+        "Chrysalis"
+      ],
+      "source": "EPUB/text/title_page.xhtml",
+      "spine_position": 1,
+      "linear": "yes",
+      "source_sha256": "207d3b6f2a3912e0867627a0858b420cecd6df77fb8c391f279dc5c5ca93b3cc",
+      "current_markdown_sha256": "9927d18c728e95adf79074d42e1d5f68ebbb434740683b384de026919d744356"
+    },
+    {
+      "file": "001-title.md",
+      "kind": "front matter",
+      "title": "Title",
+      "headings": [
+        "Chrysalis"
+      ],
+      "source": "EPUB/text/ch001.xhtml",
+      "spine_position": 2,
+      "linear": "yes",
+      "source_sha256": "79e1bca3c8cdd5d92eb886de395afb36ee519d1150a29de711767ca5092c82ad",
+      "current_markdown_sha256": "7bced41f0968bdf8742ec402cdefc6b6804d070f189ec8f8ab44c2d0aa970649"
+    },
+    {
+      "file": "002-before-chrysalis.md",
+      "kind": "recap",
+      "title": "Before Chrysalis",
+      "headings": [
+        "Before Chrysalis"
+      ],
+      "source": "EPUB/text/before-chrysalis.xhtml",
+      "spine_position": 3,
+      "linear": "yes",
+      "source_sha256": "04896d6c59016c6a0ea464da8d5a6a689b4f26b0110d91d55044b7e070367c54",
+      "current_markdown_sha256": "d407fa9c6b8c8bb14cf46d5b915c7232a406fda3a7926f1645d928cd8b411383"
+    },
+    {
+      "file": "003-body.md",
+      "kind": "movement",
+      "title": "Body",
+      "headings": [
+        "Body"
+      ],
+      "source": "EPUB/text/ch002.xhtml",
+      "spine_position": 4,
+      "linear": "yes",
+      "source_sha256": "dc82839ffa4f2f61a407a9ceb93e8b72021847f8f2bde3737383112ea178b314",
+      "current_markdown_sha256": "4b36ff871e096e2f1a69429480295b741d5830c21c6175d0ec61bf9452055337"
+    },
+    {
+      "file": "004-the-shaded-line.md",
+      "kind": "chapter",
+      "title": "The Shaded Line",
+      "headings": [
+        "The Shaded Line"
+      ],
+      "source": "EPUB/text/ch003.xhtml",
+      "spine_position": 5,
+      "linear": "yes",
+      "source_sha256": "a99a614de878fcdbd95bbbf49cce7efeaca7e2d77783cb5e359c417c5cd873e8",
+      "current_markdown_sha256": "2571a1c37d46b4205a325dfac37b4e49812a0c494dcbd6e665d6bd7521e3bc20"
+    },
+    {
+      "file": "005-the-white-run.md",
+      "kind": "chapter",
+      "title": "The White Run",
+      "headings": [
+        "The White Run"
+      ],
+      "source": "EPUB/text/ch005.xhtml",
+      "spine_position": 6,
+      "linear": "yes",
+      "source_sha256": "5e48f1568b31c52c793cae43eb066139c8373b36651390234e2423cf2fd7c8e5",
+      "current_markdown_sha256": "7d5706bf19cb613e863e7213eecf0acdbe9a2f3ee0c308dc1b8cf33846c97fbd"
+    },
+    {
+      "file": "006-the-borrowed-shift.md",
+      "kind": "chapter",
+      "title": "The Borrowed Shift",
+      "headings": [
+        "The Borrowed Shift"
+      ],
+      "source": "EPUB/text/ch006.xhtml",
+      "spine_position": 7,
+      "linear": "yes",
+      "source_sha256": "ebd4af88b3093a5bf5db5dee5b75cf0f18830b67ffce25d5b252169dde4846e5",
+      "current_markdown_sha256": "8e0431bc1f2cec00824abe6c0ae9098a532d7c89a36466ce69493d011dc5cfe4"
+    },
+    {
+      "file": "007-the-quiet-table.md",
+      "kind": "chapter",
+      "title": "The Quiet Table",
+      "headings": [
+        "The Quiet Table"
+      ],
+      "source": "EPUB/text/ch007.xhtml",
+      "spine_position": 8,
+      "linear": "yes",
+      "source_sha256": "d307994ae36b1f56539a56c357577c9338e91ec021f367a8ca3d19f189c2e8cf",
+      "current_markdown_sha256": "c17a10bac490d56a30343d23652836a0fcfaea5c63c6fef636851bf90ea9d360"
+    },
+    {
+      "file": "009-the-three-legged-route.md",
+      "kind": "chapter",
+      "title": "The Three-Legged Route",
+      "headings": [
+        "The Three-Legged Route"
+      ],
+      "source": "EPUB/text/ch009.xhtml",
+      "spine_position": 10,
+      "linear": "yes",
+      "source_sha256": "0d9933a7a192cae8bdec8b93103a67a477c756663429fc69018e0101eac0501b",
+      "current_markdown_sha256": "cc6ae4769b629269e1d056343b847bf4159c2f09b201d1d6fe4ef10f06bb90f0"
+    },
+    {
+      "file": "010-the-second-gate.md",
+      "kind": "chapter",
+      "title": "The Second Gate",
+      "headings": [
+        "The Second Gate"
+      ],
+      "source": "EPUB/text/ch010.xhtml",
+      "spine_position": 11,
+      "linear": "yes",
+      "source_sha256": "7624297093a8ebc10f7fdfa99ca6b9a2f27f38fbf67a011abcdf2e3efd8ca5db",
+      "current_markdown_sha256": "70e0d180513f137f66f877d5637e0cfe9e5a9e5cf61c241cf6ef90fc5b190220"
+    },
+    {
+      "file": "011-the-clean-contract.md",
+      "kind": "chapter",
+      "title": "The Clean Contract",
+      "headings": [
+        "The Clean Contract"
+      ],
+      "source": "EPUB/text/ch011.xhtml",
+      "spine_position": 12,
+      "linear": "yes",
+      "source_sha256": "def8f6b3076c4cec19bf4ecc14f4465edf6e8dc57ce3f196c065176c415dd0f2",
+      "current_markdown_sha256": "a55b88c31553742724bfcba043e849ae35dd5e2adc35d50aca0e5f4427415670"
+    },
+    {
+      "file": "012-the-exercise-layer.md",
+      "kind": "chapter",
+      "title": "The Exercise Layer",
+      "headings": [
+        "The Exercise Layer"
+      ],
+      "source": "EPUB/text/ch012.xhtml",
+      "spine_position": 13,
+      "linear": "yes",
+      "source_sha256": "467f669293a33be44379d907ab961555b2a40c311e9aefb49ca4b73cf2529e5c",
+      "current_markdown_sha256": "e6d19ddd05537b601f8687aaa2ae829eb675eba1caead37e6a960f5d51384e37"
+    },
+    {
+      "file": "013-mind.md",
+      "kind": "movement",
+      "title": "Mind",
+      "headings": [
+        "Mind"
+      ],
+      "source": "EPUB/text/ch013.xhtml",
+      "spine_position": 14,
+      "linear": "yes",
+      "source_sha256": "601b40a64f0ef6a5f960fd238d07ae0b18575cd1634254585f7f550fc5574289",
+      "current_markdown_sha256": "391686f311937b1ed6e52ec3cd3ec8afc498d5d150099e36d359ea6eadf04a11"
+    },
+    {
+      "file": "014-ninety-days-old.md",
+      "kind": "chapter",
+      "title": "Ninety Days Old",
+      "headings": [
+        "Ninety Days Old"
+      ],
+      "source": "EPUB/text/ch014.xhtml",
+      "spine_position": 15,
+      "linear": "yes",
+      "source_sha256": "b9ba4ee4d7d24133ab21731935ef02b081cec87df5675652d586777d31314da4",
+      "current_markdown_sha256": "053f978beda7d9e965e85a3786d0712f73ed7542f0ebdb3068117ac2b8fddd96"
+    },
+    {
+      "file": "015-good-standing.md",
+      "kind": "chapter",
+      "title": "Good Standing",
+      "headings": [
+        "Good Standing"
+      ],
+      "source": "EPUB/text/ch015.xhtml",
+      "spine_position": 16,
+      "linear": "yes",
+      "source_sha256": "1dbdce8823c8ca17dd3fca476584cc4d1be8a67d3551ca2bc855a856ef28e247",
+      "current_markdown_sha256": "6dbef7b0596a26d903dd9def579f72c34ebf33ce613ff26b91249c2036ef5686"
+    },
+    {
+      "file": "016-the-night-harbour.md",
+      "kind": "chapter",
+      "title": "The Night Harbour",
+      "headings": [
+        "The Night Harbour"
+      ],
+      "source": "EPUB/text/ch016.xhtml",
+      "spine_position": 17,
+      "linear": "yes",
+      "source_sha256": "27d7e4d8965e08c4af9d6fb684d7ec3f68050ca653d00bface72f222630c0da3",
+      "current_markdown_sha256": "ad3cb88712196f8d8532e370d90dffefe34140166dbb8b303a7dd5a5be930bd3"
+    },
+    {
+      "file": "017-the-window-bench.md",
+      "kind": "chapter",
+      "title": "The Window Bench",
+      "headings": [
+        "The Window Bench"
+      ],
+      "source": "EPUB/text/ch017.xhtml",
+      "spine_position": 18,
+      "linear": "yes",
+      "source_sha256": "421a8c8e035e191f6fdb20060d3412fca8b212a19feea18776798476a2a5b15e",
+      "current_markdown_sha256": "41884d29974acdf136b02a6e3fc474a41916a3256b16f442d979900ad4ec2149"
+    },
+    {
+      "file": "018-where-we-begin.md",
+      "kind": "chapter",
+      "title": "Where We Begin",
+      "headings": [
+        "Where We Begin"
+      ],
+      "source": "EPUB/text/ch018.xhtml",
+      "spine_position": 19,
+      "linear": "yes",
+      "source_sha256": "6f1d805dfb7a648e7ffc78730ac1a4816df617a6f9bb0040d9b8b9bb13b1e806",
+      "current_markdown_sha256": "e832848384637107dfa69886adb6965c3fdf24ca7e8dfb360fa137ffd6ef29ed"
+    },
+    {
+      "file": "019-soul.md",
+      "kind": "movement",
+      "title": "Soul",
+      "headings": [
+        "Soul"
+      ],
+      "source": "EPUB/text/ch019.xhtml",
+      "spine_position": 20,
+      "linear": "yes",
+      "source_sha256": "edf075ed52a643801d31ea610eb6ec8d4c435c58ac09c981705f29908b428d29",
+      "current_markdown_sha256": "4fa0e4975777b08b6ba76e83914e1ec2f0245c6d0918404fd23b488b5c018b2b"
+    },
+    {
+      "file": "020-the-first-night.md",
+      "kind": "chapter",
+      "title": "The First Night",
+      "headings": [
+        "The First Night"
+      ],
+      "source": "EPUB/text/ch020.xhtml",
+      "spine_position": 21,
+      "linear": "yes",
+      "source_sha256": "ddd2eb35a0e08f25a68ab3f79b5badba2f50ec0b4560228442efbd9e642bfc14",
+      "current_markdown_sha256": "f17ed73dbdbf8d562a6b1fb3f5d0f95764281afd6afdf11b5ab1d7d897fc3f3e"
+    },
+    {
+      "file": "021-the-second-violin.md",
+      "kind": "chapter",
+      "title": "The Second Violin",
+      "headings": [
+        "The Second Violin"
+      ],
+      "source": "EPUB/text/ch021.xhtml",
+      "spine_position": 22,
+      "linear": "yes",
+      "source_sha256": "b542a52a42f7f9c3d450ff58788e92fb72bda468a46a14d0bad9c8806a33edf0",
+      "current_markdown_sha256": "f72943464761840a18dad4056b651f3ff89448cddb99e66a87dfac3e3dd0ffb6"
+    },
+    {
+      "file": "022-the-morning.md",
+      "kind": "chapter",
+      "title": "The Morning",
+      "headings": [
+        "The Morning"
+      ],
+      "source": "EPUB/text/ch022.xhtml",
+      "spine_position": 23,
+      "linear": "yes",
+      "source_sha256": "3585bc16e6fd91812ce501404c9642c97fd585996c69bc68eb13f409811dca44",
+      "current_markdown_sha256": "cc12f04c1015004613eff3d1cf666035b1fe45b6781c46db7bec5f8b2cae4c4c"
+    }
+  ],
+  "excluded": [],
+  "current_edition": {
+    "accepted": "2026-12-05",
+    "source": "manuscript/editorial-comparison-2026-12-05/book-iii",
+    "status": "Author-selected latest revision integrated into the official EPUB",
+    "preceding_edition": "final/archive/before-editorial-integration-2026-12-05",
+    "reading_copy": "EMERGENCE-BOOK-III.md",
+    "reading_copy_sha256": "3b8c4a92568555eb1cce645f758c3fa1ee45c73a1fd63f200520769b3721cfb7",
+    "epub_sha256": "645a7caa8ad181b8b84d78008f96f3e59d276bd08d2d0ca435dbccfc775f779f",
+    "chapter_count": 16,
+    "validation": "../LICENSING-2026-12-05.json",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_scope": "Text and cover artwork",
+    "license_notice_sha256": "5b80018bb5638f1c94f345595c1b62c4743e6798e974507f89ab70f5b22a31a8"
+  }
+}

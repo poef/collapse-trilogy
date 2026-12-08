@@ -40,12 +40,6 @@ Elias moves back in the chair.
 
 “That denial is already in my testimony. I’ve been advised to leave those exchanges to the investigators.”
 
-Vermeer picks up the hearing quotation again.
-
-“Then we are left with what you have admitted. Your denial that you ordered a fire does not answer for those decisions.”
-
-“No. It does not. I will have to answer for them.”
-
 Vermeer leans forward.
 
 “There was a night custodian in that building. Mira van Oost. Whatever the inquiry establishes about the fire, your request concerned a place where someone worked. What made those relationships worth putting her at risk?”

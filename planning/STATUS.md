@@ -1,6 +1,30 @@
 # Status
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
+
+## The Interview integrated, 8 December 2026
+
+The official Book II chapter, both complete Markdown copies and the EPUB incorporate the accepted 40-word cut before Vermeer names Mira van Oost. See [the decision](../DECISIONS.md) and [the preceding edition and verification](../final/archive/before-book-ii-interview-2026-12-08/README.md).
+
+## Mind opening chapters integrated, 8 December 2026
+
+The author accepted the trial versions of *Ninety Days Old* and *Good Standing*. Both official Markdown copies and the EPUB incorporate all three edits. See [the decision](../DECISIONS.md) and [the preceding edition and verification](../final/archive/before-book-iii-mind-opening-2026-12-08/README.md).
+
+## Three Body cuts integrated, 8 December 2026
+
+The official Book III Markdown and EPUB incorporate the two approved aphorism cuts in Berbera and Medan and the shorter inventory scene in New Orleans. Verification reproduced the revised text from the preceding edition by deletion alone. EPUBCheck passed with zero errors and warnings. See [the decision](../DECISIONS.md) and [the comparison copy](../final/archive/before-book-iii-body-cuts-2026-12-08/README.md).
+
+## Efe’s Exercise Layer integrated, 7 December 2026
+
+The author accepted Efe’s viewpoint with the revised Rua Dois passage. The chapter source, both complete Book III Markdown copies and the official EPUB incorporate the accepted trial. EPUBCheck passed with zero errors and warnings. See [the decision](../DECISIONS.md) and [Lia’s edition and verification](../final/archive/before-book-iii-efe-2026-12-07/README.md).
+
+## Daniel’s Second Gate integrated, 7 December 2026
+
+The author accepted the revised Daniel chapter including Mireille’s checkpoint account and the attribution of Jonas’s note. The Book III editing source, both complete Markdown copies and the official EPUB incorporate the selected trial. EPUBCheck passed with zero errors and warnings. See [the decision](../DECISIONS.md) and [the preceding edition and verification](../final/archive/before-book-iii-daniel-2026-12-07/README.md).
+
+## Book I dialogue selections integrated, 7 December 2026
+
+The official Book I Markdown and EPUB incorporate the printer and registry hybrids and the notebook dinner from the voice trial. The author chose the published concert exchange. Book I has 45 chapters in five movements and 57,957 narrative words (+28). EPUBCheck passed with zero errors and warnings. The EPUB spine matches the assembled Markdown. See [the decision](../DECISIONS.md) and [the preceding edition](../final/archive/before-book-i-voice-2026-12-07/README.md).
 
 ## Book I Movement III pressure & May 2043 concert trial accepted and EPUB updated, 6 December 2026
 

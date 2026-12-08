@@ -83,7 +83,7 @@
       "spine_position": 6,
       "linear": "yes",
       "source_sha256": "5e48f1568b31c52c793cae43eb066139c8373b36651390234e2423cf2fd7c8e5",
-      "current_markdown_sha256": "7d5706bf19cb613e863e7213eecf0acdbe9a2f3ee0c308dc1b8cf33846c97fbd"
+      "current_markdown_sha256": "c23fbfe211cd3cf5dda9a9c2ba7d3d60fc29d1570c757229d254f66a6a9db6e8"
     },
     {
       "file": "006-the-borrowed-shift.md",
@@ -122,7 +122,7 @@
       "spine_position": 10,
       "linear": "yes",
       "source_sha256": "0d9933a7a192cae8bdec8b93103a67a477c756663429fc69018e0101eac0501b",
-      "current_markdown_sha256": "cc6ae4769b629269e1d056343b847bf4159c2f09b201d1d6fe4ef10f06bb90f0"
+      "current_markdown_sha256": "cfc9a1760304b4bfbd9a77ee8c753405770e8c3fccda2e7513fcef4b90392eef"
     },
     {
       "file": "010-the-second-gate.md",
@@ -135,7 +135,7 @@
       "spine_position": 11,
       "linear": "yes",
       "source_sha256": "7624297093a8ebc10f7fdfa99ca6b9a2f27f38fbf67a011abcdf2e3efd8ca5db",
-      "current_markdown_sha256": "70e0d180513f137f66f877d5637e0cfe9e5a9e5cf61c241cf6ef90fc5b190220"
+      "current_markdown_sha256": "06b67afcd615f554f4fd91dcbc5b6df3698b2244aeffecef3af7289d69f602fe"
     },
     {
       "file": "011-the-clean-contract.md",
@@ -148,7 +148,7 @@
       "spine_position": 12,
       "linear": "yes",
       "source_sha256": "def8f6b3076c4cec19bf4ecc14f4465edf6e8dc57ce3f196c065176c415dd0f2",
-      "current_markdown_sha256": "a55b88c31553742724bfcba043e849ae35dd5e2adc35d50aca0e5f4427415670"
+      "current_markdown_sha256": "fdd28bca6dbe4886db44f66fbbae3b04431dd668ead8362deb4596b906f76a80"
     },
     {
       "file": "012-the-exercise-layer.md",
@@ -161,7 +161,7 @@
       "spine_position": 13,
       "linear": "yes",
       "source_sha256": "467f669293a33be44379d907ab961555b2a40c311e9aefb49ca4b73cf2529e5c",
-      "current_markdown_sha256": "e6d19ddd05537b601f8687aaa2ae829eb675eba1caead37e6a960f5d51384e37"
+      "current_markdown_sha256": "163eb9768437b23524ab3099fb48abbfafc97a4f519fcf250e4ea9491dcd21d9"
     },
     {
       "file": "013-mind.md",
@@ -187,7 +187,7 @@
       "spine_position": 15,
       "linear": "yes",
       "source_sha256": "b9ba4ee4d7d24133ab21731935ef02b081cec87df5675652d586777d31314da4",
-      "current_markdown_sha256": "053f978beda7d9e965e85a3786d0712f73ed7542f0ebdb3068117ac2b8fddd96"
+      "current_markdown_sha256": "e2433ac098910a279f986bdebf7825253973c82191e85e1aba37be53f3f7becf"
     },
     {
       "file": "015-good-standing.md",
@@ -200,7 +200,7 @@
       "spine_position": 16,
       "linear": "yes",
       "source_sha256": "1dbdce8823c8ca17dd3fca476584cc4d1be8a67d3551ca2bc855a856ef28e247",
-      "current_markdown_sha256": "6dbef7b0596a26d903dd9def579f72c34ebf33ce613ff26b91249c2036ef5686"
+      "current_markdown_sha256": "8ec94098a2b81cde877987c3d298aa7da18c40c2c4463183784e1a7cd5c23a83"
     },
     {
       "file": "016-the-night-harbour.md",
@@ -296,15 +296,15 @@
   ],
   "excluded": [],
   "current_edition": {
-    "accepted": "2026-12-05",
-    "source": "manuscript/editorial-comparison-2026-12-05/book-iii",
+    "accepted": "2026-12-08",
+    "source": "final/book-iii-chrysalis",
     "status": "Author-selected latest revision integrated into the official EPUB",
-    "preceding_edition": "final/archive/before-editorial-integration-2026-12-05",
+    "preceding_edition": "final/archive/before-book-iii-mind-opening-2026-12-08",
     "reading_copy": "EMERGENCE-BOOK-III.md",
-    "reading_copy_sha256": "3b8c4a92568555eb1cce645f758c3fa1ee45c73a1fd63f200520769b3721cfb7",
-    "epub_sha256": "a04ca9b468beddc1e4bef7f998adc8ced37199a734e5a71fa6ae383a97bda14d",
+    "reading_copy_sha256": "649d376c1edd86cfce8f5f71c8ea0133b2c03691f526fe496ff216e5a3d9e5a9",
+    "epub_sha256": "2d6c2204873a8e33a2b7f5b095274b0973901bd6c03a76d1db091be808e923ce",
     "chapter_count": 16,
-    "validation": "../LICENSING-2026-12-05.json",
+    "validation": "../archive/before-book-iii-mind-opening-2026-12-08/README.md",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "license_scope": "Text and cover artwork",

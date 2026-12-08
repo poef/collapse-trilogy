@@ -12,8 +12,8 @@ from zipfile import ZipFile
 FINAL = Path(__file__).resolve().parent
 REFERENCE = FINAL / 'book-i-collapse-memoir'
 BOOKS = [
-    ('II', 2, 'Agency', '5ecbac50-8f74-4ff8-bcde-bef588e499ad', '2026-12-06'),
-    ('III', 3, 'Chrysalis', 'd986da82-1b8a-451d-bedc-c2bb353ad747', '2026-12-05'),
+    ('II', 2, 'Agency', '5ecbac50-8f74-4ff8-bcde-bef588e499ad', '2026-12-08'),
+    ('III', 3, 'Chrysalis', 'd986da82-1b8a-451d-bedc-c2bb353ad747', '2026-12-08'),
 ]
 
 

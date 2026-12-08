@@ -334,7 +334,7 @@
       "spine_position": 26,
       "linear": "yes",
       "source_sha256": "a2ebeeeb9a349e27ec309340692686596a87d892e16f6494ee8d4fee8f8e3016",
-      "current_markdown_sha256": "6323613f231f7c0a51b1c014c7d0bc96190b4755b1ebe502e321068ad35f405a"
+      "current_markdown_sha256": "340e11a5cbf218be51927ca32348d11a48b230ef49b3b5c6b036847d7f62ace5"
     },
     {
       "file": "025-the-public-side.md",
@@ -530,7 +530,7 @@
       "spine_position": 41,
       "linear": "yes",
       "source_sha256": "3de02e6eeac65c451c3f0b84db045af98efee982243ca6ccc4ee8f5d92b26a5b",
-      "current_markdown_sha256": "5ec46d56b2c8966b765c68ae2b2de5e9d175efd45acf2c8038e10620035e7127"
+      "current_markdown_sha256": "65029351891f98d1a4c488ed0dfd3f62519d68bfd6e05c1702bedc699604851e"
     },
     {
       "file": "040-the-open-position.md",
@@ -592,18 +592,19 @@
     }
   ],
   "current_edition": {
-    "accepted": "2026-12-06",
-    "source": "manuscript/book-ii-voice-trial-v2-2026-12-06",
-    "status": "Author-selected selective Recall-aware voice revision integrated into the official EPUB",
-    "preceding_edition": "final/archive/before-book-ii-voice-2026-12-06",
+    "accepted": "2026-12-08",
+    "source": "final/book-ii-agency",
+    "status": "Author-accepted Interview revision integrated into the official EPUB",
+    "preceding_edition": "final/archive/before-book-ii-interview-2026-12-08",
     "reading_copy": "EMERGENCE-BOOK-II.md",
-    "reading_copy_sha256": "99013c52d6d5de704cd70e8b7b4c10898bc6cea06fabccdc18a39ddeb0109134",
-    "epub_sha256": "af9c8674bfe6704c94c10b76c69d57ba8ceb6515a123383cb14cf29438230255",
+    "reading_copy_sha256": "557d43e59cbc55f0e5c4d566fda8cebd4fce2b8146ea7b73eea05fb87a61c44a",
+    "epub_sha256": "76351a388463dced92776d87278e307e1c94e7e8a23aa4b954e20727733d08f4",
     "chapter_count": 40,
-    "validation": "../BOOK-II-VOICE-INTEGRATION-2026-12-06.json",
+    "validation": "../archive/before-book-ii-interview-2026-12-08/README.md",
     "license": "CC BY 4.0",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "license_scope": "Text and cover artwork",
-    "license_notice_sha256": "5b80018bb5638f1c94f345595c1b62c4743e6798e974507f89ab70f5b22a31a8"
+    "license_notice_sha256": "5b80018bb5638f1c94f345595c1b62c4743e6798e974507f89ab70f5b22a31a8",
+    "chapter_revision_source": "manuscript/book-ii-interview-trial-2026-12-08/039-the-interview.md"
   }
 }

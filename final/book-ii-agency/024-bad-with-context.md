@@ -86,7 +86,11 @@ He opened his eyes and looked at Moth.
 
 “You still like him?” Anouk asked.
 
-“What’s liking got to do with it? I’ve known him a long time. You don’t stop knowing somebody just because their name turns up in a notice.”
+“Yes.”
+
+“Even now?”
+
+“I heard you. I’ve known him a long time.”
 
 Moth said, “What can you tell us about Korenmaat?”
 

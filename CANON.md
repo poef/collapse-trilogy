@@ -1,10 +1,22 @@
 # Canon
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 This file contains only decisions that remain authoritative after the 10 August continuous-story reset and the later character-pressure outline pass. Older canon is preserved in git history and dated quarry files; it must not silently constrain the rebuild.
 
 ## Current authority
+
+- **Author-accepted Book II edition, 8 December 2026.** In *The Interview*, Vermeer goes straight from Elias’s refusal to discuss the communications under investigation to his question about Mira van Oost. See [the official chapter](final/book-ii-agency/039-the-interview.md).
+
+- **Author-accepted Book III edition, 8 December 2026.** The opening chapters of *Mind* follow the accepted Mumbai and Malta trial. Rania’s “That was already the world” closes her interview before Elena issues the interim decision. See [the decision](DECISIONS.md) and [the official edition](final/EMERGENCE-BOOK-III.md).
+
+- **Author-accepted Book III edition, 8 December 2026.** The current reading text includes the cuts in *The White Run*, *The Three-Legged Route* and *The Clean Contract*. Preye moves the part to field deployment and the replication rights are still unsettled when the chapter ends. See [the official edition](final/EMERGENCE-BOOK-III.md) and [the decision](DECISIONS.md).
+
+- **Author-accepted Book III edition, 7 December 2026.** Commander Efe Okonkwo is the viewpoint character in *The Exercise Layer*. He sees Lia and Moura together as the later ferry crosses and ends the chapter with his crew. See [the official chapter](final/book-iii-chrysalis/012-the-exercise-layer.md).
+
+- **Author-accepted Book III edition, 7 December 2026.** Daniel is the viewpoint character in *The Second Gate*. Mireille recounts the checkpoint incident to him. The chapter retains Berto’s field-walk condition and the distinction between proof of opening and consent. See [the official chapter](final/book-iii-chrysalis/010-the-second-gate.md).
+
+- **Author-accepted Book I edition, 7 December 2026.** The current memoir includes the printer hybrid, Samira’s notebook dinner and the registry hybrid. The May 2043 concert follows the 6 December edition. The [official EPUB](final/EMERGENCE-BOOK-I.epub) and [complete Markdown](final/EMERGENCE-BOOK-I.md) contain 45 chapters in five movements and 57,957 narrative words.
 
 - **AUTHOR-ACCEPTED / OFFICIAL BOOK I PRESSURE & CONCERT UPDATED — 2026-12-06:**
   Book I (`final/book-i-collapse-memoir/`, `final/EMERGENCE-BOOK-I.epub` and

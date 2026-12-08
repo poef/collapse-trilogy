@@ -200,11 +200,7 @@ The path we had moved was still straight.
 
 She found the current file on a disk someone had left beside the telephone. While she checked it, I changed the printing script so another failure would not fill the machine.
 
-“Can it say what it's doing?” she asked.
-
-“It does.”
-
-“Where?”
+“Where can he see what it’s doing?” Renske asked.
 
 I pointed at the small window behind two others.
 

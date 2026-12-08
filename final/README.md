@@ -2,12 +2,12 @@
 
 **Licence:** Text and cover artwork are licensed under [CC BY 4.0](license.md), © 2026 Auke van Slooten. All three EPUBs include a licence page and matching rights metadata. See [the licensing update](LICENSING-2026-12-05.md).
 
-Book III updated 5 December 2026; Book I updated 6 December 2026 with a surgical
+Book III updated 8 December 2026 with three cuts in *Body* and the accepted revisions to the first two chapters of *Mind*, following the Daniel and Efe viewpoint revisions. Book I updated 7 December 2026 with three dialogue revisions following the
 continuity, centered scene-break and British spelling polish pass, Movement III
 narrative-pressure edits, and the chronological restoration of *They’ve brought
-the room too* (May 2043) in Movement V; Book II updated 6 December 2026 with the
-author-accepted precision-safe investigation clarity pass and selective
-Recall-aware voice pass. Earlier trial-only statuses are superseded by these
+the room too* (May 2043) in Movement V. Book II updated 8 December 2026 with
+the accepted cut in *The Interview*, following the investigation clarity and
+selective Recall-aware voice passes. Earlier trial-only statuses are superseded by these
 integrations; comparison copies remain preserved.
 
 - [Book I — Collapse](EMERGENCE-BOOK-I.epub): 45 chapters in five movements.

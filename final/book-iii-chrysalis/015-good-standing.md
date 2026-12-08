@@ -394,12 +394,6 @@ Rania did.
 
 “The difference between capacity secured before and after public status recognition.”
 
-There it was, in the softest voice in the room: the product.
-
-Safety, yes. Resilience, yes. Preparedness, if you could pay early enough.
-
-Firstness.
-
 Ben placed a second seal on the model drawer.
 
 Matteo’s anger finally lost its manners.
@@ -561,16 +555,6 @@ Elena looked through the glass wall. Matteo stood near the reception desk, speak
 Rania’s mouth tightened.
 
 “That was already the world.”
-
-“Yes.”
-
-“We made it measurable.”
-
-“And billable.”
-
-Rania looked at the water she had not drunk.
-
-“That too.”
 
 At 09:30, Elena issued the interim containment decision.
 

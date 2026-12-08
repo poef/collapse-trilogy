@@ -1,16 +1,16 @@
 {
-  "status": "Author-accepted canonical memoir Book I (45 chapters), including December repairs, editorial/polish revisions, Movement III pressure pass and chronological May 2043 concert chapter",
-  "date": "2026-12-06",
+  "status": "Author-accepted canonical memoir Book I (45 chapters), including December repairs, editorial/polish revisions, Movement III pressure pass and chronological May 2043 concert chapter, with the three accepted dialogue revisions",
+  "date": "2026-12-07",
   "baseline": "manuscript/book-i-memoir-draft-2026-10-28/COLLAPSE-BOOK-I-MEMOIR-DRAFT.md",
   "baseline_sha256": "53d4724d5a77e2a98397660e705f2a9a501b0ada831b51723d46fd40a2a6fcc2",
   "acceptance_baseline_text": "manuscript/COLLAPSE-BOOK-I--.md",
-  "superseded_edition_archive": "final/archive/before-book-i-pressure-concert-2026-12-06/",
+  "superseded_edition_archive": "final/archive/before-book-i-voice-2026-12-07/",
   "chapter_count": 45,
   "movement_count": 5,
-  "narrative_words_including_frames_and_confession": 57929,
+  "narrative_words_including_frames_and_confession": 57957,
   "word_count_method": "Whitespace words excluding headings, fenced-code delimiters, scene/page markup; includes dialogue labels, dates, frames and confession; excludes front matter and Afterword",
   "reading_copy": "EMERGENCE-BOOK-I.md",
-  "reading_copy_sha256": "e6a930f2dceda105a29a47eacfb5052baa2e5642fbfcaaac784bca10cb0489b6",
+  "reading_copy_sha256": "136ad04bc33c4565556c697cae4f146df000b48e2a882ddf967d969ae13ef95d",
   "protected_files_unchanged": 535,
   "frames": [
     {
@@ -189,8 +189,8 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
         "final/book-i-collapse/004-call-when-nothing-happens.md"
       ],
-      "words": 5008,
-      "sha256": "954b0318ca834734bcb3eea316d9baf05fd55f6af9c6946d329e06e4ffe09ec2"
+      "words": 5006,
+      "sha256": "6acce84c55fc034f065ddbf7260a95f1fc539d52c8e0f0d93de6c2e1a724c12a"
     },
     {
       "source_chapter": 12,
@@ -712,8 +712,8 @@
       "source_files": [
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md"
       ],
-      "words": 473,
-      "sha256": "1fedb47d916d596d34eaf06eee7f9e4af068db9ab1a17ea870d3059c5e2882b1"
+      "words": 510,
+      "sha256": "038645ee74fe943a9de70cdb308b3ead4da5fed31140708da956ff653e9daa4c"
     },
     {
       "source_chapter": "45b",
@@ -776,8 +776,8 @@
         "manuscript/COLLAPSE-BOOK-I-MANUSCRIPT-V7.md",
         "final/book-i-collapse/049-the-record.md"
       ],
-      "words": 1763,
-      "sha256": "f5ad7c3bab20fff355ff568d22dfaaf3a30b1570275f9c172bd0d61c248dcd0f"
+      "words": 1756,
+      "sha256": "eba25d7c06af94ebee3c454862e1ca1743260750df3e2d380e2a60612e44254d"
     }
   ],
   "license": {
@@ -790,7 +790,7 @@
   "epub": {
     "file": "EMERGENCE-BOOK-I.epub",
     "official_file": "final/EMERGENCE-BOOK-I.epub",
-    "sha256": "a6c03a76d1c557152aaa04728f002ffdd5722ed093eb6c78ea7bdd2ca37e38ee",
+    "sha256": "c2111a848f10c5037245b021f5e9ca4d6993954093fa97fd5e0b5cdf503e0e54",
     "cover": "cover-art/EMERGENCE-BOOK-I-COLLAPSE-COVER-2026-12-04.png",
     "cover_sha256": "4598f781af1587282d3d7b3c20de1022b5814093228b49dfd01a3feda5531523",
     "validation": "EPUBCheck passed; complete spine text matches Markdown rendering; embedded cover matches selected asset"

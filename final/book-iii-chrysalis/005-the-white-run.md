@@ -374,7 +374,7 @@ She looked at the sheet again.
 
 “Everything goes through here.”
 
-No one corrected her. It was wrong in the way children were wrong when they had seen one thing clearly and built the rest of the world around it.
+No one corrected her.
 
 Mahad cleared his throat from the far end. “Can the line return to full speed?”
 
