@@ -3,6 +3,12 @@
 A working repository for **Emergence**, a speculative trilogy being developed
 through intensive human–AI collaboration.
 
+The books have reached the first public form, awaiting public feedback. The epubs are in the final/ folder.
+
+December 10 2026,
+Auke van Slooten
+
+
 ## Current structural pass — 22 August 2026
 
 **Live entry point:** `planning/STATUS.md`.
